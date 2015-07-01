@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2015-02-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 February 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 29 September 1989
 
@@ -2752,12 +2752,13 @@ The Secretary may at any time suspend the registration of a school registered un
 As soon as practicable after the end of each financial year during which a school's managers are required by [section 35O](#DLM3487057) to keep records, they must—
 
 - (a) have prepared an income and expenditure account, showing all financial transactions for the year records of which are required to be kept; and
-- (b) have the account audited by a chartered accountant; and
+- (b) have the account audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013); and
 - (c) give the Secretary copies of the account and the audit report on it.
 
 <details><summary>Amendment history</summary>
 
 - Section 35P: inserted, on 21 December 2010, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 35P(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -6441,115 +6442,29 @@ to the school committee, committee of management, or board of governors of a pri
 
 ## Part 10 Teacher registration
 
+<details><summary>Amendment history</summary>
+
+- Part 10: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
 <a id="DLM180872"></a>
 
 #### 120 Interpretation
 
-In this Part and [Schedule 7](#DLM187941), unless the context otherwise requires,—
-
-**authorisation**, in relation to any person, means the entry of the person's name on the list of authorised people; and **to authorise** has a corresponding meaning
-
-**early childhood education and care service** means—
-
-- (a) a free kindergarten that is an early childhood service whose licence permits no child to attend for a period of more than 4 hours on any day; and
-- (b) any other early childhood service that is declared by regulations made under [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 to be an early childhood education and care service for the purposes of this Part
-
-**early childhood service** means a licensed early childhood service (as defined in [section 309](#DLM187091))
-
-**employer** means any one of the following who employs, or intends to employ, 1 or more teachers or authorised persons in a teaching position:
-
-- (a) the board of trustees of a State school:
-- (ab) the sponsor of a partnership school kura hourua:
-- (b) the managers of a school registered under [section 35A](#DLM178265):
-- (c) the person or body who appoints staff at an early childhood education and care service:
-- (d) the Secretary, in his or her capacity as an employer under [section 91N](#DLM180446)
-
-**free kindergarten** means an early childhood education and care centre (as defined in [section 309](#DLM187091)) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens
-
-**general education system** means the system of education provided in—
-
-- (a) registered schools (as defined in [section 2](#DLM175965)); and
-- (b) early childhood services; and
-- (c) other educational institutions and services established or deemed to have been established, or provided, under this Act or the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
-
-**list of authorised people** means the list kept under [section 130F](#DLM181342)
-
-**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
-
-**partnership school kura hourua** has the meaning given by [section 2(1)](#DLM175965)
-
-**practising certificate** means a certificate issued under section [130(1A)](#DLM181318) or (6)
-
-**professional leader** means,—
-
-- (a) in the case of a school other than a partnership school kura hourua, the principal:
-- (ab) in the case of a partnership school kura hourua, the person to whom the sponsor has assigned the role of supervising teaching practice:
-- (b) in the case of an early childhood service, the professional leader of the service:
-- (c) in the case of any other educational institution, the chief executive or person occupying an equivalent position
-
-**register** means the list kept under [section 128](#DLM181305)
-
-**registration**, in relation to any person, means the entry of the person's name on the register; and **to register** has a corresponding meaning
-
-**satisfactory recent teaching experience**, in relation to any person at any time, means—
-
-- (a) an uninterrupted period of employment of 2 years (or some shorter period or periods approved by the Teachers Council for the person) in a teaching position or teaching positions in the general education system; or
-- (b) a period of employment of 2 years (or some shorter period or periods approved by the Teachers Council for the person), in a position (or positions) that (or each of which) was in the Teachers Council's opinion equivalent to a teaching position, in an educational institution in New Zealand approved by the Teachers Council for the purposes of this Part—
-
-satisfactorily completed by the person during the 5 years before that time
-
-**sponsor** has the meaning given by [section 2(1)](#DLM175965)
-
-**Teachers Council** means the New Zealand Teachers Council established under [Part 10A](#DLM181706)
-
-**teaching position** means a position in the general education system that—
-
-- (a) requires its holder to instruct students; or
-- (b) is the professional leader, deputy professional leader (however described), or assistant principal of a school; or
-- (c) is the professional leader of an early childhood service or other educational institution.
-
 <details><summary>Amendment history</summary>
 
-- Section 120 **authorisation**: inserted, on 1 January 1997, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 **authorisation**: amended, on 21 December 2010, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 120 **early childhood education and care service**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **early childhood education and care service** paragraph (a): replaced, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **early childhood education and care service** paragraph (b): replaced, on 17 May 2006, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **early childhood service**: replaced, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **employer**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **employer** paragraph (ab): inserted, on 13 June 2013, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120 **employer** paragraph (c): replaced, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **free kindergarten**: inserted, on 1 February 2002, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **free kindergarten**: amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120 **general education system**: replaced, on 1 February 2002, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **list of authorised people**: inserted, on 1 January 1997, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 **Minister**: replaced, on 1 January 1992, by [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
-- Section 120 **partnership school kura hourua**: inserted, on 13 June 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120 **practising certificate**: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **professional leader**: inserted, on 1 February 2002, by [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **professional leader** paragraph (a): amended, on 13 June 2013, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120 **professional leader** paragraph (ab): inserted, on 13 June 2013, by [section 23(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120 **registered private school**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **Registration Board**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **satisfactory recent teaching experience**: inserted, on 1 January 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 **satisfactory recent teaching experience** paragraph (a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **satisfactory recent teaching experience** paragraph (b): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **school authority**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **school board**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **sponsor**: inserted, on 13 June 2013, by [section 23(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120 **State school**: repealed, on 1 February 2002, by [section 25(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **Teachers Council**: inserted, on 1 February 2002, by [section 25(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **teaching position**: inserted, on 1 January 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120 **teaching position** paragraph (b): replaced, on 1 February 2002, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120 **teaching position** paragraph (c): inserted, on 1 February 2002, by [section 25(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Restrictions on appointment and employment of teaching staff
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -6557,110 +6472,43 @@ satisfactorily completed by the person during the 5 years before that time
 
 #### 120A Restrictions on appointment of teachers
 
-(1) An employer must not appoint to a teaching position—
-
-- (a) any person—
-  - (i) whose registration has been cancelled; and
-  - (ii) who has not since been registered again; or
-- (b) any person whose practising certificate is suspended under [section 139AU](#DLM181789) or [139AW(1)(d)](#DLM181796); or
-- (c) any person whose authorisation has been cancelled, and who has not since—
-  - (i) been authorised again; or
-  - (ii) been registered as a teacher; or
-- (d) any person whose limited authority to teach is suspended under [section 139AU](#DLM181789) or [139AW(1)(d)](#DLM181796).
-
-(2) No employer, other than a sponsor, shall permanently appoint to any teaching position any person who does not hold a practising certificate.
-
-(3) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 120A: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120A(1): replaced, on 21 December 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 120A(2): amended, on 13 June 2013, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120A(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120A(3): repealed, on 1 February 2002, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181148"></a>
 
 #### 120B Restrictions on continued employment of teachers
 
-(1) An employer must not continue to employ in a teaching position—
-
-- (a) any person—
-  - (i) whose registration has been cancelled; and
-  - (ii) who has not since been registered again; or
-- (b) any person whose practising certificate is suspended under [section 139AW(1)(d)](#DLM181796); or
-- (c) any person whose authorisation has been cancelled, and who has not since—
-  - (i) been authorised again; or
-  - (ii) been registered as a teacher; or
-- (d) any person whose limited authority to teach is suspended under [section 139AW(1)(d)](#DLM181796).
-
-(2) No employer, other than a sponsor, shall continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
-
-(3) No employer, other than a sponsor, shall in any calendar year continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if the sum of—
-
-- (a) the period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
-- (b) any period or periods (of which the employer is aware) for which that person has already during that year been employed by any other employer in a teaching position or positions; and
-- (c) any period or periods (of which the employer is aware) for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service,—
-
-is not less than the period specified in subsection (4).
-
-(4) The period referred to in subsection (3) is—
-
-- (a) 20 half-days; or
-- (b) any greater number of half-days the Teachers Council has allowed in any particular case,—
-
-each being a half-day on which the school or early childhood education and care service at which the person was then employed was open for instruction.
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 120B: inserted, on 1 January 1997, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 120B(1): replaced, on 21 December 2010, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 120B(2): amended, on 13 June 2013, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120B(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3): amended, on 13 June 2013, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 120B(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)(a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)(b): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(3)(c): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120B(3)(c): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(4): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 120B(4)(b): amended, on 17 May 2006, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 120B(5): repealed, on 1 February 2002, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 120B: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3487086"></a>
 
 #### 120C Restrictions on activities of teachers whose practising certificate or limited authority to teach subject to interim suspension
 
-(1) This subsection applies to a person employed in a teaching position if—
-
-- (a) he or she holds a practising certificate that is suspended under [section 139AU](#DLM181789); or
-- (b) he or she has a limited authority to teach that is suspended under [section 139AU](#DLM181789).
-
-(2) While subsection (1) applies to a person, his or her employer—
-
-- (a) must ensure that he or she does not carry out any of the duties of the teaching position concerned; and
-- (b) if the person is employed at a registered school (within the meaning of [section 2(1)](#DLM175965)) or an early childhood education and care service, must take all reasonably practicable steps to ensure that he or she does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service.
-
-(3) While subsection (1) applies to a person, he or she must not carry out any of the duties of the teaching position concerned.
-
 <details><summary>Amendment history</summary>
 
-- Section 120C: inserted, on 21 December 2010, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 120C: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Teacher registration
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1997, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -6668,416 +6516,187 @@ each being a half-day on which the school or early childhood education and care 
 
 #### 121 Applications for registration as teacher
 
-Any person may apply to the Teachers Council, on a form provided by the Teachers Council for the purpose and signed by the applicant, for registration as a teacher.
-
 <details><summary>Amendment history</summary>
 
-- Section 121: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 121 compare note: repealed, on 20 May 2010, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 121: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181159"></a>
 
 #### 122 Full registration
 
-The Teachers Council shall register an applicant under [section 121](#DLM181157) if satisfied that the applicant—
-
-- (a) is of good character; and
-- (b) is fit to be a teacher; and
-- (c) is satisfactorily trained to teach; and
-- (d) has satisfactory recent teaching experience.
-
 <details><summary>Amendment history</summary>
 
-- Section 122: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 122(c): replaced, on 23 July 1990, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 122(d): replaced, on 1 January 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 122 compare note: repealed, on 20 May 2010, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 122: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181163"></a>
 
 #### 123 Provisional registration
 
-(1) Subject to subsections (2) and (3), the Teachers Council shall register an applicant under [section 121](#DLM181157) who is not eligible for registration under [section 122](#DLM181159) or [section 124](#DLM181168) if satisfied that the applicant—
-
-- (a) is of good character; and
-- (b) is fit to be a teacher; and
-- (c) is satisfactorily trained to teach; and
-- (d) either—
-  - (i) has not previously been registered; or
-  - (ii) is likely to be a satisfactory teacher.
-
-(2) Where the Teachers Council registers a teacher under subsection (1), it shall ensure that the registration shows that the teacher's registration is provisional only.
-
-(3) Where, before a teacher's registration under subsection (1) expires or is cancelled, the Teachers Council is satisfied that the teacher has satisfactory recent teaching experience, it shall confirm the registration and amend the entry in the register so as to make clear that the registration has been confirmed.
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 123(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(1)(c): replaced, on 23 July 1990, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 123(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(3): replaced, on 1 January 1997, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 123(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 123(4): repealed, on 25 June 1993, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 123: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181168"></a>
 
 #### 124 Registration of experienced teachers
 
-(1) Subject to subsections (2) and (3), the Teachers Council shall register an applicant under [section 121](#DLM181157) who is not eligible for registration under [section 122](#DLM181159) if satisfied that the applicant—
-
-- (a) is of good character; and
-- (b) is fit to be a teacher; and
-- (c) is satisfactorily trained to teach; and
-- (d) either—
-  - (i) has not previously been registered under this section; or
-  - (ii) is likely to be a satisfactory teacher; and
-- (e) either—
-  - (i) has previously been registered (or has been deemed to have been registered) under [section 122](#DLM181159); or
-  - (ii) has had adequate and suitable teaching experience.
-
-(2) Where the Teachers Council registers a teacher under subsection (1), it shall ensure that the registration shows that the teacher's registration is subject to confirmation.
-
-(3) Where, before a teacher's registration under subsection (1) expires or is cancelled,—
-
-- (a) the Teachers Council is satisfied that the teacher—
-  - (i) is familiar enough with current curricula and procedures in the general education system; and
-  - (ii) is a satisfactory teacher; and
-- (b) either—
-  - (i) a year has passed since the registration; or
-  - (ii) more than 3 months has passed since the registration, and the professional leader of the school, early childhood service, or other educational institution within the general education system at which the teacher is employed so recommends,—
-
-the Teachers Council shall confirm the registration, and amend the entry in the register so as to make clear that the registration has been confirmed.
-
-(4) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 124(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(1)(c): replaced, on 23 July 1990, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 124(1)(e)(ii): amended, on 23 July 1990, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 124(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(3)(a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(3)(b)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124(4): repealed, on 25 June 1993, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 124: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181174"></a>
 
 #### 124A Determining whether or not training satisfactory
 
-(1) In determining whether or not a person is satisfactorily trained to teach, the Teachers Council may take into account any relevant matters.
-
-(2) In determining whether or not a person is satisfactorily trained to teach, the Teachers Council shall take into account—
-
-- (a) the person's qualifications; and
-- (b) whether or not the person has satisfactorily completed training recognised by the Teachers Council as suitable for people who want to teach.
-
-(3) Subsection (2) does not affect the generality of subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 124A: inserted, on 23 July 1990, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 124A(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124A(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 124A(2)(b): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 124A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181177"></a>
 
 #### 124B Determining good character and fitness to be teacher
 
-(1) For the purpose of determining whether a person is of good character and fit to be a teacher, the Teachers Council must obtain a Police vet of the person.
-
-(2) Subsection (1) does not limit any other matters that the Teachers Council may take into account in determining character and fitness to be a teacher.
-
 <details><summary>Amendment history</summary>
 
-- Section 124B: inserted, on 1 February 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 124B: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181179"></a>
 
 #### 125 Determining whether or not employment satisfactorily completed
 
-(1) In determining whether or not a period of employment was satisfactorily completed by a person, the Teachers Council may take into account any relevant matters.
-
-(2) In determining whether or not a period of employment at a school, early childhood service, or other educational institution in New Zealand was satisfactorily completed by a person, the Teachers Council may take into account—
-
-- (a) the views of the professional leader of the school, early childhood service, or other educational institution; or
-- (b) if the person was the professional leader of a school, early childhood service, or other educational institution, the views of his or her employer.
-
-(3) Subsection (2) does not affect the generality of subsection (1).
-
 <details><summary>Amendment history</summary>
 
-- Section 125: replaced, on 1 January 1997, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 125(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 125(2): replaced, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 125: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181183"></a>
 
 #### 126 Appeals from decisions of Teachers Council
 
-(1) A person who is dissatisfied with all or any part of a decision of the Teachers Council under [sections 122](#DLM181159), [123](#DLM181163), [124](#DLM181168), [129(1)(a) or (b)](#DLM181308), or [130](#DLM181318) (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Teachers Council or any longer period the court, on application made before or after the end of the period, allows, appeal to a District Court against the decision.
-
-(2) *\[Repealed\]*
-
-(3) The court shall hear the appeal as soon as is practicable, and may confirm, reverse, or modify the decision concerned, or may refer the matter back to the Teachers Council in accordance with rules of court, or may give any decision that the Teachers Council could have given.
-
-(4) Nothing in this section gives the court power to review any part of the Teachers Council's decision that the appellant has not appealed against.
-
-(5) Subject to any order of the court, every decision of the Teachers Council continues in force and has effect pending the determination of an appeal against it.
-
-(6) On any appeal under this section, the court may order the Teachers Council or the appellant to pay the costs incurred by the other party in respect of the appeal.
-
-(7) The Teachers Council or the appellant may, with the leave of the High Court or the Court of Appeal, appeal to the Court of Appeal against any decision on a question of law made by the District Court on an appeal under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 126 heading: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(1): amended, on 17 May 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 126(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(1): amended, on 1 January 1997, by [section 6(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 126(1): amended, on 1 January 1997, by [section 6(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 126(2): repealed, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
-- Section 126(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(4): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(5): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(6): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(7): amended, on 17 May 2006, by [section 19(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 126(7): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 126(7): amended, on 15 August 1991, by [section 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/60-judicature-amendment-act-1991.md) of the Judicature Amendment Act 1991 (1991 No 60).
+- Section 126: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181194"></a>
 
 #### 127 Expiry of teacher registration
 
-(1) A teacher's registration expires,—
-
-- (a) in the case of a registration under [section 124(1)](#DLM181168) that has not earlier been confirmed under section 124(3), after 3 years:
-- (b) in the case of the registration of a teacher who has never held a practising certificate, after 5 years:
-- (c) in the case of a provisional registration under [section 123(1)](#DLM181163) that has not earlier been confirmed under section 123(3), after—
-  - (i) 5 years; or
-  - (ii) if the Teachers Council has, before the expiration of 5 years, allowed the teacher a further year, 6 years:
-- (d) in the case of the registration of a teacher who has held a practising certificate but no longer holds one, on the fifth anniversary of the expiry of the practising certificate most recently issued to the teacher:
-- (e) when the teacher dies.
-
-(2) When a teacher's registration expires, the teacher's name must be removed from the register kept under [section 128](#DLM181305).
-
 <details><summary>Amendment history</summary>
 
-- Section 127: replaced, on 17 May 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 127: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181303"></a>
 
 #### 127A Voluntary deregistration
 
-(1) The Teachers Council must deregister a person if—
-
-- (a) the Teachers Council receives a written request from the person seeking deregistration; and
-- (b) the Teachers Council is satisfied that the person is not the subject of an investigation under [Part 10A](#DLM181706).
-
-(2) This section applies to both teachers and holders of limited authorities to teach.
-
 <details><summary>Amendment history</summary>
 
-- Section 127A: inserted, on 17 May 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 127A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181305"></a>
 
 #### 128 Teachers Council to keep register
 
-(1) For the purposes of this Part, the Teachers Council shall keep a list of people for the time being registered as teachers.
-
-(2) If the Teachers Council is satisfied that any of the information contained in the register is incorrect, the Council must ensure that the error is corrected.
-
 <details><summary>Amendment history</summary>
 
-- Section 128 heading: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 128(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 128(2): inserted, on 17 May 2006, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 128 compare note: repealed, on 20 May 2010, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 128: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2991622"></a>
 
 #### 128A Matching of register information and information about payment of teacher salaries at payrolled schools
 
-(1) The purpose of this section is to facilitate the exchange of information between the Ministry and the Teachers Council for the purposes of enabling—
-
-- (a) the Teachers Council, in regard to people employed in teaching positions, to identify—
-  - (i) the person's employer; and
-  - (ii) the person's registration status; and
-- (b) the Ministry, in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools, to identify their salary entitlement or eligibility, if any, for an allowance on the basis of their registration, if any.
-
-(2) For the purpose set out in subsection (1)(a), the Teachers Council may from time to time, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Teachers Council,—
-
-- (a) require the Secretary to supply all or any of the following information in regard to all or any regular teachers and relieving teachers in receipt of salaries at payrolled schools:
-  - (i) surname:
-  - (ii) first name:
-  - (iii) date of birth:
-  - (iv) gender:
-  - (v) address:
-  - (vi) the school at which the person is employed:
-  - (vii) payroll number:
-  - (viii) registration number; and
-- (b) compare the information supplied under paragraph (a) with the information contained in the register.
-
-(3) For the purpose set out in subsection (1)(b), the Secretary may from time to time, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Teachers Council,—
-
-- (a) require the Teachers Council to supply all or any of the following information in regard to all or any people registered as teachers:
-  - (i) surname:
-  - (ii) first name:
-  - (iii) date of birth:
-  - (iv) gender:
-  - (v) address:
-  - (vi) the school at which the person is employed:
-  - (vii) registration number:
-  - (viii) registration expiry date:
-  - (ix) registration classification; and
-- (b) compare the information supplied under paragraph (a) with the information held by the Ministry in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools.
-
-(4) In this section, **Ministry**, **payrolled school**, **regular teacher**, **relieving teacher**, **school**, and **Secretary** have the same meanings as in [section 91A](#DLM180188).
-
 <details><summary>Amendment history</summary>
 
-- Section 128A: inserted, on 20 May 2010, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 128A(1)(b): amended, on 21 December 2010, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 128A(2)(a): amended, on 21 December 2010, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 128A(3)(b): amended, on 21 December 2010, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 128A(4): amended, on 21 December 2010, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 128A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181308"></a>
 
 #### 129 Cancellation of registration as teacher and cancellation of limited authority to teach
 
-(1) The Teachers Council must cancel a person's registration or limited authority to teach, if—
-
-- (a) the Teachers Council is satisfied on reasonable grounds that,—
-  - (i) in the case of a teacher, the teacher no longer satisfies the requirements for registration as a teacher (as set out in [section 122](#DLM181159)); or
-  - (ii) in the case of an authorised person, the person no longer satisfies the requirements for holding a limited authority to teach (as set out in [section 130B(2)](#DLM181326)); or
-- (b) the Teachers Council is satisfied on reasonable grounds that the registration or authorisation was effected by mistake or obtained by fraud; or
-- (c) the Disciplinary Tribunal has ordered, under [section 139AW(1)(g)](#DLM181796), that the registration or limited authority to teach be cancelled; or
-- (d) the Teachers Council has ordered, under [section 139AZCB(b)](#DLM3487621), that the registration or limited authority to teach be cancelled.
-
-(2) The Teachers Council may not cancel a teacher's registration or an authorised person's limited authority to teach under subsection (1)(a) or (b) without first—
-
-- (a) taking all reasonable steps to ensure that the teacher or authorised person is given notice of the reasons for the proposed cancellation; and
-- (b) giving the teacher or authorised person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
-
-(3) The fact that a teacher's registration or an authorised person's limited authority to teach has been cancelled does not prevent the teacher or authorised person from again being registered or being given a limited authority to teach.
-
-(4) If a person's registration is ordered to be cancelled under [section 139AZCB(b)](#DLM3487621), and the person later applies for registration or for a limited authority to teach, he or she must be treated as a person who has not held a practising certificate for 5 years.
-
-(5) The Teachers Council must take all reasonable steps to ensure that employers are informed of the name of every person whose registration or limited authority to teach is cancelled—
-
-- (a) under this section; or
-- (b) as a result of the Teachers Council refusing to renew the person's registration, or to grant a limited authority to teach, on the ground that the person is not of good character or is not fit to be a teacher.
-
 <details><summary>Amendment history</summary>
 
-- Section 129: replaced, on 17 May 2006, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 129(1)(d): amended, on 21 December 2010, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 129(4): amended, on 21 December 2010, by [section 18(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 129: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181316"></a>
 
 #### 129A Reclassification of teacher's registration
 
-(1) The Teachers Council may, instead of cancelling a teacher's registration under [section 129(1)(a)](#DLM181308), reclassify the registration if the Teachers Council is satisfied that the only requirement that the teacher does not meet is the requirement for recent teaching experience (as required by [section 122(d)](#DLM181159)).
-
-(2) If a teacher's registration is reclassified, the registration must show that it is subject to confirmation; and this Act applies as if the teacher were registered under [section 124(1)](#DLM181168).
-
 <details><summary>Amendment history</summary>
 
-- Section 129A: inserted, on 17 May 2006, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 129A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181318"></a>
 
 #### 130 Practising certificates
 
-(1) Any person may apply to the Teachers Council, on a form provided by the Council, for a practising certificate.
-
-(1A) The Teachers Council must issue a practising certificate to every applicant who—
-
-- (a) is registered as a teacher; and
-- (b) has had a satisfactory Police vet within the past 3 years.
-
-(2) A teacher's practising certificate shall show clearly that the teacher is—
-
-- (a) fully registered; or
-- (b) registered subject to confirmation; or
-- (c) provisionally registered.
-
-(3) Where a teacher's registration under [section 123(1)](#DLM181163) or [section 124(1)](#DLM181168) is confirmed, the teacher may obtain, in place of a current practising certificate showing that the teacher is registered subject to confirmation or is provisionally registered, a practising certificate showing that the teacher is fully registered.
-
-(4) Unless it is sooner cancelled or expires—
-
-- (a) a practising certificate issued under subsection (3) expires when the practising certificate in place of which it was issued would have expired:
-- (b) except as provided in paragraph (a), a practising certificate issued to a teacher who already holds a current practising certificate expires on the third anniversary of the day on which the certificate already held expires:
-- (c) a practising certificate issued to a teacher who does not already hold a current practising certificate expires on the third anniversary of the day it is issued:
-- (d) a practising certificate expires when the holder's registration expires.
-
-(5) A practising certificate expires when its holder's registration is cancelled.
-
-(6) If a teacher applies to renew his or her practising certificate, the Teachers Council may issue a renewed practising certificate only if it is satisfied that the teacher—
-
-- (a) continues to meet the criteria for registration; and
-- (b) has satisfactory recent teaching experience; and
-- (c) has had a satisfactory Police vet within the past 3 years; and
-- (d) has completed satisfactory professional development during the past 3 years.
-
-(7) This subsection applies to a renewed practising certificate issued to a person if—
-
-- (a) the practising certificate he or she already holds when the renewed certificate is issued is suspended under [section 139AU](#DLM181789); or
-- (b) he or she does not already hold a practising certificate when the renewed certificate is issued; but—
-  - (i) the practising certificate he or she last held was suspended under [section 139AU](#DLM181789) when it expired; and
-  - (ii) its suspension was not due to expire until a time after the issue of the renewed certificate.
-
-(8) A renewed practising certificate to which subsection (7) applies must be treated as being suspended under [section 139AU](#DLM181789); and its suspension expires when the suspension of the previous practising certificate held by its holder would have expired.
-
 <details><summary>Amendment history</summary>
 
-- Section 130(1): replaced, on 1 February 2002, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(1A): inserted, on 1 February 2002, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(6): inserted, on 1 February 2002, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130(7): inserted, on 21 December 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 130(8): inserted, on 21 December 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 130: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Limited authority to teach
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -7085,114 +6704,73 @@ the Teachers Council shall confirm the registration, and amend the entry in the 
 
 #### 130A Purpose of limited authority to teach
 
-Where any person has skills and experiences that are appropriate to advance the learning of a student or group of students in any particular institution, but who may not have a specific qualification normally associated with teaching, and provided that person meets the tests set out in [section 130B](#DLM181326), that person shall on application to the Teachers Council, be granted a limited authority to teach.
-
 <details><summary>Amendment history</summary>
 
-- Section 130A: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130A: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181326"></a>
 
 #### 130B Limited authority to teach
 
-(1) Any person may apply to the Teachers Council, on a form provided by it for the purpose, for limited authority to teach.
-
-(2) The Teachers Council shall authorise an applicant if (and only if) satisfied that the applicant—
-
-- (a) is of good character; and
-- (b) is fit to be a teacher; and
-- (c) is likely to be a satisfactory teacher.
-
-(3) Subject to subsection (2), and subsection (2) of [section 130E](#DLM181338), a person who has previously been authorised may be authorised again, whether before or after the expiry or cancellation of the previous authorisation.
-
 <details><summary>Amendment history</summary>
 
-- Section 130B: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130B(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130B(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130B: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181329"></a>
 
 #### 130C Determining character and likely teaching ability
 
-(1) In determining—
-
-- (a) whether or not a person is of good character; or
-- (b) whether or not a person is fit to be a teacher; or
-- (c) whether or not a person is likely to be a satisfactory teacher,—
-
-the Teachers Council shall take into account and give due weight to—
-
-- (d) the purpose of the limited authority to teach as set out in [section 130A](#DLM181323); and
-- (e) the views of the professional leader of the school, early childhood service, or other educational institution at which the person has been employed; and
-- (f) if the person is the professional leader of a school, early childhood service, or other educational institution, the views of his or her employer; and
-- (g) any relevant skills and experiences of the applicant; and
-- (h) any other relevant matters.
-
-(2) For the purpose of determining whether a person is of good character and fit to be a teacher, the Teachers Council must obtain a Police vet of the person.
-
-(3) Subsection (2) does not limit any other matters that the Teachers Council may take into account in determining good character and fitness to be a teacher.
-
 <details><summary>Amendment history</summary>
 
-- Section 130C: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130C(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130C(1)(e): replaced, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130C(1)(f): replaced, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Sections 130C(2): inserted, on 1 February 2002, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Sections 130C(3): inserted, on 1 February 2002, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130C: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181334"></a>
 
 #### 130D Appeals from decisions
 
-(1) Any person who is dissatisfied with all or any part of a decision of the Teachers Council under [section 130B](#DLM181326) (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Teachers Council or any longer period the court (on application made before or after the end of the period) allows, appeal against the decision to a District Court.
-
-(2) Subsections (3) to (7) of [section 126](#DLM181183) apply to every appeal under subsection (1) of this section as if it is an appeal under subsection (1) of that section.
-
 <details><summary>Amendment history</summary>
 
-- Section 130D: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130D(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130D: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181338"></a>
 
 #### 130E Period of authorisation
 
-(1) Subject to subsection (2), a teacher's authorisation expires after 12 months.
-
-(2) Notwithstanding subsection (1), the Teachers Council may grant the authorisation for a period longer than 12 months.
-
 <details><summary>Amendment history</summary>
 
-- Section 130E: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130E heading: replaced, on 17 May 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 130E(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130E: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181342"></a>
 
 #### 130F Teachers Council to keep list
 
-The Teachers Council shall keep a list of people for the time being authorised.
-
 <details><summary>Amendment history</summary>
 
-- Section 130F: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130F heading: amended, on 1 February 2002, pursuant to [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130F: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130F: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181345"></a>
 
@@ -7210,23 +6788,13 @@ The Teachers Council shall keep a list of people for the time being authorised.
 
 #### 130H Fees and costs
 
-(1) The Teachers Council may from time to time by notice in the *Gazette*, with the written approval of the Minister, fix fees for the granting of limited authority to teach.
-
-(2) Notwithstanding anything in this Act, the Teachers Council may refuse to grant any person a limited authority to teach until the appropriate fee has been paid.
-
-(3) Where the Teachers Council cancels a limited authority to teach, it may, by written notice to the person concerned, require the person to pay the Teachers Council any reasonable costs specified in the notice that were incurred by the Teachers Council in dealing with the proposal to cancel the authority or with the cancellation itself.
-
-(4) The Teachers Council may recover from any person as a debt due to it costs required by subsection (3) to be paid to the Teachers Council by that person.
-
 <details><summary>Amendment history</summary>
 
-- Section 130H: inserted, on 1 January 1997, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 130H(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130H(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130H(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 130H(4): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 130H: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Teacher Registration Board
 
@@ -7300,110 +6868,37 @@ The Teachers Council shall keep a list of people for the time being authorised.
 
 #### 135A Teachers Council may disclose certain information
 
-The management of any registered early childhood centre that is not an early childhood education and care service may ask the Teachers Council to comment on any person who is a prospective employee; and in that case the Teachers Council may—
-
-- (a) make in respect of that person any inquiry it might have made if that person had applied for registration as a teacher:
-- (b) disclose to the management any information it holds or has obtained about that person.
-
 <details><summary>Amendment history</summary>
 
-- Section 135A: inserted, on 1 January 1997, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 135A heading: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 135A: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 135A(b): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 135A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181370"></a>
 
 #### 136 Teachers Council may charge fees and impose costs
 
-(1) The Teachers Council may from time to time by notice in the *Gazette*, with the written approval of the Minister, fix fees for registration as a teacher or for the issue of practising certificates; and different fees may be fixed—
-
-- (a) in respect of registration effected in different circumstances; and
-- (b) for practising certificates of different kinds.
-
-(2) Notwithstanding anything in this Act, the Teachers Council may refuse to register a person as a teacher or issue a practising certificate until the appropriate fee has been paid.
-
-(3) Where the Teachers Council cancels a teacher's registration it may, by written notice to the teacher, require the teacher to pay the Teachers Council any reasonable costs specified in the notice that were incurred by the Teachers Council in dealing with the proposal to cancel the registration or with the cancellation itself.
-
-(4) The Teachers Council may recover from a teacher as a debt due to it costs required under subsection (3) to be paid to the Teachers Council by the teacher.
-
 <details><summary>Amendment history</summary>
 
-- Section 136 heading: amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 136(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 136(2): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 136(3): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 136(4): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 136: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181372"></a>
 
 #### 137 Offences
 
-(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
-
-- (a) makes to the Teachers Council any statement as to any person's qualifications or experience that would amount to perjury if made on oath in judicial proceedings; or
-- (b) not being a registered teacher uses, or permits to be used, in connection with the person's name or business, the words “registered teacher”, or any words or initials intended or likely to make any other person believe that the person is a registered teacher; or
-- (c) wilfully makes, or causes to be made, a false entry in or falsification of the register or a practising certificate; or
-- (d) falsely represents a document that is not a practising certificate to be a practising certificate; or
-- (e) falsely represents a document that is not a limited authority to teach to be a limited authority to teach; or
-- (f) is appointed to or continues to be employed in a position, knowing that the appointment or employment is contrary to [section 120A](#DLM181143) or [section 120B](#DLM181148); or
-- (fa) being the employer of a person to whom [section 120C(1)](#DLM3487086) applies, fails or refuses to ensure that the person does not carry out any of the duties of the teaching position in which he or she is employed; or
-- (fb) being the employer of a person to whom [section 120C(1)](#DLM3487086) applies, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
-- (fc) being a person to whom [section 120C(1)](#DLM3487086) applies, carries out any of the duties of the teaching position in which he or she is employed; or
-- (g) *\[Repealed\]*
-- (h) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer other than a sponsor in a teaching position after the sum of—
-  - (i) the period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
-  - (ii) any period or periods for which that person has already during that year been employed by any other employer in a teaching position or positions; and
-  - (iii) any period or periods for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service,—
-
-  is not less than 20 half-days, or any greater number of half-days the Teachers Council has allowed that person (each being a half-day on which a school or early childhood education and care service at which the person was then employed was open for instruction); or
-
-- (i) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of the employer at an early childhood education and care service as a teacher after the sum of—
-  - (i) the period or periods for which that person has already during that year been employed by the employer as a teacher; and
-  - (ii) any period or periods for which that person has already during that year been employed by an employer at any other early childhood education and care service as a teacher; and
-  - (iii) any period or periods for which that person has during that year been employed in a teaching position by the employer at a State school,—
-
-  is not less than 20 half-days, or any greater number of half-days the Teachers Council has allowed that person (each being a half-day on which an early childhood education and care service or school at which the person was then employed was open for instruction).
-
-(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who appoints any person to a position, or continues to employ any person in a position, knowing that the appointment or employment is contrary to [section 120A](#DLM181143) or [section 120B](#DLM181148).
-
 <details><summary>Amendment history</summary>
 
-- Section 137(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 137(1): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(a): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(d): replaced, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(e): replaced, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(f): replaced, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(f): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(fa): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 137(1)(fb): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 137(1)(fb): amended, on 13 June 2013, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 137(1)(fc): inserted, on 21 December 2010, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 137(1)(g): repealed, on 1 February 2002, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h): inserted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(h): amended, on 13 June 2013, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
-- Section 137(1)(h): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h)(i): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(h)(iii): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(h)(iii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i): inserted, on 1 January 1997, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
-- Section 137(1)(i): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(i): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i)(i): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(i)(ii): amended, on 1 December 2008, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 137(1)(i)(ii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(1)(i)(iii): amended, on 1 February 2002, by [section 82(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(2): inserted, on 1 February 2002, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 137(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 137 compare note: repealed, on 20 May 2010, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 137: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181386"></a>
 
@@ -7445,23 +6940,13 @@ The management of any registered early childhood centre that is not an early chi
 
 #### 139 Transitional provisions
 
-(1) This Act shall apply to any period of registration as a teacher under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) as if it was a period of registration under this Act.
-
-(2) *\[Repealed\]*
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) For the purposes only of [sections 122 to 124](#DLM181159), employment before the commencement of this section in a registered school (within the meaning of the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)) shall be deemed to have been employment in the general education system.
-
 <details><summary>Amendment history</summary>
 
-- Section 139(2): repealed, on 8 August 1991, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
-- Section 139(3): repealed, on 8 August 1991, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
-- Section 139(4): repealed, on 8 August 1991, by [section 3(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 139: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181706"></a>
 
@@ -7469,7 +6954,7 @@ The management of any registered early childhood centre that is not an early chi
 
 <details><summary>Amendment history</summary>
 
-- Part 10A: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Part 10A: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -7477,61 +6962,31 @@ The management of any registered early childhood centre that is not an early chi
 
 #### 139AA Purpose of Part
 
-The purpose of this Part is to provide professional leadership in teaching, enhance the professional status of teachers in schools and early childhood education, and contribute to a safe and high quality teaching and learning environment for children and other learners.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AA: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AA: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181710"></a>
 
 #### 139AB Interpretation
 
-(1) In this Part, unless the context otherwise requires,—
-
-**authorised person** means the holder of an authority
-
-**authority** means a limited authority to teach given under [Part 10](#DLM180871)
-
-**Complaints Assessment Committee** means the Complaints Assessment Committee established by rules
-
-**disciplinary body** means either or both of the Complaints Assessment Committee and the Disciplinary Tribunal
-
-**Disciplinary Tribunal** means the Disciplinary Tribunal established by rules
-
-**rules** means rules made under [section 139AJ](#DLM181751)
-
-**serious misconduct** means conduct by a teacher—
-
-- (a) that—
-  - (i) adversely affects, or is likely to adversely affect, the well-being or learning of 1 or more students; or
-  - (ii) reflects adversely on the teacher's fitness to be a teacher; and
-- (b) is of a character or severity that meets the Teachers Council's criteria for reporting serious misconduct
-
-**teacher** includes—
-
-- (a) a registered teacher; and
-- (b) a former registered teacher; and
-- (c) an authorised person; and
-- (d) a former authorised person.
-
-(2) Terms in this Part that are defined in [section 120](#DLM180872) have the meanings given to them by that section.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AB: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AB(1) **authorised person**: replaced, on 21 December 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AB(1) **authority**: inserted, on 21 December 2010, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AB: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Teachers Council
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -7539,283 +6994,139 @@ The purpose of this Part is to provide professional leadership in teaching, enha
 
 #### 139AC New Zealand Teachers Council established
 
-(1) The New Zealand Teachers Council (**Teachers Council**) is established.
-
-(2) The Teachers Council is owned by the Crown.
-
-(3) The Teachers Council is a Crown entity for the purposes of [section 7](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
-
-(4) The [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) applies to the Teachers Council except to the extent that this Act expressly provides otherwise.
-
-(5) The members of the Teachers Council are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
-
 <details><summary>Amendment history</summary>
 
-- Section 139AC: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AC: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181730"></a>
 
 #### 139AD Composition of Teachers Council
 
-(1) The Teachers Council comprises 11 members, as follows:
-
-- (a) 4 members appointed by the Minister:
-- (b) 4 elected members (each of whom must be a registered teacher holding a current practising certificate), being—
-  - (i) 1 teacher representing the early childhood sector, elected by teachers from that sector; and
-  - (ii) 1 teacher representing the primary sector, elected by teachers from that sector; and
-  - (iii) 1 teacher representing the secondary sector, elected by teachers from that sector; and
-  - (iv) 1 principal, elected by principals:
-- (c) 1 person appointed by the Minister on the nomination of the New Zealand Educational Institute:
-- (d) 1 person appointed by the Minister on the nomination of the New Zealand Post Primary Teachers' Association:
-- (e) 1 person appointed by the Minister on the nomination of the New Zealand School Trustees Association.
-
-(1A) The Minister must appoint one of the members appointed under subsection (1)(a) as chairperson, despite [clause 1](../2004/115-crown-entities-act-2004.md#DLM331133) of Schedule 5 of the Crown Entities Act 2004.
-
-(2) The elected members of the Teachers Council must be elected in accordance with rules made under [section 139AJ(1)(a)](#DLM181751) by registered teachers who each hold a current practising certificate.
-
-(3) The first elections for the elected members must be held as soon as practicable after the commencement of this section but, until the date on which the elected members take office following those elections, the positions of the elected members must be filled by persons appointed by the Minister.
-
-(4) In order to provide for the staggered turnover of members, the Minister may specify, when appointing members to hold office when this section comes into force, which members are to hold office for 3 years (which is the standard term of office), and which are to hold office for 18 months.
-
-(5) An elected member becomes a member of the Council on the date fixed by the Council as the date on which elected members take office.
-
-(6) The term of office of every elected member is 3 years.
-
-(7) Despite subsection (6), every elected member continues in office until his or her successor comes into office.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AD: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AD(1)(a): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(5): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(6): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AD(7): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AD: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181735"></a>
 
 #### 139AE Functions of Teachers Council
 
-The functions of the Teachers Council are as follows:
-
-- (a) to provide professional leadership to teachers and others involved in schools and early childhood education:
-- (b) to encourage best teaching practice:
-- (c) to carry out the functions under [Part 10](#DLM180871) relating to teacher registration:
-- (d) to determine standards for teacher registration and the issue of practising certificates:
-- (e) to establish and maintain standards for qualifications that lead to teacher registration:
-- (f) to conduct, in conjunction with quality assurance agencies, approvals of teacher education programmes on the basis of the standards referred to in paragraph (e):
-- (g) to develop a code of ethics for teachers, after consultation with the State Services Commissioner and after having regard to any code of conduct issued by him or her under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
-- (h) to exercise the disciplinary functions in this Part relating to teacher misconduct and reports of teacher convictions:
-- (i) to set the criteria for reporting serious misconduct and for reporting on competence issues:
-- (j) to exercise the functions in this Part relating to teacher competence:
-- (k) to co-ordinate a system providing for the vetting by the Police of all teachers:
-- (l) to identify research priorities and, where appropriate, to promote and sponsor research according to those priorities:
-- (m) to exercise any other functions conferred on it by this Act, any other enactment, or the Minister in accordance with [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AE: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AE(g): replaced, on 25 January 2005, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md) of the State Sector Amendment Act (No 2) 2004 (2004 No 114).
-- Section 139AE(k): amended, on 20 May 2010, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AE(m): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AE: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181739"></a>
 
 #### 139AF Powers of Teachers Council
 
-(1) *\[Repealed\]*
-
-(2) *\[Repealed\]*
-
-(3) The Teachers Council may not charge a commercial rate for any goods and services that it provides unless the Minister has given his or her approval.
-
-(4) The Teachers Council may, by notice in the *Gazette*, fix fees for all or any of the following:
-
-- (a) any addition or alteration to a person's registration as a teacher:
-- (b) any addition or alteration to, or extension of, a person's limited authority to teach:
-- (c) any addition or alteration to a person's practising certificate:
-- (d) inspection of the register of registered teachers or any other register or any other documents kept by the Teachers Council that are open to inspection:
-- (e) the supply of a copy of any entry in a register or other document referred to in paragraph (d):
-- (f) any other matter for which this Act provides that the Teachers Council may charge fees.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AF: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AF(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AF(2): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AF(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AF: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181743"></a>
 
 #### 139AG Ministerial directions
 
-(1) The Minister may not give directions to the Council in respect of its functions under [section 139AE(a) and (b)](#DLM181735) (which relate to professional leadership and best teaching practice).
-
-(2) Subsection (1) is an exception to [section 104](../2004/115-crown-entities-act-2004.md#DLM330352) of the Crown Entities Act 2004.
-
-(3) *\[Repealed\]*
-
-(4) *\[Repealed\]*
-
-(5) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 139AG: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AG(1): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AG(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AG(3): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AG(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 139AG(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AG: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181747"></a>
 
 #### 139AH Advisory groups
 
-(1) The Teachers Council must establish—
-
-- (a) an early childhood advisory group; and
-- (b) a Maori-medium advisory group.
-
-(2) The Council may establish any other advisory groups, whether on an ongoing basis or for a fixed term.
-
-(3) The Council must determine the membership of advisory groups, and their terms of reference, budget, and other matters necessary to ensure their efficient and effective operation.
-
-(4) The Council must have regard to advice given by an advisory group about any matter within its area of expertise.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AH: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AH: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181749"></a>
 
 #### 139AI Code of ethics
 
-(1) The code of ethics prepared under this section is binding on all teachers who hold a practising certificate and on all authorised persons.
-
-(2) The Teachers Council must, as soon as practicable after the first elected members of the Council take office, prepare a code of ethics for teachers.
-
-(3) When preparing the code of ethics (and any amendments to it), the Teachers Council must take all reasonable steps to consult with those who will be bound by it.
-
-(4) The code of ethics must be signed by the chairperson of the Teachers Council and—
-
-- (a) notice of it must be given in the *Gazette*; and
-- (b) the notice must say where copies of the code may be obtained free of charge; and
-- (c) the notice must give the date on which the code comes into force, which must be a date on or after the date of the *Gazette* notice; and
-- (d) the Teachers Council must take all reasonable steps to ensure that those bound by the code hear of it and are able to obtain copies of it.
-
-(5) The Council may amend the code of ethics, and every amendment—
-
-- (a) must be notified in the *Gazette*; and
-- (b) forms part of the code on the date specified in the notice as the date on which it will come into force.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AI: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AI: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181751"></a>
 
 #### 139AJ Teachers Council to make rules
 
-(1) The Teachers Council must, as soon as practicable after the commencement of this section, make rules providing for—
-
-- (a) the conduct of elections for elected members and the establishment of rolls for the election of each elected member; and
-- (b) a Complaints Assessment Committee to—
-  - (i) investigate complaints of misconduct about, and reports of convictions of, teachers; and
-  - (ii) carry out any other function, and exercise any power given under this Act or delegated to it by the Teachers Council; and
-- (c) a Disciplinary Tribunal to conduct hearings relating to misconduct by, and convictions of, individual teachers, and to exercise the powers given under this Act; and
-- (d) the practices and procedures of the disciplinary bodies; and
-- (e) the procedures of the Teachers Council for dealing with reports received under the mandatory reporting provisions in [sections 139AK](#DLM181760), [139AL](#DLM181762), [139AM](#DLM181764), [139AN](#DLM181766), and [139AP](#DLM181770); and
-- (f) the procedures relating to Police vets, and in particular the rights of persons who are vetted; and
-- (g) the amendment and replacement of rules made under this subsection, including any consultation requirements.
-
-(2) The Teachers Council may make rules for any other purpose relating to the performance of its functions.
-
-(3) When preparing rules (and any amendments to them), the Teachers Council must take all reasonable steps to consult with those affected by the rules.
-
-(4) When rules are made under this section,—
-
-- (a) notice of them must be given in the *Gazette*; and
-- (b) the notice must say where copies of the rules may be obtained free of charge; and
-- (c) the notice must give the date on which the rules come into force, which must be a date on or after the date of the *Gazette* notice; and
-- (d) the Teachers Council must take all reasonable steps to ensure that those affected by the rules hear of them and are able to obtain copies of them.
-
-(5) Rules made under this section are a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AJ: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AJ(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 139AJ: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181753"></a>
 
 #### 139AJA Delegations
 
-(1) The Council may not delegate any of its functions or powers—
-
-- (a) to make rules:
-- (b) relating to deregistration:
-- (c) to appoint a chief executive.
-
-(2) This section applies despite [section 73](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AJA: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AJA: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181755"></a>
 
 #### 139AJB Chief executive
 
-The Council must from time to time appoint a chief executive, on terms and conditions agreed between the Council and the person appointed, in accordance with [section 117](../2004/115-crown-entities-act-2004.md#DLM330367) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AJB: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AJB: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181757"></a>
 
 #### 139AJC Superannuation
 
-(1) Any person who, immediately before becoming an employee of the Council, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [Part 2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 is deemed for the purpose of that Act to be employed in the Government service so long as he or she continues to be an employee of the Council.
-
-(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of the Council were Government service.
-
-(3) Nothing in subsection (2) entitles a person to become a contributor to the Government Superannuation Fund if the person has ceased to be a contributor.
-
-(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the Council is the controlling authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AJC: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 139AJC: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Mandatory reporting
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -7823,120 +7134,79 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 #### 139AK Mandatory reporting of dismissals and resignations
 
-(1) When an employer dismisses a teacher for any reason, the employer must immediately report the dismissal to the Teachers Council.
-
-(2) An employer must immediately report to the Teachers Council when a teacher resigns from a teaching position if, within the 12 months preceding the resignation, the employer had advised the teacher that it was dissatisfied with, or intended to investigate, any aspect of the conduct of the teacher, or the teacher's competence.
-
-(3) Every report under this section must be in writing, and must include,—
-
-- (a) in the case of a report of dismissal, the reason for the dismissal; and
-- (b) in the case of a report of a resignation,—
-  - (i) a description of the conduct or competency issues that the employer had been concerned about; and
-  - (ii) a report of what action (if any) the employer had taken with respect to the conduct or competency issues.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AK: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AK: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181762"></a>
 
 #### 139AL Mandatory reporting of complaints received about former employees
 
-(1) The former employer of a teacher must immediately report to the Teachers Council if, within 12 months after a teacher ceases to be employed by the employer, the employer receives a complaint about the teacher's conduct or competence while he or she was an employee.
-
-(2) Every report under this section—
-
-- (a) must be in writing; and
-- (b) must set out the nature of the complaint; and
-- (c) may include any additional information that the employer considers relevant.
-
-(3) A former employer must not report a complaint under this section if—
-
-- (a) it is satisfied that the complaint is malicious, vexatious, or without any foundation; or
-- (b) the complaint is about competence, and the complaint does not meet the Teachers Council's criteria for reporting about competence issues.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AL: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AL: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181764"></a>
 
 #### 139AM Mandatory reporting of possible serious misconduct
 
-(1) The employer of a teacher must immediately report to the Teachers Council if it has reason to believe that the teacher has engaged in serious misconduct.
-
-(2) Every report under this section must—
-
-- (a) be in writing; and
-- (b) include a description of the conduct of the teacher that the employer believes to be serious misconduct; and
-- (c) include a description of what action (if any) the employer has taken in relation to it.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AM: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AM: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181766"></a>
 
 #### 139AN Mandatory reporting of failure to reach required level of competence
 
-(1) The employer of a teacher must immediately report to the Teachers Council if it is satisfied that, despite undertaking competency procedures with the teacher, the teacher has not reached the required level of competence.
-
-(2) Every report under this section must—
-
-- (a) be in writing; and
-- (b) include a description of the competency issues leading to the report; and
-- (c) include a description of the action that the employer has taken in relation to it.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AN: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AN: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181768"></a>
 
 #### 139AO Offence to fail to report
 
-(1) An employer or former employer commits an offence and is liable on conviction to a fine not exceeding $5,000 if it fails without reasonable justification to report to the Teachers Council as required under any of [sections 139AK](#DLM181760), [139AL](#DLM181762), [139AM](#DLM181764), or [139N](#DLM181766).
-
-(2) It is a defence to a charge under subsection (1) against the former employer of a teacher if the former employer proves that it believed on reasonable grounds that, by virtue of [section 139AL(3)](#DLM181762), it was not required to report to the Teachers Council.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AO: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AO(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139AO: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181770"></a>
 
 #### 139AP Mandatory reporting of convictions
 
-(1) Every teacher who is convicted of an offence punishable by imprisonment for 3 months or more must, within 7 days of conviction, report the conviction to the Teachers Council.
-
-(2) Failure to report a conviction to the Teachers Council in accordance with subsection (1) is misconduct that may give rise to disciplinary proceedings.
-
-(3) The Registrar of every court must, unless the court expressly orders otherwise in a particular case, report to the Teachers Council when a person whom the Registrar believes to be, or to have been, a teacher is convicted of an offence punishable by imprisonment for 3 months or more.
-
-(4) If the Registrar has reported a conviction to the Teachers Council under subsection (3), then, if that conviction is subsequently quashed, the Registrar must notify the Teachers Council of that fact.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AP: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AP: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Disciplinary functions
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -7944,352 +7214,163 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 #### 139AQ Disciplinary bodies
 
-(1) The constitution of the disciplinary bodies must be set out in the rules, and those rules must be consistent with this section.
-
-(2) Both disciplinary bodies may have members who are not members of the Teachers Council.
-
-(3) Both disciplinary bodies may operate in panels, and more than 1 panel of each body may operate at any one time.
-
-(3A) Both disciplinary bodies must include at least 1 member of the Teachers Council.
-
-(3B) The Disciplinary Tribunal must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Teachers Council, of people who are neither members of the Teachers Council, nor teachers, employers, or members of an employing body.
-
-(3C) The majority of members on the Disciplinary Tribunal, and on every panel of the Disciplinary Tribunal, must be registered teachers.
-
-(4) No member of the Complaints Assessment Committee may be a member of the Disciplinary Tribunal.
-
-(5) Rules must provide for the replacement of any member of a disciplinary body who, in relation to a particular complaint,—
-
-- (a) made the complaint; or
-- (b) is otherwise in a position of conflict of interest.
-
-(6) When performing their functions and exercising their powers, the disciplinary bodies must act in accordance with the rules of natural justice.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AQ: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AQ(2): replaced, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3): replaced, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3A): inserted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3B): inserted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AQ(3C): inserted, on 17 May 2006, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AQ: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181777"></a>
 
 #### 139AR Complaints of misconduct
 
-(1) A person who wishes to make a complaint about the conduct of a teacher must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
-
-(2) Any person (including a parent, employer, or member of the Teachers Council) may, at any time, make a written complaint to the Teachers Council about the conduct of a teacher—
-
-- (a) if the complaint is about a teacher who is not currently employed by an employer; or
-- (b) if the complainant considers, on reasonable grounds, that the employer will not be able to deal with the complaint effectively because of an actual or perceived conflict of interest; or
-- (c) if the complaint has been made to the employer, but the complainant is not satisfied with the way in which the complaint is being, or was, dealt with; or
-- (d) in any other exceptional circumstance.
-
-(3) A complaint under this section by an employer or former employer must include a report of any action that the employer or former employer has taken in relation to it.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AR: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AR: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181779"></a>
 
 #### 139AS Complaints and reports relating to teacher conduct
 
-(1) The Teachers Council must refer to the Complaints Assessment Committee—
-
-- (a) every report received by it under any of [sections 139AK](#DLM181760), [139AL](#DLM181762), or [139AM](#DLM181764) that relates to teacher conduct; and
-- (b) *\[Repealed\]*
-- (c) every complaint received by it under [section 139AR](#DLM181777).
-
-(2) In relation to a complaint received under [section 139AR](#DLM181777) from a person other than the current employer of the teacher concerned,—
-
-- (a) if the Complaints Assessment Committee considers that the complaint should have been sent first to the teacher's employer, it must refer the matter to the employer; and
-- (b) in any other case, it must notify the employer (if the teacher is currently employed by an employer) that it has received a complaint about the teacher.
-
-(3) An employer to whom a complaint is referred under subsection (2), or who is required to provide information in the course of an investigation by the Complaints Assessment Committee, must report to the Committee as required by it.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AS: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AS(1)(a): amended, on 17 May 2006, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AS(1)(b): repealed, on 17 May 2006, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AS: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181783"></a>
 
 #### 139AT Powers of Complaints Assessment Committee
 
-(1) The Complaints Assessment Committee may investigate any complaint or report referred to it under [section 139AS](#DLM181779).
-
-(2) Following an investigation, the Complaints Assessment Committee may, in respect of any matter other than a conviction to which [section 139AV](#DLM181792) relates, do any of the following:
-
-- (a) dismiss the matter, or resolve to take it no further:
-- (b) refer the teacher concerned to a competency review:
-- (c) refer the teacher concerned to an impairment process which may involve either or both of the following:
-  - (i) assessment of an impairment:
-  - (ii) assistance with an impairment:
-- (d) by agreement with the teacher and the person who made the complaint or report, do any of the following:
-  - (i) censure the teacher:
-  - (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:
-  - (iii) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
-  - (iv) annotate the register or the list of authorised persons in a specified manner.
-
-(3) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.
-
-(4) The Complaints Assessment Committee must refer a matter concerning a teacher to the Disciplinary Tribunal if it is satisfied on reasonable grounds that—
-
-- (a) the teacher has engaged in serious misconduct; and
-- (b) the matter should be referred to the Disciplinary Tribunal.
-
-(5) If a matter is referred to the Disciplinary Tribunal under subsection (4), a notice must be sent to the teacher concerned setting out the charge of misconduct against him or her.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AT: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AT(2): amended, on 17 May 2006, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AT(2)(c): replaced, on 20 May 2010, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AT(2)(d): replaced, on 17 May 2006, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AT(4): replaced, on 17 May 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139(5): inserted, on 17 May 2006, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AT: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181789"></a>
 
 #### 139AU Interim suspension until matter about or involving possible serious misconduct concluded
 
-(1) At any time between when the Complaints Assessment Committee receives a complaint or receives or becomes aware of a report that is about or involves a teacher's possible serious misconduct and when the matter is concluded (as specified in [section 139AUA(6)](#DLM2991646)), the Complaints Assessment Committee may apply to the chairperson of the Disciplinary Tribunal for an interim suspension of the teacher's practising certificate or authority.
-
-(1A) *\[Repealed\]*
-
-(2) On an application under subsection (1) for an interim suspension, the chairperson of the Disciplinary Tribunal may, either with or without a hearing, suspend the teacher's practising certificate or authority.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AU: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AU heading: amended, on 21 December 2010, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AU heading: amended, on 20 May 2010, by [section 39(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AU(1): replaced, on 21 December 2010, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AU(1A): repealed, on 21 December 2010, by [section 22(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AU(2): replaced, on 20 May 2010, by [section 39(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AU(2): amended, on 21 December 2010, by [section 22(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AU: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2991646"></a>
 
 #### 139AUA Duration of interim suspension
 
-(1) The duration of an interim suspension under [section 139AU](#DLM181789) is initially until the earliest of the following occurs:
-
-- (a) the expiry of a period, specified by the chairperson of the Disciplinary Tribunal, that is less than 3 months:
-- (b) the expiry of a period of 3 months after the interim suspension commences:
-- (c) any conditions specified by the chairperson of the Disciplinary Tribunal are met:
-- (d) the interim suspension is otherwise lifted or revoked, for example, as the result of a review under subsection (2).
-
-(2) The chairperson of the Disciplinary Tribunal must review his or her initial interim suspension decision, if the teacher—
-
-- (a) requests him or her to do so at any time during the initial interim period of suspension; and
-- (b) provides a written explanation or statement in support of the request.
-
-(3) The Disciplinary Tribunal may renew an interim suspension under [section 139AU](#DLM181789) for further successive periods of no more than 3 months each, if, at the end of the relevant period of interim suspension,—
-
-- (a) the matter has not been concluded; and
-- (b) the interim suspension has not been otherwise lifted or revoked, for example, as the result of an appeal against it under subsection (4).
-
-(4) A teacher whose practising certificate or authority is subject to an interim suspension under [section 139AU](#DLM181789) that is renewed under subsection (3) may, at any time during a further period of interim suspension, make representations in respect of the interim suspension to the Disciplinary Tribunal at a hearing, if he or she believes that there is an unreasonable delay in concluding the matter.
-
-(5) A hearing under subsection (4) is a hearing before the Disciplinary Tribunal, and [sections 139AX to 139AZB](#DLM181799) apply to it.
-
-(6) For the purposes of this section and [section 139AU](#DLM181789), a matter is concluded when the latest of the following occurs in relation to the complaint or report:
-
-- (a) the Complaints Assessment Committee has carried out whatever action it decides to take under [section 139AT(2)(a) to (d)](#DLM181783):
-- (b) the Complaints Assessment Committee has carried out whatever action it decides to take under [section 139AV(2)(a) to (d)](#DLM181792):
-- (c) the Disciplinary Tribunal has carried out whatever action it decides to take under [section 139AW(1)(a) to (i)](#DLM181796), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under any of [sections 139AT(3) or (4)](#DLM181783) or [139AV(3)](#DLM181792).
-
 <details><summary>Amendment history</summary>
 
-- Section 139AUA: inserted, on 20 May 2010, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AUA(6): amended, on 21 December 2010, by [section 23(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AUA(6): amended, on 21 December 2010, by [section 23(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AUA: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181792"></a>
 
 #### 139AV Investigation by Complaints Assessment Committee of reports of convictions
 
-(1) Every report of the conviction of a teacher for an offence punishable by 3 months' or more imprisonment that is received by, or comes to the attention of, the Teachers Council must be investigated by the Complaints Assessment Committee.
-
-(2) Following the investigation of such a conviction, the Complaints Assessment Committee may do any of the following:
-
-- (a) dismiss the matter, or resolve to take it no further:
-- (b) refer the teacher concerned to a competency review:
-- (c) refer the teacher concerned to an impairment process which may involve either or both of the following:
-  - (i) assessment of an impairment:
-  - (ii) assistance with an impairment:
-- (d) by agreement with the teacher, do any of the following:
-  - (i) censure the teacher:
-  - (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:
-  - (iii) annotate the register or the list of authorised persons in a specified manner.
-
-(3) If the Complaints Assessment Committee considers that the conviction may warrant action by the Disciplinary Tribunal, it must refer the report to the Disciplinary Tribunal for a hearing.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AV: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AV heading: amended, on 17 May 2006, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AV(2): replaced, on 17 May 2006, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AV(2)(c): replaced, on 20 May 2010, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AV: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181796"></a>
 
 #### 139AW Powers of Disciplinary Tribunal
 
-(1) Following a hearing of a charge of serious misconduct, or a hearing into the conduct of a teacher, the Disciplinary Tribunal may do any 1 or more of the following:
-
-- (a) any of the things that the Complaints Assessment Committee could have done under [section 139AT(2)](#DLM181783):
-- (b) censure the teacher:
-- (c) impose conditions on the teacher's practising certificate or authority for a specified period:
-- (d) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
-- (e) annotate the register or the list of authorised persons in a specified manner:
-- (f) impose a fine on the teacher not exceeding $3,000:
-- (g) order that the teacher's registration or authority be cancelled (*see* [section 129(1)](#DLM181308)):
-- (h) require any party to the hearing to pay costs to any other party:
-- (i) require any party to pay a sum to the Teachers Council in respect of the costs of conducting the hearing.
-
-(2) Despite subsection (1), following a hearing that arises out of a report under [section 139AP](#DLM181770) of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in paragraphs (d), (f), (h), or (i) of subsection (1).
-
-(3) A fine imposed on a teacher, and a sum ordered to be paid to the Teachers Council under subsection (1)(i), are recoverable as debts due to the Teachers Council.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AW: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AW(1)(g): replaced, on 17 May 2006, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AW: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM181799"></a>
 
 #### 139AX Evidence at hearings
 
-(1) The Disciplinary Tribunal may—
-
-- (a) receive evidence on oath (and for that purpose an officer or employee of the Teachers Council may administer an oath); and
-- (b) permit a person appearing as a witness before it to give evidence by written statement, and verify that statement by oath.
-
-(2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of [section 109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to punishment for perjury).
-
 <details><summary>Amendment history</summary>
 
-- Section 139AX: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AX: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM182001"></a>
 
 #### 139AY Powers of Disciplinary Tribunal in relation to witnesses
 
-(1) The Disciplinary Tribunal may require a person to do either or both of the following:
-
-- (a) attend and give evidence at a hearing of the Disciplinary Tribunal:
-- (b) produce any documents, records, or other information in his or her custody or control that relate to the subject matter of the hearing, whether specified by the Disciplinary Tribunal or not.
-
-(2) A requirement under subsection (1) must be in writing signed by the chairperson of the Disciplinary Tribunal.
-
-(3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Teachers Council), witnesses' fees, allowances, and travelling expenses, according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AY: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AY(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139AY: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM182003"></a>
 
 #### 139AZ Offences
 
-(1) A person commits an offence, and is liable on conviction to a fine not exceeding $500 who, without lawful justification, fails or refuses—
-
-- (a) to attend and give evidence when required by the Disciplinary Tribunal; or
-- (b) to answer truly and fully any question put to him or her by a member of the Disciplinary Tribunal; or
-- (c) to produce any document, record, or other information as required by the Disciplinary Tribunal.
-
-(2) A person commits an offence, and is liable on conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under rules made under [section 139AJ](#DLM181751) that—
-
-- (a) provide for a hearing to be held in private; or
-- (b) provide for evidence at a hearing to be given in private; or
-- (c) impose restrictions on the publication of any information relating to a particular hearing.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZ: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZ heading: amended, on 17 May 2006, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AZ(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 139AZ(2): inserted, on 17 May 2006, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AZ(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139AZ: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM182007"></a>
 
 #### 139AZA Privileges and immunities
 
-(1) Every person who does any of the following has the same privileges as witnesses have in a court:
-
-- (a) provides documents, things, or information to a disciplinary body:
-- (b) produces documents or things to a disciplinary body:
-- (c) gives evidence to, or answers questions by, a disciplinary body.
-
-(2) Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a court.
-
-(3) If a person is represented at a hearing before the Disciplinary Tribunal by a person other than a barrister or solicitor,—
-
-- (a) any communications between the person and the representative in relation to the hearing are as privileged as they would have been if the representative had been a barrister or solicitor; and
-- (b) the representative is a counsel for the purposes of subsection (2).
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZA: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 139AZA: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM182009"></a>
 
 #### 139AZB Appeals
 
-(1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under [section 139AU(2)](#DLM181789) or [section 139AW](#DLM181796), or a decision by the Teachers Council made under [section 139AZCB](#DLM3487621), may appeal that decision to a District Court.
-
-(1A) The Complaints Assessment Committee may, with the leave of the Teachers Council, appeal to a District Court against a decision of the Disciplinary Tribunal made under [section 139AU(2)](#DLM181789) or [section 139AW](#DLM181796).
-
-(2) An appeal under this section must be made within 28 days of receipt of written notice of the decision, or any longer period that the court allows.
-
-(3) Subsections (3) to (7) of [section 126](#DLM181183) apply to every appeal under this section as if it were an appeal under subsection (1) of section 126.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZB: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZB(1): replaced, on 17 May 2006, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 139AZB(1): amended, on 21 December 2010, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
-- Section 139AZB(1A): inserted, on 17 May 2006, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139AZB: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Review of competence
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -8297,75 +7378,43 @@ The Council must from time to time appoint a chief executive, on terms and condi
 
 #### 139AZC Complaints about competence
 
-(1) A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
-
-(2) Any person (including a parent, employer, or member of the Teachers Council) may, at any time, make a written complaint to the Teachers Council about the competence of a teacher—
-
-- (a) if the complaint is about a teacher who is not currently employed by an employer; or
-- (b) if the complainant considers, on reasonable grounds, that the employer will not be able to deal with the complaint effectively because of an actual or perceived conflict of interest; or
-- (c) if the complaint has been made to the employer, but the complainant is not satisfied with the way in which the complaint is being, or was, dealt with; or
-- (d) in any other exceptional circumstance.
-
-(3) A complaint under this section by an employer or former employer must include a description of the competency issues leading to the complaint and the actions (if any) that the employer or former employer has undertaken in relation to them.
-
-(4) If the Teachers Council considers that a complaint under this section should have been sent first to the teacher's employer, it must refer the matter to the employer; and in any other case, it must notify the employer (if the teacher is currently employed by an employer) that it has received a complaint about the teacher.
-
-(5) When the Teachers Council refers a complaint to an employer, the employer must report as required by the Teachers Council.
-
-(6) If the Teachers Council is satisfied that the employer has not responded, or has not been able to respond, to the complaint in a satisfactory way, the Teachers Council may investigate the complaint.
-
-(7) When a complaint about competence is made by a member of the Teachers Council, that member may not be involved in any investigation of the complaint.
-
-(8) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZC: inserted, on 1 September 2004, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZC(8): repealed, on 21 December 2010, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AZC: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3487620"></a>
 
 #### 139AZCA Investigation of mandatory reports about competence
 
-(1) When investigating a report under [section 139AK](#DLM181760) or [139AN](#DLM181766) about a teacher's competence, the Teachers Council may ask the teacher's employer or former employer for information in addition to the information supplied in the report.
-
-(2) When the Teachers Council asks an employer or former employer for information under subsection (1), the employer or former employer must provide the information as requested by the Teachers Council.
-
-(3) When a report is made under [section 139AK](#DLM181760) or [139AN](#DLM181766) by a member of the Teachers Council, that member must not be involved in any investigation of the report.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZCA: inserted, on 21 December 2010, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AZCA: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM3487621"></a>
 
 #### 139AZCB Powers of Teachers Council after finding required level of competence not attained
 
-Following an investigation of a complaint under [section 139AZC](#DLM182014), or following receipt of a report under [section 139AK](#DLM181760) or [139AN](#DLM181766) and any investigation of the report, the Teachers Council may, if satisfied that the teacher has not attained the required level of competence,—
-
-- (a) do any 1 or more of the following:
-  - (i) impose conditions on the teacher's practising certificate or authority:
-  - (ii) refer the teacher to an impairment process which may involve either or both of the following:
-    - (A) assessment of an impairment:
-    - (B) assistance with an impairment:
-  - (iii) annotate the register or the list of authorised persons in a specified manner, in relation to any action taken under subparagraph (i); or
-- (b) order that the teacher's registration or authority be cancelled (*see* [section 129(1)](#DLM181308)).
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZCB: inserted, on 21 December 2010, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/134-education-amendment-act-no-3-2010.md) of the Education Amendment Act (No 3) 2010 (2010 No 134).
+- Section 139AZCB: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Police vetting
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Heading: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -8373,33 +7422,13 @@ Following an investigation of a complaint under [section 139AZC](#DLM182014), or
 
 #### 139AZD Teachers Council must co-ordinate Police vetting
 
-(1) The Teachers Council must establish a system for co-ordinating Police vetting, in relation to—
-
-- (a) teacher registration and the issue of practising certificates; and
-- (b) the granting of limited authorities to teach.
-
-(2) A copy of the result of the Police vet of a person must be given to both the person or body that requested it and the person who is the subject of the vet.
-
-(3) *\[Repealed\]*
-
-(4) The Teachers Council must establish internal procedures for dealing with Police vets requested for its own purposes, which must, in particular,—
-
-- (a) identify the person or office-holder within the Council to whom Police vets must be sent; and
-- (b) ensure that strict confidentiality is observed for Police vets.
-
-(5) The Teachers Council may not take adverse action in relation to a person who is the subject of a Police vet until—
-
-- (a) the person has validated the information contained in the vet; or
-- (b) the person has been given a reasonable opportunity to validate the information, but has failed to do so within a reasonable period.
-
 <details><summary>Amendment history</summary>
 
-- Section 139AZD: inserted, on 1 February 2002, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 139AZD(1): replaced, on 20 May 2010, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AZD(3): repealed, on 20 May 2010, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 139AZD(4): amended, on 20 May 2010, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 139AZD: repealed, on 1 July 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM182020"></a>
 
@@ -10049,11 +9078,12 @@ A sponsor of a partnership school kura hourua must—
 
 (2) The financial statements must be prepared in accordance with the partnership school contract.
 
-(3) The financial statements must have been audited by a chartered accountant.
+(3) The financial statements must have been audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 <details><summary>Amendment history</summary>
 
 - Section 158K: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 158K(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -11626,7 +10656,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 - (b) any financial reports, or statistical or other information, required by the Commission; and
 - (c) any information necessary to demonstrate compliance with any condition attached to the funding.
 
-(3) A report required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
+(3) A report required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (4) The Commission may exempt any organisation, group of organisations, or types of organisation from complying with 1 or more of the requirements set out in subsections (2) and (3).
 
@@ -11642,6 +10672,7 @@ The Commission may permit more than 1 organisation to prepare and submit a combi
 <details><summary>Amendment history</summary>
 
 - Section 159YD: inserted, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159YD(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -12017,7 +11048,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 - (b) any financial reports, or statistical or other information, required by the Commission; and
 - (c) any information necessary to demonstrate compliance with any condition attached to the funding.
 
-(3) A report required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by an independent chartered accountant.
+(3) A report required under subsection (2)(a) must be prepared in accordance with generally accepted accounting practice and must be audited by a qualified auditor (within the meaning of [section 35](../2013/101-financial-reporting-act-2013.md#DLM4632944) of the Financial Reporting Act 2013).
 
 (4) The Commission may exempt any organisation, group of organisations, or type of organisation from complying with 1 or more of the requirements set out in subsections (2) and (3).
 
@@ -12033,6 +11064,7 @@ A significant amendment made to a plan under [section 159YM](#DLM1150104)—
 <details><summary>Amendment history</summary>
 
 - Section 159ZE: replaced, on 1 January 2008, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159ZE(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -15982,7 +15014,7 @@ Every private training establishment must—
   - (ii) any other day that the establishment permits the student to begin attendance:
 - (b) in relation to a domestic student who, before 1 January 2015, is enrolled in a programme or part of a programme, or enrolled in a training scheme, the 7 days after the first day of the programme or scheme for which the attendance of the student at the establishment is required
 
-**trustee** means Public Trust, a trustee company under the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179), a chartered accountant in public practice, or a lawyer whose practising certificate allows the holding of trust funds.
+**trustee** means Public Trust, a trustee company under the [Trustee Companies Act 1967](../1967/35-trustee-companies-act-1967.md#DLM381179), a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013) in public practice, or a lawyer whose practising certificate allows the holding of trust funds.
 
 (2) In [sections 234D to 235C](#DLM3983126), the requirement that funds paid by or on behalf of a student be deposited with an independent trustee applies to all components of any fee payable by the student (for example, it includes any component of the fee payable by the student in respect of accommodation costs or agent commissions).
 
@@ -15990,6 +15022,7 @@ Every private training establishment must—
 
 - Section 234C: inserted, on 30 August 2011, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 234C(1) **refund period**: replaced, on 13 February 2015, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 234C(1) **trustee**: amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 
 </details>
 
@@ -19510,6 +18543,18 @@ The transitional and savings provisions relating to councils of tertiary institu
 
 </details>
 
+<a id="DLM6525810"></a>
+
+#### 299B Transitional and savings provisions relating to other matters consequential on enactment of Education Amendment Act 2015
+
+The transitional and savings provisions relating to other matters set out in [Schedule 20](#DLM6526376) have effect for the purposes of the [Education Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 299B: inserted, on 1 July 2015, by [section 39(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
 <a id="DLM186828"></a>
 
 #### 300 Taxes and duties in relation to property of former Authority for Advanced Vocational Awards
@@ -21770,6 +20815,1749 @@ Despite anything in this Part, a person may use or disclose his or her own natio
 
 </details>
 
+<a id="DLM6526226"></a>
+
+## Part 31 Teacher registration
+
+<details><summary>Amendment history</summary>
+
+- Part 31: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526228"></a>
+
+#### 348 Interpretation
+
+In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requires,—
+
+**authorisation**, in relation to any person, means the entry of the person's name on the list of authorised people, and **authorised** has a corresponding meaning
+
+**early childhood education and care service** means—
+
+- (a) a free kindergarten that is an early childhood service whose licence permits no child to attend for a period of more than 4 hours on any day; and
+- (b) any other early childhood service that is declared by regulations made under [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 to be an early childhood education and care service for the purposes of this Part
+
+**early childhood service** means a licensed early childhood service (as defined in [section 309](#DLM187091))
+
+**Education Council** means the Education Council of Aotearoa New Zealand established under [Part 32](#DLM6526290)
+
+**employer** means any one of the following who employs, or intends to employ, 1 or more teachers or authorised persons in a teaching position:
+
+- (a) the board of trustees of a State school:
+- (b) the sponsor of a partnership school kura hourua:
+- (c) the managers of a school registered under [section 35A](#DLM178265):
+- (d) the person or body that appoints staff at an early childhood education and care service:
+- (e) the Secretary, in his or her capacity as an employer under [section 91N](#DLM180446)
+
+**free kindergarten** means an early childhood education and care centre (as defined in [section 309](#DLM187091)) controlled by a free kindergarten association founded for the purpose of establishing and maintaining a kindergarten or kindergartens
+
+**general education system** means the system of education provided in—
+
+- (a) registered schools; and
+- (b) early childhood services; and
+- (c) other educational institutions and services established or deemed to have been established, or provided, under this Act or the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+
+**list of authorised people** means the list kept under [section 371(1)](#DLM6526278)
+
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
+
+**partnership school kura hourua** has the meaning given by [section 2(1)](#DLM175965)
+
+**practising certificate** means a certificate issued under [section 361(2) or (6)](#DLM6526256)
+
+**professional leader** means,—
+
+- (a) in the case of a school other than a partnership school kura hourua, the principal:
+- (b) in the case of a partnership school kura hourua, the person to whom the sponsor has assigned the role of supervising teaching practice:
+- (c) in the case of an early childhood service, the professional leader of the service:
+- (d) in the case of any other educational institution, the chief executive or person occupying an equivalent position
+
+**register** means the register kept under [section 359](#DLM6526252)
+
+**registration** or **registered**, in relation to any person, means the entry of the person's name on the register
+
+**satisfactory recent teaching experience**, in relation to any person at any time, means either of the following, satisfactorily completed by the person during the 5 years before that time:
+
+- (a) an uninterrupted period of employment of 2 years (or some shorter period or periods approved by the Education Council for the person) in a teaching position or teaching positions in the general education system; or
+- (b) a period of employment of 2 years (or some shorter period or periods approved by the Education Council for the person) in a position (or positions) that (or each of which) in the Education Council's opinion was equivalent to a teaching position, in an educational institution in New Zealand approved by the Education Council for the purposes of this Part
+
+**teaching position** means a position in the general education system that—
+
+- (a) requires its holder to instruct students; or
+- (b) is the professional leader, deputy professional leader (however described), or assistant principal of a school; or
+- (c) is the professional leader of an early childhood service or other educational institution.
+
+1989 No 80 s 120
+
+<details><summary>Amendment history</summary>
+
+- Section 348: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Restrictions on appointment and employment of teaching staff
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526230"></a>
+
+#### 349 Restrictions on appointment of teachers
+
+(1) An employer may not appoint to a teaching position—
+
+- (a) any person—
+  - (i) whose registration has been cancelled; and
+  - (ii) who has not since been registered again; or
+- (b) any person whose practising certificate is suspended under [section 402](#DLM6526348) or [404(1)(d)](#DLM6526352) or cancelled under section 404(1)(g); or
+- (c) any person whose authorisation has been cancelled and who has not since—
+  - (i) been authorised again; or
+  - (ii) been registered as a teacher; or
+- (d) any person whose limited authority to teach is suspended under [section 402](#DLM6526348) or [404(1)(d)](#DLM6526352).
+
+(2) No employer, other than a sponsor, may permanently appoint to any teaching position any person who does not hold a practising certificate.
+
+1989 No 80 s 120A
+
+<details><summary>Amendment history</summary>
+
+- Section 349: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526232"></a>
+
+#### 350 Restrictions on continued employment of teachers
+
+(1) An employer may not continue to employ in a teaching position—
+
+- (a) any person—
+  - (i) whose registration has been cancelled; and
+  - (ii) who has not since been registered again; or
+- (b) any person whose practising certificate is suspended under [section 404(1)(d)](#DLM6526352); or
+- (c) any person whose authorisation has been cancelled and who has not since—
+  - (i) been authorised again; or
+  - (ii) been registered as a teacher; or
+- (d) any person whose limited authority to teach is suspended under [section 404(1)(d)](#DLM6526352).
+
+(2) No employer, other than a sponsor, may continue to employ in any teaching position any person who holds neither a practising certificate nor an authorisation, if that person is not under the general supervision of a person who holds a practising certificate.
+
+(3) No employer, other than a sponsor, may in any calendar year continue to employ in any teaching position a person who holds neither a practising certificate nor an authorisation, if the sum of the following periods is not less than the period specified in subsection (4):
+
+- (a) the period or periods for which that person has already during that year been employed by the employer in a teaching position or positions; and
+- (b) any period or periods (of which the employer is aware) for which that person has already during that year been employed by any other employer in a teaching position or positions; and
+- (c) any period or periods (of which the employer is aware) for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service.
+
+(4) The period referred to in subsection (3) is 20 half-days or any greater number of half-days the Education Council has allowed in any particular case, each being a half-day on which the school or early childhood education and care service at which the person was then employed was open for instruction.
+
+1989 No 80 s 120B
+
+<details><summary>Amendment history</summary>
+
+- Section 350: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526234"></a>
+
+#### 351 Restrictions on activities of teachers whose practising certificate or limited authority to teach is subject to interim suspension
+
+(1) This subsection applies to a person employed in a teaching position if—
+
+- (a) he or she holds a practising certificate that is suspended under [section 402](#DLM6526348); or
+- (b) he or she has a limited authority to teach that is suspended under [section 402](#DLM6526348).
+
+(2) While subsection (1) applies to a person, his or her employer—
+
+- (a) must ensure that he or she does not carry out any of the duties of the teaching position concerned; and
+- (b) if the person is employed at a registered school or an early childhood education and care service, must take all reasonably practicable steps to ensure that he or she does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service.
+
+(3) While subsection (1) applies to a person, he or she may not carry out any of the duties of the teaching position concerned.
+
+1989 No 80 s 120C
+
+<details><summary>Amendment history</summary>
+
+- Section 351: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Teacher registration
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526238"></a>
+
+#### 352 Applications for registration as teacher
+
+Any person may apply to the Education Council, on a form provided by the Education Council for the purpose and signed by the applicant, for registration as a teacher.
+
+1989 No 80 s 121
+
+<details><summary>Amendment history</summary>
+
+- Section 352: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526240"></a>
+
+#### 353 Registration
+
+The Education Council must register an applicant under [section 352](#DLM6526238) if satisfied that the applicant—
+
+- (a) is of good character; and
+- (b) is fit to be a teacher; and
+- (c) is satisfactorily trained to teach; and
+- (d) meets the criteria for teacher registration established under [section 382(1)(e)](#DLM6526306); and
+- (e) either—
+  - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Vulnerable Children Act 2014; or
+  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Vulnerable Children Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
+
+1989 No 80 s 122
+
+<details><summary>Amendment history</summary>
+
+- Section 353: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526242"></a>
+
+#### 354 Determining whether training satisfactory
+
+(1) In determining whether a person is satisfactorily trained to teach, the Education Council may take into account any relevant matters.
+
+(2) In determining whether a person is satisfactorily trained to teach, the Education Council must take into account—
+
+- (a) the person's qualifications; and
+- (b) whether the person has satisfactorily completed training recognised by the Education Council as suitable for people who want to teach.
+
+(3) Subsection (2) does not affect the generality of subsection (1).
+
+1989 No 80 s 124A
+
+<details><summary>Amendment history</summary>
+
+- Section 354: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526244"></a>
+
+#### 355 Determining good character and fitness to be teacher
+
+(1) For the purpose of determining whether a person is of good character and fit to be a teacher, the Education Council must obtain a Police vet of the person.
+
+(2) Subsection (1) does not limit any other matters that the Education Council may take into account in determining character and fitness to be a teacher.
+
+1989 No 80 s 124B
+
+<details><summary>Amendment history</summary>
+
+- Section 355: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526246"></a>
+
+#### 356 Appeals from decisions of Education Council
+
+(1) A person who is dissatisfied with all or any part of a decision of the Education Council under [section 353](#DLM6526240), [357](#DLM6526248), or [361](#DLM6526256) (whether a decision to act or a decision to refuse to act) may, within 28 days after receiving notice of the decision from the Education Council or any longer period the court, on application made before or after the end of the period, allows, appeal to the District Court against the decision.
+
+(2) The court must hear the appeal as soon as practicable, and may confirm, reverse, or modify the decision concerned, or may refer the matter back to the Education Council in accordance with rules of court, or may give any decision that the Education Council could have given.
+
+(3) Nothing in this section gives the court power to review any part of the Education Council's decision that the appellant has not appealed against.
+
+(4) Subject to any order of the court, every decision of the Education Council continues in force and has effect pending the determination of an appeal against it.
+
+(5) On any appeal under this section, the court may order the Education Council or the appellant to pay the costs incurred by the other party in respect of the appeal.
+
+(6) The Education Council or the appellant may, with the leave of the High Court or the Court of Appeal, appeal to the Court of Appeal on a question of law against any decision made by the District Court on an appeal under this section.
+
+1989 No 80 s 126
+
+<details><summary>Amendment history</summary>
+
+- Section 356: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526248"></a>
+
+#### 357 Cancellation of registration as teacher
+
+(1) The Education Council must cancel a person's registration if—
+
+- (a) the Education Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for registration as a teacher (as set out in [section 353](#DLM6526240)); or
+- (b) the Education Council is satisfied on reasonable grounds that the registration was effected by mistake or obtained by fraud; or
+- (c) the Disciplinary Tribunal has ordered, under[section 404(1)(g)](#DLM6526352), that the registration be cancelled.
+
+(2) The Education Council may not cancel a person's registration under subsection (1)(a) or (b) without first—
+
+- (a) taking all reasonable steps to ensure that the person is given notice of the reasons for the proposed cancellation; and
+- (b) giving the person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
+
+(3) The fact that a person's registration has been cancelled does not prevent the person from again being registered.
+
+(4) The Education Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose registration is cancelled under this section.
+
+1989 No 80 s 129
+
+<details><summary>Amendment history</summary>
+
+- Section 357: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526250"></a>
+
+#### 358 Voluntary deregistration
+
+The Education Council must deregister a person if—
+
+- (a) the Education Council receives a written request from the person seeking deregistration; and
+- (b) the Education Council is satisfied that the person is not the subject of an investigation under [Part 32](#DLM6526290).
+
+1989 No 80 s 127A
+
+<details><summary>Amendment history</summary>
+
+- Section 358: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526252"></a>
+
+#### 359 Education Council to keep register of people registered as teachers
+
+(1) For the purposes of this Part, the Education Council must keep a register of people who are registered as teachers.
+
+(2) If the Education Council is satisfied that any of the information contained in the register is incorrect, the Education Council must ensure that the information is corrected.
+
+(3) The Education Council may annotate the register following—
+
+- (a) an interim suspension under [section 402(2)](#DLM6526348); or
+- (b) an action by a disciplinary body under [section 401](#DLM6526346), [404](#DLM6526352), or [412](#DLM6526370).
+
+(4) In the case where the register is annotated following an interim suspension, the annotation must be removed or corrected as soon as practicable after the matter is concluded (as specified in [section 403(6)](#DLM6526350)).
+
+1989 No 80 s 128
+
+<details><summary>Amendment history</summary>
+
+- Section 359: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526254"></a>
+
+#### 360 Matching of register information and information about payment of teacher salaries at payrolled schools
+
+(1) The purpose of this section is to facilitate the exchange of information between the Ministry and the Education Council for the purposes of enabling—
+
+- (a) the Education Council, in regard to any person employed in a teaching position, to identify—
+  - (i) the person's employer; and
+  - (ii) the person's registration status; and
+  - (iii) the status and currency of the person’s practising certificate; and
+- (b) the Ministry, in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools, to identify their salary entitlement or eligibility (if any) for an allowance on the basis of their registration or practising certificate (if any).
+
+(2) For the purpose set out in subsection (1)(a), the Education Council may, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Education Council,—
+
+- (a) require the Secretary to supply all or any of the following information about all or any regular teachers and relieving teachers in receipt of salaries at payrolled schools:
+  - (i) surname:
+  - (ii) first name:
+  - (iii) date of birth:
+  - (iv) gender:
+  - (v) address:
+  - (vi) the school at which a teacher is employed:
+  - (vii) payroll number:
+  - (viii) registration number:
+  - (ix) number of half-days employed in a teaching position in any calendar year; and
+- (b) compare the information supplied under paragraph (a) with the information contained in the register.
+
+(3) For the purpose set out in subsection (1)(b), the Secretary may, in accordance with arrangements under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) previously agreed between the Secretary and the Education Council,—
+
+- (a) require the Education Council to supply all or any of the following information in regard to all or any people registered as teachers:
+  - (i) surname:
+  - (ii) first name:
+  - (iii) date of birth:
+  - (iv) gender:
+  - (v) address:
+  - (vi) the school at which a teacher is employed:
+  - (vii) registration number:
+  - (viii) registration or practising certificate expiry date:
+  - (ix) registration or practising certificate classification; and
+- (b) compare the information supplied under paragraph (a) with the information held by the Ministry in regard to regular teachers and relieving teachers in receipt of salaries at payrolled schools.
+
+(4) In this section, **Ministry**, **payrolled school**, **regular teacher**, **relieving teacher**, **school**, and **Secretary** have the same meanings as in [section 91A](#DLM180188).
+
+1989 No 80 s 128A
+
+<details><summary>Amendment history</summary>
+
+- Section 360: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526256"></a>
+
+#### 361 Practising certificates
+
+(1) Any person may apply to the Education Council, on a form provided by the Education Council, for a practising certificate.
+
+(2) The Education Council must issue a practising certificate to every applicant who—
+
+- (a) is registered as a teacher; and
+- (b) has had a satisfactory Police vet within the past 3 years; and
+- (c) meets the standards and criteria for the issue of practising certificates maintained by the Education Council under [section 382(1)(h)](#DLM6526306).
+
+(3) A teacher's practising certificate must show clearly that the teacher is registered.
+
+(4) Unless it is sooner cancelled or expires,—
+
+- (a) a practising certificate issued to a teacher who already holds a current practising certificate expires—
+  - (i) on the third anniversary of the day on which the certificate already held expires; or
+  - (ii) at any earlier time that the Education Council specifies, by notice in the *Gazette*, in respect of all or any kinds of practising certificate:
+- (b) a practising certificate issued to a teacher who does not already hold a current practising certificate expires—
+  - (i) on the third anniversary of the day it is issued; or
+  - (ii) at any earlier time that the Education Council decides in accordance with the standards and criteria maintained under [section 382(1)(h)](#DLM6526306).
+
+(5) A practising certificate expires when its holder's registration is cancelled.
+
+(6) If a teacher applies to renew his or her practising certificate, the Education Council may issue a renewed practising certificate only if it is satisfied that the teacher—
+
+- (a) has satisfactory recent teaching experience; and
+- (b) has had a satisfactory Police vet within the past 3 years; and
+- (c) has completed satisfactory professional development during the past 3 years; and
+- (d) meets the standards and criteria maintained under [section 382(1)(h)](#DLM6526306).
+
+(7) This subsection applies to a renewed practising certificate issued to a person if—
+
+- (a) the practising certificate he or she already holds when the renewed certificate is issued is suspended under [section 402](#DLM6526348); or
+- (b) he or she does not already hold a practising certificate when the renewed certificate is issued, but—
+  - (i) the practising certificate he or she last held was suspended under [section 402](#DLM6526348) when it expired; and
+  - (ii) its suspension was not due to expire until a time after the issue of the renewed certificate.
+
+(8) A renewed practising certificate to which subsection (7) applies must be treated as being suspended under [section 402](#DLM6526348), and its suspension expires when the suspension of the previous practising certificate held by its holder would have expired.
+
+1989 No 80 s 130
+
+<details><summary>Amendment history</summary>
+
+- Section 361: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526258"></a>
+
+#### 362 Cancellation of practising certificate
+
+(1) The Education Council must cancel a person's practising certificate if—
+
+- (a) the Education Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a practising certificate (as set out in [section 361(2)](#DLM6526256)); or
+- (b) the Education Council is satisfied on reasonable grounds that the practising certificate was issued by mistake or obtained by fraud; or
+- (c) the Disciplinary Tribunal has ordered, under[section 404(1)(g)](#DLM6526352), that the practising certificate be cancelled; or
+- (d) the Education Council has determined, under [section 412](#DLM6526370), that the practising certificate be cancelled.
+
+(2) The Education Council may not cancel a person's practising certificate under subsection (1)(a) or (b) without first—
+
+- (a) taking all reasonable steps to ensure that the person is given notice of the reasons for the proposed cancellation; and
+- (b) giving the person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
+
+(3) The fact that a person's practising certificate has been cancelled does not prevent the person from again holding a practising certificate.
+
+(4) The Education Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose practising certificate is cancelled under this section.
+
+1989 No 80 s 129
+
+<details><summary>Amendment history</summary>
+
+- Section 362: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526260"></a>
+
+#### 363 Determining whether employment satisfactorily completed
+
+(1) In determining whether a period of employment was satisfactorily completed by a person, the Education Council may take into account any relevant matters.
+
+(2) In determining whether a period of employment at a school, early childhood service, or other educational institution in New Zealand was satisfactorily completed by a person, the Education Council may take into account—
+
+- (a) the views of the professional leader of the school, early childhood service, or other educational institution; or
+- (b) if the person was the professional leader of a school, early childhood service, or other educational institution, the views of his or her employer.
+
+(3) Subsection (2) does not affect the generality of subsection (1).
+
+1989 No 80 s 125
+
+<details><summary>Amendment history</summary>
+
+- Section 363: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526262"></a>
+
+#### 364 Fees and costs for registration and practising certificates
+
+(1) The Education Council may, by notice in the *Gazette*, fix fees for registration as a teacher or for the issue of practising certificates, and different fees may be fixed—
+
+- (a) in respect of registration effected in different circumstances; and
+- (b) for practising certificates of different kinds.
+
+(2) A notice under subsection (1)—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be published on a website maintained by the Education Council; and
+- (c) must state where printed copies of it are available free.
+
+(3) The Education Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
+
+(4) Despite anything in this Act, the Education Council may refuse to register a person as a teacher or issue a practising certificate until the appropriate fee has been paid.
+
+(5) If the Education Council cancels a teacher's registration, it may, by written notice to the teacher, require the teacher to pay the Education Council any reasonable costs specified in the notice that were incurred by the Education Council in dealing with the proposal to cancel the registration or with the cancellation itself.
+
+(6) The Education Council may recover from a teacher as a debt due to it costs required under subsection (5) to be paid to the Education Council by the teacher.
+
+1989 No 80 s 136
+
+<details><summary>Amendment history</summary>
+
+- Section 364: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Limited authority to teach
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526266"></a>
+
+#### 365 Purpose of limited authority to teach
+
+The purpose of granting a limited authority to teach is to enable employers to have access to skills that are in short supply and to enable those with specialist skills but not a teaching qualification to teach.
+
+1989 No 80 s 130A
+
+<details><summary>Amendment history</summary>
+
+- Section 365: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526268"></a>
+
+#### 366 Limited authority to teach
+
+(1) Any person may apply to the Education Council, on a form provided by it for the purpose, for a limited authority to teach.
+
+(2) The Education Council must grant a limited authority to teach if it considers that the applicant is of a suitable disposition and—
+
+- (a) the applicant has the skills and experience appropriate to advance the learning of a student or group of students; or
+- (b) the applicant has the skills that are in short supply.
+
+(3) A person who has previously been authorised may be authorised again, whether before or after the expiry or cancellation of the previous authorisation.
+
+(4) In this section, **suitable disposition**, in relation to an applicant, means the applicant—
+
+- (a) is of good character and fit to hold a limited authority to teach; and
+- (b) either—
+  - (i) has not been convicted of a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of the Vulnerable Children Act 2014; or
+  - (ii) has been granted an exemption under [section 35](../2014/40-vulnerable-children-act-2014.md#DLM5501720) of the Vulnerable Children Act 2014 in respect of every conviction for a specified offence as defined in [section 23(1)](../2014/40-vulnerable-children-act-2014.md#DLM5501674) of that Act.
+
+1989 No 80 s 130B
+
+<details><summary>Amendment history</summary>
+
+- Section 366: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526270"></a>
+
+#### 367 Cancellation of limited authority to teach
+
+(1) The Education Council must cancel a person's limited authority to teach if—
+
+- (a) the Education Council is satisfied on reasonable grounds that the person no longer satisfies the requirements for holding a limited authority to teach (as set out in [section 366(2)](#DLM6526268)); or
+- (b) the Education Council is satisfied on reasonable grounds that the authorisation was granted by mistake or obtained by fraud; or
+- (c) the Disciplinary Tribunal has ordered, under[section 404(1)(g)](#DLM6526352), that the limited authority to teach be cancelled; or
+- (d) the Education Council has determined, under [section 412](#DLM6526370), that the limited authority to teach be cancelled.
+
+(2) The Education Council may not cancel a person's limited authority to teach under subsection (1)(a) or (b) without first—
+
+- (a) taking all reasonable steps to ensure that the person is given notice of the reasons for the proposed cancellation; and
+- (b) giving the person a reasonable opportunity to make submissions and be heard, either in person or by counsel or other representative, on the proposed cancellation.
+
+(3) The fact that a person's limited authority to teach has been cancelled does not prevent the person from again being given a limited authority to teach.
+
+(4) The Education Council must take all reasonable steps to ensure that employers are informed of, and may make public on its Internet site, the name of every person whose limited authority to teach is cancelled—
+
+- (a) under this section; or
+- (b) as a result of the Education Council refusing to grant a limited authority to teach on the ground that the person is not of good character or is not fit to hold a limited authority to teach.
+
+1989 No 80 s 130G
+
+<details><summary>Amendment history</summary>
+
+- Section 367: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526272"></a>
+
+#### 368 Determining character or fitness to hold limited authority to teach
+
+(1) In determining whether a person is of good character or is fit to hold a limited authority to teach, the Education Council—
+
+- (a) must take into account and give due weight to—
+  - (i) any relevant skills and experience of the applicant; and
+  - (ii) any other relevant matters; and
+- (b) if the applicant is currently employed as the professional leader of a school, early childhood service, or other educational institution, must take into account and give due weight to the views of his or her employer; and
+- (c) if the applicant is currently employed at a school, early childhood service, or other educational institution, but not as its professional leader, must take into account and give due weight to the views of the professional leader of the school, service, or institution.
+
+(2) For the purpose of determining whether a person is of good character and fit to hold a limited authority to teach, the Education Council must obtain a Police vet of the person.
+
+(3) Subsection (1) does not limit any other matters that the Education Council may take into account in determining good character and fitness to hold a limited authority to teach.
+
+1989 No 80 s 130C
+
+<details><summary>Amendment history</summary>
+
+- Section 368: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526274"></a>
+
+#### 369 Appeals from decisions
+
+(1) Any person who is dissatisfied with all or any part of a decision of the Education Council under [section 368](#DLM6526272) (whether a decision to act or a decision to refuse to act) may, within 28 days of receiving notice of the decision from the Education Council or any longer period the court (on application made before or after the end of the period) allows, appeal against the decision to the District Court.
+
+(2) [Section 356(2) to (6)](#DLM6526246) applies to every appeal under subsection (1) of this section as if it were an appeal under section 356(1).
+
+1989 No 80 s 130D
+
+<details><summary>Amendment history</summary>
+
+- Section 369: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526276"></a>
+
+#### 370 Period of authorisation
+
+(1) Subject to subsection (2), a person's authorisation expires after 3 years.
+
+(2) Notwithstanding subsection (1), the Education Council may grant the authorisation for a period of less than 3 years.
+
+1989 No 80 s 130E
+
+<details><summary>Amendment history</summary>
+
+- Section 370: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526278"></a>
+
+#### 371 Education Council to keep list of persons who have limited authority to teach
+
+(1) For the purposes of this Part, the Education Council must keep a list of persons who have a limited authority to teach.
+
+(2) If the Education Council is satisfied that any of the information contained in the list is incorrect, the Education Council must ensure that the information is corrected.
+
+(3) The Education Council may annotate the list following—
+
+- (a) an interim suspension under [section 402(2)](#DLM6526348); or
+- (b) an action by a disciplinary body under [section 401](#DLM6526346), [404](#DLM6526352), or [412](#DLM6526370).
+
+(4) In the case where the list is annotated following an interim suspension, the annotation must be removed or corrected as soon as practicable after the matter is concluded (as specified in [section 403(6)](#DLM6526350)).
+
+1989 No 80 s 130F
+
+<details><summary>Amendment history</summary>
+
+- Section 371: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526280"></a>
+
+#### 372 Fees and costs for granting limited authority to teach
+
+(1) The Education Council may, by notice in the *Gazette*, fix fees for the granting of a limited authority to teach.
+
+(2) A notice under subsection (1)—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be published on a website maintained by the Education Council; and
+- (c) must state where printed copies of it are available free.
+
+(3) The Education Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
+
+(4) Despite anything in this Act, the Education Council may refuse to grant any person a limited authority to teach until the appropriate fee has been paid.
+
+(5) If the Education Council cancels a limited authority to teach, it may, by written notice to the person concerned, require the person to pay the Education Council any reasonable costs specified in the notice that were incurred by the Education Council in dealing with the proposal to cancel the authorisation or with the cancellation itself.
+
+(6) The Education Council may recover from any person as a debt due to it costs required by subsection (5) to be paid to the Education Council by that person.
+
+1989 No 80 s 130H
+
+<details><summary>Amendment history</summary>
+
+- Section 372: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Miscellaneous provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526284"></a>
+
+#### 373 Education Council may disclose certain information
+
+If the management of any registered early childhood centre that is not an early childhood education and care service asks the Education Council for information about any person who is a prospective employee, the Education Council may—
+
+- (a) make any inquiry about that person that it might have made if that person had applied for registration as a teacher; and
+- (b) disclose to the management any information it holds or has obtained about that person.
+
+1989 No 80 s 135A
+
+<details><summary>Amendment history</summary>
+
+- Section 373: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526286"></a>
+
+#### 374 Offences
+
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $2,000, who—
+
+- (a) makes to the Education Council any statement as to any person's qualifications or experience that would amount to perjury if made on oath in judicial proceedings; or
+- (b) not being a registered teacher, uses, or permits to be used, in connection with the person's name or business, the words “registered teacher”, or any words or initials intended or likely to make any other person believe that the person is a registered teacher; or
+- (c) wilfully makes, or causes to be made, a false entry in or falsification of the register or a practising certificate; or
+- (d) falsely represents a document that is not a practising certificate to be a practising certificate; or
+- (e) falsely represents a document that is not a limited authority to teach to be a limited authority to teach; or
+- (f) is appointed to or continues to be employed in a position, knowing that the appointment or employment is contrary to [section 349](#DLM6526230) or [350](#DLM6526232); or
+- (g) being the employer of a person to whom [section 351(1)](#DLM6526234) applies, fails or refuses to ensure that the person does not carry out any of the duties of the teaching position in which he or she is employed; or
+- (h) being the employer of a person to whom [section 351(1)](#DLM6526234) applies, fails or refuses to take all reasonably practicable steps to ensure that the person does not undertake any activities that might bring him or her into contact with students enrolled at the school or, as the case may be, children who attend the service; or
+- (i) being a person to whom [section 351(1)](#DLM6526234) applies, carries out any of the duties of the teaching position in which he or she is employed; or
+- (j) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of an employer (other than a sponsor) in a teaching position after the sum of the following periods is 20 half-days, or any greater number of half-days the Education Council has allowed that person (each being a half-day on which a school or an early childhood education and care service at which the person was then employed was open for instruction):
+  - (i) the period or periods for which that person has already during that year been employed by the employer in a teaching position or teaching positions; and
+  - (ii) any period or periods for which that person has already during that year been employed by any other employer in a teaching position or teaching positions; and
+  - (iii) any period or periods for which that person has during that year been employed as a teacher by the employer at an early childhood education and care service; or
+- (k) being a person who holds neither a practising certificate nor a limited authority to teach, in any calendar year continues in the employment of the employer at an early childhood education and care service as a teacher after the sum of the following periods is 20 half-days, or any greater number of half-days the Education Council has allowed that person (each being a half-day on which an early childhood education and care service or a school at which the person was then employed was open for instruction):
+  - (i) the period or periods for which that person has already during that year been employed by the employer as a teacher; and
+  - (ii) any period or periods for which that person has already during that year been employed by an employer at any other early childhood education and care service as a teacher; and
+  - (iii) any period or periods for which that person has during that year been employed in a teaching position by the employer at a State school.
+
+(2) Every person commits an offence, and is liable on conviction to a fine not exceeding $5,000, who appoints any person to a position, or continues to employ any person in a position, knowing that the appointment or employment is contrary to [section 349](#DLM6526230) or [350](#DLM6526232).
+
+1989 No 80 s 137
+
+<details><summary>Amendment history</summary>
+
+- Section 374: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526288"></a>
+
+#### 375 Periods of registration before commencement of this section
+
+This Part applies to any period of registration as a teacher under the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) before the commencement of this section as if it were a period of registration under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 375: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526290"></a>
+
+## Part 32 Education Council
+
+<details><summary>Amendment history</summary>
+
+- Part 32: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526292"></a>
+
+#### 376 Purpose of Part
+
+The purpose of this Part is to establish an Education Council.
+
+1989 No 80 s 139AA
+
+<details><summary>Amendment history</summary>
+
+- Section 376: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526294"></a>
+
+#### 377 Purpose of Education Council
+
+The purpose of the Education Council is to ensure safe and high quality leadership, teaching, and learning for children and young people in early childhood, primary, secondary, and senior secondary schooling in English medium and Māori medium settings through raising the status of the profession.
+
+1989 No 80 s 139AA
+
+<details><summary>Amendment history</summary>
+
+- Section 377: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526296"></a>
+
+#### 378 Interpretation
+
+(1) In this Part, unless the context otherwise requires,—
+
+**authorised person** means the holder of an authority
+
+**authority** means a limited authority to teach granted under [Part 31](#DLM6526226)
+
+**Complaints Assessment Committee** means the Complaints Assessment Committee established by rules
+
+**disciplinary body** means either or both of the Complaints Assessment Committee and the Disciplinary Tribunal
+
+**Disciplinary Tribunal** means the Disciplinary Tribunal established by rules
+
+**rules** means rules made under [section 388](#DLM6526318)
+
+**serious misconduct** means conduct by a teacher—
+
+- (a) that—
+  - (i) adversely affects, or is likely to adversely affect, the well-being or learning of 1 or more students; or
+  - (ii) reflects adversely on the teacher's fitness to be a teacher; or
+  - (iii) may bring the teaching profession into disrepute; and
+- (b) that is of a character or severity that meets the Education Council's criteria for reporting serious misconduct
+
+**teacher** includes—
+
+- (a) a registered teacher; and
+- (b) a former registered teacher; and
+- (c) an authorised person; and
+- (d) a former authorised person.
+
+(2) Terms used in this Part that are defined in [section 348](#DLM6526228) have the meanings given to them by that section.
+
+1989 No 80 s 139AB
+
+<details><summary>Amendment history</summary>
+
+- Section 378: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Education Council
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526300"></a>
+
+#### 379 Education Council of Aotearoa New Zealand established
+
+(1) The Education Council of Aotearoa New Zealand (the **Education Council**) is established.
+
+(2) The Education Council is a body corporate with perpetual succession and is capable of—
+
+- (a) holding real and personal property; and
+- (b) suing and being sued; and
+- (c) otherwise doing and suffering all that bodies corporate may lawfully do and suffer.
+
+(3) [Schedule 21](#DLM6526388) applies to the Education Council.
+
+1989 No 80 s 139AC
+
+<details><summary>Amendment history</summary>
+
+- Section 379: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526302"></a>
+
+#### 380 Composition of Education Council
+
+(1) The Education Council must have 9 members appointed in accordance with [clause 1](#DLM6526390) of Schedule 21.
+
+(2) The Minister must appoint 1 of the members appointed under subsection (1) as chairperson, and that person holds office for the period specified in [clause 5](#DLM6526394) of Schedule 21.
+
+(3) The term of office of every member is up to 3 years and members may be reappointed for 2 more terms of up to 3 years each.
+
+(4) Despite subsection (3),—
+
+- (a) to provide for the staggered turnover of members, the Minister may specify, when appointing members to hold office, different terms of office for members:
+- (b) every member continues in office until his or her successor comes into office.
+
+1989 No 80 s 139AD
+
+<details><summary>Amendment history</summary>
+
+- Section 380: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526304"></a>
+
+#### 381 Duties of members of Education Council
+
+The collective and individual duties of members of the Education Council are set out in [clauses 7](#DLM6526396) and [8](#DLM6526397) of Schedule 21.
+
+<details><summary>Amendment history</summary>
+
+- Section 381: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526306"></a>
+
+#### 382 Functions of Education Council
+
+(1) The functions of the Education Council are as follows:
+
+- (a) to provide leadership to teachers and direction for the education profession:
+- (b) to enhance the status of teachers and education leaders:
+- (c) to identify and disseminate best practice in teaching and leadership and foster the education profession’s continued development in light of research, and evidence of changes in society and technology:
+- (d) to carry out the functions under [Part 31](#DLM6526226) relating to teacher registration:
+- (e) to establish and maintain any criteria for teacher registration under [Part 31](#DLM6526226) that the Education Council considers necessary or desirable:
+- (f) to establish and maintain standards for qualifications that lead to teacher registration:
+- (g) to conduct, in conjunction with quality assurance agencies, approvals of teacher education programmes:
+- (h) to establish and maintain—
+  - (i) standards for ongoing practice; and
+  - (ii) criteria for the issue of practising certificates of different kinds:
+- (i) to ensure that appraisals made by professional leaders for the issue and renewal of practising certificates achieve a reasonable and consistent standard, by auditing and moderating the appraisals made for at least 10% of the practising certificates issued or renewed in each year:
+- (j) to establish and maintain a code of conduct for teachers under [section 387](#DLM6526316):
+- (k) to monitor and enforce the requirements relating to mandatory reporting in this Part and[Part 31](#DLM6526226):
+- (l) to perform the disciplinary functions in this Part relating to teacher misconduct and reports of teacher convictions:
+- (m) to set the criteria for reporting serious misconduct and for reporting on competence issues:
+- (n) to perform the functions in this Part relating to teacher competence:
+- (o) to co-ordinate a system providing for the vetting by the Police of all teachers:
+- (p) to perform any other functions conferred on it by this Act or any other enactment.
+
+(2) The functions specified in subsection (1)(e) and (h) must be performed as soon as practicable but no later than 2 years after the date of commencement of this section.
+
+(3) When performing its functions and exercising its powers, the Education Council must act in accordance with the rules of natural justice.
+
+1989 No 80 s 139AE
+
+<details><summary>Amendment history</summary>
+
+- Section 382: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526308"></a>
+
+#### 383 Powers of Education Council
+
+(1) The Education Council may, by notice in the *Gazette*, fix fees for all or any of the following:
+
+- (a) any addition or alteration to a person's registration as a teacher:
+- (b) any addition or alteration to a person's limited authority to teach:
+- (c) any addition or alteration to a person's practising certificate:
+- (d) inspection of the register of registered teachers or any other register or any other documents kept by the Education Council that are open to inspection:
+- (e) the supply of a copy of any entry in a register or other document referred to in paragraph (d):
+- (f) the provision of professional leadership:
+- (g) costs relating to the performance of disciplinary functions:
+- (h) any other matter for which this Act provides that the Education Council may charge fees.
+
+(2) A notice under subsection (1)—
+
+- (a) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md); and
+- (b) must be published on a website maintained by the Education Council; and
+- (c) must state where printed copies of it are available free.
+
+(3) The Education Council must make printed copies of every notice under subsection (1) that is in force available free at the place stated in it.
+
+(4) The Education Council may charge a fee for anything that it has fixed a fee for under subsection (1).
+
+(5) The Education Council may also charge for any goods or services it provides in accordance with its functions.
+
+(6) The Education Council may, by written notice to a governing body, require the governing body to give the Education Council, within a time specified in the notice, any information specified in the notice, and the governing body must within that time give the Education Council in writing all information so required that is reasonably necessary or desirable for the Education Council to have for the proper administration of this Part and [Part 31](#DLM6526226).
+
+(7) The Education Council has all other powers conferred by this Act or reasonably necessary to enable it to perform its functions.
+
+(8) For the purposes of subsection (6), **governing body** means the board of any State school or the sponsor of any partnership school kura hourua or a service provider who operates any licensed early childhood service (within the meaning of [section 309](#DLM187091)) or any certificated playgroup or managers of any school registered under [section 35A](#DLM178265).
+
+1989 No 80 s 139AF
+
+<details><summary>Amendment history</summary>
+
+- Section 383: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526310"></a>
+
+#### 384 Ministerial powers
+
+(1) For the purpose of ascertaining whether the Education Council is complying, or has complied, with the provisions of this Part and [Part 31](#DLM6526226), the Minister may commission an independent audit of the conduct of the Education Council’s functions.
+
+(2) The Minister may, by written notice to the Education Council, require the Education Council to provide to the Minister any financial, statistical, or other information, including information relating to the performance of the functions of the Education Council or any of its committees.
+
+1989 No 80 s 139AG
+
+<details><summary>Amendment history</summary>
+
+- Section 384: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526312"></a>
+
+#### 385 Reports
+
+(1) At least every 3 years, following consultation with teachers, the Government, and the public, the Education Council must publish a report setting out its strategic direction for the next 5 years.
+
+(2) The Education Council must present to the House of Representatives an annual report on its operations, including, but not limited to, the audited financial statements of the Education Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 385: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526314"></a>
+
+#### 386 Advisory boards
+
+The Education Council may establish advisory boards for specific aspects of its operation or for particular issues as it sees fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 386: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526316"></a>
+
+#### 387 Code of conduct
+
+(1) The Education Council must, as soon as practicable but not later than 2 years after the date of commencement of this section, establish and maintain a code of conduct for teachers.
+
+(2) When preparing the code of conduct (and any amendments to it), the Education Council—
+
+- (a) must take all reasonable steps—
+  - (i) to consult those who will be bound by it; and
+  - (ii) to consult the State Services Commissioner; and
+- (b) must have regard to any relevant minimum standards of integrity and conduct or code of conduct that the State Services Commissioner sets or issues under [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988.
+
+(3) The code of conduct must be signed by the chairperson of the Education Council, and—
+
+- (a) notice of it must be given in the *Gazette*; and
+- (b) the notice must say where copies of the code may be obtained free of charge; and
+- (c) the notice must give the date on which the code comes into force, which must be a date on or after the date of the *Gazette* notice; and
+- (d) the Education Council must take all reasonable steps to ensure that those bound by the code are aware of its existence and are able to obtain copies of it, including (but not limited to) publishing the code on its Internet site.
+
+(4) The Education Council may amend the code of conduct, and every amendment—
+
+- (a) must be notified in the *Gazette*; and
+- (b) forms part of the code on the date specified in the notice as the date on which it will come into force.
+
+(5) The code of conduct, and every amendment of it, is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+(6) The code of conduct prepared under this section is binding on all teachers who hold a practising certificate and on all authorised persons.
+
+(7) The code of ethics that the New Zealand Teachers Council prepared and that was in existence immediately before the commencement of this section is to be treated as the code of conduct prepared under this section until a code of conduct is prepared in accordance with subsection (1).
+
+1989 No 80 s 139AI
+
+<details><summary>Amendment history</summary>
+
+- Section 387: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526318"></a>
+
+#### 388 Education Council to make rules
+
+(1) The Education Council must, as soon as practicable after the commencement of this section, make rules providing for—
+
+- (a) a Complaints Assessment Committee to—
+  - (i) investigate complaints of misconduct about, and reports of convictions of, teachers; and
+  - (ii) carry out any other function, and exercise any power, given under this Act or delegated to it by the Education Council; and
+- (b) a Disciplinary Tribunal to conduct hearings relating to misconduct by, and convictions of, individual teachers, and to exercise the powers given under this Act; and
+- (c) the practices and procedures of the disciplinary bodies; and
+- (d) the procedures of the Education Council for dealing with reports received under the mandatory reporting provisions in [sections 392 to 395](#DLM6526328) and [397](#DLM6526338); and
+- (e) the procedures relating to Police vetting, and in particular the rights of persons who are vetted.
+
+(2) The Education Council may make rules for any other purpose relating to the performance of its functions.
+
+(3) When preparing rules (and any amendments to them), the Education Council must take all reasonable steps to consult with those affected by the rules.
+
+(4) When rules are made under this section,—
+
+- (a) notice of them must be given in the *Gazette*; and
+- (b) the notice must say where copies of the rules may be obtained free of charge; and
+- (c) the notice must give the date on which the rules come into force, which must be a date on or after the date of the *Gazette* notice; and
+- (d) the Education Council must take all reasonable steps to ensure that those affected by the rules are aware of their existence and are able to obtain copies of them.
+
+(5) Rules made under this section are a legislative instrument and a disallowable instrument for the purposes of the[Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+1989 No 80 s 139AJ
+
+<details><summary>Amendment history</summary>
+
+- Section 388: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526320"></a>
+
+#### 389 Delegations
+
+(1) The Education Council may delegate any of its powers (other than this power of delegation), either generally or specifically, as it sees fit.
+
+(2) Despite subsection (1), the Education Council may not delegate its powers—
+
+- (a) to appoint a chief executive:
+- (b) to make rules:
+- (c) relating to voluntary deregistration:
+- (d) relating to cancellation of registration, practising certificates, or limited authorities to teach:
+- (e) to establish and maintain a code of conduct for teachers under [section 387](#DLM6526316).
+
+1989 No 80 s 139AJA
+
+<details><summary>Amendment history</summary>
+
+- Section 389: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526322"></a>
+
+#### 390 Chief executive and employees
+
+(1) The Education Council may appoint a chief executive and any other employees it thinks necessary for the efficient performance of its functions.
+
+(2) No person appointed under subsection (1) may be a member of the Education Council.
+
+1989 No 80 s 139AJB
+
+<details><summary>Amendment history</summary>
+
+- Section 390: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526324"></a>
+
+#### 391 Superannuation
+
+(1) Any person who, immediately before becoming an employee of the Education Council, is a contributor to the Government Superannuation Fund under [Part 2](../1956/47-superannuation-act-1956.md#DLM446395) or [2A](../1956/47-superannuation-act-1956.md#DLM446842) of the Government Superannuation Fund Act 1956 or to the State Sector Retirement Savings Scheme is for the purpose of that Act treated as being employed in the Government service so long as he or she continues to be an employee of the Education Council.
+
+(2) The [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000) applies to the person in all respects as if the person's service as an employee of the Education Council were government service.
+
+(3) Nothing in subsection (1) entitles a person to become a contributor to the Government Superannuation Fund or to the State Sector Retirement Savings Scheme if the person has ceased to be a contributor.
+
+(4) For the purpose of applying the [Government Superannuation Fund Act 1956](../1956/47-superannuation-act-1956.md#DLM446000), the chief executive of the Education Council is the controlling authority.
+
+1989 No 80 s 139AJC
+
+<details><summary>Amendment history</summary>
+
+- Section 391: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Mandatory reporting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526328"></a>
+
+#### 392 Mandatory reporting of dismissals and resignations
+
+(1) When an employer dismisses a teacher for any reason, the employer must immediately report the dismissal to the Education Council.
+
+(2) If, within the 12 months before the resignation of a teacher from a teaching position (including a fixed-term position) or the expiry of the term of a teacher’s fixed-term position, the teacher’s employer had advised the teacher that it was dissatisfied with, or intended to investigate, any aspect of the teacher’s conduct, or the teacher’s competence, the employer must, immediately after the resignation or expiry, report it to the Education Council.
+
+(3) Every report under this section must be in writing and must include,—
+
+- (a) in the case of a report of dismissal, the reason for the dismissal; and
+- (b) in the case of a report of a resignation or expiry,—
+  - (i) a description of the conduct or competence issues that the employer was concerned about; and
+  - (ii) a report of what action (if any) the employer took with respect to the issues.
+
+1989 No 80 s 139AK
+
+<details><summary>Amendment history</summary>
+
+- Section 392: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526330"></a>
+
+#### 393 Mandatory reporting of complaints received about former employees
+
+(1) The former employer of a teacher must immediately report to the Education Council if, within 12 months after a teacher ceases to be employed by the employer, the employer receives a complaint about the teacher's conduct or competence while he or she was an employee.
+
+(2) Every report under this section must be in writing, and must include,—
+
+- (a) in the case of an oral complaint, a description of aspects of the teacher's conduct or competence complained of; and
+- (b) in the case of a written complaint, a copy of the complaint; and
+- (c) a report of what action (if any) the employer took with respect to the matters complained of.
+
+1989 No 80 s 139AL
+
+<details><summary>Amendment history</summary>
+
+- Section 393: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526332"></a>
+
+#### 394 Mandatory reporting of possible serious misconduct
+
+(1) The employer of a teacher must immediately report to the Education Council if it has reason to believe that the teacher has engaged in serious misconduct.
+
+(2) Every report under this section must—
+
+- (a) be in writing; and
+- (b) include a description of the conduct of the teacher that the employer believes to be serious misconduct; and
+- (c) include a description of what action (if any) the employer has taken in relation to it.
+
+1989 No 80 s 139AM
+
+<details><summary>Amendment history</summary>
+
+- Section 394: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526334"></a>
+
+#### 395 Mandatory reporting of failure to reach required level of competence
+
+(1) The employer of a teacher must immediately report to the Education Council if it is satisfied that, despite undertaking competency procedures with the teacher, the teacher has not reached the required level of competence.
+
+(2) Every report under this section must—
+
+- (a) be in writing; and
+- (b) include a description of the competence issues leading to the report; and
+- (c) include a description of the action that the employer has taken in relation to it.
+
+1989 No 80 s 139AN
+
+<details><summary>Amendment history</summary>
+
+- Section 395: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526336"></a>
+
+#### 396 Offence of failing to report
+
+(1) An employer or a former employer commits an offence and is liable on conviction to a fine not exceeding $25,000 if it fails without reasonable justification to report to the Education Council in relation to any matter of conduct as required under [section 392](#DLM6526328), [393](#DLM6526330), or [394](#DLM6526332).
+
+(2) An employer or a former employer commits an offence and is liable on conviction to a fine not exceeding $5,000 if it fails without reasonable justification to report to the Education Council in relation to any matter of competence as required under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334).
+
+1989 No 80 s 139AO
+
+<details><summary>Amendment history</summary>
+
+- Section 396: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526338"></a>
+
+#### 397 Mandatory reporting of convictions
+
+(1) Every holder of a practising certificate and every authorised person who is convicted of an offence punishable by imprisonment for 3 months or more must, within 7 days of conviction, report the conviction to the Education Council.
+
+(2) Failure to report a conviction to the Education Council in accordance with subsection (1) is misconduct that may give rise to disciplinary proceedings.
+
+(3) The Registrar of every court must, unless the court expressly orders otherwise, report to the Education Council when a person whom the Registrar believes to be, or to have been, a teacher is convicted of an offence punishable by imprisonment for 3 months or more.
+
+(4) If the Registrar has reported a conviction to the Education Council under subsection (3), then, if that conviction is subsequently quashed, the Registrar must notify the Education Council of that fact.
+
+1989 No 80 s 139AP
+
+<details><summary>Amendment history</summary>
+
+- Section 397: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Disciplinary functions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526340"></a>
+
+#### 398 Disciplinary bodies
+
+(1) The constitution of the disciplinary bodies must be set out in the rules, and those rules must be consistent with this section.
+
+(2) Both disciplinary bodies may operate in panels, and more than 1 panel of each body may operate at any one time.
+
+(3) The Disciplinary Tribunal must include at least 1 person who is selected from a list, prepared by the Minister after consultation with the Education Council, of people who are not teachers, employers, or members of an employing body.
+
+(4) The majority of members on the Disciplinary Tribunal, and on every panel of the Disciplinary Tribunal, must be registered teachers.
+
+(5) No member of the Complaints Assessment Committee may be a member of the Disciplinary Tribunal.
+
+(6) Rules must provide for the replacement of any member of a disciplinary body who, in relation to a particular complaint,—
+
+- (a) made the complaint; or
+- (b) is otherwise in a position of conflict of interest.
+
+(7) When performing their functions and exercising their powers, the disciplinary bodies must act in accordance with the rules of natural justice.
+
+1989 No 80 s 139AQ
+
+<details><summary>Amendment history</summary>
+
+- Section 398: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526342"></a>
+
+#### 399 Complaints about conduct
+
+(1) A person who wishes to make a complaint about the conduct of a teacher, including complaints about possible breaches of the code of conduct prepared by the Education Council under [section 387](#DLM6526316), must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
+
+(2) Any person (including a parent, employer, or member of the Education Council) may, at any time, make a written complaint to the Education Council about the conduct of a teacher—
+
+- (a) if the complaint is about a teacher who is not currently employed by an employer; or
+- (b) if the complainant considers, on reasonable grounds, that the employer will not be able to deal with the complaint effectively because of an actual or perceived conflict of interest; or
+- (c) if the complaint has been made to the employer, but the complainant is not satisfied with the way in which the complaint is being, or was, dealt with; or
+- (d) in any other exceptional circumstance.
+
+(3) A complaint under this section by an employer or former employer must include a report of any action that the employer or former employer has taken in relation to it.
+
+1989 No 80 s 139AR
+
+<details><summary>Amendment history</summary>
+
+- Section 399: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526344"></a>
+
+#### 400 Complaints and reports relating to teacher conduct
+
+(1) The Education Council may refer to the Complaints Assessment Committee—
+
+- (a) any report received by it under any of [sections 392 to 394](#DLM6526328) and [397](#DLM6526338) that relates to teacher conduct; and
+- (b) any complaint received by it under [section 399](#DLM6526342).
+
+(2) The Education Council may refer to the Complaints Assessment Committee any matters that relate to teacher conduct of its own motion as it sees fit.
+
+(3) In relation to a complaint received under [section 399](#DLM6526342) from a person other than the current employer of the teacher concerned,—
+
+- (a) if the Complaints Assessment Committee considers that the complaint should have been sent first to the teacher's employer or former employer, it must refer the matter to the employer or former employer; and
+- (b) if the teacher is currently employed by an employer and it has not already referred the matter to the employer under paragraph (a), it must notify the employer that it has received a complaint about the teacher.
+
+(4) An employer to whom a complaint is referred under subsection (3), or who is required to provide information in the course of an investigation by the Complaints Assessment Committee, must report to the Complaints Assessment Committee as required by it.
+
+1989 No 80 s 139AS
+
+<details><summary>Amendment history</summary>
+
+- Section 400: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526346"></a>
+
+#### 401 Powers of Complaints Assessment Committee
+
+(1) The Complaints Assessment Committee may investigate any report, complaint, or matter referred to it under [section 400](#DLM6526344).
+
+(2) Following an investigation, the Complaints Assessment Committee may do 1 or more of the following:
+
+- (a) resolve to take the matter no further:
+- (b) refer the teacher concerned to a competency review:
+- (c) refer the teacher concerned to an impairment process, which may involve either or both of the following:
+  - (i) assessment of an impairment:
+  - (ii) assistance with an impairment:
+- (d) if there has been made a finding of misconduct that is not serious misconduct, by agreement with the teacher and the person who made the complaint or report or referred the matter, do 1 or more of the following:
+  - (i) censure the teacher:
+  - (ii) impose conditions on the teacher's practising certificate or authority, such as (without limitation) requiring the teacher to undergo supervision or professional development:
+  - (iii) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
+  - (iv) annotate the register or the list of authorised persons in a specified manner:
+  - (v) direct the Education Council to impose conditions on any subsequent practising certificate issued to the teacher.
+
+(3) The Complaints Assessment Committee may, at any time, refer a matter to the Disciplinary Tribunal for a hearing.
+
+(4) The Complaints Assessment Committee must refer to the Disciplinary Tribunal any matter that the Committee considers may possibly constitute serious misconduct.
+
+(5) When a matter is referred to the Disciplinary Tribunal under subsection (4), a notice must be sent to the teacher concerned setting out the charge of misconduct against him or her.
+
+(6) Any person authorised by the Complaints Assessment Committee may require an employer, a former employer, or a government agency to provide information that the person considers necessary for the purposes of an investigation under this section.
+
+1989 No 80 s 139AT
+
+<details><summary>Amendment history</summary>
+
+- Section 401: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526348"></a>
+
+#### 402 Interim suspension until matter about or involving possible serious misconduct concluded
+
+(1) At any time between when the Complaints Assessment Committee receives a complaint or receives or becomes aware of a report that is about or involves a teacher's possible serious misconduct and when the matter is concluded (as specified in [section 403(6)](#DLM6526350)), the Complaints Assessment Committee may apply to the chairperson of the Disciplinary Tribunal for an interim suspension of the teacher's practising certificate or authority.
+
+(2) On an application under subsection (1) for an interim suspension, the chairperson of the Disciplinary Tribunal may, having regard primarily to the safety of the children in the school or early childhood education and care service and to the reputation of the teaching profession, either with or without a hearing, suspend the teacher's practising certificate or authority.
+
+1989 No 80 s 139AU
+
+<details><summary>Amendment history</summary>
+
+- Section 402: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526350"></a>
+
+#### 403 Duration of interim suspension
+
+(1) The duration of an interim suspension under [section 402](#DLM6526348) is initially until the earliest of the following occurs:
+
+- (a) the expiry of a period specified by the chairperson of the Disciplinary Tribunal at the time the interim suspension commences:
+- (b) the expiry of a period specified by the chairperson of the Disciplinary Tribunal after the interim suspension commences:
+- (c) any conditions specified by the chairperson of the Disciplinary Tribunal are met:
+- (d) the interim suspension is otherwise lifted or revoked, for example, as the result of a review under subsection (2).
+
+(2) The chairperson of the Disciplinary Tribunal must review his or her initial interim suspension decision if the teacher—
+
+- (a) requests him or her to do so at any time during the initial interim period of suspension; and
+- (b) provides a written explanation or statement in support of the request.
+
+(3) The Disciplinary Tribunal may renew an interim suspension under [section 402](#DLM6526348) for further successive periods specified by the chairperson of the Disciplinary Tribunal, if, at the end of the relevant period of interim suspension,—
+
+- (a) the matter has not been concluded; and
+- (b) the interim suspension has not been otherwise lifted or revoked, for example, as the result of an appeal against it under subsection (4).
+
+(4) A teacher whose practising certificate or authority is subject to an interim suspension under [section 402](#DLM6526348) that is renewed under subsection (3) may, at any time during a further period of interim suspension, appeal the interim suspension to the Disciplinary Tribunal at a hearing, if he or she believes that there is an unreasonable delay in concluding the matter.
+
+(5) A hearing under subsection (4) is a hearing before the Disciplinary Tribunal, and [sections 405 to 409](#DLM6526354) apply to it.
+
+(6) For the purposes of this section and [sections 359(4)](#DLM6526252) and [402(1)](#DLM6526348), a matter is concluded when the later of the following occurs in relation to the complaint or report:
+
+- (a) the Complaints Assessment Committee has carried out whatever action it decides to take under [section 401(2)](#DLM6526346):
+- (b) the Disciplinary Tribunal has carried out whatever action it decides to take under [section 404(1)](#DLM6526352), if the Complaints Assessment Committee has referred the matter to the Disciplinary Tribunal under [section 401(3) or (4)](#DLM6526346).
+
+1989 No 80 s 139AUA
+
+<details><summary>Amendment history</summary>
+
+- Section 403: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526352"></a>
+
+#### 404 Powers of Disciplinary Tribunal
+
+(1) Following a hearing of a charge of serious misconduct, or a hearing into any matter referred to it by the Complaints Assessment Committee, the Disciplinary Tribunal may do 1 or more of the following:
+
+- (a) any of the things that the Complaints Assessment Committee could have done under [section 401(2)](#DLM6526346):
+- (b) censure the teacher:
+- (c) impose conditions on the teacher's practising certificate or authority for a specified period:
+- (d) suspend the teacher's practising certificate or authority for a specified period, or until specified conditions are met:
+- (e) annotate the register or the list of authorised persons in a specified manner:
+- (f) impose a fine on the teacher not exceeding $3,000:
+- (g) order that the teacher's registration or authority or practising certificate be cancelled:
+- (h) require any party to the hearing to pay costs to any other party:
+- (i) require any party to pay a sum to the Education Council in respect of the costs of conducting the hearing:
+- (j) direct the Education Council to impose conditions on any subsequent practising certificate issued to the teacher.
+
+(2) Despite subsection (1), following a hearing that arises out of a report under [section 397](#DLM6526338) of the conviction of a teacher, the Disciplinary Tribunal may not do any of the things specified in subsection (1)(f), (h), or (i).
+
+(3) A fine imposed on a teacher under subsection (1)(f), and a sum ordered to be paid to the Education Council under subsection (1)(i), are recoverable as debts due to the Education Council.
+
+1989 No 80 s 139AW
+
+<details><summary>Amendment history</summary>
+
+- Section 404: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526354"></a>
+
+#### 405 Evidence at Disciplinary Tribunal hearings
+
+(1) The Disciplinary Tribunal may—
+
+- (a) receive evidence on oath (and for that purpose an officer or employee of the Education Council may administer an oath); and
+- (b) permit a person appearing as a witness before it to give evidence by written statement and verify that statement by oath.
+
+(2) A hearing before the Disciplinary Tribunal is a judicial proceeding for the purposes of [section 109](../1961/43-crimes-act-1961.md#DLM328796) of the Crimes Act 1961 (which relates to punishment for perjury).
+
+(3) Except as provided in subsections (4) to (6), every hearing of the Disciplinary Tribunal must be held in public.
+
+(4) If the Disciplinary Tribunal is of the opinion that it is proper to do so, having regard to the interest of any person (including (without limitation) the privacy of the complainant (if any)) and to the public interest, it may hold a hearing or part of a hearing in private.
+
+(5) The Disciplinary Tribunal may, in any case, deliberate in private as to its decision or as to any question arising in the course of a hearing.
+
+(6) If the Disciplinary Tribunal is of the opinion that it is proper to do so, having regard to the interest of any person (including (without limitation) the privacy of the complainant (if any)) and to the public interest, it may make any 1 or more of the following orders:
+
+- (a) an order prohibiting the publication of any report or account of any part of any proceedings before it, whether held in public or in private:
+- (b) an order prohibiting the publication of the whole or any part of any books, papers, or documents produced at any hearing:
+- (c) an order prohibiting the publication of the name, or any particulars of the affairs, of the person charged or any other person.
+
+1989 No 80 s 139AX
+
+<details><summary>Amendment history</summary>
+
+- Section 405: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526356"></a>
+
+#### 406 Powers of Disciplinary Tribunal in relation to witnesses
+
+(1) The Disciplinary Tribunal may require a person to do either or both of the following:
+
+- (a) attend and give evidence at a hearing of the Disciplinary Tribunal:
+- (b) produce any documents, records, or other information in his or her custody or control that relate to the subject matter of the hearing, whether specified by the Disciplinary Tribunal or not.
+
+(2) A requirement under subsection (1) must be in writing and signed by the chairperson of the Disciplinary Tribunal.
+
+(3) A person required to attend a hearing is entitled to be paid, by the party calling the person (or, if called on the volition of the Disciplinary Tribunal itself, by the Education Council), witnesses' fees, allowances, and travelling expenses according to the scales for the time being prescribed by regulations made under the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902), and those regulations apply accordingly.
+
+1989 No 80 s 139AY
+
+<details><summary>Amendment history</summary>
+
+- Section 406: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526358"></a>
+
+#### 407 Offences
+
+(1) A person commits an offence, and is liable on conviction to a fine not exceeding $500, who, without lawful justification, fails or refuses—
+
+- (a) to attend and give evidence when required by the Disciplinary Tribunal; or
+- (b) to answer truthfully and fully any question put to him or her by a member of the Disciplinary Tribunal; or
+- (c) to produce any document, record, or other information as required by the Disciplinary Tribunal.
+
+(2) A person commits an offence, and is liable on conviction to a fine not exceeding $1,000, if, without lawful excuse, he or she breaches an order made by the Disciplinary Tribunal under[section 405(6)](#DLM6526354).
+
+1989 No 80 s 139AZ
+
+<details><summary>Amendment history</summary>
+
+- Section 407: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526360"></a>
+
+#### 408 Privileges and immunities
+
+(1) Every person who does any of the following has the same privileges as witnesses have in a court:
+
+- (a) provides documents, things, or information to a disciplinary body:
+- (b) produces documents or things to a disciplinary body:
+- (c) gives evidence to, or answers questions from, a disciplinary body.
+
+(2) Every counsel appearing before a disciplinary body has the same privileges and immunities as counsel in a court.
+
+(3) If a person is represented at a hearing before a disciplinary body by a person other than a barrister or solicitor,—
+
+- (a) any communications between the person and the representative in relation to the hearing are as privileged as they would have been if the representative had been a barrister or solicitor; and
+- (b) the representative is treated as counsel for the purposes of subsection (2).
+
+1989 No 80 s 139AZA
+
+<details><summary>Amendment history</summary>
+
+- Section 408: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526362"></a>
+
+#### 409 Appeals
+
+(1) The teacher who is the subject of a decision by the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352), or a decision by the Education Council made under [section 412](#DLM6526370), may appeal against that decision to a District Court.
+
+(2) The Complaints Assessment Committee may, with the leave of the Education Council, appeal to a District Court against a decision of the Disciplinary Tribunal made under [section 402(2)](#DLM6526348) or [404](#DLM6526352).
+
+(3) An appeal under this section must be made within 28 days after receipt of written notice of the decision, or any longer period that the court allows.
+
+(4) [Section 356(3) to (6)](#DLM6526246) applies to every appeal under this section as if it were an appeal under [section 356(1)](#DLM6526246).
+
+1989 No 80 s 139AZB
+
+<details><summary>Amendment history</summary>
+
+- Section 409: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Review of competence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526366"></a>
+
+#### 410 Complaints about competence
+
+(1) A person who wishes to make a complaint about a teacher's competence must first make the complaint to the teacher's employer, unless one of the circumstances in subsection (2)(a) to (d) applies.
+
+(2) Any person (including a parent, an employer, or a member of the Education Council) may, at any time, make a written complaint to the Education Council about the competence of a teacher—
+
+- (a) if the complaint is about a teacher who is not currently employed by an employer; or
+- (b) if the complainant considers, on reasonable grounds, that the employer will not be able to deal with the complaint effectively because of an actual or perceived conflict of interest; or
+- (c) if the complaint has been made to the employer, but the complainant is not satisfied with the way in which the complaint is being, or was, dealt with; or
+- (d) in any other exceptional circumstance.
+
+(3) The Education Council may investigate any matters that relate to teacher competence of its own motion as it sees fit.
+
+(4) A complaint under this section by an employer or former employer must include a description of the competence issues leading to the complaint and the actions (if any) that the employer or former employer has undertaken in relation to them.
+
+(5) If the Education Council considers that a complaint under this section should first have been sent to the teacher's employer, it must refer it to the employer; and, in any other case, it must notify the employer (if the teacher is currently employed by an employer) that—
+
+- (a) it has received a complaint about the teacher's competence; or (as the case may be)
+- (b) it is investigating the teacher's competence of its own motion.
+
+(6) When the Education Council refers a complaint to an employer, the employer must report as required by the Education Council.
+
+(7) If the Education Council is satisfied that the employer has not responded, or has not been able to respond, to the complaint in a satisfactory way, the Education Council may investigate the complaint.
+
+(8) When a complaint about competence is made by a member of the Education Council, that member may not be involved in any investigation of the complaint.
+
+1989 No 80 s 139AZC
+
+<details><summary>Amendment history</summary>
+
+- Section 410: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526368"></a>
+
+#### 411 Investigation of mandatory reports about competence
+
+(1) When investigating a report under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334), the Education Council may require the teacher's employer or former employer to supply information in addition to the information supplied in the report, and in that case, the employer or former employer must supply it.
+
+(2) When a report is made under [section 392](#DLM6526328),[393](#DLM6526330), or [395](#DLM6526334) by a member of the Education Council, that member must not be involved in any investigation of the report.
+
+1989 No 80 s 139AZCA
+
+<details><summary>Amendment history</summary>
+
+- Section 411: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526370"></a>
+
+#### 412 Powers of Education Council after finding required level of competence not attained
+
+Following an investigation of a complaint under [section 410](#DLM6526366), or following receipt of a report under [section 392](#DLM6526328), [393](#DLM6526330), or [395](#DLM6526334) and any investigation of the report, the Education Council may, if satisfied that the teacher has not attained the required level of competence,—
+
+- (a) do any 1 or more of the following:
+  - (i) impose conditions on the teacher's practising certificate or authority:
+  - (ii) refer the teacher to an impairment process, which may involve either or both of the following:
+    - (A) assessment of an impairment:
+    - (B) assistance with an impairment:
+  - (iii) annotate the register or the list of authorised persons in a specified manner, in relation to any action taken under subparagraph (i):
+  - (iv) impose conditions on any subsequent practising certificate or authority issued to the teacher; or
+- (b) cancel the teacher's practising certificate or authority.
+
+1989 No 80 s 139AZCB
+
+<details><summary>Amendment history</summary>
+
+- Section 412: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Police vetting
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526374"></a>
+
+#### 413 Education Council must co-ordinate Police vetting
+
+(1) The Education Council must establish a system for co-ordinating Police vetting, in relation to—
+
+- (a) teacher registration and the issue of practising certificates; and
+- (b) the granting of authorities to teach.
+
+(2) A copy of the result of the Police vet of a person must be given to the person or body that requested it and the person who is the subject of the vet.
+
+(3) The Education Council must establish internal procedures for dealing with the Police vet requested for its own purposes that must, in particular,—
+
+- (a) identify the person or office holder within the Education Council to whom the results of the Police vet must be sent; and
+- (b) ensure that strict confidentiality is observed for the Police vet.
+
+1989 No 80 s 139AZD
+
+<details><summary>Amendment history</summary>
+
+- Section 413: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
 <a id="DLM187626"></a>
 
 ## Schedule 1 Transitional provisions relating to special education
@@ -21822,39 +22610,45 @@ s [43(2)](#DLM178737)
 
 ## Schedule 5 Specified institutions
 
+Blind and Low Vision Education Network NZ, Auckland
+
 Central Regional Health School, Wellington
 
-Felix Donnelly College, Tuakau
+Halswell Residential College, Christchurch
 
-Glenburn Centre School, Auckland
-
-Hogben School, Christchurch
-
-Homai Vision Education Centre, Auckland
-
-Kelston School for the Deaf, Auckland
+Kelston Deaf Education Centre, Auckland
 
 Kimi Ora School, Hastings
 
-McKenzie Residential School, Christchurch
-
-Northern Hospitals School, Auckland
+Northern Health School, Auckland
 
 Salisbury School, Nelson
 
 Southern Regional Health School, Christchurch
 
-Van Asch College, Christchurch
+Van Asch Deaf Education Centre, Christchurch
 
-Waimokoia School, Auckland
+Westbridge Residential School, Auckland
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5 Blind and Low Vision Education Network NZ, Auckland: inserted, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
 - Schedule 5 Central Regional Health School, Wellington: inserted, on 1 July 2000, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/44-education-specified-institutions-order-2000.md) of the Education (Specified Institutions) Order 2000 (SR 2000/44).
-- Schedule 5 Felix Donnelly College, Tuakau: inserted, on 1 July 2000, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/44-education-specified-institutions-order-2000.md) of the Education (Specified Institutions) Order 2000 (SR 2000/44).
-- Schedule 5 Homai Vision Education Centre, Auckland: inserted, on 1 July 2000, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/44-education-specified-institutions-order-2000.md) of the Education (Specified Institutions) Order 2000 (SR 2000/44).
-- Schedule 5 Northern Hospitals School, Auckland: inserted, on 1 July 2000, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/44-education-specified-institutions-order-2000.md) of the Education (Specified Institutions) Order 2000 (SR 2000/44).
+- Schedule 5 Felix Donnelly College, Tuakau: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Glenburn Centre School, Auckland: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Halswell Residential College, Christchurch: inserted, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Hogben School, Christchurch: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Homai Vision Education Centre, Auckland: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Kelston Deaf Education Centre, Auckland: inserted, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Kelston School for the Deaf, Auckland: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 McKenzie Residential School, Christchurch: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Northern Health School, Auckland: inserted, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Northern Hospitals School, Auckland: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
 - Schedule 5 Southern Regional Health School, Christchurch: inserted, on 1 July 2000, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/44-education-specified-institutions-order-2000.md) of the Education (Specified Institutions) Order 2000 (SR 2000/44).
+- Schedule 5 Van Asch College, Christchurch: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Van Asch Deaf Education Centre, Christchurch: inserted, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Waimokoia School, Auckland: repealed, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
+- Schedule 5 Westbridge Residential School, Auckland: inserted, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) of the Education (Specified Institutions) Order 2015 (LI 2015/78).
 
 </details>
 
@@ -22986,6 +23780,330 @@ A constitution of an institution—
 
 (2) The Minister must consult the council before giving the directions.
 
+<a id="DLM6526376"></a>
+
+## Schedule 20 Transitional and savings provisions relating to other matters
+
+[s 299B](#DLM6525810)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 20: inserted, on 1 July 2015, by [section 41(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+### Provision disestablishing International Education Appeal Authority and review panel
+
+<a id="DLM6526379"></a>
+
+#### 1 International Education Appeal Authority and review panel disestablished but must dispose of existing complaints
+
+(1) The International Education Appeal Authority and review panel established by the code of practice established under [section 238F](#DLM185927) of the principal Act—
+
+- (a) are disestablished; but
+- (b) continue in existence for the purpose of dealing with all complaints made before the commencement of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015.
+
+(2) This Act applies to complaints made before the commencement of [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 as if [sections 24 to 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of that Act had not been enacted.
+
+### Provisions relating to New Zealand Teachers Council
+
+<a id="DLM6526381"></a>
+
+#### 2 Interpretation
+
+For the purposes of this schedule, unless the context otherwise requires,—
+
+**assets** means any real or personal property of any kind, whether or not subject to rights, and includes (but is not limited to)—
+
+- (a) any estate or interest in any land, including all rights of occupation of land or buildings:
+- (b) all buildings, vehicles, plant, equipment, and machinery, and any rights in them:
+- (c) all securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+- (d) all rights of any kind, including rights under Acts and agreements, and all applications, objections, submissions, and appeals in respect of those rights:
+- (e) all patents, trade marks, designs, copyright, plant variety rights, and other intellectual property rights of any kind whether enforceable by Act or rule of law:
+- (f) goodwill, and any business undertaking:
+- (g) interests of any kind in any of the foregoing
+
+**liabilities** includes (but is not limited to)—
+
+- (a) liabilities and obligations under any Act or agreement; and
+- (b) debt securities within the meaning of the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md); and
+- (c) contingent liabilities; and
+- (d) interests of any kind in any of the foregoing
+
+**New Zealand Teachers Council** means the New Zealand Teachers Council established under [Part 10A](#DLM181706) of this Act.
+
+<a id="DLM6526382"></a>
+
+#### 3 Dissolution of New Zealand Teachers Council
+
+(1) The New Zealand Teachers Council is dissolved.
+
+(2) On the commencement of this clause, subject to subclauses (3) to (5), every employee of the New Zealand Teachers Council, except the chief executive, becomes an employee of the Education Council on the terms and conditions as applied immediately before he or she became an employee of the Education Council.
+
+(3) For the purposes of every enactment, law, determination, contract, and agreement relating to the employment of a transferred employee,—
+
+- (a) the employment agreement of that employee is to be treated as unbroken; and
+- (b) the employee’s period of service with the New Zealand Teachers Council, and every other period of service of that employee that is recognised by the New Zealand Teachers Council as continuous service, is to be treated as a period of service with the Education Council.
+
+(4) To avoid doubt, the employment of a transferred employee by the Education Council does not constitute new employment for the purposes of the [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371).
+
+(5) A transferred employee is not entitled to receive any payment or benefit from the New Zealand Teachers Council or the Education Council on the grounds that the person's position in the New Zealand Teachers Council has ceased to exist or the person has ceased to be an employee of the New Zealand Teachers Council as a result of the transfer to the Education Council.
+
+(6) This clause overrides [Part 6A](../2000/24-employment-relations-act-2000.md#DLM59172) of the Employment Relations Act 2000.
+
+<a id="DLM6526383"></a>
+
+#### 4 Vesting of assets and liabilities of New Zealand Teachers Council
+
+The assets and liabilities of the New Zealand Teachers Council vest in the Education Council.
+
+<a id="DLM6526384"></a>
+
+#### 5 Proceedings commenced before this clause comes into force
+
+(1) All proceedings or any other matters involving the New Zealand Teachers Council that are yet to be determined or completed on the commencement of this clause are to be determined or completed by the Education Council in accordance with the provisions of this Act as in force immediately before the commencement of this clause as if the Education Council were the New Zealand Teachers Council.
+
+(2) Every application to the New Zealand Teachers Council for registration, a practising certificate, or a limited authority to teach that had not been determined or completed on the commencement of this clause must be determined or completed by the Education Council in accordance with the provisions of this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015.
+
+(3) Subclause (2) overrides subclause (1).
+
+<a id="DLM6526385"></a>
+
+#### 6 Certain matters to be treated as having been done under this Act as amended by Education Amendment Act 2015
+
+Despite anything in [clause 3](#DLM6526382)of Schedule 20,—
+
+- (a) any teacher who is registered immediately before the commencement of this clause is to be treated as being registered under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; and
+- (b) any teacher who, immediately before the commencement of this clause, holds a practising certificate is to be treated as holding a practising certificate under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015, but that practising certificate expires on the earlier of the following:
+  - (i) the date on which the practising certificate would have expired under this Act before it was amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; or
+  - (ii) 24 months after the commencement of this clause; and
+- (c) any person who, immediately before the commencement of this clause, holds a limited authority to teach is to be treated as holding a limited authority to teach under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; but that limited authority to teach expires when it would have expired under this Act if this Act had not been amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; and
+- (d) where, immediately before the commencement of this clause, a person was provisionally registered under [section 123](#DLM181163), or registered subject to confirmation under [section 124(3)](#DLM181168), the person’s practising certificate must include a statement to that effect; and
+- (e) every register of teachers or list of holders of limited authorities to teach made by the New Zealand Teachers Council under this Act that is in existence immediately before the commencement of this clause is to be treated as a register or list made by the Education Council under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; and
+- (f) any rules made under this Act that are in force immediately before the commencement of this clause (other than the [New Zealand Teachers Council Election Rules 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/192-new-zealand-teachers-council-election-rules-2002.md)) are to be treated as rules made under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015, but expire 12 months after the commencement of this clause if they are not replaced by rules made under this Act after the commencement of this clause; and
+- (g) any system for co-ordinating Police vetting established under this Act that is in existence immediately before the commencement of this clause is to be treated as being established under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; and
+- (h) any arrangement to facilitate the matching of register information and information about payment of teacher salaries established under this Act that is in existence immediately before the commencement of this clause is to be treated as an arrangement established under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015); and
+- (i) any person who was a member of a disciplinary body immediately before the commencement of this clause is to be treated as a person appointed as a member of that disciplinary body under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015; and
+- (j) any rules described in paragraph (f) that are inconsistent with any provision of this Act after this Act is amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 are to be treated as expired and do not apply; and
+- (k) all standards made under this Act for teacher registration or the issue of practising certificates that were in force immediately before the commencement of this clause are to be treated as standards and criteria for ongoing practice or (as the case may be) the issue of practising certificates made under this Act as amended by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015, but expire on the earlier of—
+  - (i) their replacement by standards and criteria made under this Act after the commencement of this clause:
+  - (ii) the day 24 months after the commencement of this clause.
+
+<a id="DLM6526386"></a>
+
+#### 7 No compensation for loss of office
+
+A member of the New Zealand Teachers Council is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member, including (but not limited to) by reason of the dissolution of the New Zealand Teachers Council.
+
+<a id="DLM6526387"></a>
+
+#### 8 Employment in registered schools before commencement of this clause
+
+For the purposes of [section 363](#DLM6526260), employment before the commencement of this clause in a registered school (within the meaning of this Act or the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)) is to be treated as employment in the general education system.
+
+<a id="DLM6526388"></a>
+
+## Schedule 21 Governance provisions of Education Council
+
+[ss 348](#DLM6526228), [379](#DLM6526300), [380](#DLM6526302), [381](#DLM6526304)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21: inserted, on 1 July 2015, by [section 41(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6526390"></a>
+
+#### 1 Appointment as member
+
+(1) The Minister must appoint all 9 members of the Education Council.
+
+(2) At least 5 of the members must be people who are registered under [section 353](#DLM6526240), and hold a practising certificate under [section 361](#DLM6526256).
+
+(3) At least 5 members must be appointed by the Minister from nominations received following notification of the Education Council vacancy in the *Gazette*.
+
+(4) The *Gazette* notice must specify the appointment process and must list the criteria for appointment specified in subclause (5).
+
+(5) In making an appointment, the Minister must—
+
+- (a) have regard to the collective skills, experience, and knowledge making up the overall composition of the Education Council; and
+- (b) take into account each candidate's ability to carry out the duties of a member of the Education Council, including (but not limited to) the candidate's—
+  - (i) knowledge of education; and
+  - (ii) experience of governance; and
+  - (iii) leadership experience and skills; and
+  - (iv) financial skills; and
+  - (v) understanding of the partnership principles of the Treaty of Waitangi.
+
+(6) The Minister must appoint each member by written notice to the member.
+
+(7) The notice of appointment must state—
+
+- (a) the date on which the appointment takes effect; and
+- (b) the term for which the member is appointed.
+
+<a id="DLM6526391"></a>
+
+#### 2 Disqualification from office
+
+The following persons are disqualified from being members:
+
+- (a) a person who is an undischarged bankrupt:
+- (b) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any enactment other than this Act:
+- (c) a person who is subject to a property order under the [Protection of Personal and Property Rights Act 1988](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM126527):
+- (d) a person in respect of whom a personal order has been made under that Act that reflects adversely on the person's—
+  - (i) competence to manage his or her own affairs in relation to his or her property; or
+  - (ii) capacity to make or to communicate decisions relating to any particular aspect or aspects of his or her personal care and welfare:
+- (e) a person who has been convicted of an offence punishable by imprisonment for a term of 2 years or more, or who has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty imposed on the person:
+- (f) a member of Parliament.
+
+<a id="DLM6526392"></a>
+
+#### 3 Removal from office
+
+(1) The Minister may revoke the appointment of a member of the Education Council at any time for just cause.
+
+(2) The revocation must be made by written notice to the member with a copy to the Education Council.
+
+(3) The written notice must state—
+
+- (a) the date on which the removal takes effect, which must not be earlier than the date on which the notice is received; and
+- (b) the reasons for the removal.
+
+(4) In this clause, **just cause**—
+
+- (a) includes misconduct, inability to perform the functions of office, neglect of duty, and breach of any of the collective duties of the board or the individual duties of members (depending on the seriousness of the breach); and
+- (b) in the case of a member who held a practising certificate under [section 361](#DLM6526256) when appointed, includes—
+  - (i) ceasing to hold the certificate; and
+  - (ii) the suspension of the certificate.
+
+(5) The Minister may remove a member with as little formality and technicality, and as much expedition, as is permitted by—
+
+- (a) the principles of natural justice; and
+- (b) a proper consideration of the matter.
+
+(6) A Judge may be removed as a member in accordance with the removal provisions of this Act for a breach of the Education Council’s collective duties, but only if all of the other members are being removed for the same breach at the same time (and the removal does not affect his or her tenure as a Judge).
+
+(7) A member of the Education Council is not entitled to any compensation or other payment or benefit relating to his or her ceasing, for any reason, to hold office as a member.
+
+<a id="DLM6526393"></a>
+
+#### 4 Continuation in office
+
+(1) Each member of the Education Council continues in office (unless he or she ceases to hold office under subclause (4)) until a successor is appointed.
+
+(2) A member may resign from office by written notice to the Minister (with a copy to the Education Council) signed by the member.
+
+(3) The resignation is effective on receipt by the Minister of the notice or at any later time specified in the notice.
+
+(4) A member of the Education Council ceases to hold office if he or she—
+
+- (a) resigns; or
+- (b) is removed from office; or
+- (c) becomes disqualified from being a member.
+
+<a id="DLM6526394"></a>
+
+#### 5 Chairperson
+
+(1) The Minister must appoint one of the members as chairperson by notice in writing stating the date on which the appointment takes effect.
+
+(2) The chairperson holds that office until—
+
+- (a) he or she resigns from that office; or
+- (b) he or she is removed from it by the Minister; or
+- (c) he or she ceases to hold office as a member; or
+- (d) the term of office specified on appointment expires.
+
+(3) A person may be reappointed as chairperson for a further term.
+
+(4) The chairperson may, without resigning as a member, resign from that office by written notice to the Minister (with a copy to the Education Council).
+
+(5) The notice of resignation must state the date on which the resignation takes effect.
+
+(6) The Minister may, after consultation with the person concerned, remove a chairperson of the Education Council from that office by written notice to the person (with a copy to the Education Council).
+
+(7) The notice of removal must state the date on which the removal takes effect.
+
+<a id="DLM6526395"></a>
+
+#### 6 Administrative provisions
+
+(1) The powers of the Education Council are not affected by any vacancy in its members.
+
+(2) The Education Council may appoint committees to advise it on any matters relating to the Education Council’s functions and powers.
+
+(3) All questions arising at any meeting must be decided by a majority of those members present with the chairperson having a casting vote.
+
+(4) Except as otherwise provided under this or another Act, the members may regulate their own procedure.
+
+<a id="DLM6526396"></a>
+
+#### 7 Collective duties
+
+(1) The Education Council must act in a manner consistent with its functions, duties, and powers.
+
+(2) The Education Council must ensure that it performs or exercises its functions, duties, and powers efficiently and effectively.
+
+(3) The Education Council must ensure that it operates in a financially responsible manner and, for this purpose, that it prudently manages its assets and liabilities.
+
+<a id="DLM6526397"></a>
+
+#### 8 Individual duties
+
+(1) A member of the Education Council must not contravene, or cause the contravention of, or agree to the Education Council contravening, this Act.
+
+(2) A member of the Education Council must, when acting as a member, act with honesty and integrity.
+
+(3) A member of the Education Council must, when acting as a member, act in good faith and not pursue his or her own interests at the expense of the Education Council's interests.
+
+(4) A member of the Education Council must, when acting as a member, exercise the care, diligence, and skill that a reasonable person would exercise in the same circumstances, taking into account (without limitation)—
+
+- (a) the nature of the Education Council; and
+- (b) the nature of the action; and
+- (c) the position of the member and the nature of the responsibilities undertaken by him or her.
+
+(5) A member of the Education Council who has information in his or her capacity as a member that would not otherwise be available to him or her must not disclose that information to any person, or make use of, or act on, that information, except—
+
+- (a) in the performance of the Education Council's functions; or
+- (b) as required or permitted by law; or
+- (c) when the member is first authorised to do so by the Education Council and the disclosure, use, or act in question will not, or will be unlikely to, prejudice the Education Council.
+
+<a id="DLM6526398"></a>
+
+#### 9 Members not personally liable
+
+No member of the Education Council is personally liable for any act done or omitted to be done by the body or any loss to the Education Council arising out of any act done or omitted to be done by the member if the act or omission was (so far as the member’s involvement is concerned) in good faith and in pursuance or intended pursuance of the functions of the Education Council.
+
+<a id="DLM6526399"></a>
+
+#### 10 Conflicts of interest
+
+(1) A person is interested in a matter if he or she—
+
+- (a) may derive a financial benefit from the matter; or
+- (b) is the spouse, civil union partner, de facto partner, child, or parent of a person who may derive a financial benefit from the matter; or
+- (c) may have a financial interest in a person to whom the matter relates; or
+- (d) is a partner, director, officer, board member, or trustee of a person who may have a financial interest in a person to whom the matter relates; or
+- (e) is otherwise directly or indirectly interested in the matter.
+
+(2) A member who is interested in a matter relating to the Education Council must disclose to the Education Council details of the interest as soon as practicable after the member becomes aware that he or she is interested.
+
+(3) The details that must be disclosed are—
+
+- (a) the nature of the interest and the monetary value of the interest (if the monetary value can be quantified); or
+- (b) the nature and extent of the interest (if the monetary value cannot be quantified).
+
+(4) A member who is interested in a matter—
+
+- (a) must not vote or take part in any discussion or decision of the board or any committee relating to the matter, or otherwise participate in any activity of the Education Council that relates to the matter; and
+- (b) must not sign any document relating to the entry into a transaction or the initiation of the matter.
+
+(5) In this clause, **matter** means—
+
+- (a) the Education Council's performance of its functions or exercise of its powers; or
+- (b) an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the Education Council.
+
 **Education Amendment Act (No 4) 1991**
 
 1991-12-18
@@ -23114,20 +24232,25 @@ see section 2
 
 #### 69 Delayed application of teacher registration provisions
 
-(1) Part 10 of the principal Act does not apply to, or apply in relation to, Kura Kaupapa Maori or any person employed in a teaching position at a Kura Kaupapa Maori, except in accordance with regulations made under subsection (2).
+(1) Part 31 of the principal Act does not apply to, or apply in relation to, Kura Kaupapa Maori or any person employed in a teaching position at a Kura Kaupapa Maori, except in accordance with regulations made under subsection (2).
 
-(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out 1 or more transition plans for bringing Kura Kaupapa Maori and early childhood services (as defined in section 120 of the principal Act) under Part 10 of the principal Act, including regulations—
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations setting out 1 or more transition plans for bringing Kura Kaupapa Maori and early childhood services (as defined in section 348 of the principal Act) under Part 31 of the principal Act, including regulations—
 
-- (a) declaring specified early childhood services, or early childhood services of 1 or more specified types or descriptions, to be early childhood education and care services for the purpose of Part 10 of the principal Act:
-- (b) setting a date or dates on which, or a period or periods within which, specified provisions of Part 10 of the principal Act apply to—
+- (a) declaring specified early childhood services, or early childhood services of 1 or more specified types or descriptions, to be early childhood education and care services for the purpose of Part 31 of the principal Act:
+- (b) setting a date or dates on which, or a period or periods within which, specified provisions of Part 31 of the principal Act apply to—
   - (i) Kura Kaupapa Maori, or persons employed in teaching positions at Kura Kaupapa Maori:
   - (ii) early childhood services or persons employed in teaching positions at those early childhood services:
-- (c) modifying the definition of teaching position in section 120 of the principal Act for the purposes of applying it to Kura Kaupapa Maori, or early childhood services, or both.
+- (c) modifying the definition of teaching position in section 348 of the principal Act for the purposes of applying it to Kura Kaupapa Maori, or early childhood services, or both.
 
 <details><summary>Amendment history</summary>
 
+- Section 69(1): amended, on 1 July 2015, by [section 43(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 69(2): amended, on 1 July 2015, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 69(2): amended, on 17 May 2006, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 69(2)(a): amended, on 1 July 2015, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 69(2)(b): amended, on 1 July 2015, by [section 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 69(2)(b)(ii): replaced, on 17 May 2006, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 69(2)(c): amended, on 1 July 2015, by [section 43(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 69(2)(c): amended, on 17 May 2006, by [section 56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 
 </details>
@@ -24084,7 +25207,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Education (Specified Institutions) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) (LI 2015/78)
+
 [Education Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) (2015 No 1)
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [sections 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md), [25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md), [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
@@ -24155,8 +25282,6 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 7](../2005/3
 State-Owned Enterprises Amendment Act 2004 (2004 No 116): [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
-
-State Sector Amendment Act (No 2) 2004 (2004 No 114): [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/114-state-sector-amendment-act-no-2-2004.md)
 
 Public Finance Amendment Act 2004 (2004 No 113): [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867)
 
