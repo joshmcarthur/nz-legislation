@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-04-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 April 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 4 December 1964
 
@@ -1459,6 +1459,11 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 
 (9) Subsection (8) does not apply to an application for a benefit made by a person ordinarily resident in an overseas country to the competent authority of that country pursuant to an agreement or convention given effect in relation to New Zealand by an Order in Council made pursuant to [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990.
 
+(9A) Subsection (8) does not apply to an application for—
+
+- (a) New Zealand superannuation, if [section 31(4)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114270) of the New Zealand Superannuation and Retirement Income Act 2001 applies; or
+- (b) a veteran’s pension, if [section 191(4)](../2014/56-veterans-support-act-2014.md#DLM5537707) of the Veterans’ Support Act 2014 applies.
+
 (10) Before or after the expiration of the period referred to in subsection (8), the chief executive may extend that period, if in any particular case he or she thinks that there is a good and sufficient reason for non-compliance with the requirement stated in subsection (2) within that period.
 
 (11) The combined effect of subsections (1) and (8) is that an applicant whose application for a benefit has lapsed cannot become entitled to the benefit without applying for it again and establishing his or her eligibility to receive it.
@@ -1473,6 +1478,7 @@ may make a complaint to the Privacy Commissioner that the requirement breaches t
 - Section 11D(6): amended, on 15 July 2013, by [section 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 11D(9): amended, on 5 December 2013, by [section 15(4)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Section 11D(9): amended, on 15 July 2013, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 11D(9A): inserted, on 1 July 2015, by [section 12](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222928) of the Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61).
 - Section 11D(12): amended, on 15 July 2013, by [section 67](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
@@ -5988,7 +5994,7 @@ Where any applicant for a benefit dies before the completion of the investigatio
 
 #### 63 Conjugal status for benefit purposes
 
-For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393)or [Part 4](#DLM366044) (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to [section 151](#DLM366344), the chief executive may in the chief executive's discretion—
+For the purposes of determining any application for any benefit, or of reviewing any benefit already granted, or of determining the rate of any benefit, or of the granting of any payment of a funeral grant under [section 61DB](#DLM362709) or of any welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476), or of assessing the financial means of any person under [section 69FA](#DLM363393) or [Part 4](#DLM366044) (and with every determination under this section also applying for every debt-recovery or offence provision in or under this Act), but subject to [section 151](#DLM366344), the chief executive may in the chief executive's discretion—
 
 - (a) regard as single any applicant or beneficiary who is married or in a civil union but is living apart from his or her spouse or partner:
 - (b) regard as married any 2 people who, not being legally married or in a civil union, have entered into a relationship in the nature of marriage—
@@ -7598,8 +7604,8 @@ The chief executive must take reasonable and appropriate steps to make every per
 - (a) PAYE income payments (as that term is used in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)) from which the person, employer, or other relevant person must withhold an amount of tax under the PAYE rules as defined in that Act:
 - (b) source deduction payments,—
   - (i) as that term is used in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), from which the person, employer, or other relevant person must withhold an amount of tax under the PAYE rules as defined in that Act:
-  - (ii) as that term is used in the [Income Tax Act 1994](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md), from which the person, employer, or other relevant person must make a tax deduction under the PAYE rules as defined in that Act:
-  - (iii) as that term is used in the [Income Tax Act 1976](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md), from which the person, employer, or other relevant person must make a tax deduction under Part 11 of that Act:
+  - (ii) as that term is used in the Income Tax Act 1994, from which the person, employer, or other relevant person must make a tax deduction under the PAYE rules as defined in that Act:
+  - (iii) as that term is used in the Income Tax Act 1976, from which the person, employer, or other relevant person must make a tax deduction under Part 11 of that Act:
   - (iv) as that term is used in the Income Tax Assessment Act 1957, from which the person, employer, or other relevant person must make a tax deduction under Part 2 of that Act.
 
 (2) This section applies in respect of a period of employment, whether or not the person's employer (or other relevant person) failed to pay an amount of tax deducted or withheld to the Commissioner of Inland Revenue if the chief executive is satisfied that—
@@ -7625,7 +7631,7 @@ The chief executive must take reasonable and appropriate steps to make every per
 
 #### 80 Commencement of benefits
 
-(1) Except as otherwise provided in this section or Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), a benefit shall commence on the later of—
+(1) Except as otherwise provided in this section or [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923), a benefit shall commence on the later of—
 
 - (a) the date the applicant became entitled to receive it; or
 - (b) the date the application for it was received.
@@ -10297,7 +10303,7 @@ The chief executive must take reasonable and appropriate steps to make every wor
 
 #### 111 Assistance provided by department
 
-(1) If, following a requirement under [section 102(2)(f)](#DLM365290) (before its repeal and substitution by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md)of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010), a beneficiary has included 1 or more job seeker development activities from the list in his or her job seeker agreement, then the chief executive must take reasonable steps to arrange for the beneficiary to undertake those activities.
+(1) If, following a requirement under [section 102(2)(f)](#DLM365290) (before its repeal and substitution by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010), a beneficiary has included 1 or more job seeker development activities from the list in his or her job seeker agreement, then the chief executive must take reasonable steps to arrange for the beneficiary to undertake those activities.
 
 (2) If a beneficiary's job seeker agreement includes any other job seeker development activity, then the chief executive may take reasonable steps to arrange for the beneficiary to undertake that activity, but only if the chief executive considers the activity—
 
@@ -14551,7 +14557,7 @@ The amount of accommodation supplement assessed under this schedule shall be red
 - Schedule 18 Part 1 clause 2(b): replaced, on 1 October 2004, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
 - Schedule 18 Part 1 clause 2(b): amended, on 15 July 2013, by [section 128(1)(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Schedule 18 Part 1 clause 2(b): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
-- Schedule 18 Part 1 clause 2(b)(ia): inserted, on 10 April 2015, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the  Social Security Amendment Act 2015 (2015 No 41).
+- Schedule 18 Part 1 clause 2(b)(ia): inserted, on 10 April 2015, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) of the Social Security Amendment Act 2015 (2015 No 41).
 
 </details>
 
@@ -14883,22 +14889,22 @@ In determining the base rate in relation to a person in respect of any period th
 
 (1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) Threshold A is $218,423 and applies to every resident assessed as requiring care—
+(2) Threshold A is $218,598 and applies to every resident assessed as requiring care—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a resident assessed as requiring care; or
 - (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-(3) Threshold B is $119,614 and applies to every resident assessed as requiring care—
+(3) Threshold B is $119,709 and applies to every resident assessed as requiring care—
 
 - (a) whose spouse or partner is not a resident assessed as requiring care; and
 - (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 1 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Schedule 27 Part 1 clause 1(2): amended, on 1 July 2014, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
-- Schedule 27 Part 1 clause 1(3): amended, on 1 July 2014, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Schedule 27 clause 1(2): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/100-social-security-long-term-residential-care-amendment-regulations-no-2-2015.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015 (LI 2015/100).
+- Schedule 27 clause 1(3): amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/100-social-security-long-term-residential-care-amendment-regulations-no-2-2015.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015 (LI 2015/100).
 
 </details>
 
@@ -14912,7 +14918,7 @@ In determining the base rate in relation to a person in respect of any period th
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 1 clause 2: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
+- Schedule 27 clause 2: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
 
 </details>
 
@@ -14924,7 +14930,7 @@ The effect of making an election under [clause 2](#DLM367452) is that the person
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 1 clause 3: amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
+- Schedule 27 clause 3: amended, on 1 July 2005, by section 7 of the Social Security Amendment Act 2005 (2005 No 21).
 
 </details>
 
@@ -14959,12 +14965,12 @@ For the purpose of a means assessment as to assets conducted under [section 146]
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 2 clause 4 **assets**: amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 clause 4 **assets** paragraph (c): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (e): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
-- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
-- Schedule 27 Part 2 clause 4 **exempt assets** paragraph (ea)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 clause 4 **assets**: amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 4 **assets** paragraph (c): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 4 **exempt assets** paragraph (e): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Schedule 27 clause 4 **exempt assets** paragraph (ea): inserted, on 1 December 2006, by [section 231](../2006/40-kiwisaver-act-2006.md#DLM379482) of the KiwiSaver Act 2006 (2006 No 40).
+- Schedule 27 clause 4 **exempt assets** paragraph (ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 27 clause 4 **exempt assets** paragraph (ea)(ii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 
 </details>
 
@@ -15006,16 +15012,16 @@ but does not include the following:
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 3 clause 5 **income** paragraph (a): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income** paragraph (c): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income** paragraph (d): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2014, by [regulation 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2014, by [regulation 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
-- Schedule 27 Part 3 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2014, by [regulation 3(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
-- Schedule 27 Part 3 clause 5 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income** paragraph (a): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income** paragraph (c): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income** paragraph (d): replaced, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income** paragraph (e): repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income** paragraph (i): amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income-from-assets exemption**: replaced, on 22 November 2006, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (a): amended, on 1 July 2014, by [regulation 3(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (b): amended, on 1 July 2014, by [regulation 3(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 clause 5 **income-from-assets exemption** paragraph (c): amended, on 1 July 2014, by [regulation 3(3)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/154-social-security-long-term-residential-care-amendment-regulations-no-2-2014.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2014 (LI 2014/154).
+- Schedule 27 clause 5 **personal allowance**: repealed, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
 
@@ -15039,7 +15045,7 @@ The weekly contribution payable by a person whose income is assessed is the pers
 
 <details><summary>Amendment history</summary>
 
-- Schedule 27 Part 3 clause 8: amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
+- Schedule 27 clause 8: amended, on 22 November 2006, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/67-social-security-long-term-residential-care-amendment-act-2006.md) of the Social Security (Long-term Residential Care) Amendment Act 2006 (2006 No 67).
 
 </details>
 
@@ -17037,6 +17043,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 3](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222926)
+
+[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/100-social-security-long-term-residential-care-amendment-regulations-no-2-2015.md) (LI 2015/100)
 
 [Social Security Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) (2015 No 41)
 
