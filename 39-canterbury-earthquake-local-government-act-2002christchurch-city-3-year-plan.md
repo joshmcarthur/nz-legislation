@@ -10,7 +10,9 @@ gazetted: "2013-03-21"
 
 # Canterbury Earthquake (Local Government Act 2002—Christchurch City 3-Year Plan) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/39-canterbury-earthquake-local-government-act-2002christchurch-city-3-year-plan.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/39-canterbury-earthquake-local-government-act-2002christchurch-city-3-year-plan.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/39-canterbury-earthquake-local-government-act-2002christchurch-city-3-year-plan.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/39/en/2013-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/39-canterbury-earthquake-local-government-act-2002christchurch-city-3-year-plan.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/39-canterbury-earthquake-local-government-act-2002christchurch-city-3-year-plan.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/39-canterbury-earthquake-local-government-act-2002christchurch-city-3-year-plan.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/39/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,18 @@ Jerry Mateparae, Governor-General
 At Wellington this 18th day of March 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Local Government Act 2002—Christchurch City 3-Year Plan) Order 2013: revoked, on 1 July 2015, by [clause 13](#DLM5081931).
+
+</details>
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -57,7 +71,7 @@ This order comes into force on 22 March 2013.
 
 **special consultative procedure** has the same meaning as in [section 83](../../../act/public/2002/84-local-government-act-2002.md#DLM172328) of the Act.
 
-(2) The modifications to the [Act](../../../act/public/2002/84-local-government-act-2002.md#DLM170872) and the [Amendment Act](../../../act/public/2010/124-local-government-act-2002-amendment-act-2010.md#DLM2922402) made by this order do not affect the text of the Act or the Amendment Act, but require them to be read as if they had been amended in the manner indicated in this order.
+(2) The modifications to the Act and the Amendment Act made by this order do not affect the text of the Act or the Amendment Act, but require them to be read as if they had been amended in the manner indicated in this order.
 
 ### 3-Year Plan instead of long-term plan
 
@@ -97,7 +111,7 @@ This order comes into force on 22 March 2013.
 
 (7) Anything done by the council, before the commencement of this order, in relation to the 3-Year Plan is to be treated as having been done in accordance with this order if, had it been done after the commencement of this order, it would have been done in accordance with this order.
 
-(8) To avoid doubt, the 3-Year Plan is not a long-term plan for the purposes of the [Act](../../../act/public/2002/84-local-government-act-2002.md#DLM170872).
+(8) To avoid doubt, the 3-Year Plan is not a long-term plan for the purposes of the Act.
 
 <a id="DLM5081918"></a>
 
@@ -222,7 +236,7 @@ Michael Webster,<br>for Clerk of the Executive Council.
 
 This order, which comes into force on 22 March 2013 and is revoked on the close of 30 June 2015, applies to the Christchurch City Council.
 
-This order should be read together with the Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011 Amendment Order 2013 which amends the [Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/402-canterbury-earthquake-local-government-act-2002-order-no-2-2011.md) (the **2011 order**) to remove the Christchurch City Council from the local authorities that that order applies to. That order deals with long-term plans, annual plans, and annual reports of the Christchurch City Council, the Canterbury Regional Council, the Selwyn District Council, and the Waimakariri District Council.
+This order should be read together with the [Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011 Amendment Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/40-canterbury-earthquake-local-government-act-2002-order-no-2-2011-amendment-order.md) which amends the [Canterbury Earthquake (Local Government Act 2002) Order (No 2) 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/402-canterbury-earthquake-local-government-act-2002-order-no-2-2011.md) (the **2011 order**) to remove the Christchurch City Council from the local authorities that that order applies to. That order deals with long-term plans, annual plans, and annual reports of the Christchurch City Council, the Canterbury Regional Council, the Selwyn District Council, and the Waimakariri District Council.
 
 This order applies only to the Christchurch City Council (the **council**) and provides as follows:
 
@@ -271,8 +285,24 @@ This clause, which is similar to [clause 10](https://github.com/joshmcarthur/nz-
 
 This Order in Council is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 March 2013.
 
-This order is administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Local Government Act 2002—Christchurch City 3-Year Plan) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Canterbury Earthquake (Local Government Act 2002—Christchurch City 3-Year Plan) Order 2013 (SR 2013/39): [clause 13](#DLM5081931)
