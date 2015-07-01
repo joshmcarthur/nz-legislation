@@ -9,9 +9,9 @@ assent: "2008-03-13"
 
 # Limited Partnerships Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2015-05-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/1-limited-partnerships-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/1-limited-partnerships-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/1/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 29 May 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 13 March 2008
 
@@ -1077,12 +1077,18 @@ A person who searches a register for personal information for a purpose that is 
 (3) The description of the registered office must—
 
 - (a) state the address of the registered office; and
-- (b) if the registered office is at the offices of any firm of chartered accountants or lawyers, or at the offices of any other person, state—
+- (b) if the registered office is at the offices of any firm of accountants or lawyers, or at the offices of any other person, state—
   - (i) that the registered office of the limited partnership is at the offices of that firm or person; and
   - (ii) particulars of the location in any building of those offices; or
 - (c) if the registered office is not at the offices of a firm or person referred to in paragraph (b) but is located in a building occupied by persons other than the limited partnership, state particulars of its location in the building.
 
 1993 No 105 [s 186](../1993/105-companies-act-1993.md#DLM320858)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(3)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM1139225"></a>
 
@@ -1141,10 +1147,16 @@ A person who searches a register for personal information for a purpose that is 
 (4) The description of the address for service must state that it is at the registered office of the limited partnership or, if it is at another place, must—
 
 - (a) state the address of that place; and
-- (b) if the address for service is at the offices of any firm of chartered accountants or lawyers, or the offices of any other person, state—
+- (b) if the address for service is at the offices of any firm of accountants or lawyers, or the offices of any other person, state—
   - (i) that the address for service of the limited partnership is at the offices of that firm or person; and
   - (ii) particulars of the location in any building of those offices; or
 - (c) if the address for service is not at the offices of a firm or person referred to in paragraph (b) but is located in a building occupied by persons other than the limited partnership, state particulars of its location in the building.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(4)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM1139228"></a>
 
@@ -1394,7 +1406,7 @@ The general partners of a large limited partnership, or of a limited partnership
 
 (3) The annual return must be dated as at a day within the month during which the return is required to be delivered to the Registrar and the information required to be contained in it must be compiled as at that date.
 
-(4) The annual return must be signed by a general partner of the limited partnership or by a lawyer or chartered accountant authorised for that purpose.
+(4) The annual return must be signed by a general partner of the limited partnership or by a lawyer or qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013) authorised for that purpose.
 
 (5) On registration of a limited partnership under this Act, the Registrar must allocate a month to the limited partnership for the purposes of this section.
 
@@ -1412,6 +1424,7 @@ The general partners of a large limited partnership, or of a limited partnership
 
 - Section 76(1): amended, on 1 September 2014, by [section 13(1)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156129) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
 - Section 76(2): repealed, on 1 September 2014, by [section 13(2)](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156129) of the Limited Partnerships Amendment Act 2014 (2014 No 47).
+- Section 76(4): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 76(9): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -2919,6 +2932,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 [Limited Partnerships Amendment Act 2014](../2014/47-limited-partnerships-amendment-act-2014.md#DLM6156101) (2014 No 47)
 
