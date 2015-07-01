@@ -10,7 +10,9 @@ gazetted: "2013-09-12"
 
 # Resource Management (Forms, Fees, and Procedure for Auckland Combined Plan) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/386-resource-management-forms-fees-and-procedure-for-auckland-combined-plan.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/386-resource-management-forms-fees-and-procedure-for-auckland-combined-plan.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/386-resource-management-forms-fees-and-procedure-for-auckland-combined-plan.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/386/en/2013-09-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/386-resource-management-forms-fees-and-procedure-for-auckland-combined-plan.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/386-resource-management-forms-fees-and-procedure-for-auckland-combined-plan.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/386-resource-management-forms-fees-and-procedure-for-auckland-combined-plan.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/386/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 9th day of September 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for the Environment.
 
 Pursuant to [section 119](../../../act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM5600654) of the Local Government (Auckland Transitional Provisions) Act 2010 and [section 360(1)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -409,7 +417,7 @@ If you make your submission by electronic means, the email address from which yo
   You must bring with you and produce the following papers, documents, records, or things: \[*specify details*\].
 
 - (6) This summons is issued on behalf of \[*name*\].
-- (7) You are entitled to receive from \[*name of party on whose behalf summons is issued*\] witness fees, allowances, and travelling expenses according to the scales prescribed by regulations made under the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742).
+- (7) You are entitled to receive from \[*name of party on whose behalf summons is issued*\] witness fees, allowances, and travelling expenses according to the scales prescribed by regulations made under the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902).
 - (8) If you fail to attend in accordance with this summons, you commit an offence under [section 338(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239038) of the Resource Management Act 1991 and you may be liable to a fine under [section 339(3)](../../../act/public/1991/69-resource-management-act-1991.md#DLM239042) of that Act.
 
 Date:
@@ -433,6 +441,12 @@ Before me: \[*name, signature*\]
 |  |
 | --- |
 | \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 4: amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md) of the Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104).
+
+</details>
 
 <a id="DLM5605594"></a>
 
@@ -750,16 +764,24 @@ Contact person: \[*name and designation, if applicable*\]
 
 Martin Bell,<br>for Clerk of the Executive Council.
 
-<a id="DLM5605938"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on the day after the date of their notification in the *Gazette*, specify forms to be used in relation to the preparation of the Auckland combined plan. For the forms that are to be lodged with the Environment Court, the regulations also specify service and notice requirements and the filing fee.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 September 2013.
 
-These regulations are administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Resource Management (Forms, Fees, and Procedure for Auckland Combined Plan) Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
