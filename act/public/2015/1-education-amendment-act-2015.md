@@ -9,11 +9,19 @@ assent: "2015-02-12"
 
 # Education Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/1-education-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/1-education-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/1/en/2015-02-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/1-education-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/1-education-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/1/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2015
 
 **Assent:** 12 February 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Education.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,6 +44,12 @@ This Act is the Education Amendment Act 2015.
 
 (3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50 brought into force, on 1 July 2015, by the [Education Amendment Act 2015 Commencement Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/105-education-amendment-act-2015-commencement-order-2015.md) (LI 2015/105).
+
+</details>
+
 <a id="DLM5989020"></a>
 
 #### 3 Principal Act
@@ -48,11 +62,11 @@ OIC LI 2015/105 2015-07-01
 
 Applies to sections 6, 39(2), 40, 41(2), 41(3), and 42 to 50. See section 2(1)
 
-2016-09-01
+OIC LI 2016/43 2016-07-01
 
 [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
-Unless earlier brought into force by OIC. Applies to sections 24 to 29. See section 2(1)
+Applies to sections 24 to 29. See section 2(1)
 
 2015-02-13
 
@@ -225,8 +239,6 @@ Replace [sections 171](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 > - (aa) has, after the commencement of section 7 of the Education Amendment Act 2015, been removed as a member of the council of some other institution; or
 
-.
-
 <a id="DLM5989038"></a>
 
 #### 9 Section 176 replaced (Casual vacancies)
@@ -375,8 +387,6 @@ In [section 178(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 > - (ia) any of the matters stated in section 171C:
 
-.
-
 <a id="DLM5989051"></a>
 
 #### 14 Sections 222AB, 222AC, 222AE, 222AH, and 222AI repealed
@@ -402,8 +412,6 @@ Repeal [sections 222AB](https://github.com/joshmcarthur/nz-legislation/blob/guid
 (1) After [section 233D(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
 > - (ba) if it is satisfied on reasonable grounds that the establishment has failed or refused to comply with any relevant duties or obligations under this Act, including, but not limited to, the obligations relating to student fee protection; or
-
-.
 
 (2) In [section 233D(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), after “registration”, insert “under this section”.
 
@@ -454,8 +462,6 @@ In [section 234C(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 >   - (ii) any other day that the establishment permits the student to begin attendance:
 > - (b) in relation to a domestic student who, before 1 January 2015, is enrolled in a programme or part of a programme, or enrolled in a training scheme, the 7 days after the first day of the programme or scheme for which the attendance of the student at the establishment is required
 
-.
-
 <a id="DLM5989063"></a>
 
 #### 20 Section 234E amended (Student fees must be deposited with independent trustee)
@@ -485,8 +491,6 @@ Replace [section 235B(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob
 >   - (i) the end of the period within which an international student may withdraw from a programme or training scheme of 3 months' duration or more and be entitled to a refund under that section; or
 >   - (ii) a means by which the end of that period may be calculated or ascertained; and
 
-.
-
 <a id="DLM5989067"></a>
 
 #### 23 Section 236A amended (Duties of private training establishments to maintain student records)
@@ -496,8 +500,6 @@ Replace [section 236A(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob
 > - (a) keep accurate enrolment and academic records for each student enrolled in—
 >   - (i) a programme or training scheme provided by the establishment; or
 >   - (ii) standards-based study or training provided by the establishment through a consent to assess against standards granted under section 252; and
-
-.
 
 ### International students
 
@@ -647,8 +649,6 @@ After subsection (1)(b), insert:
 
 > - (ba) the funding of the operation of the International Student Contract Dispute Resolution Scheme provided for by section 238J:
 
-.
-
 <a id="DLM5989098"></a>
 
 #### 29 New sections 238J to 238M inserted
@@ -747,8 +747,6 @@ In [section 251A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/a
 
 > - (pa) prescribing the quality assurance requirements for tertiary education bodies in respect of whom the Authority grants approvals or consents under this Part:
 > - (pb) prescribing the types of programmes and training schemes that are exempt from the requirements specified in section 234E(1):
-
-.
 
 (2) After [section 253(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), insert:
 
@@ -2482,20 +2480,20 @@ Unless earlier brought into force by OIC. See section 2(1)
 > - (a) the Education Council's performance of its functions or exercise of its powers; or
 > - (b) an arrangement, agreement, or contract made or entered into, or proposed to be entered into, by the Education Council.
 
-**Legislative history**
+**Reprints notes**
 
-2014-03-10 Introduction (Bill 193–1)
+### 1 General
 
-2014-03-13 First reading and referral to Education and Science Committee
+This is a reprint of the Education Amendment Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-07-14 Reported from Education and Science Committee (Bill 193–2)
+### 2 Legal status
 
-2014-11-26 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-12-02 Committee of the whole House (Bill 193–3)
+### 3 Editorial and format changes
 
-2015-02-10 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2015-02-12 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Education.
+[Education Amendment Act 2015 Commencement Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/105-education-amendment-act-2015-commencement-order-2015.md) (LI 2015/105)
