@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (Costs) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2014-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 February 2014
+**Version as at:** 1 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -69,7 +69,8 @@ These regulations come into force on 1 July 2010.
 **biosecurity adviser** means a person whose role includes—
 
 - (a) issuing permits required under import health standards; or
-- (b) approving transitional and containment facilities and their operators
+- (b) approving transitional and containment facilities and their operators; or
+- (c) undertaking risk assessment of any goods, craft, or people arriving at the border
 
 **cleared** means given a clearance, under [section 26](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315292) of the Act, for the entry of goods into New Zealand
 
@@ -113,6 +114,13 @@ These regulations come into force on 1 July 2010.
 
 (2) In these regulations, a term or expression used that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **biosecurity adviser** paragraph (b): amended, on 1 July 2015, by [regulation 4(1)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467208) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 3(1) **biosecurity adviser** paragraph (c): inserted, on 1 July 2015, by [regulation 4(2)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467208) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
+
 ### General provisions
 
 <a id="DLM5943601"></a>
@@ -135,9 +143,15 @@ Costs payable under these regulations must be paid, on demand, to the Director-G
 
 <a id="DLM3000552"></a>
 
-#### 5 Costs inclusive of GST
+#### 5 Costs exclusive of GST
 
-Costs payable under these regulations are inclusive of goods and services tax.
+Costs payable under these regulations are exclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 1 July 2015, by [regulation 5](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467211) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
 
 <a id="DLM3000553"></a>
 
@@ -155,9 +169,20 @@ Costs payable under these regulations are inclusive of goods and services tax.
 - (b) waiting time, under [regulation 9](#DLM3000558):
 - (c) call-outs, under [regulation 10](#DLM3000559).
 
-(3) Costs payable for the activities specified in items 13 and 15 of the [Schedule](#DLM3000565) are, if an inspector requires, payable in advance of the activities being carried out.
+(3) The Director-General may require that,—
+
+- (a) for any activities specified in any item in the [Schedule](#DLM3000565) where the costs are either hourly charges or actual and reasonable costs,—
+  - (i) the amount of costs estimated by him or her be paid before the activities are carried out; and
+  - (ii) after the activities are carried out, there be a reconciliation followed by an appropriate payment or refund:
+- (b) for the activities specified in any item in the [Schedule](#DLM3000565) where the costs are fixed, the costs be paid in advance of the activities being carried out.
 
 (4) This regulation is subject to [regulation 12](#DLM3000562) (which relates to waiver of costs).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(3): replaced, on 1 July 2015, by [regulation 6](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467213) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
 
 ### Calculation of costs
 
@@ -180,25 +205,45 @@ Costs payable under these regulations are inclusive of goods and services tax.
 
 (1) Travel costs are payable for an activity that requires an inspector or a biosecurity adviser to leave his or her base or, in the case of a call-out under regulation 10, any other place.
 
-(2) Travel costs are—
+(2) Travel costs for a general inspector or a biosecurity adviser are—
 
-- (a) $72 for an activity at a site that is 10 km radius or less from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
-- (b) $100 for an activity at a site that is more than 10 km radius, but not more than 25 km radius, from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
-- (c) $163 for an activity at a site that is more than 25 km radius, but not more than 50 km radius, from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
+- (a) $34.86 for an activity at a site that is 4 km radius or less from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
+- (ab) $70.75 for an activity at a site that is more than 4 km radius, but not more than 10 km radius, from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
+- (b) $109.24 for an activity at a site that is more than 10 km radius, but not more than 25 km radius, from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
+- (c) $149.19 for an activity at a site that is more than 25 km radius, but not more than 50 km radius, from the base (or an equal share of that cost if more than 1 activity is carried out at the same site):
 - (d) to be calculated in accordance with subclause (3) for an activity at a site that is more than 50 km radius from the base.
 
 (3) Travel costs for an activity at a site that is more than 50 km radius from the inspector's or the biosecurity adviser's base must be calculated by adding together—
 
 - (a) costs calculated at the applicable hourly rate for the time that the inspector or biosecurity adviser has spent away from his or her base (or an equal share of that time if the activity is carried out at more than 1 site); and
-- (b) costs at the rate of 69 cents per kilometre for the distance travelled by the inspector or biosecurity adviser (or an equal share of that distance if the activity is carried out at more than 1 site); and
+- (b) costs at the rate of 67 cents per kilometre for the distance travelled by the inspector or biosecurity adviser (or an equal share of that distance if the activity is carried out at more than 1 site); and
 - (c) any actual and reasonable costs associated with the activity, including accommodation, airfares, and meals (or an equal share of those associated costs if the activity is carried out at more than 1 site).
 
-(4) The hourly rate for travel costs for an inspector or a biosecurity adviser is $100.
+(4) The hourly rate for travel costs for a general inspector or a biosecurity adviser is $102.27.
+
+(4A) The hourly rates for travel costs for a veterinary inspector are—
+
+- (a) $186.30 for a veterinary inspector working at 1 times his or her hourly rate:
+- (b) $252.17 for a veterinary inspector working at 1.5 times his or her hourly rate:
+- (c) $318.04 for a veterinary inspector working at 2 times his or her hourly rate.
 
 (5) Travel costs are payable—
 
 - (a) by the person, specified in the fourth column of the [Schedule](#DLM3000565), responsible for paying the costs of the activity; and
 - (b) in addition to any other costs required to be paid under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(2): amended, on 1 July 2015, by [regulation 7(1)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(2)(a): replaced, on 1 July 2015, by [regulation 7(2)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(2)(ab): inserted, on 1 July 2015, by [regulation 7(2)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(2)(b): amended, on 1 July 2015, by [regulation 7(3)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(2)(c): amended, on 1 July 2015, by [regulation 7(4)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(3)(b): amended, on 1 July 2015, by [regulation 7(5)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(4): replaced, on 1 July 2015, by [regulation 7(6)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 8(4A): inserted, on 1 July 2015, by [regulation 7(6)](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467214) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
 
 <a id="DLM3000558"></a>
 
@@ -214,12 +259,21 @@ Costs payable under these regulations are inclusive of goods and services tax.
 - (a) for each inspector or biosecurity adviser involved in the activity; and
 - (b) for the time each inspector or biosecurity adviser spends in waiting for the goods to become available.
 
-(3) The hourly rate for waiting-time costs for an inspector or a biosecurity adviser is $100.
+(3) The hourly rates for waiting-time costs are—
+
+- (a) $102.27 for a general inspector or a biosecurity adviser:
+- (b) $186.30 for a veterinary inspector.
 
 (4) Waiting-time costs are payable—
 
 - (a) by the person, specified in the fourth column of the [Schedule](#DLM3000565), responsible for paying the costs of the activity; and
 - (b) in addition to any other costs required to be paid under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3): replaced, on 1 July 2015, by [regulation 8](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467215) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
 
 <a id="DLM3000559"></a>
 
@@ -234,15 +288,70 @@ Costs payable under these regulations are inclusive of goods and services tax.
 
 (3) The hourly rates for call-out costs are—
 
-- (a) $114 for an inspector or a biosecurity adviser working at 1.5 times his or her hourly rate:
-- (b) $128 for an inspector or a biosecurity adviser working at 2 times his or her hourly rate.
+- (a) $116.16 for a general inspector or a biosecurity adviser working at 1.5 times his or her hourly rate:
+- (b) $130.05 for a general inspector or a biosecurity adviser working at 2 times his or her hourly rate.
 
-(4) The daily rate for call-out costs on a public holiday is $224 per day in addition to the applicable hourly rate in subclause (3)(a) or (b).
+(4) The hourly rates for call-out costs for a veterinary inspector are—
+
+- (a) $252.17 for a veterinary inspector working at 1.5 times his or her hourly rate:
+- (b) $318.04 for a veterinary inspector working at 2 times his or her hourly rate.
+
+(4A) The daily rate for call-out costs on a public holiday are—
+
+- (a) $222.28 per day, in addition to the applicable hourly rate in subclause (3)(a) or (b), for a general inspector or a biosecurity adviser:
+- (b) $845.13 per day, in addition to the applicable hourly rate in subclause (4)(a) or (b), for a veterinary inspector.
 
 (5) Call-out costs are payable—
 
 - (a) by the person, specified in the fourth column of the [Schedule](#DLM3000565), responsible for paying the costs of the activity; and
 - (b) in addition to any other costs required to be paid under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): replaced, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 10(4): replaced, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+- Regulation 10(4A): inserted, on 1 July 2015, by [regulation 9](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467216) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
+
+<a id="DLM6526926"></a>
+
+#### 10A Incidental and additional costs
+
+The Director-General may require payment of the Ministry’s actual and reasonable costs, including actual and reasonable incidental and additional costs incurred in connection with any matters for which costs are prescribed by these regulations, including—
+
+- (a) the costs of any external review, expert review, notification, product testing, travel, or accommodation:
+- (b) disbursements incurred by the Ministry for the performance or exercise of any functions, powers, or duties referred to in the [Schedule](#DLM3000565).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10A: inserted, on 1 July 2015, by [regulation 10](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467217) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
+
+<a id="DLM6526927"></a>
+
+#### 10B Work done by veterinary inspectors outside standard working hours
+
+(1) This regulation applies to work and related travel of a veterinary inspector for any activity prescribed in the second column of the [Schedule](#DLM3000565) while working at 1.5 times or 2 times his or her hourly rate.
+
+(2) If this regulation applies,—
+
+- (a) any related travel costs that would otherwise be payable under [regulation 8](#DLM3000557) are instead payable at the applicable rate set out in subclause (3):
+- (b) any costs that would otherwise be payable at a rate prescribed by the [Schedule](#DLM3000565) are instead payable at the applicable rate set out in subclause (3).
+
+(3) The hourly rates for the work or travel costs are—
+
+- (a) $252.17 for a veterinary inspector working at 1.5 times his or her hourly rate:
+- (b) $318.04 for a veterinary inspector working at 2 times his or her hourly rate.
+
+(4) However, this regulation does not apply to any costs to which [regulation 10](#DLM3000559) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10B: inserted, on 1 July 2015, by [regulation 10](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467217) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
 
 ### Other provisions
 
@@ -302,54 +411,67 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 
 [r 6](#DLM3000553)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: replaced, on 1 July 2015, by [regulation 11](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467220) of the Biosecurity (Costs) Amendment Regulations 2015 (LI 2015/90).
+
+</details>
+
 | **Item** | **Function, power, or duty for which costs are payable** |  | **Costs** | **Costs payable by** |
 | --- | --- | --- | --- | --- |
 | *Inspection of goods generally* |  |  |  |  |
-| 1 | Inspection of goods (except goods imported for the personal use of the importer) for the purpose of ascertaining whether those goods should be cleared |  | $100 per hour for each inspector involved | Importer |
+| 1 | Inspection of goods (except goods imported for the personal use of the importer) for the purpose of ascertaining whether those goods should be cleared |  | $102.27 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Importer |
 | *Tests, examinations, and treatment of goods that harbour or may harbour organisms* |  |  |  |  |
-| 2 | Tests, examinations, and treatments of imported goods, that harbour, or may harbour, an organism, that are—<br>- (a) carried out by the Ministry; and<br>- (b) necessary to identify the organism, so as to enable an inspector to decide whether the goods should—<br>- (i) be cleared; or<br>- (ii) be moved from a transitional facility to a containment facility; or<br>- (iii) continue to be held in a transitional or containment facility (as the case may be) |  | $100 per hour for each inspector involved; and actual and reasonable costs of the tests, examinations, and treatments | Importer |
+| 2 | Tests, examinations, and treatments of imported goods, that harbour, or may harbour, an organism, that are—<br>- (a) carried out by the Ministry; and<br>- (b) necessary to identify the organism, so as to enable an inspector to decide whether the goods should—<br>- (i) be cleared; or<br>- (ii) be moved from a transitional facility to a containment facility; or<br>- (iii) continue to be held in a transitional or containment facility (as the case may be) |  | $102.27 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved; and actual and reasonable costs of the tests, examinations, and treatments | Importer |
 | *Inspection of motor cycles, mopeds, and motor vehicles at ports approved as places of first arrival* |  |  |  |  |
-| 3 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor cycle or moped carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $16 per motor cycle or moped | Importer |
-| 4 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor vehicle having a gross laden weight not exceeding 3 500 kg (other than a motor cycle or moped) carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $40.50 per motor vehicle | Importer |
-| 5 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor vehicle having a gross laden weight exceeding 3 500 kg carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $57 per motor vehicle | Importer |
+| 3 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor cycle or moped carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $18.08 per motor cycle or moped | Importer |
+| 4 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor vehicle having a gross laden weight not exceeding 3 500 kg (other than a motor cycle or moped) carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $49.53 per motor vehicle | Importer |
+| 5 | Inspection, and each re-inspection after treatment, of a consignment of a single used motor vehicle having a gross laden weight exceeding 3 500 kg carried out at ports approved as places of first arrival under [section 37](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315317) of the Act for the purpose of ascertaining whether the consignment should be cleared |  | $60.79 per motor vehicle | Importer |
 | *Inspection of unaccompanied goods imported for personal use* |  |  |  |  |
-| 6 | Inspection of unaccompanied goods imported for personal use of the importer for the purpose of ascertaining whether those goods should be cleared |  | $25 for 1 item | Importer |
-|  |  | $50 for 2 to 4 items |  |  |
-|  |  | $100 for 5 to 12 items |  |  |
-|  |  | $130 for 13 to 20 items |  |  |
-|  |  |  | $155 for 21 to 28 items |  |
-|  |  |  | $180 for 29 to 36 items |  |
-|  |  |  | $25 for each block or part block of 8 items exceeding 36 items |  |
+| 6 | Inspection of unaccompanied goods imported for personal use of the importer for the purpose of ascertaining whether those goods should be cleared |  | $25.57 for 1 item | Importer |
+|  |  | $51.13 for 2 to 4 items |  |  |
+|  |  | $102.27 for 5 to 12 items |  |  |
+|  |  | $132.95 for 13 to 20 items |  |  |
+|  |  |  | $158.52 for 21 to 28 items |  |
+|  |  |  | $184.08 for 29 to 36 items |  |
+|  |  |  | $25.57 for each block or part block of 8 items exceeding 36 items |  |
 | *Inspection of goods not prescribed elsewhere in Schedule* |  |  |  |  |
-| 7 | Inspection, and each re-inspection after treatment of any goods (except accompanied goods imported for the personal use of the importer) that are required to be inspected under the Act for the purpose of ascertaining whether the goods should be cleared, and for which costs are not prescribed elsewhere in the [Schedule](#DLM3000565) |  | $100 per hour for each inspector involved | Importer |
+| 7 | Inspection, and each re-inspection after treatment of any goods (except accompanied goods imported for the personal use of the importer) that are required to be inspected under the Act for the purpose of ascertaining whether the goods should be cleared, and for which costs are not prescribed elsewhere in this Schedule |  | $102.27 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Importer |
 | *Monitoring controls on new organisms and inspection of animals, animal material, or plants* |  |  |  |  |
-| 8 | Monitoring controls on new organisms in containment facilities |  | $100 per hour for each inspector involved | Person holding an approval (issued under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)) to import the organism into containment, or to hold the organism in containment; or (where there is no approval) the importer or owner of the organism or the goods that harbour the organism |
-|  |  | $96.10 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is a member of the European Community |  |  |
-| 9 | Inspection of an animal that is intended to be cleared, or directed to a transitional or containment facility, on arrival |  | $100 per hour for each inspector involved in inspecting an animal imported from a country that is not a member of the European Community | Importer |
-|  |  | $28.70 per animal imported directly from a country that is a member of the European Community |  |  |
-|  |  |  | $40 per pet animal imported from a country that is not a member of the European Community |  |
+| 8 | Monitoring controls on new organisms in containment facilities |  | $102.27 per hour for each general inspector involved | Person holding an approval (issued under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)) to import the organism into containment, or to hold the organism in containment; or (where there is no approval) the importer or owner of the organism or the goods that harbour the organism |
+|  |  | $94.38 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from Switzerland or a country that is a member of the European Community |  |  |
+|  |  | $186.30 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is not Switzerland and is not a member of the European Community |  |  |
+| 9 | Inspection of an animal that is intended to be cleared, or directed to a transitional or containment facility, on arrival |  | $102.27 per hour for each general inspector involved in inspecting an animal or animal material from a country that is not Switzerland and is not a member of the European Community | Importer |
+|  |  | $186.30 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is not Switzerland and is not a member of the European Community |  |  |
+|  |  | $28.19 per animal imported directly from Switzerland or a country that is a member of the European Community |  |  |
+|  |  |  | $49.61 per pet animal imported from a country that is not Switzerland and is not a member of the European Community |  |
 |  |  |  | No fee applies in relation to an assistance animal imported from any country, if the animal is accompanying a person who requires animal assistance |  |
-| 10 | Inspection of an animal that—<br>- (a) is on board a craft within New Zealand territory; and<br>- (b) is not intended to be cleared |  | $100 per hour for each inspector involved | Operator of craft |
-| 11 | Inspection and monitoring of an animal or plant held in a transitional or containment facility for the purpose of ascertaining whether the animal should—<br>- (a) be cleared; or<br>- (b) be moved from a transitional facility to a containment facility; or<br>- (c) continue to be held in a transitional or containment facility, as the case may be |  | $100 per hour for each inspector involved | Importer |
-|  |  | $96.10 per hour for each veterinary inspector involved in inspecting an animal imported directly from a country that is a member of the European Community |  |  |
-| 12 | Inspection of a consignment of animal material (other than fish meal) for the purpose of ascertaining whether it should be cleared |  | $100 per hour for each inspector involved in inspecting a consignment of animal material imported from a country that is not a member of the European Community | Importer |
-|  |  | $28.70 for inspection of documents for each consignment imported directly from a country that is a member of the European Community; and $57.40 for other types of inspection for each consignment imported directly from a country that is a member of the European Community |  |  |
+| 10 | Inspection of an animal that—<br>- (a) is on board a craft within New Zealand territory; and<br>- (b) is not intended to be cleared |  | $102.27 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Operator of craft |
+| 11 | Inspection and monitoring of an animal or plant held in a transitional or containment facility for the purpose of ascertaining whether the animal or a plant should—<br>- (a) be cleared; or<br>- (b) be moved from a transitional facility to a containment facility; or<br>- (c) continue to be held in a transitional or containment facility, as the case may be |  | $102.27 per hour for each general inspector involved | Importer |
+|  |  | $94.38 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from Switzerland or a country that is a member of the European Community |  |  |
+|  |  | $186.30 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is not Switzerland and is not a member of the European Community |  |  |
+| 12 | Inspection of a consignment of animal material (other than fish meal) for the purpose of ascertaining whether it should be cleared |  | $102.27 per hour for each general inspector involved in inspecting a consignment of animal material imported from a country that is not Switzerland and is not a member of the European Community | Importer |
+|  |  | $186.30 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is not Switzerland and is not a member of the European Community |  |  |
+|  |  | $28.19 for inspection of documents for each consignment imported directly from Switzerland or a country that is a member of the European Community |  |  |
+|  |  |  | $56.37 for other types of inspection for each consignment imported directly from Switzerland or a country that is a member of the European Community |  |
 | *Treatment, destruction, or disposal of risk goods* |  |  |  |  |
 | 13 | Treatment, before being cleared, of risk goods imported—<br>- (a) in a person's baggage (whether or not the baggage is accompanied); or<br>- (b) through the mail; or<br>- (c) among personal effects |  | Actual and reasonable costs of treatment; and any costs of packaging, storing, forwarding, and returning the goods before and after treatment | Importer |
 | 14 | Treatment of imported risk goods, other than risk goods specified in item 13 |  | Actual and reasonable costs of treatment; and any costs of packaging, storing, forwarding, and returning the goods before and after treatment | Importer |
 | 15 | Destruction, transportation, re-shipment, or other disposal of goods |  | Actual and reasonable costs of destruction, transportation, re-shipment, or other disposal | Importer |
-| 16 | Supervising, or advising on, destruction, transportation, re-shipment, or other disposal of goods |  | $100 per hour for each inspector and biosecurity adviser involved | Importer |
+| 16 | Supervising, or advising on, destruction, transportation, re-shipment, or other disposal of goods |  | $102.27 per hour for each inspector or biosecurity adviser involved | Importer |
 | *Permits issued under import health standards* |  |  |  |  |
-| 17 | Processing an application for a permit, or amendment to a permit, under import health standards |  | $163 for each application processed | Applicant |
+| 17 | Processing an application for a permit, or amendment to a permit, under import health standards |  | $191.95 for each application processed, plus $102.27 per hour for each biosecurity adviser for processing beyond the first 1.5 hours. | Applicant |
 | *Transitional and containment facilities* |  |  |  |  |
-| 18 | Processing an application for approval of a transitional or containment facility, or a facility operator |  | $100 per hour for each inspector or biosecurity adviser involved | Applicant |
-| 19 | Inspection and compliance auditing of a transitional or containment facility, to ascertain whether it should be approved, or continue to be approved, under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act |  | $100 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
-| 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under section 40 of the Act |  | $100 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
-| 21 | Assessing results obtained from inspection and compliance auditing of a transitional or containment facility, determining whether to confirm that the facility can continue to be approved under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act and, if appropriate, issuing confirmation documentation |  | $160 per annum for each registered facility | Facility operator |
+| 18 | Processing an application for approval of a transitional or containment facility, or a facility operator |  | $887.70 for each application processed, plus $102.27 per hour for each inspector or biosecurity adviser for processing beyond the first 8 hours | Applicant |
+| 19 | Inspection and compliance auditing of a transitional or containment facility, to ascertain whether it should be approved, or continue to be approved, under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act |  | $102.27 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
+| 20 | Investigation and compliance auditing of a facility operator, or proposed operator, to ascertain whether the operator or proposed operator should be approved, or continue to be approved, under [section 40](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315334) of the Act |  | $102.27 per hour for each inspector or biosecurity adviser involved | Applicant or facility operator (as the case may be) |
+| 21 | Assessing results obtained from inspection and compliance auditing of a transitional or containment facility, determining whether to confirm that the facility can continue to be approved under [section 39](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315329) of the Act and, if appropriate, issuing confirmation documentation<br>Development and maintenance of facility and operator administrative systems and processes, including legal and finance (invoicing) systems<br>Development and maintenance of databases and registers<br>Dealing with general and technical enquiries, including time spent in sourcing requested information and undertaking required research |  | $298.05 per annum for each registered facility | Facility operator |
 | *Auditing a ruminant protein control programme* |  |  |  |  |
-| 22 | Investigation and compliance auditing of a ruminant protein control programme under regulation 7A of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $149.60 per hour for each inspector or authorised person involved who is employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or who is an agent of, or contracted to, the Ministry | Operator |
+| 22 | Investigation and compliance auditing of a ruminant protein control programme under [regulation 7A](../1999/410-biosecurity-ruminant-protein-regulations-1999.md#DLM3858814) of the Biosecurity (Ruminant Protein) Regulations 1999 |  | $186.30 per hour for each inspector or authorised person involved who is employed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) or who is an agent of, or contracted to, the Ministry | Operator |
 | *Functions, powers, and duties not prescribed elsewhere in Schedule* |  |  |  |  |
-| 23 | Performing a function, power, or duty—<br>- (a) required to be undertaken under the Act or regulations made under the Act; and<br>- (b) not prescribed elsewhere in the Schedule |  | $100 per hour for each inspector and biosecurity adviser involved | Person whose actions result in the function being required |
+| 23 | Performing or exercising a function, power, or duty—<br>- (a) required to be undertaken under the Act or regulations made under the Act; and<br>- (b) not prescribed elsewhere in this schedule |  | \$102.27 per hour for each general inspector or biosecurity adviser involved<br>\$186.30 per hour for each veterinary inspector involved | Person whose actions result in the function, power, or duty being required |
+| 24 | Carrying out an activity relating to equivalences or Chief Technical Officer directions due to an individual or company’s non-compliance with import health standards or other import regulations, or providing advice, beyond an initial 15-minute period, to an importer in relation to the importation of goods |  | $102.27 per hour for each biosecurity adviser involved | Importer |
+| 25 | Technical staff providing support for the delivery of specialist services |  | $155.00 per hour, in 15-minute increments, plus actual and reasonable costs incurred | Person whose actions result in the function being required |
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -372,5 +494,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Costs) Amendment Regulations 2015](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467200) (LI 2015/90)
 
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(2)](../../../act/public/2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564)
