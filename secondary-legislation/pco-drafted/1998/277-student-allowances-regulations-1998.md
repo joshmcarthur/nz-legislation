@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 July 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -48,6 +48,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **accommodation benefit** means an accommodation benefit continued by [regulation 3(c)](#DLM259987)
 
+**accommodation supplement** means an accommodation supplement under [section 61EA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+
 **the Act** means the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)
 
 **appeal** means an appeal under [section 305](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Act
@@ -71,7 +73,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **dependent student**, in relation to a parent whose income is being assessed, means a child of that parent—
 
-- (a) who is attending a full-time course at tertiary provider or a secondary school; and
+- (a) who is attending a full-time course at a tertiary provider or a secondary school; and
 - (b) who is not younger than 16 on 31 December in the year before the year of application and is not older than 23 on 1 January in the year of application; and
 - (c) who has not been awarded an independent circumstances grant; and
 - (d) in respect of whom an orphan's benefit is not paid; and
@@ -183,7 +185,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **spousal or partner's income**, in relation to any student, means the personal income of the spouse or partner of that student which is derived in New Zealand and overseas, whether or not taxable; and—
 
-- (aa) includes on and after 1 January 2005, and for the purposes of any assessment of eligibility undertaken before 1 January 2005 for an allowance that is to be paid in respect of the undertaking of a portion of a recognised course of study commencing on or after 1 January 2005, and to the extent (if any) determined by the chief executive, any lump sum or periodical payment of any kind received by the spouse or partner from any bursary, grant, or scholarship; but
+- (aa) includes, on and after 1 January 2005, and for the purposes of any assessment of eligibility undertaken before 1 January 2005 for an allowance that is to be paid in respect of the undertaking of a portion of a recognised course of study commencing on or after 1 January 2005, and to the extent (if any) determined by the chief executive, any lump sum or periodical payment of any kind received by the spouse or partner from any bursary, grant, or scholarship; but
 - (a) does not include the amount of any of the following benefits or payments received by the spouse or partner under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), namely:
   - (i) a child disability allowance; or
   - (ii) a disability allowance; or
@@ -195,7 +197,7 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
   - (vii) a childcare subsidy; or
   - (viii) a home help payment; and
 - (b) does not include any other benefit, pension, or other payment from time to time determined by the chief executive; and
-- (c) does not include—
+- (c) does not include,—
   - (i) except as provided in paragraph (aa), lump sum payments of any kind received by the spouse or partner (excluding any interest received from the investment of such sums); or
   - (ii) any payment received by the spouse or partner in respect of tuition fees payable for a course of study for which a grant or allowance may be awarded under these regulations; or
   - (iii) except as provided in paragraph (aa), amounts received by the spouse or partner under any grant other than a merit grant; or
@@ -247,9 +249,11 @@ SR 1991/295 r 2
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **A-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **accommodation supplement**: inserted, on 1 July 2015, by [regulation 4(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **applicant**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **B-Bursary**: revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(1)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 - Regulation 2(1) **combined income** paragraph (b): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **dependent student** paragraph (a): amended, on 1 July 2015, by [regulation 4(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **dependent student** paragraph (b): amended, on 1 January 2009, by [regulation 4(1)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **family scheme income**: inserted, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(6)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 2(1) **foreign-sourced amount**: amended, on 1 April 2008 (effective only for 2008–09 income year and later), by [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -289,9 +293,11 @@ SR 1991/295 r 2
 - Regulation 2(1) **spousal or partner's income**: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income**: amended, on 7 October 2004, by [regulation 3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(6)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(1) **spousal or partner's income** paragraph (aa): amended, on 1 July 2015, by [regulation 4(3)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (a): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (a)(via): inserted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Regulation 2(1) **spousal or partner's income** paragraph (c): amended, on 1 July 2015, by [regulation 4(4)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486033) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(i): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(i): amended, on 7 October 2004, by [regulation 3(6)(c)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **spousal or partner's income** paragraph (c)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
@@ -630,25 +636,17 @@ SR 1991/295 rr 34, 36
     - (A) was recognised under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300) as a refugee or protected person; and
     - (B) held a residence permit issued under the [Immigration Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) or a residence class visa issued under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
 - (ab) if the allowance is in respect of a course of study commencing on or after 1 January 2014, he or she is, when the course of study commences, under the age specified in [section 7(1)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001; and
-- (b) makes an application for an allowance in accordance with [Part 7](#DLM260393); and
-- (c) either—
+- (b) he or she makes an application for an allowance in accordance with [Part 7](#DLM260393); and
+- (c) he or she either—
   - (i) is enrolled in a full-time course at a tertiary provider or secondary school and meets the attendance and performance requirements of that provider or school for tuition; or
   - (ii) is approved to study overseas under [regulation 26](#DLM260367); or
-  - (iii) is approved to study in a part-time course under subclause (2).
+  - (iii) is approved to study in a part-time course under [regulation 12A](#DLM6530644).
 
-(1A) Subclause (1)(a)(iv) is subject to [regulation 47A(a)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011).
+(1A) *\[Revoked\]*
 
-(2) An allowance continued by [regulation 3(a) to (c)](#DLM259987) may be paid to every student enrolled, or intending to enrol, in a recognised course of study that is less than a full-time course, who would otherwise be eligible for such an allowance, if either of the following paragraphs applies:
+(2) *\[Revoked\]*
 
-- (a) the chief executive has, on the advice of a tertiary provider or the principal of the appropriate secondary school, approved a course of study that is less than a full-time course for that student for that year—
-  - (i) because of that student's illness; or
-  - (ii) for any cause that is, in the opinion of the chief executive, a sufficient cause that is outside that student's control; or
-  - (iii) where the chief executive considers such a course to be in that student's academic best interests:
-- (b) in the opinion of the chief executive, the student—
-  - (i) will, on completing that course, complete a recognised programme; and
-  - (ii) is taking a course, or combination of courses, that constitutes more than half of a full-time course.
-
-(2A) For the purposes of subclause (2)(a)(iii), **academic best interests**, in relation to a student, means that the student would be likely to fail, for academic reasons, if he or she undertook a full-time course but would be likely to pass more than half of the course if he or she studied part-time.
+(2A) *\[Revoked\]*
 
 (3) No student may be awarded an allowance continued by [regulation 3(a) to (e)](#DLM259987) who—
 
@@ -673,13 +671,38 @@ SR 1991/295 rr 9, 22(3)
 - Regulation 12(1)(a)(iv): added, immediately after 2 am on 29 November 2010, by [regulation 5(2)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 12(1)(a)(iv)(A): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946728) of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
 - Regulation 12(1)(ab): inserted, on 1 September 2013, by [regulation 5(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
-- Regulation 12(1A): inserted, on 1 October 2010, by [regulation 4(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 12(1A): amended, immediately after 2 am on 29 November 2010, by [regulation 5(3)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184408) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 12(2): replaced, on 1 January 2013, by [regulation 8](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633926) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
-- Regulation 12(2A): inserted, on 1 January 2013, by [regulation 8](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633926) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+- Regulation 12(1)(b): amended, on 1 July 2015, by [regulation 5(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 12(1)(c): amended, on 1 July 2015, by [regulation 5(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 12(1)(c)(iii): amended, on 1 July 2015, by [regulation 5(3)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 12(1A): revoked, on 1 July 2015, by [regulation 5(4)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 12(2): revoked, on 1 July 2015, by [regulation 5(4)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 12(2A): revoked, on 1 July 2015, by [regulation 5(4)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486039) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 12(3)(a)(ii): amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 12(3)(b): amended, on 1 October 2002, by [regulation 4](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142946) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
 - Regulation 12(4): inserted, on 1 September 2013, by [regulation 5(4)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499210) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+
+</details>
+
+<a id="DLM6530644"></a>
+
+#### 12A Chief executive may approve part-time course for student
+
+(1) For the purpose of [regulation 12(1)(c)(iii)](#DLM260337), the chief executive may approve a course of study for a student that is less than a full-time course if either of the following applies:
+
+- (a) the student is enrolled, or intending to enrol, in a recognised course of study that is less than a full-time course and, on the advice of a tertiary provider or the principal of the appropriate secondary school, the chief executive considers a course of study that is less than full time is appropriate—
+  - (i) because of the student’s illness; or
+  - (ii) for any cause that is, in the opinion of the chief executive, a sufficient cause that is outside the student's control; or
+  - (iii) because the chief executive considers such a course to be in the student's academic best interests:
+- (b) the student is enrolled in a recognised course of study that is less than a full-time course and, in the opinion of the chief executive, the student—
+  - (i) has completed part of the course in which he or she is enrolled; and
+  - (ii) will, on completing that course, complete a recognised programme; and
+  - (iii) is taking a course, or combination of courses, that constitutes more than half of a full-time course.
+
+(2) For the purposes of subclause (1)(a)(iii), **academic best interests**, in relation to a student, means that the student would be likely to fail, for academic reasons, if he or she undertook a full-time course but would be likely to pass more than half of the course if he or she studied part-time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12A: inserted, on 1 July 2015, by [regulation 6](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486040) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 
 </details>
 
@@ -792,7 +815,7 @@ SR 1991/295 r 24
 
 (2) *\[Revoked\]*
 
-(3) Every student who is eligible for an accommodation benefit, and has not lost that eligibility, must be paid the appropriate amount determined in accordance with [regulation 24](#DLM260362) and [Schedule 3](#DLM260887).
+(3) Every student who is eligible for an accommodation benefit, and has not lost that eligibility, must be paid the appropriate amount determined in accordance with [regulation 24](#DLM260362) or [24A](#DLM6530648).
 
 (4) Despite subclauses (1) to (3), no allowances are payable to any student unless the aggregate value of all of those allowances is $2 or more.
 
@@ -801,6 +824,7 @@ SR 1991/295 r 24
 - Regulation 18(1): amended, on 1 September 2005, by [regulation 11(1)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347855) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 18(1A): inserted, on 1 October 2010, by [regulation 7](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184410) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
 - Regulation 18(2): revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(3)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 18(3): amended, on 1 July 2015, by [regulation 7](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486043) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 
 </details>
 
@@ -919,24 +943,67 @@ SR 1991/295 r 21(1)
 
 <a id="DLM260362"></a>
 
-#### 24 Amount of accommodation benefit and period for which benefit payable
+#### 24 Amount of accommodation benefit
 
 (1) The amount of an accommodation benefit per week is the amount, not exceeding the applicable weekly value of the benefit specified in [Schedule 3](#DLM260887), that may be determined in any case in accordance with guidelines issued from time to time by the chief executive.
+
+(1A) Subclause (1) applies unless [regulation 24A](#DLM6530648) applies.
 
 (2) Any guidelines issued under subclause (1) may make provision for the payment of different rates in different regions, and for different types of accommodation.
 
 (3) Before issuing any guidelines under subclause (1), the chief executive must consider such information as is reasonably available to the chief executive about accommodation costs in different regions and for different types of accommodation.
 
-(4) Payments under an accommodation benefit must be made for a period commencing not earlier than the date the chief executive specifies, which date must not precede the date payments are made under the student's basic grant or independent circumstances grant.
+(4) *\[Revoked\]*
 
-(5) Despite subclause (1), an amount of accommodation benefit is not payable to a student for a week for which the value of the basic grant or independent circumstances grant payable to the student is reduced to nil because of the student's personal income for the week.
+(5) *\[Revoked\]*
 
 SR 1991/295 r 35
 
 <details><summary>Amendment history</summary>
 
+- Regulation 24 heading: amended, on 1 July 2015, by [regulation 8(1)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486044) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 24(1): amended, on 1 October 2002, by [regulation 6](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142948) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
-- Regulation 24(5): added, on 1 September 2005, by [regulation 12](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347856) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
+- Regulation 24(1A): inserted, on 1 July 2015, by [regulation 8(2)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486044) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 24(4): revoked, on 1 July 2015, by [regulation 8(3)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486044) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+- Regulation 24(5): revoked, on 1 July 2015, by [regulation 8(3)](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486044) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+
+</details>
+
+<a id="DLM6530648"></a>
+
+#### 24A Amount of accommodation benefit for single student with supported child
+
+(1) This regulation applies to a single student who—
+
+- (a) has 1 or more supported children; and
+- (b) is eligible for an accommodation benefit in respect of a portion of a recognised course of study commencing on or after 1 July 2015.
+
+(2) The amount of the accommodation benefit per week is the appropriate rate of accommodation supplement that the student would receive if the student were a beneficiary who—
+
+- (a) received sole parent support under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); and
+- (b) was entitled to receive, and had been granted, an accommodation supplement.
+
+(3) For the purposes of subclause (2), the appropriate rate of accommodation supplement must be determined in accordance with [section 61EC](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (*see* in particular section 61EC(3) of that Act, which states that an accommodation supplement is not payable to a person who has cash assets exceeding the specified amount).
+
+(4) In this regulation, **beneficiary** has the meaning given in [section 61E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24A: inserted, on 1 July 2015, by [regulation 9](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486045) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
+
+</details>
+
+<a id="DLM6530650"></a>
+
+#### 24B Period for which accommodation benefit payable
+
+(1) Payments under an accommodation benefit must be made for a period commencing not earlier than the date the chief executive specifies, which date must not precede the date payments are made under the student's basic grant or independent circumstances grant.
+
+(2) An amount of accommodation benefit is not payable to a student for a week for which the value of the basic grant or independent circumstances grant payable to the student is reduced to nil because of the student's personal income for the week.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24B: inserted, on 1 July 2015, by [regulation 9](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486045) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 
 </details>
 
@@ -1024,7 +1091,7 @@ SR 1991/295 r 26
 
 #### 30 Suspension of certain allowances for failure of full-time course of study (other than secondary instruction)
 
-(1) Subject to [regulations 12(2)](#DLM260337) and [17](#DLM260350) and this regulation, an allowance continued by [regulation 3(a) to (e)](#DLM259987) must be suspended if the amount of work (if any) passed by the recipient in the most recent course of study for which an allowance was paid (the **relevant course**) was, in the opinion of the chief executive, equivalent to half of or less than half of a full-time course.
+(1) Subject to [regulations 12A](#DLM6530644) and [17](#DLM260350) and this regulation, an allowance continued by [regulation 3(a) to (e)](#DLM259987) must be suspended if the amount of work (if any) passed by the recipient in the most recent course of study for which an allowance was paid (the **relevant course**) was, in the opinion of the chief executive, equivalent to half of or less than half of a full-time course.
 
 (2) Where—
 
@@ -1042,6 +1109,7 @@ SR 1991/295 r 31
 <details><summary>Amendment history</summary>
 
 - Regulation 30 heading: amended, on 1 October 2010, by [regulation 11(1)](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184415) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 30(1): amended, on 1 July 2015, by [regulation 10](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486049) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 - Regulation 30(1): amended, on 19 January 2007, by [regulation 6(1)(a)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421624) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
 - Regulation 30(1): amended, on 19 January 2007, by [regulation 6(1)(b)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421624) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
 - Regulation 30(2): amended, on 19 January 2007, by [regulation 6(2)](../2006/379-student-allowances-amendment-regulations-no-4-2006.md#DLM421624) of the Student Allowances Amendment Regulations (No 4) 2006 (SR 2006/379).
@@ -1376,21 +1444,13 @@ SR 1991/295 r 51
 
 #### 47A Applications on or after 1 October 2010 for allowances for courses commencing before 1 January 2011
 
-An application made on or after 1 October 2010 for an allowance in respect of a course of study commencing before 1 January 2011, despite any other provision of these regulations to the contrary,—
-
-- (a) is not subject to [regulation 12(1)(a)(iv)](#DLM260337) but is subject to regulation 12(1)(a) as in force immediately before it was amended by [regulation 4](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184407) of the Student Allowances Amendment Regulations (No 2) 2010:
-- (b) is not subject to [regulation 13(2)](#DLM260340) but is subject to regulation 13 as in force immediately before it was amended by [regulation 6](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184409) of the Student Allowances Amendment Regulations (No 2) 2010:
-- (c) is not subject to [regulation 20(1)](#DLM260357) to (7) but is subject to the regulation 20 revoked on 1 October 2010 by [regulation 8](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184411) of the Student Allowances Amendment Regulations (No 2) 2010:
-- (d) is not subject to [regulation 21(1)](#DLM260358) and (2) but is subject to regulation 21 as in force immediately before it was amended by [regulation 9](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184413) of the Student Allowances Amendment Regulations (No 2) 2010:
-- (e) is not subject to [regulation 22(1)](#DLM260359) and (2) but is subject to regulation 22 as in force immediately before it was amended by [regulation 10](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184414) of the Student Allowances Amendment Regulations (No 2) 2010:
-- (f) is not subject to [regulation 33(1)](#DLM260385) but is subject to regulation 33(1) as in force immediately before it was amended by [regulation 12](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184416) of the Student Allowances Amendment Regulations (No 2) 2010.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 47A: inserted, on 1 October 2010, by [regulation 13](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184417) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
-- Regulation 47A(a): amended, immediately after 2 am on 29 November 2010, by [regulation 14](../2010/291-student-allowances-amendment-regulations-no-2-2010.md#DLM3184419) of the Student Allowances Amendment Regulations (No 2) 2010 (SR 2010/291).
+- Regulation 47A: revoked, on 1 July 2015, by [regulation 11](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486050) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM5575628"></a>
 
@@ -1724,45 +1784,20 @@ SR 1991/295 r 52
 
 <a id="DLM260887"></a>
 
-## Schedule 3 Weekly value of accommodation benefits
+## Schedule 3 Maximum weekly value of accommodation benefit payable under regulation 24(1)
 
-[rr 18(3)](#DLM260352), [24](#DLM260362)
+[r 24(1)](#DLM260362)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 3: substituted, on 1 October 2002, by [regulation 7](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142949) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
+- Schedule 3: replaced, on 1 July 2015, by [regulation 12](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486001) of the Student Allowances Amendment Regulations (No 2) 2015 (LI 2015/135).
 
 </details>
-
-<a id="DLM260889"></a>
-
-### Part 1 Academic year commencing 1 January 2002
 
 |  |  |
 | --- | --- |
-| **Allowance** | **Weekly value** |
-| Accommodation benefit payable during the academic year commencing 1 January 2002 | A maximum of $40 per week |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 Part 1: substituted, on 1 October 2002, by [regulation 7](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142949) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
-
-</details>
-
-<a id="DLM260891"></a>
-
-### Part 2 Academic year commencing 1 January 2003 and subsequent academic years
-
-|  |  |
-| --- | --- |
-| **Allowance** | **Weekly value** |
-| Accommodation benefit payable during the academic year commencing on 1 January 2003 and subsequent academic years | For a single student with a supported child or children, a maximum of $60 per week<br>For any other student, a maximum of $40 per week |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 3 Part 2: substituted, on 1 October 2002, by [regulation 7](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142949) of the Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257).
-
-</details>
+| **Allowance** | **Maximum weekly value** |
+| Accommodation benefit payable under [regulation 24(1)](#DLM260362) (to students other than those to whom [regulation 24A](#DLM6530648) applies) | For a single student with a supported child or children, $60 per week<br>For any other student, $40 per week |
 
 <a id="DLM260893"></a>
 
@@ -1899,6 +1934,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Student Allowances Amendment Regulations (No 2) 2015](../2015/135-student-allowances-amendment-regulations-no-2-2015.md#DLM6486026) (LI 2015/135)
+
 [Student Allowances Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/35-student-allowances-amendment-regulations-2015.md) (LI 2015/35)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
@@ -1925,8 +1962,6 @@ Accident Compensation Amendment Act 2010 (2010 No 1): [section 5(1)(b)](../../..
 
 [Student Allowances Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/29-student-allowances-amendment-regulations-2010.md) (SR 2010/29)
 
-[Student Allowances Amendment Regulations (No 2) 2009](../2009/191-student-allowances-amendment-regulations-no-2-2009.md#DLM2170914) (SR 2009/191)
-
 Immigration Act 2009 (2009 No 51): [section 406(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441347)
 
 [Student Allowances Amendment Regulations 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/22-student-allowances-amendment-regulations-2009.md) (SR 2009/22)
@@ -1951,9 +1986,9 @@ New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
-Student Allowances Amendment Regulations (No 2) 2005 (SR 2005/62)
+[Student Allowances Amendment Regulations (No 2) 2005](../2005/62-student-allowances-amendment-regulations-no-2-2005.md#DLM319031) (SR 2005/62)
 
-Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299)
+[Student Allowances Amendment Regulations (No 2) 2004](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286413) (SR 2004/299)
 
 Social Security (Working for Families) Amendment Act 2004 (2004 No 51): [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md)
 
@@ -1961,8 +1996,8 @@ Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-cor
 
 Income Tax Act 2004 (2004 No 35): [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-Student Allowances Amendment Regulations (No 2) 2003 (SR 2003/251)
+[Student Allowances Amendment Regulations (No 2) 2003](../2003/251-student-allowances-amendment-regulations-no-2-2003.md#DLM211966) (SR 2003/251)
 
 War Pensions Amendment Act 2003 (2003 No 18): [section 12(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/18-war-pensions-amendment-act-2003.md)
 
-Student Allowances Amendment Regulations (No 2) 2002 (SR 2002/257)
+[Student Allowances Amendment Regulations (No 2) 2002](../2002/257-student-allowances-amendment-regulations-no-2-2002.md#DLM142938) (SR 2002/257)
