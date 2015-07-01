@@ -9,9 +9,9 @@ assent: "2008-09-29"
 
 # Financial Service Providers (Registration and Dispute Resolution) Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/97/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 29 September 2008
 
@@ -109,8 +109,6 @@ In this Act, unless the context otherwise requires,—
 
 **business** includes any profession, trade, or undertaking, whether or not carried on with the intention of making a pecuniary profit
 
-**chartered accountant** has the same meaning as in [section 2](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391369) of the Institute of Chartered Accountants of New Zealand Act 1996
-
 **chief executive** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **company** means a company, or an overseas company, within the meaning of [section 2(1)](../1993/105-companies-act-1993.md#DLM319576) of the Companies Act 1993
@@ -205,6 +203,8 @@ In this Act, unless the context otherwise requires,—
 
 **prescribed** means prescribed by this Act or by any regulations made under this Act
 
+**qualified statutory accountant** has the same meaning as in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
 **real estate agent** means a person who is a licensee under the [Real Estate Agents Act 2008](66-real-estate-agents-act-2008.md#DLM1151900)
 
 **register** means the register of financial service providers established and maintained under [section 24](#DLM1109527)
@@ -226,7 +226,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **affiliated entity**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **broker**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **broking service**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
-- Section 4 **chartered accountant**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **chartered accountant**: repealed, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 **contract of insurance**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **conveyancing practitioner**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **credit contract** paragraph (b)(ii): repealed, on 1 July 2014, by [section 6(1)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
@@ -243,6 +243,7 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **licensed service**: replaced, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **licensing enactment**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
 - Section 4 **person**: amended, on 1 July 2010, by [section 7(2)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 4 **qualified statutory accountant**: inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 4 **reserve scheme**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **responsible financial service provider**: repealed, on 1 July 2014, by [section 6(4)](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109812) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 4 **retail client**: inserted, on 1 July 2010, by [section 7(3)](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053611) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
@@ -318,7 +319,7 @@ In this Act, **in the business of providing a financial service** means carrying
 
 (2) None of the following persons are in the business of providing a financial service for the purposes of this Act to the extent this subsection applies to them:
 
-- (a) a lawyer, incorporated law firm, conveyancing practitioner, chartered accountant, tax agent, or real estate agent providing a service in the ordinary course of business of the relevant kind:
+- (a) a lawyer, incorporated law firm, conveyancing practitioner, qualified statutory accountant, tax agent, or real estate agent providing a service in the ordinary course of business of the relevant kind:
 - (b) a government department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988:
 - (c) the Reserve Bank of New Zealand (and any subsidiaries):
 - (d) the statutory entities listed in [Schedule 1](../2004/115-crown-entities-act-2004.md#DLM331113) of the Crown Entities Act 2004 (other than Public Trust):
@@ -337,6 +338,7 @@ In this Act, **in the business of providing a financial service** means carrying
 <details><summary>Amendment history</summary>
 
 - Section 7: replaced, on 1 July 2010, by [section 9](../2010/41-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM3053640) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2010 (2010 No 41).
+- Section 7(2)(a): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 7(2)(d): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 7(2)(g): repealed, on 1 July 2014, by [section 8](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109823) of the Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014 (2014 No 34).
 - Section 7(2)(j): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -2340,6 +2342,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 [Financial Service Providers (Registration and Dispute Resolution) Amendment Act 2014](../2014/34-financial-service-providers-registration-and-dispute-resolution-amendment-act.md#DLM6109801) (2014 No 34)
 
