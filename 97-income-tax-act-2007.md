@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 1 November 2007
 
@@ -114,11 +114,9 @@ This Act binds the Crown.
 
 ## Part B Core provisions
 
-|  |
-| --- |
-| *Flowchart B1: Outline of Part \_\_\_\_* |
+**Flowchart B1: Outline of Part \_\_\_\_**
 
-![Flowchart B1: Outline of Part](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_fig.flowchart_b1_gph.82_v1.jpg)
+![This diagram is a flow chart showing the relationship between the subparts of Part B. Subpart BA feeds into subpart BB. Subpart BB interacts with subparts BC, BE, BF, BG, and BH. Subpart BC interacts with subpart BD.](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_fig.flowchart_b1_gph.82_v1.jpg)
 
 <a id="DLM1512316"></a>
 
@@ -207,13 +205,11 @@ Commissioner, double tax agreement, income tax, tax, tax avoidance arrangement
 
 ### Subpart BC Calculating and satisfying income tax liabilities
 
-|  |
-| --- |
-| *Flowchart B2: Calculating and satisfying income tax liabilities* |
+**Flowchart B2: Calculating and satisfying income tax liabilities**
 
-![Flowchart B2: Calculating and satisfying income tax liabilities - top](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_fig.flowchart_b2_gph.83_v1.jpg)
+![This diagram is the first part of a 2-part flow chart. It shows a series of questions, with answers of Yes or No, relating to whether categories of receipts or gains are subject to taxation. Each question is summarised from a subsection of section BD 1. An answer to a question may lead to the result that all or part of a receipt or gain is not taxed. Otherwise, the answer leads to the next question. If the receipt or gain is assessable income under section BD 1(5), the assessable income is included in the calculation of income tax liability, as shown in the second part of the flow chart.](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_fig.flowchart_b2_gph.83_v1.jpg)
 
-![Flowchart B2: Calculating and satisfying income tax liabilities - bottom](97-income-tax-act-2007/incomefb2.jpg)
+![This diagram is the second part of the flow chart commenced on the previous page. It shows the stages in the calculation of a person’s income tax liability for a tax year under sections in subparts BC and BD. Sections BD 1 and BD 3 result in amounts of assessable income being identified and allocated to determine annual gross income under section BC 2. Similarly, sections BD 2 and BD 4 result in amounts of deductions being identified and allocated to determine annual total deductions under section BC 3. The output feeds into section BC 4, to determine whether the result is a net loss or net income. Net income feeds into section BC 5, which calculates taxable income. Net loss feeds into Part I, which feeds into the determination of available tax losses as part of the calculation of taxable income. Taxable income feeds into the calculation of income tax liability under section BC 6. That calculation is shown in the next flow chart.](97-income-tax-act-2007/incomefb2.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -299,11 +295,9 @@ available tax loss, net income, tax loss, taxable income, tax year
 
 2004 No 35 s [BC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-|  |
-| --- |
-| *Flowchart B3: Calculating income tax liability* |
+**Flowchart B3: Calculating income tax liability**
 
-![Flowchart B3: Calculating income tax liability](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_6_fig.flowchart_b3_gph.85_v1.jpg)
+![This diagram is a flow chart showing the continuation of the process shown in Flowchart B2. Section BC 6 is applied to the taxable income from section BC 5 in several steps to produce an income tax liability that is zero or positive. Both results feed into section BC 8, for the calculation shown in the next flow chart.](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_6_fig.flowchart_b3_gph.85_v1.jpg)
 
 <a id="DLM1512347"></a>
 
@@ -348,11 +342,9 @@ amount, income, income tax liability, multi-rate PIE, schedular income, schedula
 
 2004 No 35 s [BC 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
-|  |
-| --- |
-| *Flowchart B4: Satisfying income tax liability* |
+**Flowchart B4: Satisfying income tax liability**
 
-![Flowchart B4: Satisfying income tax liability](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
+![This diagram is a flow chart showing the completion of the process shown in Flowcharts B2 and B3. It begins with the income tax liability from section BC 6. Sections BC 8(2) and LA 4 set off credits, in the prescribed order, against the income tax liability. If the result is negative, it leads to surplus credits under section BC 8(4) and then to section LA 5. If the result is positive, it leads to terminal tax under section BC 8(3) and then to tax payments under Part R.](97-income-tax-act-2007/act_nzl_pub.2007_097_bdy_pt.b_spt.bc_s.bc_8_fig.flowchart_b4_gph.86_v1.jpg)
 
 <details><summary>Amendment history</summary>
 
@@ -6078,7 +6070,7 @@ FIF income, income
 (1) A person has **FIF income** in an income year if—
 
 - (a) at any time in the year, the person has—
-  - (i) rights in a foreign company, or a foreign superannuation scheme, or an entity listed in [schedule 25](#DLM1523380), [part A](#DLM1523381) (Foreign investment funds); or
+  - (i) rights in a foreign company, or a foreign superannuation scheme, or an entity listed in schedule 25, [part A](#DLM1523381) (Foreign investment funds); or
   - (ii) rights under a life insurance policy issued by a non-resident; and
 - (b) at that time, the rights are an attributing interest in a FIF under [section EX 29](#DLM1515509) (Attributing interests in FIFs); and
 - (c) at that time, the rights are not exempt from being an attributing interest in a FIF under any of—
@@ -27952,7 +27944,7 @@ Commissioner, depreciable property, excluded depreciable property, income year, 
 
 (1) **Maximum pooling value**, for an item of depreciable property, means the greater of—
 
-- (a) $2,000; and
+- (a) $5,000; and
 - (b) the value set in a determination issued under [section 91AAL](../1994/166-tax-administration-act-1994.md#DLM353664) of the Tax Administration Act 1994 applying to the item.
 
 **Increase in specified sum**
@@ -27962,6 +27954,12 @@ Commissioner, depreciable property, excluded depreciable property, income year, 
 depreciable property, maximum pooling value
 
 2004 No 35 s [EE 56](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EE 65(1)(a): the sum specified in this paragraph was increased, on 1 July 2015 (applying for the 2015–16 income year and later income years), by [clause 3(1)](../../../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md#DLM6481016) of the Income Tax (Maximum Pooling Value) Order 2015 (LI 2015/141).
+
+</details>
 
 <a id="DLM1514738"></a>
 
@@ -66832,8 +66830,8 @@ amount paid × tax rate ÷ (1 − tax rate).
 (4) In the formula,—
 
 - (a) **amount paid** is the amount paid to the provider for providing a key aspect of social rehabilitation to the person for the period, to the extent to which the amount is equal to or less than the amount of the personal service rehabilitation payment for the period after taking into account any amount of tax withheld:
-- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under [schedule 4, part I, clause 1](#DLM1755807) (Rates of tax for schedular payments) unless the payment is 1 of the following kinds, in which case the rate of tax is that set out in the subparagraph:
-  - (i) for a payment to which [section RD 18](#DLM1519978) (Schedular payments without notification) applies, the rate under [schedule 4, part I, clause 1](#DLM1755807) together with any additional amount required to be withheld under section RD 18, determined using the rates set out in that section:
+- (b) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part I, [clause 1](#DLM1755807) (Rates of tax for schedular payments) unless the payment is 1 of the following kinds, in which case the rate of tax is that set out in the subparagraph:
+  - (i) for a payment to which [section RD 18](#DLM1519978) (Schedular payments without notification) applies, the rate under schedule 4, part I, [clause 1](#DLM1755807) together with any additional amount required to be withheld under section RD 18, determined using the rates set out in that section:
   - (ii) for a payment to which a special tax rate certificate applies, the rate applying to the payment as determined by the Commissioner under [section 24N](../1994/166-tax-administration-act-1994.md#DLM1252629) of the Tax Administration Act 1994.
 
 amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year
@@ -66872,8 +66870,8 @@ total tax withheld − (amount paid × tax rate ÷ (1 − tax rate)).
 
 - (a) **total tax withheld** is the total amount of tax withheld from the personal service rehabilitation payment paid to the person for the period:
 - (b) **amount paid** is the amount paid to the provider:
-- (c) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under [schedule 4, part I, clause 1](#DLM1755807) (Rates of tax for schedular payments) unless the payment is 1 of the following kinds, in which case the rate of tax is that set out in the subparagraph:
-  - (i) for a payment to which [section RD 18](#DLM1519978) (Schedular payments without notification) applies, the rate under [schedule 4, part I, clause 1](#DLM1755807) together with any additional amount required to be withheld under section RD 18, determined using the rates set out in that section:
+- (c) **tax rate** is the rate of tax applying to the personal service rehabilitation payment under schedule 4, part I, [clause 1](#DLM1755807) (Rates of tax for schedular payments) unless the payment is 1 of the following kinds, in which case the rate of tax is that set out in the subparagraph:
+  - (i) for a payment to which [section RD 18](#DLM1519978) (Schedular payments without notification) applies, the rate under schedule 4, part I, [clause 1](#DLM1755807) together with any additional amount required to be withheld under section RD 18, determined using the rates set out in that section:
   - (ii) for a payment to which a special code applies, the rate applying to the payment as determined by the Commissioner under [section 24N](../1994/166-tax-administration-act-1994.md#DLM1252629) of the Tax Administration Act 1994.
 
 amount, amount of tax, income year, pay, personal service rehabilitation payment, tax credit, tax year
@@ -67570,7 +67568,7 @@ policyholder remaining credit ÷ policyholder rate.
 (3) In the formula,—
 
 - (a) **policyholder remaining credit** is the amount of the tax credit remaining for the surplus credit year under [section LA 5(4)](#DLM1517901), but only to the extent to which the amount is for the life insurer's policyholder base:
-- (b) **policyholder rate** is the basic rate of income tax set out in [schedule 1, part A, clause 8](#DLM1523207) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (b) **policyholder rate** is the basic rate of income tax set out in schedule 1, part A, [clause 8](#DLM1523207) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount, deduction, income tax, income year, life insurer, policyholder base, policyholder base allowable deduction, tax credit, tax year
 
@@ -68592,7 +68590,7 @@ person's notional income tax liability ÷ NZ tax.
 - (b) **losses**—
   - (i) is the amount of the loss balance carried forward to the tax year that the person must subtract from their net income under [section IA 4(1)(a)](#DLM1517693) (Using loss balances carried forward to tax year):
   - (ii) must be no more than the amount of the person's net income:
-- (c) **tax rate** is the basic rate of income tax set out in [schedule 1, part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+- (c) **tax rate** is the basic rate of income tax set out in schedule 1, [part A](#DLM1523193) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount, deduction, income tax, income tax liability, loss balance, net income, New Zealand, New Zealand tax, segment of foreign-sourced income, tax loss component, tax year
 
@@ -72942,10 +72940,10 @@ amount, complying superannuation fund, employee, employer, employer contribution
 
 - (a) they must be 18 years or older; and
 - (b) they must have a creditable membership of a complying superannuation fund or a KiwiSaver scheme; and
-- (c) they must not be entitled under [schedule 1, clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
+- (c) they must not be entitled under schedule 1, [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 - (d) they must reside mainly in New Zealand, or otherwise they must—
   - (i) be an employee of the State services under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) serving outside New Zealand; or
-  - (ii) work overseas as a volunteer or for token payment for a charitable organisation named in regulations made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and the work meets 1 or more of the requirements in [clause 2(1) of Schedule 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180450) of that Act.
+  - (ii) work overseas as a volunteer or for token payment for a charitable organisation named in regulations made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and the work meets 1 or more of the requirements in clause 2(1) of [Schedule 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180450) of that Act.
 
 **Evidence**
 
@@ -72990,7 +72988,7 @@ amount, complying superannuation fund, creditable membership, employee, KiwiSave
 
 (5) Despite subsections (2) and (3), the Commissioner may pay the amount of the tax credit as follows:
 
-- (a) to the person, if it would be impossible or impractical to pay it to the person's fund provider because either the person has no fund provider, or because the person has died or has suffered a serious illness as defined in [schedule 1, clause 12(3)](../2006/40-kiwisaver-act-2006.md#DLM379705) of the KiwiSaver Act 2006; or
+- (a) to the person, if it would be impossible or impractical to pay it to the person's fund provider because either the person has no fund provider, or because the person has died or has suffered a serious illness as defined in schedule 1, [clause 12(3)](../2006/40-kiwisaver-act-2006.md#DLM379705) of the KiwiSaver Act 2006; or
 - (b) to a fund provider (**provider B**) other than the fund provider referred to in subsections (2) and (3), if the person is transferring or has transferred to provider B.
 
 amount, Commissioner, complying superannuation fund, employer contribution, employer’s superannuation contribution, fund provider, KiwiSaver scheme, member credit contribution, pay, tax credit, trustee
@@ -80279,7 +80277,7 @@ Commissioner, further income tax, income tax, income year, Maori authority, Maor
 | 2 | Provisional tax and income tax paid | day of payment | [section OK 2](#DLM1519343) |
 | 3 | Tax paid to another Maori authority | day of payment | [section OK 3](#DLM1519345) |
 | 4 | Further income tax paid | day of payment | [section OK 4](#DLM1519347) |
-| 4B | Tax credit for research and development expenditure | day return filed | [section OK 4B](#DLM1632225). |
+| 4B | Tax credit for research and development expenditure | day return filed | [section OK 4B](#DLM1632225) |
 | 5 | Maori authority credit attached to distribution derived | day on which distribution is paid | [section OK 5](#DLM1519349) |
 | 6 | Imputation credit attached to dividend derived | day on which dividend is paid | [section OK 6](#DLM1519351) |
 | 6B | Attributed PIE income with imputation credit | day of attribution | [section OK 6B](#DLM4050500) |
@@ -84068,12 +84066,12 @@ amount, amount of tax, Commissioner, dividend, dividend treated as interest, int
 
 (1) A person must pay their terminal tax for a tax year by—
 
-- (a) the 7th day of the month in [schedule 3, part A](#DLM1523250), column G or H (Payment of provisional tax and terminal tax) for the person’s corresponding income year, unless paragraph (b) applies; and
-- (b) the 15th day of January, if January is the month in [schedule 3, part A](#DLM1523250), column G or H, for the person’s corresponding income year.
+- (a) the 7th day of the month in schedule 3, [part A](#DLM1523250), column G or H (Payment of provisional tax and terminal tax) for the person’s corresponding income year, unless paragraph (b) applies; and
+- (b) the 15th day of January, if January is the month in schedule 3, [part A](#DLM1523250), column G or H, for the person’s corresponding income year.
 
 **Columns G and H**
 
-(2) For the purposes of subsection (1), the month in [schedule 3, part A](#DLM1523250), column G or H, for the person’s corresponding income year is—
+(2) For the purposes of subsection (1), the month in schedule 3, [part A](#DLM1523250), column G or H, for the person’s corresponding income year is—
 
 - (a) the month in column H, if—
   - (i) the person’s return of income for the income year was linked to a tax agent as described in subsection (4); or
@@ -84106,7 +84104,7 @@ Commissioner, corresponding income year, income statement, notify, pay, return o
 
 #### RA 14 Payment dates for provisional tax
 
-A person must pay their provisional tax for a tax year under [section RC 9](#DLM1519822) (Provisional tax payable in instalments) according to the relevant cycle of instalments set out in [schedule 3, part A](#DLM1523250), columns A to F (Payment of provisional tax and terminal tax).
+A person must pay their provisional tax for a tax year under [section RC 9](#DLM1519822) (Provisional tax payable in instalments) according to the relevant cycle of instalments set out in schedule 3, [part A](#DLM1523250), columns A to F (Payment of provisional tax and terminal tax).
 
 pay, provisional tax, tax year
 
@@ -84525,7 +84523,7 @@ amount of tax, Commissioner, Inland Revenue Acts
 
 **Instalment dates**
 
-(2) In this subpart, a reference to an instalment classified by the letters A to F is a reference to a date in the table in [schedule 3, part A](#DLM1523250) (Payment of provisional tax and terminal tax) on which an instalment of provisional tax is payable for an income year corresponding to a tax year.
+(2) In this subpart, a reference to an instalment classified by the letters A to F is a reference to a date in the table in schedule 3, [part A](#DLM1523250) (Payment of provisional tax and terminal tax) on which an instalment of provisional tax is payable for an income year corresponding to a tax year.
 
 amount, corresponding income year, income year, instalment date, pay, provisional tax, provisional tax rules, shortfall penalty, tax year, transitional year
 
@@ -84857,7 +84855,7 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 
 **Provisional tax payable in 3 instalments**
 
-(3) A person pays provisional tax in 3 instalments on the interest instalment dates for the tax year in the months set out in [schedule 3, part A](#DLM1523250), columns B, D, and F (Payment of provisional tax and terminal tax) for the person’s corresponding income year. The amount of each instalment is calculated under [section RC 10](#DLM1519824). Subsection (4) overrides this subsection.
+(3) A person pays provisional tax in 3 instalments on the interest instalment dates for the tax year in the months set out in schedule 3, [part A](#DLM1523250), columns B, D, and F (Payment of provisional tax and terminal tax) for the person’s corresponding income year. The amount of each instalment is calculated under [section RC 10](#DLM1519824). Subsection (4) overrides this subsection.
 
 **Exclusions**
 
@@ -84875,11 +84873,11 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 
 **Provisional tax when GST paid on 6-monthly basis**
 
-(5) A person liable to pay provisional tax who pays GST on a 6-monthly basis must pay provisional tax on the 2 interest instalment dates for the tax year in the months set out in [schedule 3, part A](#DLM1523250), columns C and F for their corresponding income year. This subsection applies to a person with an initial provisional tax liability other than 1 who pays GST on a 6-monthly basis and starts a taxable activity within 30 days before the date of instalment C.
+(5) A person liable to pay provisional tax who pays GST on a 6-monthly basis must pay provisional tax on the 2 interest instalment dates for the tax year in the months set out in schedule 3, [part A](#DLM1523250), columns C and F for their corresponding income year. This subsection applies to a person with an initial provisional tax liability other than 1 who pays GST on a 6-monthly basis and starts a taxable activity within 30 days before the date of instalment C.
 
 **Provisional tax determined using GST ratio**
 
-(6) A person liable to pay provisional tax who uses a GST ratio to determine the amount of provisional tax payable for a tax year, must pay provisional tax on the 6 ratio instalment dates in the months set out in [schedule 3, part A](#DLM1523250), columns A to F for their corresponding income year. The amount of each instalment is calculated under [section RC 11](#DLM1519833).
+(6) A person liable to pay provisional tax who uses a GST ratio to determine the amount of provisional tax payable for a tax year, must pay provisional tax on the 6 ratio instalment dates in the months set out in schedule 3, [part A](#DLM1523250), columns A to F for their corresponding income year. The amount of each instalment is calculated under [section RC 11](#DLM1519833).
 
 **Changing calculation method**
 
@@ -84905,7 +84903,7 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 
 **Transitional years**
 
-(11) In a transitional year, provisional tax is payable as set out in [section RC 21](#DLM1519862) and [schedule 3, part B](#DLM1523253). The amount of each instalment is calculated under [sections RC 22 to RC 24](#DLM1519864).
+(11) In a transitional year, provisional tax is payable as set out in [section RC 21](#DLM1519862) and schedule 3, [part B](#DLM1523253). The amount of each instalment is calculated under [sections RC 22 to RC 24](#DLM1519864).
 
 **Voluntary payments**
 
@@ -85356,9 +85354,9 @@ amount, residual income tax, tax year, transitional year
 
 (2) The person must pay an instalment other than a final instalment on—
 
-- (a) the 28th day of the months set out in [schedule 3, part B](#DLM1523253) (Payment of provisional tax and terminal tax) unless paragraph (b) or (c) applies:
-- (b) 15 January, when the month set out in [schedule 3, part B](#DLM1523253) is December and the year is a transitional year:
-- (c) 7 May, when the month set out in [schedule 3, part B](#DLM1523253) is April and the year is a transitional year.
+- (a) the 28th day of the months set out in schedule 3, [part B](#DLM1523253) (Payment of provisional tax and terminal tax) unless paragraph (b) or (c) applies:
+- (b) 15 January, when the month set out in schedule 3, [part B](#DLM1523253) is December and the year is a transitional year:
+- (c) 7 May, when the month set out in schedule 3, [part B](#DLM1523253) is April and the year is a transitional year.
 
 **When final instalment payable**
 
@@ -85380,7 +85378,7 @@ amount, residual income tax, tax year, transitional year
 
 **Counting months in transitional years**
 
-(5) In this section, and in [sections RC 22 to RC 25](#DLM1519864), and in [schedule 3, part B](#DLM1523253), the number of months in a transitional year is determined as follows:
+(5) In this section, and in [sections RC 22 to RC 25](#DLM1519864), and in schedule 3, [part B](#DLM1523253), the number of months in a transitional year is determined as follows:
 
 - (a) the first month in a person’s transitional year is the first whole month in the transitional year:
 - (b) the final month in a person’s transitional year is the month in which their new balance date under [section 39](../1994/166-tax-administration-act-1994.md#DLM351177) of the Tax Administration Act 1994 occurs:
@@ -85507,7 +85505,7 @@ corresponding income year, GST ratio, income year, pay, provisional tax, transit
 
 **How amounts determined**
 
-(3) [Sections RC 20 to RC 24](#DLM1519855) and [schedule 3, part B](#DLM1523253) (Payment of provisional tax and terminal tax) apply for the person’s transitional year to determine the amount and payment date of the instalments.
+(3) [Sections RC 20 to RC 24](#DLM1519855) and schedule 3, [part B](#DLM1523253) (Payment of provisional tax and terminal tax) apply for the person’s transitional year to determine the amount and payment date of the instalments.
 
 **Estimation method**
 
@@ -86057,7 +86055,7 @@ employer, PAYE income payment, PAYE rules
 - (b) does not include—
   - (i) an amount attributed under [section GB 29](#DLM1516979) (Attribution rule: calculation):
   - (ii) an amount paid to a shareholder-employee in the circumstances set out in subsection (2):
-  - (iii) an amount paid or benefit provided, by a person (the **claimant**) who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in [schedule 4, part I](#DLM1755805) (Rates of tax for schedular payments) or under [section RD 18](#DLM1519978) (Schedular payments without notification), to another person for providing a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in [section YA 1](#DLM1520575) (Definitions).
+  - (iii) an amount paid or benefit provided, by a person (the **claimant**) who receives a personal service rehabilitation payment from which an amount of tax has been withheld at the rate specified in schedule 4, [part I](#DLM1755805) (Rates of tax for schedular payments) or under [section RD 18](#DLM1519978) (Schedular payments without notification), to another person for providing a key aspect of social rehabilitation referred to in paragraph (c) of the definition of **personal service rehabilitation payment** in [section YA 1](#DLM1520575) (Definitions).
 
 **When subsections (3) and (4) apply: close companies**
 
@@ -86547,7 +86545,7 @@ employee, employer, employer monthly schedule, pay period, PAYE income payment, 
 (2) The amount of tax for a payment of salary or wages for the pay period in which the change occurs is determined as follows:
 
 - (a) for a pay period of 1 month or less, the amount of tax for the full payment for the pay period is the altered amount:
-- (b) for a pay period of more than 1 month, the amount of tax is determined on the basis set out in [schedule 2, clause 2](#DLM1523232), by—
+- (b) for a pay period of more than 1 month, the amount of tax is determined on the basis set out in [schedule 2](#DLM1523232), clause 2, by—
   - (i) determining the proportionate parts of the payment before and after the change; and
   - (ii) calculating each part of the relevant amount of tax; and
   - (iii) adding together the relevant amounts of tax.
@@ -87744,7 +87742,7 @@ tax on all-inclusive pay − tax on cash pay.
 
 (3) In the formula,—
 
-- (a) **tax on all-inclusive pay** is the amount determined at the rate set out in [schedule 1, part C](#DLM1523211), table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in [section RD 51(2)](#DLM1520091):
+- (a) **tax on all-inclusive pay** is the amount determined at the rate set out in schedule 1, [part C](#DLM1523211), table 1 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) on the amount of the employee’s all-inclusive pay calculated using the formula in [section RD 51(2)](#DLM1520091):
 - (b) **tax on cash pay** is the amount calculated under [section RD 51(3)(b) or (4)(b)](#DLM1520091).
 
 **Exception for shareholder-employees and persons with attributed income**
@@ -88020,11 +88018,11 @@ amount, associated person, business, Commissioner, employee, employer, FBT, frin
 
 **When this section applies**
 
-(1) This section applies when an employer has valued the motor vehicle using [schedule 5, clause 9](#DLM1523330) (Fringe benefit values for motor vehicles).
+(1) This section applies when an employer has valued the motor vehicle using schedule 5, [clause 9](#DLM1523330) (Fringe benefit values for motor vehicles).
 
 **Reduction**
 
-(2) In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under [sections RD 28 to RD 30](#DLM1520006) is reduced by an amount that is the applicable percentage of the cost, determined excluding GST, under [schedule 5, clause 6(a)](#DLM1523327) in the following way:
+(2) In the calculation of the taxable value of the fringe benefit, the value of the benefit determined under [sections RD 28 to RD 30](#DLM1520006) is reduced by an amount that is the applicable percentage of the cost, determined excluding GST, under schedule 5, [clause 6(a)](#DLM1523327) in the following way:
 
 - (a) when FBT is paid quarterly, by a percentage calculated using the formula—
 
@@ -88040,7 +88038,7 @@ amount, associated person, business, Commissioner, employee, employer, FBT, frin
 
 **Schedule 5 rate**
 
-(3) In the formulas, **schedule 5 rate** is the rate of GST specified in [schedule 5, clause 6(b), (c), (d), or (e)](#DLM1523327) for the employer and the relevant quarter and relevant income year, as applicable.
+(3) In the formulas, **schedule 5 rate** is the rate of GST specified in schedule 5, [clause 6(b), (c), (d), or (e)](#DLM1523327) for the employer and the relevant quarter and relevant income year, as applicable.
 
 amount, associated person, employee, employer, FBT, fringe benefit, GST, income year, motor vehicle, pay, quarter
 
@@ -89032,7 +89030,7 @@ amount of tax, attributing interest, FIF, pay, resident passive income, RWT, tax
 
 **Withholding rate**
 
-(3) The person making the payment must withhold RWT for the payment at the relevant rate set out in [schedule 1, part D, clause 4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
+(3) The person making the payment must withhold RWT for the payment at the relevant rate set out in schedule 1, part D, [clause 4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for a payment made on or after the date of notification.
 
 **Consequence of failure to notify**
 
@@ -89069,7 +89067,7 @@ company, Maori authority, notify, pay, replacement payment, resident passive inc
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 3](#DLM1523221) or [4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 3](#DLM1523221) or [4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **interest paid** is the interest paid before the amount of tax is determined:
 - (c) **foreign withholding tax** is the amount of foreign withholding tax paid or payable on the interest paid.
 
@@ -89130,7 +89128,7 @@ amount of tax, Commissioner, company, foreign withholding tax, income year, inte
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **dividend paid** is the amount of the dividend paid before the amount of tax is determined:
 - (c) **tax paid or credit attached** is the total of the following amounts:
   - (i) if the dividend is paid in relation to shares issued by an imputation credit account (ICA) company, the amount of an imputation credit attached to the dividend:
@@ -89169,7 +89167,7 @@ amount, amount of tax, Commissioner, company, dividend, FDP credit, foreign with
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **dividend paid** is the amount of the dividend paid before the amount of tax is determined:
 - (c) **tax paid or credit attached** is the total of the following amounts:
   - (i) if the dividend is paid in relation to shares issued by an ICA company, the amount of an imputation credit attached to the dividend:
@@ -89215,7 +89213,7 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, FDP credit, f
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **alternative amount** is, as applicable,—
   - (i) the net amount of money offered as an alternative to the bonus issue before the amount of tax is determined; or
   - (ii) for a share issued under a profit distribution plan, the net amount offered by the company for the repurchase of the share before the amount of tax is determined:
@@ -89264,7 +89262,7 @@ amount, amount of tax, bonus issue in lieu, Commissioner, company, dividend, FDP
 
 (4) In the formulas in subsections (2) and (3),—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 6](#DLM1523228) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 6](#DLM1523228) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **distribution amount** is the amount of the distribution before the amount of tax is determined:
 - (c) **credit attached** is the amount of the Maori authority credit attached to the distribution.
 
@@ -89296,7 +89294,7 @@ amount, amount of tax, Commissioner, Maori authority, Maori authority credit, pa
 
 (3) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 5](#DLM1523227) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **payment** is the amount of the replacement payment excluding an imputation credit attached under [section OB 64](#DLM1518867) (Replacement payments):
 - (c) **credit attached** is the amount of an imputation credit attached to the replacement payment under [section OB 64](#DLM1518867):
 - (d) **credit transferred** is the amount of an imputation credit shown in a credit transfer notice relating to the replacement payment:
@@ -89395,11 +89393,11 @@ amount, inflation-indexed instrument, interest, money lent, pay
 
 **Person choosing rate**
 
-(2) Person A may notify the person who is required to withhold the amount of tax for the payment to use 1 of the rates set out in [schedule 1, part D, clause 3](#DLM1523221) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+(2) Person A may notify the person who is required to withhold the amount of tax for the payment to use 1 of the rates set out in schedule 1, part D, [clause 3](#DLM1523221) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 **Company choosing rate**
 
-(3) Despite subsection (1), if person A is a company, they may notify the person making the payment to withhold the amount of tax for the payment at the rate set out in [schedule 1, part D, clause 4](#DLM1523224).
+(3) Despite subsection (1), if person A is a company, they may notify the person making the payment to withhold the amount of tax for the payment at the rate set out in schedule 1, part D, [clause 4](#DLM1523224).
 
 **Application of rate**
 
@@ -90020,7 +90018,7 @@ amount of tax, dividend, FDP, foreign investment PIE, fully imputed, investment 
 
 - (a) **imputation credit amount** is the amount of an imputation credit attached to the dividend:
 - (b) **supplementary dividend amount** is the amount of a supplementary dividend payable under [subpart LP](#DLM1518277) (Tax credits for supplementary dividends) for the dividend:
-- (c) **tax rate** is the basic rate of income tax set out in [schedule 1, part A, clause 2](#DLM1523201), (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
+- (c) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201), (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the tax year in which the dividend is paid.
 
 **Fully credited for FDP**
 
@@ -90033,7 +90031,7 @@ FDP credit amount ÷ tax rate.
 (5) In the formula in subsection (4),—
 
 - (a) **FDP credit amount** is the amount of FDP credit attached to the dividend:
-- (b) **tax rate** is the basic rate of income tax set out in [schedule 1, part A, clause 2](#DLM1523201).
+- (b) **tax rate** is the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201).
 
 **Fully credited for conduit tax relief**
 
@@ -90241,7 +90239,7 @@ amount, approved issuer, associated person, business, company, fixed establishme
 
 (2) In the formula,—
 
-- (a) **tax rate** is the basic rate set out in [schedule 1, part D, clause 3](#DLM1523221) or [4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
+- (a) **tax rate** is the basic rate set out in schedule 1, part D, [clause 3](#DLM1523221) or [4](#DLM1523224) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits):
 - (b) **interest paid** is the amount of interest paid before the amount of tax is determined:
 - (c) **foreign withholding tax** is the amount of foreign withholding tax paid or payable on the amount of interest paid.
 
@@ -90523,7 +90521,7 @@ non-resident, NRWT, pay, retirement scheme contribution, retirement scheme contr
 - (f) [section LO 2B](#DLM1691382) (Credit of RSCT for Maori authority credit); and
 - (g) [section MB 1(5B)](#DLM1518454) (Adjustments for calculation of family scheme income); and
 - (h) [section MB 6](#DLM1635847) (Treatment of distributions from retirement savings schemes); and
-- (i) [schedule 1, part D, clause 7](#DLM1523206); and
+- (i) schedule 1, part D, [clause 7](#DLM1523206); and
 - (j) [sections 28C](../1994/166-tax-administration-act-1994.md#DLM1189110) and [48B](../1994/166-tax-administration-act-1994.md#DLM1189145) and [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994.
 
 **Application**
@@ -90651,7 +90649,7 @@ close company, company, income year, Maori authority, pay, retirement savings sc
 
 #### RH 5 Calculating amounts of tax for retirement scheme contribution
 
-The amount of tax for a retirement scheme contribution is the amount determined under [schedule 1, part D, clause 7](#DLM1523192) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
+The amount of tax for a retirement scheme contribution is the amount determined under [schedule 1](#DLM1523192), part D, clause 7 (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits).
 
 amount of tax, retirement scheme contribution
 
@@ -91235,7 +91233,7 @@ amount, Commissioner, company, foreign dividend, FDP, income tax liability, inst
 (2) The company is entitled to a refund of an amount equal to the least of the following, as applicable:
 
 - (a) the amount of FDP that the company pays in the income year in which the foreign dividend is paid; or
-- (b) the amount of the loss balance multiplied by the basic rate of income tax set out in [schedule 1, part A, clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year in which the foreign dividend is paid; or
+- (b) the amount of the loss balance multiplied by the basic rate of income tax set out in schedule 1, part A, [clause 2](#DLM1523201) (Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits) for the income year in which the foreign dividend is paid; or
 - (c) the credit balance of the company’s FDP account at the end of the tax year that has just ended.
 
 **Group company’s tax loss**
@@ -91355,7 +91353,7 @@ amount, Maori authority, Maori authority credit account, tax year
 
 #### RM 24 Increase in credit balances
 
-A credit balance is treated as increased by an amount equal to a debit to the Maori authority credit account under [section OK 15](#DLM1519374) (MACA debit for loss of shareholder continuity) arising after the date of payment of instalment B set out in [schedule 3, part A](#DLM1523250) (Payment of provisional tax and terminal tax) for the authority’s income year that corresponds to the tax year and before the date on which the credit balance is to be determined under [sections RM 22](#DLM1520467) and [RM 23](#DLM1520469).
+A credit balance is treated as increased by an amount equal to a debit to the Maori authority credit account under [section OK 15](#DLM1519374) (MACA debit for loss of shareholder continuity) arising after the date of payment of instalment B set out in schedule 3, [part A](#DLM1523250) (Payment of provisional tax and terminal tax) for the authority’s income year that corresponds to the tax year and before the date on which the credit balance is to be determined under [sections RM 22](#DLM1520467) and [RM 23](#DLM1520469).
 
 amount, corresponding income year, Maori authority credit account, pay, tax year
 
@@ -92772,7 +92770,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) obtain or supply services; and
 - (b) does not include a forward contract, a futures contract, an option, or a specified option
 
-**agricultural, horticultural, or viticultural company** means a company that carries on a business that comprises or includes performing any work or rendering a service set out in [schedule 4, part C](#DLM1523264), clause 1(b) (Rates of tax for schedular payments)
+**agricultural, horticultural, or viticultural company** means a company that carries on a business that comprises or includes performing any work or rendering a service set out in schedule 4, [part C](#DLM1523264), clause 1(b) (Rates of tax for schedular payments)
 
 **air transport from New Zealand** is defined in [section CW 56(3)](#DLM1513300) (Non-resident aircraft operators) for the purposes of that section
 
@@ -93410,7 +93408,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) a royalty; or
 - (b) a payment made to the non-resident contractor by or on behalf of a person who is not associated with the contractor to reimburse costs incurred by the contractor; or
-- (c) a payment referred to in [schedule 4, part E](#DLM1523279) (Rates of tax for schedular payments)
+- (c) a payment referred to in schedule 4, [part E](#DLM1523279) (Rates of tax for schedular payments)
 
 **contribution**, in the FBT rules, means a contribution made—
 
@@ -93923,14 +93921,14 @@ In this Act, unless the context requires otherwise,—
 - (h) for each employee in the month to which the schedule relates, if applicable, the amount of employer's superannuation cash contributions, less any ESCT payable under the ESCT rules; and
 - (i) in the month in which an employee starts, the date on which they started to be an employee of the employer; and
 - (j) in the month in which an employee ceases, the date on which they ceased to be an employee of the employer; and
-- (k) the identity of each employee who received an extra pay at a rate less than the rate set out in [schedule 2, part B](#DLM1523246), table 1, row 3 (Basic tax rates for PAYE income payments); and
+- (k) the identity of each employee who received an extra pay at a rate less than the rate set out in schedule 2, [part B](#DLM1523246), table 1, row 3 (Basic tax rates for PAYE income payments); and
 - (l) other particulars required by the Commissioner for a class of employer
 
 **employer-sourced superannuation savings** means—
 
 - (a) employer's superannuation cash contributions under [section RA 5(1)(c)](#DLM1519735) (Tax obligations for employment-related taxes) made on or after 1 April 2000 other than—
   - (i) those that are treated as salary and wages under [section RD 68](#DLM1520170) (Choosing to have amount treated as salary or wages); or
-  - (ii) those on which ESCT has been paid at the rate set out in [schedule 1, part A, clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 before that clause was replaced by a new clause 10(a) on 1 April 2007; and
+  - (ii) those on which ESCT has been paid at the rate set out in schedule 1, part A, [clause 10(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 before that clause was replaced by a new clause 10(a) on 1 April 2007; and
 - (b) any return on those employer’s superannuation contributions; and
 - (c) reserves, that is, employer's superannuation cash contributions under [section RA 5(1)(c)](#DLM1519735) made on or after 1 April 2000 that do not vest in a member of the superannuation fund and any return on those employer's superannuation cash contributions, as follows:
   - (i) for a superannuation fund with 10 or more unassociated members, reserves that have been allocated to a member of the superannuation fund, other than those allocated to an account of the member’s contributions for smoothing investment returns; or
@@ -94667,7 +94665,7 @@ In this Act, unless the context requires otherwise,—
 
 **greater Christchurch** is defined in [section CZ 29(5)](#DLM6193211) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
 
-**grey list** means the list of countries in [schedule 24, part A](#DLM1523376) (International tax rules: grey list countries)
+**grey list** means the list of countries in schedule 24, [part A](#DLM1523376) (International tax rules: grey list countries)
 
 **grey list company** means a company that is resident under [section YD 3](#DLM1523139) (Country of residence of foreign companies) in a grey list country if either—
 
@@ -94941,7 +94939,7 @@ In this Act, unless the context requires otherwise,—
 - (b) payment of interest; or
 - (c) both
 
-**instalment date** means a date for payment of provisional tax for a tax year that is the day and month specified for a person with a provisional tax liability in [schedule 3, part A](#DLM1523250) (Payment of provisional tax and terminal tax)
+**instalment date** means a date for payment of provisional tax for a tax year that is the day and month specified for a person with a provisional tax liability in schedule 3, [part A](#DLM1523250) (Payment of provisional tax and terminal tax)
 
 **instalment period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
 
@@ -95763,7 +95761,7 @@ In this Act, unless the context requires otherwise,—
 
 - (a) means a person who receives New Zealand superannuation in the tax year; and
 - (b) does not include a person who receives New Zealand superannuation at a rate specified in—
-  - (i) schedule 1, clause 2 of the New Zealand Superannuation and Retirement Income Act 2001; or
+  - (i) [schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004), clause 2 of the New Zealand Superannuation and Retirement Income Act 2001; or
   - (ii) *\[Repealed\]*
 
 **New Zealand tax** means income tax imposed by this Act or any earlier Act
@@ -96176,7 +96174,7 @@ In this Act, unless the context requires otherwise,—
 - (b) by the Accident Compensation Corporation or an employer that is an accredited employer as defined in [section 181](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102427) of that Act; and
 - (c) in providing to a person—
   - (i) a key aspect of rehabilitation referred to in [section 81(1)(b), (c), (e), or (g)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to attendant care, child care, home help, and training for independence) of that Act:
-  - (ii) a key aspect of rehabilitation referred to in [section 81(1)(h)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to transport for independence) of that Act to the extent provided by paragraph (a)(i) of the definition of **transport for independence** in [schedule 1, clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
+  - (ii) a key aspect of rehabilitation referred to in [section 81(1)(h)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101426) (relating to transport for independence) of that Act to the extent provided by paragraph (a)(i) of the definition of **transport for independence** in schedule 1, [clause 12](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104562) of that Act:
   - (iii) similar rehabilitation referred to in an earlier Act corresponding to that [Act](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)
 
 **petroleum** is defined in [section 2](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
@@ -101718,7 +101716,7 @@ For the purposes of this schedule, **balance date**, in relation to provisional 
 
 <a id="DLM1523253"></a>
 
-### Part B Months for payment under [sections RC 9](#DLM1519822) and [RC 22 to RC 25](#DLM1519864)
+### Part B Months for payment under sections RC 9 and RC 22 to RC 25
 
 |  |
 | --- |
@@ -102107,7 +102105,7 @@ In this part,—
 **natural products dealer** means a person who—
 
 - (a) is registered under any Act or regulation as a broker, dealer, or trader in relation to schedular natural products:
-- (b) holds a natural product dealer certificate, issued by the Commissioner under section 44D of the Tax Administration Act 1994:
+- (b) holds a natural product dealer certificate, issued by the Commissioner under [section 44D](../1994/166-tax-administration-act-1994.md#DLM1264497) of the Tax Administration Act 1994:
 - (c) holds an unrevoked certificate from the Commissioner showing that the person would be a licensed dealer for purposes of the [Income Tax (Withholding Payments) Regulations 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1979/259-income-tax-withholding-payments-regulations-1979.md) if those regulations had not been revoked by this Act
 
 **schedular natural products** means—
@@ -102319,21 +102317,11 @@ The prescribed investor rate for a person who is an investor in a multi-rate PIE
 | --- | --- | --- |
 | 1 | For a natural person who is resident in New Zealand, other than a person described in row 4 or 6. | 0.280 |
 | 2 | For a non-resident person other than a person described in row 7B or 9. | 0.280 |
-| 3 | For a person who— |  |
-|  | - (a) is resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
-|  | - (b) notifies this rate for the relevant tax year. | 0.280 |
-| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives— |  |
-|  | - (a) $48,000 or less in taxable income; and |  |
-|  | - (b) $70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss | 0.175 |
-| 5 | For a person who— |  |
-|  | - (a) is resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
-|  | - (b) notifies this rate for the relevant tax year. | 0.175 |
-| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives— |  |
-|  | - (a) $14,000 or less in taxable income; and |  |
-|  | - (b) $48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.105 |
-| 7 | For a person who— |  |
-|  | - (a) is resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and |  |
-|  | - (b) notifies this rate for the relevant tax year. | 0.105 |
+| 3 | For a person who—<br>- (a) is resident in New Zealand and who derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and<br>- (b) notifies this rate for the relevant tax year. | 0.280 |
+| 4 | For a natural person who is resident in New Zealand and is not a person described in row 6 and who, in either of the 2 income years before the relevant tax year, derives—<br>- (a) $48,000 or less in taxable income; and<br>- (b) $70,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss | 0.175 |
+| 5 | For a person who—<br>- (a) is resident in New Zealand and derives income for the relevant tax year as a trustee of a trust other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and<br>- (b) notifies this rate for the relevant tax year. | 0.175 |
+| 6 | For a natural person who is resident in New Zealand and who, in either of the 2 income years before the relevant tax year, derives—<br>- (a) $14,000 or less in taxable income; and<br>- (b) $48,000 or less in the sum of their taxable income and attributed PIE income after subtracting any attributable PIE loss. | 0.105 |
+| 7 | For a person who—<br>- (a) is resident in New Zealand and derives income for the relevant tax year as a trustee of a testamentary trust to which [section HC 37](#DLM1517375) applies other than a trust with income that is exempt income under [section CW 41](#DLM1513269) or [CW 42](#DLM1513271); and<br>- (b) notifies this rate for the relevant tax year. | 0.105 |
 | 7B | For a non-resident person who is a notified foreign investor in a foreign investment variable-rate PIE, *see* **table 1B** for the applicable rate for the amount of income. | variable |
 | 8 | For a person who is a zero-rated investor or an investor treated under section HM 61 as zero-rated. | 0.000 |
 | 9 | For a non-resident person who is a notified foreign investor in a foreign investment zero-rate PIE. | 0.000 |
@@ -102587,26 +102575,24 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 [s EE 7](#DLM1514512)
 
-|  |  |
-| --- | --- |
-| 1 | airport runways |
-| 2 | bores and wells |
-| 3 | bridges |
-| 4 | chimneys |
-| 5 | culverts |
-| 6 | dams |
-| 7 | fences |
-| 8 | hardstanding |
-| 9 | reservoirs |
-| 10 | retaining walls |
-| 11 | roads |
-| 12 | spillways |
-| 13 | swimming pools |
-| 14 | tanks |
-| 15 | tunnels |
-| 16 | wharves |
-| 17 | pipes |
-| 18 | purpose-built surfaces for outdoor sports facilities |
+- (1) airport runways
+- (2) bores and wells
+- (3) bridges
+- (4) chimneys
+- (5) culverts
+- (6) dams
+- (7) fences
+- (8) hardstanding
+- (9) reservoirs
+- (10) retaining walls
+- (11) roads
+- (12) spillways
+- (13) swimming pools
+- (14) tanks
+- (15) tunnels
+- (16) wharves
+- (17) pipes
+- (18) purpose-built surfaces for outdoor sports facilities
 
 <details><summary>Amendment history</summary>
 
@@ -102627,21 +102613,21 @@ The retirement scheme prescribed rate for a person in relation to a retirement s
 
 </details>
 
-|  |  |
-| --- | --- |
-| 1 | the right to use a copyright |
-| 2 | the right to use a design or model, plan, secret formula or process, or other like property or right |
-| 3 | a patent or the right to use a patent |
-| 4 | a patent application with a complete specification lodged on or after 1 April 2005 |
-| 5 | the right to use land |
-| 6 | the right to use plant or machinery |
-| 7 | the copyright in software, the right to use the copyright in software, or the right to use software |
-| 8 | the right to use a trademark |
-| 9 | management rights and licence rights created under the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575) |
-| 10 | a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to do something that otherwise would contravene [sections 12 to 15B](../1991/69-resource-management-act-1991.md#DLM231949) of that Act (other than a consent for a reclamation), being a consent granted in or after—<br>- (a) the 1996–97 tax year, if the consent relates to [sections 12 to 15](../1991/69-resource-management-act-1991.md#DLM231949) of that Act; or<br>- (b) the 2014–15 income year, if the consent relates to [sections 15A](../1991/69-resource-management-act-1991.md#DLM231983) and [15B](../1991/69-resource-management-act-1991.md#DLM231985) of that Act |
-| 11 | the copyright in a sound recording, if the copyright was produced or purchased by the taxpayer on or after 1 July 1997, and copies of the recording have been sold or offered for sale to the public |
-| 12 | plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or similar rights given similar protection under the laws of a country or territory other than New Zealand |
-| 13 | a right to use plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or a similar right under the laws of a country or territory other than New Zealand |
+- (1) the right to use a copyright
+- (2) the right to use a design or model, plan, secret formula or process, or other like property or right
+- (3) a patent or the right to use a patent
+- (4) a patent application with a complete specification lodged on or after 1 April 2005
+- (5) the right to use land
+- (6) the right to use plant or machinery
+- (7) the copyright in software, the right to use the copyright in software, or the right to use software
+- (8) the right to use a trademark
+- (9) management rights and licence rights created under the [Radiocommunications Act 1989](../1989/148-radiocommunications-act-1989.md#DLM195575)
+- (10) a consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) to do something that otherwise would contravene [sections 12 to 15B](../1991/69-resource-management-act-1991.md#DLM231949) of that Act (other than a consent for a reclamation), being a consent granted in or after—
+  - (a) the 1996–97 tax year, if the consent relates to [sections 12 to 15](../1991/69-resource-management-act-1991.md#DLM231949) of that Act; or
+  - (b) the 2014–15 income year, if the consent relates to [sections 15A](../1991/69-resource-management-act-1991.md#DLM231983) and [15B](../1991/69-resource-management-act-1991.md#DLM231985) of that Act
+- (11) the copyright in a sound recording, if the copyright was produced or purchased by the taxpayer on or after 1 July 1997, and copies of the recording have been sold or offered for sale to the public
+- (12) plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or similar rights given similar protection under the laws of a country or territory other than New Zealand
+- (13) a right to use plant variety rights granted under the [Plant Variety Rights Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/5-plant-variety-rights-act-1987.md) or a similar right under the laws of a country or territory other than New Zealand
 
 <details><summary>Amendment history</summary>
 
@@ -102923,30 +102909,33 @@ expenditure related to the acquisition of land
 
 ### Part A Grey list countries
 
-|  |  |
-| --- | --- |
-| 1 | Australia, excluding the Territory of Norfolk Island |
-| 2 | Canada |
-| 3 | Federal Republic of Germany |
-| 4 | Japan |
-| 5 | United Kingdom of Great Britain and Northern Ireland |
-| 6 | United States of America, excluding its possessions and territories |
-| 7 | Norway |
-| 8 | Kingdom of Spain |
+- (1) Australia, excluding the Territory of Norfolk Island
+- (2) Canada
+- (3) Federal Republic of Germany
+- (4) Japan
+- (5) United Kingdom of Great Britain and Northern Ireland
+- (6) United States of America, excluding its possessions and territories
+- (7) Norway
+- (8) Kingdom of Spain
 
 <a id="DLM1523378"></a>
 
 ### Part B Features of the taxation law of countries specified in Part A
 
-|  |  |
-| --- | --- |
-| 1 | Any exemption from income tax for income derived from business activities carried on outside the country. |
-| 2 | In the case of Australia, any special allowances, reliefs, or exemptions with respect to offshore banking units. |
-| 3 | In the case of Canada, any special allowances, reliefs, or exemptions with respect to international banking centres. |
-| 4 | In the case of the Federal Republic of Germany, any special allowances, reliefs, or exemptions with respect to regional located investment in the former German Democratic Republic or in West Berlin. |
-| 5 | In the case of the United Kingdom of Great Britain and Northern Ireland, any special allowances, reliefs, or exemptions with respect to activities carried on in enterprise zones. |
-| 6 | In the case of Canada, any special allowances, reliefs, or exemptions provided to non-resident owned investment corporations pursuant to section 133 of the Income Tax Act (Canada). |
-| 7 | In the case of the Kingdom of Spain, any special allowances, reliefs, or exemptions with respect to activities that are carried on in, or by an enterprise registered in, the following:<br>- (a) Canary Islands:<br>- (b) Ceuta:<br>- (c) Melilla:<br>- (d) Alava:<br>- (e) Guipúzcoa:<br>- (f) Vizcaya:<br>- (g) Navarra. |
+- (1) Any exemption from income tax for income derived from business activities carried on outside the country.
+- (2) In the case of Australia, any special allowances, reliefs, or exemptions with respect to offshore banking units.
+- (3) In the case of Canada, any special allowances, reliefs, or exemptions with respect to international banking centres.
+- (4) In the case of the Federal Republic of Germany, any special allowances, reliefs, or exemptions with respect to regional located investment in the former German Democratic Republic or in West Berlin.
+- (5) In the case of the United Kingdom of Great Britain and Northern Ireland, any special allowances, reliefs, or exemptions with respect to activities carried on in enterprise zones.
+- (6) In the case of Canada, any special allowances, reliefs, or exemptions provided to non-resident owned investment corporations pursuant to section 133 of the Income Tax Act (Canada).
+- (7) In the case of the Kingdom of Spain, any special allowances, reliefs, or exemptions with respect to activities that are carried on in, or by an enterprise registered in, the following:
+  - (a) Canary Islands:
+  - (b) Ceuta:
+  - (c) Melilla:
+  - (d) Alava:
+  - (e) Guipúzcoa:
+  - (f) Vizcaya:
+  - (g) Navarra.
 
 <a id="DLM1523380"></a>
 
@@ -103012,7 +103001,7 @@ expenditure related to the acquisition of land
 
 | **Country or territory** | **Types of income** |
 | --- | --- |
-| \_\_\_\_ |  |
+|  |  |
 
 <a id="DLM1695106"></a>
 
@@ -104399,7 +104388,7 @@ Schedule 1, clause 2(1)(e): “subparts MA to MF and MZ of the Income Tax Act 20
 
 <a id="DLM4331792"></a>
 
-#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66
+#### [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531) (1974 No 66)
 
 Section 707ZZZS(2)(b): “section OB 1 of the Income Tax Act 2004” is replaced by “section YA 1 of the Income Tax Act 2007”.
 
@@ -108938,7 +108927,7 @@ Schedule: add “Income Tax Act 2007”.
 
 [s ZA 3(5)](#DLM1523178)
 
-| **Provisions in Income Tax Act 2007 or [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) (TAA)** | **Change** |
+| **Provisions in Income Tax Act 2007 or Tax Administration Act 1994 (TAA)** | **Change** |
 | --- | --- |
 | Business-related provisions, listed in the appendix to this schedule | The tax year basis for these provisions is omitted, or changed to an income year basis. |
 | [CD 39(9)(b), (c)](#DLM1512666) | A dividend payable to a shareholder by a company when the amount is applied under [section CD 39(9)(a)](#DLM1512666) by the shareholder against a loan from the company to the shareholder includes a dividend that is paid without any withholding of an amount of resident withholding tax or non-resident withholding tax. |
@@ -109042,14 +109031,14 @@ Schedule: add “Income Tax Act 2007”.
 
 <a id="DLM1524176"></a>
 
-### Part A [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and other legislation and regulations: corresponding provisions in Income Tax Act 2007 or [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)
+### Part A Income Tax Act 2004 and other legislation and regulations: corresponding provisions in Income Tax Act 2007 or Tax Administration Act 1994
 
 Notes
 
 - (1) The letters “TAA” indicate that the provision referred to appears in the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342).
 - (2) Provisions shown as omitted have been omitted because they are spent or redundant.
 
-| **Provision in [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (unless otherwise stated)** | **Corresponding provision in Income Tax Act 2007 or [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342)** |
+| **Provision in Income Tax Act 2004 (unless otherwise stated)** | **Corresponding provision in Income Tax Act 2007 or Tax Administration Act 1994** |
 | --- | --- |
 | A 1 | A 1 |
 | A2 | A 2 |
@@ -112232,9 +112221,9 @@ Notes
 
 <a id="DLM1524178"></a>
 
-### Part B Income Tax Act 2007: corresponding provisions in [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and other legislation or regulation
+### Part B Income Tax Act 2007: corresponding provisions in Income Tax Act 2004 and other legislation or regulation
 
-| **Provision in Income Tax Act 2007** | **Corresponding provision in [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (unless otherwise stated)** |
+| **Provision in Income Tax Act 2007** | **Corresponding provision in Income Tax Act 2004 (unless otherwise stated)** |
 | --- | --- |
 | A 1 | A 1 |
 | A 2 | A 2 |
@@ -114934,7 +114923,7 @@ Notes
 
 ### Part C New TAA provisions
 
-| **New section in [TAA 1994](../1994/166-tax-administration-act-1994.md#DLM348342)** | **From section in [ITA 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) (unless otherwise stated)** |
+| **New section in TAA 1994** | **From section in ITA 2004 (unless otherwise stated)** |
 | --- | --- |
 | TAA 15C | NBA 1, NBB 3 |
 | TAA 15D | NBA 2(1)(a)–(c), (2), (3) |
@@ -122389,6 +122378,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Income Tax (Maximum Pooling Value) Order 2015](../../../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md#DLM6481010) (LI 2015/141)
 
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): [sections 11–14](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716)
 
