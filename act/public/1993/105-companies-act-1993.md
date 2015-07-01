@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 May 2015
+**Version as at:** 1 July 2015
 
 **Assent:** 28 September 1993
 
@@ -1793,9 +1793,9 @@ For the purposes of [section 71](#DLM320413), a **disclosure document** is a doc
 
 (6) In applying the solvency test for the purposes of this section,—
 
-**assets** excludes amounts of financial assistance given by the company at any time under [section 76](#DLM320421)or [section 107(1)(e)](#DLM320484) in the form of loans; and
+**assets** excludes amounts of financial assistance given by the company at any time under [section 76](#DLM320421) or [section 107(1)(e)](#DLM320484) in the form of loans; and
 
-**liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421)or [107(1)(e)](#DLM320484).
+**liabilities** includes the face value of all outstanding liabilities, whether contingent or otherwise, incurred by the company at any time in connection with the giving of financial assistance under [section 76](#DLM320421) or [107(1)(e)](#DLM320484).
 
 (7) Nothing in subsection (6) limits or affects the application of [section 4(4)](#DLM319998).
 
@@ -4109,7 +4109,7 @@ make an order requiring the company to supply the information.
 
 (2) The amount of damages recoverable in an action for breach of a warranty implied by subsection (1) is the same as the amount of damages that would be recoverable in an action against the company for damages for breach by the company of the unperformed obligations under the contract if the contract had been ratified and cancelled.
 
-(3) If, after its incorporation, a company enters into a contract in the same terms as, or in substitution for, a pre-incorporation contract (not being a contract ratified by the company under [section 182](#DLM320850)), the liability of a person under subsection (1) (including any liability under an order made by the court for the payment of damages) is discharged.
+(3) If, after its incorporation, a company enters into a contract in the same terms as, or in substitution for, a pre-incorporation contract (not being a contract ratified by the company under [section 182](#DLM320850) ), the liability of a person under subsection (1) (including any liability under an order made by the court for the payment of damages) is discharged.
 
 1955 No 63 s 42A(4), (5), (8); 1983 No 53 s 15
 
@@ -4166,12 +4166,18 @@ In proceedings against a company for breach of a pre-incorporation contract whic
 (3) The description of the registered office must—
 
 - (a) state the address of the registered office; and
-- (b) if the registered office is at the offices of any firm of chartered accountants, barristers and solicitors, or any other person, state—
+- (b) if the registered office is at the offices of any firm of accountants, barristers and solicitors, or any other person, state—
   - (i) that the registered office of the company is at the offices of that firm or person; and
   - (ii) particulars of the location in any building of those offices; or
 - (c) if the registered office is not at the offices of any such firm or person but is located in a building occupied by persons other than the company, state particulars of its location in the building.
 
 1955 No 63 s 115(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 186(3)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM320859"></a>
 
@@ -4304,10 +4310,16 @@ direct that the records need not be made available for inspection or limit the i
 (4) The description of the address for service must state that it is at the registered office of the company, or if it is at another place, must—
 
 - (a) state the address of that place; and
-- (b) if the address for service is at the offices of any firm of chartered accountants, barristers and solicitors, or any other person, state—
+- (b) if the address for service is at the offices of any firm of accountants, barristers and solicitors, or any other person, state—
   - (i) that the address for service of the company is at the offices of that firm or person; and
   - (ii) particulars of the location in any building of those offices; or
 - (c) if the address for service is not at the offices of any such firm or person but is located in a building occupied by persons other than the company, state particulars of its location in the building.
+
+<details><summary>Amendment history</summary>
+
+- Section 192(4)(b): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM320869"></a>
 
@@ -5548,7 +5560,7 @@ Subject to the constitution of a company, the failure to send an annual report, 
 
 (2) The annual return must be dated as at a day within the month during which the return is required to be delivered to the Registrar and the information required to be contained in it must be compiled as at that date.
 
-(3) The annual return must be signed by a director of the company or by a solicitor or chartered accountant authorised for that purpose.
+(3) The annual return must be signed by a director of the company or by a solicitor or qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013) authorised for that purpose.
 
 (4) On registration of a company under [Part 2](#DLM320106), the Registrar must allocate a month to the company for the purposes of this section.
 
@@ -5568,6 +5580,12 @@ Subject to the constitution of a company, the failure to send an annual report, 
 (10) If the board of a company fails to comply with subsection (1) or subsection (2), every director of the company commits an offence and is liable on conviction to the penalty set out in [section 374(2)](#DLM323235).
 
 1955 No 63 ss 130, 131, 132; 1975 No 137 s 13; 1982 No 152 ss 8, 9, 10
+
+<details><summary>Amendment history</summary>
+
+- Section 214(3): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
+
+</details>
 
 <a id="DLM321133"></a>
 
@@ -10667,7 +10685,7 @@ and **comply**, **compliance**, and **failed to comply** have corresponding mean
 - (c) a liquidation committee:
 - (d) a creditor, shareholder, other entitled person, or a director of the company in liquidation:
 - (e) a receiver appointed in relation to property of the company in liquidation:
-- (f) if the liquidator is a chartered accountant, the President of the New Zealand Institute of Chartered Accountants:
+- (f) if the liquidator is a qualified statutory accountant (within the meaning of [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013), a member of the governing body of the association of accountants of which the qualified statutory accountant is a member:
 - (g) if the liquidator is a barrister and solicitor or a solicitor, the President of the New Zealand Law Society:
 - (h) an Official Assignee.
 
@@ -10710,7 +10728,7 @@ is, in the absence of special reasons to the contrary, evidence of persistent fa
 
 <details><summary>Amendment history</summary>
 
-- Section 286(1)(f): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
+- Section 286(1)(f): replaced, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 286(5): replaced, on 1 November 2007, by [section 26(1)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 - Section 286(7): amended, on 1 November 2007, by [section 26(2)](../2006/56-companies-amendment-act-2006.md#DLM389244) of the Companies Amendment Act 2006 (2006 No 56).
 
@@ -12021,7 +12039,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 #### 319 Notice of intention to remove company under paragraph (aaa), (b), (ba), (bb), (bc), (bd), or (f) of section 318(1)
 
-(1) Before a company can be removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd), or (f)](#DLM322827), the Registrar must—
+(1) Before a company can be removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd),  or (f)](#DLM322827), the Registrar must—
 
 - (a) give notice to the company in accordance with subsection (2); and
 - (b) give notice of the matters set out in subsection (3) to any person who is entitled to a security interest in respect of which a financing statement has been registered under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); and
@@ -12871,7 +12889,7 @@ A company must not apply to be removed from the New Zealand register under [sect
 
 each of whom must be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
 
-(2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
+(2) Subject to the control of the Registrar a Deputy Registrar has and may exercise the powers, duties and functions of the Registrar under this Act, the [Financial Reporting Act 2013](../2013/101-financial-reporting-act-2013.md#DLM4632802), and the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100).
 
 (3) The fact that a Deputy Registrar exercises those powers, duties, or functions is conclusive evidence of the authority to do so.
 
@@ -12880,6 +12898,7 @@ each of whom must be appointed under the [State Sector Act 1988](https://github.
 <details><summary>Amendment history</summary>
 
 - Section 357(1)(b): amended, on 2 May 2008, by [section 119(1)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
+- Section 357(2): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 357(2): amended, on 2 May 2008, by [section 119(2)](../2008/1-limited-partnerships-act-2008.md#DLM1139294) of the Limited Partnerships Act 2008 (2008 No 1).
 
 </details>
@@ -15947,6 +15966,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2015 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
+
 [Companies Amendment Act 2014](../2014/46-companies-amendment-act-2014.md#DLM4094903) (2014 No 46)
 
 Fair Trading Amendment Act 2013 (2013 No 143): [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107)
@@ -15978,8 +15999,6 @@ Financial Markets Authority Act 2011 (2011 No 5): [section 82](../2011/5-financi
 Insurance (Prudential Supervision) Act 2010 (2010 No 111): [section 241(2)](../2010/111-insurance-prudential-supervision-act-2010.md#DLM2478612)
 
 Takeovers Amendment Act 2010 (2010 No 88): [section 20](../2010/88-takeovers-amendment-act-2010.md#DLM3044625)
-
-New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74): [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113)
 
 [Companies Amendment Act (No 2) 2010](../2010/53-companies-amendment-act-no-2-2010.md#DLM3040600) (2010 No 53)
 
