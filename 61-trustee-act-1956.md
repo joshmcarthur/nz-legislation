@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Trustee Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/61-trustee-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/61-trustee-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/61/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 July 2015
 
 **Assent:** 25 October 1956
 
@@ -2459,13 +2459,15 @@ In the case of any trust estate administered by a trustee corporation, a solicit
 
 #### 83B Audit of other trust estates
 
-(1) Subject to the provisions of any regulations made under this Act, and unless the court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a chartered accountant (within the meaning of [section 19](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391422) of the New Zealand Institute of Chartered Accountants Act 1996) appointed by Public Trust:
+(1) Subject to the provisions of any regulations made under this Act, and unless the court otherwise orders, the condition and accounts of any trust estate (being an estate which is not being administered by a trustee corporation) shall, on an application being made and notice thereof being given in the prescribed manner by or on behalf of any trustee or beneficiary in that estate, be investigated and audited by such solicitor or such qualified statutory accountant as may be agreed on between the applicant trustee and his co-trustees and Public Trust, or between the applicant beneficiary and the trustees and Public Trust, as the case may be, or, in default of any such agreement, by a solicitor or a qualified statutory accountant appointed by Public Trust:
 
 provided that—
 
 - (a) except with the leave of the court, such an investigation or audit shall not be required within 12 months after any such previous investigation or audit; and
 - (b) a beneficiary shall not be appointed under this section to make an investigation or audit; and
 - (c) Public Trust may require the applicant to deposit a sum of money covering the costs of the investigation and audit, as estimated by Public Trust, or to secure the same to Public Trust's satisfaction before proceeding with the application.
+
+(1A) In subsection (1), **qualified statutory accountant** has the same meaning as in [section 5(1)](../2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013.
 
 (2) The person making the investigation or audit (in this section called the **auditor**) shall have a right of access to the books, accounts, and vouchers of the trustees, and to any securities and documents of title held by them on account of the estate, and may require from them such information and explanations as may be necessary for the performance of his duties.
 
@@ -2496,10 +2498,11 @@ provided that—
 <details><summary>Amendment history</summary>
 
 - Section 83B: inserted, on 18 October 1957, by section 10(1) of the Trustee Amendment Act 1957 (1957 No 37).
+- Section 83B(1): amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 83B(1): amended, on 7 July 2010, by [section 10](../2010/74-new-zealand-institute-of-chartered-accountants-amendment-act-2010.md#DLM3043113) of the New Zealand Institute of Chartered Accountants Amendment Act 2010 (2010 No 74).
 - Section 83B(1): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 83B(1): amended, on 1 October 1996, by [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427) of the Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39).
 - Section 83B(1) proviso paragraph (c): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
+- Section 83B(1A): inserted, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Section 83B(3): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(6): amended, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
 - Section 83B(9): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -3034,6 +3037,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
+
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -3067,8 +3072,6 @@ Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/12
 Interpretation Act 1999 (1999 No 85): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md)
 
 Estate Duty Repeal Act 1999 (1999 No 64): [section 15(1)](../1999/64-estate-duty-repeal-act-1999.md#DLM30504)
-
-Institute of Chartered Accountants of New Zealand Act 1996 (1996 No 39): [section 23](../1996/39-institute-of-chartered-accountants-of-new-zealand-act-1996.md#DLM391427)
 
 Banking Act Repeal Act 1995 (1995 No 32): [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/32-banking-act-repeal-act-1995.md)
 
