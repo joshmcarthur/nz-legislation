@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 3 July 2015
 
 **Assent:** 17 May 1993
 
@@ -367,7 +367,7 @@ The information privacy principles are as follows:
 | Principle 10 |  |  |  |
 | *Limits on use of personal information* |  |  |  |
 | An agency that holds personal information that was obtained in connection with one purpose shall not use the information for any other purpose unless the agency believes, on reasonable grounds,— |  |  |  |
-|  | (a) | that the source of the information is a publicly available publication; or |  |
+|  | (a) | that the source of the information is a publicly available publication and that, in the circumstances of the case, it would not be unfair or unreasonable to use the information; or |  |
 |  | (b) | that the use of the information for that other purpose is authorised by the individual concerned; or |  |
 |  | (c) | that non-compliance is necessary— |  |
 |  |  | (i) | to avoid prejudice to the maintenance of the law by any public sector agency, including the prevention, detection, investigation, prosecution, and punishment of offences; or |
@@ -387,7 +387,7 @@ The information privacy principles are as follows:
 | *Limits on disclosure of personal information* |  |  |  |
 | An agency that holds personal information shall not disclose the information to a person or body or agency unless the agency believes, on reasonable grounds,— |  |  |  |
 | (a) | that the disclosure of the information is one of the purposes in connection with which the information was obtained or is directly related to the purposes in connection with which the information was obtained; or |  |  |
-| (b) | that the source of the information is a publicly available publication; or |  |  |
+| (b) | that the source of the information is a publicly available publication and that, in the circumstances of the case, it would not be unfair or unreasonable to disclose the information; or |  |  |
 | (c) | that the disclosure is to the individual concerned; or |  |  |
 | (d) | that the disclosure is authorised by the individual concerned; or |  |  |
 | (e) | that non-compliance is necessary— |  |  |
@@ -415,8 +415,10 @@ The information privacy principles are as follows:
 
 - Section 6 principle 2(2)(d)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 3(4)(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
+- Section 6 principle 10(a): amended, on 3 July 2015, by [section 40(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 6 principle 10(c)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 10(d): amended, on 27 February 2013, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
+- Section 6 principle 11(b): amended, on 3 July 2015, by [section 40(2)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885) of the Harmful Digital Communications Act 2015 (2015 No 63).
 - Section 6 principle 11(e)(iv): amended, on 3 September 1996, by section 3 of the Privacy Amendment Act 1996 (1996 No 142).
 - Section 6 principle 11(f): amended, on 27 February 2013, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/1-privacy-amendment-act-2013.md) of the Privacy Amendment Act 2013 (2013 No 1).
 - Section 6 principle 12(2): amended, on 1 April 2010, by [section 861](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401902) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -1328,14 +1330,22 @@ Nothing in [principle 6 or principle 7](#DLM297038) applies in respect of—
 
 #### 56 Personal information relating to domestic affairs
 
-Nothing in the information privacy principles applies in respect of—
+(1) Nothing in the information privacy principles applies in respect of—
 
 - (a) the collection of personal information by an agency that is an individual; or
 - (b) personal information that is held by an agency that is an individual,—
 
 where that personal information is collected or held by that individual solely or principally for the purposes of, or in connection with, that individual's personal, family, or household affairs.
 
+(2) The exemption in subsection (1) ceases to apply once the personal information concerned is collected, disclosed, or used, if that collection, disclosure, or use would be highly offensive to an ordinary reasonable person.
+
 Data Protection Act 1984 s 33(1) (UK)
+
+<details><summary>Amendment history</summary>
+
+- Section 56(2): inserted, on 3 July 2015, by [section 41](../2015/63-harmful-digital-communications-act-2015.md#DLM5711886) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
 
 <a id="DLM297422"></a>
 
@@ -4778,6 +4788,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Harmful Digital Communications Act 2015 (2015 No 63): [sections 40](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885), [41](../2015/63-harmful-digital-communications-act-2015.md#DLM5711886)
 
 Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62): [clause 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md)
 
