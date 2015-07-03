@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 3 July 2015
 
 **Assent:** 1 November 1961
 
@@ -4006,12 +4006,23 @@ Infanticide Act 1938 s 1 (UK)
 
 #### 179 Aiding and abetting suicide
 
-Every one is liable to imprisonment for a term not exceeding 14 years who—
+(1) Every one is liable to imprisonment for a term not exceeding 14 years who—
 
 - (a) incites, counsels, or procures any person to commit suicide, if that person commits or attempts to commit suicide in consequence thereof; or
 - (b) aids or abets any person in the commission of suicide.
 
+(2) A person commits an offence who incites, counsels, or procures another person to commit suicide, even if that other person does not commit or attempt to commit suicide in consequence of that conduct.
+
+(3) A person who commits an offence against subsection (2) is liable on conviction to imprisonment for a term not exceeding 3 years.
+
 1908 No 32 s 192
+
+<details><summary>Amendment history</summary>
+
+- Section 179(2): inserted, on 3 July 2015, by [section 30](../2015/63-harmful-digital-communications-act-2015.md#DLM5711871) of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 179(3): inserted, on 3 July 2015, by [section 30](../2015/63-harmful-digital-communications-act-2015.md#DLM5711871) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
 
 <a id="DLM329348"></a>
 
@@ -9881,6 +9892,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 1](../2015/63-harmful-digital-communications-act-2015.md#DLM5711869)
 
 [Crimes (Indecency) Amendment Act 2015](../2015/44-crimes-indecency-amendment-act-2015.md#DLM6433418) (2015 No 44)
 
