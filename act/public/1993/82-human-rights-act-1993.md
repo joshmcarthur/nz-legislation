@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 3 July 2015
 
 **Assent:** 10 August 1993
 
@@ -1329,7 +1329,7 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) For the purposes of this section **confer** includes renew or extend.
+(2) For the purposes of this section, **confer** includes renew or extend.
 
 1977 No 49 s 21(1), (3); 1992 No 16 s 10(1)
 
@@ -1424,7 +1424,7 @@ by reason of any of the prohibited grounds of discrimination.
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) In this section the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
+(2) In this section, the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
 
 1977 No 49 s 23(1), (3)
 
@@ -1629,7 +1629,7 @@ Nothing in [section 53](#DLM304632) shall apply to accommodation in any hostel o
 
 by reason of any of the prohibited grounds of discrimination.
 
-(2) In this section **educational establishment** includes an establishment offering any form of training or instruction and an educational establishment under the control of an organisation or association referred to in [section 40](#DLM304612).
+(2) In this section, **educational establishment** includes an establishment offering any form of training or instruction and an educational establishment under the control of an organisation or association referred to in [section 40](#DLM304612).
 
 1977 No 49 s 26(1), (3)
 
@@ -1682,13 +1682,13 @@ Equal Opportunity Act 1984 s 28(5) (Vic)
 
 (1) It shall be unlawful for any person—
 
-- (a) to publish or distribute written matter which is threatening, abusive, or insulting, or to broadcast by means of radio or television words which are threatening, abusive, or insulting; or
+- (a) to publish or distribute written matter which is threatening, abusive, or insulting, or to broadcast by means of radio or television or other electronic communication words which are threatening, abusive, or insulting; or
 - (b) to use in any public place as defined in section 2(1) of the Summary Offences Act 1981, or within the hearing of persons in any such public place, or at any meeting to which the public are invited or have access, words which are threatening, abusive, or insulting; or
 - (c) to use in any place words which are threatening, abusive, or insulting if the person using the words knew or ought to have known that the words were reasonably likely to be published in a newspaper, magazine, or periodical or broadcast by means of radio or television,—
 
 being matter or words likely to excite hostility against or bring into contempt any group of persons in or who may be coming to New Zealand on the ground of the colour, race, or ethnic or national origins of that group of persons.
 
-(2) It shall not be a breach of subsection (1) to publish in a newspaper, magazine, or periodical or broadcast by means of radio or television a report relating to the publication or distribution of matter by any person or the broadcast or use of words by any person, if the report of the matter or words accurately conveys the intention of the person who published or distributed the matter or broadcast or used the words.
+(2) It shall not be a breach of subsection (1) to publish in a newspaper, magazine, or periodical or broadcast by means of radio or television or other electronic communication a report relating to the publication or distribution of matter by any person or the broadcast or use of words by any person, if the report of the matter or words accurately conveys the intention of the person who published or distributed the matter or broadcast or used the words.
 
 (3) For the purposes of this section,—
 
@@ -1699,6 +1699,13 @@ being matter or words likely to excite hostility against or bring into contempt 
 **written matter** includes any writing, sign, visible representation, or sound recording.
 
 1971 No 150 s 9A; 1977 No 49 s 86; 1989 No 127 s 2
+
+<details><summary>Amendment history</summary>
+
+- Section 61(1)(a): amended, on 3 July 2015, by [section 36(1)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711880) of the Harmful Digital Communications Act 2015 (2015 No 63).
+- Section 61(2): amended, on 3 July 2015, by [section 36(2)](../2015/63-harmful-digital-communications-act-2015.md#DLM5711880) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
 
 <a id="DLM304651"></a>
 
@@ -1722,9 +1729,16 @@ being matter or words likely to excite hostility against or bring into contempt 
 - (g) access to places, vehicles, and facilities:
 - (h) access to goods and services:
 - (i) access to land, housing, or other accommodation:
-- (j) education.
+- (j) education:
+- (k) participation in fora for the exchange of ideas and information.
 
 (4) Where a person complains of sexual harassment, no account shall be taken of any evidence of the person's sexual experience or reputation.
+
+<details><summary>Amendment history</summary>
+
+- Section 62(3)(k): inserted, on 3 July 2015, by [section 37](../2015/63-harmful-digital-communications-act-2015.md#DLM5711881) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
 
 <a id="DLM304652"></a>
 
@@ -1747,7 +1761,14 @@ being matter or words likely to excite hostility against or bring into contempt 
 - (g) access to places, vehicles, and facilities:
 - (h) access to goods and services:
 - (i) access to land, housing, or other accommodation:
-- (j) education.
+- (j) education:
+- (k) participation in fora for the exchange of ideas and information.
+
+<details><summary>Amendment history</summary>
+
+- Section 63(2)(k): inserted, on 3 July 2015, by [section 38](../2015/63-harmful-digital-communications-act-2015.md#DLM5711882) of the Harmful Digital Communications Act 2015 (2015 No 63).
+
+</details>
 
 <a id="DLM304653"></a>
 
@@ -3924,7 +3945,7 @@ there has been a breach of any of the provisions of [Part 2](#DLM304467), the pe
 - (a) the person or authority shall in giving its decision state that the decision is being made pursuant to subsection (1); and
 - (b) any person who would have been entitled to appeal against that decision if it had been made on other grounds shall be entitled to appeal against the decision made pursuant to subsection (1).
 
-(4) In this section the term **enactment** means any provision of any Act, regulations, or bylaws.
+(4) In this section, the term **enactment** means any provision of any Act, regulations, or bylaws.
 
 1971 No 150 s 23
 
@@ -3942,7 +3963,7 @@ when that refusal or requirement is in breach of any of the provisions of [Part 
 
 (2) Every person who commits an offence against this section is liable on conviction to a fine not exceeding $3,000.
 
-(3) In this section the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
+(3) In this section, the term **vehicle** includes a vessel, an aircraft, or a hovercraft.
 
 1971 No 150 s 24; 1977 No 49 s 86
 
@@ -4177,7 +4198,7 @@ Every person commits an offence against this Act and is liable on conviction to 
 
 #### 148 Former office of Commissioner abolished
 
-(1) The office of Commissioner under [section 7(1)](#DLM304284) of the principal Act (as it read immediately before the commencement of this section) is abolished.
+(1) The office of Commissioner under [section 7(1)](#DLM304284) (as it read immediately before the commencement of this section) is abolished.
 
 (2) No person is entitled to compensation for loss of office as a Commissioner under subsection (1).
 
@@ -5023,6 +5044,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 3](../2015/63-harmful-digital-communications-act-2015.md#DLM5711878)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
