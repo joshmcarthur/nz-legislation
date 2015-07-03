@@ -10,9 +10,9 @@ gazetted: "2014-05-01"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/142/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/142-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/142/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 3 July 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -57,6 +57,36 @@ In this notice, unless the context otherwise requires,—
 
 (2) A class exemption expires on the date specified in the Part of the [Schedule](#DLM5941225) setting out the particulars of that class exemption and that Part is revoked on that date.
 
+2018-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
+
+Part 1 of the Schedule expires on 30 June 2018.
+
+2018-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
+
+Part 2 of the Schedule expires on 30 June 2018.
+
+2018-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
+
+Part 3 of the Schedule expires on 30 June 2018.
+
+2018-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
+
+Part 4 of the Schedule expires on 30 June 2018.
+
+2018-06-30
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
+
+Part 5 of the Schedule expires on 30 June 2018.
+
 <a id="DLM5941229"></a>
 
 #### 5 Class exemptions
@@ -69,12 +99,11 @@ The class exemptions granted under [section 157(1)](../../../act/public/2009/35-
 
 [cl 5](#DLM5941229)
 
-|  |
-| --- |
-| Part 1 |
-| Public Trust, Māori Trustee, and trustee companies |
-| Part 2 |
-| Superannuation schemes allowing contributions during unpaid leave of absence |
+<details><summary>Amendment history</summary>
+
+- Schedule table of contents: revoked, on 3 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/169-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2015 (LI 2015/169).
+
+</details>
 
 <a id="DLM5941252"></a>
 
@@ -110,12 +139,6 @@ The class exemptions granted under [section 157(1)](../../../act/public/2009/35-
   - (b) the obligations imposed on the statutory trustee corporations would be disproportionate given the low risk of money laundering or terrorism financing in the circumstances outlined in this exemption.
 - (6) This exemption comes into force on the day after the date of its notification in the *Gazette*.
 - (7) This exemption will expire on 30 June 2018.
-
-2018-06-30
-
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
-
-Please refer to the Explanatory Note for more details.
 
 <a id="DLM5941256"></a>
 
@@ -160,12 +183,6 @@ Please refer to the Explanatory Note for more details.
 - (9) This exemption comes into force on the day after the date of its notification in the *Gazette*.
 - (10) This exemption will expire on 30 June 2018.
 
-2018-06-30
-
-[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Notice 2014](#DLM5941239)
-
-Please refer to the Explanatory Note for more details.
-
 <details><summary>Amendment history</summary>
 
 - Schedule Part 2 clause 2: amended, on 1 December 2014, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
@@ -175,6 +192,139 @@ Please refer to the Explanatory Note for more details.
 - Schedule Part 2 clause 3 **superannuation scheme**: inserted, on 1 December 2014, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014 (LI 2014/358).
 
 </details>
+
+<a id="DLM6533109"></a>
+
+## Part 3 PAYE intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 3: inserted, on 3 July 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/168-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2015 (LI 2015/168).
+
+</details>
+
+- (1) As the Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt all PAYE intermediaries, only with respect to authorised transactions, from the following provisions of the Act:
+  - (a) [sections 11 to 39](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611):
+  - (b) [sections 49 to 71](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140904):
+  - (c) [sections 106 to 163](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140989).
+- (2) In this exemption,—
+
+  **authorised transactions** means any transaction that satisfies the requirements of [section RP 2(2)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520503), [RP 6](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520511), [RP 14](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520529), [RP 15](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520531) or [RP 16](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520533) of the Income Tax Act 2007 or that fulfils the obligations of a PAYE intermediary under any of those provisions
+
+  **PAYE intermediary** means a person who is approved as a PAYE intermediary under [section 15D](../../../act/public/1994/166-tax-administration-act-1994.md#DLM2459371) of the Tax Administration Act 1994 (and includes a PAYE intermediary who is approved as a listed PAYE intermediary under [section 15G](../../../act/public/1994/166-tax-administration-act-1994.md#DLM1247636) of that Act).
+
+- (3) This exemption is subject to the following conditions:
+  - (a) the exemption applies only to transfers between New Zealand bank accounts and does not extend to any transfer from or to a foreign bank account:
+  - (b) to be eligible for the exemption, a PAYE intermediary must not use or provide any payroll remittance card in the course of its authorised activities.
+- (4) This exemption has been made for the following reasons:
+  - (a) the risk of money laundering or terrorist financing through the authorised transactions conducted by PAYE intermediaries is very low because—
+    - (i) PAYE intermediaries must be registered with the Inland Revenue Department:
+    - (ii) PAYE intermediaries are regulated by requirements under the [Income Tax Act 2007](../../../act/public/2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../../../act/public/1994/166-tax-administration-act-1994.md#DLM348342):
+    - (iii) PAYE intermediaries rely on information provided by the Inland Revenue Department in relation to employees:
+    - (iv) wire transfers are repetitive, are periodic, and go repeatedly through the same financial institutions:
+    - (v) PAYE intermediaries must provide an employer schedule to the Inland Revenue Commissioner on a monthly basis:
+    - (vi) PAYE intermediaries must submit IR348 reports, which include information identifying all parties to any wire transfer:
+    - (vii) the tasks performed by PAYE intermediaries in the manipulation and transfer of funds are limited to the deduction and transfer of income tax and other specific deductions:
+    - (viii) any risks present within the authorised transactions conducted by PAYE intermediaries are dealt with by the conditions of the exemption:
+  - (b) any benefits of requiring compliance with the Act are not justified given the associated costs, due to the very low money laundering and terrorism financing risks raised by the authorised transactions conducted by PAYE intermediaries and the significant compliance costs that would arise from not granting the exemption.
+- (5) This exemption comes into force on the day after the date of its notification in the *Gazette*.
+- (6) This exemption expires on 30 June 2018.
+
+<a id="DLM6533130"></a>
+
+## Part 4 Reporting entities whose customers are licensed managing intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 4: inserted, on 3 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/169-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2015 (LI 2015/169).
+
+</details>
+
+- (1) As the Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include licensed managing intermediaries from carrying out the following requirements in respect of those customers:
+  - (a) the requirement to conduct standard customer due diligence under [sections 14 to 17](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140852) of the Act:
+  - (b) the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on any beneficial owner of the customer:
+  - (c) the requirement to conduct enhanced customer due diligence, under [sections 23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act, in circumstances where—
+    - (i) the customer is a trust; and
+    - (ii) the reporting entity is only required to conduct enhanced customer due diligence because [section 22(1)(a)(i) or (b)(i)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act applies.
+- (2) In this exemption, **licensed managing intermediary** means any of the following:
+  - (a) an NBDT (as defined in [section 5](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919134) of the Non-bank Deposit Takers Act 2013) holding an NBDT licence granted under [section 17](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3919009) of that Act:
+  - (b) a registered scheme (as defined in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013):
+  - (c) a person who holds, or is authorised to provide services under, a licence under [Part 6](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091561) of the Financial Markets Conduct Act 2013:
+  - (d) a scheme that, under [clause 18(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702396), [34](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702418), or [35](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702421) of Schedule 4 of the Financial Markets Conduct Act 2013, continues to be registered or continues to be subject to another enactment:
+  - (e) a supervisor or statutory supervisor holding a licence under [section 10](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651172) of the Financial Markets Supervisors Act 2011:
+  - (f) an FMA appointee (as defined in [sections 22(2)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651192) and [37(1)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651242) of the Financial Markets Supervisors Act 2011).
+- (3) This exemption is subject to the following conditions:
+  - (a) the reporting entity must conduct simplified customer due diligence on a customer in respect of which the exemption is relied on; and
+  - (b) the reporting entity must, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on, carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on those beneficial owners of the customer that have effective control, or own more than 25%, of the customer; and
+  - (c) the reporting entity must conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on if the customer conducts a transaction to which [regulation 5A](../2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5314911) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011 applies; and
+  - (d) the reporting entity must take reasonable steps to verify that a customer in respect of which this exemption is relied on is a licensed managing intermediary (for example, by checking a register kept by the Registrar of Financial Service Providers); and
+  - (e) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
+- (4) This exemption has been made for the following reasons:
+  - (a) there is a low risk of money laundering and terrorism financing in respect of transactions between reporting entities and licensed managing intermediaries because licensed managing intermediaries operate within a heavily regulated environment; and
+  - (b) the requirement for a reporting entity to conduct standard customer due diligence on a licensed managing intermediary may lead to duplication of customer due diligence obligations; and
+  - (c) the requirement for a reporting entity to conduct customer due diligence on all beneficial owners of a licensed managing intermediary—
+    - (i) has associated costs, may give rise to privacy concerns, and may deter international investment; and
+    - (ii) is out of proportion to the risk of money laundering and terrorism financing posed by licensed managing intermediaries.
+- (5) This exemption comes into force on the day after the date of its notification in the *Gazette*.
+- (6) This exemption expires on 30 June 2018.
+
+<a id="DLM6533133"></a>
+
+## Part 5 Reporting entities whose customers are specified managing intermediaries
+
+<details><summary>Amendment history</summary>
+
+- Schedule Part 5: inserted, on 3 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/169-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) of the Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2015 (LI 2015/169).
+
+</details>
+
+- (1) As the Minister of Justice, and pursuant to [section 157](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141066) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**), I exempt those reporting entities whose customers include specified managing intermediaries from carrying out the following requirements in respect of those customers:
+  - (a) the requirement to conduct customer due diligence, under [section 11(1)(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333611) of the Act, on any beneficial owner of a customer:
+  - (b) the requirement, in any circumstances where the reporting entity is required to conduct enhanced customer due diligence, to carry out the identification and verification requirements under [sections 23](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) and [24(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140864) of the Act on any beneficial owner of the customer:
+  - (c) the requirement to conduct enhanced customer due diligence, under [sections 23 to 25](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140863) of the Act, in circumstances where—
+    - (i) the customer is a trust; and
+    - (ii) the reporting entity is only required to conduct enhanced customer due diligence because [section 22(1)(a)(i) or (b)(i)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2333613) of the Act applies.
+- (2) In this exemption,—
+
+  **foreign financial institution** means a financial institution that—
+
+  - (a) has its principal place of business in an overseas jurisdiction with sufficient AML/CFT systems and measures in place; and
+  - (b) is supervised for AML/CFT purposes
+
+  **managed investment scheme** has the meaning set out in [section 9](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090921) of the Financial Markets Conduct Act 2013
+
+  **manager** has the meaning given in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013
+
+  **senior manager** means,—
+
+  - (a) in relation to a financial institution to which the Act applies, a senior manager to whom a reporting entity’s AML/CFT compliance officer must report under [section 56(4)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140912) of the Act:
+  - (b) in relation to a foreign financial institution, a person holding a comparable position to a senior manager (as defined in paragraph (a)):
+  - (c) in relation to a managed investment scheme, a senior manager (as defined in paragraph (a) or (b)) of the specified managing intermediary that is the manager, or a trustee, of that scheme
+
+  **specified managing intermediary**—
+
+  - (a) means any of the following:
+    - (i) a financial institution to which the Act applies:
+    - (ii) a foreign financial institution:
+    - (iii) a managed investment scheme, the manager or a trustee of which is a person described in subparagraph (i) or (ii); but
+  - (b) excludes a licensed managing intermediary (as defined in [Part 4](#DLM6533130) of this schedule).
+- (3) This exemption is subject to the following conditions:
+  - (a) clause (1)(a) and (b) must not be relied on in respect of a beneficial owner that has effective control, or owns more than 25%, of a customer that is a specified managing intermediary; and
+  - (b) the reporting entity must conduct enhanced customer due diligence on a customer in respect of which the exemption is relied on if the customer conducts a transaction to which [regulation 5A](../2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM5314911) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011 applies; and
+  - (c) the reporting entity—
+    - (i) must obtain written confirmation, signed by a senior manager of the customer, to the effect that the customer (or, if the customer is a managed investment scheme, the specified managing intermediary that is the manager or a trustee of that scheme)—
+      - (A) has an AML/CFT programme (or a foreign equivalent); and
+      - (B) has its principal place of business in a jurisdiction with sufficient AML/CFT systems and measures in place; and
+      - (C) is supervised for AML/CFT purposes; and
+      - (D) is conducting customer due diligence in accordance with the Act (or its foreign equivalent); but
+    - (ii) is not required to verify a written confirmation obtained under subparagraph (i) unless there are reasonable grounds for the reporting entity to doubt the adequacy or veracity of the written confirmation; and
+  - (d) the reporting entity must comply with any request from its AML/CFT supervisor for the name of 1 or more customers in respect of which the exemption is relied on.
+- (4) This exemption has been granted because the requirement for a reporting entity to conduct customer due diligence on all beneficial owners of a specified managing intermediary—
+  - (a) may lead to duplication of customer due diligence obligations; and
+  - (b) has associated costs, may give rise to privacy concerns, and may deter international investment; and
+  - (c) is out of proportion to the risk of money laundering and terrorism financing posed by specified managing intermediaries.
+- (5) This exemption comes into force on the day after the date of its notification in the *Gazette*.
+- (6) This exemption expires on 30 June 2018.
 
 Dated at Wellington this 28th day of April 2014.
 
@@ -199,5 +349,9 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/169-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) (LI 2015/169)
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/168-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) (LI 2015/168)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Class Exemptions) Amendment Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/358-anti-money-laundering-and-countering-financing-of-terrorism-class-exemptions.md) (LI 2014/358)
