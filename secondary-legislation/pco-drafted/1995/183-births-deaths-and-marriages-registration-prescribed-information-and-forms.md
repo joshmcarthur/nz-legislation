@@ -10,9 +10,9 @@ gazetted: "1995-09-07"
 
 # Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2013-08-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/183-births-deaths-and-marriages-registration-prescribed-information-and-forms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/183/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 August 2013
+**Version as at:** 3 July 2015
 
 **Former title:** Births, Deaths, and Marriages Registration (Prescribed Information and Forms) Regulations 1995
 
@@ -24,7 +24,7 @@ At Wellington this 4th day of September 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -64,7 +64,7 @@ Pursuant to [section 88(1)(b)](https://github.com/joshmcarthur/nz-legislation/bl
 
 **contact details** for a person includes a contact telephone number and, if the Registrar-General has approved use of electronic means for provision of information, a contact email address
 
-**disposal**, in relation to a body that has been cremated, means the cremation itself, (not the putting or scattering of the resulting ashes in any place); and **disposed of** has a corresponding meaning
+**disposal**, in relation to a body that has been cremated, means the cremation itself (not the putting or scattering of the resulting ashes in any place); and **disposed of** has a corresponding meaning
 
 **full name** means—
 
@@ -158,7 +158,7 @@ A notification of birth for registration under [section 11](https://github.com/j
 
 #### 4 Manner of deposit with Registrar-General of death certificate issued outside New Zealand
 
-A death certificate issued outside New Zealand shall be deposited with the Registrar-General under [section 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)  of the Act by posting or giving it to the Registrar-General together with—
+A death certificate issued outside New Zealand shall be deposited with the Registrar-General under [section 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act by posting or giving it to the Registrar-General together with—
 
 - (a) notice in writing of as much of the information prescribed by [regulation 7(a)](#DLM204054) to be contained in death certificates (not being information contained in the certificate) as is known to the person depositing the certificate:
 - (b) notice in writing of as much of the following information relating to the person to whom the certificate relates (not being information contained in the certificate) as is known to the person depositing the certificate):
@@ -424,6 +424,28 @@ The following information is prescribed to be contained in a civil union certifi
 
 </details>
 
+<a id="DLM6533019"></a>
+
+#### 8B Information required for application for name change
+
+An application for a name change under [section 21A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) of the Act must contain,—
+
+- (a) in relation to the person whose name is to be changed,—
+  - (i) full name at birth:
+  - (ii) if the person has ever registered or deposited a name change in New Zealand or overseas, the person's full name that resulted from the most recent registration or deposit:
+  - (iii) date of birth:
+  - (iv) place of birth:
+  - (v) contact details:
+- (b) if the person whose name is to be changed is under 18 years old and is not, and has never been, in a marriage, a civil union, or a de facto relationship,—
+  - (i) full name and contact details of the guardian applying for the name change:
+  - (ii) if the person whose name is to be changed is 16 or 17 years old, whether the person has consented to the name change.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8B: inserted, on 3 July 2015, by [regulation 4](../2015/167-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM6513644) of the Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2015 (LI 2015/167).
+
+</details>
+
 ### Prescribed forms
 
 <details><summary>Amendment history</summary>
@@ -466,7 +488,7 @@ The following information must be contained in a name change certificate, in rel
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 September 1995.
 
@@ -478,13 +500,15 @@ This is a reprint of the Births, Deaths, Marriages, and Relationships Registrati
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2015](../2015/167-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM6513636) (LI 2015/167)
 
 [Births, Deaths, Marriages, and Relationships Registration (Prescribed Information) Amendment Regulations 2013](../2013/292-births-deaths-marriages-and-relationships-registration-prescribed-information.md#DLM5315000) (SR 2013/292)
 
