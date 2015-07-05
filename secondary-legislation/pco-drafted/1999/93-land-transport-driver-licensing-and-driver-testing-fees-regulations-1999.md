@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Driver Licensing and Driver Testing Fees) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/93-land-transport-driver-licensing-and-driver-testing-fees-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/93/en/2015-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 5 July 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 31st day of March 1999
 
 Present:<br>The Right Hon W F Birch presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -357,13 +357,9 @@ The fee to be paid by a person required to undertake a medical examination under
 
 | **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [3(1)(a)](#DLM279505) | Fee to obtain a class of learner licence— |  |
-|  |  | - (a) if the application relates to Class 1 or 6: | 48.70 |
-|  |  | - (b) if the application relates to Class 2, 3, 4, or 5 | 48.20 |
-| 2 | [3(1)(a)](#DLM279505) | Fee to obtain a class of restricted licence | 48.70 |
-| 3 | [3(1)(a)](#DLM279505) | Fee to obtain a class of full licence— |  |
-|  |  | - (a) if the application relates to Class 1 or 6: | 50.00 |
-|  |  | - (b) if the application relates to Class 2, 3, 4, or 5 | 49.60 |
+| 1 | [3(1)(a)](#DLM279505) | Fee to obtain a class of learner licence | 48.20 |
+| 2 | [3(1)(a)](#DLM279505) | Fee to obtain a class of restricted licence | 48.20 |
+| 3 | [3(1)(a)](#DLM279505) | Fee to obtain a class of full licence | 49.60 |
 | 4 | [3(1)(a)](#DLM279505) | Fee to obtain or renew a photographic licence if the applicant is under 75 years at the time of application— |  |
 |  |  | - (a) if the new licence will be valid for 1 year or less | 12.00 |
 |  |  | - (b) if the new licence will be valid for more than 1 year but not more than 2 years | 14.40 |
@@ -380,9 +376,9 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1 item 1: replaced, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
-- Schedule Part 1 item 2: replaced, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
-- Schedule Part 1 item 3: replaced, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 1 item 1: replaced, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 1 item 2: replaced, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 1 item 3: replaced, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
 - Schedule Part 1 item 6: added, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 
 </details>
@@ -451,13 +447,11 @@ The fee to be paid by a person required to undertake a medical examination under
 
 | **Item** | **Regulation** | **Description** | **Fee** <br>**($)** |
 | --- | --- | --- | --- |
-| 1 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a class of learner licence— |  |
-|  |  | - (a) if the application relates to Class 1 or 6: | 47.40 |
-|  |  | - (b) if the application relates to Class 2, 3, 4, or 5 | 45.70 |
-| 2 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a class of restricted licence | 88.30 |
-| 3 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 1 | 61.70 |
+| 1 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a class of learner licence | 45.70 |
+| 2 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a class of restricted licence | 86.60 |
+| 3 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 1 | 59.90 |
 | 4 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 2, 3, 4, or 5 | 58.60 |
-| 5 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 6 | 61.70 |
+| 5 | [3(1)(b)](#DLM279505) | Fee to undertake tests required for a full licence of Class 6 | 59.90 |
 | 6 | [3(1)(b)](#DLM279505) | Fee to undertake the motor cycle basic handling skills test required for a learner licence of Class 6 | 41.00 |
 | 7 | [3(1)(b)](#DLM279505) | Fee to undertake the on-road safety test that an applicant for a driver licence may be required to pass under the Driver Licensing rule | 41.00 |
 | 8 | [3(1)(b)](#DLM279505) | Fee for the first retake of the on-road safety test that an applicant for a driver licence may be required to pass under the Driver Licensing rule | 0.00 |
@@ -467,10 +461,10 @@ The fee to be paid by a person required to undertake a medical examination under
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 4 item 1: replaced, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
-- Schedule Part 4 item 2: replaced, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
-- Schedule Part 4 item 3: amended, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
-- Schedule Part 4 item 5: amended, on 5 July 2012, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 4 item 1: replaced, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 4 item 2: replaced, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 4 item 3: amended, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
+- Schedule Part 4 item 5: amended, on 5 July 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/110-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations 2012 (SR 2012/110).
 - Schedule Part 4 item 10: amended, on 1 October 2010, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/282-land-transport-driver-licensing-and-driver-testing-fees-amendment-regulations.md) of the Land Transport (Driver Licensing and Driver Testing Fees) Amendment Regulations (No 2) 2010 (SR 2010/282).
 
 </details>
@@ -663,7 +657,7 @@ The fee to be paid by a person required to undertake a medical examination under
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 April 1999.
 
@@ -726,7 +720,7 @@ This is a reprint of the Land Transport (Driver Licensing and Driver Testing Fee
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
