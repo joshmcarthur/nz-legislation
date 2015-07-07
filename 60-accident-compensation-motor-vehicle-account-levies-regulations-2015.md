@@ -10,7 +10,9 @@ gazetted: "2015-04-02"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/60/en/2015-03-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/60/en/2015-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 7 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 30th day of March 2015
 
 Present:<br>The Hon Bill English presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [216](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102824), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC made after complying with the consultation requirements of [sections 330](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104106) and [331](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of that Act, makes the following regulations.
 
@@ -291,10 +299,10 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | GT | 2004 to 2010 | 4 |
 |  | GTV | 1975 to 1987<br>1996 to 2004 | 1<br>2 |
 |  | Mito | 2009 to current | 4 |
-|  | Spider | 1975 to 1995<br>1996 to 2009 | 1<br>2 |
+|  | Spider | 1975 to 1994<br>1995 to 2005<br>2006 to 2009 | 1<br>2<br>4 |
 |  |  |  |  |
 | Audi | 100 | 1975 to 1990<br>1991 to 1994 | 1<br>2 |
-|  | 80 / 90 | 1976 to 1996 | 1 |
+|  | 80 / 90 | 1976 to 1990<br>1991 to 1996 | 1<br>2 |
 |  | A1 | 2010 to current | 4 |
 |  | A3 / S3 / RS3 | 1996 to 2003<br>2004 to current | 3<br>4 |
 |  | A4 / S4 / RS4 | 1994 to 2000<br>2001 to current | 3<br>4 |
@@ -364,7 +372,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | DS5 | 2012 to current | 4 |
 |  | Saxo | 1997 to 2001 | 3 |
 |  | Xantia | 1993 to 2001 | 1 |
-|  | XM | 1989 to 1995 | 1 |
+|  | XM | 1989 to 1995 | 2 |
 |  | Xsara | 1997 to 2006 | 1 |
 |  | Xsara Picasso | 2000 to 2007 | 4 |
 |  | ZX | 1992 to 1998 | 2 |
@@ -438,8 +446,8 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Ka | 1997 to 2009 | 1 |
 |  | Kuga | 2009 to current | 4 |
 |  | Laser | 1981 to 1998<br>1999 to 2003 | 1<br>3 |
-|  | Mondeo | 1993 to 2006<br>2007 to current | 3<br>4 |
-|  | Mustang / Shelby | 1975 to 1990<br>1991 to 1998<br>1999 to 2001<br>2002 to 2011<br>2012 to current | 1<br>2<br>3<br>4<br>3 |
+|  | Mondeo | 1993 to 2000<br>2001 to current | 3<br>4 |
+|  | Mustang / Shelby | 1975 to 1990<br>1991 to 1993<br>1994 to 2001<br>2002 to 2011<br>2012 to current | 1<br>2<br>3<br>4<br>3 |
 |  | Probe | 1994 to 1997 | 1 |
 |  | Ranger | 2007 to current | 4 |
 |  | Sierra | 1983 to 1990<br>1991 to 1992 | 1<br>2 |
@@ -520,7 +528,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Vigor | 1982 to 1990<br>1991 to 1995 | 1<br>2 |
 | Hummer | H3 | 2008 to 2010 | 4 |
 |  |  |  |  |
-| Hyundai | Accent / Excel | 1986 to 2005<br>2006 to 2010<br>2011 to current | 1<br>2<br>4 |
+| Hyundai | Accent / Excel | 1986 to 2004<br>2005 to 2010<br>2011 to current | 1<br>3<br>4 |
 |  | Atoz | 1998 to 2002 | 3 |
 |  | Coupe / Tiburon | 1996 to 2008 | 1 |
 |  | Elantra / Lantra | 1991 to 2011<br>2012 to current | 1<br>4 |
@@ -667,11 +675,11 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Challenger | 1996 to 2008<br>2009 to 2011<br>2012 to current | 2<br>4<br>3 |
 |  | Chariot | 1983 to 1998<br>1999 to 2004 | 1<br>4 |
 |  | Colt | 1975 to 1978<br>1984 to 2001<br>2002 to current | 1<br>1<br>2 |
-|  | Delica / Starwagon | 1980 to 1998<br>1999 to 2011<br>2012 to current | 1<br>3<br>1 |
+|  | Delica / Starwagon | 1980 to 1993<br>1994 to 1998<br>1999 to 2006<br>2007 to 2011<br>2012 to current | 1<br>2<br>3<br>4<br>1 |
 |  | Diamante / Magna | 1985 to 1996<br>1997 to 2003<br>2004 to 2006 | 1<br>2<br>3 |
 |  | Dion | 2000 to 2005 | 4 |
 |  | FTO | 1994 to 1998<br>1999 to 2000 | 2<br>3 |
-|  | Galant | 1975 to 2011 | 2 |
+|  | Galant | 1975 to 1995<br>1996 to 2011 | 2<br>3 |
 |  | Grandis | 1997 to 2011 | 4 |
 |  | GTO | 1990 to 1992<br>1993 to 1999 | 2<br>3 |
 |  | i-Car | 2006 to 2010 | 4 |
@@ -690,10 +698,10 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Altima | 2013 to current | 4 |
 |  | Avenir / Expert | 1990 to 1992<br>1993 to 1998<br>1999 to 2006 | 2<br>3<br>4 |
 |  | Bassara | 1999 to 2003 | 4 |
-|  | Bluebird | 1980 to 1992<br>1993 to 2008 | 1<br>2 |
+|  | Bluebird | 1980 to 1992<br>1993 to 1995<br>1996 to 2004<br>2005 to 2008 | 1<br>2<br>3<br>4 |
 |  | Caravan / Homy / Urvan | 1982 to 1994<br>1995 to 1999<br>2000<br>2001 to 2011<br>2012 to current | 1<br>2<br>3<br>4<br>1 |
 |  | Cedric / Gloria | 1978 to 1990<br>1991 to 1994<br>1995 to 2001<br>2002 to 2004 | 1<br>2<br>3<br>4 |
-|  | Cima | 1988 to 1995<br>1996 to 2007 | 1<br>2 |
+|  | Cima | 1988 to 1990<br>1991 to 2000<br>2001 to 2007 | 1<br>2<br>4 |
 |  | Cube | 1998 to 1999<br>2000 to 2011 | 3<br>4 |
 |  | Dualis / Qashqai | 2007 to 2011<br>2012 to current | 1<br>4 |
 |  | Elgrand | 1997 to 1999<br>2000<br>2001 to 2010 | 2<br>3<br>4 |
@@ -703,7 +711,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Juke | 2010 to current | 4 |
 |  | Lafesta | 2004 to 2009 | 4 |
 |  | Largo | 1989 to 1994<br>1995 to 1998 | 1<br>2 |
-|  | Laurel | 1978 to 2002 | 1 |
+|  | Laurel | 1978 to 1988<br>1989 to 1992<br>1993 to 1996<br>1997 to 2002 | 1<br>2<br>3<br>4 |
 |  | Leaf | 2011 to current | 4 |
 |  | Leopard | 1982 to 1983<br>1990 to 1995<br>1996 to 1999 | 1<br>1<br>3 |
 |  | Lucino | 1994 to 1998<br>1999 to 2000 | 2<br>3 |
@@ -714,7 +722,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Note | 2004 to 2012<br>2013 to current | 4<br>3 |
 |  | NX / NX-R | 1990 to 1995 | 1 |
 |  | Patrol / Safari | 1975 to 1997<br>1998 to current | 1<br>2 |
-|  | Prairie / Liberty | 1982 to 2004 | 1 |
+|  | Prairie / Liberty | 1982 to 1987<br>1988 to 1997<br>1998 to 2004 | 1<br>3<br>4 |
 |  | Presage | 1998 to 1999<br>2000 to 2008 | 3<br>4 |
 |  | Presea | 1990 to 1992<br>1993 to 1998<br>1999 to 2000 | 2<br>3<br>4 |
 |  | Primera | 1990 to 1992<br>1993 to 1999<br>2000 to 2008 | 2<br>3<br>4 |
@@ -723,14 +731,14 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | S-Cargo | 1989 to 1991 | 1 |
 |  | Sentra | 1986 to 2000<br>2001 | 1<br>2 |
 |  | Serena | 1991 to 2009 | 4 |
-|  | Silvia | 1979 to 1993<br>1994 to 2002 | 1<br>2 |
-|  | Skyline | 1979 to 2010 | 1 |
+|  | Silvia | 1979 to 1992<br>1993 to 2002 | 1<br>2 |
+|  | Skyline | 1979 to 1992<br>1993 to 2000<br>2001 to 2010 | 1<br>3<br>4 |
 |  | Stagea | 1996 to 2001<br>2002 to 2007 | 3<br>4 |
 |  | Sunny | 1979 to 1991<br>1992 to 1998<br>1999 to 2001<br>2002 to 2005 | 1<br>2<br>3<br>4 |
 |  | Sylphy | 2000 to 2001<br>2002 to 2006 | 3<br>4 |
 |  | Terrano / Mistral / Pathfinder | 1986 to 1994<br>1995 to 2004<br>2005 to current | 2<br>3<br>4 |
 |  | Tiida | 2004 to 2011<br>2012 to current | 2<br>3 |
-|  | Tino | 1998 to 2003 | 2 |
+|  | Tino | 1998 to 2003 | 4 |
 |  | Vanette | 1982 to 1994<br>1995 to 1999<br>2000 to 2000<br>2001 to 2008 | 1<br>2<br>3<br>4 |
 |  | X-Trail | 2000 to 2008<br>2009 to current | 3<br>4 |
 |  | Z-Car Series | 1975 to 2008<br>2009 to 2011 | 1<br>4 |
@@ -782,7 +790,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Koleos | 2008 to current | 4 |
 |  | Laguna | 1994 to 1998<br>1999 to current | 3<br>4 |
 |  | Megane | 1996 to 2011<br>2012 to current | 3<br>4 |
-|  | Scenic | 1997 to 2000<br>2001 to current | 2<br>4 |
+|  | Scenic | 1997 to current | 4 |
 |  |  |  |  |
 | Rover | 100 Series | 1990 to 1995<br>1996 to 1997 | 2<br>3 |
 |  | 200 Series / 25 | 1985 to 1995<br>1996 to 1998<br>1999 to 2002<br>2003 to 2005 | 1<br>2<br>3<br>4 |
@@ -833,9 +841,9 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  |  |  |  |
 | Suzuki | (Grand) Vitara / Escudo | 1988 to 1996<br>1997 to 2001<br>2002 to current | 1<br>2<br>3 |
 |  | Aerio / Liana | 2001 to 2007 | 4 |
-|  | Alto | 1981 to 2011<br>2012 to current | 1<br>3 |
+|  | Alto | 1981 to 2003<br>2004 to current | 1<br>3 |
 |  | Baleno | 1995 to 2004 | 3 |
-|  | Carry | 1985 to 2006 | 1 |
+|  | Carry | 1985 to 1998<br>1999 to 2006 | 1<br>2 |
 |  | Cultus Crescent | 1995 to 1998 | 3 |
 |  | Grand Escudo | 2000 to 2005 | 4 |
 |  | Ignis | 2000 to 2006 | 1 |
@@ -855,7 +863,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Altezza | 1998 to 2005 | 4 |
 |  | Aristo | 1991 to 1992<br>1993 to 1998<br>1999 to 2004 | 2<br>3<br>4 |
 |  | Avalon / Pronard | 1995 to 2005 | 2 |
-|  | Avensis | 2000 to 2011<br>2012 to current | 1<br>4 |
+|  | Avensis | 2000 to current | 4 |
 |  | BB | 2000 to 2009 | 4 |
 |  | Caldina | 1992 to 1998<br>1999 to 2007 | 3<br>4 |
 |  | Cami / Rush | 1999 to 2009 | 4 |
@@ -866,7 +874,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Celsior | 1989 to 1990<br>1991 to 1994<br>1995 to 2001<br>2002 to 2006 | 1<br>2<br>3<br>4 |
 |  | Corolla | 1975 to 1993<br>1994 to 1997<br>1998 to 2011<br>2012 to current | 1<br>2<br>3<br>4 |
 |  | Corolla Spacio | 1997 to 2007 | 4 |
-|  | Corona | 1975 to 2002 | 1 |
+|  | Corona | 1975 to 1991<br>1992 to 1995<br>1996 to 2002 | 1<br>3<br>4 |
 |  | Corsa / Tercel | 1979 to 1999 | 1 |
 |  | Cressida / Mark II / Chaser | 1979 to 1988<br>1989 to 2004 | 1<br>4 |
 |  | Cresta | 1980 to 1990<br>1991 to 1992<br>1993 to 1998<br>1999 to 2000 | 1<br>2<br>3<br>4 |
@@ -875,13 +883,13 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Cynos / Paseo | 1991 to 1999 | 1 |
 |  | Duet | 1998 to 2004 | 1 |
 |  | Echo / Platz | 1999 to 2005 | 2 |
-|  | Estima / Previa / Tarago | 1985 to 1995<br>1996 to 1999<br>2000 to 2006<br>2007 to current | 1<br>2<br>3<br>4 |
+|  | Estima / Previa / Tarago | 1985 to 1989<br>1990 to 1999<br>2000 to 2006<br>2007 to current | 1<br>2<br>3<br>4 |
 |  | FJ Cruiser | 2007 to 2011 | 4 |
 |  | Funcargo | 1999 to 2000<br>2001 to 2005 | 3<br>4 |
 |  | Gaia | 1998 to 1999<br>2000 to 2004 | 3<br>4 |
 |  | Harrier | 1997 to 1998<br>1999 to 2000<br>2001 to 2003<br>2004 to 2010 | 1<br>2<br>3<br>4 |
 |  | Hiace | 1975 to 2011<br>2012 to current | 1<br>3 |
-|  | Highlander / Kluger | 2000 to 2006<br>2007 to current | 3<br>4 |
+|  | Highlander / Kluger | 2000 to current | 4 |
 |  | Hilux | 1975 to 1997<br>1998 to 2004<br>2005 to current | 1<br>2<br>4 |
 |  | Ipsum / Nadia / Picnic | 1994 to 1996<br>1997 to 2009 | 3<br>4 |
 |  | IQ | 2008 to 2011 | 4 |
@@ -908,7 +916,7 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | Sienta | 2003 to 2010 | 4 |
 |  | Soarer | 1981 to 1991<br>1992 to 1995<br>1996 to 2000<br>2001 to 2002 | 1<br>2<br>3<br>4 |
 |  | Starlet | 1978 to 1999 | 1 |
-|  | Supra | 1979 to 2002 | 1 |
+|  | Supra | 1979 to 1992<br>1993 to 2002 | 1<br>3 |
 |  | Tundra | 2004 to 2005<br>2012 to current | 4<br>3 |
 |  | Verossa | 2000 to 2009 | 4 |
 |  | Vitz / Yaris | 1999 to 2004<br>2005 to current | 2<br>4 |
@@ -956,6 +964,12 @@ In accordance with [section 214(5)](../../../act/public/2001/49-injury-preventio
 |  | V70 / XC70 | 1997 to 1999<br>2000 to current | 2<br>4 |
 |  | XC60 | 2009 to current | 4 |
 |  | XC90 | 2003 to current | 4 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 7 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/170-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2015.md) of the Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2015 (LI 2015/170).
+
+</details>
 
 <a id="DLM6418606"></a>
 
@@ -1729,7 +1743,6 @@ The following determinations under [clause 5(1)](#DLM6418669) or [9(2)](#DLM6418
   | **Details of requirements** | **Means of verification** |
   | --- | --- |
   | There is a documented process to ensure rental fleet vehicles are roadworthy. | Evidence that customers are undertaking daily vehicle inspections of rented vehicles. |
-  |  |  |
 
 <a id="DLM6418871"></a>
 
@@ -1763,26 +1776,24 @@ The following determinations under [clause 5(1)](#DLM6418669) or [9(2)](#DLM6418
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6418876"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 July 2015, prescribe the rates of motor vehicle levy, motorcycle safety levy, and fuel levy.
-
-These regulations introduce a graduated reduced motor vehicle levy for light passenger vehicles, defined to be passenger vehicles with a gross vehicle mass of 3 500 kg or less. *[Schedule 1](#DLM6418622)* specifies various makes and models of light passenger vehicles and allocates each model to 1 of 4 bands depending on the safety rating of the model. *[Regulation 5](#DLM6418479)* specifies the levy rate for each band. *Regulation 5* also specifies 4 bands of levy, based on a motor vehicle’s year of manufacture, for any light passenger vehicles that are not specified in *Schedule 1*.
-
-Light passenger vehicles manufactured up to three and a half years before the start of the levy year (up to 31 December 2011 for the levy year commencing 1 July 2015) are allocated to 1 of 4 bands based on Total Secondary Safety Index (**TSSI**) data determined by Monash University from New Zealand and Australian crash data. TSSI represents the safety performance of a vehicle in protecting all road users involved in a crash and reflects the relative incidence of a major crash.
-
-The TSSI is not used for newer cars as less time has elapsed for sufficient crash data to be recorded. As such, vehicles manufactured less than three and a half years before the start of the levy year are allocated to 1 of the 4 bands using New Car Assessment Programme (**NCAP**) ratings, particularly ANCAP and Euro NCAP.
-
-These regulations carry forward, without change, the provisions in the [Accident Compensation (Motor Vehicle Account Levies) Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/161-accident-compensation-motor-vehicle-account-levies-regulations-2014.md) relating to the Fleet Safety Incentive Programme.
-
-These regulations revoke and replace the Accident Compensation (Motor Vehicle Account Levies) Regulations 2014.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 April 2015.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Accident Compensation (Motor Vehicle Account Levies) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/170-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2015.md) (LI 2015/170)
