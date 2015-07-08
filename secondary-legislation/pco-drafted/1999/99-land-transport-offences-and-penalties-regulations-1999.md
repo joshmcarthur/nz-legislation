@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2015-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 8 July 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -105,7 +105,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (3) *\[Revoked\]*
 
-(4) To avoid doubt, the penalty applicable to a person who is liable on conviction for an overloading offence is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
+(4) To avoid doubt, the penalty applicable to a person who is liable on conviction for an overloading offence is specified by the scale in the applicable table in [Schedule 1A](#DLM280187).
 
 <details><summary>Amendment history</summary>
 
@@ -115,8 +115,8 @@ For the purposes of the definition of the term overloading offence in [section 2
 - Regulation 3(2)(b): substituted, on 27 February 2005, by [regulation 5(2)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 3(3): revoked, on 27 February 2005, by [regulation 5(3)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 3(4): added, on 1 July 2002, by [regulation 3](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127885) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
+- Regulation 3(4): amended, on 8 July 2015, by [regulation 4](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481648) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 - Regulation 3(4): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Regulation 3(4): amended, on 27 February 2005, by [regulation 5(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306118) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 
 </details>
 
@@ -137,7 +137,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 
 (5) The infringement fee for a breach of section 2.6(8) of Land Transport Rule: Tyres and Wheels 2001 is specified by the scale in [Part 2](#DLM2093801) of Schedule 1B.
 
-(6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Land Transport Act 1998 or section 8 of Land Transport Rule: Vehicle Dimensions and Mass 2002, if that breach consists of an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
+(6) The infringement fee for a breach of [section 43](../../../act/public/1998/110-land-transport-act-1998.md#DLM434669) of the Land Transport Act 1998 or section 8 of Land Transport Rule: Vehicle Dimensions and Mass 2002, if that breach is an overloading offence, is specified by the scale in the applicable table in [Part 3](#DLM2093802) of Schedule 1B.
 
 (7) If expenses are incurred by an enforcement authority in respect of the movement or proposed movement under [section 113(2)(c)](../../../act/public/1998/110-land-transport-act-1998.md#DLM435099) of the Land Transport Act 1998 of the vehicle involved in the offence (whether or not the vehicle is in fact moved), the infringement fee is the total of—
 
@@ -152,6 +152,7 @@ For the purposes of the definition of the term overloading offence in [section 2
 - Regulation 4(5): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
 - Regulation 4(5): amended, on 27 February 2005, by [regulation 6(4)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(6): added, on 1 July 2002, by [regulation 4](../2002/140-land-transport-offences-and-penalties-amendment-regulations-no-2-2002.md#DLM127886) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2002 (SR 2002/140).
+- Regulation 4(6): amended, on 8 July 2015, by [regulation 5](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481650) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(a)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(6): amended, on 27 February 2005, by [regulation 6(5)(b)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
 - Regulation 4(7): added, on 27 February 2005, by [regulation 6(6)](../2004/448-land-transport-offences-and-penalties-amendment-regulations-2004.md#DLM306119) of the Land Transport (Offences and Penalties) Amendment Regulations 2004 (SR 2004/448).
@@ -175,6 +176,21 @@ Despite anything in these regulations, a person may not be subject to proceeding
 - Regulation 4A: substituted, on 1 December 2009, by [section 40(1)](../../../act/public/2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095564) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Regulation 4A(b): amended, on 1 April 2010, by [regulation 4(1)](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756917) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
 - Regulation 4A(c): added, on 1 April 2010, by [regulation 4(2)](../2010/40-land-transport-offences-and-penalties-amendment-regulations-2010.md#DLM2756917) of the Land Transport (Offences and Penalties) Amendment Regulations 2010 (SR 2010/40).
+
+</details>
+
+<a id="DLM6533048"></a>
+
+#### 4B Penalties in respect of overloading offences that are also breaches of permit conditions
+
+If a condition of a permit issued under section 5 of Land Transport Rule: Vehicle Dimensions and Mass 2002 is breached because of overloading, the applicable penalties are—
+
+- (a) the penalty in [Schedule 1](#DLM280158) for breach of clause 5.1(3), 5.2(6A), 8.1, 8.2, 8.3, or 8.4 of Land Transport Rule: Vehicle Dimensions and Mass 2002, as applicable; and
+- (b) the penalty for overloading specified in the scale in the applicable table in [Schedule 1A](#DLM280187) or [Part 3 of Schedule 1B](#DLM2093802), as applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 8 July 2015, by [regulation 6](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481652) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 
 </details>
 
@@ -938,8 +954,10 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 4.3 | Responsibilities of modifiers | 500 | 500 | 370 | 370 |
 | 4.4 | Responsibilities of certifiers | 500 | 500 | 370 | 370 |
 | 4.5 | Responsibilities of manufacturers and retailers | 500 | 500 | 370 | 370 |
-| *Vehicle Dimensions and Mass 2002 (41001):*† |  |  |  |  |  |
-| 8.1 | Responsibilities of operators | 1,000 | 1,000 | 370 | 370 |
+| *Vehicle Dimensions and Mass 2002 (41001):* |  |  |  |  |  |
+| 5.1(3) | Breach of critical condition of permit for overweight vehicles transporting indivisible loads | 5,000 | 5,000 | 2,000 | 2,000 |
+| 5.2(6A) | Breach of critical condition of permit for high-productivity vehicles | 5,000 | 5,000 | 2,000 | 2,000 |
+| 8.1 (except where the offence is a breach of a critical condition of a permit under clause 5.1(3) or 5.2(6A)) | Responsibilities of operators | 1,000 | 1,000 | 370 | 370 |
 | 8.2 | Responsibilities of modifiers | 1,000 | 1,000 | 370 | 370 |
 | 8.3 | Responsibilities of inspectors and inspecting organisations | 1,000 | 1,000 | 370 | 370 |
 | 8.4 | Responsibilities of manufacturers | 1,000 | 1,000 | 370 | 370 |
@@ -998,10 +1016,13 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | *Bylaws:* |  |  |  |  |  |
 | Any provision of any bylaw involving the use of vehicles, other than a provision—<br>- (a) setting a speed limit; or<br>- (b) imposing a parking prohibition or restriction; or<br>- (c) for which any infringement fee is otherwise specified in this schedule | Failure to comply with relevant bylaw | — | — | 750 (or any lesser amount that may be set by relevant bylaw) | — |
 | \*Does not apply if breach in respect of section 2.6(8) of the rule, as this is a matter covered by [section 5.1(1)](../2004/427-land-transport-road-user-rule-2004.md#DLM303083) of the Land Transport (Road User) Rule 2004 (61001). |  |  |  |  |  |
-| †Does not apply if breach in respect of an overloading offence (*see* [regulations 3(4)](#DLM280128) and [4(6)](#DLM280135)). |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 8 July 2015, by [regulation 7(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1: amended, on 8 July 2015, by [regulation 7(2)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1: amended, on 8 July 2015, by [regulation 7(3)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+- Schedule 1: amended, on 8 July 2015, by [regulation 7(4)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 - Schedule 1: amended, on 1 December 2014, by [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726) of the Land Transport Amendment Act (No 2) 2014 (2014 No 57).
 - Schedule 1: amended, on 1 November 2013, by [regulation 4](../2013/406-land-transport-offences-and-penalties-amendment-regulations-no-2-2013.md#DLM5635124) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2013 (SR 2013/406).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -1076,41 +1097,53 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 | **Offence** | **Penalty for that axle**<br>**($)** |
 | --- | --- |
-| If the axle weight recorded or calculated, reduced by the appropriate amount specified in [clause 5](#DLM280196) of this schedule, exceeds the maximum permitted weight on the axle by— |  |
-| – not more than 500 kg | 150 |
-| – more than 500 kg but not more than 1 000 kg | 350 |
-| – more than 1 000 kg but not more than 1 500 kg | 600 |
-| – more than 1 500 kg but not more than 2 000 kg | 900 |
-| – more than 2 000 kg but not more than 2 500 kg | 1,250 |
-| – more than 2 500 kg but not more than 3 000 kg | 1,700 |
-| – more than 3 000 kg but not more than 3 500 kg | 2,250 |
-| – more than 3 500 kg but not more than 4 000 kg | 2,900 |
-| – more than 4 000 kg but not more than 4 500 kg | 3,650 |
-| – more than 4 500 kg but not more than 5 000 kg | 4,550 |
-| – more than 5 000 kg but not more than 5 500 kg | 5,600 |
-| – more than 5 500 kg but not more than 6 000 kg | 6,850 |
-| – more than 6 000 kg but not more than 6 500 kg | 8,300 |
+| If the axle weight recorded or calculated, reduced by the appropriate amount specified in clause 5 of this schedule (if applicable), exceeds the maximum permitted weight on the axle by— |  |
+| – not more than 500 kg | 350 |
+| – more than 500 kg but not more than 1 000 kg | 600 |
+| – more than 1 000 kg but not more than 1 500 kg | 900 |
+| – more than 1 500 kg but not more than 2 000 kg | 1,250 |
+| – more than 2 000 kg but not more than 2 500 kg | 1,650 |
+| – more than 2 500 kg but not more than 3 000 kg | 2,100 |
+| – more than 3 000 kg but not more than 3 500 kg | 2,600 |
+| – more than 3 500 kg but not more than 4 000 kg | 3,250 |
+| – more than 4 000 kg but not more than 4 500 kg | 4,050 |
+| – more than 4 500 kg but not more than 5 000 kg | 5,000 |
+| – more than 5 000 kg but not more than 5 500 kg | 6,000 |
+| – more than 5 500 kg but not more than 6 000 kg | 7,150 |
+| – more than 6 000 kg but not more than 6 500 kg | 8,500 |
 | – more than 6 500 kg | 10,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A table 1: replaced, on 8 July 2015, by [regulation 8(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481813) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+
+</details>
 
 **Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**
 
 | **Offence** | **Penalty for sum of axle weights**<br>**($)** |
 | --- | --- |
-| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in [clause 5](#DLM280196) of this schedule, exceeds the maximum permitted weight by— |  |
-| – not more than 1 000 kg | 150 |
-| – more than 1 000 kg but not more than 2 000 kg | 350 |
-| – more than 2 000 kg but not more than 3 000 kg | 600 |
-| – more than 3 000 kg but not more than 4 000 kg | 900 |
-| – more than 4 000 kg but not more than 5 000 kg | 1,250 |
-| – more than 5 000 kg but not more than 6 000 kg | 1,700 |
-| – more than 6 000 kg but not more than 7 000 kg | 2,250 |
-| – more than 7 000 kg but not more than 8 000 kg | 2,900 |
-| – more than 8 000 kg but not more than 9 000 kg | 3,650 |
-| – more than 9 000 kg but not more than 10 000 kg | 4,550 |
-| – more than 10 000 kg but not more than 11 000 kg | 5,600 |
-| – more than 11 000 kg but not more than 12 000 kg | 6,850 |
-| – more than 12 000 kg but not more than 13 000 kg | 8,300 |
+| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in clause 5 of this schedule (if applicable), exceeds the maximum permitted weight by— |  |
+| – not more than 1 000 kg | 350 |
+| – more than 1 000 kg but not more than 2 000 kg | 600 |
+| – more than 2 000 kg but not more than 3 000 kg | 900 |
+| – more than 3 000 kg but not more than 4 000 kg | 1,250 |
+| – more than 4 000 kg but not more than 5 000 kg | 1,650 |
+| – more than 5 000 kg but not more than 6 000 kg | 2,100 |
+| – more than 6 000 kg but not more than 7 000 kg | 2,600 |
+| – more than 7 000 kg but not more than 8 000 kg | 3,250 |
+| – more than 8 000 kg but not more than 9 000 kg | 4,050 |
+| – more than 9 000 kg but not more than 10 000 kg | 5,000 |
+| – more than 10 000 kg but not more than 11 000 kg | 6,000 |
+| – more than 11 000 kg but not more than 12 000 kg | 7,150 |
+| – more than 12 000 kg but not more than 13 000 kg | 8,500 |
 | – more than 13 000 kg | 10,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A table 2: replaced, on 8 July 2015, by [regulation 8(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481813) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+
+</details>
 
 <a id="DLM280192"></a>
 
@@ -1140,17 +1173,18 @@ For each combination of vehicles the total of the axle weight of which exceeds t
 
 #### 5 Weighing tolerances
 
-The axle weight recorded or calculated or, in the case of an offence referred to in table 2, the total of the recorded or calculated weights on the axles, is to be reduced by the following amounts:
+(1) This clause does not apply to a vehicle to which the weighing tolerance in clause 5.8 of Land Transport Rule: Vehicle Dimensions and Mass 2002 applies.
 
-- (a) 0.3 tonnes on any front steering axles (excluding any axles on a trailer) for which the legal maximum weight does not exceed 11 tonnes:
+(2) The axle weight recorded or calculated or, in the case of an offence referred to in table 2, the total of the recorded or calculated weights on the axles, is to be reduced by the following amounts:
+
+- (a) 0.3 tonnes on any front-steering axles (excluding any axles on a trailer) for which the legal maximum weight does not exceed 11 tonnes:
 - (b) 0.5 tonnes for any weight recorded or calculated where the legal maximum weight does not exceed 11 tonnes, except in a case to which paragraph (a) applies:
-- (c) 1.0 tonne for any weight recorded or calculated where the legal maximum weights exceeds 11 tonnes but does not exceed 33 tonnes:
-- (d) 1.5 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 33 tonnes but does not exceed 60 tonnes:
-- (e) 3.0 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 60 tonnes.
+- (c) 1.0 tonne for any weight recorded or calculated where the legal maximum weight exceeds 11 tonnes but does not exceed 33 tonnes:
+- (d) 1.5 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 33 tonnes.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A clause 5: amended, on 27 June 2005, by [regulation 5](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330059) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1A clause 5: replaced, on 8 July 2015, by [regulation 8(2)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481813) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 
 </details>
 
@@ -1169,6 +1203,12 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 <a id="DLM2093800"></a>
 
 ## Part 1 Offences parking wardens may enforce
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 1: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+
+</details>
 
 | **Infringement offence** |  | **Infringement fee** |
 | --- | --- | --- |
@@ -1214,41 +1254,53 @@ The axle weight recorded or calculated or, in the case of an offence referred to
 
 | **Offence** | **Infringement fee for that axle**<br>**($)** |
 | --- | --- |
-| If the axle weight recorded or calculated, reduced by the appropriate amount specified in [clause 5](#DLM280511) of this Part, exceeds the maximum permitted weight on the axle by— |  |
-| – not more than 500 kg | 150 |
-| – more than 500 kg but not more than 1 000 kg | 350 |
-| – more than 1 000 kg but not more than 1 500 kg | 600 |
-| – more than 1 500 kg but not more than 2 000 kg | 900 |
-| – more than 2 000 kg but not more than 2 500 kg | 1,250 |
-| – more than 2 500 kg but not more than 3 000 kg | 1,700 |
-| – more than 3 000 kg but not more than 3 500 kg | 2,250 |
-| – more than 3 500 kg but not more than 4 000 kg | 2,900 |
-| – more than 4 000 kg but not more than 4 500 kg | 3,650 |
-| – more than 4 500 kg but not more than 5 000 kg | 4,550 |
-| – more than 5 000 kg but not more than 5 500 kg | 5,600 |
-| – more than 5 500 kg but not more than 6 000 kg | 6,850 |
-| – more than 6 000 kg but not more than 6 500 kg | 8,300 |
+| If the axle weight recorded or calculated, reduced by the appropriate amount specified in clause 5 of this Part, exceeds the maximum permitted weight on the axle by— |  |
+| – not more than 500 kg | 350 |
+| – more than 500 kg but not more than 1 000 kg | 600 |
+| – more than 1 000 kg but not more than 1 500 kg | 900 |
+| – more than 1 500 kg but not more than 2 000 kg | 1,250 |
+| – more than 2 000 kg but not more than 2 500 kg | 1,650 |
+| – more than 2 500 kg but not more than 3 000 kg | 2,100 |
+| – more than 3 000 kg but not more than 3 500 kg | 2,600 |
+| – more than 3 500 kg but not more than 4 000 kg | 3,250 |
+| – more than 4 000 kg but not more than 4 500 kg | 4,050 |
+| – more than 4 500 kg but not more than 5 000 kg | 5,000 |
+| – more than 5 000 kg but not more than 5 500 kg | 6,000 |
+| – more than 5 500 kg but not more than 6 000 kg | 7,150 |
+| – more than 6 000 kg but not more than 6 500 kg | 8,500 |
 | – more than 6 500 kg | 10,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 table 1: replaced, on 8 July 2015, by [regulation 9(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481815) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+
+</details>
 
 **Groups of 2 or more consecutive axles and all axles of vehicle or combination of vehicles (table 2)**
 
 | **Offence** | **Infringement fee for sum of axle weights**<br>**($)** |
 | --- | --- |
-| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in [clause 5](#DLM280511) of this Part, exceeds the maximum permitted weight by— |  |
-| – not more than 1 000 kg | 150 |
-| – more than 1 000 kg but not more than 2 000 kg | 350 |
-| – more than 2 000 kg but not more than 3 000 kg | 600 |
-| – more than 3 000 kg but not more than 4 000 kg | 900 |
-| – more than 4 000 kg but not more than 5 000 kg | 1,250 |
-| – more than 5 000 kg but not more than 6 000 kg | 1,700 |
-| – more than 6 000 kg but not more than 7 000 kg | 2,250 |
-| – more than 7 000 kg but not more than 8 000 kg | 2,900 |
-| – more than 8 000 kg but not more than 9 000 kg | 3,650 |
-| – more than 9 000 kg but not more than 10 000 kg | 4,550 |
-| – more than 10 000 kg but not more than 11 000 kg | 5,600 |
-| – more than 11 000 kg but not more than 12 000 kg | 6,850 |
-| – more than 12 000 kg but not more than 13 000 kg | 8,300 |
+| If the total of the recorded or calculated weights on the axles, reduced by the appropriate amount specified in clause 5 of this Part, exceeds the maximum permitted weight by— |  |
+| – not more than 1 000 kg | 350 |
+| – more than 1 000 kg but not more than 2 000 kg | 600 |
+| – more than 2 000 kg but not more than 3 000 kg | 900 |
+| – more than 3 000 kg but not more than 4 000 kg | 1,250 |
+| – more than 4 000 kg but not more than 5 000 kg | 1,650 |
+| – more than 5 000 kg but not more than 6 000 kg | 2,100 |
+| – more than 6 000 kg but not more than 7 000 kg | 2,600 |
+| – more than 7 000 kg but not more than 8 000 kg | 3,250 |
+| – more than 8 000 kg but not more than 9 000 kg | 4,050 |
+| – more than 9 000 kg but not more than 10 000 kg | 5,000 |
+| – more than 10 000 kg but not more than 11 000 kg | 6,000 |
+| – more than 11 000 kg but not more than 12 000 kg | 7,150 |
+| – more than 12 000 kg but not more than 13 000 kg | 8,500 |
 | – more than 13 000 kg | 10,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1B Part 3 table 2: replaced, on 8 July 2015, by [regulation 9(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481815) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
+
+</details>
 
 <a id="DLM280507"></a>
 
@@ -1278,18 +1330,18 @@ For each combination of vehicles the total of the axle weight of which exceeds t
 
 #### 5 Weighing tolerances
 
-The axle weight recorded or calculated or, in the case of an offence referred to in table 2, the total of the recorded or calculated weights on the axles, is to be reduced by the following amounts:
+(1) This clause does not apply to a vehicle to which the weighing tolerance in clause 5.8 of Land Transport Rule: Vehicle Dimensions and Mass 2002 applies.
 
-- (a) 0.3 tonnes on any front steering axles (excluding any axles on a trailer) for which the legal maximum weight does not exceed 11 tonnes:
+(2) The axle weight recorded or calculated or, in the case of an offence referred to in table 2, the total of the recorded or calculated weights on the axles, is to be reduced by the following amounts:
+
+- (a) 0.3 tonnes on any front-steering axles (excluding any axles on a trailer) for which the legal maximum weight does not exceed 11 tonnes:
 - (b) 0.5 tonnes for any weight recorded or calculated where the legal maximum weight does not exceed 11 tonnes, except in a case to which paragraph (a) applies:
-- (c) 1.0 tonne for any weight recorded or calculated where the legal maximum weights exceeds 11 tonnes but does not exceed 33 tonnes:
-- (d) 1.5 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 33 tonnes but does not exceed 60 tonnes:
-- (e) 3.0 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 60 tonnes.
+- (c) 1.0 tonne for any weight recorded or calculated where the legal maximum weight exceeds 11 tonnes but does not exceed 33 tonnes:
+- (d) 1.5 tonnes for any weight recorded or calculated where the legal maximum weight exceeds 33 tonnes.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1B Part 1: substituted, on 10 May 2011, by [section 100(3)](../../../act/public/2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231293) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Schedule 1B clause 5: amended, on 27 June 2005, by [regulation 6](../2005/137-land-transport-offences-and-penalties-amendment-regulations-no-2-2005.md#DLM330060) of the Land Transport (Offences and Penalties) Amendment Regulations (No 2) 2005 (SR 2005/137).
+- Schedule 1B clause 5: replaced, on 8 July 2015, by [regulation 9(2)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481815) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 
 </details>
 
@@ -2234,6 +2286,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2015](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481829) (LI 2015/110)
 
 Land Transport Amendment Act (No 2) 2014 (2014 No 57): [section 16](../../../act/public/2014/57-land-transport-amendment-act-no-2-2014.md#DLM5735726)
 
