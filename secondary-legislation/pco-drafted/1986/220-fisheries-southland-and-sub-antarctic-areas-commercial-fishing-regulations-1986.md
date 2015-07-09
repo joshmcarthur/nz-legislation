@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2014-03-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/220-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/220/en/2015-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 March 2014
+**Version as at:** 9 July 2015
 
 Paul Reeves, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -139,7 +139,7 @@ and in relation to any permit holder during the period when the permit holder is
 
 **horse mussel** means the shellfish *Atrina zelandica*
 
-**internal waters of Fiordland** means an area within the Fiordland (Te Moana o Atawhenua) Marine Area described in the [Schedule](#DLM112661)
+**internal waters of Fiordland** means an area within the Fiordland (Te Moana o Atawhenua) Marine Area described in the [Schedule 1](#DLM112661)
 
 **kahawai** means a fish of the species *Arripis trutta*
 
@@ -429,7 +429,7 @@ but does not include a Danish seine net
   - (viii) *Dagg Sound*: all those waters of Dagg Sound to the east of a line drawn from Cast-Off Point (at 45°22.72′S and 166°46.32′E) to Towing Head (at 45°23.93′S and 166°45.41′E):
   - (ix) *Breaksea Sound*: all those waters of Breaksea Sound to the east of a line drawn from Oliver Point (at 45°34.49′S and 166°40.31′E) to a point on Resolution Island (at 45°36.17′S and 166°36.35′E):
   - (x) *Dusky Sound*: all those waters of Dusky Sound to the east of a line drawn from Five Fingers Point on Resolution Island (at 45°44.30′S and 166°27.04′E) to South Point (at 45°48.79′S and 166°27.40′E):
-  - (xi) *Preservation and Chalky Inlets*: all those waters of Preservation and Chalky Inlets to the east of a line drawn from Cape Providence (at 46°00.45′S and 166°28.12′E) to Puysegur Point (46°09.38′S and 166°36.60′E):
+  - (xi) *Preservation and Chalky Inlets*: all those waters of Preservation and Chalky Inlets to the east of a line drawn from Cape Providence (at 46°00.45′S and 166°28.12′E) to Puysegur Point (at 46°09.38′S and 166°36.60′E):
 - (c) *Paterson Inlet, Stewart Island*: all those waters of Paterson Inlet lying generally south and east of a line from the eastern end of Sawyers Beach commencing at a point (at 46°49.85′S and 168°05.24′E), then across to Fish Rock at a point (at 46°51.49′S and 168°10.27′E), then across to Passage Island (Whero Rock) at a point at 46°54.80′S and 168°12.36′E, finishing at the easternmost tip of The Neck at a point (at 46°55.66′S and 168°12.06′E).
 
 (2) No commercial fisher shall set any net within 60 metres of any other net in any of the waters defined in subclause (1).
@@ -445,6 +445,7 @@ but does not include a Danish seine net
 - Regulation 3A(1)(b)(iv): amended, on 1 June 2009, by [regulation 6(3)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(b)(iv): amended, on 1 June 2009, by [regulation 6(3)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(b)(x): amended, on 1 June 2009, by [regulation 6(4)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
+- Regulation 3A(1)(b)(xi): amended, on 9 July 2015, by [regulation 4](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485925) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
 - Regulation 3A(1)(b)(xi): amended, on 1 June 2009, by [regulation 6(5)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(b)(xi): amended, on 1 June 2009, by [regulation 6(5)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 3A(1)(c): amended, on 1 June 2009, by [regulation 6(6)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944816) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
@@ -683,6 +684,28 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 ### Rock lobsters
 
+<a id="DLM6533791"></a>
+
+#### 5AA Prohibition on taking or possessing rock lobsters from Upokopotete (Potted Head)
+
+(1) A commercial fisher must not—
+
+- (a) take rock lobsters from Upokopotete (Potted Head); or
+- (b) possess rock lobsters taken from Upokopotete (Potted Head).
+
+(2) In this regulation, **Upokopotete (Potted Head)** means all those waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark at the northernmost point of Potted Head on Taukihepa (Big South Cape) Island (at 47°13.60′S and 167°24.72′E); then
+- (b) proceeding due north to a point offshore (at 47°13.57′S and 167°24.72′E); then
+- (c) proceeding due east to a point on the mean high-water mark on the north-west coast of Taukihepa (Big South Cape) Island (at 47°13.57′S and 167°24.96′E); then
+- (d) proceeding in a generally south-westerly then north-westerly direction along the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5AA: inserted, on 9 July 2015, by [regulation 5](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485926) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+
+</details>
+
 <a id="DLM112284"></a>
 
 #### 5 Tailing at sea permitted in specified area
@@ -819,7 +842,7 @@ in the waters enclosed by a line commencing at a point 46°45.2′S and 167°3.3
 
 <a id="DLM112424"></a>
 
-#### 6 Closed areas
+#### 6 Prohibition on taking oysters from certain areas
 
 No commercial fisher shall take any oyster or have in his or her possession any oyster taken from the following waters:
 
@@ -830,6 +853,7 @@ No commercial fisher shall take any oyster or have in his or her possession any 
 <details><summary>Amendment history</summary>
 
 - Regulation 6: substituted, on 26 September 1991, by regulation 3 of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Regulations 1986, Amendment No 11 (SR 1991/164).
+- Regulation 6 heading: replaced, on 9 July 2015, by [regulation 6](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485929) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
 - Regulation 6: amended, on 1 October 2001, by [regulation 4](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83287) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
 - Regulation 6(a): amended, on 1 June 2009, by [regulation 10(1)(a)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 6(a): amended, on 1 June 2009, by [regulation 10(1)(b)](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944820) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
@@ -998,6 +1022,52 @@ No commercial fisher shall take from, or have in possession, any shellfish (exce
 </details>
 
 *\[Revoked\]*
+
+### Kina
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 July 2015, by [regulation 7](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485930) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+
+</details>
+
+<a id="DLM6533710"></a>
+
+#### 14B Prohibition on taking or possessing kina from certain areas
+
+A commercial fisher must not—
+
+- (a) take kina from an area listed in [Part 2](#DLM6533782) of Schedule 2; or
+- (b) possess kina taken from an area listed in [Part 2](#DLM6533782) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14B: inserted, on 9 July 2015, by [regulation 7](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485930) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+
+</details>
+
+### Paua
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 9 July 2015, by [regulation 7](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485930) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+
+</details>
+
+<a id="DLM6533712"></a>
+
+#### 14C Prohibition on taking or possessing paua from certain areas
+
+A commercial fisher must not—
+
+- (a) take paua from an area listed in [Part 3](#DLM6533783) of Schedule 2; or
+- (b) possess paua taken from an area listed in [Part 3](#DLM6533783) of Schedule 2.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14C: inserted, on 9 July 2015, by [regulation 7](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485930) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+
+</details>
 
 <a id="DLM112461"></a>
 
@@ -1318,16 +1388,18 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 #### 16 Offences
 
-(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), [15A(2)](#DLM112466), or [15I](#DLM112628).
+(1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3C](#DLM112259), [5C](#DLM112400), [5E](#DLM112417), [10](#DLM112441), or [15A(2)](#DLM112466).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [13A to 15](#DLM112449), [15AA](#DLM5974701), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 3](#DLM112239), [3A](#DLM112246), [3AB](#DLM1658803), [3B](#DLM112251), [3BA](#DLM112256), [3D](#DLM112262), [3E](#DLM112265), [4](#DLM1658805), [4A](#DLM112275), [4B](#DLM112279), [6](#DLM112424), [11](#DLM112444), [12](#DLM112446), [14](#DLM112453), [14B](#DLM6533710), [14C](#DLM6533712), [15](#DLM112463), [15AA](#DLM5974701), [15C](#DLM112476), [15F(2)](#DLM112606), [15H](#DLM112620), or [15J to 15K](#DLM112635).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 16: substituted, on 1 October 2001, by [regulation 14](../2001/271-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM83297) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/271).
+- Regulation 16(1): amended, on 9 July 2015, by [regulation 8(1)](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485935) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
 - Regulation 16(1): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(1): amended, on 1 June 2009, by [regulation 14](../2009/105-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1944824) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2009 (SR 2009/105).
 - Regulation 16(1): amended, on 11 July 2002, by [regulation 4(a)](../2002/158-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM129997) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2002 (SR 2002/158).
+- Regulation 16(2): amended, on 9 July 2015, by [regulation 8(2)](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485935) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
 - Regulation 16(2): amended, on 2 March 2014, by [regulation 5](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933511) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014 (LI 2014/45).
 - Regulation 16(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 16(2): amended, on 1 October 2008, by [regulation 7](../2008/279-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM1564123) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2008 (SR 2008/279).
@@ -1341,13 +1413,13 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 <a id="DLM112661"></a>
 
-## Schedule Description of internal waters of Fiordland
+## Schedule 1 Description of internal waters of Fiordland
 
 [r 2](#DLM111068)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: substituted, on 30 June 2005, by [regulation 6](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331325) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
+- Schedule 1: substituted, on 30 June 2005, by [regulation 6](../2005/140-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM331325) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2005 (SR 2005/140).
 
 </details>
 
@@ -1373,10 +1445,346 @@ No commercial fisher shall take any black coral or any red coral from the waters
 
 <details><summary>Amendment history</summary>
 
-- Schedule item 7: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
-- Schedule item 8: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
+- Schedule 1 item 7: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
+- Schedule 1 item 8: replaced, on 1 May 2012, by [regulation 4](../2012/52-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM4362162) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2012 (SR 2012/52).
 
 </details>
+
+<a id="DLM6533802"></a>
+
+## Schedule 2 Closed areas for kina and paua
+
+[rr 14B](#DLM6533710), [14C](#DLM6533712)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 9 July 2015, by [regulation 9](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485911) of the Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015 (LI 2015/138).
+
+</details>
+
+<a id="DLM6533719"></a>
+
+### Part 1 Interpretation
+
+In this schedule,—
+
+**Betsy Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at the mean high-water mark at the easternmost point of Betsy Island (at 47°07.78′S and 167°32.43′E); then
+- (b) proceeding due east to a point 50 metres offshore (at 47°07.78′S and 167°32.48′E); then
+- (c) proceeding in a generally south-westerly direction following a line 50 metres offshore from the mean high-water mark of Betsy Island to a point offshore (at 47°07.86′S and 167°32.15′E); then
+- (d) proceeding in straight line in a north-easterly direction to a point on the mean high-water mark of the southwest coast of Betsy Island (at 47°07.83′S and 167°32.17′E); then
+- (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
+**Bunker Islets** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of the central island in the Bunker Islets (at 46°51.94′S and 168°15.93′E); then
+- (b) proceeding in a straight line in an easterly direction to a point on the mean high-water mark at the northernmost point of the eastern island in the Bunker Islets (at 46°51.93′S and 168°16.07′E); then
+- (c) proceeding in a generally southerly direction along the mean high-water mark to a point on the west coast of the easternmost island in the Bunker Islets (at 46°52.09′S and 168°16.02′E); then
+- (d) proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark at the southernmost point of the central island in the Bunker Islets (at 46°52.02′S and 168°15.93′E); then
+- (e) proceeding in a generally northerly direction along the mean high-water mark of the central island to the point of commencement
+
+**Eastern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the northeast coast of Putauhinu Island (at 47°12.82′S and 167°23.79′E); then
+- (b) proceeding in a straight line in a south-easterly direction across the mouth of an unnamed bay to a point on the mean high-water mark on the north-east coast of Putauhinu Island (at 47°12.88′S and 167°23.90′E); then
+- (c) proceeding in a generally southerly and then north-westerly direction along the mean high-water mark to the point of commencement
+
+**Herekopare (Te Marama) Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the west coast of Herekopare (Te Marama) Island (at 46°52.00′S and 168°13.43′E); then
+- (b) proceeding due west to a point offshore (at 46°52.00′S and 168°13.37′E); then
+- (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 46°51.90′S and 168°13.49′E); then
+- (d) proceeding in a straight line in a north-easterly direction to a point on the mean high-water mark on the west coast of Herekopare (Te Marama) Island (at 46°51.89′S and 168°13.52′E); then
+- (e) proceeding in a generally southerly direction along the mean high-water mark to the point of commencement
+
+**Hinekuha** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.36′S and 167°24.08′E); then
+- (b) proceeding due east to a point offshore (at 47°15.36′S and 167°24.11′E); then
+- (c) proceeding in a straight line in a southerly direction to a point offshore (at 47°15.50′S and 167°24.07′E); then
+- (d) proceeding due west to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.50′S and 167°24.04′E); then
+- (e) proceeding in a generally northerly direction along the mean high-water mark to the point of commencement
+
+**Horomanu Patu** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°14.60′S and 167°25.64′E); then
+- (b) proceeding in a straight line in a south-westerly direction across the mouth of Murderers Cove to a point on the mean high-water mark of the unnamed island directly to the south of Boat Harbour (at 47°14.99′S and 167°25.18′E); then
+- (c) proceeding in a generally westerly and then south-easterly direction along the mean high-water mark to a point on the south coast of the unnamed island (at 47°15.02′S and 167°25.12′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°15.09′S and 167°24.37′E); then
+- (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
+**Kaimohu Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the south-east coast of Kaimohu Island (at 47°12.18′S and 167°27.34′E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°12.19′S and 167°27.35′’E); then
+- (c) proceeding in a straight line in a south-westerly direction to a point offshore (at 47°12.26′S and 167°27.25′E); then
+- (d) proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark of the south-east coast of Kaimohu Island (at 47°12.25′S and 167°27.24′E); then
+- (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
+**Kundy Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the south-east coast of Kundy Island (at 47°07.26′S and 167°33.28′E); then
+- (b) proceeding in straight line in a south-westerly direction across the mouth of an unnamed bay to a point on the mean high-water mark on the south-east coast of Kundy Island (at 47°07.34′S and 167°33.22′E); then
+- (c) proceeding in a generally north-westerly and then north-easterly direction along the mean high-water mark to the point of commencement
+
+**Mokoiti (Little Moggy) Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the south-west coast of Mokoiti (Little Moggy) Island (at 47°08.52′S and 167°24.93′E); then
+- (b) proceeding in a straight line in a south-westerly direction to a point offshore (at 47°08.54′S and 167°24.90′E); then
+- (c) proceeding in a straight line in a north-westerly direction to a point offshore (at 47°08.44′S and 167°24.82′E); then
+- (d) proceeding in a straight line in a north-easterly direction to a point on the mean high-water mark on the south-west coast of Mokoiti (Little Moggy) Island (at 47°08.43′S and 167°24.85′E); then
+- (e) proceeding in a generally south-easterly direction along the mean high-water mark to the point of commencement
+
+**North-eastern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Putauhinu Island (at 47°12.65′S and 167°23.62′E); then
+- (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°12.64′S and 167°23.63′E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°12.72′S and 167°23.71′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the north-east coast of the Putauhinu Island (at 47°12.73′S and 167°23.69′E); then
+- (e) proceeding in a generally north-westerly direction along the mean high-water mark to the point of commencement
+
+**North-western Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north coast of Putauhinu Island (at 47°12.72’S and 167°23.01’E); then
+- (b) proceeding in a straight line in a northerly direction to a point offshore (at 47°12.54’S and 167°23.10’E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north coast of Putauhinu Island (at 47°12.57’S and 167°23.14’E); then
+- (d) proceeding in a generally south-westerly direction along the mean high-water mark to the point of commencement
+
+**Patupahe Bay** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Taukihepa (Big South Cape) Island (at 47°14.07′S and 167°26.15′E); then
+- (b) proceeding in a straight line in a south-westerly direction across the mouth of Patupahe Bay to a point on the mean high-water mark on the north-east coast of Taukihepa (Big South Cape) Island (at 47°14.15′S and 167°25.85′E); then
+- (c) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
+**Paua Bay** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Mokonui (Big Moggy) Island (at 47°08.63′S and 167°24.58′E); then
+- (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°08.62′S and 167°24.61′E); then
+- (c) proceeding in a straight line in a southerly direction to a point on the mean high-water mark of a small unnamed island to the east of Mokonui (Big Moggy) Island (at 47°08.73′S and 167°24.59′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the north-east coast of Mokonui (Big Moggy) Island (at 47°08.74′S and 167°24.56′E); then
+- (e) proceeding in a generally south-westerly and then north-easterly direction along the mean high-water mark to the point of commencement
+
+**Pikomamakau-iti (North Island)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the south-east coast of North Island (at 46°49.07′S and 168°14.45′E); then
+- (b) proceeding due east to a point offshore (at 46°49.07′S and 168°14.47′E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point offshore (at 46°49.14′S and 168°14.53′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point offshore (at 46°49.16′S and 168°14.48′E); then
+- (e) proceeding in a straight line in a north-westerly direction to a point offshore (at 46°49.10′S and 168°14.41′E); then
+- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south-west coast of North Island (at 46°49.09′S and 168°14.41′E); then
+- (g) proceeding in a south-easterly and then north-westerly direction along the mean high-water mark to the point of commencement
+
+**Poho a Tairea (Big Island)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of Big Island (at 47°08.20′S and 167°31.89′E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°08.22′S and 167°31.90′E); then
+- (c) proceeding in a straight line in a south-westerly direction to a point offshore (at 47°08.31′S and 167°31.65′E); then
+- (d) proceeding in a north-westerly direction to a point on the mean high-water mark of the south-east coast of Big Island (at 47°08.30′S and 167°31.64′E); then
+- (e) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
+**Poho a Tairea 2 (Big Island)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark at the northernmost point of Big Island (at 47°08.10′S and 167°31.48′E); then
+- (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°08.08′S and 167°31.76′E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north-east coast of Big Island (at 47°08.12′S and 167°31.80′E); then
+- (d) proceeding in a generally westerly direction along the mean high-water mark to the point of commencement
+
+**Poutama Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Poutama Island (at 47°15.88′S and 167°23.90′E); then
+- (b) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°15.86′S and 167°23.96′E); then
+- (c) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°15.99′S and 167°24.03′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Poutama Island (at 47°16.01′S and 167°23.95′E); then
+- (e) proceeding in a generally northerly direction along the mean high-water mark to the point of commencement
+
+**Pukeotakohe** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north-east coast of Taukihepa (Big South Cape) Island (at 47°13.95′S and 167°26.38′E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°14.13′S and 167°26.50′E); then
+- (c) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of an unnamed island to the east of Patupahe Bay (at 47°14.18′S and 167°26.34′E); then
+- (d) proceeding along the mean high-water mark in a generally north-westerly and then southerly direction to a point on the west coast of the unnamed island (at 47°14.20′S and 167°26.27′E); then
+- (e) proceeding in a straight line in a north-westerly direction to a point on the mean high-water mark on the east coast of Taukihepa (Big South Cape) Island (at 47°14.07′S and 167°26.18′E); then
+- (f) proceeding in a generally easterly and then northerly direction along the mean high-water mark of Taukihepa (Big South Cape) Island to the point of commencement
+
+**Pukeweka Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north coast of Taukihepa (Big South Cape) Island (at 47°13.44′S and 167°25.70′E); then
+- (b) proceeding in a straight line in a northerly direction to a point on the mean high-water mark of Rerewhakaupoko (Solomon) Island (at 47°13.28′S and 167°25.74′E); then
+- (c) proceeding along the mean high-water mark in a generally easterly direction to a point on the south-east coast of Rerewhakaupoko (Solomon) Island (at 47°13.36′S and 167°26.31′E); then
+- (d) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark of the north-east coast of Pukeweka Island (at 47°13.50′S and 167°26.36′E); then
+- (e) proceeding in a generally westerly and then easterly direction along the mean high-water mark to a point on the south-east coast of Pukeweka Island (at 47°13.51′S and 167°26.35′E); then
+- (f) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of Taukihepa (Big South Cape) Island (at 47°13.63′S and 167°26.25′E); then
+- (g) proceeding in a generally north-westerly direction along the mean high-water mark of Taukihepa (Big South Cape) Island to the point of commencement
+
+**Putauhinu Nuggets** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of the southernmost island in the Putauhinu Nuggets group (at 47°13.91′S and 167°20.95′E); then
+- (b) proceeding due east to a point offshore (at 47°13.91′S and 167°21.01′E); then
+- (c) proceeding in straight line in a southerly direction to a point offshore (at 47°14.07′S and 167°20.99′E); then
+- (d) proceeding due west to a point offshore (at 47°14.07′S and 167°20.85′E); then
+- (e) proceeding in a northerly direction to a point on the mean high-water mark of the south coast of the southernmost island (at 47°14.01′S and 167°20.86′E); then
+- (f) proceeding in a generally north-easterly direction along the mean high-water mark to the point of commencement
+
+**Puwai Bay** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at point on the mean high-water mark on the south coast of Taukihepa (Big South Cape) Island (at 47°15.32′S and 167°23.24′E); then
+- (b) proceeding in a straight line in a north-westerly direction across the mouth of Puwai Bay to a point on the mean high-water mark on the south coast of Taukihepa (Big South Cape) Island (at 47°15.26′S and 167°22.99′E); then
+- (c) proceeding in a generally north-easterly then south-westerly direction along the mean high-water mark to the point of commencement
+
+**Rerewhakaupoko (Solomon) Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north coast of Rerewhakaupoko (Solomon) Island (at 47°13.22′S and 167°25.85′E); then
+- (b) proceeding in a straight line in a northerly direction to a point offshore (at 47°12.93′S and 167°25.78′E); then
+- (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°12.84′S and 167°26.41′E); then
+- (d) proceeding in a straight line in a southerly direction to a point on the mean high-water mark on the north coast of Rerewhakaupoko (Solomon) Island (at 47°13.18′S and 167°26.38′E); then
+- (e) proceeding in a generally westerly direction along the mean high-water mark to the point of commencement
+
+**Rukawahakura Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of Rukawahakura Island (at 47°06.27′S and 168°12.31′E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point offshore (at 47°06.30′S and 168°12.32′E); then
+- (c) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the south east coast of Rukawahakura Island (at 47°06.37′S and 168°12.19′E); then
+- (d) proceeding in a generally northerly and then easterly direction along the mean high water mark to the point of commencement
+
+**South Eastern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the east coast of Putauhinu Island (at 47°13.12′S and 167°23.63′E); then
+- (b) proceeding in straight line in a south-westerly direction across the mouth of an unnamed bay to a point on the mean high-water mark on the east coast of Putauhinu Island (at 47°13.20′S and 167°23.45′E); then
+- (c) proceeding in a generally north westerly and then south easterly direction along the mean high-water mark to the point of commencement
+
+**Southern Putauhinu Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the south coast of Putauhinu Island (at 47°13.29′S and 167°22.98′E); then
+- (b) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark of the easternmost island of a small group to the south of Putauhinu Island (at 47°13.38′S and 167°22.74′E); then
+- (c) proceeding in a generally north-westerly then southerly direction along the mean high-water mark to a point on the west coast of the easternmost island (at 47°13.36′S and 167°22.71′E); then
+- (d) proceeding due west to a point on the mean high-water mark on the east coast of the central island of the group (at 47°13.36′S and 167°22.68′E); then
+- (e) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the north coast of the central island (at 47°13.30′S and 167°22.58′E); then
+- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of Putauhinu Island (at 47°13.17′S and 167°22.63′E); then
+- (g) proceeding in a generally easterly direction along the mean high-water mark of Putauhinu Island to the point of commencement
+
+**Tamaitemioka and Pohowaitai Islands** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the southeast coast of Tamaitemioka Island (at 47°13.29′S and 167°19.84′E); then
+- (b) proceeding in a straight line in a south-easterly direction to a point 10 metres offshore from the unnamed island to the south-east of Tamaitemioka Island (at 47°13.31′S and 167°19.90′E); then
+- (c) proceeding in a generally south-easterly direction following a line 10 metres offshore from the mean high-water mark of the unnamed island to a point offshore (at 47°13.34′S and 167°19.91′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the east coast of Pohowaitai Island (at 47°13.38′S and 167°19.80′E); then
+- (e) proceeding in a generally north-westerly direction along the mean high-water mark to a point on the north-east coast of Pohowaitai Island (at 47°13.30′S and 167°19.72′E); then
+- (f) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of Tamaitemioka Island (at 47°13.27′S and 167°19.74′E); then
+- (g) proceeding in a generally easterly and then northerly direction along the mean high-water mark of Tamaitemioka Island to the point of commencement
+
+**Tia (Entrance) Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the west coast of Tia (Entrance) Island (at 47°04.40′S and 168°12.98′E); then
+- (b) proceeding due west to a point 100 metres offshore (at 47°04.40′S and 168°12.88′E); then
+- (c) proceeding in a generally north-easterly direction following a line 100 metres offshore from the mean high-water mark of Tia (Entrance) Island to a point offshore (at 47°04.25′S and 168°13.22′E); then
+- (d) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the north coast of Tia (Entrance) Island (at 47°04.31′S and 168°13.19′E); then
+- (e) proceeding along the mean high-water mark in a generally north-westerly and then south-westerly direction to the point of commencement
+
+**Timore (Chimneys) Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the south-west coast of Big Island (at 47°08.33′S and 167°31.26′E); then
+- (b) proceeding in a straight line in a south-westerly direction to a point on the mean high-water mark on the south-east coast of Timore (Chimneys) Island (at 47°08.38′S and 167°31.07′E); then
+- (c) proceeding in a northerly and then westerly direction along the mean high-water mark to a point on the north coast of the Timore (Chimneys) Island (at 47°08.28′S and 167°31.05′E); then
+- (d) proceeding in a straight line in a northerly direction to a point on the mean high-water mark on the south coast of the unnamed island to the north of Timore (Chimneys) Island (at 47°08.24′S and 167°31.04′E); then
+- (e) proceeding in a north-easterly and then north-westerly direction along the mean high-water mark to a point on the north coast of the unnamed island (at 47°08.20’S and 167°31.03′E); then
+- (f) proceeding in a straight line in a northerly direction to a point offshore (at 47°08.17′S and 167°31.04′E); then
+- (g) proceeding in a straight line in a north-easterly direction to a point on the mean high-water mark of the most north-westerly point of Big Island (at 47°08.12′S and 167°31.31′E); then
+- (h) proceeding in a generally southerly direction along the mean high-water mark to the point of commencement
+
+**Upokopotete (Potted Head)** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark at the northernmost point of Potted Head on Taukihepa (Big South Cape) Island (at 47°13.60′S and 167°24.72′E); then
+- (b) proceeding due north to a point offshore (at 47°13.57′S and 167°24.72′E); then
+- (c) proceeding due east to a point on the mean high-water mark on the north-west coast of Taukihepa (Big South Cape) Island (at 47°13.57′S and 167°24.96′E); then
+- (d) proceeding in a generally south-westerly then north-westerly direction along the mean high-water mark to the point of commencement
+
+**West Taukihepa** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the west coast of Taukihepa (Big South Cape) Island (at 47°14.60′S and 167°23.07′E); then
+- (b) proceeding in a straight line in a north-westerly direction to a point offshore (at 47°14.52′S and 167°23.00′E); then
+- (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°14.28′S and 167°23.42′E); then
+- (d) proceeding in a straight line in a southerly direction to a point on the mean high-water mark on the north coast of Taukihepa (Big South Cape) Island (at 47°14.34′S and 167°23.50′E); then
+- (e) proceeding in a generally south-westerly direction along the mean high-water mark to the point of commencement
+
+**Wharepuaitaha Island** means all New Zealand fisheries waters enclosed by a line—
+
+- (a) commencing at a point on the mean high-water mark on the north west coast of Wharepuaitaha Island (at 47°06.88′S and 168°12.28′E); then
+- (b) proceeding in a straight line in a northerly direction to a point offshore (at 47°06.83′S and 168°12.27′E); then
+- (c) proceeding in a straight line in a north-easterly direction to a point offshore (at 47°06.82′S and 168°12.46′E); then
+- (d) proceeding in a straight line in a south-easterly direction to a point on the mean high-water mark on the north coast of Wharepuaitaha Island (at 47°06.87′S and 168°12.47′E); then
+- (e) proceeding in a generally westerly direction along the mean high-water mark to the point of commencement.
+
+<a id="DLM6533782"></a>
+
+### Part 2 Closed areas for kina
+
+The following areas are closed for kina:
+
+- (1) Pikomamakau-iti (North Island):
+- (2) Bunker Islets:
+- (3) Herekopare (Te Marama) Island:
+- (4) Tia (Entrance) Island:
+- (5) Rukawahakura Island:
+- (6) Wharepuaitaha Island:
+- (7) Poutama Island:
+- (8) Puwai Bay:
+- (9) Hinekuha:
+- (10) Horomanu Patu:
+- (11) Patupahe Bay:
+- (12) Pukeotakohe:
+- (13) Pukeweka Island:
+- (14) Rerewhakaupoko (Solomon) Island:
+- (15) Upokopotete (Potted Head):
+- (16) West Taukihepa:
+- (17) Southern Putauhinu Island:
+- (18) South Eastern Putauhinu Island:
+- (19) Eastern Putauhinu Island:
+- (20) North-eastern Putauhinu Island:
+- (21) North-western Putauhinu Island:
+- (22) Putauhinu Nuggets:
+- (23) Kaimohu Island:
+- (24) Tamaitemioka and Pohowaitai Islands:
+- (25) Poho a Tairea (Big Island):
+- (26) Poho a Tairea 2 (Big Island):
+- (27) Timore (Chimneys) Island:
+- (28) Betsy Island:
+- (29) Kundy Island:
+- (30) Paua Bay:
+- (31) Mokoiti (Little Moggy) Island.
+
+<a id="DLM6533783"></a>
+
+### Part 3 Closed areas for paua
+
+The following areas are closed for paua:
+
+- (1) Pikomamakau-iti (North Island):
+- (2) Herekopare (Te Marama) Island:
+- (3) Tia (Entrance) Island:
+- (4) Rukawahakura Island:
+- (5) Wharepuaitaha Island:
+- (6) Poutama Island:
+- (7) Puwai Bay:
+- (8) Hinekuha:
+- (9) Horomanu Patu:
+- (10) Patupahe Bay:
+- (11) Pukeotakohe:
+- (12) Pukeweka Island:
+- (13) Upokopotete (Potted Head):
+- (14) Southern Putauhinu Island:
+- (15) South Eastern Putauhinu Island:
+- (16) Eastern Putauhinu Island:
+- (17) North-eastern Putauhinu Island:
+- (18) North-western Putauhinu Island:
+- (19) Putauhinu Nuggets:
+- (20) Kaimohu Island:
+- (21) Tamaitemioka and Pohowaitai Islands:
+- (22) Timore (Chimneys) Island:
+- (23) Betsy Island:
+- (24) Kundy Island:
+- (25) Paua Bay:
+- (26) Mokoiti (Little Moggy) Island.
 
 P G Millen,<br>Clerk of the Executive Council.
 
@@ -1392,13 +1800,15 @@ This is a reprint of the Fisheries (Southland and Sub-Antarctic Areas Commercial
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2015](../2015/138-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM6485917) (LI 2015/138)
 
 [Fisheries (Southland and Sub-Antarctic Areas Commercial Fishing) Amendment Regulations 2014](../2014/45-fisheries-southland-and-sub-antarctic-areas-commercial-fishing-amendment.md#DLM5933500) (LI 2014/45)
 
