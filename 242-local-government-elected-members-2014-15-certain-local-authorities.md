@@ -10,9 +10,9 @@ gazetted: "2014-07-24"
 
 # Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/242/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/242-local-government-elected-members-2014-15-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/242/en/2015-07-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 10 July 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014: expired, on 1 July 2015, by [clause 3](#DLM6205069).
+- Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014: revoked (with effect on 1 July 2015 and after expiring on that date), on 10 July 2015, by [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 (LI 2015/174).
 
 </details>
 
@@ -2671,7 +2671,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2015 (LI 2015/98)
+Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 (LI 2015/174): [clause 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md)
+
+[Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/98-local-government-elected-members-2014-15-certain-local-authorities.md) (LI 2015/98)
 
 [Local Government Elected Members (2014/15) (Certain Local Authorities) Determination 2014 Amendment Determination 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/5-local-government-elected-members-2014-15-certain-local-authorities.md) (LI 2015/5)
 
