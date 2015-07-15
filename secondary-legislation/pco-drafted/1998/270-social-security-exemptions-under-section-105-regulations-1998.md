@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2014-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2015-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2014
+**Version as at:** 15 July 2015
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -125,7 +125,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
   - (iii) conditions of release on bail under any enactment; or
   - (iv) any other sentence or order imposed by a court.
 
-(3) Nothing in this regulation limits or affects clause 12 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work preparation obligations under [section 60Q](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)).
+(3) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -138,7 +138,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 3A(2)(d): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 3A(2)(e): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 3A(2)(f): inserted, on 15 July 2013, by [regulation 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
-- Regulation 3A(3): inserted, on 15 July 2013, by [regulation 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 3A(3): revoked, on 15 July 2015, by [regulation 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
@@ -173,7 +173,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (a) the person is living in temporary accommodation (for example, a refuge) while seeking a more permanent accommodation:
 - (b) the exemption is required to allow the person to help any children who are in the person's care to adjust to the new family situation.
 
-(4) Nothing in this regulation limits or affects clause 12 of [Schedule 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act (which, for the period that must end before 15 July 2015 and is specified in clause 12(5) of Schedule 32 of the Act, deems a full-time student to whom clause 12(1) or (2) of Schedule 32 of the Act applies to have been exempted under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) from all his or her work test obligations).
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -195,7 +195,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 4(2)(f)(iv): amended, on 15 October 2012, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 4(2)(g): inserted, on 15 October 2012, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 4(3): added, on 27 September 2010, by [regulation 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 4(4): replaced, on 15 July 2013, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 4(4): revoked, on 15 July 2015, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
 </details>
 
