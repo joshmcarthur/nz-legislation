@@ -9,9 +9,9 @@ assent: "1998-12-08"
 
 # Land Transport Act 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/110-land-transport-act-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1998/110-land-transport-act-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1998/110-land-transport-act-1998.md) · [Official version](https://www.legislation.govt.nz/act/public/1998/110/en/2015-07-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 22 July 2015
 
 **Assent:** 8 December 1998
 
@@ -1398,7 +1398,9 @@ If an enforcement officer, acting in the course of his or her official duties, b
 **Vehicle and road use**
 
 - (c) prohibiting or restricting, absolutely or conditionally, any specified class of traffic (whether heavy traffic or not), or any specified motor vehicles or class of motor vehicle that, by reason of its size or nature or the nature of the goods carried, is unsuitable for use on any road or roads:
-- (d) in the case of Ministers of the Crown only, fixing, for the safety of the public or for the better preservation of the road, the maximum speed of vehicles or of specified classes of vehicles on any road:
+- (d) for the safety of the public or for the better preservation of any road,—
+  - (i) fixing the maximum speed of vehicles or of specified classes of vehicles on any road:
+  - (ii) designating any area, where that designation will have the effect of determining the speed limit in that area:
 - (e) prohibiting or restricting engine braking in any area where the permanent speed limit does not exceed 70 kilometres per hour:
 - (f) prohibiting or restricting the use of vehicles on beaches:
 - (g) restricting the use of motor vehicles on unformed legal roads for the purposes of protecting the environment, the road and adjoining land, and the safety of road users:
@@ -1515,7 +1517,7 @@ If an enforcement officer, acting in the course of his or her official duties, b
 - Section 22AB: inserted, on 1 December 2009, by [section 8](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095527) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
 - Section 22AB(1)(c) heading: added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(c): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
-- Section 22AB(1)(d): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
+- Section 22AB(1)(d): replaced, on 22 July 2015, by [section 11](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542738) of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
 - Section 22AB(1)(e): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(f): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
 - Section 22AB(1)(g): added, on 10 May 2011, by [section 10(1)](../2011/13-land-transport-road-safety-and-other-matters-amendment-act-2011.md#DLM3231153) of the Land Transport (Road Safety and Other Matters) Amendment Act 2011 (2011 No 13).
@@ -1586,7 +1588,9 @@ If an enforcement officer, acting in the course of his or her official duties, b
 
 #### 22AD Consultation
 
-(1) A road controlling authority that is a local authority may not make a bylaw under [section 22AB](#DLM2609705) unless it has used the special consultative procedures set out in [section 83](../2002/84-local-government-act-2002.md#DLM172328) of the Local Government Act 2002.
+(1) [Section 156](../2002/84-local-government-act-2002.md#DLM173404) of the Local Government Act 2002 applies to a bylaw under [section 22AB](#DLM2609705) made by a road controlling authority that is a local authority as if that bylaw had been made under that Act.
+
+(1A) [Section 9(4) and (5)](../1966/51-airport-authorities-act-1966.md#DLM380054) of the Airport Authorities Act 1966 applies to any bylaw made under [section 22AB](#DLM2609705) by a local authority or an airport authority in respect of an airport operated by that local authority or airport authority.
 
 (2) A road controlling authority that is not a local authority may not make a bylaw under [section 22AB](#DLM2609705) unless it has consulted with—
 
@@ -1606,6 +1610,8 @@ If an enforcement officer, acting in the course of his or her official duties, b
 <details><summary>Amendment history</summary>
 
 - Section 22AD: inserted, on 1 December 2009, by [section 8](../2009/36-land-transport-enforcement-powers-amendment-act-2009.md#DLM2095527) of the Land Transport (Enforcement Powers) Amendment Act 2009 (2009 No 36).
+- Section 22AD(1): replaced, on 22 July 2015, by [section 12](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542739) of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
+- Section 22AD(1A): inserted, on 22 July 2015, by [section 12](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542739) of the Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64).
 
 </details>
 
@@ -11740,12 +11746,6 @@ An enforcement authority may, in relation to infringement offences against regul
 
 (8) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming relevant regulations under subsection (2) or (3) does not, unless there is any express provision to the contrary, affect the validity or confirmation of the relevant regulations in question.
 
-2016-01-01
-
-[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014](../../../secondary-legislation/pco-drafted/2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323158)
-
-These Regulations deemed expired on close of 31 December 2015 unless confirmed prior to that date. See s 270(3).
-
 <details><summary>Amendment history</summary>
 
 - Section 270: added, on 29 June 2009, by [section 32(16)](../2009/17-land-transport-amendment-act-2009.md#DLM2014957) of the Land Transport Amendment Act 2009 (2009 No 17).
@@ -12262,6 +12262,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Land Transport (Speed Limits Validation and Other Matters) Act 2015 (2015 No 64): [sections 11](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542738), [12](../2015/64-land-transport-speed-limits-validation-and-other-matters-act-2015.md#DLM6542739)
 
 [Land Transport Amendment Act 2015](../2015/17-land-transport-amendment-act-2015.md#DLM6402924) (2015 No 17)
 
