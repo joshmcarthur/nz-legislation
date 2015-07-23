@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2015-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 23 July 2015
 
 **Assent:** 26 July 1989
 
@@ -2339,7 +2339,7 @@ The Minister may arrange for the following to be published in advance of their b
 - (e) the Reserve Bank of New Zealand:
 - (f) any other entity whose financial statements must be consolidated into the financial statements of the Government reporting entity to comply with generally accepted accounting practice.
 
-1989 No 44 [s 27](#DLM162017)
+1989 No 44 s 27
 
 <details><summary>Amendment history</summary>
 
@@ -2501,7 +2501,7 @@ For the purposes of this Act, the Government reporting entity is a public entity
 
 (5) The Secretary must ensure that the monthly financial statements remain available on that Internet site for inspection by members of the public for at least 5 financial years after the financial year to which the monthly financial statements relate.
 
-1989 No 44 [ss 30–31A](#DLM162049)
+1989 No 44 ss 30–31A
 
 <details><summary>Amendment history</summary>
 
@@ -2602,6 +2602,18 @@ In this Part, the following activities, bodies, and statutory offices must be ta
 - Section 34: replaced, on 18 July 2013, by [section 23](../2013/50-public-finance-amendment-act-2013.md#DLM5326072) of the Public Finance Amendment Act 2013 (2013 No 50).
 
 </details>
+
+<a id="DLM162086"></a>
+
+#### 34A Forecast financial statements of departments
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM162089"></a>
 
@@ -3008,6 +3020,54 @@ The chief executive of a department is responsible for—
 
 </details>
 
+<a id="DLM162472"></a>
+
+#### 44A Laying before House of Representatives of financial statements of Crown entities (other than school Boards of Trustees and Reserves Boards)
+
+<details><summary>Amendment history</summary>
+
+- Section 44A: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM162476"></a>
+
+#### 44B Annual report in relation to schools' sector
+
+<details><summary>Amendment history</summary>
+
+- Section 44B: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM162480"></a>
+
+#### 44C Annual financial statements of school Boards of Trustees
+
+<details><summary>Amendment history</summary>
+
+- Section 44C: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM162483"></a>
+
+#### 44D Annual financial statements of Reserves Boards
+
+<details><summary>Amendment history</summary>
+
+- Section 44D: repealed, on 25 January 2005, by [section 16](../2004/113-public-finance-amendment-act-2004.md#DLM328421) of the Public Finance Amendment Act 2004 (2004 No 113).
+
+</details>
+
+*\[Repealed\]*
+
 <a id="DLM162486"></a>
 
 #### 45 Contents of annual report of department
@@ -3134,7 +3194,7 @@ A department's annual report must include—
 (2) A statement of responsibility for the annual report of a departmental agency must include—
 
 - (a) a statement that, in the opinion of the chief executive of the departmental agency, the annual report fairly reflects the operations, progress, and organisational health and capability of the departmental agency; and
-- (b) a statement of the responsibility of the departmental agency's chief executive for the accuracy of any end-of-year performance information prepared by the departmental agency (*see*  [section 19A](#DLM6184287)), whether or not that information is included in the annual report.
+- (b) a statement of the responsibility of the departmental agency's chief executive for the accuracy of any end-of-year performance information prepared by the departmental agency (*see* [section 19A](#DLM6184287)), whether or not that information is included in the annual report.
 
 (3) A statement of responsibility must be signed by the chief executive of the department or departmental agency (as applicable).
 
@@ -4933,7 +4993,7 @@ Except as expressly authorised by any Act, it is not lawful for any person to gi
 
 Any money paid by the Crown under a guarantee or indemnity given under [section 65ZD](#DLM162971) and any expenses incurred by the Crown in relation to the guarantee or indemnity may be incurred without further appropriation, and must be paid without further authority, than this section.
 
-1989 No 44 [ss 18](#DLM161629), [20](#DLM161634), [23](#DLM161640), [33(2), (3)](#DLM162079), [34](#DLM162083), 44A(4), 44D, [46–48](#DLM162731), [50–65](#DLM162740), [70F](#DLM163110)
+1989 No 44 ss 18, 20, 23, 33(2), (3), 34, 44A(4), 44D, 46–48, 50–65, 70F
 
 <details><summary>Amendment history</summary>
 
@@ -5909,25 +5969,25 @@ This Part is repealed 4 years after the commencement date.
 | **Name or description of organisation** | **SOI**<br>**139** | **Annual report**<br>**150** | **SP**<br>**153** | **Securities**<br>**161** | **Borrowing**<br>**162** | **Guarantees**<br>**163** | **Derivatives**<br>**164** | **Surplus**<br>**165** |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Agricultural and Marketing Research and Development Trust |  |  |  |  |  |  |  |  |
-| Asia New Zealand Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Game Animal Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
-| Leadership Development Centre Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| the Māori Trustee |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| National Pacific Radio Trust | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Game Bird Habitat Trust Board |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
+| Asia New Zealand Foundation |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Game Animal Council |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
+| Leadership Development Centre Trust |  |  | ![tick](44-public-finance-act-1989/publicsch4tick0.jpg) |  |  |  |  |  |
+| the Māori Trustee |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| National Pacific Radio Trust | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Fish and Game Council and Fish and Game Councils |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Game Bird Habitat Trust Board |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| New Zealand Government Property Corporation |  |  |  |  |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
 | New Zealand Lottery Grants Board |  |  |  |  |  |  |  |  |
 | Ngai Tahu Ancillary Claims Trust |  |  |  |  |  |  |  |  |
-| Pacific Co-operation Foundation |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Pacific Island Business Development Trust |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
-| Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |  |
-| Road Safety Trust |  |  |  |  |  |  |  |  |
-| Sentencing Council |  | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) | ![Image](44-public-finance-act-1989/publicsch4tick.jpg) |
+| Pacific Co-operation Foundation |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Pacific Island Business Development Trust |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |  |  |  |  |
+| Reserves Boards as defined in [section 2](../1977/66-reserves-act-1977.md#DLM444310) of the Reserves Act 1977 |  |  |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |  |
+| Sentencing Council |  | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) | ![tick](44-public-finance-act-1989/publicsch4tick.jpg) |
 | Te Ariki trust |  |  |  |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4: amended, on 23 July 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503606) of the Public Finance (Road Safety Trust) Order 2015 (LI 2015/147).
 - Schedule 4: amended, on 1 July 2014, by [section 103](../2013/50-public-finance-amendment-act-2013.md#DLM5328664) of the Public Finance Amendment Act 2013 (2013 No 50).
 - Schedule 4: amended, on 28 November 2013, by [section 41(1)](../2013/98-game-animal-council-act-2013.md#DLM4105502) of the Game Animal Council Act 2013 (2013 No 98).
 - Schedule 4: amended, on 18 July 2013, by [section 55](../2013/50-public-finance-amendment-act-2013.md#DLM5326331) of the Public Finance Amendment Act 2013 (2013 No 50).
@@ -5967,7 +6027,7 @@ This Part is repealed 4 years after the commencement date.
 | --- | --- | --- | --- | --- | --- |
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Fibre Holdings Limited |  |  |  |  |  |
-| Dispute Resolution Services Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Fairway Resolution Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
 | The Network for Learning Limited |  |  |  |  |  |
@@ -6121,6 +6181,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Road Safety Trust) Order 2015](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503600) (LI 2015/147)
 
 [Public Finance (Education Payroll Limited) Order 2014](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6245010) (LI 2014/290)
 
