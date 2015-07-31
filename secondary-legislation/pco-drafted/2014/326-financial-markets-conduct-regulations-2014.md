@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2015
+**Version as at:** 31 July 2015
 
 Jerry Mateparae, Governor-General
 
@@ -5280,9 +5280,9 @@ During the transitional period,—
 
 <a id="DLM6293816"></a>
 
-#### 10 KiwiSaver Act 2006 definitions
+#### 10 KiwiSaver definitions and references
 
-During the transitional period,—
+(1) During the transitional period,—
 
 - (a) the definition of **administration manager** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must, in respect of pre-transition KiwiSaver schemes, be treated as including a reference to an administration manager as defined in that section immediately before commencement:
 - (b) the definition of **complying superannuation fund** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a complying superannuation fund as defined in [section YA 1](../../../act/public/2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 immediately before commencement:
@@ -5299,9 +5299,23 @@ During the transitional period,—
 - (k) the definition of **supervisor** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must, in relation to a pre-transition KiwiSaver scheme (other than a restricted scheme referred to in paragraph (g)(i)), be treated as including a reference to the person who is designated or appointed as trustee of the scheme under the trust deed or the successor of that person:
 - (l) the definition of **trust deed** in [section 4(1)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378380) of the KSA (as in force after commencement) must be treated as including a reference to a trust deed as defined in that section immediately before commencement.
 
+(2) Until the close of 30 November 2016, in relation to a pre-transition KiwiSaver scheme,—
+
+- (a) the following references in the KiwiSaver Regulations 2006 must be treated as references to the trustees of the scheme:
+  - (i) the reference to the manager in [regulation 8(1)](../2006/358-kiwisaver-regulations-2006.md#DLM418399):
+  - (ii) the references to the supervisor in [regulation 9(2)(c)(ii) and (iii)](../2006/358-kiwisaver-regulations-2006.md#DLM418800):
+- (b) the references in [Schedule 1](../2006/358-kiwisaver-regulations-2006.md#DLM418844) of the KiwiSaver Regulations 2006 to supervisor fees must be treated as references to trustee fees.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10 heading: replaced, on 31 July 2015, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 clause 10(2): inserted, on 31 July 2015, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+
+</details>
+
 <a id="DLM6293841"></a>
 
-#### 11 Former KiwiSaver Act 2006 provisions to continue to apply in certain circumstances
+#### 11 Former provisions of KiwiSaver Act 2006 and of regulations continue to apply in certain circumstances
 
 (1) During the transitional period,—
 
@@ -5325,13 +5339,18 @@ During the transitional period,—
 - (p) in [section 211](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379454) of the KSA as in force after commencement, the reference to section 131(1) must be treated as a reference to section 210(2) of the KSA in respect of pre-transition KiwiSaver schemes:
 - (q) [clauses 1](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379488) and [1A to 1E](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM3725013) of Schedule 1 of the KSA as in force immediately before commencement continue to apply to pre-transition KiwiSaver schemes (instead of clause 1 of Schedule 1 of the KSA as in force after commencement).
 
-(2) [Section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the KSA as in force immediately before commencement (and the relevant regulations) continue to apply, as if the specified enactments had not been enacted, to a relevant scheme in respect of financial years that ended on or before the effective date.
+(1A) [Regulation 19](../2006/358-kiwisaver-regulations-2006.md#DLM418818) and [Schedule 2](../2006/358-kiwisaver-regulations-2006.md#DLM418847) of the KiwiSaver Regulations 2006 (other than the item in Schedule 2 relating to [section 131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148) of the KSA), as in force immediately before commencement, apply in respect of pre-transition KiwiSaver schemes until the close of 30 November 2016.
+
+(2) [Section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the KSA and [regulations 5A](../2006/358-kiwisaver-regulations-2006.md#DLM4376400) and [5B](../2006/358-kiwisaver-regulations-2006.md#DLM4376401) and [Schedule 1A](../2006/358-kiwisaver-regulations-2006.md#DLM4376402) of the KiwiSaver Regulations 2006, in each case as in force immediately before commencement, apply, as if the specified enactments had not been enacted, to a relevant scheme in respect of financial years that ended on or before the effective date.
+
+(2A) However, for the purposes of subclause (2), in [clause 5(1)(b)](../2006/358-kiwisaver-regulations-2006.md#DLM4376407) of Schedule 1A of the KiwiSaver Regulations 2006—
+
+- (a) the reference to matters prescribed under [section 228(1)(p)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the KSA must be treated as a reference to matters prescribed under section 228(1)(j) of the KSA (including matters that continue in force as if made under that section); and
+- (b) the reference to guidelines published by the FMA under [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the KSA must be treated as including any guidance published by the FMA that relates to the matters in [section 118](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379129) of the KSA.
 
 (3) In subclause (2) and this subclause,—
 
 **effective date**, in relation to a scheme, means the effective date of an interest in that scheme under [clause 16(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Act
-
-**relevant regulations** means the regulations made for the purposes of [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the KSA as in force immediately before commencement
 
 **relevant scheme** means a scheme that was, immediately before the effective date, registered as a KiwiSaver scheme under the KiwiSaver schemes register.
 
@@ -5340,6 +5359,16 @@ During the transitional period,—
 - (a) a term used in provision A has the same meaning as it had immediately before commencement; and
 - (b) provision A applies as if the specified enactments had not been enacted; and
 - (c) a cross-reference in the KSA as in force after commencement to a provision that, with or without modification, replaces, or that corresponds to, provision A includes a cross-reference to provision A.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11 heading: amended, on 31 July 2015, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 clause 11(1A): inserted, on 31 July 2015, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 clause 11(2): replaced, on 31 July 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 clause 11(2A): inserted, on 31 July 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+- Schedule 1 clause 11(3) **relevant regulations**: revoked, on 31 July 2015, by [regulation 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) of the Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015 (LI 2015/182).
+
+</details>
 
 ### Continuing application of former enactments
 
@@ -16133,4 +16162,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Financial Markets Conduct Regulations 2014 (LI 2014/326): [clause 17(7)](#DLM6293863)
+[Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) (LI 2015/182)
+
+Financial Markets Conduct Regulations 2014 (LI 2014/326): Schedule 1 [clause 17(7)](#DLM6293863)
