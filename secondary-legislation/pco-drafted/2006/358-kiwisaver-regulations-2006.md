@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2015-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 31 July 2015
 
 Anand Satyanand, Governor-General
 
@@ -68,13 +68,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3A Transitional, savings, and related provisions
 
-The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6357537) have effect according to their terms.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 3A: inserted, on 1 December 2014, by [regulation 4](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287757) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+- Regulation 3A: revoked, on 31 July 2015, by [regulation 4](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539853) of the KiwiSaver Amendment Regulations 2015 (LI 2015/183).
 
 </details>
+
+*\[Revoked\]*
 
 ### Applications for approval as exempt employers
 
@@ -453,7 +453,7 @@ Providers of KiwiSaver schemes and mortgagees may participate, in accordance wit
 
 </details>
 
-<a id="DLM1689804"></a>
+<a id="DLM418829"></a>
 
 #### 23 Which types of mortgages qualify for participation in mortgage diversion facility
 
@@ -665,45 +665,21 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA: inserted, on 1 December 2014, by [regulation 17](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287729) of the KiwiSaver Amendment Regulations 2014 (LI 2014/338).
+- Schedule 1AA: revoked, on 31 July 2015, by [regulation 5](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539854) of the KiwiSaver Amendment Regulations 2015 (LI 2015/183).
 
 </details>
 
-### Provisions relating to KiwiSaver Amendment Regulations 2014
-
-<a id="DLM6357539"></a>
+<a id="DLM6550501"></a>
 
 #### 1 Transitional and savings provisions for pre-transition KiwiSaver schemes
 
-**Annual reports**
+<details><summary>Amendment history</summary>
 
-(1) [Regulations 5A](#DLM4376400) and [5B](#DLM4376401) and [Schedule 1A](#DLM4376402), as in force immediately before the commencement of the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749), continue to apply to pre-transition KiwiSaver schemes for the purpose of any requirement to produce an annual report under [section 123](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379134) of the Act (as in force immediately before 1 December 2014 and to the extent saved by [Schedule 1](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293761) of the Financial Markets Conduct Regulations 2014) as if[regulations 6](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287760) and [18](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287772) of the 2014 amendment regulations had not been made.
+- Schedule 1AA clause 1: revoked, on 31 July 2015, by [regulation 5](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539854) of the KiwiSaver Amendment Regulations 2015 (LI 2015/183).
 
-(2) However, in Schedule 1A, [clause 5(1)(b)](#DLM4376407),—
+</details>
 
-- (a) the reference to matters prescribed under [section 228(1)(p)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379479) of the Act must be treated as a reference to matters prescribed under section 228(1)(j) of the Act (including matters that continue in force as if made under that section); and
-- (b) the reference to guidelines published by the FMA under [section 127](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379139) of the Act must be treated as including any guidance published by the FMA that relates to the matters in [section 118](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379129) of the Act.
-
-**Fees**
-
-(3) During the transitional period, [regulation 19](#DLM418818) and [Schedule 2](#DLM418847) (other than the item relating to [section 131](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379148) of the Act), as in force immediately before the commencement of the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749), continue to apply in respect of pre-transition KiwiSaver schemes as if [regulations 14](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287769) and [20](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287773) of the 2014 amendment regulations had not been made.
-
-**Trustee references**
-
-(4) During the transitional period, the following references (as inserted by the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749)) must, in relation to a pre-transition KiwiSaver scheme, be treated as a reference to the trustees of the scheme:
-
-- (a) the reference to a manager in [regulation 8(1)](#DLM418399):
-- (b) the references to a supervisor in [regulation 9(2)(c)(ii) and (iii)](#DLM418800).
-
-(5) During the transitional period, the references in [Schedule 1](#DLM418844) to supervisor fees (as inserted by the [2014 amendment regulations](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749)) must, in relation to a pre-transition KiwiSaver scheme, be treated as a reference to trustee fees.
-
-**Interpretation**
-
-(6) In this clause,—
-
-**2014 amendment regulations** means the [KiwiSaver Amendment Regulations 2014](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287773)
-
-**pre-transition KiwiSaver schemes** and **transitional period** have the meanings set out in [clause 2(1)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293764) of Schedule 1 of the Financial Markets Conduct Regulations 2014.
+*\[Revoked\]*
 
 <a id="DLM4376402"></a>
 
@@ -1234,6 +1210,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[KiwiSaver Amendment Regulations 2015](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539845) (LI 2015/183)
 
 [KiwiSaver Amendment Regulations 2014](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749) (LI 2014/338)
 
