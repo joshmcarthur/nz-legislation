@@ -9,9 +9,9 @@ assent: "2012-10-03"
 
 # National War Memorial Park (Pukeahu) Empowering Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/76/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/76-national-war-memorial-park-pukeahu-empowering-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/76/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 August 2015
 
 **Assent:** 3 October 2012
 
@@ -328,7 +328,7 @@ In this subpart and in [Schedules 5](#DLM4680630) and [6](#DLM4680640), **buildi
 
 #### 14 Certificate of code compliance and certificate of acceptance
 
-(1) Despite [section 92(1)](../2004/72-building-act-2004.md#DLM306849) of the Building Act 2004, the Agency or the chief executive of the Ministry, as appropriate, may apply to the building consent authority under section 92(2) of that Act for 1 or more code compliance certificates for building work done under a building consent granted by section 12.
+(1) Despite [section 92(1)](../2004/72-building-act-2004.md#DLM306849) of the Building Act 2004, the Agency or the chief executive of the Ministry, as appropriate, may apply to the building consent authority under section 92(2) of that Act for 1 or more code compliance certificates for building work done under a building consent granted by [section 12](#DLM4680489).
 
 (2) Despite [section 96(1)](../2004/72-building-act-2004.md#DLM306854) of the Building Act 2004, the building consent authority may, on application by the Agency or the chief executive of the Ministry under [section 97](../2004/72-building-act-2004.md#DLM306856) of that Act, as appropriate, issue 1 or more certificates of acceptance for building work done under a building consent granted by [section 12](#DLM4680489).
 
@@ -502,37 +502,13 @@ In this subpart and in [Schedules 5](#DLM4680630) and [6](#DLM4680640), **buildi
 
 #### 25 Governor-General may make Orders in Council for purpose of Act
 
-(1) The Governor-General may from time to time, by Order in Council made on the recommendation of the Minister of Transport or the Minister for Arts, Culture and Heritage, do any of the following that may be reasonably necessary or desirable for the purpose specified in [section 3](#DLM4680421):
-
-- (a) grant any statutory authorisation, or any other permission or right under an enactment listed in subsection (2):
-- (b) take or grant any licence, land, or easement:
-- (c) amend any statutory authorisation, or any other permission or right, granted under [subparts 1 to 4](#DLM4680474) of this Part (including any conditions or limitations to which it is subject, and including by extending the effect of any property right to any additional land, building, or structure).
-
-(2) The enactments referred to in subsection (1)(a) are the following Acts and any rules or regulations made under those Acts:
-
-- (a) the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
-- (b) the [Heritage New Zealand Pouhere Taonga Act 2014](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402):
-- (c) the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md):
-- (d) the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531):
-- (e) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
-- (f) the [Public Works Act 1981](../1981/35-public-works-act-1981.md#DLM45426):
-- (g) the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304):
-- (h) the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
-- (i) the [Wildlife Act 1953](../1953/31-wildlife-act-1953.md#DLM276813).
-
-(3) An Order in Council made under this section granting or amending any statutory authorisation or any other permission or right—
-
-- (a) may provide that the statutory authorisation or other permission or right (or amendment) has full force and effect as if it had been granted under an enactment listed in subsection (2); and
-- (b) whether or not it provides as described in paragraph (a), may modify, extend, or exclude any requirements, rights, or processes that might otherwise apply in relation to the granting or amending of the statutory authorisation or other permission or right under the relevant enactment listed in subsection (2); and
-- (c) may provide for certification of any plans or documents in accordance with the process in [subpart 5](#DLM4680497).
-
-(4) A Minister must not recommend the making of an Order in Council that does anything described in subsection (3)(b) unless the Minister has considered all other reasonably practicable ways relevant to the particular circumstances to achieve the purpose specified in [section 3](#DLM4680421) (in particular, that of ensuring that the National War Memorial Park (Pukeahu) is completed by April 2015).
-
 <details><summary>Amendment history</summary>
 
-- Section 25(2)(b): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 25: repealed, on 1 August 2015, by [section 26](#DLM4680508).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4680508"></a>
 
@@ -669,29 +645,6 @@ An Order in Council made under [section 25](#DLM4680507) cannot be disallowed un
 
 #### 37 Community forum
 
-(1) The Minister must arrange for a community forum to be held for the purpose of providing him or her with information or advice in relation to the Park, including in relation to its design.
-
-(2) At least 3 times a year, at intervals of not more than 6 months, the Minister must invite at least 20 persons who are suitably qualified to participate in the forum, including representatives of—
-
-- (a) Massey University:
-- (b) Mt Cook School:
-- (c) National War Memorial Advisory Council:
-- (d) Heritage New Zealand Pouhere Taonga:
-- (e) Royal New Zealand Returned and Services' Association Incorporated:
-- (f) Wellington City Council:
-- (g) Wellington Regional Council:
-- (h) Wellington Tenths Trust and the Port Nicholson Block Settlement Trust:
-- (i) the owners of the former Mt Cook Police Barracks, 13 Buckle Street:
-- (j) the Tasman Garden Body Corporate:
-- (k) organisations that the Minister is satisfied represent the interests of local residents:
-- (l) organisations that the Minister is satisfied represent the interests of road users.
-
-(3) The Minister must have regard to any information or advice he or she is given by the forum relating to the Park.
-
-(4) There is no requirement for the Minister to consult the forum in relation to any Order in Council that the Minister or the Minister of Transport proposes to recommend under [section 25](#DLM4680507).
-
-(5) This section expires and is repealed on the close of 31 July 2015.
-
 2015-08-01
 
 [National War Memorial Park (Pukeahu) Empowering Act 2012](#DLM4680401)
@@ -700,9 +653,11 @@ This section expires and is repealed on the close of 31 July 2015.
 
 <details><summary>Amendment history</summary>
 
-- Section 37(2)(d): amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005543) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 37: repealed, on 1 August 2015, by [section 37(5)](#DLM4680522).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4680523"></a>
 
@@ -1413,19 +1368,19 @@ In this schedule,—
 
 #### Figure 1—Land requirement plan (LR01)
 
-![Image](76-national-war-memorial-park-pukeahu-empowering-act-2012/nationalfig1g1v2.jpg)
+![Figure 1 Land requirement plan (LR01)](76-national-war-memorial-park-pukeahu-empowering-act-2012/nationalfig1g1v2.jpg)
 
 <a id="DLM4750701"></a>
 
 #### Figure 2—National War Memorial Park (Pukeahu) Plan (WMP01)
 
-![Image](76-national-war-memorial-park-pukeahu-empowering-act-2012/nationalfig2g1v2.jpg)
+![Figure 2 National War Memorial Park (Pukeahu) Plan (WMP01)](76-national-war-memorial-park-pukeahu-empowering-act-2012/nationalfig2g1v2.jpg)
 
 <a id="DLM4750702"></a>
 
 #### Figure 3—Construction Area Plan (CON01)
 
-![Image](76-national-war-memorial-park-pukeahu-empowering-act-2012/nationalfig3g1v2.jpg)
+![Figure 3 Construction Area Plan (CON01)](76-national-war-memorial-park-pukeahu-empowering-act-2012/nationalfig3g1v2.jpg)
 
 **Reprints notes**
 
@@ -1443,4 +1398,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
+National War Memorial Park (Pukeahu) Empowering Act 2012 (2012 No 76): [sections 26](#DLM4680508), [37(5)](#DLM4680522)
