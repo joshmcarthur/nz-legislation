@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 1 August 2015
 
 **Assent:** 12 November 2003
 
@@ -37,7 +37,7 @@ This Act is the Land Transport Management Act 2003.
 
 #### 2 Commencement
 
-(1) Sections [40 to 44](#DLM227542), [92](#DLM228043), and [103(1) and (2)](#DLM228055)  come into force on a date to be appointed by the Governor-General by Order in Council.
+(1) Sections [40 to 44](#DLM227542), [92](#DLM228043), and [103(1) and (2)](#DLM228055) come into force on a date to be appointed by the Governor-General by Order in Council.
 
 (2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
 
@@ -662,7 +662,7 @@ where—
 - Section 10(1)(b): amended, on 13 June 2013, by [section 9(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(2)(ba): inserted, on 13 June 2013, by [section 9(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 10(4): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
-- Section 10(5): repealed, on  1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Section 10(5): repealed, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Section 10(6): repealed, on 13 June 2013, by [section 9(3)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4662962) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
@@ -2143,6 +2143,35 @@ The Governor-General may, from time to time, by Order in Council, make regulatio
 - Section 48(1): replaced, on 13 June 2013, by [section 41(1)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663300) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 48(3): repealed, on 13 June 2013, by [section 41(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663300) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 - Section 48(5): repealed, on 13 June 2013, by [section 41(2)](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663300) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM6551800"></a>
+
+#### 48A Authority to establish road tolling scheme for Route K
+
+Despite [section 46(1)](#DLM227550), the Governor-General may, by Order in Council made on the recommendation of the Minister, establish a road tolling scheme for Route K as if it were a new road and sections 46 and [50 to 55](#DLM227556) apply with the necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 48A: inserted, on 1 August 2015, by [section 42](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663301) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+
+</details>
+
+<a id="DLM6551801"></a>
+
+#### 48B When tolling power is exercisable for Route K
+
+(1) The power of a public road controlling authority or toll operator to begin tolling a road or part of it in accordance with an Order in Council made under [section 48A](#DLM6551800) is exercisable from the date that the order commences.
+
+(2) The power of a public road controlling authority or toll operator to continue tolling a road or part of it in accordance with an order made under [section 48A](#DLM6551800) is exercisable—
+
+- (a) during the period specified for the purpose in the order; or
+- (b) if no period is specified in the order, while the toll-setting provisions of the order remain in force.
+
+<details><summary>Amendment history</summary>
+
+- Section 48B: inserted, on 1 August 2015, by [section 42](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663301) of the Land Transport Management Amendment Act 2013 (2013 No 35).
 
 </details>
 
