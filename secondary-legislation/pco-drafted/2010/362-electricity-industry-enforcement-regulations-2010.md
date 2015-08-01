@@ -10,9 +10,9 @@ gazetted: "2010-10-14"
 
 # Electricity Industry (Enforcement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/362-electricity-industry-enforcement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/362/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 August 2015
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -22,11 +22,11 @@ At Wellington this 11th day of October 2010
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 112](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634527) of the Electricity Industry Act 2010, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Energy and Resources, makes the following regulations.
 
@@ -56,6 +56,8 @@ These regulations come into force on 1 November 2010.
 
 **Code** means the Electricity Industry Participation Code made under the Act
 
+**extended reserve manager** means the person appointed by the Authority under the Code to perform the role of extended reserve manager under the extended reserve arrangements created by the Authority under the Code
+
 **industry participant** means a person identified in [section 7](../../../act/public/2010/116-electricity-industry-act-2010.md#DLM2634330) of the Act as an industry participant
 
 **financial transmission right** means a right created and allocated by the FTR manager under Part 13 of the Code
@@ -81,6 +83,7 @@ These regulations come into force on 1 November 2010.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **extended reserve manager**: inserted, on 1 August 2015, by [regulation 4](../2015/158-electricity-industry-enforcement-amendment-regulations-2015.md#DLM6507926) of the Electricity Industry (Enforcement) Amendment Regulations 2015 (LI 2015/158).
 - Regulation 3(1) **financial transmission right**: inserted, on 1 June 2012, by [regulation 4](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421772) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
 - Regulation 3(1) **FTR manager**: inserted, on 1 June 2012, by [regulation 4](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421772) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
 
@@ -127,7 +130,7 @@ SR 2003/374 [r 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 6 Industry participants to investigate complaints made to them
 
-(1) An industry participant to which a complaint is made under regulation 5 must ensure that the complaint is promptly, thoroughly, and fairly investigated by the industry participant, and that appropriate action is taken.
+(1) An industry participant to which a complaint is made under [regulation 5](#DLM3285330) must ensure that the complaint is promptly, thoroughly, and fairly investigated by the industry participant, and that appropriate action is taken.
 
 (2) The industry participant must promptly give written notice of the result of the investigation and the action (if any) taken by the industry participant to both—
 
@@ -1077,6 +1080,29 @@ The FTR manager is not liable for a sum in excess of—
 
 </details>
 
+### Liability of extended reserve manager
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 August 2015, by [regulation 5](../2015/158-electricity-industry-enforcement-amendment-regulations-2015.md#DLM6507929) of the Electricity Industry (Enforcement) Amendment Regulations 2015 (LI 2015/158).
+
+</details>
+
+<a id="DLM6552106"></a>
+
+#### 70B Limit of liability of extended reserve manager
+
+The extended reserve manager is not liable for a sum in excess of—
+
+- (a) $550,000 in respect of any 1 event or series of closely related events arising from the same cause or circumstance; or
+- (b) $550,000 in respect of all events occurring in any financial year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70B: inserted, on 1 August 2015, by [regulation 5](../2015/158-electricity-industry-enforcement-amendment-regulations-2015.md#DLM6507929) of the Electricity Industry (Enforcement) Amendment Regulations 2015 (LI 2015/158).
+
+</details>
+
 ### General rules relating to liability limits and insurance
 
 <a id="DLM3285427"></a>
@@ -1119,6 +1145,8 @@ SR 2003/374 [r 130](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 - Regulation 74: revoked, on 1 June 2012, by [regulation 7](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421781) of the Electricity Industry (Enforcement) Amendment Regulations 2012 (SR 2012/73).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3285431"></a>
 
@@ -1703,54 +1731,27 @@ SR 2003/374 [r 96(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 October 2010.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Electricity Industry (Enforcement) Regulations 2010. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Electricity Industry (Enforcement) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Electricity Industry (Enforcement) Amendment Regulations 2015](../2015/158-electricity-industry-enforcement-amendment-regulations-2015.md#DLM6507919) (LI 2015/158)
 
 [Electricity Industry (Enforcement) Amendment Regulations 2012](../2012/73-electricity-industry-enforcement-amendment-regulations-2012.md#DLM4421764) (SR 2012/73)
 
