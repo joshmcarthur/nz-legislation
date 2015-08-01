@@ -9,11 +9,19 @@ assent: "2013-06-12"
 
 # Land Transport Management Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/35-land-transport-management-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/35-land-transport-management-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/35-land-transport-management-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/35/en/2013-06-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/35-land-transport-management-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/35-land-transport-management-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/35-land-transport-management-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/35/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2015
 
 **Assent:** 12 June 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Transport.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,6 +40,12 @@ This Act is the Land Transport Management Amendment Act 2013.
 (2) [Section 67](#DLM4663340) comes into force 30 days after the date on which it receives the Royal assent.
 
 (3) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 42 and 71(2) brought into force, on 1 August 2015, by the [Land Transport Management Amendment Act 2013 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/159-land-transport-management-amendment-act-2013-commencement-order-2015.md#DLM6509800) (LI 2015/159).
+
+</details>
 
 <a id="DLM4662917"></a>
 
@@ -88,13 +102,9 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 > - (a) means a land transport output or capital project; and
 > - (b) includes any combination of activities
 
-.
-
 (2) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **Auckland Council** with:
 
 > **Auckland Council** means the governing body of the Auckland Council
-
-.
 
 (3) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), insert in their appropriate alphabetical order:
 
@@ -171,8 +181,6 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 >
 > **working day** has the same meaning as in section 5(1) of the Local Government Act 2002
 
-.
-
 (4) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), definition of **national land transport programme**, replace “section 19” with “section 19A”.
 
 (5) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **public transport service** with:
@@ -190,8 +198,6 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 >   - (i) an excluded passenger service; or
 >   - (ii) a shuttle service
 
-.
-
 (6) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **regional council** with:
 
 > **regional council**—
@@ -202,19 +208,13 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 >   - (ii) Part 3, includes a unitary authority:
 >   - (iii) Part 5, includes Auckland Transport, a unitary authority except the Auckland Council, and any territorial authority to which the regional council has transferred the functions, powers, and duties of a regional council under that Part
 
-.
-
 (7) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **regional land transport programme** with:
 
 > **regional land transport plan** means a regional land transport plan prepared under Part 2, as from time to time amended or varied
 
-.
-
 (8) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **regional public transport plan** with:
 
 > **regional public transport plan** means a regional public transport plan adopted under section 119, as from time to time varied or renewed
-
-.
 
 (9) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **regional transport committee** with:
 
@@ -225,8 +225,6 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 >   - (i) the governing body of Auckland Transport; or
 >   - (ii) a joint regional transport committee that includes Auckland Transport as a member
 
-.
-
 (10) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), replace the definition of **road** with:
 
 > **road**—
@@ -234,8 +232,6 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 > - (a) means a road as defined in section 2(1) of the Government Roading Powers Act 1989; and
 > - (b) despite the terms of that definition, includes a motorway as defined in that section; and
 > - (c) includes toll booths and other toll-related infrastructure on a road
-
-.
 
 (11) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), repeal the definitions of **affected community**, **concession agreement**, **concession road**, **concessionaire**, **GPS**, **national land transport strategy**, **regional land transport strategy**, and **registered service**.
 
@@ -246,8 +242,6 @@ In [section 4](../2003/118-land-transport-management-act-2003.md#DLM226237), rep
 (14) In [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238), definition of **State highway**, after paragraph (c), insert:
 
 > - (d) land that becomes a State highway under section 88(2) of the Government Roading Powers Act 1989
-
-.
 
 (15) After [section 5(5)](../2003/118-land-transport-management-act-2003.md#DLM226238), insert:
 
@@ -292,8 +286,6 @@ Replace [section 9(2)](../2003/118-land-transport-management-act-2003.md#DLM2271
 > - (ba) any toll revenue collected in respect of a road tolling scheme if—
 >   - (i) the Minister has approved that toll revenue inflow in writing; and
 >   - (ii) the activities to be funded by that toll revenue inflow are specified, in accordance with section 46(3)(g), in an Order in Council made under section 46(1)(a):
-
-.
 
 (3) Repeal [section 10(6)](../2003/118-land-transport-management-act-2003.md#DLM227138).
 
@@ -510,8 +502,6 @@ Replace [section 18C](../2003/118-land-transport-management-act-2003.md#DLM14710
 
 > - (v) in the case of Auckland, the Auckland Council; and
 
-.
-
 (3) In [section 18F(1) and (2)](../2003/118-land-transport-management-act-2003.md#DLM1471090), replace “programme” with “plan” in each place.
 
 <a id="DLM4662984"></a>
@@ -557,8 +547,6 @@ Repeal [section 19](../2003/118-land-transport-management-act-2003.md#DLM227174)
 
 > - (i) contributes to the purpose of this Act; and
 
-.
-
 (2) Repeal [section 19B(a)(ii)](../2003/118-land-transport-management-act-2003.md#DLM1471451).
 
 (3) In [section 19B(a)(iii)](../2003/118-land-transport-management-act-2003.md#DLM1471451), replace “relevant GPS” with “GPS on land transport”.
@@ -599,13 +587,9 @@ Replace [section 19E(3)](../2003/118-land-transport-management-act-2003.md#DLM14
 >   - (i) consistent with the GPS on land transport; and
 >   - (ii) efficient and effective; and
 
-.
-
 (2) Replace [section 20(2)(d)](../2003/118-land-transport-management-act-2003.md#DLM227180) with:
 
 > - (d) the activity or combination of activities contributes to the Agency’s objective; and
-
-.
 
 (3) Replace [section 20(3)](../2003/118-land-transport-management-act-2003.md#DLM227180) with:
 
@@ -633,8 +617,6 @@ In [section 22(3)](../2003/118-land-transport-management-act-2003.md#DLM227190),
 Replace [section 26(e)](../2003/118-land-transport-management-act-2003.md#DLM227502) with:
 
 > - (e) made in respect of any public transport service identified as integral to a public transport network in relation to any 12-month period that follows the withdrawal or proposed withdrawal of the operator from the provision of the service; or
-
-.
 
 <a id="DLM4662995"></a>
 
@@ -671,8 +653,6 @@ In the subpart 2 heading in [Part 2](../2003/118-land-transport-management-act-2
 Replace [section 46(3)(g)](../2003/118-land-transport-management-act-2003.md#DLM227550) with:
 
 > - (g) specify, in relation to a new road, the purposes under subsection (1) for which toll revenue inflow may be used (including reimbursement of the costs related to the new road):
-
-.
 
 <a id="DLM4663300"></a>
 
@@ -778,8 +758,6 @@ Replace the cross-heading above [section 56](../2003/118-land-transport-manageme
 
 > ### Delegation
 
-.
-
 <a id="DLM4663311"></a>
 
 #### 49 Sections 56 to 60 repealed
@@ -830,8 +808,6 @@ In [section 62(4)](../2003/118-land-transport-management-act-2003.md#DLM227571),
 (3) Replace [section 63(3)(b)](../2003/118-land-transport-management-act-2003.md#DLM227572) with:
 
 > - (b) an existing road or a new road or a portion of an existing road or a new road; and
-
-.
 
 (4) Repeal [section 63(4)(a)](../2003/118-land-transport-management-act-2003.md#DLM227572).
 
@@ -997,8 +973,6 @@ Replace [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040
 > - (iv) every approved organisation:
 > - (v) the Auckland Council; and
 
-.
-
 <a id="DLM4663332"></a>
 
 #### 59 Section 92 amended (Overview)
@@ -1007,13 +981,9 @@ Replace [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040
 
 > - (b) section 16, which concerns the form and content of regional land transport plans, and includes procedures for the Agency to propose activities for inclusion in a plan; and
 
-.
-
 (2) Replace [section 92(2)(e)](../2003/118-land-transport-management-act-2003.md#DLM228043) with:
 
 > - (e) section 70, which concerns the requirement for the Agency to give effect to the GPS on land transport when exercising its functions under subpart 1 of Part 2; and
-
-.
 
 <a id="DLM4663333"></a>
 
@@ -1029,13 +999,9 @@ In [section 94](../2003/118-land-transport-management-act-2003.md#DLM228045), re
 
 > - (a) to contribute to an effective, efficient, and safe land transport system in the public interest:
 
-.
-
 (2) Replace [section 95(1)(d)](../2003/118-land-transport-management-act-2003.md#DLM228046) with:
 
 > - (d) to deliver or manage the delivery of its other activities, including (but not limited to) those relating to research, education, and training:
-
-.
 
 (3) In [section 95(1)(e)(i)](../2003/118-land-transport-management-act-2003.md#DLM228046), delete “and regional fuel taxes”.
 
@@ -1046,8 +1012,6 @@ In [section 94](../2003/118-land-transport-management-act-2003.md#DLM228045), re
 Replace [section 96(1)(a)](../2003/118-land-transport-management-act-2003.md#DLM228047) with:
 
 > - (a) exhibit a sense of social and environmental responsibility; and
-
-.
 
 <a id="DLM4663336"></a>
 
@@ -1103,8 +1067,6 @@ In [section 100(1)(a)](../2003/118-land-transport-management-act-2003.md#DLM2280
 (2) Replace [section 105(3)(a)](../2003/118-land-transport-management-act-2003.md#DLM228058) with:
 
 > - (a) 4 persons to represent the unitary authority; and
-
-.
 
 (3) Repeal [section 105(3)(c) to (h)](../2003/118-land-transport-management-act-2003.md#DLM228058).
 
@@ -1934,19 +1896,13 @@ Replace [section 26(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 > - (b) regional land transport plans under the Land Transport Management Act 2003:
 
-.
-
 Replace [section 26(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) with:
 
 > - (d) regional public transport plans adopted under section 119 of the Land Transport Management Act 2003 or section 9 of the Public Transport Management Act 2008:
 
-.
-
 Replace [section 27(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) with:
 
 > - (c) a regional land transport plan under the Land Transport Management Act 2003:
-
-.
 
 <a id="DLM4663363"></a>
 
@@ -1970,8 +1926,6 @@ Replace [section 93(2)(a)](../1989/75-transit-new-zealand-act-1989.md#DLM175472)
 
 > - (a) the refusal of the Agency to issue a notice under subsection (1); or
 
-.
-
 <a id="DLM4663365"></a>
 
 #### [Land Transport Act 1998](../1998/110-land-transport-act-1998.md#DLM433612) (1998 No 110)
@@ -1988,14 +1942,10 @@ Replace [section 208(1)(a)(iii)](../1998/110-land-transport-act-1998.md#DLM43563
 
 > - (iii) Part 5 of the Land Transport Management Act 2003; or
 
-.
-
 Replace [section 208(3)(a)(ii)](../1998/110-land-transport-act-1998.md#DLM435637) with:
 
 > - (ii) Part 5 of the Land Transport Management Act 2003:
 > - (iii) any provision in the Land Transport Management Act 2003 relating to tolls; or
-
-.
 
 <a id="DLM4663367"></a>
 
@@ -2034,8 +1984,6 @@ Replace [section 54(1)(a)](../2009/32-local-government-auckland-council-act-2009
 > - (a) the power to approve or adopt any policy or programme that it is required to consult on using the special consultative procedure; and
 > - (ab) the power to approve or adopt a regional land transport plan or a regional public transport plan under the Land Transport Management Act 2003; and
 
-.
-
 <a id="DLM4663370"></a>
 
 #### [Local Government (Auckland Transitional Provisions) Act 2010](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016606) (2010 No 37)
@@ -2070,7 +2018,7 @@ In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), item relating to Registrar of Motor Vehicles records, item relating to motor vehicles register, paragraph (a), replace “section 69(1)” with “section 95(1)”.
 
-In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), item relating to Ministry of Transport records, item relating to road user charges, replace “Authority ” with “Agency”.
+In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), item relating to Ministry of Transport records, item relating to road user charges, replace “Authority” with “Agency”.
 
 In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), item relating to Ministry of Transport records, item relating to road user charges, paragraph (a), replace “section 69(1)” with “section 95(1)”.
 
@@ -2118,18 +2066,20 @@ In [regulation 43B(c)(i)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 In Part 2, definition of **dial-a-driver service**, replace “made” with “facilitated”.
 
-**Legislative history**
+**Reprints notes**
 
-2012-08-13 Introduction (Bill 46–1)
+### 1 General
 
-2012-09-11 First reading and referral to Transport and Industrial Relations Committee
+This is a reprint of the Land Transport Management Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-03-05 Reported from Transport and Industrial Relations Committee
+### 2 Legal status
 
-2013-05-08 Second reading, committee of the whole House
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-06-05 Third reading
+### 3 Editorial and format changes
 
-2013-06-12 Royal assent
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-This Act is administered by the Ministry of Transport.
+### 4 Amendments incorporated in this reprint
+
+[Land Transport Management Amendment Act 2013 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/159-land-transport-management-amendment-act-2013-commencement-order-2015.md#DLM6509800) (LI 2015/159)
