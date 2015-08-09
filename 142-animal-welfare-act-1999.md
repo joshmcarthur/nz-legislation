@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2015
+**Version as at:** 9 August 2015
 
 **Assent:** 14 October 1999
 
@@ -2798,7 +2798,7 @@ The purpose of this Part is to—
 
 #### 124 Appointment of inspectors
 
-(1) There may from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) suitable persons to be inspectors for the purposes of this Act.
+(1) The Director-General may from time to time appoint persons employed in the State sector to be inspectors for the purposes of this Act.
 
 (2) The Minister may from time to time, on the recommendation of an approved organisation, appoint any person to be an inspector for the purposes of this Act.
 
@@ -2845,6 +2845,7 @@ The purpose of this Part is to—
 
 <details><summary>Amendment history</summary>
 
+- Section 124(1): replaced, on 9 August 2015, by [section 46(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(3)(a): replaced, on 10 May 2015, by [section 46(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 - Section 124(5): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 124(6)(aa): inserted, on 10 May 2015, by [section 46(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174873) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
