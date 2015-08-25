@@ -9,11 +9,25 @@ assent: "2014-07-31"
 
 # Appropriation (2014/15 Estimates) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/53-appropriation-2014-15-estimates-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/53-appropriation-2014-15-estimates-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/53-appropriation-2014-15-estimates-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/53/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/53-appropriation-2014-15-estimates-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/53-appropriation-2014-15-estimates-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/53-appropriation-2014-15-estimates-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/53/en/2015-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 August 2015
 
 **Assent:** 31 July 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2014/15 Estimates) Act 2014: repealed, on 25 August 2015, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) of the Appropriation (2015/16 Estimates) Act 2015 (2015 No 67).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1314,16 +1328,20 @@ s [10](#DLM5944542)
 
 #### [Appropriation (2013/14 Supplementary Estimates) Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/43-appropriation-2013-14-supplementary-estimates-act-2014.md) (2014 No 43)
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-15 Introduction (Bill 212–1), first reading
+### 1 General
 
-2014-05-22 Second reading
+This is a reprint of the Appropriation (2014/15 Estimates) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-07-02 Committee of the whole House
+### 2 Legal status
 
-2014-07-29 Third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-07-31 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Treasury.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Appropriation (2015/16 Estimates) Act 2015 (2015 No 67): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md)
