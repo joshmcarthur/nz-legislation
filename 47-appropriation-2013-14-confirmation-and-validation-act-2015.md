@@ -9,11 +9,25 @@ assent: "2015-05-06"
 
 # Appropriation (2013/14 Confirmation and Validation) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/47/en/2015-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/47-appropriation-2013-14-confirmation-and-validation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/47/en/2015-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 August 2015
 
 **Assent:** 6 May 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2013/14 Confirmation and Validation) Act 2015: repealed, on 25 August 2015, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) of the Appropriation (2015/16 Estimates) Act 2015 (2015 No 67).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -273,16 +287,20 @@ Confirmed
 |  |  |  |
 | **Defence Force, New Zealand** | 5,279,585 | 259,252 |
 
-**Legislative history**
+**Reprints notes**
 
-2014-12-18 Introduction (Bill 4–1)
+### 1 General
 
-2015-02-26 First reading
+This is a reprint of the Appropriation (2013/14 Confirmation and Validation) Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-03-19 Second reading
+### 2 Legal status
 
-2015-04-29 Committee of the whole House, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-05-06 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Treasury.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Appropriation (2015/16 Estimates) Act 2015 (2015 No 67): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md)
