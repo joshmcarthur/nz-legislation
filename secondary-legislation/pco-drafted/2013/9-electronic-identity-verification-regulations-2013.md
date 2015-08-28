@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2015-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2015-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2015
+**Version as at:** 28 August 2015
 
 Jerry Mateparae, Governor-General
 
@@ -132,7 +132,11 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 </details>
 
+Auckland District Law Society Incorporated
+
 Consumer Financial Distribution Limited
+
+Cybertalk Limited
 
 Datacom Payment Manager Limited
 
@@ -147,6 +151,8 @@ Hospitality New Zealand Incorporated
 Insurance Quotes Limited
 
 KlickEx Corporation Limited
+
+Laidlaw College Incorporated
 
 Medi-map Limited
 
@@ -184,10 +190,15 @@ Snapper Services Limited
 
 Spark Foundation
 
+Talentwire Limited
+
 Trustworks New Zealand Limited
+
+Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 28 August 2015, by [regulation 4](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557308) of the Electronic Identity Verification Amendment Regulations (No 2) 2015 (LI 2015/203).
 - Schedule 1: amended, on 2 April 2015, by [regulation 4](../2015/44-electronic-identity-verification-amendment-regulations-2015.md#DLM6387908) of the Electronic Identity Verification Amendment Regulations 2015 (LI 2015/44).
 - Schedule 1: amended, on 24 July 2014, by [regulation 5](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151106) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 
@@ -234,6 +245,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electronic Identity Verification Amendment Regulations (No 2) 2015](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557300) (LI 2015/203)
 
 [Electronic Identity Verification Amendment Regulations 2015](../2015/44-electronic-identity-verification-amendment-regulations-2015.md#DLM6387900) (LI 2015/44)
 
