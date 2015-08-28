@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2015-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 28 August 2015
 
 Silvia Cartwright, Governor-General
 
@@ -454,7 +454,7 @@ Note: For the purpose of this example only, calculations have been rounded to 9 
 
 (1) For the purposes of [section 54(1)(a)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213106) of the Act, a reasonable estimate of a creditor's loss arising from a full prepayment of a fixed rate contract may be determined in accordance with the following formula:
 
-*LRE* = *VFP* – *u*
+*LRE* = *VFP* − *u*
 
 where—
 
@@ -507,7 +507,7 @@ where—
 
 (6) The expected unpaid balance at the end of the fixed interest period is calculated in accordance with the following formula:
 
-*EB* = *u* + *IC* – *TP*
+*EB* = *u* + *IC* − *TP*
 
 where—
 
@@ -714,6 +714,24 @@ If a model disclosure statement is included as part of 1 or more documents, the 
 
 </details>
 
+<a id="DLM6570114"></a>
+
+#### 18A Exemption from enforcement prohibition
+
+A credit contract is exempt from the application of [section 99B](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6503343) of the Act (enforcement prohibited if creditor unregistered) if—
+
+- (a) the contract is not a consumer credit contract; and
+- (b) the debtor is—
+  - (i) a body corporate; or
+  - (ii) the Crown, a Crown entity, or a local authority (as those terms are defined in [section 2(1)](../../../act/public/1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989); and
+- (c) there are 2 or more creditors under the contract.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18A: inserted, on 28 August 2015, by [regulation 4](../2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md#DLM6541210) of the Credit Contracts and Consumer Finance Amendment Regulations (No 3) 2015 (LI 2015/181).
+
+</details>
+
 ### Circumstances in which section 26A of Act (disclosure of transfer of rights of creditor) not to apply
 
 <details><summary>Amendment history</summary>
@@ -886,7 +904,7 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: replaced, on 6 June 2015, by [regulation 8](../2015/57-credit-contracts-and-consumer-finance-amendment-regulations-2015.md#DLM6409538) of the Credit Contracts and Consumer Finance Amendment Regulations 2015 (LI 2015/57).
+- Schedule 2: replaced, on 28 August 2015, by [regulation 5](../2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md#DLM6541207) of the Credit Contracts and Consumer Finance Amendment Regulations (No 3) 2015 (LI 2015/181).
 
 </details>
 
@@ -894,27 +912,27 @@ If disclosure involves an advance being made under the credit contract on a cert
 
 ### 1
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 1 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g1v2.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 1 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g1v3.jpg)
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 2 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g2v2.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 2 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g2v3.jpg)
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 3 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g3v2.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 3 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g3v3.jpg)
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 4 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g4v2.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 4 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g4v3.jpg)
 
-![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 5 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g5v2.jpg)
+![Disclosure Statement for Consumer Credit Contracts (other than revolving credit contracts) Page 5 of 5](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form1g5v3.jpg)
 
 <a id="DLM278420"></a>
 
 ### 2
 
-![Disclosure Statement for Revolving Credit Contracts Page 1 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g1v2.jpg)
+![Disclosure Statement for Revolving Credit Contracts Page 1 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g1v3.jpg)
 
-![Disclosure Statement for Revolving Credit Contracts Page 2 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g2v2.jpg)
+![Disclosure Statement for Revolving Credit Contracts Page 2 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g2v3.jpg)
 
-![Disclosure Statement for Revolving Credit Contracts Page 3 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g3v2.jpg)
+![Disclosure Statement for Revolving Credit Contracts Page 3 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g3v3.jpg)
 
-![Disclosure Statement for Revolving Credit Contracts Page 4 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g4v2.jpg)
+![Disclosure Statement for Revolving Credit Contracts Page 4 of 4](240-credit-contracts-and-consumer-finance-regulations-2004/creditsch2form2g4v3.jpg)
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
@@ -937,6 +955,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Credit Contracts and Consumer Finance Amendment Regulations (No 3) 2015](../2015/181-credit-contracts-and-consumer-finance-amendment-regulations-no-3-2015.md#DLM6541222) (LI 2015/181)
 
 [Credit Contracts and Consumer Finance Amendment Regulations (No 2) 2015](../2015/82-credit-contracts-and-consumer-finance-amendment-regulations-no-2-2015.md#DLM6457112) (LI 2015/82)
 
