@@ -10,9 +10,9 @@ gazetted: "1996-06-13"
 
 # Domestic Violence Rules 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/148/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2014
+**Version as at:** 1 September 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -673,6 +673,26 @@ the hearing date assigned under [section 76](https://github.com/joshmcarthur/nz-
 the hearing date assigned under [section 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Act in respect of the order must be a date not later than the seventh day after the date of the making of the order.
 
 SR 1983/31 r 20
+
+### Criminal information available to court
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2015, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) of the Domestic Violence Amendment Rules 2015 (LI 2015/156).
+
+</details>
+
+<a id="DLM6572202"></a>
+
+#### 33A Information about respondent available from criminal court
+
+If a respondent to an application under the Act for a protection order is or has been involved in criminal proceedings, the [Criminal Procedure (Transfer of Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) may apply.
+
+<details><summary>Amendment history</summary>
+
+- Rule 33A: inserted, on 1 September 2015, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) of the Domestic Violence Amendment Rules 2015 (LI 2015/156).
+
+</details>
 
 ### Issue of order where temporary order becomes final or is confirmed
 
@@ -1590,7 +1610,7 @@ If a Registrar under [section 51O](https://github.com/joshmcarthur/nz-legislatio
 
 #### 89 Enforcement of occupation and tenancy orders
 
-[Rules 626](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md)and [627](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules apply in relation to the enforcement of an occupation order or a tenancy order.
+[Rules 626](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) and [627](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules apply in relation to the enforcement of an occupation order or a tenancy order.
 
 <a id="DLM213436"></a>
 
@@ -1670,30 +1690,35 @@ SR 1983/31 r 8
 
 <a id="DLM213445"></a>
 
-#### 96 Transfer of information to criminal court
+#### 96 Information about proceedings available to criminal court
 
-(1) In this rule, the term **domestic violence offence** means an offence against any enactment (other than the Act) in any case where—
+(1) In this rule,—
 
-- (a) the offence is committed—
-  - (i) by a person against whom a protection order is in force, or in respect of whom proceedings on an application for a protection order are pending, at the time the offence is committed; and
-  - (ii) against any person who is a protected person (within the meaning of the Act) under that protection order, or whom that application seeks to make a protected person, as the case may be; and
-- (b) the offence consists of or includes conduct that is domestic violence.
+**civil proceeding** means a proceeding in the District Court under the Act
 
-(2) This rule applies where,—
+**court file** means a collection of documents that relate to a civil proceeding and are in the custody or control of a court
 
-- (a) in any criminal proceedings for a domestic violence offence, there is reason to believe that the defendant in those proceedings is or has been a party to any proceedings under the Act (in this rule referred to as the civil proceedings) for a protection order or a property order, or both; and
-- (b) information relating to the civil proceedings may be relevant for the purposes of those criminal proceedings, including (without limitation) for the purposes of assisting in the preparation of a probation officer's report under [section 26](../../../act/public/2002/9-sentencing-act-2002.md#DLM135581) of the Sentencing Act 2002.
+**criminal proceeding** means a proceeding for an offence against any enactment (other than the Act) that consists of or includes conduct that is domestic violence
 
-(3) Where this rule applies, the court dealing with the criminal proceedings, or a Registrar of that court, may request the Registrar of the court in which the civil proceedings are being, or have been, dealt with to supply,—
+**database**, in relation to a civil proceeding, means any electronic system in or on which information about the civil proceeding is recorded.
 
-- (a) information about the current status of the civil proceedings:
-- (b) a copy of any order made in the civil proceedings.
+(2) This rule applies if a defendant in a criminal proceeding—
 
-(4) A Registrar to whom a request is made pursuant to subclause (3) must, without delay, provide to the requesting court or Registrar as much of the information requested as the requested Registrar has available to him or her.
+- (a) is a respondent in a civil proceeding in which an application for a protection order is pending; or
+- (b) has been a respondent in a civil proceeding and—
+  - (i) has currently in force against him or her a protection order; or
+  - (ii) has previously had in force against him or her a protection order.
+
+(3) A Registrar of a court that is dealing with a criminal proceeding may obtain information about the civil proceeding referred to in subclause (2) from—
+
+- (a) the court file relating to that proceeding:
+- (b) any database relating to that proceeding.
+
+(4) A Registrar of a court that is dealing with a criminal proceeding and who has obtained information under subclause (3) must make that information available to the court.
 
 <details><summary>Amendment history</summary>
 
-- Rule 96(2)(b): amended, on 30 June 2002, by [rule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) of the Domestic Violence Amendment Rules 2002 (SR 2002/185).
+- Rule 96: replaced, on 1 September 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) of the Domestic Violence Amendment Rules 2015 (LI 2015/156).
 
 </details>
 
@@ -4823,6 +4848,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Domestic Violence Amendment Rules 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/156-domestic-violence-amendment-rules-2015.md) (LI 2015/156)
+
 [Domestic Violence Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/215-domestic-violence-amendment-rules-2014.md) (LI 2014/215)
 
 [Domestic Violence Amendment Rules 2011 (SR 2011/348)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/348-domestic-violence-amendment-rules-2011.md)
@@ -4838,7 +4865,5 @@ Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../..
 Corrections Act 2004 (2004 No 50): [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137)
 
 [Domestic Violence Amendment Rules (No 2) 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/260-domestic-violence-amendment-rules-no-2-2002.md) (SR 2002/260)
-
-[Domestic Violence Amendment Rules 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/185-domestic-violence-amendment-rules-2002.md) (SR 2002/185)
 
 [Domestic Violence Amendment Rules 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/10-domestic-violence-amendment-rules-1997.md) (SR 1997/10)
