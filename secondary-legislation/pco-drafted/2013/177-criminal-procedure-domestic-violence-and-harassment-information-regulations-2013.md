@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Criminal Procedure (Transfer of Information) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/177/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 1 September 2015
 
 **Former title:** Criminal Procedure (Domestic Violence and Harassment Information) Regulations 2013
 
@@ -48,7 +48,7 @@ These regulations are the Criminal Procedure (Transfer of Information) Regulatio
 
 <details><summary>Amendment history</summary>
 
-- Regulation 1 heading: amended, on 1 January 2015, by [regulation 4(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312208) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 1: amended, on 1 January 2015, by [regulation 4(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312208) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
 
 </details>
 
@@ -66,7 +66,13 @@ These regulations come into force on 1 July 2013.
 
 **Act** means the [Criminal Procedure Act 2011](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3359902)
 
+**associated respondent**, in relation to a domestic violence proceeding, has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
+
 **case management system** means the common electronic database used by the courts for data storage and records management
+
+**court file** means a collection of documents that relate to a criminal proceeding and are in the custody or control of a court
+
+**database**, in relation to a criminal proceeding, means any electronic system in or on which information about the criminal proceeding is recorded
 
 **domestic violence** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
@@ -76,6 +82,11 @@ These regulations come into force on 1 July 2013.
   - (i) by a person against whom a protection order is in force, or in respect of whom proceedings on an application for a protection order are pending, at the time the offence is committed; and
   - (ii) against any person who is a protected person (within the meaning of that Act) under that protection order, or whom that application seeks to make a protected person, as the case may be; and
 - (b) the offence consists of or includes conduct that is domestic violence
+
+**domestic violence proceeding** means a proceeding in a Family Court or District Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) in which an application for a protection order—
+
+- (a) is pending; or
+- (b) has been granted
 
 **harassment offence** means an offence against—
 
@@ -95,6 +106,8 @@ These regulations come into force on 1 July 2013.
 - (b) in relation to an offence against [section 25](../../../act/public/1997/92-harassment-act-1997.md#DLM417765) of the Harassment Act 1997 or an harassment offence, means the court that made a restraining order against the person convicted of the offence, and includes a court in which an application for a restraining order against the offender is pending
 - (c) in relation to an offence against [section 24](../../../act/public/2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230707) of the Victims’ Orders Against Violent Offenders Act 2014, means the court that made a non-contact order or direction against the person convicted of the offence
 
+**respondent**, in relation to a domestic violence proceeding, means a person against whom a protection order is sought or has been made, and includes an associated respondent
+
 **restraining order** has the same meaning as in [section 2](../../../act/public/1997/92-harassment-act-1997.md#DLM417085) of the Harassment Act 1997
 
 **violent offence** has the meaning given to serious violent offence by [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002.
@@ -103,9 +116,14 @@ These regulations come into force on 1 July 2013.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3(1) **associated respondent**: inserted, on 1 September 2015, by [regulation 4](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513668) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
 - Regulation 3(1) **case management system**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 3(1) **court file**: inserted, on 1 September 2015, by [regulation 4](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513668) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
+- Regulation 3(1) **database**: inserted, on 1 September 2015, by [regulation 4](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513668) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
+- Regulation 3(1) **domestic violence proceeding**: inserted, on 1 September 2015, by [regulation 4](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513668) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
 - Regulation 3(1) **non-contact order**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
 - Regulation 3(1) **relevant court** paragraph (c): inserted, on 1 January 2015, by [regulation 5(1)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
+- Regulation 3(1) **respondent**: inserted, on 1 September 2015, by [regulation 4](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513668) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
 - Regulation 3(1) **violent offence**: inserted, on 1 January 2015, by [regulation 5(2)](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312209) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2014 (LI 2014/345).
 
 </details>
@@ -134,7 +152,7 @@ SR 1958/38 [r 15Q](../1958/38-summary-proceedings-regulations-1958.md#DLM11630)
 
 <a id="DLM5189530"></a>
 
-#### 5 Transmission of entry in permanent court record relating to other offences involving domestic violence or harassment
+#### 5 Transmission of entry in permanent court record relating to domestic violence offences or harassment offences
 
 (1) If a defendant is convicted of a domestic violence offence or of an harassment offence, a judicial officer may direct the Registrar of the court in which that conviction is entered to forward, without delay, a certified copy of the entry in the permanent court record relating to that conviction to the Registrar of the relevant court.
 
@@ -143,6 +161,12 @@ SR 1958/38 [r 15Q](../1958/38-summary-proceedings-regulations-1958.md#DLM11630)
 (3) On receiving a copy forwarded under subclause (1) or (2), the Registrar of the relevant court must cause the copy to be placed on the file relating to the applicable proceedings.
 
 SR 1958/38 [r 15R](../1958/38-summary-proceedings-regulations-1958.md#DLM11633)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5 heading: replaced, on 1 September 2015, by [regulation 5](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513679) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
+
+</details>
 
 <a id="DLM5189545"></a>
 
@@ -167,28 +191,81 @@ SR 1958/38 [r 15S](../1958/38-summary-proceedings-regulations-1958.md#DLM11636)
 
 <a id="DLM5189546"></a>
 
-#### 7 Information about criminal proceedings in domestic violence proceedings
+#### 7 Information about respondent’s offending available to court dealing with domestic violence proceeding
 
-(1) In this regulation, **domestic violence proceedings** means an application for a protection order that is pending before a District Court or a Family Court or that a District Court or a Family Court has determined by making a protection order.
+(1) In this regulation,—
 
-(2) This regulation applies if the court in which domestic violence proceedings have been filed or the Registrar of that court has reason to believe that the respondent or associated respondent to the domestic violence proceedings is charged with, or has at any time been convicted of,—
+**domestic relationship** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
-- (a) a domestic violence offence; or
-- (b) an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
+**violence** has the meaning given to it by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
 
-(3) If this regulation applies, the Registrar of the court may—
+(2) This regulation applies if a respondent to a domestic violence proceeding—
 
-- (a) consult the Registrar of the court in which the respondent or associated respondent to the domestic violence proceedings is believed to have been charged with or convicted of an offence specified in subclause (2); and
-- (b) request that Registrar to supply available information relating to the charge or conviction.
+- (a) is a defendant in a criminal proceeding in which he or she is charged with—
+  - (i) an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; or
+  - (ii) an offence that—
+    - (A) involves the use of violence; and
+    - (B) is committed against a person with whom the respondent is, or has been, in a domestic relationship; or
+- (b) has been a defendant in a criminal proceeding in which he or she was convicted of—
+  - (i) an offence against [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995; or
+  - (ii) an offence that—
+    - (A) involved the use of violence; and
+    - (B) was committed against a person with whom the respondent was, or had been, in a domestic relationship.
 
-(4) The information that a Registrar may request under subclause (3)(b) includes, where applicable and without limitation,—
+(3) A Registrar of a court that is dealing with a domestic violence proceeding may obtain information about the criminal proceeding referred to in subclause (2) from—
 
-- (a) the conditions on which bail has been granted to the respondent or associated respondent:
-- (b) a copy of the entry in the permanent court record relating to the conviction.
+- (a) the court file relating to that proceeding:
+- (b) any database relating to that proceeding:
+- (c) the permanent court record relating to that proceeding.
 
-(5) A Registrar to whom a request is made under subclause (3)(b) must, without delay, provide to the requesting Registrar as much of the information requested as the requested Registrar has available to him or her.
+(4) A Registrar of a court that is dealing with a domestic violence proceeding and who has obtained information under subclause (3) must make that information available to the court.
 
-SR 1958/38 [r 15T](../1958/38-summary-proceedings-regulations-1958.md#DLM11639)
+<details><summary>Amendment history</summary>
+
+- Regulation 7: replaced, on 1 September 2015, by [regulation 6](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513680) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
+
+</details>
+
+<a id="DLM6570628"></a>
+
+#### 7A Criminal record available to court dealing with domestic violence proceeding
+
+(1) A Registrar of a court that is dealing with a domestic violence proceeding may obtain details of a respondent’s criminal record (if any) from—
+
+- (a) a court file relating to any criminal proceeding:
+- (b) a database relating to any criminal proceeding:
+- (c) the permanent court record relating to any criminal proceeding.
+
+(2) A Registrar of a court that is dealing with a domestic violence proceeding and who has obtained information under subclause (1) must make that information available to the court.
+
+(3) In this regulation, **criminal record**, in relation to a respondent, means a record of any of the following:
+
+- (a) charges laid against the respondent that have resulted in a conviction:
+- (b) convictions entered against the respondent:
+- (c) sentences imposed on the respondent:
+- (d) orders imposed on the respondent as a result of a conviction.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 1 September 2015, by [regulation 7](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513686) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
+
+</details>
+
+<a id="DLM6570630"></a>
+
+#### 7B Address information available to court for purpose of serving document in domestic violence proceeding
+
+(1) This regulation applies if, in a domestic violence proceeding, a document that has been issued for service is not able to be served on a respondent because the respondent’s current address is not known.
+
+(2) A Registrar of the court that is dealing with the domestic violence proceeding may obtain from any court file details of the respondent’s current address.
+
+(3) If a Registrar obtains, under subclause (2), details of the respondent’s current address, that information may be used only for the purpose of arranging for the respondent to be served with the document.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7B: inserted, on 1 September 2015, by [regulation 7](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513686) of the Criminal Procedure (Transfer of Information) Amendment Regulations 2015 (LI 2015/154).
+
+</details>
 
 <a id="DLM5189547"></a>
 
@@ -239,7 +316,7 @@ SR 1958/38 [r 15U](../1958/38-summary-proceedings-regulations-1958.md#DLM11643)
 
 #### 9 Amendments to Summary Proceedings Regulations 1958
 
-(1) This clause amends the [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295).
+(1) This regulation amends the [Summary Proceedings Regulations 1958](../1958/38-summary-proceedings-regulations-1958.md#DLM11295).
 
 (2) In [regulation 2](../1958/38-summary-proceedings-regulations-1958.md#DLM11401), revoke the definitions of **domestic violence**, **domestic violence offence**, **harassment offence**, **protection order**, **relevant court**, and **restraining order**.
 
@@ -270,5 +347,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Criminal Procedure (Transfer of Information) Amendment Regulations 2015](../2015/154-criminal-procedure-transfer-of-information-amendment-regulations-2015.md#DLM6513660) (LI 2015/154)
 
 [Criminal Procedure (Transfer of Information) Amendment Regulations 2014](../2014/345-criminal-procedure-transfer-of-information-amendment-regulations-2014.md#DLM6312200) (LI 2014/345)
