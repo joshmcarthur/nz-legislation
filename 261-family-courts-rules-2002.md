@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2014
+**Version as at:** 1 September 2015
 
 Silvia Cartwright, Governor-General
 
@@ -2983,7 +2983,7 @@ SR 1992/109 [r 218(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 #### 130 Service on absentee: District Courts Rules 2014 apply
 
-(1) The DCRs set out in subclause (2) apply, so far as applicable and with all necessary modifications, to proceedings in a court under any of the Acts specified in subclause (3).
+(1) The DCRs set out in subclause (2) apply, so far as applicable and with all necessary modifications, to proceedings in a court under any of the Acts specified in subclause (4).
 
 (2) The DCRs referred to in subclause (1) are—
 
@@ -6563,6 +6563,18 @@ Service of a document relating to proceedings under the Act must be effected—
 
 SR 1996/148 [r 52(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
 
+<a id="DLM6572401"></a>
+
+#### 316A Information about respondent available from criminal court
+
+If a respondent to an application under the Act for a protection order is or has been involved in criminal proceedings, the [Criminal Procedure (Transfer of Information) Regulations 2013](../2013/177-criminal-procedure-domestic-violence-and-harassment-information-regulations-2013.md#DLM5189536) may apply.
+
+<details><summary>Amendment history</summary>
+
+- Rule 316A: inserted, on 1 September 2015, by [rule 4](../2015/155-family-courts-amendment-rules-2015.md#DLM6512749) of the Family Courts Amendment Rules 2015 (LI 2015/155).
+
+</details>
+
 <a id="DLM148230"></a>
 
 #### 317 Temporary property orders made on application without notice
@@ -8515,13 +8527,13 @@ In this Part, unless the context otherwise requires,—
 
 (1) The way the tracks work is set out, in a simplified form and without reference to possible interlocutory matters, in the following flowcharts:
 
-![Image](261-family-courts-rules-2002/trackassignmentv5.jpg)
+![Flow chart of proceeding (Track Assignment)](261-family-courts-rules-2002/trackassignmentv5.jpg)
 
-![Image](261-family-courts-rules-2002/standardtrackv4.jpg)
+![Flow chart of proceeding (Standard Track)](261-family-courts-rules-2002/standardtrackv4.jpg)
 
-![Image](261-family-courts-rules-2002/withoutnoticetrackv4.jpg)
+![Flow chart of proceeding (Without Notice Track)](261-family-courts-rules-2002/withoutnoticetrackv4.jpg)
 
-![Image](261-family-courts-rules-2002/simpletrackv3.jpg)
+![Flow chart of proceeding (Simple Track)](261-family-courts-rules-2002/simpletrackv3.jpg)
 
 (2) The flowcharts in this rule are by way of explanation only. If any other rule in this Part is inconsistent with these flowcharts, the other rule prevails.
 
@@ -9748,26 +9760,41 @@ During the second access period—
 
 <a id="DLM150150"></a>
 
-#### 432 Transfer of information to criminal court
+#### 432 Information about domestic violence proceedings available to criminal court
 
-(1) In this rule, **domestic violence offence** means an offence against any enactment (other than the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)) if the offence consists of or includes conduct that is domestic violence (within the meaning of that Act) and the offence is committed—
+(1) In this rule,—
 
-- (a) by a person against whom a protection order under that Act is in force, or in respect of whom proceedings on an application for a protection order under that Act are pending, at the time the offence is committed; and
-- (b) against a person who is a protected person (within the meaning of that Act) under that protection order, or whom that application seeks to make a protected person, as the case may be.
+**civil proceeding** means a proceeding in the Family Court under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md)
 
-(2) Subclause (3) applies to a Judge or Registrar of a court (other than a Family Court) which is dealing with criminal proceedings for a domestic violence offence if—
+**court file** means a collection of documents that relate to a civil proceeding and are in the custody or control of a court
 
-- (a) the Judge or Registrar believes on reasonable grounds that the defendant in those proceedings is or has been a party to proceedings under the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) (the **civil proceedings**) for a protection order or a property order, or both; and
-- (b) information relating to the civil proceedings may be relevant for the purposes of those criminal proceedings (for example, for the purposes of assisting in the preparation of a probation officer's pre-sentence report under [section 26](../../../act/public/2002/9-sentencing-act-2002.md#DLM135581) of the Sentencing Act 2002).
+**criminal proceeding** means a proceeding for an offence against any enactment (other than the Act) that consists of or includes conduct that is domestic violence
 
-(3) The Judge or Registrar may request the Registrar of the Family Court in which the civil proceedings are being, or have been, dealt with, to supply—
+**database**, in relation to a civil proceeding, means any electronic system in or on which information about the civil proceeding is recorded
 
-- (a) information about the current status of the civil proceedings:
-- (b) a copy of any order made in the civil proceedings.
+**domestic violence** has the meaning given to it by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995
 
-(4) A Registrar to whom a request under subclause (3) is made must provide to the requesting Judge or Registrar as much of the information requested as the requested Registrar has available to him or her.
+**protection order** has the meaning given to it by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
 
-SR 1996/148 [r 96](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/148-domestic-violence-rules-1996.md)
+(2) This rule applies if a defendant in a criminal proceeding—
+
+- (a) is a respondent in a civil proceeding in which an application for a protection order is pending; or
+- (b) has been a respondent in a civil proceeding and—
+  - (i) has currently in force against him or her a protection order; or
+  - (ii) has previously had in force against him or her a protection order.
+
+(3) A Registrar of a court that is dealing with a criminal proceeding may obtain information about the civil proceeding referred to in subclause (2) from—
+
+- (a) the court file relating to that proceeding:
+- (b) any database relating to that proceeding.
+
+(4) A Registrar of a court that is dealing with a criminal proceeding and who has obtained information under subclause (3) must make that information available to the court.
+
+<details><summary>Amendment history</summary>
+
+- Rule 432: replaced, on 1 September 2015, by [rule 5](../2015/155-family-courts-amendment-rules-2015.md#DLM6512751) of the Family Courts Amendment Rules 2015 (LI 2015/155).
+
+</details>
 
 <a id="DLM150153"></a>
 
@@ -9834,6 +9861,8 @@ SR 1992/109 [r 677](https://github.com/joshmcarthur/nz-legislation/blob/guide/se
 | Respondent(s) |
 
 \[*Set out full description of document (including whether it is made without notice or on notice), its date, the Act under which the document is filed, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed*.\]
+
+\_\_\_\_
 
 This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
@@ -10115,7 +10144,6 @@ Children affected by the application:
 |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Full name of each child | Age | Date of birth | M/F | Ethnic origin\* | Name of person with whom each child is living at time of application and relationship (if any) of that person to child | Relationship of applicant to child | Relationship of respondent to child |
-|  |  |  |  |  |  |  |  |
 
 |  |  |
 | --- | --- |
@@ -10129,7 +10157,6 @@ Children affected by the application:
 | 7 | Chinese |
 | 8 | Indian |
 | 9 | Other: \[*specify*\] |
-|  |  |
 
 Previous applications: \[*give the file number of any previous applications between the parties, and the court where they were filed*\]
 
@@ -11017,6 +11044,8 @@ rr [62(2)](#DLM144748), [241(1)](#DLM147527)
 
 \[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
 
+\_\_\_\_
+
 This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
 <a id="DLM2512501"></a>
@@ -11147,7 +11176,7 @@ I certify that, before \[*full name(s)*\] signed the consent set out above, I fu
 
 [r 246(1)](#DLM147533)
 
-###### *\[If identity of applicants is not known\]*
+###### \[*If identity of applicants is not known*\]
 
 ###### (Front page—Form A 1)
 
@@ -11342,6 +11371,8 @@ On the application of \[*name, address, and occupation*\], \*and \[*name, addres
 | \[*full name, address, and occupation of respondent(s)*\] |
 
 \[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
+
+\_\_\_\_
 
 This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
@@ -13068,6 +13099,8 @@ I am satisfied that—
 
 \[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
 
+\_\_\_\_
+
 This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
 <a id="DLM2512556"></a>
@@ -13735,6 +13768,8 @@ At any hearing of the matter, you are entitled to appear and be heard as a party
 
 \[*Set out full description of document (including whether it is made with or without notice), its date, and, in the case of an affidavit or affirmation, the name of the deponent and in whose support it is filed.*\]
 
+\_\_\_\_
+
 This document is filed by \[*name and address for service, and, if filed by lawyers, the name and telephone number of the acting lawyer*\].
 
 ###### Note
@@ -14251,7 +14286,6 @@ Children affected by the application:
 | 7 | Chinese |
 | 8 | Indian |
 | 9 | Other: \[*specify*\] |
-|  |  |
 
 Previous applications: \[*give file number of any previous applications between the parties, and the court where they were filed*\]
 
@@ -22595,6 +22629,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Family Courts Amendment Rules 2015](../2015/155-family-courts-amendment-rules-2015.md#DLM6512741) (LI 2015/155)
 
 [Family Courts Amendment Rules (No 5) 2014](../2014/214-family-courts-amendment-rules-no-5-2014.md#DLM6160100) (LI 2014/214)
 
