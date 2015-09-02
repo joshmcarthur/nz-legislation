@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2015-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 2 September 2015
 
 **Assent:** 5 May 2002
 
@@ -118,6 +118,8 @@ The purpose of this Act is to reform the law relating to the release from detent
 
 **release date** means, in relation to a determinate sentence of imprisonment, the date on which the offender who is subject to the sentence ceases to be liable to be recalled to continue serving that sentence in a prison (*see* [sections 86](#DLM139339) and [87](#DLM139340))
 
+**relevant activity** is an activity or a programme for the rehabilitation or reintegration of offenders that is specified by the Board under [section 21A](#DLM6573214)
+
 **residential restrictions** means the special conditions described in [section 33](#DLM138811)
 
 **secure facility** means a secure facility within the meaning of the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577)
@@ -164,6 +166,7 @@ The purpose of this Act is to reform the law relating to the release from detent
 - Section 4(1) **penal institution**: repealed, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **prison**: inserted, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 4(1) **release date**: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 4(1) **relevant activity**: inserted, on 2 September 2015, by [section 4](../2015/4-parole-amendment-act-2015.md#DLM4769552) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 4(1) **residential restrictions**: inserted, on 1 October 2007, by [section 4(2)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 4(1) **secure facility**: inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 4(1) **special conditions**: amended, on 1 October 2007, by [section 4(5)](../2007/28-parole-amendment-act-2007.md#DLM411037) of the Parole Amendment Act 2007 (2007 No 28).
@@ -491,13 +494,15 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 (2) Subsection (1) overrides every provision of this Act to the contrary.
 
-(3) The taking of a decision in accordance with subsection (1) is not an unattended hearing; and the provisions of this Act relating to unattended hearings (or to decisions on whether a hearing will be unattended or attended) do not apply to it.
+(3) If the notice applies to only stated parts of New Zealand, subsections (1) and (2) apply within those parts only.
 
-(4) If the notice applies to only stated parts of New Zealand, subsections (1) to (3) apply within those parts only.
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 19 December 2006, by [section 5](../2006/88-parole-amendment-act-2006.md#DLM404689) of the Parole Amendment Act 2006 (2006 No 88).
+- Section 13A(3): replaced, on 2 September 2015, by [section 5](../2015/4-parole-amendment-act-2015.md#DLM4769555) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 13A(4): repealed, on 2 September 2015, by [section 5](../2015/4-parole-amendment-act-2015.md#DLM4769555) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -523,12 +528,15 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 (3) In this section, **probation area** means an area designated by the chief executive for the administration of release conditions, community-based sentences, sentences of home detention (including post-detention conditions), or orders.
 
+(4) For the purposes of any provision of this Act relating to the imposition of standard release conditions, those conditions must be treated as if they were imposed by the Board.
+
 1985 No 120 [ss 107A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [107B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 14(2): repealed, on 1 October 2007, by [section 10(1)](../2007/28-parole-amendment-act-2007.md#DLM411062) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 14(3): amended, on 1 October 2007, by [section 10(2)](../2007/28-parole-amendment-act-2007.md#DLM411062) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 14(4): inserted, on 2 September 2015, by [section 6](../2015/4-parole-amendment-act-2015.md#DLM6112003) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -536,7 +544,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 #### 15 Special conditions
 
-(1) If the Board imposes standard release conditions on an offender, the Board may (subject to subsections (2) and (4)) impose any 1 or more special conditions on the offender.
+(1) The Board may (subject to subsections (2) and (4)) impose any 1 or more special conditions on an offender.
 
 (2) A special condition must not be imposed unless it is designed to—
 
@@ -572,7 +580,7 @@ The chairperson or a panel convenor may, on the application of the person who ap
 
 <details><summary>Amendment history</summary>
 
-- Section 15(1): amended, on 1 October 2007, by [section 11(1)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 15(1): replaced, on 2 September 2015, by [section 7](../2015/4-parole-amendment-act-2015.md#DLM4769556) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 15(2)(c): replaced, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(2)(d): inserted, on 12 December 2014, by [section 5(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010216) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 15(3)(ab): inserted, on 1 October 2007, by [section 11(2)](../2007/28-parole-amendment-act-2007.md#DLM411063) of the Parole Amendment Act 2007 (2007 No 28).
@@ -662,10 +670,10 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (1) An offender who is released under [section 17](#DLM138478) at the release date of a short-term sentence is, on release, subject to any release conditions imposed by the court on that sentence unless subsection (3) or [section 19](#DLM138482) applies.
 
-(2) If an offender is released under [section 17](#DLM138478) at the release date of a long-term sentence, the Board—
+(2) If an offender is released under [section 17](#DLM138478) at the release date of a long-term sentence,—
 
-- (a) must impose the standard release conditions for a period of 6 months from the offender's statutory release date; and
-- (b) may impose any special conditions for a period of up to 6 months from the offender's statutory release date.
+- (a) the offender is subject to the standard release conditions for a period of 6 months from the offender's statutory release date; and
+- (b) the Board may impose any special conditions for a period of up to 6 months from the offender's statutory release date.
 
 (2AA) Despite subsection (2)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
 
@@ -682,6 +690,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 <details><summary>Amendment history</summary>
 
+- Section 18(2): replaced, on 2 September 2015, by [section 8](../2015/4-parole-amendment-act-2015.md#DLM4769557) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 18(2AA): inserted, on 1 October 2007, by [section 14](../2007/28-parole-amendment-act-2007.md#DLM411066) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 18(2A): replaced, on 22 January 2014, by [section 48](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088264) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 18(4): added, on 3 April 2009, by [section 37](../2009/3-corrections-amendment-act-2009.md#DLM1098400) of the Corrections Amendment Act 2009 (2009 No 3).
@@ -700,13 +709,22 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (4) If an offender is released in accordance with subsection (1) or subsection (2),—
 
-- (a) the offender is released on parole under [section 28](#DLM138496) and the Board must impose release conditions under [section 29](#DLM138497) accordingly; but
+- (a) the offender is released on parole and the Board may—
+  - (i) specify a period for which the standard conditions are in force; and
+  - (ii) impose special conditions under [section 29AA](#DLM6573308) (if any); but
 - (b) the actual date of release is determined under [sections 51(2)](#DLM138858) and [52](#DLM138860) as if the offender were being released at his or her statutory release date.
 
-(5) If for any reason an offender is released in accordance with subsection (1) or subsection (2) before the Board has imposed release conditions as required by subsection (4)(a), then,—
+(5) If for any reason an offender is released in accordance with subsection (1) or subsection (2) before the Board has made a determination required under subsection (4)(a), then,—
 
 - (a) if the offender was, at the start date of the sentence (or earliest applicable sentence), subject to any release conditions, the Board is deemed to have reimposed those release conditions for the remainder of the period for which they were originally imposed; and
 - (b) if the offender was not, at the start date of the sentence (or earliest applicable sentence), subject to release conditions, the offender is not subject to release conditions when he or she is released under subsection (1) or subsection (2).
+
+<details><summary>Amendment history</summary>
+
+- Section 19(4)(a): replaced, on 2 September 2015, by [section 9(1)](../2015/4-parole-amendment-act-2015.md#DLM4769558) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 19(5): amended, on 2 September 2015, by [section 9(2)](../2015/4-parole-amendment-act-2015.md#DLM4769558) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
 
 ### Parole
 
@@ -759,7 +777,7 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 (1) The Board must, as soon as practicable after the parole eligibility date of an offender who is detained in a prison, consider the offender for release on parole.
 
-(2) The Board must consider for parole every offender who is detained in a prison at least once in every 12 months after the offender's last parole hearing unless, when the offender is due to be considered,—
+(2) The Board must consider for parole every offender who is detained in a prison at least once in every 2 years after the offender's last parole hearing unless, when the offender is due to be considered,—
 
 - (a) the offender has a new parole eligibility date that is more than 12 months after his or her last parole hearing (in which case subsection (1) applies); or
 - (b) the offender is subject to a postponement order; or
@@ -773,7 +791,25 @@ For the purposes of [section 15](#DLM138471), a **programme** means any of the f
 
 - Section 21 heading: amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 21(1): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+- Section 21(2): amended, on 2 September 2015, by [section 10](../2015/4-parole-amendment-act-2015.md#DLM4769559) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 21(2): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
+
+</details>
+
+<a id="DLM6573214"></a>
+
+#### 21A Board must specify date by which offender must be further considered for parole
+
+When the Board declines to release an offender on parole, the Board in its decision—
+
+- (a) must specify a date (the **specified date**) by which the offender must be further considered for parole; and
+- (b) where the date specified in paragraph (a) is more than 12 months after the date of the current hearing, may specify the relevant activities (if any) that the Board expects will be completed by the specified date; and
+- (c) may specify that the next parole hearing may be brought forward if the manager of the prison in which the offender is detained considers that all of the relevant activities have been completed earlier than the specified date; and
+- (d) may give notice to the offender that the Board may consider making a postponement order at the next parole hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 2 September 2015, by [section 11](../2015/4-parole-amendment-act-2015.md#DLM4769560) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -837,37 +873,82 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 
 (1) The Board may, at any time after an offender's parole eligibility date, consider the offender for release on parole at a time other than when the offender is due to be considered for parole, and may make an order under [section 28(1)](#DLM138496) directing his or her release on parole.
 
-(2) An offender may, at any time, apply to the Board to exercise its discretion under subsection (1) to consider the offender for parole.
+(2) An offender may apply to the Board at any time for consideration for parole and the chairperson or a panel convenor may refer an offender for consideration for parole under subsection (1).
+
+(3) If the manager of the prison in which the offender is detained considers that all of the relevant activities specified under [section 21A(b)](#DLM6573214) have been completed earlier than the date specified under section 21A(a) or considers that there has been a significant change in the circumstances of an offender that are relevant to release of the offender on parole,—
+
+- (a) the manager must notify the Board as soon as practicable; and
+- (b) the chairperson or a panel convenor may refer the offender for consideration for parole under subsection (1).
 
 1985 No 120 [ss 97(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [100(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 26(2): replaced, on 2 September 2015, by [section 12](../2015/4-parole-amendment-act-2015.md#DLM4769562) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 26(3): inserted, on 2 September 2015, by [section 12](../2015/4-parole-amendment-act-2015.md#DLM4769562) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
 <a id="DLM138493"></a>
 
-#### 27 Postponement of consideration for parole
+#### 27 Board may make postponement order
 
-(1) If the Board is satisfied that, in the absence of a significant change in the offender's circumstances, an offender will not be suitable for release at the time when he or she is next due to be considered for parole, the Board may make a postponement order in relation to the offender.
+(1) The Board may make an order postponing consideration of an offender for parole if—
 
-(2) If the Board makes a postponement order, it must specify the date by which the offender must be further considered for parole, which,—
+- (a) the offender is serving—
+  - (i) an indeterminate sentence; or
+  - (ii) a determinate sentence of 10 years or more; and
+- (b) the Board is satisfied that, in the absence of a significant change in the offender's circumstances, the offender will not be suitable for release for the duration of the postponement order.
 
-- (a) in the case of an offender serving an indeterminate sentence, must be within 3 years of the offender's most recent parole hearing; or
-- (b) in the case of an offender serving any other long-term sentence, must be within 2 years of the offender's most recent parole hearing.
+(2) The postponement order must specify a date (the **specified date**) by which the next parole hearing must be held.
 
-(3) Despite being subject to a postponement order, an offender may at any time apply to the Board requesting consideration for parole on the grounds that there has been a significant change in his or her circumstances.
+(3) The specified date must be within 5 years of the offender's most recent parole hearing.
 
-(4) A postponement order may be made at—
+(4) In making a postponement order, the Board may specify the relevant activities (if any) that the Board expects will be completed by the specified date.
 
-- (a) an attended parole hearing; or
-- (b) a special attended hearing convened for the purpose of considering whether to make a postponement order.
+(5) If the manager of the prison in which the offender is detained considers that all of the relevant activities specified under subsection (4) have been completed earlier than the specified date or considers that there has been a significant change in the circumstances of an offender subject to a postponement order that are relevant to release of the offender on parole,—
 
-(5) The Board may not make a postponement order in relation to an offender unless it has first—
+- (a) the manager must notify the Board as soon as practicable; and
+- (b) the chairperson or a panel convenor may refer the offender for consideration for parole at a date earlier than the specified date.
 
-- (a) advised the offender, at least 14 days before the hearing, that it is to consider making a postponement order; and
-- (b) given the offender an opportunity to make written submissions to the Board about whether the order should be made; and
-- (c) held a hearing at which the offender (in person or through counsel) has been given an opportunity to make oral submissions.
+(6) An offender subject to a postponement order may at any time apply to the Board requesting consideration for parole on the grounds that there has been a significant change in his or her circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 27: replaced, on 2 September 2015, by [section 13](../2015/4-parole-amendment-act-2015.md#DLM4769563) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
+<a id="DLM6573304"></a>
+
+#### 27A Procedure for making postponement order
+
+(1) The Board may make a postponement order if the Board—
+
+- (a) has given the offender notice that complies with subsection (3); and
+- (b) has given the offender an opportunity to make written submissions to the Board about whether the postponement order should be made; and
+- (c) at a hearing, has given the offender (in person or through counsel) an opportunity to make oral submissions.
+
+(2) For the purposes of subsection (1)(c), the hearing may be—
+
+- (a) a parole hearing, at which the Board also considers the offender for parole; or
+- (b) a special hearing convened for the purpose of considering whether to make a postponement order.
+
+(3) Notice by the Board of its intention to consider making a postponement order—
+
+- (a) must be in writing; and
+- (b) must be given to the offender at least 14 days before the hearing referred to in subsection (1)(c); and
+- (c) may be given to the offender in the Board's decision from a prior parole hearing.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 2 September 2015, by [section 13](../2015/4-parole-amendment-act-2015.md#DLM4769563) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
 
 <a id="DLM138494"></a>
 
-#### 27A Consideration of offenders for parole during epidemic
+#### 27B Consideration of offenders for parole during epidemic
 
 (1) This subsection applies to a requirement in any of [sections 21 to 27](#DLM138485) for the Board to consider an offender for parole that (but for this section) would have the effect of requiring the Board to consider an offender for parole—
 
@@ -893,7 +974,8 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 
 <details><summary>Amendment history</summary>
 
-- Section 27A: inserted, on 19 December 2006, by [section 6](../2006/88-parole-amendment-act-2006.md#DLM404691) of the Parole Amendment Act 2006 (2006 No 88).
+- Section 27B: inserted, as section 27A, on 19 December 2006, by [section 6](../2006/88-parole-amendment-act-2006.md#DLM404691) of the Parole Amendment Act 2006 (2006 No 88).
+- Section 27B section number: replaced, on 2 September 2015, by [section 14](../2015/4-parole-amendment-act-2015.md#DLM4769566) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -929,30 +1011,43 @@ An offender who is unlawfully at large on the date on which he or she is due to 
 
 <a id="DLM138497"></a>
 
-#### 29 Release conditions applying to parole
+#### 29 Standard release conditions
 
-(1) In releasing an offender on parole, the Board—
+(1) The standard release conditions apply to every offender who is released on parole.
 
-- (a) must impose the standard release conditions on the offender; and
-- (b) may impose any special conditions on that offender that the Board specifies.
+(2) In the case of an offender who is subject to 1 or more determinate sentences, the Board may specify a period for which the standard release conditions are in force.
 
-(2) Despite subsection (1)(a), if the Board imposes any special conditions on the offender that the Board considers incompatible with all or any of the standard release conditions, the Board may suspend the incompatible standard release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
+(3) However, the period specified under subsection (2) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
 
-(3) The standard release conditions imposed on an offender are in force—
+(4) The standard release conditions that apply under subsection (1) are in force,—
 
-- (a) in the case of an offender who is subject to 1 or more determinate sentences, for the period that the Board specifies; and
+- (a) in the case of an offender who is subject to 1 or more determinate sentences,—
+  - (i) if the Board specifies a period under subsection (2), for the specified period:
+  - (ii) if the Board imposes any special conditions on the offender under [section 29AA(1)](#DLM6573308), for the period that the special conditions are in force:
+  - (iii) if the Board does not specify a period, and does not impose any special conditions, for 6 months:
 - (b) in the case of an offender who is subject to an indeterminate sentence, for the rest of the offender's life, unless the release conditions are varied or discharged by the Board under [section 58](#DLM138876).
-
-(4) The period that the Board specifies under subsection (3)(a) may not be less than 6 months and may not extend for more than 6 months after the offender's statutory release date.
-
-(5) If the Board imposes special conditions on an offender, the special conditions are in force for the period that the Board specifies for the conditions.
-
-(6) Special conditions imposed on an offender who is subject to 1 or more determinate sentences may not be in force for a longer period than the offender's standard release conditions.
 
 <details><summary>Amendment history</summary>
 
-- Section 29: substituted, on 1 October 2007, by [section 18](../2007/28-parole-amendment-act-2007.md#DLM411071) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 29(3)(b): amended, on 22 January 2014, by [section 49](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088265) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 29: replaced, on 2 September 2015, by [section 15](../2015/4-parole-amendment-act-2015.md#DLM4769567) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
+<a id="DLM6573308"></a>
+
+#### 29AA Special release conditions
+
+(1) In releasing an offender on parole, the Board may impose any special conditions on that offender that the Board specifies.
+
+(2) Special conditions imposed under subsection (1) are in force for the period that the Board specifies.
+
+(3) However, special conditions imposed on an offender who is subject to 1 or more determinate sentences may not be in force for a longer period than the offender's standard release conditions are in force.
+
+(4) Despite [section 29(1)](#DLM138497), if the Board imposes any special condition on the offender that the Board considers incompatible with all or any of the standard release conditions imposed under that section, the Board may suspend the incompatible release conditions during the period in which those special conditions are in force, and time runs on the suspended conditions during that period.
+
+<details><summary>Amendment history</summary>
+
+- Section 29AA: inserted, on 2 September 2015, by [section 15](../2015/4-parole-amendment-act-2015.md#DLM4769567) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -987,7 +1082,7 @@ The Board, when directing the release on parole of an offender in respect of who
 (4) A hearing that an offender is required to attend under subsection (2)(b)—
 
 - (a) is a special condition imposed on the offender; and
-- (b) is conducted in accordance with any directions given by the Board, including, without limitation, that the offender attend otherwise than in person (for instance, by telephone or video link); and
+- (b) is conducted in accordance with any directions given by the Board; and
 - (c) is not subject to [sections 43 to 50B](#DLM138835); but
 - (d) is subject to [section 13](#DLM138456) (which is about the information to be given to, or withheld from, the offender).
 
@@ -1012,6 +1107,7 @@ The Board, when directing the release on parole of an offender in respect of who
 <details><summary>Amendment history</summary>
 
 - Section 29B: inserted, on 1 October 2007, by [section 19](../2007/28-parole-amendment-act-2007.md#DLM411073) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 29B(4)(b): replaced, on 2 September 2015, by [section 16](../2015/4-parole-amendment-act-2015.md#DLM4769570) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 29B(6A): inserted, on 22 January 2014, by [section 50](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088266) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 
 </details>
@@ -1202,7 +1298,7 @@ The Board may impose residential restrictions only if satisfied on reasonable gr
 - (a) a probation officer must apply to the Board under [section 56](#DLM138872) at the earliest opportunity; or
 - (b) the chief executive must make a recall application to the Board under [section 60](#DLM138882).
 
-(6) In subsections (2) to (4), an  **application** means application to the Parole Board under [section 56](#DLM138872) for a variation of residential restrictions.
+(6) In subsections (2) to (4), an **application** means application to the Parole Board under [section 56](#DLM138872) for a variation of residential restrictions.
 
 <details><summary>Amendment history</summary>
 
@@ -1321,7 +1417,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 
 <a id="DLM138835"></a>
 
-#### 43 Start of process
+#### 43 Preparation for hearings
 
 (1) When an offender is due to be released at his or her statutory release date, or to be considered by the Board for parole, the Department of Corrections must provide the Board with—
 
@@ -1349,10 +1445,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 
 (4) A failure to notify any person listed in subsection (2)(b) to (f), and a failure to obtain all the information referred to in subsection (1)(a), does not invalidate a hearing.
 
-(5) Any person notified under subsection (2) may write to the Board, by a given date, making submissions on, or giving information relevant to,—
-
-- (a) the substantive matter to be decided; and
-- (b) whether the hearing should be an unattended hearing or an attended hearing.
+(5) Any person notified under subsection (2) may write to the Board, by a given date, making submissions on, or giving information relevant to, the substantive matter to be decided.
 
 (6) For the purpose of providing the reports required under subsection (1)(e) and (f), the responsible clinician (or other health professional) referred to in subsection (1)(e), or the chief executive referred to in subsection (1)(f) (as the case may be), must, on request by the chief executive, supply a report on the relevant offender to the chief executive as required.
 
@@ -1360,6 +1453,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 
 <details><summary>Amendment history</summary>
 
+- Section 43 heading: replaced, on 2 September 2015, by [section 17(1)](../2015/4-parole-amendment-act-2015.md#DLM4769571) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 43(1): amended, on 1 October 2007, by [section 23(1)](../2007/28-parole-amendment-act-2007.md#DLM411086) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 43(1)(c): amended, on 1 June 2005, by [section 206](../2004/50-corrections-act-2004.md#DLM297136) of the Corrections Act 2004 (2004 No 50).
 - Section 43(1)(d): repealed, on 1 October 2007, by [section 23(1)](../2007/28-parole-amendment-act-2007.md#DLM411086) of the Parole Amendment Act 2007 (2007 No 28).
@@ -1369,6 +1463,7 @@ The fact that a person is subject to residential restrictions does not, of itsel
 - Section 43(2)(e): amended, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 43(2)(ea): inserted, on 1 September 2004, by [section 51](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224534) of the Criminal Procedure (Mentally Impaired Persons) Act 2003 (2003 No 115).
 - Section 43(2A): inserted, on 6 December 2014, by [section 5](../2014/37-parole-amendment-act-2014.md#DLM6054109) of the Parole Amendment Act 2014 (2014 No 37).
+- Section 43(5): replaced, on 2 September 2015, by [section 17(2)](../2015/4-parole-amendment-act-2015.md#DLM4769571) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -1417,113 +1512,59 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 
 #### 45 Decision on type of hearing
 
-(1) The panel convenor who is allocated to conduct a particular hearing must decide whether that hearing will be an unattended hearing under [section 48](#DLM138848) or an attended hearing under [section 49](#DLM138849).
-
-(2) A decision under subsection (1) may not be made until—
-
-- (a) the Board has received the information referred to in [section 43(1)](#DLM138835); and
-- (b) the given date referred to in [section 43(5)](#DLM138835) has passed.
-
-(3) If the panel convenor believes on reasonable grounds that the Board is able to make a proper decision on the basis of the information available to the Board, without the need for any person other than Board members to attend the hearing, the convenor may decide that the hearing will be an unattended hearing.
-
-(4) In deciding whether to hold an unattended hearing or an attended hearing, the panel convenor must consider—
-
-- (a) whether and how often the offender has been considered by the Board:
-- (b) the length of time since his or her last attended hearing (if any):
-- (c) whether there are significant efficiencies to be gained by having one type of hearing rather than the other:
-- (d) whether written submissions indicate that there are matters that warrant consideration at an attended hearing:
-- (e) any relevant cultural or personal factors:
-- (f) any other matter that the panel convenor considers relevant.
-
-(5) The decision on the type of hearing must be notified in writing to the offender and every victim of the offender, and to any other person from whom the Board wishes to receive information in relation to the hearing.
-
-(6) A panel convenor may, before or during an unattended hearing, determine that the hearing must be an attended one and, in that case, a time for the attended hearing must be fixed and the people referred to in subsection (5) must be notified accordingly.
-
-(7) Notification under subsection (5) or (6) must include,—
-
-- (a) if the hearing is to be an unattended one,—
-  - (i) a summary of the reasons for the decision that the hearing will be unattended; and
-  - (ii) advice on the right under [section 46](#DLM138846) to seek a review of the decision; and
-  - (iii) advice to the offender and victim on the right under [section 47](#DLM138847) to have an interview; and
-- (b) if the hearing is to be an attended one,—
-  - (i) notice of the date of the hearing; and
-  - (ii) relevant information about the rights of people attending.
-
 <details><summary>Amendment history</summary>
 
-- Section 45(7): replaced, on 6 December 2014, by [section 7](../2014/37-parole-amendment-act-2014.md#DLM6054111) of the Parole Amendment Act 2014 (2014 No 37).
+- Section 45: repealed, on 2 September 2015, by [section 18](../2015/4-parole-amendment-act-2015.md#DLM4769572) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM138846"></a>
 
 #### 46 Review of decision on type of hearing
 
-(1) A person who has received notice under [section 45(5)](#DLM138845) that the hearing will be an unattended one and who is dissatisfied with the decision may seek a review of that decision.
-
-(1A) A review is sought under subsection (1) by writing to the Board within 10 days of the date of the notification given under [section 45(5)](#DLM138845).
-
-(2) A panel convenor other than the one allocated to conduct the particular hearing must review the decision as soon as practicable.
-
-(3) Following a review, the panel convenor may confirm the decision or determine that the hearing will be an attended hearing.
-
-(4) If the hearing is to be an attended hearing, the Board must fix a time for the attended hearing and notify the people referred to in [section 45(5)](#DLM138845) accordingly.
-
-(5) If the hearing is to be an unattended hearing, the Board must notify the person who sought the review.
-
 <details><summary>Amendment history</summary>
 
-- Section 46(1): replaced, on 6 December 2014, by [section 8(1)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Parole Amendment Act 2014 (2014 No 37).
-- Section 46(1A): inserted, on 6 December 2014, by [section 8(1)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Parole Amendment Act 2014 (2014 No 37).
-- Section 46(2): substituted, on 1 October 2007, by [section 26(1)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 46(3): amended, on 1 October 2007, by [section 26(2)](../2007/28-parole-amendment-act-2007.md#DLM411089) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 46(5): amended, on 6 December 2014, by [section 8(2)](../2014/37-parole-amendment-act-2014.md#DLM6054112) of the Financial Markets (Repeals and Amendments) Act 2013 (2014 No 37).
+- Section 46: repealed, on 2 September 2015, by [section 18](../2015/4-parole-amendment-act-2015.md#DLM4769572) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM138847"></a>
 
 #### 47 Interviews before hearings
 
-(1) If a hearing is to be an unattended hearing, the offender and every victim of the offender must be given the opportunity to have an interview before the hearing with 1 member of the panel allocated to conduct the hearing.
-
-(2) The member conducting the interview may conduct the interview at whatever place and in whatever manner he or she considers appropriate, subject to this section.
-
-(3) In relation to an interview with a victim,—
-
-- (a) the victim may have a support person with him or her, and the support person may, with the consent of the victim and the permission of the member conducting the interview, speak on behalf of the victim; and
-- (b) if there are special circumstances, and with the consent of the victim and the prior written approval of the Board, the victim may be represented at the interview by another person who must attend the interview in place of the victim; and
-- (c) the interview may not take place at a prison, unless the victim (or his or her representative) consents.
-
-(4) At an interview with an offender, the offender may have a support person with him or her, and the support person may, with the consent of the offender and the permission of the member conducting the interview, speak in support of the offender.
-
 <details><summary>Amendment history</summary>
 
-- Section 47: replaced, on 6 December 2014, by [section 9](../2014/37-parole-amendment-act-2014.md#DLM6054113) of the Parole Amendment Act 2014 (2014 No 37).
+- Section 47: repealed, on 2 September 2015, by [section 18](../2015/4-parole-amendment-act-2015.md#DLM4769572) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM138848"></a>
 
 #### 48 Unattended hearings
 
-(1) At an unattended hearing, the only people who may be present are—
+<details><summary>Amendment history</summary>
 
-- (a) the Board members conducting the hearing; and
-- (b) the staff servicing the Board; and
-- (c) any other person whom the Board agrees in writing to allow to be present.
+- Section 48: repealed, on 2 September 2015, by [section 18](../2015/4-parole-amendment-act-2015.md#DLM4769572) of the Parole Amendment Act 2015 (2015 No 4).
 
-(2) An unattended hearing may be conducted with any or all of the people mentioned in subsection (1) being present by way of telephone or video link, rather than in person.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM138849"></a>
 
-#### 49 Attended hearing
+#### 49 Hearings
 
-(1) An attended hearing must be run in the manner of an inquiry, and in an atmosphere that encourages persons appearing before the Board to speak for themselves, and as freely and frankly as possible.
+(1) A hearing must be run in the manner of an inquiry, and in an atmosphere that encourages persons appearing before the Board to speak for themselves, and as freely and frankly as possible.
 
 (2) Within that context, the Board may conduct the hearing as it thinks appropriate and, subject to this section, has the following powers:
 
-- (a) to determine who may attend, and determine whether a person may attend other than in person (for instance, by telephone or video link):
+- (a) to determine who may attend:
 - (b) to determine who may speak:
 - (c) to impose limits on what a person may talk about and for how long:
 - (d) to require any person to leave the hearing, either temporarily or for the remainder of the hearing:
@@ -1546,6 +1587,45 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 
 1985 No 120 [ss 106A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md), [107](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 49 heading: replaced, on 2 September 2015, by [section 19(1)](../2015/4-parole-amendment-act-2015.md#DLM4769573) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 49(1): amended, on 2 September 2015, by [section 19(2)](../2015/4-parole-amendment-act-2015.md#DLM4769573) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 49(2)(a): replaced, on 2 September 2015, by [section 19(3)](../2015/4-parole-amendment-act-2015.md#DLM4769573) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
+<a id="DLM6573322"></a>
+
+#### 49A Adjournment to obtain further information
+
+(1) This section applies if the Board adjourns a hearing to obtain further information before making its decision.
+
+(2) The Board may conduct the remainder of the hearing (including making its decision) without the offender attending, but the offender is entitled to attend and make oral submissions.
+
+<details><summary>Amendment history</summary>
+
+- Section 49A: inserted, on 2 September 2015, by [section 20](../2015/4-parole-amendment-act-2015.md#DLM4769574) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
+<a id="DLM6573323"></a>
+
+#### 49B Hearing to impose release conditions
+
+(1) This section applies if the Board conducts a hearing solely to impose special release conditions on an offender under [section 18](#DLM138480) or [19](#DLM138482).
+
+(2) The Board may conduct the hearing without the Board hearing from any person orally unless—
+
+- (a) the offender has asked to attend and make oral submissions; or
+- (b) the Board wishes to hear from any other person.
+
+<details><summary>Amendment history</summary>
+
+- Section 49B: inserted, on 2 September 2015, by [section 20](../2015/4-parole-amendment-act-2015.md#DLM4769574) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
 <a id="DLM138850"></a>
 
 #### 50 Decisions must be notified
@@ -1554,7 +1634,14 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 
 - (a) whether, and, if so, when, the offender is to be released from detention; and
 - (b) any release conditions applying to the offender; and
-- (c) if a postponement order has been made, the duration of the postponement.
+- (c) if the Board has declined to direct the release of the offender on parole,—
+  - (i) the date by which the offender must be further considered for parole; and
+  - (ii) the relevant activities (if any) specified under [section 21A(b)](#DLM6573214); and
+  - (iii) notice that the hearing may be brought forward if all of the relevant activities have been completed earlier than expected; and
+- (d) if the Board has made a postponement order,—
+  - (i) the date by which the offender must further be considered for parole; and
+  - (ii) the relevant activities (if any) specified under [section 27(4)](#DLM138493); and
+  - (iii) notice that the hearing may be brought forward if all of the relevant activities have been completed earlier than expected.
 
 (2) When advising a victim under this section of any release conditions applying to an offender, the Board may withhold advice of a particular condition if disclosing the condition would unduly interfere with the privacy of any other person (other than the offender).
 
@@ -1562,6 +1649,8 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 
 - Section 50(1)(a): amended, on 1 October 2007, by [section 28(1)](../2007/28-parole-amendment-act-2007.md#DLM411092) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 50(1)(b): amended, on 1 October 2007, by [section 28(2)](../2007/28-parole-amendment-act-2007.md#DLM411092) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 50(1)(c): replaced, on 2 September 2015, by [section 21](../2015/4-parole-amendment-act-2015.md#DLM4769577) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 50(1)(d): inserted, on 2 September 2015, by [section 21](../2015/4-parole-amendment-act-2015.md#DLM4769577) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 50(2): substituted, on 7 July 2004, by [section 21](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304541) Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 50(2): amended, on 1 October 2007, by [section 28(2)](../2007/28-parole-amendment-act-2007.md#DLM411092) of the Parole Amendment Act 2007 (2007 No 28).
 
@@ -1579,10 +1668,9 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 (2) To avoid doubt, the person—
 
 - (a) may, by writing to the Board, make submissions on, or give information relevant to, the substantive matter to be decided at a hearing referred to in [section 42](#DLM138834); and
-- (b) if the hearing is an unattended hearing, may, with the leave of the Board, have an interview before the hearing with 1 member of the panel allocated to conduct the hearing, in accordance with [section 47(1) to (3)](#DLM138847); and
-- (c) if the hearing is an attended hearing, may, with the leave of the Board, appear and make oral submissions to the Board, in accordance with [section 49(4)](#DLM138849).
+- (b) may, with the leave of the Board, attend and make oral submissions to the Board, in accordance with [section 49(4)](#DLM138849).
 
-(3) If the person seeks information from the Board in order to take a step in subsection (2)(a) or (b) or (c), the Board may—
+(3) If the person seeks information from the Board in order to take a step in subsection (2)(a) or (b), the Board may—
 
 - (a) advise the person of the relevant hearing date; and
 - (b) give the person any other information that is reasonably necessary to enable the person to take the step.
@@ -1592,6 +1680,8 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 <details><summary>Amendment history</summary>
 
 - Section 50A: inserted, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 50A(2): replaced, on 2 September 2015, by [section 22(1)](../2015/4-parole-amendment-act-2015.md#DLM4769578) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 50A(3): amended, on 2 September 2015, by [section 22(2)](../2015/4-parole-amendment-act-2015.md#DLM4769578) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -1602,14 +1692,16 @@ To avoid doubt, if a person providing a report referred to in [section 43](#DLM1
 (1) The following persons must, after the hearing concerned, be advised of the matters in [section 50(1)(a) to (c)](#DLM138850):
 
 - (a) a person who, by writing to the Board, makes submissions or gives relevant information as referred to in [section 50A(2)(a)](#DLM138852):
-- (b) a person who is interviewed as referred to in section 50A(2)(b):
-- (c) a person who appears and makes oral submissions as referred to in section 50A(2)(c).
+- (b) *\[Repealed\]*
+- (c) a person who appears and makes oral submissions as referred to in [section 50A(2)(b)](#DLM138852).
 
 (2) When advising a person under this section of any release conditions, the Board may withhold advice of a particular condition if disclosing the condition would unduly interfere with the privacy of any other person (other than the offender).
 
 <details><summary>Amendment history</summary>
 
 - Section 50B: inserted, on 17 December 2002, by [section 53](39-victims-rights-act-2002.md#DLM158562) of the Victims' Rights Act 2002 (2002 No 39).
+- Section 50B(1)(b): repealed, on 2 September 2015, by [section 23(1)](../2015/4-parole-amendment-act-2015.md#DLM6112004) of the Parole Amendment Act 2015 (2015 No 4).
+- Section 50B(1)(c): amended, on 2 September 2015, by [section 23(2)](../2015/4-parole-amendment-act-2015.md#DLM6112004) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 50B(2): substituted, on 7 July 2004, by [section 22](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304542) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 50B(2): amended, on 1 October 2007, by [section 29](../2007/28-parole-amendment-act-2007.md#DLM411093) of the Parole Amendment Act 2007 (2007 No 28).
 
@@ -1927,7 +2019,7 @@ A **recall application** is an application for an order that an offender be reca
 (5) When a recall application is made, the sentence to which the recall application relates continues to run as follows:
 
 - (a) for the period (if any) between the lodgement of the application and the date of its determination during which the offender is under legal custody in accordance with the [Corrections Act 2004](../2004/50-corrections-act-2004.md#DLM294848):
-- (b) if an interim recall order is made, for the period between the lodgement of the application and the making of the interim recall order:
+- (b) if an interim recall order is made but the Board does not make a final recall order, for the period between the lodgement of the application and the making of the interim recall order:
 - (c) if no interim or final recall order is made, for the period between the lodgement of the application and the date of its determination.
 
 1985 No 120 [s 107I(1)–(3), (7)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -1938,6 +2030,7 @@ A **recall application** is an application for an order that an offender be reca
 - Section 60(2A): inserted, on 1 October 2007, by [section 38(2)](../2007/28-parole-amendment-act-2007.md#DLM411403) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 60(4): replaced, on 22 January 2014, by [section 54](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088269) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
 - Section 60(5): inserted, on 22 January 2014, by [section 54](../2013/88-administration-of-community-sentences-and-orders-act-2013.md#DLM4088269) of the Administration of Community Sentences and Orders Act 2013 (2013 No 88).
+- Section 60(5)(b): amended, on 2 September 2015, by [section 24](../2015/4-parole-amendment-act-2015.md#DLM6112005) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -2149,11 +2242,10 @@ If no interim recall order is made following a recall application, the Board mus
 
 (2) No review under this section may be sought of—
 
-- (aa) a decision under [section 13AB](#DLM138462) to make, or refuse to make, a confidentiality order; or
-- (aab) a decision under [section 13AE](#DLM138465) to vary or rescind, or to refuse to vary or rescind, a confidentiality order; or
-- (a) a decision under [section 45](#DLM138845) about the type of hearing; or
-- (b) a decision under [section 46](#DLM138846) on a review of a decision about the type of hearing; or
-- (c) a review under [section 107(6)](#DLM139395) of—
+- (a) a decision under [section 13AB](#DLM138462) to make, or to refuse to make, a confidentiality order; or
+- (b) a decision under [section 13AE](#DLM138465) to vary or rescind, or to refuse to vary or rescind, a confidentiality order; or
+- (c) a decision under [section 21A(b)](#DLM6573214) or [27(4)](#DLM138493) specifying relevant activities; or
+- (d) a review under [section 107(6)](#DLM139395) of—
   - (i) an order made under that section; or
   - (ii) an order made under [section 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md) of the Criminal Justice Act 1985 (as provided for in [section 97(8)](#DLM139379)).
 
@@ -2179,8 +2271,7 @@ If no interim recall order is made following a recall application, the Board mus
 
 <details><summary>Amendment history</summary>
 
-- Section 67(2)(aa): inserted, on 1 October 2007, by [section 43](../2007/28-parole-amendment-act-2007.md#DLM411408) of the Parole Amendment Act 2007 (2007 No 28).
-- Section 67(2)(aab): inserted, on 1 October 2007, by [section 43](../2007/28-parole-amendment-act-2007.md#DLM411408) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 67(2): replaced, on 2 September 2015, by [section 25](../2015/4-parole-amendment-act-2015.md#DLM4769579) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -4152,7 +4243,7 @@ For the purposes of [section 6(a)](https://github.com/joshmcarthur/nz-legislatio
 
 (3) The functions of a panel convenor are—
 
-- (a) to make the decision on whether to hold an attended or an unattended hearing for any decision relating to release conditions or parole; and
+- (a) *\[Repealed\]*
 - (b) at a hearing,—
   - (i) to preside at the hearing; and
   - (ii) to determine any matters of procedure that may arise during or in relation to the hearing; and
@@ -4168,7 +4259,7 @@ For the purposes of [section 6(a)](https://github.com/joshmcarthur/nz-legislatio
 
 <details><summary>Amendment history</summary>
 
-- Section 114(3)(a): amended, on 1 October 2007, by [section 68(1)](../2007/28-parole-amendment-act-2007.md#DLM411442) of the Parole Amendment Act 2007 (2007 No 28).
+- Section 114(3)(a): repealed, on 2 September 2015, by [section 26](../2015/4-parole-amendment-act-2015.md#DLM4769581) of the Parole Amendment Act 2015 (2015 No 4).
 - Section 114(3)(d): amended, on 1 October 2007, by [section 68(2)](../2007/28-parole-amendment-act-2007.md#DLM411442) of the Parole Amendment Act 2007 (2007 No 28).
 
 </details>
@@ -4338,6 +4429,28 @@ Every witness giving evidence before the Board has the same privileges and immun
 
 - Section 118D: inserted, on 1 October 2007, by [section 71](../2007/28-parole-amendment-act-2007.md#DLM411445) of the Parole Amendment Act 2007 (2007 No 28).
 - Section 118D(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+### Attendance at hearings
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 2 September 2015, by [section 27](../2015/4-parole-amendment-act-2015.md#DLM4769582) of the Parole Amendment Act 2015 (2015 No 4).
+
+</details>
+
+<a id="DLM6573351"></a>
+
+#### 118E Attendance at hearings
+
+(1) For the purpose of any hearing of the Board, a person (including a member of the Board, the offender, and counsel representing the offender) attends the hearing if he or she is present at the hearing, whether in person or by way of remote access, such as by telephone, video, or Internet link.
+
+(2) A person may only attend a hearing by remote access if the Board agrees.
+
+<details><summary>Amendment history</summary>
+
+- Section 118E: inserted, on 2 September 2015, by [section 27](../2015/4-parole-amendment-act-2015.md#DLM4769582) of the Parole Amendment Act 2015 (2015 No 4).
 
 </details>
 
@@ -4565,6 +4678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parole Amendment Act 2015](../2015/4-parole-amendment-act-2015.md#DLM4769537) (2015 No 4)
 
 [Parole (Extended Supervision Orders) Amendment Act 2014](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010202) (2014 No 69)
 
