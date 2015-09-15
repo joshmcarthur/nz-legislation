@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2015-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2015
+**Version as at:** 15 September 2015
 
 **Assent:** 22 July 1991
 
@@ -5538,7 +5538,7 @@ In this Act, the term **resource consent** means any of the following:
 
 (2) Prospecting, exploring, or mining for Crown owned minerals in the internal waters (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977) of the Coromandel Peninsula must be treated as a prohibited activity.
 
-(3) Subsection (2) does not apply to prospecting, exploring, or mining activities set out in [section 61(1A)](70-crown-minerals-act-1991.md#DLM5227132) of the Crown Minerals Act 1991.
+(3) Subsection (2) does not apply to prospecting, exploring, or mining activities set out in [section 61(1A)](70-crown-minerals-act-1991.md#DLM246714) of the Crown Minerals Act 1991.
 
 (4) *\[Repealed\]*
 
@@ -24392,6 +24392,8 @@ Tapuika Claims Settlement Act 2014
 
 Te Arawa Lakes Settlement Act 2006
 
+Te Kawerau ā Maki Claims Settlement Act 2015
+
 Te Roroa Claims Settlement Act 2008
 
 Te Uri o Hau Claims Settlement Act 2002
@@ -24432,6 +24434,7 @@ Waitaha Claims Settlement Act 2013
 - Schedule 11 Rongowhakaata Claims Settlement Act 2012: inserted, on 1 August 2012, by [section 43](../2012/54-rongowhakaata-claims-settlement-act-2012.md#DLM4321847) of the Rongowhakaata Claims Settlement Act 2012 (2012 No 54).
 - Schedule 11 Tapuika Claims Settlement Act 2014: inserted, on 17 April 2014, by [section 45](../2014/15-tapuika-claims-settlement-act-2014.md#DLM5992974) of the Tapuika Claims Settlement Act 2014 (2014 No 15).
 - Schedule 11 Te Arawa Lakes Settlement Act 2006: inserted, on 26 September 2006, by [section 70](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381993) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
+- Schedule 11 Te Kawerau ā Maki Claims Settlement Act 2015: inserted, on 15 September 2015, by [section 40(2)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055390) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
 - Schedule 11 Te Roroa Claims Settlement Act 2008: inserted, on 30 September 2008, by [section 81](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132566) of the Te Roroa Claims Settlement Act 2008 (2008 No 100).
 - Schedule 11 Te Uri o Hau Claims Settlement Act 2002: inserted, on 18 October 2002, by [section 74](../2000/90-pouakani-claims-settlement-act-2000.md#DLM80024) of Te Uri o Hau Claims Settlement Act 2002 (2002 No 36).
 - Schedule 11 Waitaha Claims Settlement Act 2013: inserted, on 13 June 2013, by [section 40](../2013/38-waitaha-claims-settlement-act-2013.md#DLM4732523) of the Waitaha Claims Settlement Act 2013 (2013 No 38).
@@ -25019,6 +25022,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75): [section 40](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055390)
 
 Ngāti Hauā Claims Settlement Act 2014 (2014 No 75): [section 43](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541089)
 
