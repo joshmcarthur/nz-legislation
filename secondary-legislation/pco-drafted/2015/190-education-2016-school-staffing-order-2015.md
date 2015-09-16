@@ -10,7 +10,9 @@ gazetted: "2015-08-20"
 
 # Education (2016 School Staffing) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/190/en/2015-08-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/190-education-2016-school-staffing-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/190/en/2015-09-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 September 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 17th day of August 2015
 
 Present: <br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Education.
 
 Pursuant to [section 91H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -1350,11 +1358,17 @@ The Secretary may exempt the board of BLENNZ from the limitations imposed by thi
 
 #### 88 Revocation
 
-The [Education (2015 School Staffing) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) (LI 2014/246) is revoked.
+The [Education (2014 School Staffing) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md) (SR 2013/314) is revoked.
 
 2015-09-17
 
-[Education (2015 School Staffing) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)
+[Education (2014 School Staffing) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/314-education-2014-school-staffing-order-2013.md)
+
+<details><summary>Amendment history</summary>
+
+- Clause 88: replaced, on 16 September 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/209-education-2016-school-staffing-amendment-order-2015.md) of the Education (2016 School Staffing) Amendment Order 2015 (LI 2015/209).
+
+</details>
 
 <a id="DLM6555534"></a>
 
@@ -1494,22 +1508,24 @@ The [Education (2015 School Staffing) Order 2014](https://github.com/joshmcarthu
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6555551"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 17 September 2015, sets limits on the numbers of teachers who may be employed at payrolled schools during the 2016 school year.
-
-The changes from the [Education (2015 School Staffing) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md) (the **2014 order**) are as follows:
-
-- secondary-tertiary programme students (sometimes called Trades Academy students) are excluded from the roll calculations required for some types of staffing entitlements. The entitlements relate to secondary students and are based on roll calculations, with the exception of some base staffing components. The clauses changed in this regard from the 2014 order are*[clauses 17](#DLM6555429)*, *[18](#DLM6555430)*, *[24](#DLM6555440)* (previously [clause 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)), *[27](#DLM6555444)* (previously [clause 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)), *[39 to 42](#DLM6555461)* (previously [clauses 38 to 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)), *[46](#DLM6555468)* (previously [clause 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)), and *[56](#DLM6555488)* (previously [clause 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)):
-- *[clause 31](#DLM6555450)* (previously [clause 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/246-education-2015-school-staffing-order-2014.md)) is changed to include *new subclause (2)(b)(i)*. This subclause sets out multipliers used to calculate the special education staffing allowance for the Kelston Deaf Education Centre, van Asch Deaf Education Centre and the Blind and Low Vision Education Network NZ. The change ensures that *subclause (2)* is consistent with *subclause (1)*, which relates to other schools:
-- a number of minor drafting changes, including renumbering.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 August 2015.
 
-This order is administered by the Ministry of Education.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Education (2016 School Staffing) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Education (2016 School Staffing) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/209-education-2016-school-staffing-amendment-order-2015.md) (LI 2015/209)
