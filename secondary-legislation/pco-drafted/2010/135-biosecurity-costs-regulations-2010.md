@@ -10,9 +10,9 @@ gazetted: "2010-06-03"
 
 # Biosecurity (Costs) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/135-biosecurity-costs-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/135/en/2015-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 17 September 2015
 
 Anand Satyanand, Governor-General
 
@@ -441,11 +441,10 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 | 8 | Monitoring controls on new organisms in containment facilities |  | $102.27 per hour for each general inspector involved | Person holding an approval (issued under the [Hazardous Substances and New Organisms Act 1996](../../../act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)) to import the organism into containment, or to hold the organism in containment; or (where there is no approval) the importer or owner of the organism or the goods that harbour the organism |
 |  |  | $94.38 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from Switzerland or a country that is a member of the European Community |  |  |
 |  |  | $186.30 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is not Switzerland and is not a member of the European Community |  |  |
-| 9 | Inspection of an animal that is intended to be cleared, or directed to a transitional or containment facility, on arrival |  | $102.27 per hour for each general inspector involved in inspecting an animal or animal material from a country that is not Switzerland and is not a member of the European Community | Importer |
-|  |  | $186.30 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from a country that is not Switzerland and is not a member of the European Community |  |  |
+| 9 | Inspection of an animal after arrival for the purpose of ascertaining whether the animal should—<br>- (a) be cleared; or<br>- (b) be directed to be held in a transitional or containment facility for inspection and monitoring (*see* item 11) |  | $102.27 per hour for each general inspector involved or $186.30 per hour for each veterinary inspector involved in inspecting the animal or its animal material (unless another rate applies under this item) | Importer |
+|  |  | $49.61 per pet animal unless the pet animal—<br>- (a) is imported directly from Switzerland or a country that is a member of the European Community; or<br>- (b) requires veterinary inspection |  |  |
 |  |  | $28.19 per animal imported directly from Switzerland or a country that is a member of the European Community |  |  |
-|  |  |  | $49.61 per pet animal imported from a country that is not Switzerland and is not a member of the European Community |  |
-|  |  |  | No fee applies in relation to an assistance animal imported from any country, if the animal is accompanying a person who requires animal assistance |  |
+|  |  |  | No costs apply in relation to an assistance animal imported from any country if the animal is accompanying a person who requires animal assistance |  |
 | 10 | Inspection of an animal that—<br>- (a) is on board a craft within New Zealand territory; and<br>- (b) is not intended to be cleared |  | $102.27 per hour for each general inspector involved and $186.30 per hour for each veterinary inspector involved | Operator of craft |
 | 11 | Inspection and monitoring of an animal or plant held in a transitional or containment facility for the purpose of ascertaining whether the animal or a plant should—<br>- (a) be cleared; or<br>- (b) be moved from a transitional facility to a containment facility; or<br>- (c) continue to be held in a transitional or containment facility, as the case may be |  | $102.27 per hour for each general inspector involved | Importer |
 |  |  | $94.38 per hour for each veterinary inspector involved in inspecting an animal or animal material imported directly from Switzerland or a country that is a member of the European Community |  |  |
@@ -473,6 +472,12 @@ The [Biosecurity (Costs) Regulations 2006](https://github.com/joshmcarthur/nz-le
 | 24 | Carrying out an activity relating to equivalences or Chief Technical Officer directions due to an individual or company’s non-compliance with import health standards or other import regulations, or providing advice, beyond an initial 15-minute period, to an importer in relation to the importation of goods |  | $102.27 per hour for each biosecurity adviser involved | Importer |
 | 25 | Technical staff providing support for the delivery of specialist services |  | $155.00 per hour, in 15-minute increments, plus actual and reasonable costs incurred | Person whose actions result in the function being required |
 
+<details><summary>Amendment history</summary>
+
+- Schedule item 9: replaced, on 17 September 2015, by [regulation 4](../2015/193-biosecurity-costs-amendment-regulations-no-2-2015.md#DLM6557330) of the Biosecurity (Costs) Amendment Regulations (No 2) 2015 (LI 2015/193).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -494,6 +499,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Biosecurity (Costs) Amendment Regulations (No 2) 2015](../2015/193-biosecurity-costs-amendment-regulations-no-2-2015.md#DLM6557322) (LI 2015/193)
 
 [Biosecurity (Costs) Amendment Regulations 2015](../2015/90-biosecurity-costs-amendment-regulations-2015.md#DLM6467200) (LI 2015/90)
 
