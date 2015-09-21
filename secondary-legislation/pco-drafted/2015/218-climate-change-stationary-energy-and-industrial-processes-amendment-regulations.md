@@ -1,0 +1,150 @@
+---
+title: "Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015"
+work: "secondary-legislation/pco-drafted/2015/218"
+number: "LI 2015/218"
+made: "2015-09-21"
+gazetted: "2015-09-24"
+---
+
+<a id="DLM6586418"></a>
+
+# Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/218/en/2015-09-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Hon Sir William Young, Administrator of the Government
+
+**Order in Council**
+
+At Wellington this 21st day of September 2015
+
+Present:<br>The Right Hon John Key presiding in Council
+
+Pursuant to [section 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) of the Climate Change Response Act 2002, His Excellency the Administrator of the Government makes the following regulations, acting—
+
+- (a) on the advice and with the consent of the Executive Council; and
+- (b) on the recommendation of the Minister for Climate Change Issues made after complying with the requirements in [sections 163(5)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [166(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662743) of that Act.
+
+**Regulations**
+
+<a id="DLM6586422"></a>
+
+#### 1 Title
+
+These regulations are the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015.
+
+<a id="DLM6586423"></a>
+
+#### 2 Commencement
+
+These regulations come into force on 1 January 2016.
+
+<a id="DLM6586424"></a>
+
+#### 3 Application
+
+These regulations apply for the year commencing on 1 January 2016 and for each subsequent year.
+
+<a id="DLM6586425"></a>
+
+#### 4 Principal regulations
+
+These regulations amend the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) (the **principal regulations**).
+
+2016-01-01
+
+[Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206)
+
+note application provision (r 3)
+
+<a id="DLM6586427"></a>
+
+#### 5 Regulation 10 amended (Collection and recording of information for purpose of calculating emissions from mining coal)
+
+Replace [regulation 10(1)(c)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390309) with:
+
+> - (c) the total number of tonnes of mined coal of the class exported in the year (and mined coal sold in the year for the purposes of export in the following year may be treated as exported in the year), as recorded at the customs point; and
+
+<a id="DLM6586428"></a>
+
+#### 6 Regulation 50 amended (Method of calculating emissions in relation to purchasing natural gas)
+
+(1) In [regulation 50(1)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339), replace “either the standard formula in subclause (3) or the field specific formula in subclause (4)” with “the standard formula in subclause (3), the field specific formula in subclause (4), or the unique emissions factor formula in subclause (4A)”.
+
+(2) In [regulation 50(4)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339), formula, after item D, insert:
+
+> - (E) is the emissions from the quantity of natural gas
+
+(3) After [regulation 50(4)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339), insert:
+
+> (4A) A person may calculate emissions for a class of opt-in natural gas under the following unique emissions factor formula, if the EPA has approved the use by that person of a unique emissions factor for calculating emissions in relation to that class of opt-in natural gas:
+>
+> E = EF<sub>UEF</sub> × D
+>
+> where—
+>
+> *D* is the total terajoules of the quantity of natural gas, as recorded under regulation 49(1)(c)(i)
+>
+> *E* is the emissions from the quantity of natural gas
+>
+> *EF<sub>UEF</sub>* is the unique emissions factor that the EPA has approved the person to use when calculating emissions in relation to that class of opt-in natural gas.
+
+(4) In [regulation 50(7)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339), formula, item EE, after “(4),”, insert “(4A),”.
+
+(5) In [regulation 50(7)](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390339), formula, item EP, after “(4),”, insert “(4A),”.
+
+<a id="DLM6586413"></a>
+
+#### 7 Schedule 2 amended
+
+In [Schedule 2](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390302), replace table 10 with the table 10 set out in the [Schedule](#DLM6586411) of these regulations.
+
+<a id="DLM6586411"></a>
+
+## Schedule Amendment to Schedule 2
+
+[r 7](#DLM6586413)
+
+<a id="DLM6586430"></a>
+
+### Table 10 Mining or purchasing natural gas
+
+|  |  |  |
+| --- | --- | --- |
+| **Class** | **Emissions factor** | **Unit** |
+| Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
+| Kapuni LTS | 85.90 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 53.55 | tCO<sub>2</sub>e/TJ |
+| Kupe | 54.82 | tCO<sub>2</sub>e/TJ |
+| McKee | 53.41 | tCO<sub>2</sub>e/TJ |
+| Maari | 53.48 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 53.37 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.32 | tCO<sub>2</sub>e/TJ |
+| Ngatoro–Kaimiro | 54.59 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.37 | tCO<sub>2</sub>e/TJ |
+| Rimū/Kauri | 52.00 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.02 | tCO<sub>2</sub>e/TJ |
+| National average (2013 calendar year) | 53.69 | tCO<sub>2</sub>e/TJ |
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+<a id="DLM6586433"></a>
+
+## Explanatory note
+
+*This note is not part of the regulations, but is intended to indicate their general effect.*
+
+These regulations amend the [Climate Change (Stationary Energy and Industrial Processes) Regulations 2009](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2394206) to—
+
+- adjust the requirements for collecting and recording information in relation to mined coal to include information about coal that is sold in the reporting year but exported in the following year:
+- provide for the deduction of such coal from an annual emissions return:
+- clarify that an opt-in natural gas participant may calculate its emissions obligations using a unique emissions factor that the Environmental Protection Authority has approved the participant to use:
+- update the emissions factors specified in table 10 of [Schedule 2](../2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md#DLM2390302) to ensure that stationary energy and industrial process emissions reporting remains as accurate as possible.
+
+These regulations come into force on 1 January 2016 and apply for the year commencing on that date and for each subsequent year.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 24 September 2015.
+
+These regulations are administered by the Ministry for the Environment.
