@@ -9,7 +9,7 @@ assent: "2015-09-22"
 
 # Te Aupouri Claims Settlement Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/77/en/2015-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/77-te-aupouri-claims-settlement-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/77/en/2015-09-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -873,7 +873,7 @@ In this subpart,—
 
 (6) The joint management body established by [section 58](#DLM6576529) is the administering body of the reserve and the [Reserves Act 1977](../1977/66-reserves-act-1977.md#DLM444304) applies to the reserve as if the reserve were vested in the body (as if the body were trustees) under section 26 of that Act.
 
-(7) Subsection (6) continues to apply despite any subsequent transfer under [59](#DLM6576530).
+(7) Subsection (6) continues to apply despite any subsequent transfer under [section 59](#DLM6576530).
 
 <a id="DLM6576492"></a>
 
@@ -3927,7 +3927,7 @@ where—
 
 (6) The undistributed charitable amounts referred to in subsection (5) are excluded from the corpus of the trustees for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), to the extent to which they are otherwise included but for this subsection.
 
-(7) If the trustees distribute an undistributed charitable amount to a person, that amount is treated as beneficiary income for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), unless subsection (5) applies.
+(7) If the trustees distribute an undistributed charitable amount to a person, that amount is treated as beneficiary income for the purposes of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), unless subsection (8) applies.
 
 (8) If the trustees distribute an undistributed charitable amount for a charitable purpose, the distribution is exempt income of the recipient.
 
@@ -4749,7 +4749,7 @@ A notice by or to an RFR landowner, or the trustees of an offer trust or a recip
   - (ii) at least 2 of the trustees, for a notice given by the trustees of an offer trust or a recipient trust; and
 - (b) addressed to the recipient at the street address, postal address, fax number, or electronic address,—
   - (i) for a notice to the trustees of an offer trust or a recipient trust, specified for those trustees in accordance with the relevant deed of settlement, or in a later notice given by those trustees to the RFR landowner, or identified by the RFR landowner as the current address, fax number, or electronic address of those trustees; or
-  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under section 157, or in a later notice given to the trustees of an offer trust or identified by those trustees as the current address, fax number, or electronic address of the RFR landowner; and
+  - (ii) for a notice to an RFR landowner, specified by the RFR landowner in an offer made under [section 157](#DLM6576891), or in a later notice given to the trustees of an offer trust or identified by those trustees as the current address, fax number, or electronic address of the RFR landowner; and
 - (c) for a notice given under [section 174](#DLM6576916) or [176](#DLM6576918), addressed to the chief executive of LINZ at the Wellington office of LINZ; and
 - (d) given by—
   - (i) delivering it by hand to the recipient's street address; or
