@@ -9,7 +9,7 @@ assent: "2015-09-22"
 
 # Reserves and Other Lands Disposal Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/84/en/2015-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/84-reserves-and-other-lands-disposal-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/84/en/2015-09-22B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 22 September 2015
 
@@ -191,9 +191,9 @@ In [sections 16](#DLM1428749) and [17](#DLM1428750),—
 
 (3) The Mahinepua Bay reserve land then vests in the trustees in trust to hold and administer the land for the common use and benefit of the people of New Zealand.
 
-(4) For the avoidance of doubt, the vesting of the Mahinepua Bay reserve land under subsection (1) is not a disposition of land by the Crown for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
+(4) For the avoidance of doubt, the vesting of the Mahinepua Bay reserve land under subsection (3) is not a disposition of land by the Crown for the purposes of [Part 4A](../1987/65-conservation-act-1987.md#DLM104697) of the Conservation Act 1987.
 
-(5) The setting apart of the Mahinepua Bay reserve land as a Māori reservation under subsection (1)(a) must be treated as if it had been made under [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993 and the requirements of that Part of that Act had been satisfied.
+(5) The setting apart of the Mahinepua Bay reserve land as a Māori reservation under subsection (2) must be treated as if it had been made under [Part 17](../1993/4-te-ture-whenua-maori-act-1993.md#DLM292880) of Te Ture Whenua Maori Act 1993 and the requirements of that Part of that Act had been satisfied.
 
 (6) [Sections 24](../1977/66-reserves-act-1977.md#DLM444632) and [25](../1977/66-reserves-act-1977.md#DLM444648) of the Reserves Act 1977 do not apply to the revocation under subsection (1) of the reserve status of the Mahinepua Bay reserve land.
 
