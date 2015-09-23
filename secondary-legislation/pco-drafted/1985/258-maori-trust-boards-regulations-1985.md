@@ -10,9 +10,9 @@ gazetted: "1985-10-03"
 
 # Maori Trust Boards Regulations 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1985/258-maori-trust-boards-regulations-1985.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1985/258/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 23 September 2015
 
 David Beattie, Governor-General
 
@@ -62,17 +62,13 @@ In the case of each board specified in the first column of [Schedule 2](#DLM1030
 
 #### 5 Enrolment of beneficiaries of the Aupouri Maori Trust Board
 
-(1) In this regulation **a general beneficiary** means a beneficiary of the Aupouri Maori Trust Board who is not residing in the Te Kao Maori Committee area or the Te Hapua Maori Committee area or the Ngataki area.
+<details><summary>Amendment history</summary>
 
-(2) For the purposes of [section 14(5)](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289391) of the Act, a general beneficiary shall be deemed to belong to the Te Kao division or the Te Hapua division or the Ngataki division, as the case may require, if the beneficiary satisfies the board that he or she was born in the appropriate area or is in some other way properly affiliated to that area.
+- Regulation 5: revoked, on 23 September 2015, by [section 207(2)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 
-(3) A general beneficiary who wishes to enrol, in reliance on subclause (2), in the Te Kao division or the Te Hapua division or the Ngataki division shall apply in the form set out in [Schedule 3](#DLM103302), and shall send the application to the secretary of the board at the address and by the date specified in the notice to beneficiaries given under [section 46](../../../act/public/1955/37-maori-trust-boards-act-1955.md#DLM289589) of the Act.
+</details>
 
-(4) The board shall consider every such application for enrolment, and shall determine whether or not the applicant was born in the appropriate area or is in some other way properly affiliated to that area so as to be considered to belong to it.
-
-(5) The secretary shall give to the applicant written notice of the board's decision.
-
-(6) If the board declines the application, the applicant shall be enrolled in the General division, if he or she is qualified to be so enrolled.
+*\[Revoked\]*
 
 <a id="DLM103033"></a>
 
@@ -309,7 +305,13 @@ Each board shall, within 6 weeks of demand being made, pay to the Returning Offi
 
 #### 17 Transitional provision in respect of Aupouri Maori Trust Board
 
-Notwithstanding the change in representation on the Aupouri Maori Trust Board effected by [regulation 4](#DLM103030), the members of that board in office immediately before the commencement of these regulations shall continue in office, and shall continue to represent the specific sections or divisions of the beneficiaries that they were elected to represent, until the persons elected as members at the next election of members of the board, or such of those persons as are qualified to be appointed, come into office.
+<details><summary>Amendment history</summary>
+
+- Regulation 17: revoked, on 23 September 2015, by [section 207(2)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM103078"></a>
 
@@ -326,7 +328,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 | **Name of board** | **Number of members** |
 | --- | --- |
 | Aorangi Maori Trust Board | 7 |
-| Aupouri Maori Trust Board | 11 |
 | Hauraki Maori Trust Board | 12 |
 | Ngati Whatua o Orakei Maori Trust Board | 11 |
 | Taitokerau Maori Trust Board | 8 |
@@ -340,6 +341,7 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 23 September 2015, by [regulation 207(3)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 1: amended, on 28 July 2014, by [section 108(2)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 1: amended, on 6 April 2012, by [section 156(2)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 1: amended, on 26 September 2006, by [section 100(1)](../../../act/public/2006/43-te-arawa-lakes-settlement-act-2006.md#DLM382170) of the Te Arawa Lakes Settlement Act 2006 (2006 No 43).
@@ -361,10 +363,6 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 | **Name of board** | **Number of representatives of specific sections or divisions** | **Specific sections or divisions represented** |
 | --- | --- | --- |
-| Aupouri Maori Trust Board | 2 | Te Hapua division, comprising members of the Aupouri Tribe residing in the Te Hapua Maori Committee area\* and those who, in accordance with [regulation 5](#DLM103031), have satisfied the board that they were born in that area or are in some other way properly affiliated to it and are enrolled accordingly in this division |
-|  | 4 | Te Kao division, comprising members of the Aupouri Tribe residing in the Te Kao Maori Committee area\* and those who, in accordance with [regulation 5](#DLM103031), have satisfied the board that they were born in that area or are in some other way properly affiliated to it and are enrolled accordingly in this division. \**Gazette* 1946 Vol 3, p 1872 |
-|  | 2 | Ngataki division, comprising members of the Aupouri Tribe residing in the Ngataki area and those who, in accordance with [regulation 5](#DLM103031), have satisfied the board that they were born in that area or are in some other way properly affiliated to it and are enrolled accordingly in this division, the land being all that land bounded by a line commencing at the mouth of the Tauwhia Stream in Block I, Houhora East Survey District; thence south-easterly generally along the sea coast to the mouth of the Pairatahi River; thence southerly generally along the right bank of the Pairatahi River to its intersection with the north-westerly boundary of Karaponia IA 3 Block; thence southerly generally along the western boundary of that block to its intersection with the Awanui-Mangatete Road; thence southerly generally along the eastern boundary of Maimaru E Block to its intersection with the southern boundary of that block; thence due west by a right line to the sea coast; thence north-westerly along the sea coast to the southern boundary of the Te Kao Maori Committee area; thence easterly by a right line to the point of commencement |
-|  | 3 | General division, comprising members of the Aupouri Tribe who are for the time being residing outside the Te Kao Maori Committee area, the Te Hapua Maori Committee area, and the Ngataki area, and who are not enrolled, in accordance with [regulation 5](#DLM103031), in any of the other divisions |
 | Hauraki Maori Trust Board | 1 | The Ngati Hako division principally located in the districts of Waitoki and Tirohia |
 |  | 1 | The Ngati Hei division principally located in the Whitianga district |
 |  | 1 | The Ngati Maru division principally located in the Thames district |
@@ -503,6 +501,7 @@ The regulations specified in [Schedule 11](#DLM103327) are hereby revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 23 September 2015, by [regulation 207(4)](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 - Schedule 2: amended, on 28 July 2014, by [section 108(3)](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542) of the Tūhoe Claims Settlement Act 2014 (2014 No 50).
 - Schedule 2: amended, on 6 April 2012, by [section 156(3)](../../../act/public/2012/31-ngati-porou-claims-settlement-act-2012.md#DLM3549167) of the Ngati Porou Claims Settlement Act 2012 (2012 No 31).
 - Schedule 2: amended, on 23 May 2008, by [section 7](../../../act/public/2008/33-maori-trust-boards-amendment-act-2008.md#DLM1297516) of the Maori Trust Boards Amendment Act 2008 (2008 No 33).
@@ -866,6 +865,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Aupouri Claims Settlement Act 2015 (2015 No 77): [section 207](../../../act/public/2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576991)
 
 Tūhoe Claims Settlement Act 2014 (2014 No 50): [section 108](../../../act/public/2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481542)
 
