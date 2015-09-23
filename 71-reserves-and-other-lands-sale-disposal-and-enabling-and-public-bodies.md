@@ -9,9 +9,15 @@ assent: "1901-11-08"
 
 # Reserves and other Lands Sale, Disposal, and Enabling and Public Bodies Empowering Act 1901
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) · [Official version](https://www.legislation.govt.nz/act/public/1901/71/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1901/71-reserves-and-other-lands-sale-disposal-and-enabling-and-public-bodies.md) · [Official version](https://www.legislation.govt.nz/act/public/1901/71/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 23 September 2015
 
 **Assent:** 8 November 1901
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by Land Information New Zealand.
 
 An Act to make Provision for the Exchange, Sale, Reservation, and other Disposition of certain Reserves, Crown Lands, and Endowments, and to confer certain Powers on certain Public Bodies.
 
@@ -498,9 +504,13 @@ The Governor may grant the aforesaid sections to the Cromwell District Hospital 
 
 #### 45 Grant to Port Chalmers Borough Corporation of land in Port Chalmers
 
-Whereas the area of land described in Schedule [10](#DLM135247) hereto is Crown land, situated in the Town of Port Chalmers, between a street and high-water mark, and it is desirable to place it under the control of the Corporation of the Borough of Port Chalmers in order that it may be improved and maintained as a domain: Be it therefore enacted as follows:—
+<details><summary>Amendment history</summary>
 
-The Governor may grant the land described in Schedule [10](#DLM135247) hereto to the Corporation of the Borough of Port Chalmers in trust as a domain, and with a restriction that the same shall not be sold or leased.
+- Section 45: repealed, on 23 September 2015, by [section 29](../2015/84-reserves-and-other-lands-disposal-act-2015.md#DLM1428791) of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM135208"></a>
 
@@ -782,3 +792,17 @@ ALL that area in the Land District of Otago, containing by admeasurement 23 acre
 Section [49](#DLM135214)
 
 ALL that parcel of land in the Auckland Land District, containing by admeasurement 25 acres 1 rood 36 ½ perches, more or less, being part of Lot No 7A of Section No 12, Suburbs of Auckland. Bounded towards the north-east by part of Lot No 59, Lots Nos 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, the abutment of a public road, Lots Nos 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, and 22; towards the south-east by a public road; towards the south-west by Lot No 17 of Section No 12, Suburbs of Auckland; and towards the north-west by a public road: excepting the railway reserve which intersects the above-described area.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Reserves and other Lands Sale, Disposal, and Enabling and Public Bodies Empowering Act 1901 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Reserves and Other Lands Disposal Act 2015 (2015 No 84): [section 29](../2015/84-reserves-and-other-lands-disposal-act-2015.md#DLM1428791)
