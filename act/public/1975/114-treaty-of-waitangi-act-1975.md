@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2015-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 September 2015
+**Version as at:** 23 September 2015
 
 **Assent:** 10 October 1975
 
@@ -1463,6 +1463,8 @@ Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, [section 14(4) and (5)](
 
 Ngaa Rauru Kiitahi Claims Settlement Act 2005, [section 15(3) and (4)](../2005/84-ngaa-rauru-kiitahi-claims-settlement-act-2005.md#DLM359568)
 
+NgāiTakoto Claims Settlement Act 2015, [section 15(4) and (5)](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578449)
+
 Ngāi Tahu Claims Settlement Act 1998, [section 461(3) and (4)](../1998/97-ngai-tahu-claims-settlement-act-1998.md#DLM430672)
 
 Ngai Tāmanuhiri Claims Settlement Act 2012, [section 13(4) and (5)](../2012/55-ngai-tamanuhiri-claims-settlement-act-2012.md#DLM3947196)
@@ -1478,6 +1480,8 @@ Ngāti Hauā Claims Settlement Act 2014, [section 15(4) and (5)](../2014/75-ngat
 Ngāti Kōata, Ngāti Rārua, Ngāti Tama ki Te Tau Ihu, and Te Ātiawa o Te Waka-a-Māui Claims Settlement Act 2014, [section 25(4) and (5)](../2014/20-ngati-koata-ngati-rarua-ngati-tama-ki-te-tau-ihu-and-te-atiawa-o-te-waka-a-maui.md#DLM5954834)
 
 Ngāti Koroki Kahukura Claims Settlement Act 2014, [section 15(6) and (7)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541024)
+
+Ngāti Kuri Claims Settlement Act 2015, [section 15(4) and (5)](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6056024)
 
 Ngāti Mākino Claims Settlement Act 2012, [section 11(4) and (5)](../2012/53-ngati-makino-claims-settlement-act-2012.md#DLM4062785)
 
@@ -1523,7 +1527,11 @@ Tapuika Claims Settlement Act 2014, [section 15(4) and (5)](../2014/15-tapuika-c
 
 Te Arawa Lakes Settlement Act 2006, [section 15(4) and (5)](../2006/43-te-arawa-lakes-settlement-act-2006.md#DLM381863)
 
+Te Aupouri Claims Settlement Act 2015, [section 15(4) and (5)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576449)
+
 Te Kawerau ā Maki Claims Settlement Act 2015 [section 14(4) and (5)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055330)
+
+Te Rarawa Claims Settlement Act 2015, [section 15(4) and (5)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577551)
 
 Te Roroa Claims Settlement Act 2008, [section 13(2) and (3)](../2008/100-te-roroa-claims-settlement-act-2008.md#DLM1132448)
 
@@ -1539,6 +1547,10 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577553) of the Te Rarawa Claims Settlement Act 2015 (2015 No 79).
+- Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578451) of the NgāiTakoto Claims Settlement Act 2015 (2015 No 78).
+- Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576451) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+- Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6056026) of the Ngāti Kuri Claims Settlement Act 2015 (2015 No 76).
 - Schedule 3: amended, on 15 September 2015, by [section 15(2)](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055332) of the Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75).
 - Schedule 3: amended, on 16 December 2014, by [section 16(2)](../2014/75-ngati-haua-claims-settlement-act-2014.md#DLM5658036) of the Ngāti Hauā Claims Settlement Act 2014 (2014 No 75).
 - Schedule 3: amended, on 16 December 2014, by [section 16(2)](../2014/74-ngati-koroki-kahukura-claims-settlement-act-2014.md#DLM5541026) of the Ngāti Koroki Kahukura Claims Settlement Act 2014 (2014 No 74).
@@ -1587,6 +1599,14 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Rarawa Claims Settlement Act 2015 (2015 No 79): [section 16](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577553)
+
+NgāiTakoto Claims Settlement Act 2015 (2015 No 78): [section 16](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578451)
+
+Te Aupouri Claims Settlement Act 2015 (2015 No 77): [section 16](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576451)
+
+Ngāti Kuri Claims Settlement Act 2015 (2015 No 76): [section 16](../2015/76-ngati-kuri-claims-settlement-act-2015.md#DLM6056026)
 
 Te Kawerau ā Maki Claims Settlement Act 2015 (2015 No 75): [section 15](../2015/75-te-kawerau-a-maki-claims-settlement-act-2015.md#DLM6055332)
 
