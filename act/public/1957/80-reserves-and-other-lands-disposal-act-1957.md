@@ -2,24 +2,24 @@
 title: "Reserves and Other Lands Disposal Act 1957"
 work: "act/public/1957/80"
 number: "1957 No 80"
-assent: "1957-10-24"
+assent: "1957-10-23"
 ---
 
 <a id="DLM310281"></a>
 
 # Reserves and Other Lands Disposal Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/80/en/1993-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/80-reserves-and-other-lands-disposal-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/80/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 1993
+**Version as at:** 23 September 2015
 
 **Assent:** 24 October 1957
 
 **Commencement:** 24 October 1957
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Land Information New Zealand.
 
@@ -49,9 +49,7 @@ Be it therefore enacted as follows:
 
 (1) The vesting in Her Majesty of the land firstly described in subsection (5) is hereby cancelled, and the reservation as a site for a public garden is hereby revoked and the land is hereby declared to be a public street subject to the Municipal Corporations Act 1954, freed and discharged from all trusts, reservations, and restrictions heretofore affecting it.
 
-(2) The vesting in Her Majesty of the land secondly described in subsection (5) is hereby cancelled, and the land is hereby declared to be vested in the Corporation in trust as a reserve for a site for a public garden subject to the Reserves and Domains Act 1953:
-
-provided that no buildings or erections, other than those existing on the said land at the commencement of this Act, shall be placed upon the said land secondly described which, subject to subsection (3), shall remain otherwise an open space:
+(2) The vesting in Her Majesty of the land secondly described in subsection (5) is hereby cancelled, and the land is hereby declared to be vested in the Corporation in trust as a reserve for a site for a public garden subject to the Reserves and Domains Act 1953.
 
 (3) The Minister of Lands may, subject to such terms and conditions as he thinks fit, permit the undersurface of the said land so secondly described to be used for the construction of civic amenities but no such amenities shall disturb the surface of the said land or encroach thereon for entries or exits.
 
@@ -62,6 +60,12 @@ provided that no buildings or erections, other than those existing on the said l
 Firstly, all that area in the Otago Land District, City of Dunedin, being parts of Reserve Number 2, Town of Dunedin, containing 1 rood 25 perches and seventy-five one-hundredths of a perch, more or less: as shown on the plan marked L and S 6/1/1044, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon coloured blue (SO Plan 12279).
 
 Secondly, all that area in the Otago Land District, City of Dunedin, being Lots 1 and 2 of Reserve Number 2, Town of Dunedin, containing 2 roods and 26 perches, more or less: as shown on the plan marked L and S 6/1/1044, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon edged red (SO Plan 12279).
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2) proviso: repealed, on 23 September 2015, by [section 11](../2015/84-reserves-and-other-lands-disposal-act-2015.md#DLM1428732) of the Reserves and Other Lands Disposal Act 2015 (2015 No 84).
+
+</details>
 
 <a id="DLM310288"></a>
 
@@ -163,7 +167,7 @@ And whereas the Corporation desires to transfer the said land to the Society:
 
 Be it therefore enacted as follows:
 
-(1) Nothwithstanding anything to the contrary in the Counties Act 1956 or in any other Act, the Corporation may transfer to the Society without consideration the land described in subsection (3) freed from any trusts, reservations, or restrictions theretofore affecting the same.
+(1) Notwithstanding anything to the contrary in the Counties Act 1956 or in any other Act, the Corporation may transfer to the Society without consideration the land described in subsection (3) freed from any trusts, reservations, or restrictions theretofore affecting the same.
 
 (2) The District Land Registrar for the Land Registration District of Auckland is hereby authorised and directed to accept such documents for registration, to make such entries in the register books, and to do all such other things as may be necessary to give effect to the provisions of this section.
 
@@ -570,50 +574,23 @@ Fourthly, all that area in the Tauranga Borough, being Section 5, Block XIV, Tau
 
 As the same are shown on the plan marked L and S 9/2507, deposited in the Head Office, Department of Lands and Survey, at Wellington, and thereon edged red (SO Plan 38892).
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Reserves and Other Lands Disposal Act 1957. The reprint incorporates all the amendments to the Act as at 12 March 1993, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Reserves and Other Lands Disposal Act 1957 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Reserves and Other Lands Disposal Act 2015 (2015 No 84): [section 11](../2015/84-reserves-and-other-lands-disposal-act-2015.md#DLM1428732)
 
 Reserves and Other Lands Disposal Act 1993 (1993 No 1): [section 3(4)](../1993/1-reserves-and-other-lands-disposal-act-1993.md#DLM289868)
 
