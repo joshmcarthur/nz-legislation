@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2015-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 24 September 2015
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -263,11 +263,6 @@ This Act binds the Crown.
 
 **full-time study** means a course of study recognised as full-time by the place of education that administers it
 
-**fully funded**, in relation to claims, means that the amount of the outstanding claims liability in respect of the claims is offset by an adequate level of assets to fund the cost of those claims, having regard to—
-
-- (a) uncertainty in forecasting; and
-- (b) the objective of levy stability over time
-
 **government agency**, for the purposes of [Part 8](#DLM103414) and [section 324(4)(b)(ii)](#DLM103487), includes a government department and a Crown entity
 
 **health practitioner**—
@@ -414,7 +409,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 **place of education**—
 
 - (a) means—
-  - (i) a composite school or a secondary school as defined by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a secondary school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a secondary partnership school kura hourua or composite partnership school kura hourua (within the meaning of section 158A of the Education Act 1989); and
+  - (i) a composite school or a secondary school as defined by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a secondary school registered under [section 35A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or a secondary partnership school kura hourua or composite partnership school kura hourua (within the meaning of [section 158A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989); and
   - (ii) an institution, such as a polytechnic, teachers college, university or wananga, as defined by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
   - (iii) a registered establishment as defined by [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
 - (b) includes any other prescribed place of education
@@ -556,6 +551,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **employer** paragraph (a)(ii) amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **employer** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Employers' Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
+- Section 6(1) **fully funded**: repealed, on 24 September 2015, by [section 4](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474013) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -4156,6 +4152,63 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 </details>
 
+<a id="DLM6605704"></a>
+
+#### 166A Principles of financial responsibility in relation to Accounts
+
+(1) The cost of all claims under the levied Accounts are to be fully funded by meeting the outstanding claims liability in respect of the claims by offsetting an adequate level of assets to fund the cost of those claims.
+
+(2) When making recommendations in respect of regulations made under [section 329](#DLM103497) setting levies, the Minister must have regard to the following principles:
+
+- (a) the levies derived for each Account should meet the lifetime cost of claims in relation to injuries that occur in a particular year:
+- (b) if an Account has a deficit of funds to meet the costs described in subsection (1), or has accumulated surplus funds, that deficit or surplus should be corrected by the setting of levies at an appropriate rate for a subsequent year or years:
+- (c) large changes in levies should be avoided.
+
+<details><summary>Amendment history</summary>
+
+- Section 166A: inserted, on 24 September 2015, by [section 5](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474015) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+
+</details>
+
+<a id="DLM6605705"></a>
+
+#### 166B Funding policy statement
+
+(1) Within 12 months after the commencement of this section, the Minister must issue a funding policy statement.
+
+(2) The funding policy statement must specify—
+
+- (a) a target level or band for the funding of each Account; and
+- (b) an approach to managing deviations from the target level or band for the funding of each Account over a period of time; and
+- (c) limits (if any) on any annual levy changes for all or any of the Accounts; and
+- (d) the circumstances (if any) in which levy changes are not required.
+
+(3) The funding policy statement must be consistent with, and explain how it is consistent with, the financial responsibility principles in [section 166A](#DLM6605704).
+
+(4) The funding policy statement may prescribe specific actions for the Corporation to take to the extent that any such action is consistent with the Corporation’s functions under [section 262](#DLM103141).
+
+(5) [Sections 113](../2004/115-crown-entities-act-2004.md#DLM330361) and [114](../2004/115-crown-entities-act-2004.md#DLM330363) of the Crown Entities Act 2004 do not apply in respect of a funding policy statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 166B: inserted, on 24 September 2015, by [section 5](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474015) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+
+</details>
+
+<a id="DLM6605706"></a>
+
+#### 166C Consultation, publication, and amendment of funding policy statement
+
+(1) [Section 115(1) to (3A)](../2004/115-crown-entities-act-2004.md#DLM330364) of the Crown Entities Act 2004 applies to the making of a funding policy statement as if it were a ministerial direction.
+
+(2) The Minister must consult such persons or organisations as the Minister considers appropriate before issuing the funding policy statement.
+
+<details><summary>Amendment history</summary>
+
+- Section 166C: inserted, on 24 September 2015, by [section 5](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474015) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+
+</details>
+
 ### Work Account
 
 <details><summary>Amendment history</summary>
@@ -4313,7 +4366,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 (2) The Minister may, by notice in the *Gazette*, specify the residual amount.
 
-(3) The Minister's power under subsection (2) may be exercised only once.
+(3) *\[Repealed\]*
 
 (4) In this section, **residual amount** means the amount that—
 
@@ -4327,6 +4380,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 <details><summary>Amendment history</summary>
 
 - Section 169AA: inserted, on 3 March 2010, by [section 17](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417527) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 169AA(3): repealed, on 24 September 2015, by [section 7](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584204) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 
 </details>
 
@@ -5299,7 +5353,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (3) The Minister may, by notice in the *Gazette*, specify the residual amount.
 
-(4) The Minister's power under subsection (3) may be exercised only once.
+(4) *\[Repealed\]*
 
 (5) In this section, **residual amount** means the amount that—
 
@@ -5309,6 +5363,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 <details><summary>Amendment history</summary>
 
 - Section 215: substituted, on 3 March 2010, by [section 25](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417537) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 215(4): repealed, on 24 September 2015, by [section 8](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584205) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 
 </details>
 
@@ -5475,7 +5530,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 (2) The Minister may, by notice in the *Gazette*, specify the residual amount.
 
-(3) The Minister's power under subsection (2) may be exercised only once.
+(3) *\[Repealed\]*
 
 (4) In this section, **residual amount** means the amount that—
 
@@ -5485,6 +5540,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 <details><summary>Amendment history</summary>
 
 - Section 220A: inserted, on 3 March 2010, by [section 31](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417545) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 220A(3): repealed, on 24 September 2015, by [section 9](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584206) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 
 </details>
 
@@ -7990,7 +8046,7 @@ The Minister may not make any recommendation in respect of regulations made unde
 
 <a id="DLM104109"></a>
 
-#### 331 Consultation requirements for regulations relating to levy setting
+#### 331 Consultation and other requirements for regulations relating to levy setting
 
 (1) The Minister may not recommend the making of regulations under this Act prescribing the rates of levies unless the Minister has first received and considered a recommendation from the Corporation made in accordance with the provisions of this section.
 
@@ -8000,16 +8056,16 @@ The Minister may not make any recommendation in respect of regulations made unde
   - (i) stating that the Corporation is proposing to recommend that such regulations be made; and
   - (ii) *\[Repealed\]*
   - (iii) explaining the Corporation's proposal to recommend the making of the proposed regulations, or stating where a copy of that explanation may be obtained; and
-  - (iv) stating where copies of the Corporation's policy on fully funding outstanding claims liabilities may be obtained; and
+  - (iv) *\[Repealed\]*
   - (v) stating where copies of any actuarial valuation on which levies are based may be obtained; and
   - (vi) inviting members of the public to make written submissions on the proposed regulations; and
   - (vii) stating the last date on which the Corporation will receive written submissions on the proposed regulations (which date must be not less than 28 days after the date of the publication of the notice in the *Gazette*); and
 - (b) the Corporation considers all submissions on the proposed regulations that are received by the Corporation not later than the date stated under paragraph (a)(vii).
 
-(3) The Corporation must, before recommending to the Minister the making of regulations under this Act prescribing the rates of levies,—
+(3) The Corporation must, when recommending to the Minister the making of regulations under this Act prescribing the rates of levies, give effect to—
 
-- (a) develop a policy on fully funding the outstanding claims liability for the relevant Account; and
-- (b) have regard to that policy, in particular the funding requirements for the relevant Account, and any relevant policy direction given under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
+- (a) the funding policy statement issued under [section 166B](#DLM6605705); and
+- (b) any relevant policy direction given under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004.
 
 (4) The Corporation must, after recommending to the Minister the making of regulations under this Act prescribing the rates of levies, publish in the *Gazette*, and in a daily newspaper circulating in each of the cities of Auckland, Hamilton, Wellington, Christchurch, and Dunedin, a notice—
 
@@ -8018,14 +8074,28 @@ The Minister may not make any recommendation in respect of regulations made unde
 
 (5) Nothing in this section obliges the Minister to accept the Corporation's recommendation or prevents the Minister recommending that the regulations prescribe rates of levies different from the rates recommended by the Corporation.
 
+(5A) The Corporation must prepare a report in relation to the rates of levies prescribed.
+
+(5B) The report required by subsection (5A) must—
+
+- (a) include, without limitation,—
+  - (i) the long-term projections for the relevant Account of solvency rates, levy rates, Account balances, and the lifetime costs of claims in relation to injuries that occur in the year for which the levies apply; and
+  - (ii) the key assumptions on which the projections are based, including the assumptions made about claims numbers, trends in underlying costs, growth of the units to which levy rates apply (for example, numbers of vehicles), investment returns, and assumptions about economic conditions and rehabilitation performance; and
+- (b) be prepared in accordance with generally accepted practice within the insurance sector in New Zealand; and
+- (c) be published at the time the regulations prescribing the rates of levies are made in the *Gazette* and on an Internet site maintained by or on behalf of the Corporation.
+
 (6) The consultation procedure contained in subsection (2) constitutes a code that sets out all the obligations of the Corporation in relation to consultation over the process of recommending to the Minister that regulations be made.
 
 1998 No 114 s 409
 
 <details><summary>Amendment history</summary>
 
+- Section 331 heading: amended, on 24 September 2015, by [section 6(1)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 - Section 331(2)(a)(ii): repealed, on 11 May 2005, by [section 57](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347249) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
-- Section 331(3)(b): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
+- Section 331(2)(a)(iv): repealed, on 24 September 2015, by [section 6(2)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 331(3): replaced, on 24 September 2015, by [section 6(3)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 331(5A): inserted, on 24 September 2015, by [section 6(4)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 331(5B): inserted, on 24 September 2015, by [section 6(4)](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474019) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 
 </details>
 
@@ -8097,6 +8167,106 @@ The Governor-General may, on the recommendation of the Minister, by Order in Cou
 <details><summary>Amendment history</summary>
 
 - Section 336(1)(a): substituted, on 1 August 2008, by [section 30](../2008/46-injury-prevention-rehabilitation-and-compensation-amendment-act-2008.md#DLM1107532) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2008 (2008 No 46).
+
+</details>
+
+### Repeal of and amendments to provisions relating to residual levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+
+</details>
+
+<a id="DLM6605727"></a>
+
+#### 336A Repeal of and amendments to provisions relating to residual levies for Work Account
+
+(1) In this section, **effective date** means the earlier of—
+
+- (a) 1 April 2019; and
+- (b) a date appointed by the Minister by notice.
+
+(2) On the effective date,—
+
+- (a) in [section 167(4)(b)](#DLM101870), delete “and the purpose specified in section 169AA(1)(a)”:
+- (b) repeal [section 169AA](#DLM2793261):
+- (c) repeal [section 169(4)](#DLM101885):
+- (d) repeal [section 329(1)(m)(i)](#DLM103497).
+
+(3) On the effective date, replace [section 170(1)](#DLM101890) with:
+
+> (1) For the purpose of setting levies payable under sections 168, 168B, and 211, the Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act.
+
+(4) A notice under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+OIC LI 2015/221 2015-09-26
+
+[this Act](#DLM99493)
+
+Cl 3 of the notice: The effective date for the purposes of sections \*\*\* 336A(1)(b) \*\*\* , 336B(1)(b), and 336C(1)(b) of the Accident Compensation Act 2001 is 26 September 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 336A: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+
+</details>
+
+<a id="DLM6605729"></a>
+
+#### 336B Repeal of and amendments to provisions relating to residual levies for Motor Vehicle Account
+
+(1) In this section, **effective date** means the earlier of—
+
+- (a) 1 July 2019; and
+- (b) a date appointed by the Minister by notice.
+
+(2) On the effective date,—
+
+- (a) in [section 213(7)(b)](#DLM102817), delete “and the purpose specified in section 215(1)(a)”:
+- (b) repeal [section 215](#DLM102823):
+- (c) repeal [section 329(1)(m)(ii)](#DLM103497).
+
+(3) A notice under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+OIC LI 2015/221 2015-09-26
+
+[this Act](#DLM99493)
+
+Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), \*\*\* 336B(1)(b) \*\*\* , and 336C(1)(b) of the Accident Compensation Act 2001 is 26 September 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 336B: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+
+</details>
+
+<a id="DLM6605731"></a>
+
+#### 336C Repeal of and amendments to provisions relating to residual levies for Earners’ Account
+
+(1) In this section, **effective date** means the earlier of—
+
+- (a) 1 April 2019; and
+- (b) a date appointed by the Minister by notice.
+
+(2) On the effective date,—
+
+- (a) in [section 218(5)(b)](#DLM102831), delete “and the purpose specified in section 220A(1)(a)”:
+- (b) repeal [section 220A](#DLM2794626):
+- (c) repeal [section 329(1)(m)(iii)](#DLM103497).
+
+(3) A notice under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+OIC LI 2015/221 2015-09-26
+
+[this Act](#DLM99493)
+
+Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 336B(1)(b), and \*\*\* 336C(1)(b) \*\*\* of the Accident Compensation Act 2001 is 26 September 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 336C: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
 
 </details>
 
@@ -12842,6 +13012,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474002) (2015 No 85)
 
 [Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015](../2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md#DLM6433510) (2015 No 45)
 
