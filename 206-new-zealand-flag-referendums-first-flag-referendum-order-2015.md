@@ -10,7 +10,9 @@ gazetted: "2015-09-03"
 
 # New Zealand Flag Referendums (First Flag Referendum) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/206/en/2015-08-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/206-new-zealand-flag-referendums-first-flag-referendum-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/206/en/2015-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 September 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 31st day of August 2015
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Justice.
 
 Pursuant to [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) and [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015 and [section 21(2)](../../../act/public/2000/48-referenda-postal-voting-act-2000.md#DLM74591) of the Referenda (Postal Voting) Act 2000 as applied by [section 18(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
 
@@ -52,11 +60,13 @@ The date for the close of the first flag referendum is Friday 11 December 2015.
 
 #### 5 Alternative flag designs
 
-(1) The images of the 4 alternative flag designs that are to appear on the voting paper for the first flag referendum are the images depicted in [Part 1](#DLM6571706) of the Schedule.
+<details><summary>Amendment history</summary>
 
-(2) The official descriptions of the 4 alternative flag designs, to be used for the purposes of dictating the relevant parts of the voting paper under [section 24(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015, are set out in [Part 2](#DLM6571709) of the Schedule.
+- Clause 5: revoked, on 25 September 2015, by [section 9](../../../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601820) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
-(3) The technical specifications of the 4 alternative flag designs are set out in [Part 3](#DLM6571711) of the Schedule.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6571717"></a>
 
@@ -64,134 +74,68 @@ The date for the close of the first flag referendum is Friday 11 December 2015.
 
 [cl 5](#DLM6571713)
 
+<details><summary>Amendment history</summary>
+
+- Schedule: revoked, on 25 September 2015, by [section 10](../../../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601821) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
+
 <a id="DLM6571706"></a>
 
 ### Part 1 Images
 
-<a id="DLM6571730"></a>
+<details><summary>Amendment history</summary>
 
-##### Silver fern (black and white)
+- Schedule Part 1: revoked, on 25 September 2015, by [section 10](../../../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601821) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
-![Silver fern (black and white)](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt1g1v2.jpg) Silver fern (black and white)
+</details>
 
-<a id="DLM6571732"></a>
-
-##### Silver fern (red, white, and blue)
-
-![Silver fern (red, white and blue)](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt1g2v2.jpg) Silver fern (red, white, and blue)
-
-<a id="DLM6571734"></a>
-
-##### Koru
-
-![Koru](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt1g3v2.jpg) Koru
-
-<a id="DLM6571736"></a>
-
-##### Silver fern (black, white, and blue)
-
-![Silver fern (black, white and blue)](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt1g4v2.jpg) Silver fern (black, white, and blue)
+*\[Revoked\]*
 
 <a id="DLM6571709"></a>
 
 ### Part 2 Official descriptions
 
-<a id="DLM6571738"></a>
+<details><summary>Amendment history</summary>
 
-###### Silver fern (black and white)
+- Schedule Part 2: revoked, on 25 September 2015, by [section 10](../../../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601821) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
-The dominant feature of this flag is a black and white fern frond. The fern frond sweeps diagonally up from the bottom left corner to the top right corner of the flag. The leaves and the stem on the top side of the fern are black on a white background. The leaves and the stem on the bottom side are white on a black background.
+</details>
 
-<a id="DLM6571739"></a>
-
-###### Silver fern (red, white, and blue)
-
-The dominant feature of this flag is a white fern frond that sweeps up diagonally from the bottom left corner to the right of the top centre. The left side of the fern is on a red background. To the right of the fern, there are 4 stars, in the formation of the Southern Cross constellation, on a blue background. Each star is red with a white border and has 5 points.
-
-<a id="DLM6571740"></a>
-
-###### Koru
-
-The right half of this flag is black. At the halfway point of the flag, the black forms a koru on a white background. The black koru spirals down and to the left from the top of the flag.
-
-<a id="DLM6571741"></a>
-
-###### Silver fern (black, white, and blue)
-
-The dominant feature of this flag is a white fern frond that sweeps up diagonally from the bottom left corner to the right of the top centre. The left side of the fern is on a black background. To the right of the fern, there are 4 stars, in the formation of the Southern Cross constellation, on a blue background. Each star is red with a white border and has 5 points.
+*\[Revoked\]*
 
 <a id="DLM6571711"></a>
 
 ### Part 3 Technical specifications
 
-<a id="DLM6571742"></a>
+<details><summary>Amendment history</summary>
 
-###### Silver fern (black and white)
+- Schedule Part 3: revoked, on 25 September 2015, by [section 10](../../../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601821) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
 
-The flag proportion is 2:3 and the device on the flag is a stylised fern \[A\].
+</details>
 
-The fern device has 29 leaflets. The stem originates at the bottom of the hoist and the final leaflet finishes at the top of the fly.
-
-The leaflets and the stem on the top side of the fern device are black on a white background. The leaflets and the stem on the bottom side of the fern device are white on a black background.
-
-The colours are white (Pantone SAFE) in the areas marked “1” and black (Pantone BLACK) in the areas marked “2”.
-
-![Technical diagram showing the measurements required for accurate construction of the silver fern (black and white)](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt3g1v3.jpg) Technical diagram showing the measurements required for accurate construction of the silver fern (black and white)
-
-<a id="DLM6571744"></a>
-
-###### Silver fern (red, white, and blue)
-
-The flag proportion is 1:2 and the devices on the flag are a stylised fern \[A\] and the Southern Cross constellation \[B\].
-
-The fern device is white, has 33 leaflets, and sits within an area measuring eleven-hundred-and-eighty-five by nine-hundred eighteen-hundredths of the hoist of the flag. The background on the top side of the fern device is red. The background on the bottom side of the fern device is blue.
-
-The Southern Cross device sits within an area measuring five-hundred-and-thirty-three by six-hundred-and-ninety-one eighteen-hundredths of the fly of the flag. Each of the 4 red stars in the Southern Cross device has 5 points and a white border.
-
-The colours are white (Pantone SAFE) in the areas marked “1”, red (Pantone 186C) in the areas marked “2”, and blue (Pantone 280C) in the area marked “3”.
-
-![Technical diagram showing the measurements required for accurate construction of the silver fern (red, white and blue)](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt3g2v3.jpg) Technical diagram showing the measurements required for accurate construction of the silver fern (red, white and blue)
-
-<a id="DLM6571746"></a>
-
-###### Koru
-
-The flag proportion is 1:2 and the device on the flag is a stylised koru \[A\].
-
-The black koru device sits on a white background within an area measuring nine-hundred by nine-hundred eighteen-hundredths of the hoist of the flag.
-
-The colours are white (Pantone SAFE) in the area marked “1” and black (Pantone BLACK) in the area marked “2”.
-
-![Technical diagram showing the measurements required for accurate construction of the koru](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt3g3v3.jpg) Technical diagram showing the measurements required for accurate construction of the koru
-
-<a id="DLM6571748"></a>
-
-###### Silver fern (black, white, and blue)
-
-The flag proportion is 1:2 and the devices on the flag are a stylised fern \[A\] and the Southern Cross constellation \[B\].
-
-The fern device is white, has 33 leaflets, and sits within an area measuring eleven-hundred-and-eighty-five by nine-hundred eighteen-hundredths of the hoist of the flag. The background on the top side of the fern device is black. The background on the bottom side of the fern device is blue.
-
-The Southern Cross device sits within an area measuring five-hundred-and-thirty-three by six-hundred-and-ninety-one eighteen-hundredths of the fly of the flag. Each of the 4 red stars in the Southern Cross device has 5 points and a white border.
-
-The colours are white (Pantone SAFE) in the areas marked “1”, red (Pantone 186C) in the area marked “2”, blue (Pantone 286C) in the area marked “3”, and black (Pantone BLACK) in the area marked “4”.
-
-![Technical diagram showing the measurements required for accurate construction of the silver fern (black, white and blur)](206-new-zealand-flag-referendums-first-flag-referendum-order-2015/nzrefschpt3g4v3.jpg) Technical diagram showing the measurements required for accurate construction of the silver fern (black, white and blur)
+*\[Revoked\]*
 
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6571751"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order, which comes into force on 1 September 2015, appoints the dates for the closing of the referendum roll and for the close of the voting period for the first flag referendum. The referendum roll will close on Friday 23 October 2015. In accordance with [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the New Zealand Flag Referendums Act 2015 (the **Act**) and *[clause 4](#DLM6571715)* of this order, the voting period for the first flag referendum will start on Friday 20 November 2015 and end at 7 pm on Friday 11 December 2015.
-
-The order also prescribes the 4 alternative flag designs that will appear on the voting paper for the first flag referendum. The *[Schedule](#DLM6571717)* contains images of the 4 alternative flag designs and, for each of them, prescribes an official description and technical specifications. The official descriptions of the 4 alternative flag designs are to be used for the purposes of dictating the relevant parts of the voting paper to certain electors under [section 24(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) of the Act. If electors decide in the second flag referendum that New Zealand should have a new flag, the technical specifications for the new flag that would be inserted in Part 1 of [Schedule 1](../../../act/public/1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52255) of the Flags, Emblems, and Names Protection Act 1981 (**FENPA**) will be the relevant specifications prescribed in *[Part 3](#DLM6571711)* of the *Schedule* of this order. The image of the new flag (as depicted in *[Part 1](#DLM6571706)* of the *Schedule* of this order) would be inserted in Part 2 of Schedule 1 of FENPA.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 September 2015.
 
-This order is administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the New Zealand Flag Referendums (First Flag Referendum) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+New Zealand Flag Referendums Amendment Act 2015 (2015 No 86): [Part 2](../../../act/public/2015/86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601817)
