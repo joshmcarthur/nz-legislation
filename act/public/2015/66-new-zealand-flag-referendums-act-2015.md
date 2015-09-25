@@ -9,11 +9,19 @@ assent: "2015-08-14"
 
 # New Zealand Flag Referendums Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/66/en/2015-08-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/66-new-zealand-flag-referendums-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/66/en/2015-09-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 September 2015
 
 **Assent:** 14 August 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -58,9 +66,11 @@ The purpose of this Act is to make provision for 2 postal referendums to be held
 
 2010 No 139 [s 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
 
-Expires and is repealed 2 years after the date on which the result of the second flag or fresh referendum is declared.
+2018-03-31
 
 [New Zealand Flag Referendums Act 2015](#DLM6404956)
+
+Expires and is repealed on the close of the day that is 2 years after the date on which the result of the second flag referendum is declared. Second flag referendum results were declared on 30 March 2016.
 
 <a id="DLM6404978"></a>
 
@@ -96,7 +106,7 @@ In this Act, unless the context otherwise requires,—
 
 **option** means,—
 
-- (a) in relation to the first flag referendum, any of the 4 alternative flag designs for which a vote may be cast:
+- (a) in relation to the first flag referendum, any of the 5 alternative flag designs for which a vote may be cast:
 - (b) in relation to the second flag referendum, either of the 2 options (the current New Zealand Flag and the alternative flag design referred to in [section 14(1)(a)](#DLM6405351)) for which a vote may be cast
 
 **panel** means any panel appointed by the Minister to conduct, on behalf of the New Zealand Government, a publicity campaign or other activity in relation to a referendum or referendums
@@ -131,7 +141,7 @@ In this Act, unless the context otherwise requires,—
 
 **second flag referendum** means the referendum held under [section 10(2)](#DLM6405347)
 
-**supplementary referendum roll** has the meaning given in [section 3(1)](../2000/48-referenda-postal-voting-act-2000.md#DLM73887) of the 2000 Act and includes a partial supplementary referendum roll compiled under section 18(3)(a)
+**supplementary referendum roll** has the meaning given in [section 3(1)](../2000/48-referenda-postal-voting-act-2000.md#DLM73887) of the 2000 Act and includes a partial supplementary referendum roll compiled under [section 18(3)(a)](#DLM6405357)
 
 **voting paper** means,—
 
@@ -149,6 +159,12 @@ In this Act, unless the context otherwise requires,—
 - (e) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
 2000 No 48 [s 3](../2000/48-referenda-postal-voting-act-2000.md#DLM73887); 1997 No 13 [s 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 5 **option** paragraph (a): amended, on 25 September 2015, by [section 4](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601812) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
 
 <a id="DLM6405341"></a>
 
@@ -234,7 +250,7 @@ The Governor-General must, by Orders in Council made on the recommendation of th
 
 #### 13 Alternative flag designs
 
-(1) The Governor-General must, by Order in Council made on the recommendation of the Minister, at least 60 days before the commencement of the voting period for the first flag referendum, prescribe 4 alternative flag designs to appear on the voting paper.
+(1) The Governor-General must, by Order in Council made on the recommendation of the Minister, at least 40 days before the commencement of the voting period for the first flag referendum, prescribe 5 alternative flag designs to appear on the voting paper.
 
 (2) For each of the alternative flag designs prescribed, the Order in Council must include—
 
@@ -242,11 +258,18 @@ The Governor-General must, by Orders in Council made on the recommendation of th
 - (b) an image of the design, to be used for the purposes of subsection (3) and [section 14(1)](#DLM6405351); and
 - (c) the technical specifications of the design, including the colours, dimensions, and proportions of the design and of any shapes or images in it.
 
-(3) When producing voting papers for the first flag referendum, the Electoral Commission must ensure that the 4 alternative flag designs prescribed under subsection (1) are inserted in the spaces indicated on the form in [Schedule 1](#DLM6405459).
+(3) When producing voting papers for the first flag referendum, the Electoral Commission must ensure that the 5 alternative flag designs prescribed under subsection (1) are inserted in the spaces indicated on the form in [Schedule 1](#DLM6405459).
 
 (4) For the purposes of subsection (3), the Electoral Commission must arrange the alternative flag designs on the voting paper in random order.
 
 SR 2001/145 [r 31(5)](../../../secondary-legislation/pco-drafted/2001/145-local-electoral-regulations-2001.md#DLM55189)
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1): amended, on 25 September 2015, by [section 5(1)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601814) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+- Section 13(3): amended, on 25 September 2015, by [section 5(2)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601814) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
 
 <a id="DLM6405351"></a>
 
@@ -322,7 +345,7 @@ SR 2001/145 [r 31(5)](../../../secondary-legislation/pco-drafted/2001/145-local-
 
 #### 18 Rolls of electors
 
-(1) The following provisions of the 2000 Act apply, except to the extent specified in subsections (2) and (3), with the modifications described in this section and any other necessary modifications, to referendums conducted under this Act:
+(1) The following provisions of the [2000 Act](../2000/48-referenda-postal-voting-act-2000.md#DLM73880) apply, except to the extent specified in subsections (2) and (3), with the modifications described in this section and any other necessary modifications, to referendums conducted under this Act:
 
 - (a) [section 10(1)](../2000/48-referenda-postal-voting-act-2000.md#DLM74575):
 - (b) [Part 4](../2000/48-referenda-postal-voting-act-2000.md#DLM74578):
@@ -470,7 +493,7 @@ Every elector is qualified to vote at a referendum.
 - (a) a postage-paid envelope addressed to the Returning Officer, if the address shown against the elector's name on the Returning Officer's copy of the roll is an address in New Zealand; or
 - (b) an envelope addressed to the Returning Officer, if the address shown against the elector's name on the Returning Officer's copy of the roll is an address outside New Zealand.
 
-(2) When the Returning Officer posts under [section 22](#DLM6405363) or 23, or faxes or emails under section 24, a voting paper, the Returning Officer—
+(2) When the Returning Officer posts under [section 22](#DLM6405363) or [23](#DLM6405364), or faxes or emails under [section 24](#DLM6405365), a voting paper, the Returning Officer—
 
 - (a) must post or fax or email with it a copy of the referendum material, if any; and
 - (b) may post or fax or email with it information, in any language or languages, on how to vote and how to return the voting paper.
@@ -970,10 +993,10 @@ At the end of a hearing, the court must—
 
 (2) Every person who commits an offence against this section is liable on conviction,—
 
-- (a) if the Returning Officer, or any person employed or engaged under [section 16](#DLM6405354), or any person acting under a delegation under section 17, to imprisonment for a term not exceeding 2 years:
+- (a) if the Returning Officer, or any person employed or engaged under [section 16](#DLM6405354), or any person acting under a delegation under [section 17](#DLM6405355), to imprisonment for a term not exceeding 2 years:
 - (b) if any other person, to imprisonment for a term not exceeding 6 months.
 
-(3) Every person who commits an offence against this section is guilty of a corrupt practice for the purposes of the Electoral Act 1993, except that the maximum term of imprisonment to which the person is liable is the term specified in subsection (2) instead of the term specified in [section 224(1)(a)](../1993/87-electoral-act-1993.md#DLM310419) of that Act.
+(3) Every person who commits an offence against this section is guilty of a corrupt practice for the purposes of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518), except that the maximum term of imprisonment to which the person is liable is the term specified in subsection (2) instead of the term specified in [section 224(1)(a)](../1993/87-electoral-act-1993.md#DLM310419) of that Act.
 
 2000 No 48 [s 68](../2000/48-referenda-postal-voting-act-2000.md#DLM74661); 1997 No 13 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/13-compulsory-retirement-savings-scheme-referendum-act-1997.md)
 
@@ -1274,7 +1297,7 @@ In this subpart, unless the context otherwise requires,—
 
 #### 65 Failure to include promoter statement in referendum advertisement
 
-Every person who, in contravention of section 64, fails to include a promoter statement in a referendum advertisement is guilty of an offence and is liable on conviction to a fine not exceeding $40,000.
+Every person who, in contravention of [section 64](#DLM6405442), fails to include a promoter statement in a referendum advertisement is guilty of an offence and is liable on conviction to a fine not exceeding $40,000.
 
 2010 No 139 [ss 66(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md), [71(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/139-electoral-referendum-act-2010.md)
 
@@ -1315,7 +1338,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 - (a) prescribing forms for the purposes of this Act:
 - (b) applying, with or without modifications, for the purposes of this Act, any other provisions of the [Electoral Act 1993](../1993/87-electoral-act-1993.md#DLM307518) and any regulations made under that Act:
-- (c) applying, with or without modifications, for the purposes of this Act, any other provisions of the 2000 Act and any regulations made under that Act:
+- (c) applying, with or without modifications, for the purposes of this Act, any other provisions of the [2000 Act](../2000/48-referenda-postal-voting-act-2000.md#DLM73880) and any regulations made under that Act:
 - (d) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 2000 No 48 [s 80](../2000/48-referenda-postal-voting-act-2000.md#DLM74676)
@@ -1353,7 +1376,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (2) In the Long Title, replace “**to declare the New Zealand Ensign to be the New Zealand Flag**” with “**to prescribe the New Zealand Flag**”.
 
-(3) In section 2, insert in its appropriate alphabetical order:
+(3) In [section 2](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51363), insert in its appropriate alphabetical order:
 
 > **1902 Flag** means the flag depicted in Schedule 1A
 
@@ -1404,12 +1427,12 @@ The Governor-General may from time to time, by Order in Council, make regulation
 
 (9) In [section 11(2)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52211), replace “Schedule 1” with “Part 2 of Schedule 1”.
 
-(10) Replace [Schedule 1](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52255) with the new Schedules 1 and 1A set out in Schedule 5 of this Act.
+(10) Replace [Schedule 1](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52255) with the new Schedules 1 and 1A set out in [Schedule 5](#DLM6405525) of this Act.
 
-(11) In Schedule 1 (as substituted by this Act),—
+(11) In [Schedule 1](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52255) (as substituted by this Act),—
 
-- (a) in Part 1, in the space indicated by the words “\[*Insert description*\]”, insert in place of those words the technical specifications of the flag design that gained the greatest number of votes in the second flag referendum, as those specifications were first prescribed under section 13(2)(c); and
-- (b) in Part 2, in the space indicated by the words “\[*Insert image*\]”, insert in place of those words the image of the flag design that gained the greatest number of votes in the second flag referendum, as that image was first prescribed under section 13(2)(b).
+- (a) in [Part 1](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51399), in the space indicated by the words “\[*Insert description*\]”, insert in place of those words the technical specifications of the flag design that gained the greatest number of votes in the second flag referendum, as those specifications were first prescribed under [section 13(2)(c)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52216); and
+- (b) in [Part 2](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52213), in the space indicated by the words “\[*Insert image*\]”, insert in place of those words the image of the flag design that gained the greatest number of votes in the second flag referendum, as that image was first prescribed under [section 13(2)(b)](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52216).
 
 (12) In [Schedule 2](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM52257), repeal Part A.
 
@@ -1451,7 +1474,13 @@ For the purposes of [section 58(2)](../1992/89-ship-registration-act-1992.md#DLM
 
 [s 10(1)](#DLM6405347)
 
-![Voting paper for the first flag referendum](66-new-zealand-flag-referendums-act-2015/nzflagg1.jpg)
+<details><summary>Amendment history</summary>
+
+- Schedule 1: replaced, on 25 September 2015, by [section 6](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601815) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
+
+![Voting paper for first flag referendum](66-new-zealand-flag-referendums-act-2015/nzflagg1v2.jpg) Voting paper for first flag referendum
 
 <a id="DLM6405461"></a>
 
@@ -1459,7 +1488,7 @@ For the purposes of [section 58(2)](../1992/89-ship-registration-act-1992.md#DLM
 
 [s 10(2)](#DLM6405347)
 
-![Voting paper for the second flag referendum](66-new-zealand-flag-referendums-act-2015/nzflagg3.jpg)
+![Voting paper for the second flag referendum](66-new-zealand-flag-referendums-act-2015/nzflagg3v2.jpg)
 
 <a id="DLM6405463"></a>
 
@@ -1783,6 +1812,12 @@ In carrying out the operations in [Part 1](#DLM6405485) of this schedule, do not
 
 ##### *Example 1: not unique*
 
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 25 September 2015, by [section 7(1)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601816) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
+
 <a id="DLM6405503"></a>
 
 #### 12
@@ -1795,6 +1830,7 @@ A voting paper that expresses these preferences—
 | Option B | 2 |  |
 | Option C | 3 |  |
 | Option D | 2 | Not unique |
+| Option E | 4 |  |
 
 generates the following preferences for the purposes of counting votes:
 
@@ -1803,11 +1839,24 @@ generates the following preferences for the purposes of counting votes:
 | First preference | Option A |
 | Second preference | None |
 | Third preference | None |
-| Fourth preference | None. |
+| Fourth preference | None |
+| Fifth preference | None |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 12: replaced, on 25 September 2015, by [section 7(1)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601816) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
 
 <a id="DLM6405506"></a>
 
 ##### *Example 2: not consecutive*
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 25 September 2015, by [section 7(1)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601816) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
 
 <a id="DLM6405507"></a>
 
@@ -1821,6 +1870,7 @@ A voting paper that expresses these preferences—
 | Option B | 4 | Not consecutive |
 | Option C | 5 |  |
 | Option D | 2 |  |
+| Option E | 6 |  |
 
 generates the following preferences for the purposes of counting votes:
 
@@ -1829,7 +1879,14 @@ generates the following preferences for the purposes of counting votes:
 | First preference | Option A |
 | Second preference | Option D |
 | Third preference | None |
-| Fourth preference | None. |
+| Fourth preference | None |
+| Fifth preference | None |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 13: replaced, on 25 September 2015, by [section 7(1)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601816) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
 
 <a id="DLM6405510"></a>
 
@@ -1861,7 +1918,7 @@ Allocate a unique pseudo-random whole number (a **PRN**) for each option at each
 
 To generate PRNs, calculate x, y, and z using the following formulas:
 
-x = 9
+x = 10
 
 y = 1
 
@@ -1872,6 +1929,12 @@ where—
 *v* is the total number of valid voting papers
 
 *rem* is the remainder operator such that a rem b gives the remainder of dividing whole number a by whole number b.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 16 formula: amended, on 25 September 2015, by [section 7(2)](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601816) of the New Zealand Flag Referendums Amendment Act 2015 (2015 No 86).
+
+</details>
 
 <a id="DLM6405518"></a>
 
@@ -1949,20 +2012,20 @@ For the second and subsequent stages in the counting, repeat the step in [clause
 >
 > ![Former New Zealand Flag (New Zealand Blue Ensign)](66-new-zealand-flag-referendums-act-2015/nzflagg4.jpg)
 
-**Legislative history**
+**Reprints notes**
 
-2015-03-09 Introduction (Bill 8–1)
+### 1 General
 
-2015-03-12 First reading and referral to Justice and Electoral Committee
+This is a reprint of the New Zealand Flag Referendums Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-06-29 Reported from Justice and Electoral Committee (Bill 8–2)
+### 2 Legal status
 
-2015-07-28 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-08-11 Committee of the whole House
+### 3 Editorial and format changes
 
-2015-08-13 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2015-08-14 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+New Zealand Flag Referendums Amendment Act 2015 (2015 No 86): [Part 1](86-new-zealand-flag-referendums-amendment-act-2015.md#DLM6601809)
