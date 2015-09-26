@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2015-09-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2015-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 September 2015
+**Version as at:** 26 September 2015
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -226,7 +226,7 @@ This Act binds the Crown.
 
 - (a) means a person, other than a person acting for an employer as a PAYE intermediary as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, who pays, or is liable to pay,—
   - (i) any amount that, in relation to any other person, is treated as income from employment, as defined in paragraph (a) of the definition of income from employment in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; and
-  - (ii) any salary, wages, or other  income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; but
+  - (ii) any salary, wages, or other income to which [section RD 3(2) to (4)](../2007/97-income-tax-act-2007.md#DLM1519941) of the Income Tax Act 2007 applies; but
 - (b) does not include, for the purpose of [Part 6](#DLM101861), a person who is an employer solely by reason of any of [section RD 5(1)(b)(iii), (6)(b), or (c)](../2007/97-income-tax-act-2007.md#DLM1519947) of the Income Tax Act 2007
 
 **employment**—
@@ -4248,13 +4248,14 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 (4) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies payable under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) to provide for or, to the extent that it is necessary, to provide separately for,—
 
 - (a) the purposes of subsection (3)(a) to (d) and (f) to (h):
-- (b) the purposes of subsection (3)(e), (f), and (h) and the purpose specified in [section 169AA(1)(a)](#DLM2793261).
+- (b) the purposes of subsection (3)(e), (f), and (h).
 
 (5) Those regulations may also relate to the same or different prescribed periods.
 
 <details><summary>Amendment history</summary>
 
 - Section 167: substituted, on 3 March 2010, by [section 15](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417524) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 167(4)(b): amended, on 26 September 2015, by [section 336A(2)(a)](#DLM6605727).
 
 </details>
 
@@ -4339,10 +4340,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 (3) The systems referred to in subsection (2) may include no-claims bonuses, higher or lower levies, and claim thresholds.
 
-(4) None of the following applies, or can be made to apply, to the portion of the levies payable under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) that is necessary to achieve the purpose specified in [section 169AA(1)(a)](#DLM2793261):
-
-- (a) any of the systems referred to in subsection (2):
-- (b) [section 175](#DLM102418).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
@@ -4351,7 +4349,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 - Section 169(1)(b): amended, on 3 March 2010, by [section 16(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 169(2): substituted, on 3 March 2010, by [section 16(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 169(3): added, on 3 March 2010, by [section 16(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 169(4): added, on 3 March 2010, by [section 16(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417526) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 169(4): repealed, on 26 September 2015, by [section 336A(2)(c)](#DLM6605727).
 
 </details>
 
@@ -4359,30 +4357,13 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 #### 169AA Basis on which funds to be calculated
 
-(1) The extent of funds to be derived from levies under [sections 168](#DLM101876), [168A](#DLM101878), and [168B](#DLM101883) is to be calculated to achieve the following purposes:
-
-- (a) the residual amount is to be completely paid off or funded no later than 31 March 2019:
-- (b) the cost of all claims under the Work Account is fully funded.
-
-(2) The Minister may, by notice in the *Gazette*, specify the residual amount.
-
-(3) *\[Repealed\]*
-
-(4) In this section, **residual amount** means the amount that—
-
-- (a) is specified by the Minister; and
-- (b) represents, among other things, as at 30 June 2009, the sum of—
-  - (i) the estimated value of the outstanding claims liability for the Residual Claims Account (minus the value of any accrued assets); and
-  - (ii) the estimated value of the Corporation's potential liability (minus the value of any accrued assets) in respect of future claims for cover for personal injury caused by work-related gradual process, disease, or infection by persons who,—
-    - (A) before 1 July 1999, may have been exposed to a particular property or characteristic of their employment tasks or environment that causes, or contributes to the cause of, the personal injury; but
-    - (B) by 30 June 2009, have not suffered the personal injury.
-
 <details><summary>Amendment history</summary>
 
-- Section 169AA: inserted, on 3 March 2010, by [section 17](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417527) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 169AA(3): repealed, on 24 September 2015, by [section 7](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584204) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 169AA: repealed, on 26 September 2015, by [section 336A(2)(b)](#DLM6605727).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM101888"></a>
 
@@ -4407,10 +4388,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 #### 170 Classification of industries or risks
 
-(1) The Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act for the following purposes:
-
-- (a) setting levies payable under [sections 168](#DLM101876), [168B](#DLM101883), and [211](#DLM102814):
-- (b) setting those levies to include a portion that is necessary to achieve the purpose specified in [section 169AA(1)(a)](#DLM2793261).
+(1) For the purpose of setting levies payable under [sections 168](#DLM101876), [168B](#DLM101883), and [211](#DLM102814), the Corporation must classify an employer and a self-employed person in an industry or risk class that most accurately describes their activity, being an industry or risk class set out in regulations made under this Act.
 
 (2) If an employer is engaged in 2 or more activities, the Corporation must classify all the employer's employees in the classification unit for whichever of those activities attracts the highest levy rate under the regulations.
 
@@ -4446,7 +4424,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 
 <details><summary>Amendment history</summary>
 
-- Section 170(1): substituted, on 3 March 2010, by [section 18(1)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417530) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 170(1): replaced, on 26 September 2015, by [section 336A(3)](#DLM6605727).
 - Section 170(3): amended, on 22 October 2003, by [section 4](../2003/80-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2003.md#DLM217616) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2003 (2003 No 80).
 - Section 170(4): substituted, on 1 April 2007, by [section 8(2)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 170(4A): inserted, on 1 April 2007, by [section 8(2)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405296) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
@@ -5279,7 +5257,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 (7) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies (except the Motorcycle Safety levy) to provide for or, to the extent that it is necessary, to provide separately for,—
 
 - (a) the purposes of subsection (5)(a), (b), (c), and (d):
-- (b) the purposes of subsection (5)(ba), (c), and (d) and the purpose specified in [section 215(1)(a)](#DLM102823).
+- (b) the purposes of subsection (5)(ba), (c), and (d).
 
 1998 No 114 s 291
 
@@ -5296,6 +5274,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 - Section 213(5)(ba): inserted, on 3 March 2010, by [section 23(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 213(6): substituted, on 3 March 2010, by [section 23(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 213(7): added, on 3 March 2010, by [section 23(4)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417535) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 213(7)(b): amended, on 26 September 2015, by [section 336B(2)(a)](#DLM6605729).
 
 </details>
 
@@ -5344,28 +5323,13 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 #### 215 Basis on which funds to be calculated
 
-(1) The extent of funds to be derived under [section 213(2)](#DLM102817) is to be calculated to achieve the following purposes:
-
-- (a) the residual amount is to be completely paid off or funded no later than 30 June 2019:
-- (b) the cost of all claims under the Motor Vehicle Account is to be fully funded.
-
-(2) Subsection (1) does not apply to the Motorcycle Safety levy.
-
-(3) The Minister may, by notice in the *Gazette*, specify the residual amount.
-
-(4) *\[Repealed\]*
-
-(5) In this section, **residual amount** means the amount that—
-
-- (a) is specified by the Minister; and
-- (b) represents, among other things, as at 30 June 2009, the estimated value of the outstanding claims liability for the Motor Vehicle Account (minus the value of any accrued assets) in respect of the claims described in [section 213(5)(ba)](#DLM102817).
-
 <details><summary>Amendment history</summary>
 
-- Section 215: substituted, on 3 March 2010, by [section 25](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417537) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 215(4): repealed, on 24 September 2015, by [section 8](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584205) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 215: repealed, on 26 September 2015, by [section 336B(2)(b)](#DLM6605729).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102824"></a>
 
@@ -5471,7 +5435,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 (5) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies to provide for or, to the extent that it is necessary, to provide separately for,—
 
 - (a) the purposes of subsection (4)(a) to (e), (f), and (g):
-- (b) the purposes of subsection (4)(ea), (f), and (g) and the purpose specified in [section 220A(1)(a)](#DLM2794626).
+- (b) the purposes of subsection (4)(ea), (f), and (g).
 
 1998 No 114 s 282
 
@@ -5482,6 +5446,7 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 - Section 218(4)(b): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 218(4)(ea): inserted, on 3 March 2010, by [section 28(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417542) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 218(5): substituted, on 3 March 2010, by [section 28(3)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417542) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 218(5)(b): amended, on 26 September 2015, by [section 336C(2)(a)](#DLM6605731).
 
 </details>
 
@@ -5523,26 +5488,13 @@ A self-employed person who purchases weekly compensation under [section 209](#DL
 
 #### 220A Basis on which funds to be calculated
 
-(1) The extent of funds to be derived from levies under [section 219](#DLM102835) is to be calculated to achieve the following purposes:
-
-- (a) the residual amount is to be completely paid off or funded no later than 31 March 2019:
-- (b) the cost of all claims under the Earners' Account is to be fully funded by levies.
-
-(2) The Minister may, by notice in the *Gazette*, specify the residual amount.
-
-(3) *\[Repealed\]*
-
-(4) In this section, **residual amount** means the amount that—
-
-- (a) is specified by the Minister; and
-- (b) represents, among other things, as at 30 June 2009, the estimated value of the outstanding claims liability for the Earners' Account (minus the value of any accrued assets) in respect of the claims described in [section 218(4)(ea)](#DLM102831).
-
 <details><summary>Amendment history</summary>
 
-- Section 220A: inserted, on 3 March 2010, by [section 31](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417545) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 220A(3): repealed, on 24 September 2015, by [section 9](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584206) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 220A: repealed, on 26 September 2015, by [section 336C(2)(b)](#DLM6605731).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM102837"></a>
 
@@ -7993,9 +7945,9 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
   - (i) [section 216(1)](#DLM102824); or
   - (ii) [section 216(2)](#DLM102824):
 - (m) setting, in relation to a prescribed period, a portion of the Work Account, the Motor Vehicle Account, or the Earners' Account that is necessary to achieve,—
-  - (i) in the case of the Work Account, the purpose specified in [section 169AA(1)(a)](#DLM2793261); and
-  - (ii) in the case of the Motor Vehicle Account, the purpose specified in [section 215(1)(a)](#DLM102823); and
-  - (iii) in the case of the Earners' Account, the purpose specified in [section 220A(1)(a)](#DLM2794626):
+  - (i) *\[Repealed\]*
+  - (ii) *\[Repealed\]*
+  - (iii) *\[Repealed\]*
 - (ma) prescribing the manner of payment of the Motorcycle Safety levy for the purposes of [section 217(3)](#DLM102826):
 - (n) prescribing classes of levy payers for the purposes of the Treatment Injury Account:
 - (o) prescribing exempt amounts of levy for the purpose of [section 244](#DLM103106), which amounts may differ depending on whether the amount invoiced is for—
@@ -8021,6 +7973,9 @@ For the purposes of [Part 5](#DLM101816), the Governor-General may, on the recom
 - Section 329(1)(k): substituted, on 28 June 2003, by [section 12](../2003/29-injury-prevention-rehabilitation-and-compensation-amendment-act-2003.md#DLM198342) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2003 (2003 No 29).
 - Section 329(1)(l): substituted, on 3 March 2010, by [section 45(5)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(m): substituted, on 3 March 2010, by [section 45(6)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 329(1)(m)(i): repealed, on 26 September 2015, by [section 336A(2)(d)](#DLM6605727).
+- Section 329(1)(m)(ii): repealed, on 26 September 2015, by [section 336B(2)(c)](#DLM6605729).
+- Section 329(1)(m)(iii): repealed, on 26 September 2015, by [section 336C(2)(c)](#DLM6605731).
 - Section 329(1)(ma): inserted, on 3 March 2010, by [section 45(6)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417565) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 329(1)(n): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 329(1)(o): added, on 1 April 2006, by [section 56(2)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347248) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -8209,6 +8164,7 @@ Cl 3 of the notice: The effective date for the purposes of sections \*\*\* 336A(
 <details><summary>Amendment history</summary>
 
 - Section 336A: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 336A(1)(b): 26 September 2015 appointed as the effective date, on 26 September 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716) of the Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221).
 
 </details>
 
@@ -8238,6 +8194,7 @@ Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 
 <details><summary>Amendment history</summary>
 
 - Section 336B: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 336B(1)(b): 26 September 2015 appointed as the effective date, on 26 September 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716) of the Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221).
 
 </details>
 
@@ -8267,6 +8224,7 @@ Cl 3 of the notice: The effective date for the purposes of sections 336A(1)(b), 
 <details><summary>Amendment history</summary>
 
 - Section 336C: inserted, on 24 September 2015, by [section 10](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6584207) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 336C(1)(b): 26 September 2015 appointed as the effective date, on 26 September 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716) of the Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221).
 
 </details>
 
@@ -9538,7 +9496,7 @@ The claimant and the Corporation may agree to modify the plan from time to time,
 
 In [clauses 13 to 23](#DLM104594),—
 
-**aid**  or **appliance** means any item likely to assist in restoring a claimant to independence
+**aid** or **appliance** means any item likely to assist in restoring a claimant to independence
 
 **attendant care**—
 
@@ -13013,6 +12971,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221): [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716)
+
 [Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474002) (2015 No 85)
 
 [Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015](../2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md#DLM6433510) (2015 No 45)
@@ -13105,6 +13065,6 @@ Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 200
 
 New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84): section 77
 
-Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [section 397](#DLM104533)
+Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49): [sections 336A–336C](#DLM6605727), [397](#DLM104533)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942)
