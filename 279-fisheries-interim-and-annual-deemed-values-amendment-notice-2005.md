@@ -10,9 +10,19 @@ gazetted: "2005-09-30"
 
 # Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/279/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/279-fisheries-interim-and-annual-deemed-values-amendment-notice-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/279/en/2015-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Ministry of Fisheries.
+**Version as at:** 29 September 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005: revoked, on 29 September 2015, pursuant to [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+
+</details>
 
 Pursuant to [section 75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539) of the Fisheries Act 1996, the Minister of Fisheries gives the following notice.
 
@@ -41,8 +51,6 @@ This notice comes into force on 30 September 2005.
 > - (a) the amounts per kilogram specified in the third column of Schedule 1 in the case of the following stocks:
 >   - (i) all stocks of anchovy, blue shark, cardinal fish, frostfish, garfish, ghost shark, green-lipped mussel, leatherjacket, lookdown dory, mako shark, moonfish, paddle crab, pale ghost shark, parore, pilchard, porae, porbeagle shark, Ray's bream, ribaldo, rough skate, ruby fish, sea perch, smooth skate, spiny dogfish, sprat, trumpeter, white warehou, and yellow-eyed mullet:
 >   - (ii) the individual stocks ELE 3, ELE 5, JDO 7, SCH 2, SPO 2, STA 1, STA 2, SWA 3, SWA 4, and TRE 2:
-
-.
 
 <a id="DLM353957"></a>
 
@@ -160,8 +168,20 @@ This notice, which comes into force on 30 September 2005, amends the [Fisheries 
 - inserting a new clause 7A, which specifies that, for the purposes of the fishing year commencing on 1 October 2005 and all subsequent fishing years commencing on 1 October, the interim and annual deemed values specified in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) of the principal notice, and the Chatham Islands deemed values specified in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) of the principal notice are exclusive of goods and services tax. However, new clause 7A does not apply to any fishing years that commence on 1 February or 1 April (*[clause 4](#DLM353957)*):
 - decreasing the existing interim or annual deemed values for fishstocks BYX 1, ELE 3, ELE 5, HPB 3, JMA 3, RSK 1, RSK 3, STA 8, TAR 4, and the Chatham Islands deemed values for fishstocks SPE 4 and TAR 4, and increasing the existing annual deemed value for fishstock SNA 8 (*[clauses 5](#DLM353959)* and *[6](#DLM353960)* and *[Schedules 1](#DLM353961)* and *[2](#DLM353963)*).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 September 2005.
 
-This notice is administered by the Ministry of Fisheries.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Interim and Annual Deemed Values) Amendment Notice 2005 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
