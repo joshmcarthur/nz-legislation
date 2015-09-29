@@ -10,9 +10,19 @@ gazetted: "2006-03-30"
 
 # Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/82/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/82-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/82/en/2015-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered in the Ministry of Fisheries.
+**Version as at:** 29 September 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2006: revoked, on 29 September 2015, pursuant to [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+
+</details>
 
 Pursuant to section [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), the Minister of Fisheries gives the following notice.
 
@@ -61,6 +71,20 @@ This notice, which comes into force on 1 April 2006, amends the [Fisheries (Inte
 
 The amendment provides that, for the purposes of the fishing year commencing on 1 April 2006 and all subsequent fishing years commencing on 1 April, the interim and annual deemed values specified in the Schedule of the principal notice are exclusive of goods and services tax.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 March 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2006 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
