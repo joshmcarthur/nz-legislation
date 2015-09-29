@@ -10,9 +10,19 @@ gazetted: "2007-09-27"
 
 # Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/282/en/2007-11-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/282-fisheries-interim-and-annual-deemed-values-amendment-notice-no-2-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/282/en/2015-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This notice is administered by the Ministry of Fisheries.
+**Version as at:** 29 September 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007: revoked, on 29 September 2015, pursuant to [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+
+</details>
 
 Pursuant to section 75 of the Fisheries Act 1996, the Minister of Fisheries, after consultation in accordance with section 75A of that Act, gives the following notice.
 
@@ -54,8 +64,6 @@ Clause 6 is amended by revoking paragraph (a) and substituting the following par
 >   - (i) all stocks of anchovy, blue shark, cardinal fish, frostfish, garfish, ghost shark, green-lipped mussel, knobbed whelk, leatherjacket, lookdown dory, mako shark, moonfish, paddle crab, pale ghost shark, parore, pilchard, porae, porbeagle shark, prawn killer, Ray's bream, ribaldo, rough skate, ruby fish, sea perch, smooth skate, spiny dogfish, sprat, swordfish, trumpeter, and yellow-eyed mullet:
 >   - (ii) the individual stocks ELE3, ELE5, SCH2, STA1, STA2, WWA1, WWA2, WWA5B, WWA8, WWA9, and WWA10:
 > - (ab) in the case of stocks specified in Schedule 1A, the amounts per kilogram specified for those stocks in the third column of that schedule for the appropriate level of catch specified in the second column of that schedule:
-
-.
 
 <a id="DLM973217"></a>
 
@@ -217,9 +225,23 @@ This notice, which takes effect on 1 October 2007, sets new interim and annual d
 
 Worthy of note are—
 
-- • deemed values are set for prawn killer stocks, which enter the quota management system on 1 October 2007:
-- • the new *clause 6(ab)* and *Schedule 1A* provide for a system of differential deemed values whereby the annual deemed values for certain stocks may vary in the manner specified for the particular stock according to the level of catch in excess of a fisher's annual catch entitlement.
+- deemed values are set for prawn killer stocks, which enter the quota management system on 1 October 2007:
+- the new *clause 6(ab)* and *Schedule 1A* provide for a system of differential deemed values whereby the annual deemed values for certain stocks may vary in the manner specified for the particular stock according to the level of catch in excess of a fisher's annual catch entitlement.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Fisheries (Interim and Annual Deemed Values) Amendment Notice (No 2) 2007 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
