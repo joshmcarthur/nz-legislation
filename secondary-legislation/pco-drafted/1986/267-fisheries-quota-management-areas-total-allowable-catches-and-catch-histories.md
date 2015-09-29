@@ -10,9 +10,9 @@ gazetted: "1986-09-19"
 
 # Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2014-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/267/en/2015-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2014
+**Version as at:** 29 September 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -64,7 +64,13 @@ In this notice, unless the context otherwise requires, all references to named f
 
 #### 4 Total allowable catches
 
-The total allowable catch for each quota management area in respect of each species or class of fish is hereby specified to be that stated in the final column of [Schedule 1](#DLM116150) against the quota management area for the species or class of fish.
+<details><summary>Amendment history</summary>
+
+- Clause 4: revoked, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM116149"></a>
 
@@ -81,315 +87,287 @@ The total allowable catch for each quota management area in respect of each spec
 
 ## Schedule 1 Fish subject to quota management system
 
-[cls 3](#DLM116145), [4](#DLM116148)
-
-| **Species or classes of fish** |  | **Quota management areas**<br>**Names** |  |  | **Reference numbers** | **Total allowable catches**<br>**(greenweight tonnes)** |
-| --- | --- | --- | --- | --- | --- | --- |
-| Alfonsino (*Beryx splendens* and *Beryx decadactylus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 300 |
-|  |  | B | Central (East) |  | 2 | 1 480 |
-|  |  | C | Central (Egmont) |  | 8 | 20 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 30 |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 1 000 |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Barracouta (*Thyrsites atun*) |  | A | Auckland (East), Central (East), and South-East (Coast) combined |  | 1, 2, 3 | 11 000 |
-|  |  | B | Auckland (West), Central (Egmont), and Challenger/Central (Plateau) |  | 7, 8, 9 | 10 510 |
-|  |  | C | South-East (Chatham Rise) |  | 4 | 3 010 |
-|  |  | D | Southland and Sub-Antarctic |  | 5, 6 | 7 470 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Black cardinalfish (*Epigonus telescopus*) |  | A | Auckland (East) |  | 1 | 1 200 |
-|  |  | B | Central (East) |  | 2 |  |
-|  |  | C | South-East (Coast) |  | 3 | 196 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 66 |
-|  |  | E | Southland |  | 5 | 22 |
-|  |  | F | Sub-Antarctic |  | 6 | 1 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 39 |
-|  |  | H | Central (Egmont) |  | 8 | 0 |
-|  |  | I | Auckland (West) |  | 9 | 4 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| Blue cod (*Parapercis colias*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 30 |
-|  |  | B | Central (East) |  | 2 | 10 |
-|  |  | C | Central (Egmont) |  | 8 |  |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 70 |
-|  |  | E | South-East (Coast) |  | 3 | 120 |
-|  |  | F | South-East (Chatham Rise) |  | 4 | 600 |
-|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 |  |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Blue moki (*Latridopsis ciliaris*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), and Challenger/Central (Plateau) combined |  | 1, 2, 7, 8, 9 | 400 |
-|  |  | B | South-East (Coast) |  | 3 |  |
-|  |  | C | South-East (Chatham Rise) |  | 4 | 20 |
-|  |  | D | Southland and Sub-Antarctic combined |  | 5, 6 | 40 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Bluenose (*Hyperoglyphe antarctica*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |  |
-|  |  | B | Central (East) |  | 2 |  |
-|  |  | C | Central (Egmont) |  | 8 |  |
-|  |  | D | Challenger/Central (Plateau) |  | 7 |  |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |  |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Blue warehou (*Seriolella brama*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 30 |
-|  |  | B | Central (East) |  | 2 | 480 |
-|  |  | C | Central (Egmont) |  | 8 | 210 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 910 |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 2 455.500 |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Elephant fish (*Callorhinchus milii*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 10 |
-|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 | 20 |
-|  |  | C | Challenger/Central (Plateau) |  | 7 | 90 |
-|  |  | D | South-East (Coast) and South-East (Chatham Rise) combined |  | 3, 4 |  |
-|  |  | E | Southland and Sub-Antarctic |  | 5, 6 |  |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Flatfishes (*Rhombosolea plebeia; Pelotretis flavilatus; Peltorhamphus novaezeelandiae; Rhombosolea leporina; Colistium guntheri; Colistium nudipinnis; Rhombosolea retiaria; Rhombosolea tapirina*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 1 100 |
-|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 | 670 |
-|  |  | C | Challenger/Central (Plateau) |  | 7 | 1 840 |
-|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 1 430 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Freshwater eel |  |  | Nelson/Marlborough |  | ANG 11 | 40.00 |
-|  |  |  | North Canterbury |  | ANG 12 | 42.74 |
-|  |  |  | Lake Ellesmere |  | ANG 13 | 121.93 |
-|  |  |  | South Canterbury/Waitaki |  | ANG 14 | 35.10 |
-|  |  |  | Otago/Southland |  | ANG 15 | 117.66 |
-|  |  |  | West Coast |  | ANG 16 | 62.72 |
-| Frostfish (*Lepidopus caudatus*) |  | A | Auckland (East) |  | 1 | 149 |
-|  |  | B | Central (East) |  | 2 | 110 |
-|  |  | C | South-East (Coast) |  | 3 | 176 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 28 |
-|  |  | E | Southland |  | 5 | 135 |
-|  |  | F | Sub-Antarctic |  | 6 | 11 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 2 623 |
-|  |  | H | Central (Egmont) |  | 8 | 649 |
-|  |  | I | Auckland (West) |  | 9 | 138 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| Gemfish (*Rexea* spp.) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 210 |
-|  |  | B | Central (East) |  | 2 | 240 |
-|  |  | C | Central (Egmont) and Challenger/Central (Plateau) combined |  | 7, 8 | 300 |
-|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 300 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Ghost shark (*Hydrolagus novaezelandiae Hydrolagus* sp. *A*) |  | A | Auckland (East) |  | 1 | 22 |
-|  |  | B | Central (East) |  | 2 |  |
-|  |  | C | South-East (Coast) |  | 3 | 1 185 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 370 |
-|  |  | E | Southland |  | 5 | 109 |
-|  |  | F | Sub-Antarctic |  | 6 | 95 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 1 121 |
-|  |  | H | Central (Egmont) |  | 8 |  |
-|  |  | I | Auckland (West) |  | 9 | 22 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| Pale ghost shark |  | A | Auckland (East), Central (East), South-East (Coast), South-East (Chatham Rise) and Kermadec |  | 1, 2, 3, 4, 10 | 1 150 |
-|  |  | B | Southland and Sub-Antarctic |  | 5, 6 | 454 |
-|  |  | C | Challenger/Central (Plateau), Central (Egmont), Auckland (West) |  | 7, 8, 9 | 176 |
-| Grey mullet (*Mugil cephalus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 925 |
-|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 | 20 |
-|  |  | C | Challenger/Central (Plateau) |  | 7 | 20 |
-|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 30 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Red gurnard (*Chelidonichthys kumu*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 2 010 |
-|  |  | B | Central (East) |  | 2 | 610 |
-|  |  | C | Central (Egmont) |  | 8 | 510 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 |  |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |  |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Hake (*Merluccius australis*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), South-East (Coast), Southland, and Sub-Antarctic combined |  | 1, 2, 3, 5, 6, 8, 9 | 3 500 |
-|  |  | B | Challenger/Central (Plateau) |  | 7 | 7 700 |
-|  |  | C | South-East (Chatham Rise) |  | 4 | 1 800 |
-|  |  | D | Kermadec |  | 10 | 10 |
-| Hapuku (*Polyprion oxygeneios)* and Bass (*Polyprion americanus* \[= *Polyprion moeone*\]) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 360 |
-|  |  | B | Central (East) |  | 2 | 210 |
-|  |  | C | Central (Egmont) |  | 8 | 60 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 210 |
-|  |  | E | South-East (Coast) |  | 3 |  |
-|  |  | F | South-East (Chatham Rise) |  | 4 | 300 |
-|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 | 410 |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Hoki (*Macruronus novaezelandiae*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 1, 2, 3, 4, 5, 6, 7, 8, 9 |  |
-|  |  | B | Kermadec |  | 10 | 10 |
-| John dory (*Zeus faber*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 600 |
-|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 | 240 |
-|  |  | C | Challenger/Central (Plateau) |  | 7 |  |
-|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 30 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Ling (*Genypterus blacodes*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 400 |
-|  |  | B | Central (East) |  | 2 | 910 |
-|  |  | C | Challenger/Central (Plateau) and Central (Egmont) combined |  | 7, 8 |  |
-|  |  | D | South-East (Coast) |  | 3 | 2 060 |
-|  |  | E | South-East (Chatham Rise) |  | 4 | 4 200 |
-|  |  | F | Southland |  | 5 |  |
-|  |  | G | Sub-Antarctic |  | 6 | 8 505 |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Orange roughy (*Hoplostethus atlanticus*) |  | A | Auckland (East), Auckland (West), and Central (Egmont) combined |  | 1, 8, 9 | 870 |
-|  |  | B | Central (Gisborne) |  | 2A |  |
-|  |  | C | Central (Wairarapa) |  | 2B |  |
-|  |  | D | Central/Challenger/South-East (Cook Strait/Kaikoura) |  | 3A |  |
-|  |  | E | Challenger (South) |  | 7B | 1 |
-|  |  | F | Challenger (North) |  | 7A |  |
-|  |  | G | South-East (Strathallan), South-East (Chatham Rise), South-East (Otago)/Southland, and Sub-Antarctic combined |  | 3B, 4, 5A, 6 |  |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Oreos (*Allocyttus* spp.; *Pseudocyttus maculatus*; *Neocyttus rhomboidalis*) |  | A | Auckland (East), Central (Gisborne), Central (Wairarapa), South-East (Otago/Southland), Challenger (North), Challenger (South), Central (Egmont), and Auckland (West) combined |  | 1, 2A, 2B, 5A, 7A, 7B, 8, 9 | 2 500 |
-|  |  | B | Central, Challenger, South-East (Cook Strait/Kaikoura), and South-East (Strathallen) combined |  | 3A, 3B |  |
-|  |  | C | South-East (Chatham Rise) |  | 4 | 7 000 |
-|  |  | D | Sub-Antarctic |  | 6 | 6 000 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Paua (*Haliotis iris; Haliotis australis* but not *Haliotis virginea*) |  | A | Auckland |  | PAU 1 | 1 |
-|  |  | B | Central |  | PAU 2 | 100 |
-|  |  | C | South-East (Kaikoura Coast) |  | PAU 3 | 57 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 261 |
-|  |  | E | Fiordland, Stewart Island, Southland, and Otago |  | PAU 5A | 148.983 |
-|  |  |  |  |  | PAU 5B | 90 |
-|  |  |  |  |  | PAU 5D | 89 |
-|  |  | F | Challenger (Westland) |  | PAU 6 | 1 |
-|  |  | G | Challenger (Nelson/Marlborough) |  | PAU 7 | 187.24 |
-|  |  | H | Kermadec |  | 10 | 1 |
-| Red cod (*Pseudophycis bachus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 30 |
-|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 | 500 |
-|  |  | C | Challenger/Central (Plateau) |  | 7 | 2 940 |
-|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 4 600 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Ribaldo (*Mora moro*) |  | A | Auckland (East) |  | 1 | 121 |
-|  |  | B | Central (East) |  | 2 | 176 |
-|  |  | C | South-East (Coast) |  | 3 | 394 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 357 |
-|  |  | E | Southland |  | 5 | 52 |
-|  |  | F | Sub-Antarctic |  | 6 | 231 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 330 |
-|  |  | H | Central (Egmont) |  | 8 | 1 |
-|  |  | I | Auckland (West) |  | 9 |  |
-|  |  | J | Kermadec |  | 10 | 0 |
-| Rig (*Mustelus lenticulatus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 692 |
-|  | B | Central (East) |  | 2 |  |  |
-|  |  | C | Central (Egmont) |  | 8 | 310 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 221 |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 600 |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Rubyfish (*Plagiogeneion rubiginosum*) |  | A | Auckland (East) |  | 1 | 300 |
-|  |  | B | Central (East) |  | 2 | 433 |
-|  |  | C | South-East (Coast) |  | 3 | 3 |
-|  |  | D | South-East (Chatham Rise) |  | 4 |  |
-|  |  | E | Southland |  | 5 | 0 |
-|  |  | F | Sub-Antarctic |  | 6 | 0 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 33 |
-|  |  | H | Central (Egmont) |  | 8 | 6 |
-|  |  | I | Auckland (West) |  | 9 | 19 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| School shark (*Galeorhinus galeus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 689 |
-|  |  | B | Central (East) |  | 2 | 160 |
-|  |  | C | Central (Egmont) |  | 8 | 529 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 641 |
-|  |  | E | South-East (Chatham Rise) |  | 4 | 200 |
-|  |  | F | South-East (Coast) |  | 3 | 387 |
-|  |  | G | Southland and Sub-Antarctic |  | 5, 6 | 743 |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Sea perch (*Helicolenus* spp.) |  | A | Auckland (East) |  | 1 |  |
-|  |  | B | Central (East) |  | 2 | 79 |
-|  |  | C | South-East (Coast) |  | 3 | 1 000 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 910 |
-|  |  | E | Southland |  | 5 | 36 |
-|  |  | F | Sub-Antarctic |  | 6 | 9 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 82 |
-|  |  | H | Central (Egmont) |  | 8 | 15 |
-|  |  | I | Auckland (West) |  | 9 | 6 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| Silver warehou (*Seriolella punctata*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), and Challenger/Central (Plateau) combined |  | 1, 2, 7, 8, 9 | 3 000 |
-|  |  | B | South-East (Coast) |  | 3 | 2 600 |
-|  |  | C | South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 4, 5, 6 | 3 600 |
-|  |  | D | Kermadec |  | 10 | 10 |
-| Snapper (*Pagrus auratus* \[= *Chrysophrys auratus*\]) |  | A | Auckland (East) |  | 1 | 4 500 |
-|  |  | B | Auckland (West) and Central (Egmont) combined |  | 8, 9 | 1 300 |
-|  |  | C | Challenger/Central (Plateau) |  | 7 | 200 |
-|  |  | D | Central (East) |  | 2 | 315 |
-|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 30 |
-|  |  | F | Kermadec |  | 10 | 10 |
-| Southern blue whiting (*Micromesistius australis*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland and Kermadec combined |  | SBW 1 |  |
-|  |  | B | Auckland Islands |  | SBW 6A |  |
-|  |  | C | Bounty Platform |  | SBW 6B |  |
-|  |  | D | Campbell Rise |  | SBW 6I |  |
-|  |  | E | Pukaki Rise |  | SBW 6R |  |
-| Stargazer (*Kathetostoma* spp.) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 | 21 |
-|  |  | B | Central (East) |  | 2 | 38 |
-|  |  | C | Central (Egmont) |  | 8 | 22 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 |  |
-|  |  | E | South-East (Coast) |  | 3 | 901.6 |
-|  |  | F | South-East (Chatham Rise) |  | 4 | 2 013.8 |
-|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 | 1 264 |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Tarakihi (*Nemadactylus* sp. commonly referred to as “King Tarakihi”; *Nemadactylus macropterus*) |  | A | Auckland (East) and Auckland (West) |  | 1, 9 | 1 447.483 |
-|  |  | B | Central (East) |  | 2 | 1 796 |
-|  |  | C | Central (Egmont) |  | 8 | 190 |
-|  |  | D | Challenger/Central (Plateau) |  | 7 | 930 |
-|  |  | E | South-East (Coast) |  | 3 | 1 403 |
-|  |  | F | South-East (Chatham Rise) |  | 4 | 300 |
-|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 | 140 |
-|  |  | H | Kermadec |  | 10 | 10 |
-| Trevally (*Pseudocaranx dentex* \[= *Caranx georgianus*\]) |  | A | Auckland (East) |  | 1 | 1 210 |
-|  |  | B | Central (East) |  | 2 |  |
-|  |  | C | Auckland (West), Central (Egmont), and Challenger/Central (Plateau) combined |  | 7, 8, 9 | 1 800 |
-|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 | 20 |
-|  |  | E | Kermadec |  | 10 | 10 |
-| Trumpeter (*Latris lineata*) |  | A | Auckland (East) |  | 1 | 3 |
-|  |  | B | Central (East) |  | 2 | 20 |
-|  |  | C | South-East (Coast) |  | 3 | 33 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 59 |
-|  |  | E | Southland |  | 5 | 22 |
-|  |  | F | Sub-Antarctic |  | 6 | 0 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 6 |
-|  |  | H | Central (Egmont) |  | 8 | 1 |
-|  |  | I | Auckland (West) |  | 9 | 0 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| White warehou (*Seriolella caerulea*) |  | A | Auckland (East) |  | 1 | 4 |
-|  |  | B | Central (East) |  | 2 | 73 |
-|  |  | C | South-East (Coast) |  | 3 | 583 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 330 |
-|  |  | E | Southland and Sub-Antarctic combined |  | 5, 6 | 2 617 |
-|  |  | F | *\[Revoked\]* |  |  |  |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 127 |
-|  |  | H | Central (Egmont) |  | 8 | 1 |
-|  |  | I | Auckland (West) |  | 9 | 0 |
-|  |  | J | Kermadec |  | 10 | 0 |
-| Yellow-eyed mullet (*Aldrichetta forsteri*) |  | A | Auckland (East) |  | 1 | 20 |
-|  |  | B | Central (East) |  | 2 | 2 |
-|  |  | C | South-East (Coast) |  | 3 | 8 |
-|  |  | D | South-East (Chatham Rise) |  | 4 | 0 |
-|  |  | E | Southland |  | 5 | 0 |
-|  |  | F | Sub-Antarctic |  | 6 | 0 |
-|  |  | G | Challenger/Central (Plateau) |  | 7 | 5 |
-|  |  | H | Central (Egmont) |  | 8 | 3 |
-|  |  | I | Auckland (West) |  | 9 | 30 |
-|  |  | J | Kermadec |  | 10 | 0 |
+[cl 3](#DLM116145)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: amended, on 30 September 2014 (applying on and from the first day of the fishing year starting on 1 October 2014), by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/304-fisheries-total-allowable-commercial-catch-amendment-notice-2014.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2014 (LI 2014/304).
-- Schedule 1: amended, on 30 March 2014 (applying on and from 1 April 2014), by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) of the Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014 (LI 2014/80).
-- Schedule 1: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/398-fisheries-total-allowable-commercial-catch-amendment-notice-2013.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2013 (SR 2013/398).
-- Schedule 1: amended, on 30 September 2013 (applying on and from 1 October 2013), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/398-fisheries-total-allowable-commercial-catch-amendment-notice-2013.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2013 (SR 2013/398).
-- Schedule 1: amended, on 30 September 2012 (applying on and from 1 October 2012), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/298-fisheries-total-allowable-commercial-catch-amendment-notice-2012.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2012 (SR 2012/298).
-- Schedule 1: amended, on 30 September 2012 (applying on and from 1 October 2012), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/298-fisheries-total-allowable-commercial-catch-amendment-notice-2012.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2012 (SR 2012/298).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(a)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(a)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(iii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(iv)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(b)(v)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(c)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(d)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(e)(i)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(e)(ii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2011 (applying on and from 1 October 2011), by [clause 5(e)(iii)](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025231) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011 (SR 2011/335).
-- Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
-- Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
-- Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
-- Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
-- Schedule 1: amended, on 30 September 2010 (applying on and from 1 October 2010), by [clause 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md) of the Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344).
-- Schedule 1: amended, on 31 March 2010 (applying on and from the fishing year commencing on 1 April 2010), by [clause 5](../2010/54-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2821715) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2010 (SR 2010/54).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(1)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(2)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(3)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(4)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(5)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(6)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(7)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 30 September 2009 (applying on and from 1 October 2009), by [clause 5(8)](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379220) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009 (SR 2009/274).
-- Schedule 1: amended, on 31 March 2009 (applying on and from the fishing year commencing on 1 April 2009), by [clause 5](../2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1915908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009 (SR 2009/56).
-- Schedule 1: amended, on 30 September 2008, by [clause 5(d)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
-- Schedule 1: amended, on 30 September 2008 (applying on and from the fishing year commencing on 1 October 2008), by [clause 5(e)](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641908) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008 (SR 2008/341).
+- Schedule 1 heading: amended, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+
+</details>
+
+| **Species or classes of fish** |  | **Quota management areas**<br>**Names** |  |  | **Reference numbers** |
+| --- | --- | --- | --- | --- | --- |
+| Alfonsino (*Beryx splendens* and *Beryx decadactylus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Barracouta (*Thyrsites atun*) |  | A | Auckland (East), Central (East), and South-East (Coast) combined |  | 1, 2, 3 |
+|  |  | B | Auckland (West), Central (Egmont), and Challenger/Central (Plateau) |  | 7, 8, 9 |
+|  |  | C | South-East (Chatham Rise) |  | 4 |
+|  |  | D | Southland and Sub-Antarctic |  | 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Black cardinalfish (*Epigonus telescopus*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| Blue cod (*Parapercis colias*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast) |  | 3 |
+|  |  | F | South-East (Chatham Rise) |  | 4 |
+|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 |
+|  |  | H | Kermadec |  | 10 |
+| Blue moki (*Latridopsis ciliaris*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), and Challenger/Central (Plateau) combined |  | 1, 2, 7, 8, 9 |
+|  |  | B | South-East (Coast) |  | 3 |
+|  |  | C | South-East (Chatham Rise) |  | 4 |
+|  |  | D | Southland and Sub-Antarctic combined |  | 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Bluenose (*Hyperoglyphe antarctica*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Blue warehou (*Seriolella brama*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Elephant fish (*Callorhinchus milii*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 |
+|  |  | C | Challenger/Central (Plateau) |  | 7 |
+|  |  | D | South-East (Coast) and South-East (Chatham Rise) combined |  | 3, 4 |
+|  |  | E | Southland and Sub-Antarctic |  | 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Flatfishes (*Rhombosolea plebeia; Pelotretis flavilatus; Peltorhamphus novaezeelandiae; Rhombosolea leporina; Colistium guntheri; Colistium nudipinnis; Rhombosolea retiaria; Rhombosolea tapirina*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 |
+|  |  | C | Challenger/Central (Plateau) |  | 7 |
+|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Freshwater eel |  |  | Nelson/Marlborough |  | ANG 11 |
+|  |  |  | North Canterbury |  | ANG 12 |
+|  |  |  | Lake Ellesmere |  | ANG 13 |
+|  |  |  | South Canterbury/Waitaki |  | ANG 14 |
+|  |  |  | Otago/Southland |  | ANG 15 |
+|  |  |  | West Coast |  | ANG 16 |
+| Frostfish (*Lepidopus caudatus*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| Gemfish (*Rexea* spp.) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) and Challenger/Central (Plateau) combined |  | 7, 8 |
+|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Ghost shark (*Hydrolagus novaezelandiae Hydrolagus* sp. *A*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| Pale ghost shark |  | A | Auckland (East), Central (East), South-East (Coast), South-East (Chatham Rise) and Kermadec |  | 1, 2, 3, 4, 10 |
+|  |  | B | Southland and Sub-Antarctic |  | 5, 6 |
+|  |  | C | Challenger/Central (Plateau), Central (Egmont), Auckland (West) |  | 7, 8, 9 |
+| Grey mullet (*Mugil cephalus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 |
+|  |  | C | Challenger/Central (Plateau) |  | 7 |
+|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Red gurnard (*Chelidonichthys kumu*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Hake (*Merluccius australis*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), South-East (Coast), Southland, and Sub-Antarctic combined |  | 1, 2, 3, 5, 6, 8, 9 |
+|  |  | B | Challenger/Central (Plateau) |  | 7 |
+|  |  | C | South-East (Chatham Rise) |  | 4 |
+|  |  | D | Kermadec |  | 10 |
+| Hapuku (*Polyprion oxygeneios)* and Bass (*Polyprion americanus* \[= *Polyprion moeone*\]) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast) |  | 3 |
+|  |  | F | South-East (Chatham Rise) |  | 4 |
+|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 |
+|  |  | H | Kermadec |  | 10 |
+| Hoki (*Macruronus novaezelandiae*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 1, 2, 3, 4, 5, 6, 7, 8, 9 |
+|  |  | B | Kermadec |  | 10 |
+| John dory (*Zeus faber*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 |
+|  |  | C | Challenger/Central (Plateau) |  | 7 |
+|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Ling (*Genypterus blacodes*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Challenger/Central (Plateau) and Central (Egmont) combined |  | 7, 8 |
+|  |  | D | South-East (Coast) |  | 3 |
+|  |  | E | South-East (Chatham Rise) |  | 4 |
+|  |  | F | Southland |  | 5 |
+|  |  | G | Sub-Antarctic |  | 6 |
+|  |  | H | Kermadec |  | 10 |
+| Orange roughy (*Hoplostethus atlanticus*) |  | A | Auckland (East), Auckland (West), and Central (Egmont) combined |  | 1, 8, 9 |
+|  |  | B | Central (Gisborne) |  | 2A |
+|  |  | C | Central (Wairarapa) |  | 2B |
+|  |  | D | Central/Challenger/South-East (Cook Strait/Kaikoura) |  | 3A |
+|  |  | E | Challenger (South) |  | 7B |
+|  |  | F | Challenger (North) |  | 7A |
+|  |  | G | South-East (Strathallan), South-East (Chatham Rise), South-East (Otago)/Southland, and Sub-Antarctic combined |  | 3B, 4, 5A, 6 |
+|  |  | H | Kermadec |  | 10 |
+| Oreos (*Allocyttus* spp.; *Pseudocyttus maculatus*; *Neocyttus rhomboidalis*) |  | A | Auckland (East), Central (Gisborne), Central (Wairarapa), South-East (Otago/Southland), Challenger (North), Challenger (South), Central (Egmont), and Auckland (West) combined |  | 1, 2A, 2B, 5A, 7A, 7B, 8, 9 |
+|  |  | B | Central, Challenger, South-East (Cook Strait/Kaikoura), and South-East (Strathallen) combined |  | 3A, 3B |
+|  |  | C | South-East (Chatham Rise) |  | 4 |
+|  |  | D | Sub-Antarctic |  | 6 |
+|  |  | E | Kermadec |  | 10 |
+| Paua (*Haliotis iris; Haliotis australis* but not *Haliotis virginea*) |  | A | Auckland |  | PAU 1 |
+|  |  | B | Central |  | PAU 2 |
+|  |  | C | South-East (Kaikoura Coast) |  | PAU 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Fiordland, Stewart Island, Southland, and Otago |  | PAU 5A |
+|  |  |  |  |  | PAU 5B |
+|  |  |  |  |  | PAU 5D |
+|  |  | F | Challenger (Westland) |  | PAU 6 |
+|  |  | G | Challenger (Nelson/Marlborough) |  | PAU 7 |
+|  |  | H | Kermadec |  | 10 |
+| Red cod (*Pseudophycis bachus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) and Central (Egmont) combined |  | 2, 8 |
+|  |  | C | Challenger/Central (Plateau) |  | 7 |
+|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Ribaldo (*Mora moro*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| Rig (*Mustelus lenticulatus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  | B | Central (East) |  | 2 |  |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Rubyfish (*Plagiogeneion rubiginosum*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| School shark (*Galeorhinus galeus*) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Chatham Rise) |  | 4 |
+|  |  | F | South-East (Coast) |  | 3 |
+|  |  | G | Southland and Sub-Antarctic |  | 5, 6 |
+|  |  | H | Kermadec |  | 10 |
+| Sea perch (*Helicolenus* spp.) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| Silver warehou (*Seriolella punctata*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), and Challenger/Central (Plateau) combined |  | 1, 2, 7, 8, 9 |
+|  |  | B | South-East (Coast) |  | 3 |
+|  |  | C | South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 4, 5, 6 |
+|  |  | D | Kermadec |  | 10 |
+| Snapper (*Pagrus auratus* \[= *Chrysophrys auratus*\]) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Auckland (West) and Central (Egmont) combined |  | 8, 9 |
+|  |  | C | Challenger/Central (Plateau) |  | 7 |
+|  |  | D | Central (East) |  | 2 |
+|  |  | E | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | F | Kermadec |  | 10 |
+| Southern blue whiting (*Micromesistius australis*) |  | A | Auckland (East), Auckland (West), Central (East), Central (Egmont), Challenger/Central (Plateau), South-East (Coast), South-East (Chatham Rise), Southland and Kermadec combined |  | SBW 1 |
+|  |  | B | Auckland Islands |  | SBW 6A |
+|  |  | C | Bounty Platform |  | SBW 6B |
+|  |  | D | Campbell Rise |  | SBW 6I |
+|  |  | E | Pukaki Rise |  | SBW 6R |
+| Stargazer (*Kathetostoma* spp.) |  | A | Auckland (East) and Auckland (West) combined |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast) |  | 3 |
+|  |  | F | South-East (Chatham Rise) |  | 4 |
+|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 |
+|  |  | H | Kermadec |  | 10 |
+| Tarakihi (*Nemadactylus* sp. commonly referred to as “King Tarakihi”; *Nemadactylus macropterus*) |  | A | Auckland (East) and Auckland (West) |  | 1, 9 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Central (Egmont) |  | 8 |
+|  |  | D | Challenger/Central (Plateau) |  | 7 |
+|  |  | E | South-East (Coast) |  | 3 |
+|  |  | F | South-East (Chatham Rise) |  | 4 |
+|  |  | G | Southland and Sub-Antarctic combined |  | 5, 6 |
+|  |  | H | Kermadec |  | 10 |
+| Trevally (*Pseudocaranx dentex* \[= *Caranx georgianus*\]) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | Auckland (West), Central (Egmont), and Challenger/Central (Plateau) combined |  | 7, 8, 9 |
+|  |  | D | South-East (Coast), South-East (Chatham Rise), Southland, and Sub-Antarctic combined |  | 3, 4, 5, 6 |
+|  |  | E | Kermadec |  | 10 |
+| Trumpeter (*Latris lineata*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| White warehou (*Seriolella caerulea*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland and Sub-Antarctic combined |  | 5, 6 |
+|  |  | F | *\[Revoked\]* |  |  |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+| Yellow-eyed mullet (*Aldrichetta forsteri*) |  | A | Auckland (East) |  | 1 |
+|  |  | B | Central (East) |  | 2 |
+|  |  | C | South-East (Coast) |  | 3 |
+|  |  | D | South-East (Chatham Rise) |  | 4 |
+|  |  | E | Southland |  | 5 |
+|  |  | F | Sub-Antarctic |  | 6 |
+|  |  | G | Challenger/Central (Plateau) |  | 7 |
+|  |  | H | Central (Egmont) |  | 8 |
+|  |  | I | Auckland (West) |  | 9 |
+|  |  | J | Kermadec |  | 10 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
 - Schedule 1: amended, on 30 September 2007, by[clause 4(a)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Schedule 1: amended, on 30 September 2007, by [clause 4(c)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
 - Schedule 1: amended, on 30 September 2007, by [clause 4(d)](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973186) of the Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007 (SR 2007/281).
@@ -525,25 +503,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Fisheries (Total Allowable Commercial Catch) Amendment Notice 2014 (LI 2014/304): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/304-fisheries-total-allowable-commercial-catch-amendment-notice-2014.md)
-
-Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014 (LI 2014/80): [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md)
-
-Fisheries (Total Allowable Commercial Catch) Amendment Notice 2013 (SR 2013/398): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/398-fisheries-total-allowable-commercial-catch-amendment-notice-2013.md)
-
-Fisheries (Total Allowable Commercial Catch) Amendment Notice 2012 (SR 2012/298): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/298-fisheries-total-allowable-commercial-catch-amendment-notice-2012.md)
-
-[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2011](../2011/335-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM4025223) (SR 2011/335)
-
-Fisheries (Total Allowable Commercial Catch) Amendment Notice 2010 (SR 2010/344): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/344-fisheries-total-allowable-commercial-catch-amendment-notice-2010.md)
-
-[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2010](../2010/54-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2821707) (SR 2010/54)
-
-[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 2) 2009](../2009/274-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM2379212) (SR 2009/274)
-
-[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2009](../2009/56-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1915900) (SR 2009/56)
-
-[Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice (No 3) 2008](../2008/341-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM1641900) (SR 2008/341)
+Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
 
 [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Amendment Notice 2007](../2007/281-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM973179) (SR 2007/281)
 
