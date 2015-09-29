@@ -10,15 +10,21 @@ gazetted: "2003-12-04"
 
 # Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/351/en/2015-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/351/en/2015-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2015
+**Version as at:** 29 September 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This notice is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003: revoked, on 29 September 2015, by [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211).
+
+</details>
 
 Pursuant to [section 75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539) of the Fisheries Act 1996, the Minister of Fisheries, after consultation in accordance with [section 75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of that Act, gives the following notice.
 
@@ -323,6 +329,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(1)](../2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581958)
 
 [Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003 Amendment Notice 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/53-fisheries-interim-and-annual-deemed-values-notice-no-3-2003-amendment-notice.md) (LI 2015/53)
 
