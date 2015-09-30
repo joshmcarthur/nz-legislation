@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 30 September 2015
 
 **Assent:** 15 December 1994
 
@@ -1667,7 +1667,7 @@ without infringing copyright in the literary, dramatic, musical, or artistic wor
 
 (5) In this section, **copy** includes a digital copy, but in that case [section 56C](#DLM1704636) applies as well.
 
-1962 No 3 s 21(2); Copyright, Designs and Patents Act 1988 s 41 (UK)
+1962 No 33 s 21(2); Copyright, Designs and Patents Act 1988 s 41 (UK)
 
 <details><summary>Amendment history</summary>
 
@@ -4329,7 +4329,7 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (1) An IPAP need not comply with either of the obligations in [section 122C(1)](#DLM3976083) in respect of the services it provides by way of a cellular mobile network.
 
-(2) Subsection (1) is repealed with the close of 30 September 2015 (but *see* subsection (3)(c)).
+(2) *\[Repealed\]*
 
 (3) The Governor-General may, by Order in Council made on the recommendation of the Minister, do all or any of the following:
 
@@ -4340,16 +4340,10 @@ An enforcement notice is issued on Monday, 1 March, and—
 
 (4) The powers in subsection (3) may be exercised more than once.
 
-2015-10-01
-
-[Copyright Act 1994](#DLM345633)
-
-repeal s 122S(1)
-
 <details><summary>Amendment history</summary>
 
 - Section 122S: inserted, on 1 September 2011, by [section 6](../2011/11-copyright-infringing-file-sharing-amendment-act-2011.md#DLM2764327) of the Copyright (Infringing File Sharing) Amendment Act 2011 (2011 No 11).
-- Section 122S(2): amended, on 30 September 2013, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) of the Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013 (SR 2013/336).
+- Section 122S(2): repealed, on 30 September 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) of the Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015 (LI 2015/208).
 
 </details>
 
@@ -5022,7 +5016,7 @@ If it is not possible for the person charged with executing the warrant to have 
 
 #### 134K Retention of documents
 
-(1) A copy of every written application for a search warrant or, in the case of a verbal application, the written record of the application made by the issuing officer, must be retained at the District Court at which, or the District Court that is closest to the place at which, the application was made, until,—
+(1) A copy of every written application for a search warrant or, in the case of a verbal application, the written record of the application made by the issuing officer must be retained at the District Court at which, or the District Court that is closest to the place at which, the application was made, until,—
 
 - (a) in a case where a search warrant is issued, the completion of any proceedings in respect of which the search warrant may be in issue; and
 - (b) in any other case, the expiry of 2 years after the documents were first retained by the District Court.
@@ -5592,7 +5586,7 @@ In this Part, unless the context otherwise requires,—
 - (b) includes any illicit recording within the meaning of [section 169](#DLM346805), including any illicit recording that is a copyright work sold in a country other than New Zealand by or with the licence of the owner of the copyright in the work in that country; but
 - (c) does not include—
   - (i) any other copyright work sold in a country other than New Zealand by or with the licence of the owner of the copyright in the work in that country; or
-  - (ia) any other work that is not an infringing copy within the meaning of [section 12](#DLM345914); or
+  - (ia) any other work that is not an infringing copy within the meaning of [section 12](#DLM345914).
   - (ii) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
@@ -5942,7 +5936,7 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 (3) A Customs officer to whom a document is produced for inspection may do 1 or more of the following:
 
@@ -5973,7 +5967,7 @@ to inspect that item.
   - (i) delivering it to him or her in person; or
   - (ii) posting it to the person's address or delivering it to a box at a document exchange that the person is using at the time; or
   - (iii) sending it by fax machine to a telephone number used by the person for the transmission of documents by fax; or
-  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), by transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
+  - (iv) if the person is a registered user of the JBMS (within the meaning of [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996), transmitting it by electronic means to the person in accordance with the normal procedure of operation of the JBMS in relation to that person.
 
 <details><summary>Amendment history</summary>
 
@@ -9254,6 +9248,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) (LI 2015/208)
+
 [Copyright Amendment Act 2015](../2015/11-copyright-amendment-act-2015.md#DLM6402502) (2015 No 11)
 
 Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
@@ -9263,8 +9259,6 @@ Customs and Excise (Border Processing—Trade Single Window and Duties) Amendmen
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
-
-[Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/336-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2013.md) (SR 2013/336)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
