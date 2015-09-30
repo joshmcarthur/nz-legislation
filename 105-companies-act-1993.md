@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 30 September 2015
 
 **Assent:** 28 September 1993
 
@@ -15558,7 +15558,7 @@ A liquidator of a company has power to—
 
 #### 3 Provisions concerning preferential payments to employees
 
-(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $20,340 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
+(1) The total sum to which priority is to be given under any, or all, of paragraphs (a) to (e) of [clause 1(2)](#DLM323546) must not, in the case of any one employee, exceed $22,160 or any greater amount that is prescribed under subclause (2) at the commencement of the liquidation.
 
 (2) The sum stated in subclause (1) must be adjusted as follows:
 
@@ -15580,7 +15580,7 @@ A liquidator of a company has power to—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 7 clause 3(1): amended, on 28 September 2012, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md) of the Companies (Maximum Priority Amount) Order 2012 (SR 2012/252).
+- Schedule 7 clause 3(1): $22,160 is the maximum priority amount, on 30 September 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md) of the Companies (Maximum Priority Amount) Order 2015 (LI 2015/201).
 
 </details>
 
@@ -15966,6 +15966,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Companies (Maximum Priority Amount) Order 2015 (LI 2015/201): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md)
+
 Financial Reporting Amendment Act 2014 (2015 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 [Companies Amendment Act 2014](../2014/46-companies-amendment-act-2014.md#DLM4094903) (2014 No 46)
@@ -15981,8 +15983,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
-
-Companies (Maximum Priority Amount) Order 2012 (SR 2012/252): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/252-companies-maximum-priority-amount-order-2012.md)
 
 Takeovers Amendment Act 2012 (2012 No 68): [section 10](../2012/68-takeovers-amendment-act-2012.md#DLM4444824)
 
