@@ -10,7 +10,15 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2015-09-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 30 September 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 13](../../../act/public/1996/88-fisheries-act-1996.md#DLM395507), [14](../../../act/public/1996/88-fisheries-act-1996.md#DLM395514), [20](../../../act/public/1996/88-fisheries-act-1996.md#DLM395549), [75](../../../act/public/1996/88-fisheries-act-1996.md#DLM396539), [302A](../../../act/public/1996/88-fisheries-act-1996.md#DLM4711719), and [368A](../../../act/public/1996/88-fisheries-act-1996.md#DLM400740) of the Fisheries Act 1996, the Minister for Primary Industries gives the following notice after complying with the prerequisites for publication in [sections 11](../../../act/public/1996/88-fisheries-act-1996.md#DLM395397), [12](../../../act/public/1996/88-fisheries-act-1996.md#DLM395504), 13, 14, [21](../../../act/public/1996/88-fisheries-act-1996.md#DLM395551), and [75A](../../../act/public/1996/88-fisheries-act-1996.md#DLM396542) of that Act by virtue of section 302A(4) of that Act.
 
@@ -318,8 +326,8 @@ See cl 9(2)
 | FRO5 | 135 | 135 | 0.08 | 0.15 | None |
 | FRO6 | 11 | 11 | 0.08 | 0.15 | None |
 | FRO7 | 2 625 | 2 623 | 0.08 | 0.15 | None |
-| FRO8 | 649 | 649 | 0.08 | 0.15 | None |
-| FRO9 | 140 | 138 | 0.08 | 0.15 | None |
+| FRO8 | 649 | 649 | 0.135 | 0.15 | None |
+| FRO9 | 140 | 138 | 0.135 | 0.15 | None |
 | FRO10 | 0 | 0 | 0.13 | 0.26 | None |
 | **Garfish** |  |  |  |  |  |
 | GAR1 | 55 | 25 | 0.90 | 1.80 | None |
@@ -339,7 +347,7 @@ See cl 9(2)
 | GLM9 | 278 | 180 | 3.00 | 6.00 | Standard |
 | GLM10 | 0 | 0 | 0.06 | 0.12 | None |
 | **Grey mullet** |  |  |  |  |  |
-| GMU1 | 1 125 | 925 | 0.61 | 1.21 | Standard |
+| GMU1 | 1 125 | 925 | 1.35 | 1.50 | Standard |
 | GMU2 |  | 20 | 0.61 | 1.21 | Standard |
 | GMU3 |  | 30 | 0.61 | 1.21 | Standard |
 | GMU7 |  | 20 | 0.61 | 1.21 | Standard |
@@ -370,9 +378,9 @@ See cl 9(2)
 | **Red gurnard** |  |  |  |  |  |
 | GUR1 |  | 2 010 | 0.85 | 1.70 | Standard |
 | GUR2 |  | 610 | 0.85 | 1.70 | Standard |
-| GUR3 | 1 163 | 1 100 | 0.85 | 1.70 | Standard |
+| GUR3 | 1 290 | 1 220 | 1.53 | 1.70 | Standard |
 |  |  |  | \*0.30 | \*0.60 | Standard\* |
-| GUR7 | 855 | 785 | 0.85 | 1.70 | Standard |
+| GUR7 | 919 | 845 | 1.53 | 1.70 | Standard |
 | GUR8 |  | 510 | 0.85 | 1.70 | Standard |
 | GUR10 |  | 10 | 0.62 | 1.24 | Standard |
 | **Hake** |  |  |  |  |  |
@@ -381,7 +389,7 @@ See cl 9(2)
 | HAK7 | 7 777 | 7 700 | 0.80 | 1.60 | Standard |
 | HAK10 |  | 10 | 0.59 | 1.17 | Standard |
 | **Hoki** |  |  |  |  |  |
-| HOK1 | 161 640 | 160 000 | 0.45 | 0.90 | Special |
+| HOK1 | 151 540 | 150 000 | 0.45 | 0.90 | Special |
 | HOK10 |  | 10 | 0.45 | 0.90 | Standard |
 | **Horse mussel** |  |  |  |  |  |
 | HOR1 | 14 | 4 | 0.06 | 0.12 | Special |
@@ -456,7 +464,7 @@ See cl 9(2)
 | KWH8 | 3 | 1 | 0.30 | 0.60 | None |
 | KWH9 | 3 | 1 | 0.30 | 0.60 | None |
 | **Lookdown dory** |  |  |  |  |  |
-| LDO1 | 168 | 168 | 0.21 | 0.42 | None |
+| LDO1 | 168 | 168 | 0.378 | 0.42 | None |
 | LDO3 | 614 | 614 | 0.21 | 0.42 | None |
 | LDO10 | 1 | 1 | 0.21 | 0.42 | None |
 | **Leatherjacket** |  |  |  |  |  |
@@ -512,7 +520,7 @@ See cl 9(2)
 | **Oreo (includes black, smooth, spiky, and warty oreo)** |  |  |  |  |  |
 | OEO1 | 2 500 | 2 500 | 0.39 | 0.78 | Standard |
 | OEO3A | 3 518 | 3 350 | 0.38 | 0.76 | Standard |
-| OEO4 | 7 000 | 7 000 | 0.39 | 0.78 | Standard |
+| OEO4 | 3 150 | 3 000 | 0.39 | 0.78 | Standard |
 | OEO6 |  | 6 000 | 0.39 | 0.78 | Standard |
 | OEO10 |  | 10 | 0.39 | 0.78 | Standard |
 | **Orange roughy** |  |  |  |  |  |
@@ -583,7 +591,7 @@ See cl 9(2)
 | PIL3 | 67 | 60 | 0.30 | 0.60 | Standard |
 | PIL4 | 15 | 10 | 0.30 | 0.60 | Standard |
 | PIL7 | 165 | 150 | 0.30 | 0.60 | Standard |
-| PIL8 | 80 | 65 | 0.30 | 0.60 | Standard |
+| PIL8 | 80 | 65 | 0.54 | 0.60 | Standard |
 | PIL10 | 0 | 0 | 0.30 | 0.60 | Standard |
 | **Porae** |  |  |  |  |  |
 | POR1 | 75 | 62 | 1.35 | 1.50 | Standard |
@@ -632,7 +640,7 @@ See cl 9(2)
 | RBM1 | 1 045 | 980 | 0.09 | 0.18 | None |
 | **Redbait** |  |  |  |  |  |
 | RBT1 | 20 | 19 | 0.25 | 0.50 | Standard |
-| RBT3 | 2 305 | 2 190 | 0.25 | 0.50 | Standard |
+| RBT3 | 2 305 | 2 190 | 0.45 | 0.50 | Standard |
 | RBT7 | 2 991 | 2 841 | 0.25 | 0.50 | Standard |
 | RBT10 | 0 | 0 | 0.25 | 0.50 | Standard |
 | **Rubyfish** |  |  |  |  |  |
@@ -642,7 +650,7 @@ See cl 9(2)
 | RBY4 | 19 | 18 | 0.21 | 0.42 | Standard |
 | RBY5 | 0 | 0 | 0.11 | 0.21 | None |
 | RBY6 | 0 | 0 | 0.11 | 0.21 | None |
-| RBY7 | 33 | 33 | 0.21 | 0.42 | None |
+| RBY7 | 33 | 33 | 0.378 | 0.42 | None |
 | RBY8 | 6 | 6 | 0.21 | 0.42 | None |
 | RBY9 | 19 | 19 | 0.11 | 0.21 | None |
 | RBY10 | 0 | 0 | 0.11 | 0.21 | None |
@@ -656,11 +664,11 @@ See cl 9(2)
 | RIB1 | 121 | 121 | 0.15 | 0.30 | Standard |
 | RIB2 | 176 | 176 | 0.15 | 0.30 | Standard |
 | RIB3 | 394 | 394 | 0.15 | 0.30 | Standard |
-| RIB4 | 357 | 357 | 0.15 | 0.30 | Standard |
+| RIB4 | 357 | 357 | 0.27 | 0.30 | Standard |
 | RIB5 | 52 | 52 | 0.15 | 0.30 | Standard |
 | RIB6 | 231 | 231 | 0.40 | 0.80 | Standard |
 | RIB7 | 330 | 330 | 0.40 | 0.80 | Special |
-| RIB8 | 1 | 1 | 0.15 | 0.30 | None |
+| RIB8 | 1 | 1 | 0.27 | 0.30 | Standard |
 | RIB9 | 21 | 21 | 0.15 | 0.30 | Standard |
 | RIB10 | 0 | 0 | 0.15 | 0.30 | Standard |
 | **Rough skate** |  |  |  |  |  |
@@ -671,7 +679,7 @@ See cl 9(2)
 | RSK10 | 0 | 0 | 0.15 | 0.30 | Standard |
 | **Red snapper** |  |  |  |  |  |
 | RSN1 | 140 | 124 | 2.05 | 4.09 | Standard |
-| RSN2 | 25 | 21 | 2.05 | 4.09 | Standard |
+| RSN2 | 25 | 21 | 3.681 | 4.09 | Standard |
 | RSN10 | 4 | 1 | 2.05 | 4.09 | Standard |
 | **Surf clam—triangle shell** |  |  |  |  |  |
 | SAE1 | 9 | 9 | 0.51 | 1.02 | Special |
@@ -780,9 +788,9 @@ See cl 9(2)
 | SPE10 | 0 | 0 | 0.23 | 0.45 | None |
 | **Rig** |  |  |  |  |  |
 | SPO1 | 752.064 | 692 | 0.85 | 1.70 | Standard |
-| SPO2 | 130 | 108 | 1.50 | 3.00 | Special |
+| SPO2 | 130 | 108 | 2.70 | 3.00 | Special |
 | SPO3 | 710 | 600 | 0.85 | 1.70 | Standard |
-| SPO7 | 270 | 221 | 1.50 | 3.00 | Standard |
+| SPO7 | 306 | 246 | 2.70 | 3.00 | Standard |
 | SPO8 | 401 | 310 | 0.85 | 1.70 | Standard |
 | SPO10 |  | 10 | 1.35 | 2.70 | Standard |
 | **Sprat** |  |  |  |  |  |
@@ -808,7 +816,7 @@ See cl 9(2)
 | STA3 | 904.6 | 901.6 | 0.90 | 1.00 | Standard |
 | STA4 |  | 2 013.8 | 0.90 | 1.00 | Standard |
 | STA5 | 1 264 | 1 264 | 0.90 | 1.00 | Standard |
-| STA7 | 1 072 | 1 042 | 0.90 | 1.00 | Standard |
+| STA7 | 1 181 | 1 122 | 0.90 | 1.00 | Standard |
 | STA8 | 22 | 22 | 0.90 | 1.00 | Standard |
 | STA10 |  | 10 | 0.34 | 0.68 | Standard |
 | **Southern bluefin tuna** |  |  |  |  |  |
@@ -904,6 +912,12 @@ See cl 9(2)
 | YEM10 | 0 | 0 | 0.17 | 0.33 | None |
 | **Yellowfin tuna** |  |  |  |  |  |
 | YFN1 | 358 | 263 | 3.37 | 6.74 | Standard |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 30 September 2015 (applying on and from the first day of the fishing year starting on 1 October 2015), by [clause 5](212-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581909) of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2015 (LI 2015/212).
+
+</details>
 
 <a id="DLM6581961"></a>
 
@@ -1446,51 +1460,24 @@ Dated at Wellington this 10th day of September 2015.
 
 Hon Nathan Guy,<br>Minister for Primary Industries.
 
-<a id="DLM6582016"></a>
-
-## Explanatory note
-
-*This note is not part of the notice, but is intended to indicate its general effect.*
-
-This notice comes into force on 29 September 2015. It consolidates all notices that set values for the following for quota management stocks:
-
-- total allowable catch (TAC):
-- total allowable commercial catch (TACC):
-- interim deemed value rate (interim DVR):
-- annual deemed value rate or rates (annual DVR).
-
-The values stated by this notice were set by previous notices and applied on and from the first day of various fishing years for the various stocks. A fishing year starts on 1 February, 1 April, or 1 October, depending on the stock. The values for a stock may be varied with effect on and from the first day of the next fishing year for that stock.
-
-The TACC specified in this notice for the following stocks is overridden by various means (for example, by allocation of quota for bait under former [section 362](../../../act/public/1996/88-fisheries-act-1996.md#DLM400718) of the Fisheries Act 1996):
-
-- BAR1, BAR4, and BAR7 (barracouta):
-- BCO1, BCO2, BCO3, BCO4, and BCO7 (blue cod):
-- BYX2, BYX3, and BYX7 (alfonsino):
-- ELE1, ELE2, ELE7, and ELE10 (elephant fish):
-- FLA1, FLA2, and FLA7 (flatfish):
-- GMU1 and GMU2 (grey mullet):
-- GUR1, GUR2, and GUR8 (gurnard):
-- HAK1 (hake):
-- HPB1, HPB2, HPB4, HPB5, HPB7, and HPB8 (hapuku and bass):
-- JDO1, JDO2, and JDO3 (john dory):
-- JMA1, JMA3, and JMA7 (jack mackerel):
-- LIN2 (ling):
-- MOK1, MOK4, and MOK5 (blue moki):
-- PAU1, PAU2, PAU3, and PAU4 (paua):
-- RCO1, RCO2, and RCO7 (red cod):
-- SCH2 and SCH4 (school shark):
-- SKI3 (gemfish):
-- SNA3 (snapper):
-- SPO1 (rig):
-- SQU1J, SQU1T, and SQU6T (squid):
-- STA4 (stargazer):
-- SWA3 and SWA4 (silver warehou):
-- TAR4, TAR5, TAR7, and TAR8 (tarakihi):
-- TRE1, TRE3, and TRE7 (trevally):
-- WAR1, WAR2, WAR3, WAR7, and WAR8 (blue warehou).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 17 September 2015.
 
-This notice is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2015](212-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581900) (LI 2015/212)
