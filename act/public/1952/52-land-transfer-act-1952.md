@@ -2,22 +2,22 @@
 title: "Land Transfer Act 1952"
 work: "act/public/1952/52"
 number: "1952 No 52"
-assent: "1952-10-23"
+assent: "1952-10-22"
 ---
 
 <a id="DLM269031"></a>
 
 # Land Transfer Act 1952
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1952/52-land-transfer-act-1952.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1952/52-land-transfer-act-1952.md) · [Official version](https://www.legislation.govt.nz/act/public/1952/52/en/2015-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 October 2015
 
 **Assent:** 23 October 1952
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -39,7 +39,7 @@ In this Act, and in all instruments purporting to be made and executed under thi
 
 **bankruptcy** means the vesting in any person or persons of any estate or interest of a debtor for the benefit of creditors generally, by deed of arrangement or otherwise, under authority of any court of competent jurisdiction
 
-**computer register** has the same meaning as in the [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
+**computer register** has the same meaning as in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
 **Crown grant** means the grant of any land by the Crown, and includes certificates of title issued in lieu of grant
 
@@ -123,6 +123,18 @@ In this Act, and in all instruments purporting to be made and executed under thi
 - Section 2 **Registrar-General**: replaced, on 1 February 1999, by section 43(1) of the Land Transfer (Automation) Amendment Act 1998 (1998 No 123).
 - Section 2 **Surveyor-General**: amended, on 1 June 2002, pursuant to [section 68(2)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
 - Section 2 **working day**: inserted, on 26 August 2002, by [section 65(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+
+</details>
+
+<a id="DLM6614214"></a>
+
+#### 2AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6614266) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2AA: inserted, on 1 October 2015, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
 
 </details>
 
@@ -526,7 +538,7 @@ If it appears that the applicant is the original grantee from the Crown, and tha
 
 #### 25 When Registrar may reject application or order service of notices
 
-If it appears to the Registrar that any person interested (otherwise than as a lessee under a lease for years) is not a party to any application, or that the evidence adduced by the applicant in support of his claim or of any matters which he is required to prove is deficient in any essential particular, the Registrar may either reject the application, or at discretion may limit a time, by advertisement as aforesaid, within which caveat may be lodged forbidding the bringing of the land under this Act, and in such latter case may direct that such notices shall be served by the applicant upon such persons and in such form and manner as the Registrar deem necessary, and that, in addition to the advertisements prescribed in [section 23](#DLM270067), notice of the application be advertised at the cost of the applicant in any gazette or newspaper published in New Zealand or elsewhere.
+If it appears to the Registrar that any person interested (otherwise than as a lessee under a lease for years) is not a party to any application, or that the evidence adduced by the applicant in support of his claim or of any matters which he is required to prove is deficient in any essential particular, the Registrar may either reject the application, or at discretion may limit a time, by advertisement as aforesaid, within which caveat may be lodged forbidding the bringing of the land under this Act, and in such latter case may direct that such notices shall be served by the applicant upon such persons and in such form and manner as the Registrar deems necessary, and that, in addition to the advertisements prescribed in [section 23](#DLM270067), notice of the application be advertised at the cost of the applicant in any gazette or newspaper published in New Zealand or elsewhere.
 
 1915 No 35 s 25
 
@@ -1791,7 +1803,7 @@ Where the Registrar issues a certificate of title for any access strip under [se
 
 (5) The rights and powers that apply by virtue of this section become binding on the grantor and the grantee on the registration of the easement.
 
-(6) The provisions of this section are in addition to, and not in derogation, of the provisions of [sections 26(4)](../1955/51-housing-act-1955.md#DLM291319), [27(3)](../1955/51-housing-act-1955.md#DLM291320), and [28(3)](../1955/51-housing-act-1955.md#DLM291321) of the Housing Act 1955.
+(6) The provisions of this section are in addition to, and not in derogation of, the provisions of [sections 26(4)](../1955/51-housing-act-1955.md#DLM291319), [27(3)](../1955/51-housing-act-1955.md#DLM291320), and [28(3)](../1955/51-housing-act-1955.md#DLM291321) of the Housing Act 1955.
 
 <details><summary>Amendment history</summary>
 
@@ -1897,7 +1909,7 @@ The Registrar, upon cancelling any grant or certificate by endorsement as afores
 
 (1) When any certificate of title is partially cancelled by endorsement thereon of a memorial of transfer of a portion of the land, the Registrar may, at his discretion, allow the person entitled to the untransferred balance of the land to retain the certificate, and the same shall, as to the untransferred balance, remain in full force and effect; provided that the memorial shall clearly define what portion of the land has been transferred.
 
-(2) In the case of a transfer of a road line to Her Majesty the Registrar may mark the road line upon the plan on the certificate, or upon a new plan upon the certificate, and endorse a description of the road line upon the said certificate; and in any such case it shall not be necessary to issue a certificate for the road line, but the old certificate, or a new one, may be reissued with the road line marked thereon, with a memorandum that the transfer has been registered.
+(2) In the case of a transfer of a road line to Her Majesty, the Registrar may mark the road line upon the plan on the certificate, or upon a new plan upon the certificate, and endorse a description of the road line upon the said certificate; and in any such case it shall not be necessary to issue a certificate for the road line, but the old certificate, or a new one, may be reissued with the road line marked thereon, with a memorandum that the transfer has been registered.
 
 1915 No 35 s 86
 
@@ -3142,7 +3154,7 @@ So long as a caveat under [section 136](#DLM271225) remains in force the Registr
   (in either case hereafter in this subsection referred to as the **empowering mortgage**); and
 
 - (b) the caveat was lodged after the registration of the empowering mortgage; and
-- (c) the estate or interest claimed by the caveator arises under an unregistered mortgage or an agreement to mortgage, dated later than the date of registration of the empowering mortgage and relating to the same estate or interest to which the empowering mortgage relates; and
+- (c) the estate or interest claimed by the caveator arises under an unregistered mortgage or an agreement to mortgage, dated later than the date of registration of the empowering mortgage and relating to the same estate or interest to which the empowering mortgage relates.
 - (d) *\[Repealed\]*
 
 (4) In any case to which subsection (3) applies, the caveat shall, upon the registration of the transfer, be deemed to have lapsed and the estate or interest of the mortgagor therein expressed to be transferred shall pass to and vest in the purchaser freed and discharged of the estate or interest claimed by the caveator; and the Registrar may make on the register any entry necessary to show that the caveat has lapsed.
@@ -3460,6 +3472,269 @@ In any action for a breach of any implied covenant, the covenant alleged to be b
 
 1915 No 35 s 167
 
+### Tax statement required for registration of instrument to transfer some estates in land
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614217"></a>
+
+#### 156A Interpretation
+
+(1) For the purpose of this section and [sections 156B to 156J](#DLM6614235), unless the context otherwise requires,—
+
+**certifier** means a person who provides the certification for a transferor or a transferee in accordance with [section 164A](#DLM271617) for a transfer of a specified estate in land
+
+**chief executive** means the chief executive of the department
+
+**main home** means, for a person, the 1 dwelling—
+
+- (a) that is mainly used as a residence by the person (a **home**); and
+- (b) with which the person has the greatest connection, if they have more than 1 home
+
+**nominee** has the meaning given to it in [section YB 21(2)](../2007/97-income-tax-act-2007.md#DLM1523052) of the Income Tax Act 2007
+
+**offshore person** has the meaning given to it in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
+
+**specified estate in land** means—
+
+- (a) freehold estates, including fee simple and life estates; and
+- (b) leasehold estates; and
+- (c) stratum estates in freehold within the meaning of the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400); and
+- (d) stratum estates in leasehold within the meaning of the [Unit Titles Act 2010](../2010/22-unit-titles-act-2010.md#DLM1160400); and
+- (e) licences to occupy (as defined in [section 121A(1)](#DLM271049)); and
+- (f) any other estate in land declared to be a specified estate in land by regulations made under this Act
+
+**tax information** means the information specified in a tax statement in accordance with—
+
+- (a) [section 156C(1)(b) to (g) and (if applicable) (2)](#DLM6614236); and
+- (b) if applicable, [section 156D](#DLM6614239)
+
+**tax statement** means a statement that is completed and given in accordance with—
+
+- (a) [sections 156B](#DLM6614235) and [156C](#DLM6614236); and
+- (b) if applicable, [section 156D](#DLM6614239).
+
+(2) For the purpose of this section and [sections 156B to 156J](#DLM6614235), **non-notifiable transfer**—
+
+- (a) means,—
+  - (i) in relation to a transferee who is a natural person, the transfer of land that is intended to be used predominantly for a dwelling that will be the transferee’s main home:
+  - (ii) in relation to a transferor who is a natural person, the transfer of land that has been used predominantly, for most of the time the transferor owned the land, for a dwelling that was the transferor’s main home:
+  - (iii) any other transfer specified in regulations made under this Act as a non-notifiable transfer; but
+- (b) does not include—
+  - (i) a transfer described in paragraph (a)(i) if the transferee will own the land as a trustee:
+  - (ii) a transfer described in paragraph (a)(ii) if the transferor owned the land as a trustee:
+  - (iii) a transfer described in paragraph (a)(ii) if the transferor has relied on that paragraph at least 2 times within the 2 years immediately preceding the date of the transfer to claim that transfers were non-notifiable transfers:
+  - (iv) any transfer, in relation to a transferee or a transferor who is an offshore person.
+
+<details><summary>Amendment history</summary>
+
+- Section 156A: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614235"></a>
+
+#### 156B Transferors and transferees must provide tax statement stating that transfer non-notifiable or providing tax information
+
+(1) An instrument to transfer a specified estate in land is not in order for registration unless—
+
+- (a) each of the transferors and transferees completes a tax statement; and
+- (b) the tax information in that statement is given to the chief executive in accordance with subsection (2) or (3).
+
+(2) If the instrument is an electronic instrument,—
+
+- (a) the transferor or transferee must give the tax statement to the certifier; and
+- (b) the certifier must give the tax information in that statement to the chief executive by lodging the information in an electronic workspace facility approved by the Registrar under [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 when lodging the instrument for registration.
+
+(3) If the instrument is a paper instrument, the tax statement must be attached to the instrument when the instrument is lodged for registration in accordance with [section 47](#DLM270434).
+
+<details><summary>Amendment history</summary>
+
+- Section 156B: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614236"></a>
+
+#### 156C Content of tax statement
+
+(1) A tax statement completed by or on behalf of a transferor or transferee must—
+
+- (a) be signed by the transferor or transferee; and
+- (b) be dated on the date on which it was signed; and
+- (c) state the transferor or transferee’s full name; and
+- (d) state whether the transfer is of land that has a home on it; and
+- (e) state whether the transferor or, as the case may be, the transferee, or a member of that person’s immediate family, is a New Zealand citizen or a holder of a resident visa, work visa, or student visa; and
+- (f) in the case of a transferee, if the transferee or a member of the transferee’s immediate family is a holder of a work visa or student visa, state whether the transferee or a member of the transferee’s immediate family intends living on the land; and
+- (g) either—
+  - (i) state that the transfer instrument is for a non-notifiable transfer (or, as the case may be, is, in respect of the transferor or transferee making the statement, a non-notifiable transfer) and specify the category of that non-notifiable transfer; or
+  - (ii) provide all of the information set out in subsection (2).
+
+(2) The information must include all of the following:
+
+- (a) the transferor or transferee’s IRD number; and
+- (b) whether the transferor or transferee (without taking into account any double tax agreement that would otherwise apply) is, or is not, treated as tax resident in a jurisdiction other than New Zealand as at the date of the statement; and
+- (c) if the transferor or transferee is (without taking into account any double tax agreement that would otherwise apply) treated as tax resident in a jurisdiction other than New Zealand as at the date of the statement,—
+  - (i) the name of that jurisdiction; and
+  - (ii) the country code for that jurisdiction as prescribed by the Commissioner of Inland Revenue; and
+  - (iii) the equivalent of the transferor or transferee’s IRD number in that jurisdiction.
+
+(3) However, if a transferor or transferee is—
+
+- (a) acting in the capacity of the trustee of a trust, the information must relate to the trustee in that capacity; or
+- (b) acting as a nominee or under a power of attorney, the information must relate to the person who made the nomination or granted the power of attorney; or
+- (c) acting in the capacity of a partner in a partnership, the information must relate to the partnership; or
+- (d) a person acting on behalf of an unincorporated body, the information must relate to the unincorporated body.
+
+(4) To avoid doubt, a transferor or transferee who does not have an IRD number must request one for the purpose of providing the information required by subsection (2)(a).
+
+(5) In this section, **IRD number** has the meaning given to tax file number by [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+
+(6) For the purpose of subsection (1)(d), **home** means a dwelling mainly used as a residence.
+
+<details><summary>Amendment history</summary>
+
+- Section 156C: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614239"></a>
+
+#### 156D Omissions and errors
+
+(1) An omission or error in any tax information provided in accordance with [section 156B(2) or (3)](#DLM6614235) must be corrected as follows:
+
+- (a) if the tax information in a tax statement was incorrect, the transferor or transferee must complete a corrected tax statement in accordance with [section 156C](#DLM6614236) and, if applicable, give it to the relevant certifier in accordance with [section 156B(2)(a)](#DLM6614235):
+- (b) if the incorrect tax information was given to the chief executive by lodging the information in an electronic workspace facility in accordance with [section 156B(2)(b)](#DLM6614235), the certifier must lodge the corrected tax information in an electronic workspace facility:
+- (c) if the incorrect tax information was given to the chief executive by attaching a tax statement to an instrument in accordance with [section 156B(3)](#DLM6614235), the corrected tax statement must be given to the chief executive.
+
+(2) An omission or error in any tax information provided in accordance with [section 156B(2) or (3)](#DLM6614235), or any other failure to comply with sections 156B and [156C](#DLM6614236), does not—
+
+- (a) affect the validity of any registration of an instrument to transfer a specified estate in land; or
+- (b) give rise to any liability of, or claim for compensation from, the chief executive, the Registrar-General, or the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 156D: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614240"></a>
+
+#### 156E Offence to provide false or misleading tax information
+
+(1) A person commits an offence if the person gives a tax statement to a certifier or the chief executive in accordance with [section 156B(2) or (3)](#DLM6614235) or [section 156D](#DLM6614239) that, to the person's knowledge or with intent to deceive, contains false or misleading tax information.
+
+(2) A person who commits an offence under subsection (1) is liable,—
+
+- (a) the first time the person is convicted, to a fine not exceeding $25,000; and
+- (b) on every other occasion the person is convicted, to a fine not exceeding $50,000.
+
+<details><summary>Amendment history</summary>
+
+- Section 156E: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614241"></a>
+
+#### 156F Chief executive must supply tax information to Commissioner of Inland Revenue
+
+(1) The chief executive must supply to the Commissioner of Inland Revenue tax information and details about the transfer or transfers to which the tax information relates that are held by Land Information New Zealand.
+
+(2) The chief executive and the Commissioner may, for the purpose of this section, determine by written agreement between them, in relation to the information that must be supplied under subsection (1),—
+
+- (a) the frequency with which the information must be supplied; and
+- (b) the form in which the information must be supplied; and
+- (c) the method by which the information must be supplied.
+
+(3) Subsection (1) applies despite anything in the [Domestic Violence Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md).
+
+<details><summary>Amendment history</summary>
+
+- Section 156F: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614242"></a>
+
+#### 156G Other provisions concerning use of tax information
+
+The chief executive may release the information specified in [section 156C(1)(d), (e), (f), and (g), (2)(b), and (c)(i) and (ii)](#DLM6614236) that is held by Land Information New Zealand, or give that information to any person as soon as practicable after receiving a request in writing from the person, provided that information is given—
+
+- (a) in aggregate form only; and
+- (b) in a manner that prevents any particular person, estate in land, or transaction from being identified.
+
+<details><summary>Amendment history</summary>
+
+- Section 156G: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614243"></a>
+
+#### 156H Certifier and chief executive must hold tax statement and provide copies
+
+(1) A certifier must—
+
+- (a) retain each tax statement given to him or her in accordance with [section 156B(2)](#DLM6614235) or [156D](#DLM6614239) for 10 years; and
+- (b) give a copy of that statement to the Commissioner of Inland Revenue as soon as practicable after receiving a request in writing from the Commissioner.
+
+(2) The chief executive must—
+
+- (a) retain each tax statement given to him or her in accordance with [section 156B(3)](#DLM6614235) or [156D](#DLM6614239) for 10 years; and
+- (b) give a copy of that statement to the Commissioner of Inland Revenue as soon as practicable after receiving a request in writing from the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 156H: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614244"></a>
+
+#### 156I Status of tax information
+
+(1) The chief executive and certifiers must not use tax information, or disclose tax information to any person, except as set out in [sections 156B](#DLM6614235), [156D](#DLM6614239), [156F](#DLM6614241), [156G](#DLM6614242), [156H](#DLM6614243), and [156J](#DLM6614245), or as authorised or required by order of a court.
+
+(2) Tax information does not form part of the register and must not be made accessible to the public.
+
+<details><summary>Amendment history</summary>
+
+- Section 156I: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614245"></a>
+
+#### 156J Disclosure of information between authorised persons
+
+(1) No obligation as to secrecy or other restrictions imposed by an enactment or otherwise on the disclosure of information prevents—
+
+- (a) an authorised person from disclosing tax information to another authorised person for the purpose of [sections 156B](#DLM6614235), [156D](#DLM6614239), [156F](#DLM6614241), [156G](#DLM6614242), and [156H](#DLM6614243); or
+- (b) an authorised person from disclosing to another authorised person any information for the purpose of verifying tax information; or
+- (c) an authorised person from disclosing to another authorised person any information for the purpose of administering the Inland Revenue Acts, to the extent that the administration of those Acts concerns tax information; or
+- (d) an authorised person from disclosing to another authorised person any information for the purpose of detecting, investigating, or prosecuting a potential offence under [section 156E](#DLM6614240).
+
+(2) In this section,—
+
+**authorised person** means—
+
+- (a) the Commissioner of Inland Revenue or an Inland Revenue officer who is authorised by the Commissioner to disclose and receive information under this section; or
+- (b) the chief executive, or an employee of the department who is authorised by the chief executive to disclose and receive information under this section
+
+**Inland Revenue Acts** has the meaning given in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 156J: inserted, on 1 October 2015, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
 ### Execution of instruments
 
 <a id="DLM271293"></a>
@@ -3611,19 +3886,21 @@ provided that where any instrument has not been certified as correct under the f
 
 - (a) has given a fraudulent certification; or
 - (b) has given a certification that is materially incorrect; or
-- (c) has failed to comply with any requirement under [section 164C](#DLM271621).
+- (c) has failed to comply with any requirement under [section 156B(2)(b)](#DLM6614235), [156D(1)(b)](#DLM6614239), [156H](#DLM6614243), or [164C](#DLM271621).
 
 (3) The Registrar must give notice as soon as possible to any person whose ability to give certifications is removed under subsection (2).
 
 (4) The Registrar may reinstate the right of a person to give certifications if the Registrar is satisfied that the person will—
 
 - (a) give certifications that are not of the kinds referred to in subsection (2)(a) and (b); and
-- (b) comply with requirements under [section 164C](#DLM271621).
+- (b) comply with requirements under [sections 156B(2)(b)](#DLM6614235), [156D(1)(b)](#DLM6614239), [156H](#DLM6614243), and [164C](#DLM271621).
 
 <details><summary>Amendment history</summary>
 
 - Section 164B: inserted, on 1 June 2002, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
 - Section 164B(1): amended, on 1 August 2008, by [section 344](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367841) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
+- Section 164B(2)(c): amended, on 1 October 2015, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+- Section 164B(4)(b): amended, on 1 October 2015, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
 
 </details>
 
@@ -4518,7 +4795,7 @@ Any deed affecting any land brought under this Act in pursuance of the provision
 
 #### 211 Registrar may require production of instruments, etc
 
-Every Registrar, in addition to the powers otherwise conferred by this or any other Act in him, may exercise all or any of the powers following, that is to say:
+Every Registrar, in addition to the powers otherwise conferred by this or any other Act on him, may exercise all or any of the powers following, that is to say:
 
 - (a) he may require the proprietor or other person making or concurring in any application under this Act to produce any deed or instrument in his possession or control relating to the land the subject of the application, and, if necessary, to attend and give any information or explanation concerning any such deed or instrument:
 - (b) he may by notice require any person having in his possession or control any grant, certificate, or other instrument upon which any memorial or entry is required to be endorsed for the purposes of this Act to produce that instrument within a reasonable time to be fixed by the notice, and to deposit the instrument in the Land Registry Office of his district for such time as may be necessary for the making of that endorsement or entry:
@@ -5016,6 +5293,10 @@ unless the fee has been paid or the Registrar has approved a credit arrangement 
 - (f) prescribing the form of any memorandum to be registered under [section 155A](#DLM271285) and of any instrument intended for use in conjunction with a memorandum under that section:
 - (g) specifying different classes of easements, and the rights and powers to be implied in them, for the purposes of [section 90D](#DLM270656):
 - (h) specifying, for the purposes of [section 99B](#DLM270689), instruments under this Act that are available for adoption (with or without modification) by any other enactment:
+- (ha) for the purposes of [sections 156A](#DLM6614217) and [156B](#DLM6614235) (and where the conditions in subsection (4) of this section are satisfied),—
+  - (i) specifying transfers of specified estates in land that are exempt from the requirements of [section 156B](#DLM6614235), including by reference to the nature of the transferor, transferee, transaction, type of estate in land, class of estate in land, or otherwise:
+  - (ii) specifying transfers of specified estates in land that are non-notifiable transfers (which may be non-notifiable in relation to the transferee, the transferor, or both), including by reference to the nature of the transferor, transferee, transaction, type of estate in land, class of estate in land, or otherwise:
+- (hb) declaring estates in land that are specified estates in land for the purposes of [section 156A](#DLM6614217):
 - (i) prescribing the manner in which paper instruments must be executed, witnessed, or attested for the purposes of [section 157](#DLM271293):
 - (j) specifying classes of paper instrument that may be certified under [section 164A(2)(b)](#DLM271617):
 - (k) specifying the parties for the purpose of [section 164A(3)(a)](#DLM271617) (which relates to a certifier's authority to act):
@@ -5039,9 +5320,17 @@ unless the fee has been paid or the Registrar has approved a credit arrangement 
 
 (3) In subsection (2)(b), **interest** includes land, estates, rights, covenants, and conditions.
 
+(4) Regulations may be made under subsection (1)(ha) only on the recommendation of the Minister for Land Information, if the Minister is satisfied that—
+
+- (a) requiring persons to comply with the requirements of [section 156B](#DLM6614235) in the case of the transfers proposed to be specified as exempt or non-notifiable would be impractical or involve high compliance costs; or
+- (b) there is a low risk of tax avoidance in relation to the transfers proposed to be specified as exempt or non-notifiable.
+
 <details><summary>Amendment history</summary>
 
 - Section 236: replaced, on 17 May 2002, by [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 (2002 No 11).
+- Section 236(1)(ha): inserted, on 1 October 2015, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+- Section 236(1)(hb): inserted, on 1 October 2015, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+- Section 236(4): inserted, on 1 October 2015, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
 
 </details>
 
@@ -5280,6 +5569,31 @@ Any declaration made for the purposes of this Act may be made before a Justice o
 
 </details>
 
+<a id="DLM6614266"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2AA](#DLM6614214)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 October 2015, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
+
+<a id="DLM6614267"></a>
+
+## Part 1 Provisions relating to Land Transfer Amendment Act 2015
+
+<a id="DLM6614268"></a>
+
+#### 1 Application of sections 156A to 156J
+
+[Sections 156A to 156J](#DLM6614217) do not apply to any transfer of land if—
+
+- (a) the contract for the transfer of the land was entered into before 1 October 2015; and
+- (b) the transfer is registered on or before 1 April 2016.
+
 <a id="DLM272485"></a>
 
 ## Schedule 1 Certificates of title
@@ -5294,7 +5608,7 @@ Any declaration made for the purposes of this Act may be made before a Justice o
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Reference | ![Image](52-land-transfer-act-1952/landsch1f1.jpg) | Warrant No:<br>PR Folio: | Register book:<br>Vol \[*specify*\], folio |
+| Reference | ![{](52-land-transfer-act-1952/landsch1f1.jpg) | Warrant No:<br>PR Folio: | Register book:<br>Vol \[*specify*\], folio |
 
 ###### Certificate of title under Land Transfer Act
 
@@ -5318,7 +5632,7 @@ This certificate, dated \[*date*\], under the hand and seal of the District Land
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Reference | ![Image](52-land-transfer-act-1952/landsch1f1.jpg) | Vol \[*specify*\], folio<br>Transfer No: | Register book:<br>Vol \[*specify*\], folio |
+| Reference | ![{](52-land-transfer-act-1952/landsch1f1.jpg) | Vol \[*specify*\], folio<br>Transfer No: | Register book:<br>Vol \[*specify*\], folio |
 
 ###### Certificate of title under Land Transfer Act
 
@@ -6980,6 +7294,7 @@ A computer register may be held or stored in any medium or combination of media 
 
 - (a) the instrument has been prepared in an electronic workspace facility approved by the Registrar; and
 - (b) the instrument is in an acceptable form; and
+- (ba) the instrument is associated with the information required under section 156B(2) of the principal Act; and
 - (c) the instrument contains or is associated with a certification under section 164A of the principal Act; and
 - (d) in respect of any matter not provided for in this Act, the instrument is in order for registration under the principal Act.
 
@@ -6987,6 +7302,12 @@ A computer register may be held or stored in any medium or combination of media 
 
 - (a) the Registrar must notify the person who submitted the instrument, and that notification constitutes an effective return of the instrument under section 43(1)(a) of the principal Act; and
 - (b) section 43 of the principal Act applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(ba): inserted, on 1 October 2015, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
 
 #### 24 Electronic lodgement may be made compulsory for practitioners
 
@@ -7219,13 +7540,15 @@ This is a reprint of the Land Transfer Act 1952 that incorporates all the amendm
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transfer Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) (2015 No 82)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
