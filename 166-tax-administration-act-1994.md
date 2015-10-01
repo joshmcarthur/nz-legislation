@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2015-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 October 2015
 
 **Assent:** 20 December 1994
 
@@ -117,6 +117,11 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 **award** is defined in [section 130(6)](#DLM355677) for the purposes of that section
 
 **bank** is defined in section 157(10) for the purposes of that section
+
+**bank account** means, for a person, the identifying number of an account—
+
+- (a) that the person holds with a registered bank, or with a licensed NBDT as defined in [section 4](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013; and
+- (b) for which the relevant reporting entity, under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (the **Act**), has obtained identity information and completed verification of identity in accordance with the Act, if customer due diligence is required under that Act for the person
 
 **base amount** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -453,6 +458,14 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **offshore payment** is defined in section 21(8) for the purposes of that section
 
+**offshore person** means,—
+
+- (a) for an individual,—
+  - (i) a New Zealand citizen who is outside New Zealand and has not been in New Zealand within the last 3 years:
+  - (ii) a person who holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), and who is outside New Zealand and has not been in New Zealand within the last 12 months:
+  - (iii) a person who is not a New Zealand citizen and who does not hold a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+- (b) for a body corporate or an unincorporated body of persons, including a trust or a unit trust, a person who would be an overseas person under [section 7(2)(b) to (f)](../2005/82-overseas-investment-act-2005.md#DLM357794) of the Overseas Investment Act 2005, treating references to an overseas person or persons in that section as including a person or persons described in paragraph (a) of this definition
+
 **on time**, for the purposes of performing a tax obligation, means—
 
 - (a) except if paragraph (b) applies, on or before the relevant due date:
@@ -693,6 +706,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **tax contextual information** is defined in [section 20F(3)](#DLM350431)
 
+**tax file number** means an identification number that the Commissioner allocates to a person
+
 **tax form** means a form or document a taxpayer is required by a tax law—
 
 - (a) to complete; and
@@ -802,6 +817,7 @@ under the tax law
 - Section 3(1) **assessment** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **assessment** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **authorised savings institution**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **bank account**: inserted, on 1 October 2015, by [section 4(2)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **base amount**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **base amount**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **basis of exemption**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -959,6 +975,7 @@ under the tax law
 - Section 3(1) **notice of proposed adjustment**: amended, on 26 November 1998 (applying on and after 1 April 1999), by [section 25(1)](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433490) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 3(1) **notice of proposed adjustment** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 3(1) **officer**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(37)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **offshore person**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **on time**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(38)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **original return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **other income**: repealed, on 20 August 1997 (applying to tax on taxable income for 1998–99 and subsequent income years), by [section 12](../1997/59-taxation-superannuitant-surcharge-abolition-act-1997.md#DLM410786) of the Taxation (Superannuitant Surcharge Abolition) Act 1997 (1997 No 59).
@@ -1081,6 +1098,7 @@ under the tax law
 - Section 3(1) **tax code notification**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax contextual information**: inserted, on 21 June 2005, by [section 120(6)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **tax deduction**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **tax file number**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **tax form**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax law**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **tax law** paragraph (d): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -3154,6 +3172,32 @@ provided that this subsection shall not require retention of any records, pay sh
 - Section 24(2): amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 87(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 24(2) proviso: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 24(2) proviso: amended, on 26 March 2003 (applying for pay periods beginning on and after 1 April 2004), by [section 87(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186599) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+
+</details>
+
+### Offshore persons’ bank accounts and tax file numbers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 October 2015, by [section 5](../2015/83-tax-administration-amendment-act-2015.md#DLM6581615) of the Tax Administration Amendment Act 2015 (2015 No 83).
+
+</details>
+
+<a id="DLM6616316"></a>
+
+#### 24BA Offshore persons’ bank accounts and tax file numbers
+
+(1) The Commissioner must not allocate a tax file number in response to an offshore person’s request unless the Commissioner first receives a current bank account number for the offshore person.
+
+(2) A person must give their current bank account number to the Commissioner immediately if—
+
+- (a) the person has a tax file number; and
+- (b) the person becomes, after 1 October 2015, an offshore person under paragraph (b) of the definition of **offshore person**; and
+- (c) the person has not yet provided their current bank account number to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 24BA: inserted, on 1 October 2015, by [section 5](../2015/83-tax-administration-amendment-act-2015.md#DLM6581615) of the Tax Administration Amendment Act 2015 (2015 No 83).
 
 </details>
 
@@ -8366,7 +8410,8 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (i) that the person is authorised by the Commissioner of Police to receive; and
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
-- (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section.
+- (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section:
+- (v) communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection.
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -8444,6 +8489,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): inserted (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(u): inserted, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 81(4)(v): inserted, on 1 October 2015, by [section 6](../2015/83-tax-administration-amendment-act-2015.md#DLM6581618) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -21807,6 +21853,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tax Administration Amendment Act 2015](../2015/83-tax-administration-amendment-act-2015.md#DLM6581600) (2015 No 83)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 151–183](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227)
 
