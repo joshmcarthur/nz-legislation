@@ -9,15 +9,13 @@ assent: "2002-05-16"
 
 # Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/11-land-transfer-computer-registers-and-electronic-lodgement-amendment-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/11/en/2015-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 October 2015
 
 **Assent:** 16 May 2002
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by Land Information New Zealand.
 
@@ -441,6 +439,7 @@ A computer register may be held or stored in any medium or combination of media 
 
 - (a) the instrument has been prepared in an electronic workspace facility approved by the Registrar; and
 - (b) the instrument is in an acceptable form; and
+- (ba) the instrument is associated with the information required under [section 156B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; and
 - (c) the instrument contains or is associated with a certification under section [164A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; and
 - (d) in respect of any matter not provided for in this Act, the instrument is in order for registration under the principal Act.
 
@@ -448,6 +447,12 @@ A computer register may be held or stored in any medium or combination of media 
 
 - (a) the Registrar must notify the person who submitted the instrument, and that notification constitutes an effective return of the instrument under section [43(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act; and
 - (b) section [43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the principal Act applies with any necessary modifications.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(ba): inserted, on 1 October 2015, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md) of the Land Transfer Amendment Act 2015 (2015 No 82).
+
+</details>
 
 <a id="DLM140199"></a>
 
@@ -1633,13 +1638,9 @@ Insert, after the definition of **bankruptcy**:
 
 > **computer register** has the same meaning as in the section 4 of Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
 
-.
-
 Insert, before the definition of **endorsement**:
 
 > **electronic instrument** has the same meaning as in section 4 of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002
-
-.
 
 Repeal the definition of **instrument** and substitute:
 
@@ -1647,8 +1648,6 @@ Repeal the definition of **instrument** and substitute:
 >
 > - (a) means any printed or written document, map, or plan relating to the transfer of or other dealing with land, or evidencing title to land; and
 > - (b) includes a memorandum within the meaning of section 155A(1) and an electronic instrument
-
-.
 
 Insert, after the definition of **land**:
 
@@ -1658,19 +1657,13 @@ Insert, after the definition of **land**:
 > - (b) any paper; and
 > - (c) any other means of recording or storing information
 
-.
-
 Insert, after the definition of **mortgagor**:
 
 > **paper instrument** means an instrument that is not an electronic instrument
 
-.
-
 Insert, after the definition of **proprietor**:
 
 > **register** includes a computer register
-
-.
 
 Omit from the definition of **the Land Transfer Acts** the words “and the Land Transfer (Automation) Amendment Act 1998” and substitute the words “and the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002”.
 
@@ -1917,8 +1910,6 @@ Insert, after the words “his records”, the words “or any computer register
 Repeal paragraph [(ab)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) and substitute:
 
 > - (i) the recording, lodgement, presentation, or registration of any information, instrument, matter or thing under the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002; or
-
-.
 
 Add the expression “; or” and add:
 
@@ -2225,17 +2216,19 @@ Add to [section 224(g)](../1991/69-resource-management-act-1991.md#DLM237221) th
 
 > - (h) less than 3 years has elapsed since the territorial authority approved the plan under section 223.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002. It incorporates all the amendments to the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 as at 20 June 2011. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Land Transfer (Computer Registers and Electronic Lodgement) Amendment Act 2002 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Land Transfer Amendment Act 2015 (2015 No 82): [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/82-land-transfer-amendment-act-2015.md)
 
 Unit Titles Act 2010 (2010 No 22): [section 233(1)](../2010/22-unit-titles-act-2010.md#DLM1160866)
 
