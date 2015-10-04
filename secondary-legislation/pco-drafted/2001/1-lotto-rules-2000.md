@@ -10,9 +10,9 @@ gazetted: "2001-01-11"
 
 # Lotto Rules 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/1-lotto-rules-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/1/en/2015-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 February 2015
+**Version as at:** 4 October 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -85,17 +85,10 @@ In these rules, unless the context otherwise requires,—
   - (iii) a lotto strike selection; but
 - (b) does not include a multi-draw selection
 
-**board** means,—
+**board** means a grid of numbers that allows—
 
-- (a) in relation to standard lotto,—
-  - (i) the grid of numbers between 1 and 40 (inclusive) shown on a coupon for standard lotto; and
-  - (ii) where more than 1 grid of numbers between 1 and 40 (inclusive) is shown on a coupon, each of those grids of numbers denoted by a letter of the alphabet on the coupon:
-- (b) in relation to lotto powerball,—
-  - (i) the grid of numbers between 1 and 10 (inclusive) shown on a coupon for lotto powerball; and
-  - (ii) where more than 1 grid of numbers between 1 and 10 (inclusive) is shown on a coupon, each of those grids of numbers denoted by a letter of the alphabet on the coupon:
-- (c) in relation to lotto strike, the 4 lines of numbers that—
-  - (i) are in a grid denoted by a letter of the alphabet on a coupon for lotto strike; and
-  - (ii) in the case of each line, enable a player to select, either directly or by adding 2 numbers on the line, a number between 1 and 40 (inclusive)
+- (a) a player selection to be made for standard lotto, lotto powerball, or lotto strike; or
+- (b) 1 or more lucky dip selections to be made for standard lotto, lotto powerball, or lotto strike
 
 **bonus number** means the seventh number between 1 and 40 (inclusive) that is selected on a random basis at each drawing
 
@@ -113,7 +106,7 @@ In these rules, unless the context otherwise requires,—
 
 **Commission** means the New Zealand Lotteries Commission continued under the Act
 
-**coupon** means a coupon provided by the Commission in printed form or by electronic means that contains at least 1 board for use in making a player selection
+**coupon** means a coupon provided by the Commission in printed form or by electronic means that contains at least 1 board for use in making a player selection or a lucky dip selection
 
 **drawing** means—
 
@@ -229,11 +222,11 @@ In these rules, unless the context otherwise requires,—
 - Rule 3 **Act**: replaced, on 5 February 2015, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **advance game entry**: revoked, on 5 February 2015, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **advance selection**: inserted, on 5 February 2015, by [rule 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
-- Rule 3 **board** paragraph (b)(i): amended, on 28 October 2007, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
-- Rule 3 **board** paragraph (b)(ii): amended, on 28 October 2007, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 3 **board**: replaced, on 4 October 2015, by [rule 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 - Rule 3 **bonus number**: substituted, on 8 August 2004, by [rule 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 3 **Commission**: amended, on 5 February 2015, by [rule 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
 - Rule 3 **coupon**: substituted, on 28 March 2008, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
+- Rule 3 **coupon**: amended, on 4 October 2015, by [rule 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 - Rule 3 **drawing**: substituted, on 8 August 2004, by [rule 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 3 **electronic**: inserted, on 28 March 2008, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/79-lotto-amendment-rules-2008.md) of the Lotto Amendment Rules 2008 (SR 2008/79).
 - Rule 3 **lotto millionaire winning number**: revoked, on 8 August 2004, by [rule 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
@@ -362,6 +355,8 @@ The Commission may permit a player to make a selection by any 1 or more of the f
 
 ##### Standard lotto
 
+*\[Revoked\]*
+
 <details><summary>Amendment history</summary>
 
 - Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
@@ -431,6 +426,8 @@ The Commission may permit a player to make a selection by any 1 or more of the f
 
 ##### Lotto powerball
 
+*\[Revoked\]*
+
 <details><summary>Amendment history</summary>
 
 - Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
@@ -489,6 +486,8 @@ The Commission may permit a player to make a selection by any 1 or more of the f
 
 ##### Lotto strike
 
+*\[Revoked\]*
+
 <details><summary>Amendment history</summary>
 
 - Heading: revoked, on 5 February 2015, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
@@ -522,6 +521,8 @@ The Commission may permit a player to make a selection by any 1 or more of the f
 <a id="DLM2570406"></a>
 
 ##### General provisions
+
+*\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
@@ -625,8 +626,8 @@ The Commission may permit a player to make a selection by any 1 or more of the f
 
 (1) The Commission may, but is not required to, permit a player to make a multi-draw selection for 2 or more games of lotto by—
 
-- (a) marking by hand the appropriate multi-draw box on a coupon to indicate the number of games for which the player’s selections have been made; or
-- (b) advising the retailer of, or indicating electronically, the number of games for which the player wishes the player’s selections to apply.
+- (a) marking by hand the appropriate multi-draw box on a coupon to indicate the number of games for which the player’s selections or lucky dip selections have been made; or
+- (b) advising the retailer of, or indicating electronically, the number of games for which the player wishes the player’s selections or lucky dip selections to apply.
 
 (2) The Commission may require a player making a multi-draw selection for lotto powerball or lotto strike to make that selection for the same number of games as the multi-draw selection for standard lotto being played in conjunction with the games of lotto powerball or lotto strike.
 
@@ -637,6 +638,8 @@ The Commission may permit a player to make a selection by any 1 or more of the f
 <details><summary>Amendment history</summary>
 
 - Rule 25: replaced, on 5 February 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 25(1)(a): amended, on 4 October 2015, by [rule 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 25(1)(b): amended, on 4 October 2015, by [rule 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 
 </details>
 
@@ -711,7 +714,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) The prize pool for a game of standard lotto must be determined by the Commission, but must be an amount of not less than 60% of the turnover for the game.
 
-(2) The Commission may, if it thinks fit, set aside from out of the prize pool for a game of standard lotto an amount, up to a maximum amount of 3% of ticket sales for the game, to be paid into the prize reserve fund under [rule 37(1)(a)](#DLM19765).
+(2) The Commission may, if it thinks fit, set aside from out of the prize pool for a game of standard lotto an amount, up to a maximum amount of 5% of ticket sales for the game, to be paid into the prize reserve fund under [rule 37(1)(a)](#DLM19765).
 
 (3) The available prize pool for a game of standard lotto therefore comprises—
 
@@ -719,6 +722,12 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - (b) any additional amounts included in the prize pool under [rule 31(3)](#DLM19716).
 
 (4) The prize pool for a game of standard lotto is available to pay a prize for a winning selection in relation to standard lotto made in conjunction with a lotto powerball selection.
+
+<details><summary>Amendment history</summary>
+
+- Rule 30(2): amended, on 4 October 2015, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+
+</details>
 
 <a id="DLM19716"></a>
 
@@ -744,9 +753,9 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
-- (a) any additional amounts in accordance with [rule 35A](#DLM6381451); and
-- (b) any allocations made by the Commission from the prize reserve fund; and
-- (c) any reallocation of the prize pool in accordance with [rule 38](#DLM19769) or [rule 39](#DLM19770).
+- (a) any allocations made by the Commission from the prize reserve fund; and
+- (b) any reallocation of the prize pool in accordance with [rule 38](#DLM19769) or [39](#DLM19770).
+- (c) *\[Revoked\]*
 
 (4) In all prize divisions, the allocation of the available prize pool between prize divisions is not subject to rounding off.
 
@@ -759,7 +768,9 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - Rule 31(1)(d): substituted, on 8 August 2004, by [rule 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 31(1)(f): amended, on 8 August 2004, by [rule 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232)
 - Rule 31(2): substituted, on 8 August 2004, by [rule 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
-- Rule 31(3)(a): amended, on 5 February 2015, by [rule 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 31(3)(a): replaced, on 4 October 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 31(3)(b): replaced, on 4 October 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 31(3)(c): revoked, on 4 October 2015, by [rule 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 
 </details>
 
@@ -831,7 +842,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 (1) The prize pool for a game of lotto powerball must be determined by the Commission, but must be an amount of not less than 60% of the turnover for the game.
 
-(2) The Commission may, if it thinks fit, set aside from out of the prize pool for each game of lotto powerball an amount, up to a maximum amount of 5% of the ticket sales for the game, to be paid into the prize reserve fund under [rule 37(1)(a)](#DLM19765).
+(2) The Commission may, if it thinks fit, set aside from out of the prize pool for each game of lotto powerball an amount, up to a maximum amount of 10% of the ticket sales for the game, to be paid into the prize reserve fund under [rule 37(1)(a)](#DLM19765).
 
 (3) The available prize pool for a game of lotto powerball therefore comprises—
 
@@ -840,7 +851,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 <details><summary>Amendment history</summary>
 
-- Rule 32(2): amended, on 28 October 2007, by [rule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/284-lotto-amendment-rules-2007.md) of the Lotto Amendment Rules 2007 (SR 2007/284).
+- Rule 32(2): amended, on 4 October 2015, by [rule 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 
 </details>
 
@@ -867,16 +878,20 @@ Drawings must be conducted in accordance with the Act at times and places, and i
   - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 4 of the 6 standard lotto winning numbers drawn in that game:
 - (f) division six, being—
   - (i) a lotto powerball selection that correctly matches the lotto powerball winning number drawn in that game; and
-  - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game.
+  - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game plus the bonus number drawn in that game:
+- (g) division seven, being—
+  - (i) a lotto powerball selection that correctly matches the lotto powerball winning number drawn in that game; and
+  - (ii) a standard lotto selection it has been issued in conjunction with that correctly matches, in any order, 3 of the 6 standard lotto winning numbers drawn in that game.
 
 (2) The prize pool for a game of lotto powerball determined in accordance with [rule 32(1)](#DLM19738), less any amount set aside for the prize reserve fund under rule 32(2), must be allocated between the prize divisions as follows:
 
-- (a) division one, 85.74%:
-- (b) division two, 2.23%:
-- (c) division three, 2.23%:
-- (d) division four, 0.6%:
-- (e) division five, 4.64%:
-- (f) division six, 4.56%.
+- (a) division one, 96.86% of the prize pool for the game after division seven prizes have been allocated:
+- (b) division two, 0.47% of the prize pool for the game after division seven prizes have been allocated:
+- (c) division three, 0.45% of the prize pool for the game after division seven prizes have been allocated:
+- (d) division four, 0.11% of the prize pool for the game after division seven prizes have been allocated:
+- (e) division five, 0.94% of the prize pool for the game after division seven prizes have been allocated:
+- (f) division six, 1.17% of the prize pool for the game after division seven prizes have been allocated:
+- (g) division seven, $12 for each winning lotto powerball selection in this division.
 
 (3) There must also be included in the available prize pool or, as applicable, in a particular division or divisions of the available prize pool,—
 
@@ -884,7 +899,7 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - (b) any allocations made by the Commission from the prize reserve fund; and
 - (c) any reallocation of the prize pool in accordance with [rule 38](#DLM19769) or [rule 39](#DLM19770).
 
-(4) In all prize divisions, the allocation of the available prize pool between prize divisions is not subject to rounding off.
+(4) In all prize divisions except division seven, the allocation of the available prize pool between prize divisions is not subject to rounding off.
 
 <details><summary>Amendment history</summary>
 
@@ -892,8 +907,31 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 - Rule 33(1)(b)(ii): substituted, on 8 August 2004, by [rule 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 33(1)(d)(ii): substituted, on 8 August 2004, by [rule 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
 - Rule 33(1)(f)(ii): amended, on 8 August 2004, by [rule 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/232-lotto-amendment-rules-2004.md) of the Lotto Amendment Rules 2004 (SR 2004/232).
+- Rule 33(1)(g): inserted, on 4 October 2015, by [rule 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 - Rule 33(2): substituted, on 3 October 2010, by [rule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/275-lotto-amendment-rules-2010.md) of the Lotto Amendment Rules 2010 (SR 2010/275).
+- Rule 33(2)(a): replaced, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 33(2)(b): replaced, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 33(2)(c): replaced, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 33(2)(d): replaced, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 33(2)(e): replaced, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 33(2)(f): replaced, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+- Rule 33(2)(g): inserted, on 4 October 2015, by [rule 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 - Rule 33(3)(a): amended, on 5 February 2015, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 33(4): amended, on 4 October 2015, by [rule 9(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+
+</details>
+
+<a id="DLM6617543"></a>
+
+#### 33A Commission may determine maximum allocation for lotto powerball division one
+
+(1) The Commission may determine the maximum amount that may be allocated to division one out of the prize pool for a game of lotto powerball.
+
+(2) If, in a game of lotto powerball, the allocation for division one under [rule 33(2)(a)](#DLM19739) exceeds the maximum allocation determined by the Commission under subclause (1) for that game, the Commission must set aside the amount of the excess from the allocation for division one and pay it into the prize reserve fund.
+
+<details><summary>Amendment history</summary>
+
+- Rule 33A: inserted, on 4 October 2015, by [rule 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 
 </details>
 
@@ -948,17 +986,13 @@ Drawings must be conducted in accordance with the Act at times and places, and i
 
 <a id="DLM6381451"></a>
 
-#### 35A Jackpots for standard lotto
+#### 35A Portion of prize pool paid into prize reserve fund if no division one winning selection for standard lotto
 
-(1) If, as a result of any drawing, there is no division one winning selection for a game of standard lotto, then the portion of the available prize pool for the game that was allocated to division one in that drawing must be added (**jackpotted**), subject to the restriction in [rule 31A](#DLM19723) and subclause (2), to the division one allocation in the next following game of standard lotto.
-
-(2) No jackpot may occur for more than 4 consecutive games of lotto.
-
-(3) If there is no division one winning selection in 4 consecutive games of standard lotto and in the fifth consecutive game there is also no division one winning selection, the total of the jackpot together with the division one prize pool allocation for the fifth game of standard lotto must be added to the prize pool allocation for the next lowest prize division of that game with 1 or more winning selections.
+If, as a result of any drawing, there is no division one winning selection in a game of standard lotto, the portion of the prize pool that was allocated to division one for that drawing must be paid into the prize reserve fund.
 
 <details><summary>Amendment history</summary>
 
-- Rule 35A: inserted, on 5 February 2015, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) of the Lotto Amendment Rules 2014 (LI 2015/1).
+- Rule 35A: replaced, on 4 October 2015, by [rule 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
 
 </details>
 
@@ -1558,6 +1592,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Lotto Amendment Rules 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) (LI 2015/204)
 
 [Lotto Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/1-lotto-amendment-rules-2014.md) (LI 2015/1)
 
