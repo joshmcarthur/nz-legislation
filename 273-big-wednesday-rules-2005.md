@@ -10,15 +10,21 @@ gazetted: "2005-09-29"
 
 # Big Wednesday Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2015-02-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/273-big-wednesday-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/273/en/2015-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 February 2015
+**Version as at:** 4 October 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the New Zealand Lotteries Commission.
+
+<details><summary>Amendment history</summary>
+
+- Big Wednesday Rules 2005: revoked, on 4 October 2015, by [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md) of the Lotto Amendment Rules 2015 (LI 2015/204).
+
+</details>
 
 Pursuant to [section 243](../../../act/public/2003/51-gambling-act-2003.md#DLM209744) of the Gambling Act 2003, the Minister of Internal Affairs approves the Big Wednesday Rules 2005, as set out in the Schedule, which were made by the New Zealand Lotteries Commission on 6 September 2005.
 
@@ -1100,6 +1106,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Lotto Amendment Rules 2015 (LI 2015/204): [rule 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/204-lotto-amendment-rules-2015.md)
 
 [Big Wednesday Amendment Rules 2014](../2015/3-big-wednesday-amendment-rules-2014.md#DLM6322915) (LI 2015/3)
 
