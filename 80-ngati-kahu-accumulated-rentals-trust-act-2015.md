@@ -9,7 +9,7 @@ assent: "2015-09-22"
 
 # Ngāti Kahu Accumulated Rentals Trust Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/80/en/2015-09-22/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/80-ngati-kahu-accumulated-rentals-trust-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/80/en/2015-10-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Former title:** Te Hiku Claims Settlement Bill
 
@@ -54,7 +54,7 @@ In this Act, unless the context otherwise requires,—
 
 **responsible Ministers** means the Minister for Treaty of Waitangi Negotiations, the Minister of Māori Affairs, and the Minister of Finance
 
-**settlement date** means the date that is 60 days after all of the following have come into force:
+**settlement date** means the date that is 60 working days after all of the following have come into force:
 
 - (a) [Ngāti Kuri Claims Settlement Act 2015](76-ngati-kuri-claims-settlement-act-2015.md#DLM6055801); and
 - (b) [Te Aupouri Claims Settlement Act 2015](77-te-aupouri-claims-settlement-act-2015.md#DLM6576302); and
