@@ -10,9 +10,9 @@ gazetted: "2014-07-10"
 
 # Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2015-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 16 October 2015
 
 Jerry Mateparae, Governor-General
 
@@ -59,6 +59,8 @@ This order comes into force on the day after the date on which the order is made
 
 **council** means the Christchurch City Council
 
+**existing coastal hazards provisions** has the meaning given in [clause 5A(2)(b)(i)](#DLM6629820)
+
 **existing district plans** means the district plans for the Christchurch district that are operative immediately before the commencement of this order
 
 **hearing** means any hearing or part of a hearing conducted by the hearings panel under this order
@@ -67,12 +69,22 @@ This order comes into force on the day after the date on which the order is made
 
 **Ministers** means the Minister for Canterbury Earthquake Recovery and the Minister for the Environment, acting jointly
 
+**Natural Hazards (part) Stage 3 proposal** means the proposal called the Natural Hazards (part) Stage 3 proposal notified on 25 July 2015 under [clause 5](#DLM6189927) of Schedule 1 (including the Natural Hazards (part) Stage 3 planning maps)
+
 **proposal**—
 
 - (a) means a proposal or part of a proposal that—
   - (i) has been notified by the council under Schedule 1 for incorporation into the replacement district plan; but
   - (ii) has not become operative under clause 16; and
 - (b) includes a requirement
+
+**proposed coastal hazards provisions** means the following provisions of the Natural Hazards (part) Stage 3 proposal:
+
+- (a) provision 5.0 (Introduction Coastal Hazards):
+- (b) provision 5.2.9 (Policy—Changing Climate):
+- (c) provision 5.6 (Policies for coastal hazards):
+- (d) provision 5.11 (Coastal erosion and coastal inundation rules):
+- (e) the Natural Hazards Overlays for Coastal Erosion Management Areas 1 and 2 and Coastal Inundation Management Areas 1 and 2 in the Natural Hazards (part) Stage 3 planning maps 1–78 and R1–R9
 
 **replacement district plan** means the single district plan for the Christchurch district that is prepared and made operative in accordance with this order as a replacement for the existing district plans
 
@@ -85,6 +97,14 @@ This order comes into force on the day after the date on which the order is made
 (2) The modifications to the RMA made by this order do not affect the text of the RMA, but require that Act to be read as if it had been amended in the manner indicated by this order.
 
 (3) Unless the context otherwise requires, a term or expression used, but not defined, in this order, but defined in the RMA, has the same meaning as it has in that Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **existing coastal hazards provisions**: inserted, on 16 October 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015  (LI 2015/235).
+- Clause 3 **Natural Hazards (part) Stage 3 proposal**: inserted, on 16 October 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015  (LI 2015/235).
+- Clause 3 **proposed coastal hazards provisions**: inserted, on 16 October 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015  (LI 2015/235).
+
+</details>
 
 <a id="DLM6189942"></a>
 
@@ -102,6 +122,8 @@ This order comes into force on the day after the date on which the order is made
 - (a) a request for a change to the existing district plans made under [clause 21](../../../act/public/1991/69-resource-management-act-1991.md#DLM241515) of Schedule 1 of the RMA if the council had made a decision on the request under clause 25 of Schedule 1 of the RMA before the commencement of this order:
 - (b) a change notified under [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240686) of the RMA before the commencement of this order.
 
+(2A) Nothing in this order (except [clauses 5A](#DLM6629820) and [16(4)](#DLM6189936)) affects the proposed coastal hazards provisions.
+
 (3) Any change to the existing district plans that is made operative by the council under [clause 20](../../../act/public/1991/69-resource-management-act-1991.md#DLM241504) of Schedule 1 of the RMA while this order is in force is deemed to be part of the replacement district plan.
 
 (4) The council may make changes of minor effect to a change referred to in subclause (3) without using the process set out in [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240686) of the RMA or in this order.
@@ -115,6 +137,12 @@ This order comes into force on the day after the date on which the order is made
 - (a) [section 86B(1)(b) and (c), (2), and (4)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414465); and
 - (b) [sections 86C](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414468) and [86D](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414469); and
 - (c) [section 86E(1)(b)](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414471).
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(2A): inserted, on 16 October 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015  (LI 2015/235).
+
+</details>
 
 <a id="DLM6190439"></a>
 
@@ -131,6 +159,35 @@ This order comes into force on the day after the date on which the order is made
 - (e) a provision of the replacement district plan that gives effect to a requirement is to be treated as if it were a designation or heritage order under the RMA.
 
 (3) [Sections 85](../../../act/public/1991/69-resource-management-act-1991.md#DLM233831) and [85B](../../../act/public/1991/69-resource-management-act-1991.md#DLM233842) of the RMA apply as if references in those sections to a submission were references to a submission made under [Schedule 1](#DLM6189940) of this order.
+
+<a id="DLM6629820"></a>
+
+#### 5A Proposed coastal hazards provisions withdrawn from order process and new RMA review of existing provisions to commence
+
+(1) On and from the commencement of this clause,—
+
+- (a) the proposed coastal hazards provisions are withdrawn from the Natural Hazards (part) Stage 3 proposal; and
+- (b) the hearings panel ceases to have any functions or powers under [clause 10](#DLM6190445) or [Schedule 1](#DLM6189940) in respect of the proposed coastal hazards provisions; and
+- (c) any submissions received must be disregarded to the extent that they relate to the proposed coastal hazards provisions.
+
+(2) As soon as is reasonably practicable after the commencement of this clause, the council must—
+
+- (a) amend the Natural Hazards (part) Stage 3 proposal accordingly (without applying the process in this order); and
+- (b) identify, by written notice to the hearings panel,—
+  - (i) the parts of the existing district plans that the Natural Hazards (part) Stage 3 proposal will no longer replace as a consequence of the amendment (the **existing coastal hazards provisions**); and
+  - (ii) any parts of the existing district plans that are necessary to enable the existing coastal hazards provisions to operate; and
+- (c) give public notice of the fact that the existing coastal hazards provisions will continue to apply and identifying those existing coastal hazards provisions; and
+- (d) commence, under [section 79](../../../act/public/1991/69-resource-management-act-1991.md#DLM233814) and [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240691) of the RMA, a review of the existing coastal hazards provisions.
+
+(3) Nothing done by the hearings panel, and no submission received, on the proposed coastal hazards provisions before the commencement of this clause is effective for the purposes of the process under [Schedule 1](../../../act/public/1991/69-resource-management-act-1991.md#DLM240691) of the RMA.
+
+(4) The public notice required by subclause (2)(c) must be given in the same way as a proposal must be notified under [clause 5](#DLM6189927) of Schedule 1.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5A: inserted, on 16 October 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015  (LI 2015/235).
+
+</details>
 
 ### Review and replacement of existing district plans
 
@@ -351,6 +408,17 @@ This order comes into force on the day after the date on which the order is made
 (2) On and from the day on which a proposal is made operative under subclause (1), that proposal replaces any parts of the existing district plans that were identified in the report of the hearings panel required by [clause 13(1)(c)](#DLM6189977) of Schedule 3.
 
 (3) The obligation on the council under subclause (1) does not limit the application of [section 86F](../../../act/public/1991/69-resource-management-act-1991.md#DLM2414472) of the RMA (which relates to rules being treated as operative).
+
+(4) Despite subclause (2),—
+
+- (a) a proposal does not replace the existing coastal hazards provisions identified under [clause 5A(2)(b)(i)](#DLM6629820); and
+- (b) the other parts of the existing district plans identified under [clause 5A(2)(b)(ii)](#DLM6629820) continue in effect, but only for the purpose of enabling the existing coastal hazards provisions to operate.
+
+<details><summary>Amendment history</summary>
+
+- Clause 16(4): inserted, on 16 October 2015, by [clause 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015  (LI 2015/235).
+
+</details>
 
 <a id="DLM6191314"></a>
 
@@ -1193,5 +1261,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) (LI 2015/235)
 
 [Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/55-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order.md) (LI 2015/55)
