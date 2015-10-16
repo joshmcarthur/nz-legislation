@@ -10,7 +10,9 @@ gazetted: "2010-10-07"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2010-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/352/en/2015-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 16 October 2015
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Sir Peter Blanchard, Administrator of the Government
 At Wellington this 4th day of October 2010
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 70(a), (b), and (c)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935), [153(c) and (j)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154(1)(e)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, His Excellency the Administrator of the Government makes the following regulations acting—
 
@@ -37,21 +45,35 @@ These regulations are the Anti-Money Laundering and Countering Financing of Terr
 
 #### 2 Commencement
 
-These regulations come into force on 16 October 2010.
+(1) These regulations come into force on 16 October 2010.
+
+(2) However, [regulations 3](#DLM3160906), [5](#DLM3160909), and [6](#DLM3160910) (as replaced on 16 October 2015) come into force on 16 October 2015.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): inserted, on 16 October 2015, by [regulation 4](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620407) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+
+</details>
 
 <a id="DLM3160906"></a>
 
 #### 3 Expiry
 
-(1) [Regulation 5](#DLM3160909) expires, in accordance with [section 154(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Act, on 16 October 2015.
+(1) [Regulation 5](#DLM3160909) (as replaced on 16 October 2015) expires, in accordance with [section 154(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Act, on 16 October 2020.
 
-(2) The rest of these regulations expire on 16 October 2015.
+(2) The rest of these regulations (as in force on and after 16 October 2015) expire on 16 October 2020.
 
-2015-10-16
+2020-10-16
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010](#DLM3160900)
 
-Expires; in accordance with s 154 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, (see regulation 3)
+Expires; in accordance with s 154 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (see regulation 3)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 16 October 2015, by [regulation 5](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620408) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+
+</details>
 
 <a id="DLM3160907"></a>
 
@@ -67,18 +89,26 @@ In these regulations, unless the context otherwise requires, the **Act** means t
 
 (2) The persons, transactions, and financial activities to which that sole prescribed threshold value applies are therefore prescribed by this subclause as all persons, all transactions, and all financial activities.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 16 October 2015, by [regulation 6](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620410) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+
+</details>
+
 <a id="DLM3160910"></a>
 
 #### 6 Form of cash report prescribed
 
-(1) The form set out in the [Schedule](#DLM3160918) is prescribed by this regulation for a report—
+The form set out in the [Schedule](#DLM3160918) is prescribed by this regulation for a report—
 
-- (a) under [subpart 6 of Part 2](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of the Act; and
+- (a) under [subpart 6](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140932) of Part 2 of the Act; and
 - (b) that, in accordance with [section 70(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, must be in writing in the prescribed form.
 
-(2) The reference in that form to “the same time as section 103 (obligations on persons arriving in New Zealand) of the Immigration Act 2009 is complied with” must, before the commencement, at 2 am on 29 November 2010, of section 103 of the Immigration Act 2009, be read as a reference to “the same time as an arrival card is presented in accordance with section 126(1) of the Immigration Act 1987”.
+<details><summary>Amendment history</summary>
 
-(3) The reference in that form to “the same time as section 119 (obligations of persons leaving New Zealand) of the Immigration Act 2009 is complied with” must, before the commencement, at 2 am on 29 November 2010, of [section 119](../../../act/public/2009/51-immigration-act-2009.md#DLM1440767) of the Immigration Act 2009, be read as a reference to “the same time as a departure card is presented in accordance with section 126(2) of the Immigration Act 1987”.
+- Regulation 6: replaced, on 16 October 2015, by [regulation 6](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620410) of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015 (LI 2015/236).
+
+</details>
 
 <a id="DLM3160911"></a>
 
@@ -122,33 +152,34 @@ If a person required to give a cash report (**A**) is (for example, because of m
 
 [r 6](#DLM3160910)
 
-![Image](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg1v4.jpg)
+![Prescribed cash report form](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg1v4.jpg)
 
-![Image](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg2v4.jpg)
+![Prescribed cash report form continued](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg2v4.jpg)
 
-![Image](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg3v4.jpg)
+![Prescribed cash report form continued](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg3v4.jpg)
 
-![Image](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg4v4.jpg)
+![Prescribed cash report form continued](352-anti-money-laundering-and-countering-financing-of-terrorism-cross-border/antischg4v4.jpg)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3160924"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which are made under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (the **Act**), come into force on 16 October 2010 (which is the date on which the Act's provisions on cross-border transportation of cash come into force) and expire on 16 October 2015. They prescribe—
-
-- a single threshold value ($9,999.99), and its application, for the purposes of the following sections of the Act, which require a report in respect of the movement of the cash concerned—in the [Act](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) called a cash report—to be given by the following kinds of person:
-  - [section 68](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140933)—a person who moves (brings accompanied) cash into, or moves (takes accompanied or sends unaccompanied) cash out of, New Zealand:
-  - [section 69](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140934)—a person in New Zealand who is to receive unaccompanied cash moved (sent) to the person (either by the person or by another person) from outside New Zealand:
-- the form of a cash report (which, under [section 70(a)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act, must be in writing in the prescribed form):
-- information that a cash report must, under [section 70(b)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935), contain:
-- requirements under [section 70(c)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140935) of the Act for completion of a cash report in cases of incapacity.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 October 2010.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Cross-border Transportation of Cash) Amendment Regulations 2015](../2015/236-anti-money-laundering-and-countering-financing-of-terrorism-cross-border.md#DLM6620400) (LI 2015/236)
