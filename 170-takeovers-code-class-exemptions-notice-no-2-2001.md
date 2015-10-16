@@ -10,9 +10,9 @@ gazetted: "2001-06-29"
 
 # Takeovers Code (Class Exemptions) Notice (No 2) 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2015-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/170-takeovers-code-class-exemptions-notice-no-2-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/170/en/2015-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2015
+**Version as at:** 16 October 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -474,6 +474,30 @@ This notice comes into force on 1 July 2001.
 
 </details>
 
+<a id="DLM6630008"></a>
+
+#### 25C Exemptions relating to information given to regulatory bodies
+
+(1) Every person is exempted from [rule 41(1)(b)](../2000/210-takeovers-code-approval-order-2000.md#DLM10510) of the Code to the extent that it relates to the information specified in [clause 14(3)](../2000/210-takeovers-code-approval-order-2000.md#DLM10725) of Schedule 1 of the Code.
+
+(2) The exemption in subclause (1) is subject to the conditions that—
+
+- (a) the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer; and
+- (b) the notice required by [rule 41(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10510) of the Code contains, or is accompanied by, a statement by the person to the effect that the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer.
+
+(3) Every person is exempted from [rule 44(1)(d)(i)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code to the extent that it relates to the information specified in [clause 14(3)](../2000/210-takeovers-code-approval-order-2000.md#DLM10725) of Schedule 1 of the Code.
+
+(4) The exemption in subclause (3) is subject to the conditions that—
+
+- (a) the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer; and
+- (b) the offer referred to in [rule 44(1)](../2000/210-takeovers-code-approval-order-2000.md#DLM10531) of the Code contains, or is accompanied by, a statement by the person to the effect that the person is not required to give, and has not given, any information to any regulatory body (in New Zealand or in an overseas jurisdiction), other than the Panel, in relation to the offer.
+
+<details><summary>Amendment history</summary>
+
+- Clause 25C: inserted, on 16 October 2015, by [clause 4](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619216) of the Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015 (LI 2015/237).
+
+</details>
+
 <a id="DLM59538"></a>
 
 #### 26 Exemption for certain oversubscribed partial offers
@@ -702,6 +726,7 @@ J C King,<br>Chairperson.
 
 **Note: The following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208)
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011
 - Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011
@@ -758,6 +783,7 @@ The exemption in *[clause 26](#DLM59538)* is appropriate and is consistent with 
 
 **Note: The preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
 
+- [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208)
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015
 - Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2011
 - Takeovers Code (Class Exemptions—Partial Offers) Amendment Notice 2011
@@ -783,6 +809,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice (No 2) 2015](../2015/237-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-no-2-2015.md#DLM6619208) (LI 2015/237)
 
 [Takeovers Code (Class Exemptions) Notice (No 2) 2001 Amendment Notice 2015](../2015/123-takeovers-code-class-exemptions-notice-no-2-2001-amendment-notice-2015.md#DLM6481607) (LI 2015/123)
 
