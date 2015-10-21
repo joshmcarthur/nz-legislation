@@ -10,9 +10,9 @@ gazetted: "2005-03-10"
 
 # Corrections Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2014-02-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/53-corrections-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/53/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 February 2014
+**Version as at:** 21 October 2015
 
 Silvia Cartwright, Governor-General
 
@@ -133,7 +133,7 @@ In these regulations, unless the context otherwise requires,—
 
 **specified laboratory** means a facility that is—
 
-- (a) a laboratory registered under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) for the purposes of analysing urine or hair for the detection and identification of drugs, alcohol, or both; or
+- (a) a laboratory accredited under [subpart 3](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5946955) of Part 1 of the Standards and Accreditation Act 2015 for the purposes of analysing urine or hair for the detection and identification of drugs, alcohol, or both; or
 - (b) a laboratory of the Institute of Environmental Science and Research Limited
 
 **support person** means a person other than a legal adviser who attends a disciplinary hearing to be a support person for a prisoner as provided in [Schedule 7](#DLM317576)
@@ -151,6 +151,7 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **designated collection officer**: amended, on 22 September 2011, by [regulation 4(2)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 3 **hair sample**: inserted, on 22 September 2011, by [regulation 4(1)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 - Regulation 3 **shared cell**: inserted, on 1 January 2010, by [regulation 4](../2009/374-corrections-amendment-regulations-2009.md#DLM2577707) of the Corrections Amendment Regulations 2009 (SR 2009/374).
+- Regulation 3 **specified laboratory** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3 **specified laboratory** paragraph (a): amended, on 22 September 2011, by [regulation 4(3)](../2011/284-corrections-amendment-regulations-2011.md#DLM3952107) of the Corrections Amendment Regulations 2011 (SR 2011/284).
 
 </details>
@@ -5562,7 +5563,10 @@ Driver licence No:
   | \*( ) | You are a voluntary participant in a programme, regime, or custodial arrangement that has as one of its aims the reduction of drug and alcohol use to which [section 124(2)(c)](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act applies. |
   | \*( ) | **Contaminated sample** |
   | \*( ) | You submitted to a prescribed procedure under [section 124](../../../act/public/2004/50-corrections-act-2004.md#DLM296097) of the Act by supplying a sample and the prison manager believes, on reasonable grounds, that the sample supplied was dilute, tainted, or otherwise contaminated. |
-  | \*Tick if applicable. |  |
+
+  |  |
+  | --- |
+  | \*Tick if applicable. |
 
 - (2) The sample will be collected in the presence of 2 or more designated collection officers, or a combination of 1 or more designated collection officers and staff members who are medical officers or nurses.
 - (3) You will be required to provide a sample of at least 30 ml of urine into a sterile container provided to you. You must provide this sample immediately if possible. If you are unable to supply an adequate sample immediately, you will be given up to 3 hours and will be provided with water during that period.
@@ -5677,8 +5681,7 @@ CPO copy:
 
 |  |  |
 | --- | --- |
-| Prisoner PRN No: | **Specimen identification No:**<br>(number allotted by laboratory to sample bottles) |
-| Prison ID: |  |
+| Prisoner PRN No:<br>Prison ID: | **Specimen identification No:**<br>(number allotted by laboratory to sample bottles) |
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -5709,11 +5712,7 @@ CPO copy:
 |  |  |
 | --- | --- |
 | **Laboratory reference No:** | **Reject sample if any of the following apply:**<br>\**Tick if applicable* |
-| Kit received/seal broken and contents checked by: | - \*( ) Sample ID on form and bottles do not match<br>- \*( ) Sample unlabelled<br>- \*( ) Signature/s of supervisor/s omitted from sample bottle, security labels, and/or this form<br>- \*( ) Sample bottle/s security label/s broken or shows evidence of tampering<br>- \*( ) Sample temperature not within range<br>- \*( ) Sample show obvious adulteration<br>- \*( ) Sample volume is insufficient |
-|  |  |
-| Name: |  |
-| Date: |  |
-| Signature: |  |
+| Kit received/seal broken and contents checked by:<br>Name:<br>Date:<br>Signature: | - \*( ) Sample ID on form and bottles do not match<br>- \*( ) Sample unlabelled<br>- \*( ) Signature/s of supervisor/s omitted from sample bottle, security labels, and/or this form<br>- \*( ) Sample bottle/s security label/s broken or shows evidence of tampering<br>- \*( ) Sample temperature not within range<br>- \*( ) Sample show obvious adulteration<br>- \*( ) Sample volume is insufficient |
 
 |  |  |  |  |
 | --- | --- | --- | --- |
@@ -5903,6 +5902,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
 [Corrections Amendment Regulations (No 2) 2013](../2013/489-corrections-amendment-regulations-no-2-2013.md#DLM5811429) (SR 2013/489)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
@@ -5933,7 +5934,7 @@ Court Martial Appeals Amendment Act 2007 (2007 No 99): [section 35](../../../act
 
 Independent Police Conduct Authority Amendment Act 2007 (2007 No 38): [section 27(2)](../../../act/public/2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967975)
 
-Corrections Amendment Regulations (No 3) 2007 (SR 2007/259)
+[Corrections Amendment Regulations (No 3) 2007](../2007/259-corrections-amendment-regulations-no-3-2007.md#DLM972325) (SR 2007/259)
 
 [Corrections Amendment Regulations (No 2) 2007](../2007/192-corrections-amendment-regulations-no-2-2007.md#DLM442449) (SR 2007/192)
 
