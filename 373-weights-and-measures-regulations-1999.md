@@ -10,9 +10,9 @@ gazetted: "1999-10-21"
 
 # Weights and Measures Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2014-05-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 May 2014
+**Version as at:** 21 October 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -371,7 +371,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) Lloyds Register Quality Assurance Limited:
 - (b) the Standards Association of New Zealand:
-- (c) the Testing Laboratory Registration Council:
+- (c) the Accreditation Council:
 - (d) the Consumer Affairs division of the Ministry of Business, Innovation, and Employment:
 - (e) any other body or organisation that satisfies the Secretary that it is competent to assess quality management systems
 
@@ -379,6 +379,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16 **competent organisation** paragraph (c): replaced, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 16 **competent organisation** paragraph (d): replaced, on 23 May 2014, by [regulation 4](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063908) of the Weights and Measures Amendment Regulations 2014 (LI 2014/136).
 
 </details>
@@ -3315,6 +3316,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Weights and Measures Amendment Regulations 2014](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063900) (LI 2014/136)
 
