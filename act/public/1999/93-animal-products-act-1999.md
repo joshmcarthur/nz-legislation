@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 21 October 2015
 
 **Assent:** 8 September 1999
 
@@ -4228,18 +4228,6 @@ they are to be treated as having been revoked with the close of 31 December in t
 
 These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
 
-2016-07-01
-
-[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2015](../../../secondary-legislation/pco-drafted/2015/94-animal-products-fees-charges-and-levies-amendment-regulations-2015.md#DLM6466523)
-
-These regulations deemed revoked on close of 30 June 2016 unless confirmed prior to that date.
-
-2016-07-01
-
-[Animal Products (Dairy Industry Fees, Charges, and Levies) Regulations 2015](../../../secondary-legislation/pco-drafted/2015/95-animal-products-dairy-industry-fees-charges-and-levies-regulations-2015.md#DLM6466097)
-
-These regulations deemed revoked on close of 30 June 2016 unless confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 125(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -4974,7 +4962,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
   - (iii) the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
   - (iv) the Apiaries Act 1969:
   - (iva) the Marine Farming Act 1971:
-  - (ivb) the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md):
+  - (ivb) the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900):
   - (v) the Meat Act 1981:
   - (vi) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
   - (vii) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
@@ -4998,6 +4986,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 - Section 161(5)(a)(ii): repealed, on 1 June 2005, by [section 24(a)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(iva): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(ivb): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)(a)(ivb): amended, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 161(5)(a)(viiia): replaced, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 161(5)(a)(viiib): inserted, on 1 June 2005, by [section 24(c)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(xia): inserted, on 1 January 2000, by [section 194](142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
@@ -5389,6 +5378,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
