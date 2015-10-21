@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 21 October 2015
 
 **Assent:** 17 December 1982
 
@@ -1189,7 +1189,7 @@ The Ombudsman who investigates a complaint made for the purposes of [section 28(
 
 #### 34 Restriction on application for review
 
-Where any person makes a request under this Act that official information be made available to him and a decision to which [section 28(1)](#DLM65654)or section 28(2) applies is made in relation to that request, that person—
+Where any person makes a request under this Act that official information be made available to him and a decision to which [section 28(1)](#DLM65654) or section 28(2) applies is made in relation to that request, that person—
 
 - (a) shall not make an application under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 for the review of that decision; and
 - (b) shall not commence any proceedings in which that decision is sought to be challenged, quashed, or called in question in any court,—
@@ -1507,6 +1507,8 @@ As from the close of 30 June 1988—
 
 Abortion Supervisory Committee
 
+Accreditation Council
+
 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in [section 6](../2002/84-local-government-act-2002.md#DLM171482) of the Local Government Act 2002)
 
 Airways Corporation of New Zealand Limited
@@ -1623,8 +1625,6 @@ Takeovers Panel
 
 Television New Zealand Limited
 
-Testing Laboratory Registration Council
-
 Timberlands West Coast Limited
 
 Transitional Fish and Game Councils
@@ -1638,6 +1638,7 @@ Winston Churchill Memorial Trust Board
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Accounting Standards Review Board: repealed, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
+- Schedule 1 Accreditation Council: inserted, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Air New Zealand Limited: repealed, on 12 May 1989, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966): repealed, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
 - Schedule 1 Airport companies (as defined in section 2 of the Airport Authorities Act 1966) in which more than 50% of the ordinary shares are owned by, or by any combination of, the Crown, any local authority (as defined in section 2 of that Act), or any council-controlled organisation (as defined in section 6 of the Local Government Act 2002): inserted, on 22 October 2003, by [section 6(1)](../2003/90-official-information-amendment-act-2003.md#DLM218149) of the Official Information Amendment Act 2003 (2003 No 90).
@@ -1788,6 +1789,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 Telecom Corporation of New Zealand Limited: repealed, on 12 September 1990, by [section 5](../1990/20-finance-act-1990.md#DLM203568) of the Finance Act 1990 (1990 No 20).
 - Schedule 1 Television New Zealand Limited: inserted, on 29 November 1988, by section 9 of the State-Owned Enterprises Amendment Act (No 4) 1988 (1988 No 162).
 - Schedule 1 Temporary Safeguard Authorities appointed under the Temporary Safeguard Authorities Act 1987: repealed, on 12 November 2014, by [section 30](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587490) of the Trade (Safeguard Measures) Act 2014 (2014 No 66).
+- Schedule 1 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Timberlands West Coast Limited: inserted, on 13 December 1991, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Totalisator Agency Board: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Schedule 1 Tourist Hotel Corporation of New Zealand: repealed, on 23 March 1990, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/130-tourist-hotel-corporation-of-new-zealand-act-1989.md) of the Tourist Hotel Corporation of New Zealand Act 1989 (1989 No 130).
@@ -1889,6 +1891,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Official Information Amendment Act 2015](../2015/29-official-information-amendment-act-2015.md#DLM6403857) (2015 No 29)
 
