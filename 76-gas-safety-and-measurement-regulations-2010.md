@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2014-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2014
+**Version as at:** 21 October 2015
 
 Anand Satyanand, Governor-General
 
@@ -87,8 +87,8 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 **competent organisation** means—
 
-- (a) a testing laboratory accredited to ISO 17025 by International Accreditation New Zealand for the purposes of [regulation 22](#DLM2359593), [77](#DLM2368302), [79](#DLM2359617), [83](#DLM2359621), [84](#DLM2359622), or [88](#DLM2359640), or GCP 2, as the case may be; or
-- (b) an organisation that is accredited to ISO 17020 either by International Accreditation New Zealand under the Testing Laboratory Registration Act 1972 or by a third-party agency accredited under the agreement negotiated between the Australian and New Zealand Governments entitled Joint Accreditation System of Australia and New Zealand (JAS-ANZ) for the purposes of [regulation 22](#DLM2359593), [79](#DLM2359617), or [83](#DLM2359621), or GCP 2, as the case may be; or
+- (a) a testing laboratory accredited to ISO 17025 by the Accreditation Council operating as International Accreditation New Zealand for the purposes of [regulation 22](#DLM2359593), [77](#DLM2368302), [79](#DLM2359617), [83](#DLM2359621), [84](#DLM2359622), or [88](#DLM2359640), or GCP 2, as the case may be; or
+- (b) an organisation that is accredited to ISO 17020 either by International Accreditation New Zealand under [subpart 3](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5946955) of Part 1 of the Standards and Accreditation Act 2015 or by a third-party agency accredited under the agreement negotiated between the Australian and New Zealand Governments entitled Joint Accreditation System of Australia and New Zealand (JAS-ANZ) for the purposes of [regulation 22](#DLM2359593), [79](#DLM2359617), or [83](#DLM2359621), or GCP 2, as the case may be; or
 - (c) any other laboratory or organisation that satisfies WorkSafe that it is competent to perform the relevant functions for the purposes of [regulations 22](#DLM2359593), [79](#DLM2359617), or [83](#DLM2359621), or GCP 2, as the case may be
 
 **connect** means to carry out gasfitting whereby a supply of gas—
@@ -191,7 +191,9 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - Regulation 3(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **certificate of compliance**: replaced, on 1 July 2013, by [regulation 4(3)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
+- Regulation 3(1) **competent organisation** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3(1) **competent organisation** paragraph (a): amended, on 10 November 2011, by [regulation 4(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **competent organisation** paragraph (b): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3(1) **competent organisation** paragraph (b): amended, on 10 November 2011, by [regulation 4(3)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 3(1) **competent organisation** paragraph (c): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 3(1) **connect**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
@@ -1814,7 +1816,7 @@ A fitting that is an electric blanket that is designed to heat LPG cylinders is 
 
 (1) A gas appliance and specified fittings are certified for the purposes of [regulation 54(3)](#DLM2816539) if—
 
-- (a) the appliance or fittings are certified by a body specified in [clause 1](#DLM4169214) of Schedule 2A; and
+- (a) the appliance or fittings are certified by a body specified in [clause 1](#DLM6228818) of Schedule 2A; and
 - (b) the body certifies the appliance or fittings to the standard, and complying with any conditions, specified in [Schedule 2A](#DLM4169213) for that body and that type of appliance or fittings; and
 - (c) the certification was valid at the time the appliance or fittings were manufactured in, or imported into, New Zealand.
 
@@ -1831,7 +1833,7 @@ A fitting that is an electric blanket that is designed to heat LPG cylinders is 
 
 #### 56 Offence by certification body
 
-A body specified in [clause 1](#DLM4169214) of Schedule 2A commits an offence and is liable on conviction to a level 2 penalty if the body certifies a gas appliance or specified fittings, knowing that the appliance or fittings do not meet the certification requirements set out in [Schedule 2A](#DLM4169213), or being reckless as to that matter.
+A body specified in [clause 1](#DLM6228818) of Schedule 2A commits an offence and is liable on conviction to a level 2 penalty if the body certifies a gas appliance or specified fittings, knowing that the appliance or fittings do not meet the certification requirements set out in [Schedule 2A](#DLM4169213), or being reckless as to that matter.
 
 <details><summary>Amendment history</summary>
 
@@ -3832,9 +3834,9 @@ Date:
 
 </details>
 
-![Image](76-gas-safety-and-measurement-regulations-2010/gassch6g1v1.jpg)
+![red and black label](76-gas-safety-and-measurement-regulations-2010/gassch6g1v1.jpg)
 
-![Image](76-gas-safety-and-measurement-regulations-2010/gassch6g2v1.jpg)
+![grey and black label](76-gas-safety-and-measurement-regulations-2010/gassch6g2v1.jpg)
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -3907,6 +3909,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Gas (Safety and Measurement) Amendment Regulations 2014](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153592) (LI 2014/205)
 
