@@ -10,9 +10,9 @@ gazetted: "1999-05-27"
 
 # Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 21 October 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 24th day of May 1999
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -540,13 +540,13 @@ Every designer must take all practicable steps to do the following in accordance
 
 (1) WorkSafe may recognise an organisation as an inspection body if satisfied that—
 
-- (a) it is currently accredited, to a recognised industry standard, by International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or by the National Association of Testing Authorities, Australia; and
+- (a) it is currently accredited, to a recognised industry standard, by International Accreditation New Zealand on behalf of the Accreditation Council or by the National Association of Testing Authorities, Australia; and
 - (b) it operates in Australia or New Zealand; and
 - (c) it has a procedure in place to ensure that every person employed or engaged by it as a design verifier or an equipment inspector is the holder of a relevant certificate of competence; and
 - (d) it has a procedure in place to ensure that every person employed or engaged by it as a trainee design verifier or a trainee equipment inspector is appropriately qualified, is a fit and proper person, and is effectively supervised; and
 - (e) it has a procedure in place to ensure that design verification is carried out only by a design verifier holding an appropriate qualification; and
 - (f) it has a procedure in place to ensure that equipment inspection is carried out only by an equipment inspector holding an appropriate qualification; and
-- (g) it has afforded an employee of the department nominated by WorkSafe an opportunity of participating in assessments of the organisation's management system by, in New Zealand, International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or, in Australia, the National Association of Testing Authorities, Australia; and
+- (g) it has afforded an employee of the department nominated by WorkSafe an opportunity of participating in assessments of the organisation's management system by, in New Zealand, International Accreditation New Zealand on behalf of the Accreditation Council or, in Australia, the National Association of Testing Authorities, Australia; and
 - (h) it is likely to carry out its inspection work in an objective fashion that promotes safety and the public interest; and
 - (i) there is no reasonably foreseeable conflict of interest between its design verification work, its inspection work, and any other work it does or is likely to do.
 
@@ -558,6 +558,8 @@ Every designer must take all practicable steps to do the following in accordance
 <details><summary>Amendment history</summary>
 
 - Regulation 25(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 25(1)(a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Regulation 25(1)(g): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 25(1)(g): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 25(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -1284,13 +1286,15 @@ This is a reprint of the Health and Safety in Employment (Pressure Equipment, Cr
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
