@@ -9,9 +9,9 @@ assent: "1981-10-15"
 
 # Flags, Emblems, and Names Protection Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/47-flags-emblems-and-names-protection-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/47/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 21 October 2015
 
 **Assent:** 15 October 1981
 
@@ -643,7 +643,7 @@ The Governor-General may, from time to time, by Order in Council,—
 
 [s 5(1)](#DLM52200)
 
-![Image](47-flags-emblems-and-names-protection-act-1981/flagssch1.jpg)
+![flag](47-flags-emblems-and-names-protection-act-1981/flagssch1.jpg)
 
 <a id="DLM52257"></a>
 
@@ -743,7 +743,6 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 | Returned Services Associations Badge Order 1950 (*Gazette* 1950, p 1870) | Badge of the Returned Services Associations |
 | Scout Association of New Zealand Amendment Act 1967: section 5 | Scout Association |
 | Sport and Recreation New Zealand Act 2002: [section 12](../2000/38-bail-act-2000.md#DLM68911) | Sport and Recreation New Zealand |
-| Testing Laboratory Registration Act 1972: [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md) | Testing Laboratory Registration |
 | Tourist Hotel Corporation Act 1974: section 3 | Tourist Hotel Corporation of New Zealand |
 
 <details><summary>Amendment history</summary>
@@ -776,7 +775,7 @@ Protection of Name and Badge of Toc H, Incorporated (*Gazette* 1939, p 2011)
 - Schedule 3 Sport and Recreation New Zealand Act 2002: section 12: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 3 Sport, Fitness, and Leisure Act 1987: section 34: repealed, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
 - Schedule 3 Standards Act 1965: section 29: repealed, on 1 July 1988, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988 (1988 No 5).
-- Schedule 3 Testing Laboratory Registration Act 1972: section 29: inserted, on 17 December 1985, by section 2 of the Flags, Emblems, and Names Protection Amendment Act 1985 (1985 No 176).
+- Schedule 3 Testing Laboratory Registration Act 1972: section 29: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -859,6 +858,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Flags, Emblems, and Names Protection Amendment Act 2013](../2013/117-flags-emblems-and-names-protection-amendment-act-2013.md#DLM5622200) (2013 No 117)
 
