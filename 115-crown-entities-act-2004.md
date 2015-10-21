@@ -9,9 +9,9 @@ assent: "2004-12-21"
 
 # Crown Entities Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/115-crown-entities-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/115-crown-entities-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/115-crown-entities-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/115/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 21 October 2015
 
 **Assent:** 21 December 2004
 
@@ -3069,7 +3069,7 @@ Ministers may participate in determining the contents of statements of performan
 
 (1A) However, subsection (1)(b) does not apply unless the Crown entity supplied 1 or more reportable classes of outputs in that financial year.
 
-(1B) An annual report may contain end-of-year performance information that the Crown entity is required to prepare under section 19A of the Public Finance Act 1989.
+(1B) An annual report may contain end-of-year performance information that the Crown entity is required to prepare under [section 19A](../1989/44-public-finance-act-1989.md#DLM6184287) of the Public Finance Act 1989.
 
 (2) The annual report must provide the information that is necessary to enable an informed assessment to be made of the entity's operations and performance for that financial year, including an assessment of the entity's progress in relation to its strategic intentions as set out in the most recent statement of intent.
 
@@ -3099,7 +3099,7 @@ Ministers may participate in determining the contents of statements of performan
 - (e) details of any indemnity provided by the entity during the financial year to any member, office holder, or employee; and
 - (f) details of any insurance cover effected by the entity during the financial year in respect of the liability or costs of any member, office holder, or employee.
 
-(1A) Despite section 156A, the annual report of a Crown entity that has 1 or more subsidiaries must include the information specified in subsection (1) in respect of each subsidiary as well as in respect of the Crown entity.
+(1A) Despite [section 156A](#DLM6178683), the annual report of a Crown entity that has 1 or more subsidiaries must include the information specified in subsection (1) in respect of each subsidiary as well as in respect of the Crown entity.
 
 (2) In subsection (1), **member** and **office holder** and **employee** include a person who was a member or office holder or employee at any time after the commencement of this Act but who is no longer a member, office holder, or employee.
 
@@ -3162,7 +3162,7 @@ The statement of responsibility must—
 - (a) contain a statement of the signatories' responsibility for the preparation of the financial statements and statement of performance and for the judgments in them; and
 - (b) contain a statement of the signatories' responsibility for establishing and maintaining a system of internal control designed to provide reasonable assurance as to the integrity and reliability of financial reporting; and
 - (c) contain a statement that, in the opinion of the signatories, the financial statements and statement of performance for the financial year fairly reflect the financial position and operations of the Crown entity; and
-- (ca) contain a statement of the signatories' responsibility for any end-of-year performance information provided by the Crown entity under section 19A of the Public Finance Act 1989, whether or not that information is included in the Crown entity's annual report; and
+- (ca) contain a statement of the signatories' responsibility for any end-of-year performance information provided by the Crown entity under [section 19A](../1989/44-public-finance-act-1989.md#DLM6184287) of the Public Finance Act 1989, whether or not that information is included in the Crown entity's annual report; and
 - (d) be dated and signed on behalf of the board by 2 members or, in the case of a corporation sole, by the sole member.
 
 <details><summary>Amendment history</summary>
@@ -3181,7 +3181,7 @@ The statement of responsibility must—
 
 - (a) within 3 months after the end of each financial year,—
   - (i) the Crown entity's annual financial statements and statement of performance (if applicable); and
-  - (ii) any end-of-year performance information that the Crown entity is required to provide under section 19A of the Public Finance Act 1989; and
+  - (ii) any end-of-year performance information that the Crown entity is required to provide under [section 19A](../1989/44-public-finance-act-1989.md#DLM6184287) of the Public Finance Act 1989; and
   - (iii) any other information that the Auditor-General has agreed, or is required, to audit; and
 - (b) the Crown entity's annual report in a timely manner to enable the Auditor-General to review that report before providing the audit report required under subsection (2)(b).
 
@@ -4061,6 +4061,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 
 | **Name** | **Exemption from acquisition of financial products, borrowing, guarantee, and derivative rules**<br>[s 161](#DLM330566) | [s 162](#DLM330567) | [s 163](#DLM330568) | [s 164](#DLM330569) | **Exemption from [section 165](#DLM330571) (net surplus payable to Crown)** |
 | --- | --- | --- | --- | --- | --- |
+| Accreditation Council |  |  |  |  |  |
 | Arts Council of New Zealand Toi Aotearoa |  |  |  |  | ✓ |
 | Broadcasting Commission |  |  |  |  |  |
 | Families Commission |  |  |  |  |  |
@@ -4077,11 +4078,11 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 | Standards Council |  |  |  |  |  |
 | Te Reo Whakapuaki Irirangi (Māori Broadcasting Funding Agency) |  |  |  |  |  |
 | Te Taura Whiri I Te Reo Māori (Māori Language Commission) |  |  |  |  |  |
-| Testing Laboratory Registration Council |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 2 table heading: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Schedule 1 Part 2 Accreditation Council: inserted, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Part 2 Alcohol Advisory Council of New Zealand: repealed, on 1 July 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012 (2012 No 41).
 - Schedule 1 Part 2 Charities Commission: repealed, on 1 July 2012, by [section 16(2)](../2012/43-charities-amendment-act-no-2-2012.md#DLM4484647) of the Charities Amendment Act (No 2) 2012 (2012 No 43).
 - Schedule 1 Part 2 Environmental Risk Management Authority: repealed, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
@@ -4090,6 +4091,7 @@ Note: A tick alongside the name of a statutory entity means that the statutory e
 - Schedule 1 Part 2 New Zealand Artificial Limb Service: amended, on 5 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
 - Schedule 1 Part 2 New Zealand Historic Places Trust (Pouhere Taonga): repealed, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 - Schedule 1 Part 2 New Zealand Teachers Council: repealed, on 1 July 2015, by [section 42(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -4895,6 +4897,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Education Amendment Act 2015 (2015 No 1): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
