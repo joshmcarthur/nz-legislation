@@ -9,9 +9,9 @@ assent: "1956-10-25"
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2014-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 September 2014
+**Version as at:** 21 October 2015
 
 **Assent:** 25 October 1956
 
@@ -3377,7 +3377,7 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 (2) The Director-General must not recognise a laboratory under subsection (1) unless that laboratory—
 
 - (a) is—
-  - (i) registered under the [Testing Laboratory Registration Act 1972](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/36-testing-laboratory-registration-act-1972.md); or
+  - (i) accredited under [subpart 3](../2015/91-standards-and-accreditation-act-2015.md#DLM5946955) of Part 1 of the Standards and Accreditation Act 2015; or
   - (ii) accredited by International Accreditation New Zealand (**IANZ**) or any other prescribed body, for the purposes of this section; or
   - (iii) recognised by the International Organization for Standardization (**ISO**) or the International Electrotechnical Commission (**IEC**) as meeting the ISO/IEC 17025: 1999 (General requirements for the competence of testing and calibration laboratories) standard or an equivalent standard, for the purposes of this section; and
 - (b) complies with any criteria for the recognition of laboratories that are specified in regulations made under [section 69ZZY(1)(d)](#DLM1410346).
@@ -3399,6 +3399,7 @@ If any thing is seized by a drinking-water assessor or designated officer under 
 <details><summary>Amendment history</summary>
 
 - Section 69ZY: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZY(2)(a)(i): amended, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -8287,6 +8288,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Infectious and Notifiable Diseases Order 2014](../../../secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md#DLM6248500) (LI 2014/293)
 
