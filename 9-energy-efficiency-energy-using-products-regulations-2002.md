@@ -10,9 +10,9 @@ gazetted: "2002-02-07"
 
 # Energy Efficiency (Energy Using Products) Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/9-energy-efficiency-energy-using-products-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/9/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 21 October 2015
 
 Silvia Cartwright, Governor-General
 
@@ -52,7 +52,7 @@ In these regulations, unless the context otherwise requires,—
 
 **accredited laboratory** means—
 
-- (a) a laboratory accredited for the relevant test by the Testing Laboratory Registration Council of New Zealand operating as International Accreditation New Zealand; or
+- (a) a laboratory accredited for the relevant test by the Accreditation Council (as that term is defined in [section 4(1)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015) operating as International Accreditation New Zealand; or
 - (b) an equivalent overseas laboratory recognised by International Accreditation New Zealand under a mutual recognition agreement
 
 **AS** means Australian Standard
@@ -103,6 +103,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 3 **accredited laboratory** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Regulation 3 **AS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **AS/NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
 - Regulation 3 **NZS**: inserted, on 16 June 2006, by [regulation 4](../2006/149-energy-efficiency-energy-using-products-amendment-regulations-2006.md#DLM385372) of the Energy Efficiency (Energy Using Products) Amendment Regulations 2006 (SR 2006/149).
@@ -244,7 +245,7 @@ If asked by the Authority in writing, a person who manufactures in New Zealand o
 
 (1) Every person commits an offence and is liable on conviction to a fine not exceeding $10,000 who—
 
-- (a) contravenes any of [regulations 4 to 7](#DLM108774), [8(2)(a)](#DLM108780), [9](#DLM108781), [10](#DLM108783) or [12(2)](#DLM108785); or
+- (a) contravenes any of [regulations 4 to 7](#DLM108774), [8(2)(a)](#DLM108780), [9](#DLM108781), [10](#DLM108783), or [12(2)](#DLM108785); or
 - (b) prepares or signs a prescribed form or a form required under [regulation 12(1)(b)](#DLM108785) knowing that the information contained in it, or on which it is based, is false.
 
 (2) Each contravention of any of [regulations 4 to 7](#DLM108774), [8(2)(a)](#DLM108780), [9](#DLM108781), [10](#DLM108783) or [12(2)](#DLM108785) is a separate offence.
@@ -501,7 +502,7 @@ Signature of declarant:
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 February 2002.
 
@@ -520,6 +521,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Energy Efficiency (Energy Using Products) Amendment Regulations (No 2) 2013](../2013/394-energy-efficiency-energy-using-products-amendment-regulations-no-2-2013.md#DLM5313700) (SR 2013/394)
 
