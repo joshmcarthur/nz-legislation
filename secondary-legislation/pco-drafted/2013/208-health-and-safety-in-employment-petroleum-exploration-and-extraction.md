@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # Health and Safety in Employment (Petroleum Exploration and Extraction) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/208/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/208/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 21 October 2015
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 20th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -138,7 +138,7 @@ In these regulations, unless the context otherwise requires,—
 
 **participating interest** means an undivided share of a permit that is expressed as a percentage recorded on the permit
 
-**permit operator** means the person described in [section 27](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM5226931) of the Crown Minerals Act 1991
+**permit operator** means the person described in [section 27](../../../act/public/1991/70-crown-minerals-act-1991.md#DLM246334) of the Crown Minerals Act 1991
 
 **petroleum**—
 
@@ -975,13 +975,14 @@ WorkSafe may recognise a person or organisation as an inspection body, if satisf
 
 - (a) the person or organisation operates an effective and relevant quality assurance programme; and
 - (b) the person or organisation has appropriate experience and background relevant to the certification work; and
-- (c) the person or organisation is currently accredited, to a recognised industry standard, by International Accreditation New Zealand on behalf of the Testing Laboratory Registration Council or by the National Association of Testing Authorities, Australia; and
+- (c) the person or organisation is currently accredited, to a recognised industry standard, by International Accreditation New Zealand on behalf of the Accreditation Council or by the National Association of Testing Authorities, Australia; and
 - (d) the person or organisation is likely to carry out its inspection work in an objective fashion that promotes safety and the public interest; and
 - (e) there is no reasonably foreseeable conflict of interest between the person's or organisation's verification work, inspection work, and any other work the person or organisation does or is likely to do.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 47(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 47: amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 47(c): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -2077,12 +2078,14 @@ This is a reprint of the Health and Safety in Employment (Petroleum Exploration 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
