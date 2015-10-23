@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 23 October 2015
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -1006,7 +1006,7 @@ This section establishes the New Zealand Superannuation Fund (the **Fund**).
 
 #### 38 Property of Fund
 
-The Fund consists of—
+(1) The Fund consists of—
 
 - (a) the capital contributions payable under this Act:
 - (b) money payable under [section 45](#DLM114804) to cover the expected net cost of New Zealand superannuation entitlements that are payable in the current year:
@@ -1015,9 +1015,15 @@ The Fund consists of—
 - (e) any other money that may be lawfully payable into the Fund:
 - (f) money in a Crown Bank Account opened under [section 39](#DLM114286).
 
+(2) The Fund is not an entity separate from the Crown.
+
+(3) However, subsection (2) does not limit [section 66(2)](#DLM114849) or [67(1)](#DLM114850).
+
 <details><summary>Amendment history</summary>
 
-- Section 38(f): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 38(1)(f): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+- Section 38(2): inserted, on 23 October 2015, by [section 4](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708813) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+- Section 38(3): inserted, on 23 October 2015, by [section 4](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708813) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
 
 </details>
 
@@ -1202,6 +1208,28 @@ The Minister may pay any money into the Fund that is additional to that required
 
 </details>
 
+<a id="DLM6636404"></a>
+
+#### 49A Saving of certain transactions
+
+(1) A failure by the Guardians to comply with any provision of this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) does not affect the validity or enforceability of any deed, agreement, right, or obligation that is entered into, obtained, or incurred by—
+
+- (a) the Guardians; or
+- (b) a Fund investment vehicle referred to in [section 59A](#DLM6636409); or
+- (c) a Crown entity subsidiary of the Guardians.
+
+(2) This section applies only to the extent that the deed, agreement, right, or obligation is entered into, obtained, or incurred for the purpose of performing the functions of the Guardians.
+
+(3) This section applies despite anything to the contrary in this Act or the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630) or any other enactment or rule of law.
+
+1986 No 124 [s 21](../1986/124-state-owned-enterprises-act-1986.md#DLM98065)
+
+<details><summary>Amendment history</summary>
+
+- Section 49A: inserted, on 23 October 2015, by [section 5](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM6210201) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+
+</details>
+
 <a id="DLM114817"></a>
 
 #### 50 Borrowing
@@ -1334,12 +1362,38 @@ The expenses of the Guardians must be met out of money appropriated by Parliamen
 
 (4) This section does not prevent the board establishing a Crown entity subsidiary of the Guardians (within the meaning of the second column of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004).
 
+(5) This section—
+
+- (a) does not apply to a Fund investment vehicle referred to in [section 59A](#DLM6636409); but
+- (b) does apply to an entity in which a Fund investment vehicle has an interest, as if the investments of the Fund that are held, facilitated, or managed by the Fund investment vehicle were held directly by the Guardians as manager and administrator of the Fund.
+
 <details><summary>Amendment history</summary>
 
 - Section 59(3)(b): amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 59(3)(b): amended, on 1 July 2011, by [section 12](../2011/22-financial-reporting-amendment-act-2011.md#DLM3701759) of the Financial Reporting Amendment Act 2011 (2011 No 22).
 - Section 59(4): amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
 - Section 59(4): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 59(5): inserted, on 23 October 2015, by [section 6](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708815) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+
+</details>
+
+<a id="DLM6636409"></a>
+
+#### 59A Fund investment vehicles
+
+(1) All or any of the investments of the Fund may be held in an entity that is formed or controlled by the Guardians for the purpose of holding, facilitating, or managing the investments of the Fund (a **Fund investment vehicle**).
+
+(2) A Fund investment vehicle is not a Crown entity subsidiary for the purposes of [section 7(1)(c)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004.
+
+(3) Interests in Fund investment vehicles are Fund investments and part of the Fund.
+
+(4) To avoid doubt, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) and the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983) do not apply to Fund investment vehicles, but the Official Information Act 1982 applies to the Guardians in respect of information held by the Guardians about Fund investment vehicles.
+
+(5) Subsection (1) applies despite anything to the contrary in the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), this Act, or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 23 October 2015, by [section 7](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708816) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
 
 </details>
 
@@ -1363,11 +1417,18 @@ A statement of investment policies, standards, and procedures must cover (but is
 - (d) ethical investment, including policies, standards, or procedures for avoiding prejudice to New Zealand’s reputation as a responsible member of the world community; and
 - (e) the balance between risk and return in the overall Fund portfolio; and
 - (f) the fund management structure; and
+- (fa) the governance framework for the implementation and operation of Fund investment vehicles referred to in [section 59A](#DLM6636409); and
 - (g) the use of options, futures, and other derivative financial instruments; and
 - (h) the management of credit, liquidity, operational, currency, market, and other financial risks; and
 - (i) the retention, exercise, or delegation of voting rights acquired through investments; and
 - (j) the method of, and basis for, valuation of investments that are not regularly traded at a public exchange; and
 - (k) prohibited or restricted investments or any investment constraints or limits.
+
+<details><summary>Amendment history</summary>
+
+- Section 61(fa): inserted, on 23 October 2015, by [section 8](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708818) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
+
+</details>
 
 <a id="DLM114838"></a>
 
@@ -2549,11 +2610,13 @@ The board must delegate a deliberation or decision to a committee if the effect 
 The board may delegate any of the functions or powers of the board or the entity to all or any of the following, despite [section 73(1)(d)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004:
 
 - (a) a person appointed to undertake the investment of any part of the Fund under [section 62](#DLM114838):
-- (b) a custodian.
+- (b) a custodian:
+- (c) a Fund investment vehicle that is formed or controlled under [section 59A](#DLM6636409).
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 39: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 39(c): inserted, on 23 October 2015, by [section 9(1)](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708819) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
 
 </details>
 
@@ -2561,21 +2624,13 @@ The board may delegate any of the functions or powers of the board or the entity
 
 #### 40 Certain powers must not be delegated
 
-(1) The board must not delegate any of the following powers:
-
-- (a) *\[Repealed\]*
-- (b) the power to grant a power of attorney:
-- (c) the power to appoint an investment manager in [section 62](#DLM114838):
-- (d) the power to appoint a custodian in terms of [section 63](#DLM114840).
-
-(2) This clause does not limit [sections 62](#DLM114838) and [63](#DLM114840) of this Act or [clause 23](#DLM115080) or [clause 24](#DLM115082) of this schedule or [section 73(4)](../2004/115-crown-entities-act-2004.md#DLM330308) of the Crown Entities Act 2004.
-
 <details><summary>Amendment history</summary>
 
-- Schedule 3 clause 40(1)(a): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Schedule 3 clause 40(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Schedule 3 clause 40: repealed, on 23 October 2015, by [section 9(2)](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708819) of the New Zealand Superannuation and Retirement Income Amendment Act 2015 (2015 No 93).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM115421"></a>
 
@@ -3026,6 +3081,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[New Zealand Superannuation and Retirement Income Amendment Act 2015](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708801) (2015 No 93)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): [Part 2 subpart 1](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222917)
 
