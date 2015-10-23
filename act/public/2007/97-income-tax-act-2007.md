@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 23 October 2015
 
 **Assent:** 1 November 2007
 
@@ -9375,7 +9375,9 @@ exempt income
 
 - (a) Public Trust:
 - (b) State enterprises:
-- (c) Crown Research Institutes.
+- (c) Crown Research Institutes:
+- (d) a Fund investment vehicle as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001:
+- (e) a company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund).
 
 **Exclusion: mixed-ownership enterprises**
 
@@ -9392,6 +9394,8 @@ amount, Crown Research Institute, exempt income, income, mixed-ownership enterpr
 <details><summary>Amendment history</summary>
 
 - Section CW 38(3): amended, on 30 June 2014, by [section 28](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735893) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 38(5)(d): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CW 38(5)(e): inserted, on 23 October 2015, by [section 4](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509507) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CW 38(5B) heading: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38(5B): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section CW 38 list of defined terms **mixed-ownership enterprise**: inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
@@ -11715,14 +11719,16 @@ amount, excluded income, share-lending arrangement, share-lending collateral
 (1) This section applies in an income year to the following entities unless the entity is assured, under an arrangement with another person, of having a gain on the disposal:
 
 - (a) a portfolio investment entity other than a life fund PIE:
-- (b) the New Zealand Superannuation Fund:
+- (b) the Crown as owner of the New Zealand Superannuation Fund:
+- (bb) a Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund):
+- (bc) a company that is treated as being wholly owned by the Crown under[section HR 4B](#DLM4035400):
 - (c) a life insurer.
 
 **Excluded income**
 
 (2) An amount that the entity derives from the disposal in the income year of a share issued by a company referred to in subsection (3) is—
 
-- (a) excluded income of the entity for the income year, if the entity is described in subsection (1)(a) or (b); or
+- (a) excluded income of the entity for the income year, if the entity is described in subsection (1)(a), (b), (bb), or (bc); or
 - (b) excluded income of the entity for the income year to the extent to which the amount is actuarially determined to be policyholder base income, if the entity is a life insurer.
 
 **Particular company**
@@ -11747,6 +11753,10 @@ actuarially determined, amount, arrangement, available subscribed capital, compa
 <details><summary>Amendment history</summary>
 
 - Section CX 55: substituted, on 1 April 2010, by [section 63(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400221) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CX 55(1)(b): replaced, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)(bb): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(1)(bc): inserted, on 23 October 2015, by [section 5(1)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Section CX 55(2)(a): amended, on 23 October 2015, by [section 5(2)](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509508) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Section CX 55(4): replaced, on 2 November 2012, by [section 17(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **available subscribed capital**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CX 55 list of defined terms **fixed-rate share**: inserted, on 2 November 2012, by [section 17(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985835) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -63047,19 +63057,28 @@ income tax, Government Superannuation Fund, superannuation scheme, trust, truste
 
 <a id="DLM4035400"></a>
 
-#### HR 4B Crown activities through New Zealand Superannuation Fund
+#### HR 4B Activities relating to New Zealand Superannuation Fund
 
-Amounts of income derived and expenditure incurred by the Crown in relation to the activities of its New Zealand Superannuation Fund are determined using the rules in this Act that apply to companies. This treatment applies to determine—
+**When this section applies**
 
-- (a) how the amounts derived and incurred are quantified and timed:
-- (b) whether income is treated as exempt income or excluded income:
-- (c) any other matter concerning an activity of the Fund.
+(1) This section applies to determine for this Act the rules that determine the amounts of income derived and expenditure incurred by the Crown as owner of the New Zealand Superannuation Fund (the **Fund**).
 
-amount, company, excluded income, exempt income, income, tax
+**Activities of the Crown relating to Fund**
+
+(2) Amounts of income derived and expenditure incurred by the Crown in activities relating to the Fund are determined as if the amounts were being derived or incurred by a company (the **Fund company**), other than a public authority, that was a special corporate entity wholly owned by the Minister of the Crown who was for the time being responsible for the administration of the New Zealand Superannuation and Retirement Income Act 2001, [Parts 2](../2001/84-new-zealand-superannuation-act-2001.md#DLM114280) and [3](../2001/84-new-zealand-superannuation-act-2001.md#DLM114859).
+
+**Fund investment vehicles**
+
+(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund, to a Fund investment vehicle as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
+
+- (a) the Crown were the Fund company; and
+- (b) interests in the Fund investment vehicle or company held by the Guardians were owned by the Crown as the Fund company.
+
+amount, company, consolidation rules, continuity provisions, group of companies, income, public authority, special corporate entity
 
 <details><summary>Amendment history</summary>
 
-- Section HR 4B: inserted (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by [section 88(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388836) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HR 4B: replaced, on 23 October 2015, by [section 6](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509509) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 
 </details>
 
@@ -103098,7 +103117,9 @@ expenditure related to the acquisition of land
 - (1) A PIE or an entity that qualifies for PIE status.
 - (2) A foreign PIE equivalent.
 - (3) A life insurer.
-- (4) The New Zealand Superannuation Fund.
+- (4) The Crown as owner of the New Zealand Superannuation Fund.
+- (4B) A Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
+- (4C) A company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400).
 - (5) The Accident Compensation Corporation, or a Crown entity subsidiary of the Corporation.
 - (6) The Earthquake Commission.
 - (7) Auckland Council.
@@ -103108,6 +103129,9 @@ expenditure related to the acquisition of land
 
 <details><summary>Amendment history</summary>
 
+- Schedule 29 part A item 4: replaced, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Schedule 29 part A item 4B: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
+- Schedule 29 part A item 4C: inserted, on 23 October 2015, by [section 7](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509512) of the Taxation (New Zealand Superannuation and Retirement Income) Act 2015 (2015 No 94).
 - Schedule 29 part A item 7: amended (with effect on 1 November 2010), on 21 December 2010, by [section 138](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425822) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Schedule 29 part A item 9: added (with effect on 1 April 2010), on 7 September 2010 (applying for the 2010–11 and later income years), by [section 123(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186452) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Schedule 29 part A item 10: inserted, on 2 November 2012, by [section 167](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985959) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -122378,6 +122402,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Taxation (New Zealand Superannuation and Retirement Income) Act 2015](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509500) (2015 No 94)
 
 [Income Tax (Maximum Pooling Value) Order 2015](../../../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md#DLM6481010) (LI 2015/141)
 
