@@ -10,9 +10,9 @@ gazetted: "2015-09-17"
 
 # Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/211-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/211/en/2015-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2015
+**Version as at:** 27 October 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -139,10 +139,6 @@ A commercial fisher has ACE of 100 kg and reported catch of 150 kg for a quota m
 
 #### 9 Notices revoked or amended
 
-(1) The notices set out in [Schedule 3](#DLM6581963) are revoked or amended as provided in that schedule.
-
-(2) This clause and [Schedule 3](#DLM6581963) are revoked on 27 October 2015.
-
 2015-09-29
 
 [Fisheries (Freshwater Eel Total Allowable Catches) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) [Fisheries (Interim and Annual Deemed Values) Notice 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) [Fisheries (Interim and Annual Deemed Values) Notice (No 2) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/335-fisheries-interim-and-annual-deemed-values-notice-no-2-2003.md) [Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) [Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122005) [Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122061) [Fisheries (Northland Scallop Total Allowable Commercial Catch) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/122-fisheries-northland-scallop-total-allowable-commercial-catch-notice-2000.md) [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116139) [Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122028) [Fisheries (Total Allowable Catch) Notice (No 2) 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/205-fisheries-total-allowable-catch-notice-no-2-1997.md) [Fisheries (Total Allowable Catch) Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) [Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) [Fisheries (Total Allowable Catches) Notice (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) [Fisheries (Total Allowable Catches) Notice 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/308-fisheries-total-allowable-catches-notice-1999.md) [Fisheries (Total Allowable Catches) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/172-fisheries-total-allowable-catches-notice-2000.md) [Fisheries (Total Allowable Commercial Catch) Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md)
@@ -154,6 +150,14 @@ See cl 9(1)
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015](#DLM6581929)
 
 See cl 9(2)
+
+<details><summary>Amendment history</summary>
+
+- Clause 9: revoked, on 27 October 2015, by clause 9(2).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM6581959"></a>
 
@@ -1132,329 +1136,11 @@ See cl 9(2)
 
 [cl 9](#DLM6581958)
 
-<a id="DLM6581964"></a>
+<details><summary>Amendment history</summary>
 
-#### Fisheries (Foveaux Strait Dredge Oyster Fishery) Notice 1998 (*Gazette* 1998, p 1204)
+- Schedule 3: revoked, on 27 October 2015, by [clause 9(2)](#DLM6581958).
 
-Revoke clause 3.
-
-<a id="DLM6581965"></a>
-
-#### [Fisheries (Freshwater Eel Total Allowable Catches) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/139-fisheries-freshwater-eel-total-allowable-catches-notice-2000.md) (SR 2000/139)
-
-Revoke.
-
-<a id="DLM6581966"></a>
-
-#### Fisheries (Green-Lipped Mussel Total Allowable Catch) Notice 2004 (*Gazette* 2004, p 3092)
-
-Revoke.
-
-<a id="DLM6581967"></a>
-
-#### Fisheries (Green-Lipped Mussel Total Allowable Commercial Catch) Notice 2004 (*Gazette* 2004, p 3092)
-
-Revoke.
-
-<a id="DLM6581968"></a>
-
-#### [Fisheries (Interim and Annual Deemed Values) Notice 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/269-fisheries-interim-and-annual-deemed-values-notice-2003.md) (SR 2003/269)
-
-Revoke.
-
-<a id="DLM6581969"></a>
-
-#### [Fisheries (Interim and Annual Deemed Values) Notice (No 2) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/335-fisheries-interim-and-annual-deemed-values-notice-no-2-2003.md) (SR 2003/335)
-
-Revoke.
-
-<a id="DLM6581970"></a>
-
-#### [Fisheries (Interim and Annual Deemed Values) Notice (No 3) 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/351-fisheries-interim-and-annual-deemed-values-notice-no-3-2003.md) (SR 2003/351)
-
-Revoke.
-
-<a id="DLM6581971"></a>
-
-#### [Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122005) (SR 1987/304)
-
-Revoke [clause 4](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122021).
-
-In the [Schedule](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122023) heading, delete “**and total allowable catches**”.
-
-In the [Schedule](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122023) heading, replace “cls 3, 4” with “cl 3”.
-
-In the [Schedule](../1987/304-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122023), delete the final column.
-
-<a id="DLM6581972"></a>
-
-#### [Fisheries (Jack Mackerel Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice (No 2) 1987](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122061) (SR 1987/327)
-
-Revoke [clause 4](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122079).
-
-In the [Schedule](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122082) heading, delete “**and total allowable catches**”.
-
-In the [Schedule](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122082) heading, replace “cls 3, 4” with “cl 3”.
-
-In the [Schedule](../1987/327-fisheries-jack-mackerel-quota-management-areas-total-allowable-catches-and.md#DLM122082), delete the final column.
-
-<a id="DLM6581973"></a>
-
-#### Fisheries (Kina Total Allowable Catch) Notice 2004 (*Gazette* 2004, p 3118)
-
-Revoke.
-
-<a id="DLM6581974"></a>
-
-#### Fisheries (Kina Total Allowable Commercial Catch) Notice 2004 (*Gazette* 2004, p 3118)
-
-Revoke.
-
-<a id="DLM6581975"></a>
-
-#### Fisheries (North Island Eels Total Allowable Catch) Notice 2007 (*Gazette* 2007, p 2816)
-
-Revoke.
-
-<a id="DLM6581976"></a>
-
-#### [Fisheries (Northland Scallop Total Allowable Commercial Catch) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/122-fisheries-northland-scallop-total-allowable-commercial-catch-notice-2000.md) (SR 2000/122)
-
-Revoke.
-
-<a id="DLM6581977"></a>
-
-#### Fisheries (Otago Cockles Total Allowable Catch) Notice 2003 (*Gazette* 2003, p 4472)
-
-Revoke.
-
-<a id="DLM6581978"></a>
-
-#### Fisheries (Otago Cockles Total Allowable Commercial Catch) Notice 2003 (*Gazette* 2003, p 4472)
-
-Revoke.
-
-<a id="DLM6581979"></a>
-
-#### Fisheries (Pacific Bluefin Tuna Total Allowable Catch) Notice 2011 (*Gazette* 2011, p 4211)
-
-Revoke.
-
-<a id="DLM6581980"></a>
-
-#### [Fisheries (Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1986](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116139) (SR 1986/267)
-
-Revoke [clause 4](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116148).
-
-In the [Schedule 1](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116150) heading, replace “cls 3, 4” with “cl 3”.
-
-In [Schedule 1](../1986/267-fisheries-quota-management-areas-total-allowable-catches-and-catch-histories.md#DLM116150), delete the final column.
-
-<a id="DLM6581981"></a>
-
-#### Fisheries (Scampi Total Allowable Catch) Notice 2004 (*Gazette* 2004, p 3003)
-
-Revoke.
-
-<a id="DLM6581982"></a>
-
-#### Fisheries (Scampi Total Allowable Commercial Catch) Notice 2004 (*Gazette* 2004, p 3003)
-
-Revoke.
-
-<a id="DLM6581983"></a>
-
-#### [Fisheries (Squid Quota Management Areas, Total Allowable Catches, and Catch Histories) Notice 1987](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122028) (SR 1987/305)
-
-Replace [clause 4](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122046) with:
-
-> #### 4 Quota for stock defined by method of fishing
->
-> Where a particular method of fishing is specified in the Schedule alongside a quota management area, quota for the stock in that area relates only to squid taken by that method.
-
-In the [Schedule](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122048) heading, delete “**and total allowable catches**”.
-
-In the [Schedule](../1987/305-fisheries-squid-quota-management-areas-total-allowable-catches-and-catch.md#DLM122048), delete the final column.
-
-<a id="DLM6581985"></a>
-
-#### [Fisheries (Total Allowable Catch) Notice (No 2) 1997](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/205-fisheries-total-allowable-catch-notice-no-2-1997.md) (SR 1997/205)
-
-Revoke.
-
-<a id="DLM6581986"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 2) 2002 (*Gazette* 2002, p 3724)
-
-Revoke.
-
-<a id="DLM6581987"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 3) 2002 (*Gazette* 2002, p 3769)
-
-Revoke.
-
-<a id="DLM6581988"></a>
-
-#### Fisheries (Total Allowable Catch) Notice 2003 (*Gazette* 2003, p 2473)
-
-Revoke.
-
-<a id="DLM6581989"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 2) 2003 (*Gazette* 2003, p 2882)
-
-Revoke.
-
-<a id="DLM6581990"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 3) 2003 (*Gazette* 2003, p 3683)
-
-Revoke.
-
-<a id="DLM6581991"></a>
-
-#### Fisheries (Total Allowable Catch) Notice 2004 (*Gazette* 2004, p 2435)
-
-Revoke.
-
-<a id="DLM6581992"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 2) 2004 (*Gazette* 2004, p 2724)
-
-Revoke.
-
-<a id="DLM6581993"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 3) 2004 (*Gazette* 2004, p 3073)
-
-Revoke.
-
-<a id="DLM6581994"></a>
-
-#### Fisheries (Total Allowable Catch) Notice 2005 (*Gazette* 2005, p 4071)
-
-Revoke.
-
-<a id="DLM6581995"></a>
-
-#### Fisheries (Total Allowable Catch) Notice (No. 2) 2005 (*Gazette* 2005, p 4216)
-
-Revoke.
-
-<a id="DLM6581996"></a>
-
-#### Fisheries (Total Allowable Catch) Notice 2006 (*Gazette* 2006, p 3297)
-
-Revoke.
-
-<a id="DLM6581997"></a>
-
-#### Fisheries (Total Allowable Catch) Notice 2007 (*Gazette* 2007, p 2815)
-
-Revoke.
-
-<a id="DLM6581998"></a>
-
-#### [Fisheries (Total Allowable Catch) Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/297-fisheries-total-allowable-catch-notice-2012.md) (SR 2012/297)
-
-Revoke.
-
-<a id="DLM6581999"></a>
-
-#### Fisheries (Total Allowable Catch—Kahawai) Notice 2010 (*Gazette* 2010, p 3345)
-
-Revoke.
-
-<a id="DLM6582000"></a>
-
-#### [Fisheries (Total Allowable Catch and Total Allowable Commercial Catch) Notice 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/80-fisheries-total-allowable-catch-and-total-allowable-commercial-catch-notice-2014.md) (LI 2014/80)
-
-Revoke.
-
-<a id="DLM6582001"></a>
-
-#### [Fisheries (Total Allowable Catches) Notice (No 2) 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/274-fisheries-total-allowable-catches-notice-no-2-1998.md) (SR 1998/274)
-
-Revoke.
-
-<a id="DLM6582002"></a>
-
-#### [Fisheries (Total Allowable Catches) Notice 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/308-fisheries-total-allowable-catches-notice-1999.md) (SR 1999/308)
-
-Revoke.
-
-<a id="DLM6582003"></a>
-
-#### [Fisheries (Total Allowable Catches) Notice 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/172-fisheries-total-allowable-catches-notice-2000.md) (SR 2000/172)
-
-Revoke.
-
-<a id="DLM6582004"></a>
-
-#### Fisheries (Total Allowable Catches) Notice 2001 (*Gazette* 2001, p 3270)
-
-Revoke.
-
-<a id="DLM6582005"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice (No. 2) 2002 (*Gazette* 2002, p 3725)
-
-Revoke.
-
-<a id="DLM6582006"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice 2003 (*Gazette* 2003, p 2471)
-
-Revoke.
-
-<a id="DLM6582007"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice (No. 2) 2003 (*Gazette* 2003, p 2882)
-
-Revoke.
-
-<a id="DLM6582008"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice 2004 (*Gazette* 2004, p 2436)
-
-Revoke.
-
-<a id="DLM6582009"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice (No. 2) 2004 (*Gazette* 2004, p 2725)
-
-Revoke.
-
-<a id="DLM6582010"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice 2005 (*Gazette* 2005, p 4070)
-
-Revoke.
-
-<a id="DLM6582011"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice (No. 2) 2005 (*Gazette* 2005, p 4216)
-
-Revoke.
-
-<a id="DLM6582012"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice 2006 (*Gazette* 2006, p 3299)
-
-Revoke.
-
-<a id="DLM6582013"></a>
-
-#### Fisheries (Total Allowable Commercial Catch) Notice 2007 (*Gazette* 2007, p 2817)
-
-Revoke.
-
-<a id="DLM6582014"></a>
-
-#### [Fisheries (Total Allowable Commercial Catch) Notice 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/273-fisheries-total-allowable-commercial-catch-notice-2009.md) (SR 2009/273)
-
-Revoke.
+</details>
 
 Dated at Wellington this 10th day of September 2015.
 
@@ -1481,3 +1167,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Amendment Notice 2015](212-fisheries-total-allowable-catch-total-allowable-commercial-catch-and-deemed.md#DLM6581900) (LI 2015/212)
+
+Fisheries (Total Allowable Catch, Total Allowable Commercial Catch, and Deemed Value Rates) Notice 2015 (LI 2015/211): [clause 9(2)](#DLM6581958)
