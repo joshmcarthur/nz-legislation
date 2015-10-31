@@ -10,9 +10,9 @@ gazetted: "1998-07-23"
 
 # Marine Protection (Offences) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/205-marine-protection-offences-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/205/en/2015-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 31 October 2015
 
 Michael Hardie Boys, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 20th day of July 1998
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -91,7 +91,7 @@ Pursuant to [section 394](../../../act/public/1994/104-maritime-transport-act-19
 
 #### 5 Infringement notices
 
-Every infringement notice under [section 423](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338386) of the Act in respect of an infringement offence referred to in [regulation 4(1)](#DLM252976) must be in the form set out in Schedule 2.
+Every infringement notice under [section 423](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338386) of the Act in respect of an infringement offence referred to in [regulation 4(1)](#DLM252976) must be in the form set out in [Schedule 2](#DLM2130516).
 
 <details><summary>Amendment history</summary>
 
@@ -160,8 +160,6 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 | Rule 123B.19 | Owner and master of foreign oil tanker operating with dedicated clean ballast tanks must ensure required manual carried on board | 5,000 | 30,000 | — | — |
 | Rule 123B.20 | Owner and master of foreign oil tanker with crude oil washing system must ensure required manual carried on board | 5,000 | 30,000 | — | — |
 | Rule 123B.21(2) | Owner and master of foreign ship with oil discharge monitoring and control system must ensure required manual carried on board | 5,000 | 30,000 | — | — |
-| *Part 124* | *Offshore installations—oil* |  |  |  |  |
-| Rule 124.11(2) | Owner of offshore installation must ensure international oil pollution prevention certificate carried on board and available for inspection | 5,000 | 30,000 | 2,000 | 12,000 |
 | *Part 125* | *Shipboard operations—oil* |  |  |  |  |
 | Rule 125.4(1) | Owner and master of ship must ensure no ballast water carried in ship’s oil fuel tanks except in certain circumstances | 5,000 | 30,000 | — | — |
 | Rule 125.4(3) | Owner and master of ship must ensure no ballast water carried in any oil fuel tank except in certain circumstances | 5,000 | 30,000 | — | — |
@@ -190,6 +188,46 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 | Rule 130B.11(2) | Operator of oil transfer site must keep a record of action(s) taken in accordance with rule 130B.11(1) | 1,250 | 6,000 | 500 | 3,000 |
 | Rule 130B.12(1) | Operator of oil transfer site must obtain approval for modifications to contingency plan | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 130B.13 | Operator of oil transfer site must report any marine oil spill | — | — | 2,000 | 1,200 |
+| *Part 131* | *Offshore installations—oil spill contingency plans and oil pollution prevention certification* |  |  |  |  |
+| Rule 131.21 | No person may operate offshore installation without Director’s written approval of oil spill contingency plan | 5,000 | 30,000 | — | — |
+| Rule 131.25(1) | Owner must keep approved oil spill contingency plan with Director’s written approval, and make both documents available to Director on request | — | — | 500 | 3,000 |
+| Rule 131.25(4) | If offshore installation is within a region, owner must supply a copy of Director’s written approval and approved oil spill contingency plan to regional on-scene commander as soon as practicable after approval is issued | 1,250 | 6,000 | 500 | 3,000 |
+| Rule 131.26(1) | Owner must apply to Director for approval of modification to oil spill contingency plan in accordance with rule | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.27(1) | Owner must notify Director and every person holding a copy of oil spill contingency plan required to be kept or supplied under rule 131.25 of modification made to that plan | 1,250 | 6,000 | 500 | 3,000 |
+| Rule 131.27(2) | Owner must keep record of actions taken in accordance with rule 131.27(1) | 1,250 | 6,000 | 500 | 3,000 |
+| Rule 131.28 | Owner of offshore installation must— |  |  |  |  |
+|  | - (a) ensure personnel are aware of their responsibilities under approved oil spill contingency plan and receive appropriate training; and | 5,000 | 30,000 | 2,000 | 12,000 |
+|  | - (b) ensure training is undertaken and recorded, and training record maintained and provided to Director in accordance with rule; and | 1,250 | 6,000 | 500 | 3,000 |
+|  | - (c) maintain access to equipment to deal with spill at appropriate level; and | 5,000 | 30,000 | 2,000 | 12,000 |
+|  | - (d) when requested by Director, justify response option identified in oil spill contingency plan as effective and achievable | 1,250 | 6,000 | 500 | 3,000 |
+| Rule 131.29(1) | Owner of offshore installation must test emergency response procedures and review effectiveness of procedures in accordance with rule | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.29(2) | Owner must notify Director of test or review, make and keep a record of every test and review made under rule 131.29(1) and of the results, and provide a copy of the results to Director in accordance with rule | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 131.29(3) | Following every review of emergency response procedures, owner must determine modifications to oil spill contingency plan, submit modifications to Director for approval, and implement modifications in accordance with rule | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 131.41(1) | Owner of offshore installation must report oil spill in accordance with rule | — | — | 2,000 | 12,000 |
+| Rule 131.41(2) | Person responsible for implementing emergency response procedures must report oil spill that he or she considers cannot be contained or cleaned up using the resources available in accordance with rule | — | — | 2,000 | 12,000 |
+| Rule 131.42(1) | Owner must ensure event or defect is reported in accordance with rule 131.42(2) | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.61(1) | Owner of offshore installation must ensure there is a valid international oil pollution prevention certificate held in respect of installation | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 131.61(2) | Owner must ensure international oil pollution prevention certificate held in respect of offshore installation is available in accordance with rule | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 131.62(1) | Owner of offshore installation must ensure installation undergoes initial survey, renewal surveys, annual survey, and intermediate survey | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.66(1) | Owner of offshore installation must ensure offshore installation’s equipment is maintained | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.66(2) | Owner must ensure no change is made to offshore installation’s structure, equipment, systems, piping, fittings, arrangements, or material covered by survey, without approval of surveyor (except direct replacement of equipment and fittings) | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.81 | Owner of offshore installation must ensure placards re discharge requirements are displayed in accordance with rule | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.81 | Owner of offshore installation must ensure placards re discharge requirements are in required languages | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 131.82(1)(a) | Owner of offshore installation in territorial sea must ensure installation has garbage management plan | 5,000 | 30,000 | — | — |
+| Rule 131.82(1)(b) | Owner of offshore installation in territorial sea must ensure up-to-date copy of garbage management plan is carried on board installation | 5,000 | 30,000 | — | — |
+| Rule 131.82(1)(c) | Owner of offshore installation in territorial sea must ensure all persons on board comply with garbage management plan | 5,000 | 30,000 | — | — |
+| Rule 131.82(3) | All persons on board offshore installation in territorial sea must comply with garbage management plan | 5,000 | — | — | — |
+| Rule 131.83 | Owner of offshore installation must comply with garbage record book requirements | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.84(1) | Owner of offshore installation must ensure installation is fitted with oil filtering equipment meeting specified requirements | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.84(2) | Offshore installation of 10 000 gross tons or more must have oil filtering equipment fitted with alarm and arrangements to ensure discharge of oily mixture is automatically stopped if oil content of effluent exceeds 15 parts per million | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.85(1) | Owner of offshore installation that is not fixed offshore installation must ensure installation is fitted with oil residue (sludge) tank that complies with prescribed requirements | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.85(3) | Owner of fixed offshore installation must ensure installation is fitted with oil residue (sludge) tank that complies with prescribed requirements | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 131.86(1) | Owner of offshore installation must provide installation with oil record book in approved form | 4,000 | 25,000 | 1,000 | 6,000 |
+| Rule 131.86(2) | Owner must ensure an entry is made in oil record book of certain operations taking place on offshore installation and of certain discharges | 4,000 | 25,000 | 1,000 | 6,000 |
+| Rule 131.86(3) | Owner must ensure statement is made in oil record book of the circumstances of and reasons for discharge or escape of oil or oily mixtures or substances containing oil | 4,000 | 25,000 | 1,000 | 6,000 |
+| Rule 131.86(6) | Owner must ensure oil record book is available for inspection and is kept in accordance with rule | 4,000 | 25,000 | 1,000 | 6,000 |
+| Rule 131.86(7) | Owner must ensure a true copy of every completed page of offshore installation’s oil record book is forwarded to Director in accordance with rule | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 131.86(8) | Owner must preserve oil record book for 3 years after last entry | 5,000 | 30,000 | 2,000 | 12,000 |
 | *Part 140* | *Discharge of noxious liquid substances carried in bulk* |  |  |  |  |
 | Rule 140.17(1) | Owner and master of ship within New Zealand must ensure tank from which Category A substance unloaded is washed in accordance with rule | 5,000 | 30,000 | — | — |
 | Rule 140.17(5) | Responsibilities of owner and master of ship within New Zealand re discharge and washing of slop tanks—Category A substances | 5,000 | 30,000 | — | — |
@@ -218,7 +256,7 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 | Rule 142B.11 | Owner and master of foreign ship must ensure that Procedures and Arrangements Manual or other appropriate manual carried on board | 5,000 | 30,000 | — | — |
 | *Part 150* | *Carriage of cargoes—harmful substances carried in packaged form* |  |  |  |  |
 | Rule 150.4 | Responsibilities of owner and master of ship re jettison of harmful substances | 5,000 | 30,000 | — | — |
-| Rule 150.5(3) | Responsibilities of owner and master of ship re washing of leakages overboard | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 150.5(5) | Responsibilities of owner and master of ship re washing of leakages overboard | 5,000 | 30,000 | 2,000 | 12,000 |
 | *Part 160* | *Prevention of pollution by sewage from ships in the Antarctic Treaty Area* |  |  |  |  |
 | Rule 160.5 | Owner and master of New Zealand ship must ensure condition of ship maintained after survey and no change made to equipment etc after survey without approval | 5,000 | 30,000 | — | — |
 | Rule 160.6(2) | Owner and master of New Zealand ship must ensure international sewage pollution prevention document of compliance carried on board and made available for inspection | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -226,65 +264,27 @@ Every infringement offence reminder notice must be in the form set out in [Sched
 | Rule 160.10(2) | Owner of New Zealand ship must preserve sewage record book for 3 years | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 160.11 | Owner of New Zealand ship must ensure discharge connection complies with prescribed requirements | 5,000 | 30,000 | 2,000 | 12,000 |
 | *Part 170* | *Prevention of pollution by garbage from ships and offshore installations* |  |  |  |  |
-| Rule 170.5(a) | Owner and master of New Zealand ship must ensure placards re discharge requirements are displayed | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 170.5(b) | Owner and master of New Zealand ship must ensure discharge requirements placards are in English | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 170.6(1) | Owner and master of New Zealand ship must ensure ship has garbage management plan | 5,000 | 30,000 | — | — |
-| Rule 170.6(3) | Owner and master of New Zealand ship must ensure garbage management plan carried on board and that all persons on board comply with plan | 5,000 | 30,000 | — | — |
-| Rule 170.6(4) | All persons on board New Zealand ship must comply with garbage management plan | 5,000 | — | — | — |
-| Rule 170.6(5) | Owner and master of New Zealand ship must hold up-to-date copy of ship’s garbage management plan | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 170.7(1) | Responsibilities of owner and master of New Zealand ship re provision of garbage record book | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 170.7(4) | Master of New Zealand ship must sign each page of garbage record book | 5,000 | — | 2,000 | — |
-| Rule 170.7(5) | Owner of New Zealand ship must preserve garbage record book for 24 months | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 170.8(1) | Responsibilities of owner and master of foreign ship registered in state party to Annex 5 of MARPOL re provision of garbage record book | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 170.8(2) | Responsibilities of owner and master of foreign ship registered in state not party to Annex 5 of MARPOL re provision of garbage record book | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.18 | Owner and master of New Zealand ship must ensure placards re discharge requirements are displayed | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.18 | Owner and master of New Zealand ship must ensure placards re discharge requirements are in required languages | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 170.19(2)(a) | Owner and master of New Zealand ship must ensure ship has garbage management plan | 5,000 | 30,000 | — | — |
+| Rule 170.19(2)(b) | Owner and master of New Zealand ship must ensure up-to-date copy of garbage management plan is carried on board ship | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.19(2)(c) | Owner and master of New Zealand ship must ensure all persons on board comply with garbage management plan | 5,000 | 30,000 | — | — |
+| Rule 170.19(3)(c) | Owner and master of New Zealand ship must ensure garbage management plan is written in required languages | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 170.19(4) | All persons on board New Zealand ship must comply with garbage management plan | 5,000 | — | — | — |
+| Rule 170.20(2) | Responsibilities of owner and master of New Zealand ship re provision of garbage record book | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.20(3) | Master of New Zealand ship must sign each page of garbage record book | 5,000 | — | 2,000 | — |
+| Rule 170.20(4) | Owner of New Zealand ship must preserve garbage record book for 24 months | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.21 | Owner and master of ship must report loss or discharge of fishing gear | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.23 | Responsibilities of owner and master of foreign ship within New Zealand jurisdiction re provision of placards | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.24 | Responsibilities of owner and master of foreign ship within New Zealand jurisdiction re provision of garbage management plans | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 170.25 | Responsibilities of owner and master of foreign ship within New Zealand jurisdiction re provision of garbage record book | 5,000 | 30,000 | 2,000 | 12,000 |
 | *Part 190* | *Mandatory ships routeing* |  |  |  |  |
 | Rule 190.3(2) | Prohibition on certain ships entering Poor Knights area in transit | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 190.4 | Prohibition on certain ships entering Three Kings area | 5,000 | 30,000 | 2,000 | 12,000 |
-| *Part 200* | *Offshore installations—discharges* |  |  |  |  |
-| Rule 200.4 | No person may operate an offshore installation without discharge management plan approved by Director | 5,000 | 30,000 | — | — |
-| Rule 200.8(1) | Owner must keep approved discharge management plan with Director’s written approval, and make both documents available to the Director on request | — | — | 500 | 3,000 |
-| Rule 200.8(3) | If installation is within a region, owner must supply a copy of Director’s written approval and approved discharge management plan to regional on-scene commander as soon as practicable after approval is issued | 1,250 | 6,000 | 500 | 3,000 |
-| Rule 200.9(1) | Owner must apply to Director for approval of modification to discharge management plan | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.10(1) | Owner must notify Director and every person holding a copy of discharge management plan required to be kept or supplied under rule 200.8 of modification made to discharge management plan | 1,250 | 6,000 | 500 | 3,000 |
-| Rule 200.10(2) | Owner must keep record of action(s) taken in accordance with rule 200.10(1) | 1,250 | 6,000 | 500 | 3,000 |
-| Rule 200.11 | Owner of installation must— |  |  |  |  |
-|  | - (a) ensure personnel receive appropriate training; and | 5,000 | 30,000 | 2,000 | 12,000 |
-|  | - (b) keep a record of training; and | 1,250 | 6,000 | 500 | 3,000 |
-|  | - (c) maintain access to equipment to deal with spill at appropriate level; and | 5,000 | 30,000 | 2,000 | 12,000 |
-|  | - (d) when requested by Director, justify response option identified in discharge management plan as effective and achievable | 1,250 | 6,000 | 500 | 3,000 |
-| Rule 200.12(1) | Owner of installation must test emergency response procedures at least every 12 months and review effectiveness of procedures as soon as practicable after every test, every use of procedures, and any change in procedures or equipment for site (other than direct replacement of equipment) | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.12(2) | Owner must keep a record of every test and review made under rule 200.12(1), and results and findings | 2,500 | 15,000 | 500 | 3,000 |
-| Rule 200.12(3) | Following every review of emergency response procedures, owner must determine and implement modifications to discharge management plan immediately, for modifications to 24 hour contact list or reassignment of personnel responsibilities, or on approval of Director | 2,500 | 15,000 | 500 | 3,000 |
-| Rule 200.13 | Owner of controlled offshore installation must ensure no harmful substance, nor degradation or transformation product of any harmful substance, is discharged from controlled offshore installation, unless harmful substance is specified in approved discharge management plan and discharged in accordance with plan | — | — | 2,000 | 12,000 |
-| Rule 200.14(1)(a) | Owner of controlled offshore installation must, by use of best practicable option, ensure dispersed oil content of production water, displacement water, or offshore processing drainage discharged from controlled offshore installation is measured by method approved by Director in discharge management plan at least twice daily, at intervals of approximately 12 hours | — | — | 2,000 | 12,000 |
-| Rule 200.14(4) | If dispersed oil content of production water, displacement water, or offshore processing drainage exceeds— |  |  |  |  |
-|  | - (a) limit in rule 200.14(1)(b), owner must report excess to Director as soon as practicable; and | 3,000 | 20,000 | 1,200 | 7,200 |
-|  | - (b) limit in rule 200.14(4)(b), owner must report excess as marine oil spill in accordance with rule 200.22 | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.15 | No person may discharge garbage from a controlled offshore installation except food waste that has passed through a comminuter or grinder and is capable of passing through a screen with openings no greater than 25 mm<sup>2</sup> | — | — | 2,000 | 1,200 |
-| Rule 200.16(1) | Owner of controlled offshore installation must ensure no drilling fluid is used unless fluid is water or synthetic-based, and is specified in approved discharge management plan and discharged in accordance with that plan | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.18 | Owner must ensure that oil residue that cannot be discharged into sea in accordance with rule 200.17 is retained on board installation, offloaded as cargo, or discharged to a reception facility | — | — | 2,000 | 12,000 |
-| Rule 200.19(1) | Owner of offshore installation must ensure installation is fitted with oil filtering equipment meeting certain requirements | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.19(2) | Offshore installation of 10,000 gross tons or more must have oil filtering equipment (as provided in accordance with rule 200.19(1)) fitted with alarm and arrangements to ensure discharge of oily mixture is automatically stopped if oil content of effluent exceeds 15 parts per million | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.20 | Owner of offshore installation must ensure that installation is fitted with tank(s) to hold oily residues that cannot be dealt with in accordance with this Part, and are designed and constructed to be cleaned and emptied at reception facility | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.21(1) | Owner must provide installation with oil record book in approved form | 4,000 | 25,000 | 1,000 | 6,000 |
-| Rule 200.21(2) | Owner must ensure that an entry is made in oil record book of certain operations taking place on installation | 4,000 | 25,000 | 1,000 | 6,000 |
-| Rule 200.21(3) | Owner must ensure that an entry is made in oil record book of certain discharges | 4,000 | 25,000 | 1,000 | 6,000 |
-| Rule 200.21(4) | Owner must ensure that a statement is made in oil record book of the circumstances of and reason for discharge or escape of oil or oily mixtures | 4,000 | 25,000 | 1,000 | 6,000 |
-| Rule 200.21(7) | Owner must ensure oil record book is kept on board and available for inspection | 4,000 | 25,000 | 1,000 | 6,000 |
-| Rule 200.21(8) | Owner must ensure that a true copy of every completed page of installation’s oil record book is forwarded to Director within 15 working days of end of month in which completed | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 200.21(9) | Owner must preserve oil record book for 3 years after last entry | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.22(1) | Owner of offshore installation must report oil spill | — | — | 2,000 | 12,000 |
-| Rule 200.22(2) | Owner of controlled offshore installation must report spill of harmful substance | — | — | 2,000 | 12,000 |
-| Rule 200.22(3) | Person responsible for implementing emergency response plan must report oil spill that he or she considers cannot be contained or cleaned up using resources available | — | — | 2,000 | 12,000 |
-| Rule 200.23(1) | Owner must ensure accident or defect is reported in accordance with rule 200.23(2) | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.24(1) | Owner of offshore installation must ensure there is, held in respect of installation, a valid international oil pollution prevention certificate | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 200.24(2) | Owner must ensure that international oil pollution prevention certificate held in respect of installation is kept on board and available for inspection by Director | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 200.25(1) | Owner of offshore installation must ensure that installation undergoes initial survey, renewal surveys, annual survey, and intermediate survey | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.29(1) | Owner of offshore installation must ensure that offshore installation’s equipment is maintained | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 200.29(2) | Owner must ensure no change is made to installation’s structure, equipment, systems, fittings, arrangements, or material covered by survey, without approval of surveyor (except direct replacement of equipment and fittings) | 5,000 | 30,000 | 2,000 | 1,200 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 31 October 2015, by [regulation 4](../2015/226-marine-protection-offences-amendment-regulations-2015.md#DLM6590607) of the Marine Protection (Offences) Amendment Regulations 2015 (LI 2015/226).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 14 December 2006, by [regulation 4](../2006/342-marine-protection-offences-amendment-regulations-no-2-2006.md#DLM416305) of the Marine Protection (Offences) Amendment Regulations (No 2) 2006 (SR 2006/342).
 - Schedule 1: amended, on 8 September 2005, by [regulation 3](../2005/237-marine-protection-offences-amendment-regulations-2005.md#DLM344181) of the Marine Protection (Offences) Amendment Regulations 2005 (SR 2005/237).
@@ -567,54 +567,27 @@ You have not paid the infringement fee specified on the front page, or asked for
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 23 July 1998.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Marine Protection (Offences) Regulations 1998. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Marine Protection (Offences) Regulations 1998 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Marine Protection (Offences) Amendment Regulations 2015](../2015/226-marine-protection-offences-amendment-regulations-2015.md#DLM6590600) (LI 2015/226)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
