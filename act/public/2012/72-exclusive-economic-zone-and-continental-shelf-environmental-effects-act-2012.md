@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2015-06-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2015-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 June 2015
+**Version as at:** 31 October 2015
 
 **Assent:** 3 September 2012
 
@@ -80,13 +80,20 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **Part 2**
 
-(5) [Part 2](#DLM4464009) sets out the duties and restrictions imposed by this Act, including,—
+(5) [Subpart 1](#DLM6642393) sets out restrictions imposed by this Act on activities other than discharges and dumping.
 
-- (a) in [section 20](#DLM4312100), restrictions on activities; and
-- (b) in [sections 21](#DLM4312102) and [23](#DLM4312103), ongoing transitional provision for activities that are being carried out when the regulations that apply to them are amended or replaced and a marine consent is required as a result. The activities may continue in specified circumstances; and
-- (c) in [section 22](#DLM4670828), provision for petroleum activities that, although authorised, had not commenced when new regulations come into force that change the rules for those activities and a marine consent is required as a result. An activity may commence if the person planning to undertake the activity first provides an impact assessment to the EPA; and
-- (d) in [section 25](#DLM4312104), a duty on every person to avoid, remedy, or mitigate the adverse effects of their activities on the environment and a duty to provide sufficient training, supervision, and resources to their employees to ensure compliance with the Act; and
-- (e) clarification in [section 26](#DLM4312105) that compliance with the Act does not mean a person need not comply with other legal requirements and vice versa.
+(5A) [Subpart 2](#DLM6642351) sets out restrictions and prohibitions on the discharge of harmful substances and the dumping of waste and other matter.
+
+(5B) [Subpart 3](#DLM6642396)—
+
+- (a) sets out, in [sections 21](#DLM4312102) and [23](#DLM4312103), ongoing transitional provisions for activities that are being carried out when the regulations that apply to them are amended or replaced and require a marine consent as a result; and
+- (b) provides, in [section 22](#DLM4670828), for petroleum activities that, although authorised, have not commenced when new regulations come into force that change the rules for those activities and require a marine consent as a result. An activity may commence if the person planning to undertake the activity first provides an impact assessment to the EPA; and
+- (c) requires, in [section 24](#DLM4464014), a person undertaking an activity to stop undertaking it once it is no longer authorised.
+
+(5C) [Subpart 4](#DLM6642398)—
+
+- (a) imposes, in [section 25](#DLM4312104), a duty on every person to avoid, remedy, or mitigate the adverse effects of their activities on the environment and a duty to provide sufficient training, supervision, and resources to their employees (if any) to ensure compliance with the Act; and
+- (b) clarifies, in [section 26](#DLM4312105), that compliance with the Act does not mean a person need not comply with other legal requirements and vice versa.
 
 **Part 3**
 
@@ -105,6 +112,8 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 (8) [Subpart 2](#DLM3956187) sets out the standard process for applying for a marine consent for a non-notified activity, the standard process for applying for a marine consent for a publicly notifiable activity, and matters that the EPA must consider in deciding whether to grant or refuse to grant a consent, and provides for the review of the conditions and duration of consents.
 
+(8A) [Subpart 3](#DLM3956244) adapts the standard process for obtaining a marine consent for marine discharge consents and marine dumping consents.
+
 (9) [Subpart 3](#DLM3956244) sets out the process for applying for consent for an activity that straddles the boundary between the territorial sea and the exclusive economic zone, including a cross-boundary activity that includes a matter of national significance.
 
 **Part 4**
@@ -115,7 +124,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 - (a) the Environment Court to issue enforcement orders under [section 115](#DLM3956297); and
 - (b) enforcement officers to serve abatement notices under [section 125](#DLM4464021); and
-- (c) offences and penalties under [sections 132](#DLM3956311) and [133](#DLM3956312); and
+- (c) offences and penalties; and
 - (d) the appointment of enforcement officers under [section 138](#DLM3956320) and their powers.
 
 **Part 5**
@@ -131,11 +140,18 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 (13) [Subpart 2](#DLM3956353) sets out transitional arrangements.
 
-(14) [Subpart 3](#DLM3956357) makes a number of amendments to other Acts.
+(14) [Subpart 3](#DLM3956357) makes a number of amendments to other Acts, regulations, and marine protection rules.
 
 <details><summary>Amendment history</summary>
 
+- Section 3(5): replaced, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(5A): inserted, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(5B): inserted, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(5C): inserted, on 31 October 2015, by [section 4(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 3(8): amended, on 28 February 2014, by [section 4(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(8A): inserted, on 31 October 2015, by [section 4(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(11)(c): amended, on 31 October 2015, by [section 4(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 3(14): amended, on 31 October 2015, by [section 4(5)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644766) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -147,11 +163,14 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **abatement notice** means a notice served under [section 125](#DLM4464021)
 
-**activity** means an activity restricted by [section 20](#DLM4312100)
+**activity**,—
+
+- (a) in relation to the exclusive economic zone and continental shelf, means an activity described in [section 20](#DLM4312100) or [subpart 2](#DLM6642351) of Part 2; and
+- (b) in relation to the sea above the continental shelf beyond the outer limits of the exclusive economic zone, means an activity described in [subpart 2](#DLM6642351) of Part 2
 
 **adaptive management approach** has the meaning given in [section 64(2)](#DLM4464018)
 
-**applicant** means a person who makes an application for a marine consent under [section 38](#DLM3956189)
+**applicant** means a person who makes an application for a marine consent under [section 38](#DLM3956189) or [87B](#DLM6643741)
 
 **chief executive** means the chief executive of the department
 
@@ -183,7 +202,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
   - (i) the disposal into the sea of waste or other matter from a ship, an aircraft, or a structure, or the equipment of a ship, an aircraft, or a structure, if the disposal is incidental to, or derived from, the normal operation of the ship, aircraft, structure, or equipment; or
   - (ii) the disposal or storage of waste or other matter directly arising from, or related to, a mining activity
 
-**emergency dumping consent** means a marine consent granted under section 20H
+**emergency dumping consent** means a marine consent granted under [section 20H](#DLM6642361)
 
 **enforcement officer** means an enforcement officer appointed under [section 138](#DLM3956320)
 
@@ -224,11 +243,14 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **Māori Advisory Committee** means the committee established under [section 18](../2011/14-environmental-protection-authority-act-2011.md#DLM3366865) of the Environmental Protection Authority Act 2011
 
-**marine consent** or **consent** means a consent granted under [section 62](#DLM3956214)
+**marine consent** or **consent** means—
 
-**marine discharge consent** means a marine consent granted under section 87F to discharge harmful substances
+- (a) a marine consent granted under [section 62](#DLM3956214); or
+- (b) an emergency dumping consent, a marine discharge consent, or a marine dumping consent
 
-**marine dumping consent** means a marine consent granted under section 87F to dump waste or other matter
+**marine discharge consent** means a marine consent granted under [section 87F](#DLM6643746) to discharge harmful substances
+
+**marine dumping consent** means a marine consent granted under [section 87F](#DLM6643746) to dump waste or other matter
 
 **mineral** has the meaning given in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
 
@@ -314,9 +336,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 **structure**—
 
 - (a) means any building, equipment, or device; and
-- (b) includes—
-  - (i) an offshore installation, artificial island, or floating platform; and
-  - (ii) a ship used in connection with any offshore installation, artificial island, or floating platform; but
+- (b) includes an offshore installation, an artificial island, or a floating platform; but
 - (c) does not include a submarine pipeline
 
 **submarine cable** has the same meaning as in [section 2](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375809) of the Submarine Cables and Pipelines Protection Act 1996
@@ -338,7 +358,7 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 **warship** has the same meaning as in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994
 
-**waste or other matter** has the same meaning as in [section 257](../1994/104-maritime-transport-act-1994.md#DLM337352) of the Maritime Transport Act 1994.
+**waste or other matter** means material and substances of any kind, form, or description
 
 **working day** means a day of the week other than—
 
@@ -355,12 +375,15 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 <details><summary>Amendment history</summary>
 
+- Section 4(1) **activity**: replaced, on 31 October 2015, by [section 5(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **applicant**: amended, on 31 October 2015, by [section 5(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **customary marine title group**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **discharge**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **dumping**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **emergency dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **harmful substance**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **incinerate at sea**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **marine consent** or **consent**: replaced, on 31 October 2015, by [section 5(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **marine discharge consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **marine dumping consent**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **mineral**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
@@ -374,8 +397,10 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - Section 4(1) **publicly notifiable activity**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **radioactive waste or other radioactive matter**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **ship**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 4(1) **structure** paragraph (b): replaced, on 31 October 2015, by [section 5(5)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **toxic or hazardous waste**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **wāhi tapu**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
+- Section 4(1) **waste or other matter**: replaced, on 31 October 2015, by [section 5(6)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 4(1) **working day**: inserted, on 28 February 2014, by [section 5(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644767) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
@@ -487,7 +512,20 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (f) the master and crew of any warship, aircraft, or ship referred to in paragraphs (a) to (e):
 - (g) defence areas as defined in [section 2](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990.
 
+(1A) However, the following provisions of this Act do apply to warships and other ships of the New Zealand Defence Force:
+
+- (a) [subparts 2](#DLM6642351) (as if those ships were New Zealand ships), [3](#DLM6642396), and [4](#DLM6642398) of Part 2:
+- (b) regulations made under [sections 29A](#DLM5965677) and [29C](#DLM5965679):
+- (c) [subpart 2A](#DLM6643739) of Part 3:
+- (d) [sections 134 to 134M](#DLM3956313).
+
 (2) In this section, a ship that is being used for commercial purposes, or both commercial and governmental purposes, is not being used for wholly governmental purposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1A): inserted, on 31 October 2015, by [section 6](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644811) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956145"></a>
 
@@ -497,7 +535,10 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 
 #### 10 Purpose
 
-(1) The purpose of this Act is to promote the sustainable management of the natural resources of the exclusive economic zone and the continental shelf.
+(1) The purpose of this Act is—
+
+- (a) to promote the sustainable management of the natural resources of the exclusive economic zone and the continental shelf; and
+- (b) in relation to the exclusive economic zone, the continental shelf, and the waters above the continental shelf beyond the outer limits of the exclusive economic zone, to protect the environment from pollution by regulating or prohibiting the discharge of harmful substances and the dumping or incineration of waste or other matter.
 
 (2) In this Act, **sustainable management** means managing the use, development, and protection of natural resources in a way, or at a rate, that enables people to provide for their economic well-being while—
 
@@ -510,6 +551,12 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 - (a) take into account decision-making criteria specified in relation to particular decisions; and
 - (b) apply the information principles to the development of regulations and the consideration of applications for marine consent.
 
+<details><summary>Amendment history</summary>
+
+- Section 10(1): replaced, on 31 October 2015, by [section 7](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644812) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM4670827"></a>
 
 #### 11 International obligations
@@ -517,7 +564,16 @@ This Act is the Exclusive Economic Zone and Continental Shelf (Environmental Eff
 This Act continues or enables the implementation of New Zealand's obligations under various international conventions relating to the marine environment, including—
 
 - (a) the United Nations Convention on the Law of the Sea 1982:
-- (b) the Convention on Biological Diversity 1992.
+- (b) the Convention on Biological Diversity 1992:
+- (c) the International Convention for the Prevention of Pollution from Ships, 1973 (MARPOL):
+- (d) the Convention on the Prevention of Marine Pollution by Dumping Wastes and Other Matter, 1972 (the London Convention).
+
+<details><summary>Amendment history</summary>
+
+- Section 11(c): inserted, on 31 October 2015, by [section 8](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644813) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 11(d): inserted, on 31 October 2015, by [section 8](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644813) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956151"></a>
 
@@ -546,19 +602,25 @@ In order to recognise and respect the Crown's responsibility to give effect to t
 - (b) to monitor compliance with this Act:
 - (c) to enforce the requirements of this Act, and of regulations made and consents granted under it:
 - (d) to approve forms for the purposes of—
-  - (i) [subparts 2](#DLM3956187) and [3](#DLM3956244) of Part 3, which deal with marine consents:
-  - (ii) [sections 101](#DLM3956279) to [103](#DLM3956281), which deal with objections:
-  - (iii) [sections 125](#DLM4464021) to 128, which deal with abatement notices:
+  - (i) [subparts 2](#DLM3956187), [2A](#DLM6643739), and [3](#DLM3956244) of Part 3, which deal with marine consents:
+  - (ii) [sections 101 to 103](#DLM3956279), which deal with objections:
+  - (iii) [sections 125 to 128](#DLM4464021), which deal with abatement notices:
 - (e) to promote public awareness of the requirements of this Act:
 - (f) to perform any other function specified in this Act.
 
 (2) However, the EPA may not approve a form for a purpose if a form has been prescribed by regulations for the same purpose.
 
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(d)(i): amended, on 31 October 2015, by [section 9](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644814) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3956162"></a>
 
 #### 14 Restriction on ministerial direction to Environmental Protection Authority
 
-The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Environmental Protection Authority under [section 13(a)](#DLM3956161) and (c), and [Parts 3](#DLM3956169) and [4](#DLM3956276).
+The Minister may not give a direction under [section 103](../2004/115-crown-entities-act-2004.md#DLM330351) of the Crown Entities Act 2004 that relates to the exercise of any power, duty, or function of the Environmental Protection Authority under [section 13(a) and (c)](#DLM3956161), and [Parts 3](#DLM3956169) and [4](#DLM3956276).
 
 <a id="DLM3956163"></a>
 
@@ -570,10 +632,16 @@ The Environmental Protection Authority has all the powers that are reasonably ne
 
 #### 16 Restriction on Environmental Protection Authority's power to delegate
 
-Despite [section 17](../2011/14-environmental-protection-authority-act-2011.md#DLM3366863) of the Environmental Protection Authority Act 2011, the Environmental Protection Authority must not delegate its power to decide an application for a marine consent or make a decision on a review of a consent under [section 62](#DLM3956214), [81](#DLM3956236), or [82](#DLM3956237) (as appropriate), except to—
+Despite [section 17](../2011/14-environmental-protection-authority-act-2011.md#DLM3366863) of the Environmental Protection Authority Act 2011, the Environmental Protection Authority must not delegate its power to decide an application for a marine consent under [section 62](#DLM3956214) or to make a decision under [section 81](#DLM3956236) or [82](#DLM3956237) on a review of a consent granted under section 62, except to—
 
 - (a) a committee appointed under [clause 14](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004; or
 - (b) a board of inquiry as provided for in [section 99(2)](#DLM3956274).
+
+<details><summary>Amendment history</summary>
+
+- Section 16: amended, on 31 October 2015, by [section 10](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644816) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956165"></a>
 
@@ -623,13 +691,29 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 <a id="DLM4464009"></a>
 
-## Part 2 Duties and restrictions
+## Part 2 Duties, restrictions, and prohibitions
+
+<details><summary>Amendment history</summary>
+
+- Part 2: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642393"></a>
+
+### Subpart 1 Restrictions on activities other than discharges and dumping
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4312100"></a>
 
-#### 20 Restrictions on activities in exclusive economic zone and in or on continental shelf
+#### 20 Restriction on activities other than discharges and dumping
 
-(1) No person may undertake an activity described in subsection (2) in the exclusive economic zone or in or on the continental shelf unless the activity is a permitted activity, authorised by a marine consent, or authorised by [section 21](#DLM4312102), [22](#DLM4670828), or [23](#DLM4312103).
+(1) No person may undertake an activity described in subsection (2) in the exclusive economic zone or in or on the continental shelf unless the activity is a permitted activity or authorised by a marine consent or [section 21](#DLM4312102), [22](#DLM4670828), or [23](#DLM4312103).
 
 (2) The activities referred to in subsection (1) are—
 
@@ -641,23 +725,296 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 - (f) the deposit of any thing or organism in, on, or under the seabed:
 - (g) the destruction, damage, or disturbance of the seabed or subsoil in a manner that is likely to have an adverse effect on marine species or their habitat.
 
-(3) No person may undertake an activity described in subsection (4) in the waters of the exclusive economic zone unless the activity is a permitted activity, authorised by a marine consent, or authorised by [section 21](#DLM4312102), [22](#DLM4670828), or [23](#DLM4312103).
+(3) No person may undertake an activity described in subsection (4) in the sea of the exclusive economic zone unless the activity is a permitted activity or authorised by a marine consent or [section 21](#DLM4312102), [22](#DLM4670828), or [23](#DLM4312103).
 
 (4) The activities referred to in subsection (3) are—
 
-- (a) the construction, mooring or anchoring long-term, placement, alteration, extension, removal, or demolition of a structure or part of a structure:
-- (b) the causing of vibrations (other than vibrations caused by the normal operation of a ship) in a manner that is likely to have an adverse effect on marine life:
+- (a) the construction, mooring or anchoring long-term, placement, alteration, extension, removal, or demolition of a structure, part of a structure, or a ship used in connection with a structure:
+- (b) the causing of vibrations (other than vibrations caused by the propulsion of a ship) in a manner that is likely to have an adverse effect on marine life:
 - (c) the causing of an explosion.
 
-(5) However, this section—
+(5) However, this section does not apply to—
 
-- (a) does not apply to lawful fishing for wild fish under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191); and
-- (b) does not affect the following activities that are regulated or prohibited by the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
-  - (i) the dumping or storing of radioactive waste or other radioactive matter; or
-  - (ii) the storing of toxic or hazardous waste; or
-  - (iii) the dumping of waste or other matter.
+- (a) the discharge of harmful substances; or
+- (b) the dumping of waste or other matter; or
+- (c) lawful fishing for wild fish under the [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191).
 
-### Existing activities and planned petroleum activities
+<details><summary>Amendment history</summary>
+
+- Section 20: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642351"></a>
+
+### Subpart 2 Restrictions and prohibitions on discharges and dumping
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Discharge of harmful substances
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642353"></a>
+
+#### 20A Regulation under this subpart and Maritime Transport Act 1994 of discharges
+
+(1) This section describes how the discharge of harmful substances is regulated under this subpart and the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659), but it does not affect the interpretation or the application of this subpart or that Act.
+
+(2) In relation to the discharge of harmful substances, this subpart regulates—
+
+- (a) discharges into the exclusive economic zone and into or onto the seabed below it from—
+  - (i) structures:
+  - (ii) submarine pipelines:
+  - (iii) ships, if the discharge is a mining discharge:
+- (b) discharges into or onto the continental shelf beyond the exclusive economic zone or into the sea above that part of the continental shelf from—
+  - (i) New Zealand structures:
+  - (ii) structures (other than New Zealand structures) involved in a mining activity:
+  - (iii) submarine pipelines:
+  - (iv) ships, if the discharge is a mining discharge.
+
+(3) The [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) regulates—
+
+- (a) the discharge of harmful substances (other than a mining discharge) from a ship into the sea or seabed of the exclusive economic zone:
+- (b) the discharge of harmful substances (other than a mining discharge) into the sea above the continental shelf beyond the exclusive economic zone and the seabed below that sea from a New Zealand ship or from a foreign ship involved in a mining activity:
+- (c) the discharge of harmful substances from a New Zealand ship into the sea beyond the continental shelf or the seabed below that sea.
+
+<details><summary>Amendment history</summary>
+
+- Section 20A: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642354"></a>
+
+#### 20B Restriction on discharges of harmful substances from structures and submarine pipelines
+
+(1) No person may discharge a harmful substance from a structure or from a submarine pipeline into the sea or into or onto the seabed of the exclusive economic zone.
+
+(2) No person may discharge a harmful substance into or onto the continental shelf beyond the outer limits of the exclusive economic zone or into the sea above that part of the continental shelf from—
+
+- (a) a New Zealand structure; or
+- (b) a structure (other than a New Zealand structure) involved in a mining activity; or
+- (c) a submarine pipeline.
+
+(3) However, a person may discharge a harmful substance if the discharge is a permitted activity or authorised by a marine consent or [section 21](#DLM4312102), [22](#DLM4670828), or [23](#DLM4312103).
+
+<details><summary>Amendment history</summary>
+
+- Section 20B: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642355"></a>
+
+#### 20C Restriction on mining discharges from ships
+
+(1) No person may discharge a harmful substance (if the discharge is a mining discharge) from a ship—
+
+- (a) into the sea of the exclusive economic zone or above the continental shelf beyond the outer limits of the exclusive economic zone; or
+- (b) into or onto the continental shelf.
+
+(2) However, a person may discharge the harmful substance in the circumstance described in subsection (1) if the discharge is a permitted activity or authorised by a marine consent or [section 21](#DLM4312102), [22](#DLM4670828), or [23](#DLM4312103).
+
+<details><summary>Amendment history</summary>
+
+- Section 20C: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Dumping of waste or other matter
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642357"></a>
+
+#### 20D Regulation under this subpart and Maritime Transport Act 1994 of dumping
+
+(1) This section describes how the dumping of waste or other matter is regulated under this subpart and the [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659), but it does not affect the interpretation or the application of this subpart or that Act.
+
+(2) In relation to the exclusive economic zone and the continental shelf, this subpart—
+
+- (a) prohibits—
+  - (i) the dumping of radioactive waste or other radioactive matter:
+  - (ii) the dumping of toxic or hazardous waste:
+  - (iii) the incineration of waste or other matter at sea; and
+- (b) regulates—
+  - (i) the disposal of human remains other than ashes:
+  - (ii) the dumping of waste or other matter (other than waste or other matter described in paragraph (a)).
+
+(3) The [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659) regulates the dumping of waste or other matter into the waters beyond the continental shelf.
+
+<details><summary>Amendment history</summary>
+
+- Section 20D: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642358"></a>
+
+#### 20E Prohibition on dumping radioactive waste or other radioactive matter
+
+No person may dump radioactive waste or other radioactive matter—
+
+- (a) into the sea within the exclusive economic zone or above the continental shelf beyond the outer limits of the exclusive economic zone; or
+- (b) into or onto the continental shelf.
+
+<details><summary>Amendment history</summary>
+
+- Section 20E: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642359"></a>
+
+#### 20F Prohibition on dumping toxic or hazardous waste
+
+No person may dump toxic or hazardous waste—
+
+- (a) into the sea within the exclusive economic zone or above the continental shelf beyond the outer limits of the exclusive economic zone; or
+- (b) into or onto the continental shelf.
+
+<details><summary>Amendment history</summary>
+
+- Section 20F: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642360"></a>
+
+#### 20G Restriction on dumping waste or other matter
+
+(1) This section applies to waste or other matter other than—
+
+- (a) radioactive waste or other radioactive matter:
+- (b) toxic or hazardous waste:
+- (c) human remains.
+
+(2) No person may dump waste or other matter (including ships, aircraft, or structures)—
+
+- (a) into the sea within the exclusive economic zone or above the continental shelf beyond the outer limits of the exclusive economic zone; or
+- (b) into or onto the continental shelf.
+
+(3) However, a person may dump waste or other matter (including ships, aircraft, or structures) if—
+
+- (a) regulations allow the dumping to be authorised by a marine consent and the dumping is authorised by a marine consent; or
+- (b) the dumping is authorised by an emergency dumping consent and complies with any regulations for emergency dumping made under [section 29B](#DLM5965678); or
+- (c) the dumping is in accordance with [section 248](../1994/104-maritime-transport-act-1994.md#DLM337335) or [249](../1994/104-maritime-transport-act-1994.md#DLM337336) of the Maritime Transport Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 20G: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642361"></a>
+
+#### 20H Emergency dumping
+
+(1) Any person may apply to the Environmental Protection Authority for an emergency dumping consent to dump waste or other matter in an emergency—
+
+- (a) into the waters of the exclusive economic zone:
+- (b) into waters beyond the outer limits of the exclusive economic zone but over the continental shelf.
+
+(2) The EPA may issue an emergency dumping consent, in accordance with this section and regulations under [section 29B](#DLM5965678), if it is satisfied that—
+
+- (a) an emergency exists; and
+- (b) the emergency poses an unacceptable risk to human health, safety, or the marine environment; and
+- (c) the dumping of the waste or other matter is necessary to remove or reduce the risk; and
+- (d) there is no feasible alternative to the dumping of the waste or other matter.
+
+(3) Before the EPA grants an emergency dumping consent, it must—
+
+- (a) consult Maritime New Zealand and the appropriate competent authority of any country that is likely to be affected by the dumping of the waste or other matter; and
+- (b) notify the International Maritime Organization that it has received an application for an emergency dumping consent.
+
+(4) The EPA may grant an emergency dumping consent subject to conditions.
+
+(5) The EPA may impose any conditions that it considers appropriate to deal with the effects of the dumping of waste or other matter on the environment or on human health or safety, including conditions that require the person issued with the consent to—
+
+- (a) monitor, and report to the EPA on, the exercise of the permit and the effects of the dumping on the environment and human health and safety:
+- (b) keep and maintain records of the waste or other matter dumped and the location of the dumping:
+- (c) provide the EPA with any specified information that relates to the permit or its exercise.
+
+(6) The EPA may impose as a condition a requirement that the person granted the emergency dumping consent complies with—
+
+- (a) any procedures for dumping recommended by the International Maritime Organization:
+- (b) any procedures for dumping specified in the consent.
+
+(7) Before imposing a condition under subsection (6), the EPA must consider whether the condition is feasible in the circumstances after taking into account the urgency of the situation.
+
+(8) The EPA must make its decision on an application for an emergency dumping consent as soon as is reasonably practicable after the EPA is satisfied that the application is complete.
+
+(9) The EPA must notify the International Maritime Organization of every decision it makes under subsection (8) to grant or refuse an application for an emergency dumping consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 20H: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642362"></a>
+
+#### 20I Prohibition on incinerating waste or other matter at sea
+
+(1) No person may incinerate waste or other matter in the exclusive economic zone.
+
+(2) No person may incinerate waste or other matter on a New Zealand ship or a New Zealand structure in the sea above the continental shelf beyond the outer limits of the exclusive economic zone.
+
+(3) However, a person may incinerate waste or other matter on a New Zealand ship or a New Zealand structure if the waste or other matter was generated during the normal operation of the ship or structure.
+
+<details><summary>Amendment history</summary>
+
+- Section 20I: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Burial at sea
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642364"></a>
+
+#### 20J Burial at sea
+
+(1) No person may dispose of human remains in the exclusive economic zone, or into or onto the continental shelf, unless—
+
+- (a) the disposal complies with regulations made under this Act; and
+- (b) the Environmental Protection Authority certifies, in writing, that the proposed disposal complies with the regulations.
+
+(2) However, subsection (1) does not apply to human remains that are ashes resulting from the cremation of human remains.
+
+<details><summary>Amendment history</summary>
+
+- Section 20J: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642396"></a>
+
+### Subpart 3 Existing activities and planned petroleum activities
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4312102"></a>
 
@@ -665,28 +1022,39 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 (1) This section applies to an existing activity if—
 
-- (a) the activity was classified as a permitted activity by regulations; and
+- (a) the activity is classified as a permitted activity by regulations; and
 - (b) new regulations come into force that amend or replace the regulations described in paragraph (a) (the **new regulations**); and
-- (c) the activity was lawfully established before the new regulations come into force; and
-- (d) the effects of the activity on the environment and existing interests are of the same or similar character, intensity, and scale as the effects that existed before the new regulations came into force; and
+- (c) the activity is lawfully established before the new regulations come into force; and
+- (d) the effects of the activity on the environment and existing interests are of the same or similar character, intensity, and scale as the effects that existed before the coming into force of the new regulations; and
 - (e) the activity requires a marine consent as a result of the amendment or replacement of the regulations described in paragraph (a).
 
 (2) The activity may continue without a marine consent for a prescribed period or, if no period is prescribed for the activity, for 6 months from the date on which the new regulations come into force.
 
-(3) If the person undertaking the activity applies for a marine consent within the period described in subsection (2), the activity may continue after the period has expired until the application—
+(3) If the activity is one that is described in section 20 and the person undertaking the activity applies for a marine consent within the period described in subsection (2), the activity may continue after the period has expired until—
 
-- (a) is decided under section 62 and any appeals are determined; or
-- (b) is returned as incomplete under [section 41](#DLM3956192) and any objections and appeals are determined.
+- (a) the application is decided under [section 62](#DLM3956214) and any appeals are determined; or
+- (b) the application is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
 
-(4) If the application for a marine consent described in subsection (3) was returned by the EPA under [section 41](#DLM3956192), subsection (3) applies to any new application that replaces the returned application.
+(4) If the activity is a discharge of a harmful substance and the person undertaking the activity applies for a marine consent within the period described in subsection (2), the activity may continue after the period has expired until—
+
+- (a) the application is decided under [section 87F](#DLM6643746) and any appeals are determined; or
+- (b) the application is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
+
+(5) If the application for a marine consent described in subsection (3) or (4) is returned by the EPA under [section 41](#DLM3956192), subsection (3) or (4) (as the case requires) applies to any new application that replaces the returned application.
+
+<details><summary>Amendment history</summary>
+
+- Section 21: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4670828"></a>
 
-#### 22 Planned petroleum activities may commence and continue
+#### 22 Planned petroleum activities may commence
 
 (1) This section applies to a planned petroleum activity if—
 
-- (a) the activity was classified as a permitted activity by regulations; and
+- (a) the activity is classified as a permitted activity by regulations; and
 - (b) new regulations come into force that amend or replace the regulations described in paragraph (a) (the **new regulations**); and
 - (c) the activity requires a marine consent as a result of the amendment or replacement of the regulations described in paragraph (a).
 
@@ -699,23 +1067,28 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 (4) [Section 41](#DLM3956192) applies to the impact assessment as if it were an application for a marine consent.
 
-(5) If the person undertaking the activity complies with subsection (3), the activity may continue without a marine consent for a prescribed period or, if no period is prescribed for the activity, for 6 months from the date on which the new regulations come into force.
+(5) If the person intending to undertake the activity complies with subsection (3), the activity may continue for a prescribed period or, if no period is prescribed for the activity, for 6 months from the date on which the new regulations come into force.
 
 (6) If the person undertaking the activity applies for a marine consent within the period described in subsection (5), the activity may continue after the period has expired until the application—
 
 - (a) is decided under [section 62](#DLM3956214) and any appeals are determined; or
 - (b) is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
 
-(7) If the application for a marine consent described in subsection (6) was returned by the EPA under [section 41](#DLM3956192), subsection (6) applies to any new application that replaces the returned application.
+(7) If the activity is a discharge of a harmful substance and the person undertaking the activity applies for a marine consent within the period described in subsection (5), the activity may continue after the period has expired until—
 
-(8) In this section, **planned petroleum activity** means an activity involved with the exploration, prospecting, or mining for petroleum if, before the new regulations come into force,—
+- (a) the application is decided under [section 87F](#DLM6643746) and any appeals are determined; or
+- (b) the application is returned as incomplete by the EPA under [section 41](#DLM3956192) and any objections and appeals are determined.
 
-- (a) the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under clause 12 of [Schedule 1](../1991/70-crown-minerals-act-1991.md#DLM247367) of that Act; and
-- (b) the activity has not commenced.
+(8) If the application for a marine consent described in subsection (6) or (7) was returned by the EPA under [section 41](#DLM3956192), subsection (6) or (7) (as the case requires) applies to any new application that replaces the returned application.
+
+(9) In this section, **planned petroleum activity** means a mining activity undertaken in relation to petroleum if, before the new regulations come into force,—
+
+- (a) the exploration, prospecting, or mining for petroleum with which the activity is involved is authorised by a permit that is granted under [section 25](../1991/70-crown-minerals-act-1991.md#DLM246328) of the Crown Minerals Act 1991 or authorised by an existing privilege preserved under [clause 12](../1991/70-crown-minerals-act-1991.md#DLM5239334) of Schedule 1 of that Act; and
+- (b) the activity had not commenced.
 
 <details><summary>Amendment history</summary>
 
-- Section 22(8)(a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 22: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -725,17 +1098,29 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 (1) This section applies to an existing activity if—
 
-- (a) the activity was classified as a permitted activity by regulations, or was authorised by a marine consent in accordance with the regulations; and
+- (a) the activity is classified as a permitted activity by regulations, or was authorised by a marine consent in accordance with the regulations; and
 - (b) new regulations come into force that amend or replace the regulations described in paragraph (a) (the **new regulations**); and
 - (c) the activity becomes a prohibited activity as a result of the amendment or replacement of the regulations described in paragraph (a); and
-- (d) the activity was lawfully established before the new regulations come into force.
+- (d) the activity is lawfully established before the new regulations come into force.
 
 (2) The activity may continue—
 
 - (a) for the duration of the consent, if the activity is authorised by a marine consent; or
 - (b) for a period prescribed by regulations, if the activity is not authorised by a consent.
 
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 ### Unauthorised activities
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4464014"></a>
 
@@ -747,24 +1132,46 @@ The Māori Advisory Committee may provide advice to the Environmental Protection
 
 - (a) stop the activity; and
 - (b) in stopping the activity, comply with any regulations or consent conditions that apply to the stopping of the activity; and
-- (c) comply with any instructions of the Environmental Protection Authority that relate to the stopping of the activity.
+- (c) comply with any instructions of the Environmental Protection Authority that relate to stopping the activity.
 
-### General matters
+<details><summary>Amendment history</summary>
+
+- Section 24: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6642398"></a>
+
+### Subpart 4 General matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: inserted, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4312104"></a>
 
 #### 25 Duty of persons operating in exclusive economic zone or on continental shelf
 
-(1) Every person carrying out, or proposing to carry out, an activity in the exclusive economic zone or on the continental shelf has—
+(1) This section applies to every person who carries out or proposes to carry out an activity in the exclusive economic zone, in or on the seabed of the continental shelf, or in the sea above the continental shelf beyond the outer limits of the exclusive economic zone.
+
+(2) The person has—
 
 - (a) a general duty to avoid, remedy, or mitigate the adverse effects of the activity on the environment; and
 - (b) a duty to provide—
-  - (i) training and supervision to all the person's employees who are engaged in an activity in the exclusive economic zone or on the continental shelf in order to ensure compliance with this Act, regulations, and any marine consent; and
-  - (ii) sufficient resources to the employees to ensure compliance with this Act, regulations, and any marine consent, including establishing appropriate management systems.
+  - (i) training and supervision to all of the person's employees who are engaged in the activity in order to ensure compliance with this Act, regulations, and any marine consent; and
+  - (ii) sufficient resources to the person's employees to ensure compliance with this Act, regulations, and any marine consent, including establishing appropriate management systems.
 
-(2) The duties referred to in subsection (1) are not enforceable against any person, and no person is liable to any other person for a breach of a duty.
+(3) The duties referred to in subsection (2) are not enforceable against any person, and no person is liable to any other person for a breach of a duty.
 
-(3) However, despite subsection (2), an enforcement order may be made under [section 115](#DLM3956297) or an abatement notice may be served under [section 125](#DLM4464021) to require a person to comply with subsection (1)(a) if adverse effects result or are likely to result from a breach of this Act, regulations, or a marine consent.
+(4) However, despite subsection (3), an enforcement order may be made or an abatement notice may be served under [Part 3](#DLM3956169) to require a person to comply with subsection (2)(a) if adverse effects result or are likely to result from a breach of this Act, regulations, or a marine consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 25: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM4312105"></a>
 
@@ -775,6 +1182,12 @@ To avoid doubt,—
 - (a) compliance with this Act does not remove the need to comply with all other applicable Acts, regulations, and rules of law; and
 - (b) compliance with any Act, regulations, or rule of law does not remove the need to comply with this Act.
 
+<details><summary>Amendment history</summary>
+
+- Section 26: replaced, on 31 October 2015, by [section 11](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644817) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3956169"></a>
 
 ## Part 3 Requirements and consents
@@ -783,7 +1196,13 @@ To avoid doubt,—
 
 ### Subpart 1 Regulations
 
-### Regulation of activities and environment of exclusive economic zone and continental shelf
+### Regulation of certain activities and areas
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 31 October 2015, by [section 12](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644847) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956172"></a>
 
@@ -791,8 +1210,8 @@ To avoid doubt,—
 
 (1) The Governor-General may, by Order in Council made on the recommendation of the Minister, make regulations that prescribe requirements, methods, or technical standards for—
 
-- (a) activities that are carried out in the exclusive economic zone or in or on the continental shelf:
-- (b) the effects of activities carried out in the exclusive economic zone or in or on the continental shelf, including effects that occur in the territorial sea or in the waters above and beyond the continental shelf:
+- (a) activities described in section 20 that are carried out in the exclusive economic zone or in or on the continental shelf:
+- (b) the effects of the activities referred to in paragraph (a), including effects that occur in the territorial sea or in the sea above and beyond the continental shelf:
 - (c) assessing the state of the environment of the exclusive economic zone and the continental shelf.
 
 (2) The regulations may include—
@@ -810,6 +1229,9 @@ To avoid doubt,—
 <details><summary>Amendment history</summary>
 
 - Section 27(1): amended, on 28 February 2014, by [section 13(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(1)(a): amended, on 31 October 2015, by [section 13(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(1)(b): replaced, on 31 October 2015, by [section 13(3)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 27(2)(d)(i): amended, on 31 October 2015, by [section 13(4)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644848) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -817,7 +1239,7 @@ To avoid doubt,—
 
 #### 28 Regulations classifying areas of exclusive economic zone or continental shelf
 
-(1) Regulations made under [section 27](#DLM3956172) may identify and provide for areas of the exclusive economic zone or the continental shelf that—
+(1) Regulations made under [section 27](#DLM3956172) or [29A](#DLM5965677) may identify and provide for areas of the exclusive economic zone or the continental shelf that—
 
 - (a) are important or especially vulnerable because of their biophysical characteristics; or
 - (b) are important for specific uses; or
@@ -825,7 +1247,14 @@ To avoid doubt,—
 - (d) are, or are likely to be, the subject of competition or conflict arising from the incompatibility of different activities; or
 - (e) are experiencing, or likely to experience, cumulative adverse environmental effects.
 
-(2) The regulations may close an area of the exclusive economic zone or the continental shelf to all or any activities described in [section 20](#DLM4312100).
+(2) The regulations may close an area of the exclusive economic zone or the continental shelf to all or any activities described in section 20 or [subpart 2](#DLM6642351) of Part 2.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(1): amended, on 31 October 2015, by [section 14(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644849) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 28(2): amended, on 31 October 2015, by [section 14(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644849) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956174"></a>
 
@@ -876,7 +1305,7 @@ To avoid doubt,—
   - (i) prohibit the dumping; or
   - (ii) allow the dumping with a marine consent or describe the dumping as discretionary.
 
-(3) However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of [sections 32](#DLM3956179) and 34A have been met.
+(3) However, the Minister must not recommend the making of regulations unless he or she is satisfied that the requirements of [sections 32](#DLM3956179) and [34A](#DLM6643724) have been met.
 
 (4) The regulations may—
 
@@ -996,26 +1425,46 @@ To avoid doubt,—
 
 #### 31 Application of regulations
 
-(1) A regulation may apply to all or any part of the exclusive economic zone and the continental shelf and to any or all activities described in [section 20](#DLM4312100) that are carried out in the exclusive economic zone or in or on the continental shelf.
+(1) A regulation made under [section 27](#DLM3956172) may apply to all or any part of the exclusive economic zone and the continental shelf and to any or all activities described in [section 20](#DLM4312100) that are carried out in the exclusive economic zone or in or on the continental shelf.
 
-(2) A regulation may apply to the effects of an activity even if the effects occur in the territorial sea or the waters beyond the exclusive economic zone.
+(2) A regulation made under [section 29A](#DLM5965677) may apply to—
+
+- (a) all or any part of the exclusive economic zone, the continental shelf, and the sea above the continental shelf beyond the outer limits of the exclusive economic zone; and
+- (b) any or all of the activities described in [subpart 2](#DLM6642351) of Part 2.
+
+(2A) A regulation made under [section 27](#DLM3956172) or [29A](#DLM5965677) may apply to the effects of an activity even if the effects occur outside the area to which the regulation applies.
 
 (3) Different requirements or standards may apply in relation to different activities and different classes of the same activity.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1): amended, on 31 October 2015, by [section 16(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644854) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 31(2): replaced, on 31 October 2015, by [section 16(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644854) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 31(2A): inserted, on 31 October 2015, by [section 16(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644854) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956179"></a>
 
 #### 32 Process for developing or amending regulations
 
-(1) Before making a recommendation to the Governor-General under [section 27](#DLM3956172) or [30(1)(a) or (c)](#DLM3956176), the Minister must comply with subsection (2).
+(1) Before making a recommendation to the Governor-General under [section 27](#DLM3956172), [29A](#DLM5965677), or [30(1)(a) or (c)](#DLM3956176), the Minister must comply with subsection (2).
 
 (2) The Minister must—
 
 - (a) notify the public, iwi authorities, regional councils, and persons whose existing interests are likely to be affected of—
   - (i) the proposed subject matter of the regulations; and
-  - (ii) in the case of regulations to which [section 27](#DLM3956172) applies, the Minister's reasons for considering that the regulations are consistent with the purpose of the Act; and
+  - (ii) in the case of regulations to which [section 27](#DLM3956172) or [29A](#DLM5965677) applies, the Minister's reasons for considering that the regulations are consistent with the purpose of the Act; and
 - (b) establish a process that the Minister considers gives the public, iwi authorities, and persons whose existing interests are likely to be affected adequate time and opportunity to comment on the subject matter of the proposed regulations.
 
 (3) However, the Minister need not comply with subsection (2) if the Minister is recommending the making of an amendment to regulations that has no more than a minor effect or that corrects errors or makes minor technical changes.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 31 October 2015, by [section 17(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644855) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 32(2)(a)(ii): amended, on 31 October 2015, by [section 17(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644855) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956180"></a>
 
@@ -1055,7 +1504,7 @@ To avoid doubt,—
 
 #### 34 Information principles
 
-(1) When developing regulations under [section 27](#DLM3956172), the Minister must—
+(1) When developing regulations under [sections 27](#DLM3956172), [29A](#DLM5965677), and [29B](#DLM5965678), the Minister must—
 
 - (a) make full use of the information and other resources available to him or her; and
 - (b) base decisions on the best available information; and
@@ -1066,6 +1515,34 @@ To avoid doubt,—
 (3) If favouring caution and environmental protection means that an activity is likely to be prohibited, the Minister must first consider whether providing for an adaptive management approach would allow the activity to be classified as discretionary.
 
 (4) In this section, **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time.
+
+<details><summary>Amendment history</summary>
+
+- Section 34(1): amended, on 31 October 2015, by [section 19](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644856) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643724"></a>
+
+#### 34A Matters to be considered for regulations relating to discharges and dumping
+
+(1) This section applies when the Minister is developing regulations for the purpose of [section 29A](#DLM5965677).
+
+(2) The Minister must have regard to any comments made under [section 32(2)](#DLM3956179).
+
+(3) The Minister must take into account—
+
+- (a) the matters described in [section 33(3)](#DLM3956180), except paragraphs (c), (g), (h), and (j); and
+- (b) the effects of the discharge or dumping on human health if the discharge or dumping takes place; and
+- (c) in relation to the dumping of waste or other matter,—
+  - (i) any alternative methods of disposal that could be used; and
+  - (ii) whether there are practical opportunities to reuse, recycle, or treat the waste.
+
+<details><summary>Amendment history</summary>
+
+- Section 34A: inserted, on 31 October 2015, by [section 20](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644857) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 ### Types of activity
 
@@ -1083,7 +1560,7 @@ To avoid doubt,—
 
 #### 36 Discretionary activities
 
-(1) An activity is a discretionary activity if regulations—
+(1) An activity is a discretionary activity if this Act or regulations—
 
 - (a) describe the activity as discretionary; or
 - (b) allow the activity with a marine consent; or
@@ -1093,11 +1570,18 @@ To avoid doubt,—
 
 (3) Subsection (2) is subject to [section 21](#DLM4312102).
 
+<details><summary>Amendment history</summary>
+
+- Section 36(1): amended, on 31 October 2015, by [section 21(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644859) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 36(3): amended, on 31 October 2015, by [section 21(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644859) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3956186"></a>
 
 #### 37 Prohibited activities
 
-(1) An activity is a prohibited activity if it is described in regulations as a prohibited activity.
+(1) An activity is a prohibited activity if it is described in this Act or regulations as a prohibited activity.
 
 (2) No person may apply for a marine consent for a prohibited activity and a consent for a prohibited activity must not be granted.
 
@@ -1105,9 +1589,28 @@ To avoid doubt,—
 
 (4) Subsection (3) is subject to [section 23](#DLM4312103).
 
+<details><summary>Amendment history</summary>
+
+- Section 37(1): amended, on 31 October 2015, by [section 22(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644860) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 37(4): amended, on 31 October 2015, by [section 22(2)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644860) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM3956187"></a>
 
 ### Subpart 2 Marine consents
+
+<a id="DLM6643735"></a>
+
+#### 37A Application of this subpart
+
+This subpart applies only in relation to an activity described in section 20.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 31 October 2015, by [section 23](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644861) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 ### Application for marine consent
 
@@ -1122,6 +1625,17 @@ To avoid doubt,—
 - (a) be made in the prescribed form; and
 - (b) fully describe the proposal; and
 - (c) include an impact assessment prepared in accordance with [section 39](#DLM3956190).
+
+(3) This section does not apply to the following activities:
+
+- (a) the discharge of harmful substances:
+- (b) the dumping of waste or other matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3): inserted, on 31 October 2015, by [section 24](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644720) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956190"></a>
 
@@ -1532,7 +2046,7 @@ The Environmental Protection Authority may exercise a power under [section 57](#
 - (g) the efficient use and development of natural resources; and
 - (h) the nature and effect of other marine management regimes; and
 - (i) best practice in relation to an industry or activity; and
-- (j) the extent to which imposing conditions under section 63 might avoid, remedy, or mitigate the adverse effects of the activity; and
+- (j) the extent to which imposing conditions under [section 63](#DLM3956215) might avoid, remedy, or mitigate the adverse effects of the activity; and
 - (k) relevant regulations; and
 - (l) any other applicable law; and
 - (m) any other matter the EPA considers relevant and reasonably necessary to determine the application.
@@ -1853,7 +2367,7 @@ Every decision of the EPA on an application for a marine consent must be in writ
 - (a) specify that the duration of the consent is to be reviewed, if that is the case; and
 - (b) identify the conditions to be reviewed; and
 - (c) give reasons for the review; and
-- (d) specify the information that the Environmental Protection Authority took into account in deciding to review the conditions, if the review is under [section 76(1)(d)](#DLM3956231) or (e); and
+- (d) specify the information that the Environmental Protection Authority took into account in deciding to review the conditions, if the review is under [section 76(1)(d) or (e)](#DLM3956231); and
 - (e) tell the consent holder whether a charge is payable and, if so, the estimated amount of the charge.
 
 (2) A notice of review may—
@@ -1944,7 +2458,7 @@ When reviewing the conditions of a marine consent, the Environmental Protection 
 - (a) the review were an application for a marine consent; and
 - (b) the consent holder were an applicant for a marine consent.
 
-(3) The EPA may cancel a consent if the review was initiated under [section 76(1)(c)](#DLM3956231), (d), (e), or (2) and the activity authorised by the consent has significant adverse effects on the environment or existing interests.
+(3) The EPA may cancel a consent if the review was initiated under [section 76(1)(c), (d), (e), or (2)](#DLM3956231) and the activity authorised by the consent has significant adverse effects on the environment or existing interests.
 
 (4) If the EPA cancels a consent, the EPA may—
 
@@ -2050,6 +2564,210 @@ The EPA may issue an amended consent to correct minor mistakes or defects in a c
 (5) If the EPA decides, under subsection (3)(a), not to give public notice of the request, the EPA may, but need not, give public notice of its decision under [section 70](#DLM3956221).
 
 (6) The consent holder may object, under [section 101](#DLM3956279), if the EPA refuses to change or cancel the condition as requested by the consent holder.
+
+<a id="DLM6643739"></a>
+
+### Subpart 2A Marine discharge consents and marine dumping consents
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2A: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643740"></a>
+
+#### 87A Application
+
+(1) This subpart applies in relation to an activity described in [subpart 2](#DLM6642351) of Part 2.
+
+(2) [Subpart 2](#DLM3956187) of this Part applies in relation to an activity described in subsection (1) only as set out in this subpart.
+
+<details><summary>Amendment history</summary>
+
+- Section 87A: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643741"></a>
+
+#### 87B Application for marine discharge consent or marine dumping consent
+
+(1) Any person may apply to the Environmental Protection Authority for a marine discharge consent or a marine dumping consent to undertake a discretionary activity.
+
+(2) An application must—
+
+- (a) be made in the prescribed form; and
+- (b) fully describe the proposal; and
+- (c) include an impact assessment prepared in accordance with [section 39](#DLM3956190) and any regulations.
+
+<details><summary>Amendment history</summary>
+
+- Section 87B: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643742"></a>
+
+#### 87C Process before Environmental Protection Authority makes decision
+
+(1) [Sections 40 to 58](#DLM3956191) apply to an application made under [section 87B](#DLM6643741).
+
+(2) However, [section 43(3)](#DLM3956194) applies as if the reference to [section 59](#DLM3956212) were a reference to [section 87D](#DLM6643743).
+
+<details><summary>Amendment history</summary>
+
+- Section 87C: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643743"></a>
+
+#### 87D Environmental Protection Authority's consideration of application
+
+(1) This section and [sections 87E](#DLM6643744) and [87F](#DLM6643746) apply when the Environmental Protection Authority is considering an application for a marine discharge consent or a marine dumping consent and submissions on the application.
+
+(2) The EPA must take into account,—
+
+- (a) in relation to the discharge of harmful substances,—
+  - (i) the matters described in [section 59(2)](#DLM3956212), except paragraph (c); and
+  - (ii) the effects on human health of the discharge of harmful substances if consent is granted; and
+- (b) in relation to the dumping of waste or other matter,—
+  - (i) the matters described in [section 59(2)](#DLM3956212), except paragraphs (c), (f), (g), and (i); and
+  - (ii) the effects on human health of the dumping of waste or other matter if consent is granted; and
+  - (iii) any alternative methods of disposal that could be used; and
+  - (iv) whether there are practical opportunities to reuse, recycle, or treat the waste.
+
+(3) [Section 59(3)](#DLM3956212) applies to the application for a marine discharge consent or a marine dumping consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 87D: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643744"></a>
+
+#### 87E Information principles relating to discharges and dumping
+
+(1) When considering an application for a marine dumping consent or a marine discharge consent, the Environmental Protection Authority must—
+
+- (a) make full use of its powers to request information from the applicant, obtain advice, and commission a review or a report; and
+- (b) base decisions on the best available information; and
+- (c) take into account any uncertainty or inadequacy in the information available.
+
+(2) If, in relation to making a decision on the application, the information available is uncertain or inadequate, the EPA must favour caution and environmental protection.
+
+(3) In this section, **best available information** means the best information that, in the particular circumstances, is available without unreasonable cost, effort, or time.
+
+<details><summary>Amendment history</summary>
+
+- Section 87E: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643746"></a>
+
+#### 87F Decision on application for marine discharge consent or marine dumping consent
+
+(1) After complying with [sections 87D](#DLM6643743) and [87E](#DLM6643744), the Environmental Protection Authority may—
+
+- (a) grant an application for a marine discharge consent or a marine dumping consent, in whole or in part, and issue a consent; or
+- (b) refuse the application.
+
+(2) However, the EPA must refuse an application for a marine dumping consent if—
+
+- (a) the EPA considers that the waste or other matter may be reused, recycled, or treated without—
+  - (i) adverse effects on human health or the environment that are more than minor; or
+  - (ii) imposing costs on the applicant that are unreasonable in the circumstances; or
+- (b) the waste or other matter is identified in such a way that it is not possible to assess the potential effects of dumping the waste or other matter on human health or the environment; or
+- (c) the EPA considers that dumping the waste or other matter is not the best approach to the disposal of the waste or other matter in the circumstances.
+
+(3) To avoid doubt, the EPA may refuse an application for a marine discharge consent or a marine dumping consent if the EPA considers that it does not have adequate information to determine the application.
+
+(4) If the EPA grants the application, it may issue the consent subject to conditions under [section 63](#DLM3956215), but not under section 63(2)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 87F: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643747"></a>
+
+#### 87G Conditions and decision-making process
+
+The following provisions apply to a marine dumping consent or a marine discharge consent granted under [section 87F](#DLM6643746):
+
+- (a) [sections 65 to 67](#DLM3956216), which relate to conditions:
+- (b) [sections 68 to 72](#DLM3956219), which relate to time limits for making decisions, the form and notification of the decision, commencement of the consent, and the nature of the consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 87G: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643748"></a>
+
+#### 87H Duration of marine discharge consents and marine dumping consents
+
+(1) The duration of a marine discharge consent or a marine dumping consent is the term specified in the consent.
+
+(2) However, the duration must not be more than 35 years.
+
+(3) If no duration is specified in a consent, its duration is 5 years.
+
+(4) When determining the duration of a consent, the Environmental Protection Authority must comply with [sections 73(2)(b) and (c)](#DLM3956226), [87D](#DLM6643743), and [87E](#DLM6643744).
+
+<details><summary>Amendment history</summary>
+
+- Section 87H: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643749"></a>
+
+#### 87I Exercise of consents, transfer, review, and minor changes
+
+(1) The following provisions apply to a marine dumping consent or a marine discharge consent granted under [section 87F](#DLM6643746):
+
+- (a) [sections 74](#DLM3956227) and [75](#DLM3956229), which relate to the exercise of a consent while applying for a new consent and the transfer of consents:
+- (b) [sections 76 to 82](#DLM3956231), which relate to the review of the conditions and duration of consents:
+- (c) [sections 83 to 86](#DLM3956238), which relate to minor changes and corrections to consent conditions, and the lapsing and cancellation of consents not exercised.
+
+(2) However,—
+
+- (a) [section 80(a)](#DLM3956235) applies as if—
+  - (i) the reference to [sections 59](#DLM3956212) and [60](#DLM3956213) were a reference to [section 87D](#DLM6643743); and
+  - (ii) the reference to [section 61](#DLM4464017) were a reference to [section 87E](#DLM6643744); and
+- (b) [section 81(2)](#DLM3956236) applies as if “[Sections 63 to 71](#DLM3956215)” were replaced with “[Sections 63](#DLM3956215) (but not subsection (2)(b)) and [65 to 71](#DLM3956216)”.
+
+<details><summary>Amendment history</summary>
+
+- Section 87I: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6643750"></a>
+
+#### 87J Change or cancellation of marine dumping consent or marine discharge consent on application by consent holder
+
+(1) The holder of a marine dumping consent or a marine discharge consent granted under [section 87F](#DLM6643746) may request the Environmental Protection Authority to change or cancel a condition of the consent.
+
+(2) [Sections 87B to 87G](#DLM6643741) apply, with all necessary modifications, as if—
+
+- (a) the request were an application for a marine dumping consent or a marine discharge consent; and
+- (b) the references to a marine dumping consent or a marine discharge consent were references only to the change or cancellation of a condition; and
+- (c) the references to the activity were references only to the effects of the change or cancellation.
+
+(3) [Section 87(3) to (6)](#DLM3956243) apply to the request.
+
+<details><summary>Amendment history</summary>
+
+- Section 87J: inserted, on 31 October 2015, by [section 33](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644863) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956244"></a>
 
@@ -2605,7 +3323,7 @@ Before deciding an application for an enforcement order, the Environment Court m
 
 After considering an application for an enforcement order, the Environment Court may—
 
-- (a) make an order under section 115; or
+- (a) make an order under [section 115](#DLM3956297); or
 - (b) refuse the application.
 
 <a id="DLM3956304"></a>
@@ -2778,65 +3496,53 @@ No person may serve an abatement notice on a person in respect of anything done 
 
 [Sections 299 to 308](../1991/69-resource-management-act-1991.md#DLM238272) of the Resource Management Act 1991 apply to proceedings in the Environment Court under this Act.
 
-### Offences and penalties
-
-<a id="DLM3956311"></a>
-
-#### 132 Offences
-
-(1) A person commits an offence against this Act who breaches, or permits a breach of, any of the following:
-
-- (a) [section 20](#DLM4312100) (which imposes restrictions on activities):
-- (b) an enforcement order:
-- (c) an abatement notice:
-- (d) [section 24](#DLM4464014) or [167](#DLM4464037) (which require a person to comply with the EPA's instructions when stopping an activity).
-
-(2) A person commits an offence against this Act who breaches, or permits a breach of, any of the following:
-
-- (a) a requirement under [section 35(3)](#DLM3956184) to notify the Environmental Protection Authority of permitted activities to be undertaken:
-- (b) a requirement to provide certain information to an enforcement officer under [section 140](#DLM3956322):
-- (c) a direction given by the EPA under [section 158](#DLM3956348) in relation to the protection of sensitive information:
-- (d) an order (other than an enforcement order) made by the Environment Court or the High Court.
-
-(3) Every person commits an offence against this Act who—
-
-- (a) wilfully obstructs, hinders, resists, or deceives any person in the execution of any powers conferred on that person by or under this Act; or
-- (b) contravenes or permits a contravention of any summons or order to give evidence issued or made under [section 55](#DLM3956207).
-
-<a id="DLM3956312"></a>
-
-#### 133 Penalties
-
-(1) A person who commits an offence against [section 132(1)](#DLM3956311) is liable on conviction,—
-
-- (a) in the case of a natural person, to a fine not exceeding $300,000:
-- (b) in the case of a person other than a natural person, to a fine not exceeding $10 million.
-
-(2) Every person who commits an offence against [section 132(1)](#DLM3956311) is also liable on conviction, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day during which the offence continues.
-
-(3) A person who commits an offence against [section 132(2)](#DLM3956311) is liable on conviction to a fine not exceeding $10,000, and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
-
-(4) A person who commits an offence against [section 132(3)](#DLM3956311) is liable on conviction to a fine not exceeding $1,500.
-
-(5) If a person is convicted of an offence against [section 132](#DLM3956311), the court may, instead of or in addition to imposing a fine, make 1 or more of the following orders:
-
-- (a) an order specified in [section 115](#DLM3956297):
-- (b) an order requiring the Environmental Protection Authority to serve notice, under [section 76(2)](#DLM3956231), of the review of a marine consent held by the person, but only if the offence involves an act or omission that breaches the consent.
-
-(6) The continued existence of anything, or the intermittent repetition of any actions, contrary to any provision of this Act is a continuing offence.
+### Offences and defences in relation to activities regulated under section 20
 
 <details><summary>Amendment history</summary>
 
-- Section 133(3): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
-- Section 133(4): amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+- Heading: replaced, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
-<a id="DLM3956313"></a>
+<a id="DLM3956311"></a>
 
-#### 134 Strict liability and defences
+#### 132 Offences in relation to activities regulated under section 20
 
-(1) In a prosecution for an offence of breaching, or permitting a breach of, [section 20](#DLM4312100), it is not necessary to prove that the defendant intended to commit the offence.
+(1) This section applies if an activity described in section 20(2) or (4) is carried out in breach of section 20(1) or (3) (as applicable).
+
+(2) The following persons commit an offence:
+
+- (a) if the activity involves a structure, the owner of the structure:
+- (b) if the activity involves a ship, the master and owner of the ship:
+- (c) if the activity involves a submarine pipeline, the owner of the pipeline:
+- (d) if the activity involves a submarine cable, the owner of the cable:
+- (e) if the activity is one described in section 20(2)(d) to (g), the person who carried out the activity:
+- (f) if the activity is one described in section 20(4)(b) or (c), the person who carried out the activity.
+
+(3) In this section and [sections 134](#DLM3956313) and [134B to 134D](#DLM6644008), **owner**,—
+
+- (a) in relation to a ship, includes—
+  - (i) a person who is the legal or equitable owner, or both, of the ship; and
+  - (ii) a person in possession of the ship; and
+  - (iii) a charterer, a manager, or an operator of the ship, or any other person (other than a pilot) responsible for the navigation or management of the ship:
+- (b) in relation to an offshore installation, includes—
+  - (i) the person having a right, privilege, or licence to explore for or exploit minerals in connection with which the installation is being, has been, or is to be used; and
+  - (ii) the manager, lessee, licensee, or operator of the installation; and
+  - (iii) any agent or employee of the owner, manager, lessee, licensee, or operator of the installation, or the person in charge of any operations connected with the installation:
+- (c) in relation to a structure other than an offshore installation, includes any manager, lessee, licensee, or operator of the structure, or the person in charge of the structure:
+- (d) in relation to a submarine pipeline or submarine cable, includes any manager, lessee, licensee, or operator of the pipeline or cable.
+
+<details><summary>Amendment history</summary>
+
+- Section 132: replaced, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM3956312"></a>
+
+#### 133 Strict liability and defences
+
+(1) In a prosecution for an offence of breaching, or permitting a breach of, section 20, it is not necessary to prove that the defendant intended to commit the offence.
 
 (2) It is a defence to a prosecution of the kind referred to in subsection (1) if the defendant proves—
 
@@ -2854,6 +3560,306 @@ No person may serve an abatement notice on a person in respect of anything done 
 - (b) specifying the facts that support his or her reliance on subsection (2).
 
 (4) However, the court may grant leave to the defendant to rely on subsection (2) even if the defendant does not comply with subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 133: replaced, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Offences and defences in relation to discharge or escape of harmful substances
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM3956313"></a>
+
+#### 134 Offences in relation to discharge of harmful substances
+
+(1) This section applies if a harmful substance is discharged into the sea or onto or into the seabed in breach of 1 or more of [sections 20B](#DLM6642354) and [20C](#DLM6642355).
+
+(2) The following persons commit an offence:
+
+- (a) if the discharge is from an offshore installation, the owner of the offshore installation:
+- (b) if the discharge is from a submarine pipeline, the owner of the pipeline:
+- (c) if the discharge is from a ship, the master and the owner of the ship:
+- (d) if the discharge is as a result of mining activity, the person in charge of and the person carrying on the mining activity:
+- (e) if the discharge is of a kind referred to in paragraph (a), (b), or (c), and results from intentional damage caused by a person not referred to in that paragraph, the person who committed the damage.
+
+<details><summary>Amendment history</summary>
+
+- Section 134: replaced, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644006"></a>
+
+#### 134A Defence
+
+It is a defence to proceedings for an offence against [section 134](#DLM3956313) if the defendant proves that—
+
+- (a) the harmful substance was discharged for the purpose of securing the safety of a ship or offshore installation or for the purpose of saving life, and the discharge was a reasonable step to take to effect that purpose; or
+- (b) the harmful substance escaped as a consequence of damage to the ship or its equipment, to an offshore installation or its equipment, to a pipeline, or to any apparatus (other than a ship) used in connection with any mining activity and—
+  - (i) the damage occurred without the negligence or deliberate act of the defendant; and
+  - (ii) as soon as practicable after the damage occurred, all reasonable steps were taken to prevent the escape of the harmful substance or, if any escape could not be prevented, to minimise the escape.
+
+<details><summary>Amendment history</summary>
+
+- Section 134A: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Offences and defences in relation to dumping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644008"></a>
+
+#### 134B Offences in relation to dumping of radioactive waste or other radioactive matter
+
+The following persons each commit an offence if radioactive waste or other radioactive matter is dumped in breach of [section 20E](#DLM6642358):
+
+- (a) the master and the owner of a ship, if the dumping is from the ship:
+- (b) the person in possession of, and the owner of, an aircraft, if the dumping is from the aircraft:
+- (c) the owner of an offshore installation, if the dumping is from the offshore installation.
+
+<details><summary>Amendment history</summary>
+
+- Section 134B: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644009"></a>
+
+#### 134C Offences in relation to dumping of toxic or hazardous waste
+
+The following persons each commit an offence if toxic or hazardous waste is dumped in breach of [section 20F](#DLM6642359):
+
+- (a) the master and the owner of a ship, if the dumping is from the ship:
+- (b) the person in possession of, and the owner of, an aircraft, if the dumping is from the aircraft:
+- (c) the owner of an offshore installation, if the dumping is from the offshore installation.
+
+<details><summary>Amendment history</summary>
+
+- Section 134C: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644010"></a>
+
+#### 134D Offences in relation to dumping and incineration of waste and other matter
+
+(1) The master and the owner of a ship each commits an offence if—
+
+- (a) waste or other matter is dumped from the ship in breach of [section 20G](#DLM6642360); or
+- (b) the ship is dumped in breach of [section 20G](#DLM6642360).
+
+(2) The person in possession of, and the owner of, an aircraft each commits an offence if—
+
+- (a) waste or other matter is dumped from the aircraft in breach of [section 20G](#DLM6642360); or
+- (b) the aircraft is dumped in breach of [section 20G](#DLM6642360).
+
+(3) The owner of an offshore installation commits an offence if—
+
+- (a) waste or other matter is dumped from the offshore installation in breach of [section 20G](#DLM6642360); or
+- (b) the offshore installation is dumped in breach of [section 20G](#DLM6642360).
+
+(4) The following persons each commit an offence if waste or other matter is incinerated at sea in breach of [section 20I](#DLM6642362):
+
+- (a) the owner and master of a ship, if the incineration occurs on the ship; or
+- (b) the owner of a structure, if the incineration occurs on the structure.
+
+(5) The following persons each commit an offence if human remains are disposed of in breach of [section 20J](#DLM6642364):
+
+- (a) the owner and master of a ship, if the remains are disposed of from the ship:
+- (b) the person in possession of, and the owner of, an aircraft, if the remains are disposed of from the aircraft:
+- (c) the owner of a structure, if the remains are disposed of from the structure.
+
+<details><summary>Amendment history</summary>
+
+- Section 134D: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644011"></a>
+
+#### 134E Defence in relation to dumping of waste or other matter
+
+In a prosecution for an offence against [section 134D](#DLM6644010), it is a defence if the defendant proves that the act or omission that is alleged to constitute the offence—
+
+- (a) was necessary—
+  - (i) to save or prevent danger to human health or safety, or the marine environment; or
+  - (ii) to avert a serious threat to the ship, aircraft, or offshore installation; or
+  - (iii) in the case of force majeure caused by stress of weather, to secure the safety of the ship, aircraft, or offshore installation; and
+- (b) was a reasonable step to take in all the circumstances; and
+- (c) was likely to result in less damage than would otherwise have occurred; and
+- (d) was taken or omitted in such a way that the likelihood of damage to human or marine life was minimised.
+
+<details><summary>Amendment history</summary>
+
+- Section 134E: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Other offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644013"></a>
+
+#### 134F Offence in relation to enforcement order, abatement notice, section 24, or section 167
+
+A person commits an offence against this Act who breaches, or permits a breach of, any of the following:
+
+- (a) an enforcement order or an abatement notice:
+- (b) [section 24](#DLM4464014) or [167](#DLM4464037) (which require a person to comply with the EPA’s instructions when stopping an activity).
+
+<details><summary>Amendment history</summary>
+
+- Section 134F: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644014"></a>
+
+#### 134G Other offences
+
+(1) A person commits an offence against this Act who breaches, or permits a breach of, any of the following:
+
+- (a) a requirement under [section 35(3)](#DLM3956184) to notify the Environmental Protection Authority of a permitted activity to be undertaken:
+- (b) a requirement to provide certain information to an enforcement officer under [section 140](#DLM3956322):
+- (c) a direction given by the EPA under [section 158](#DLM3956348) in relation to the protection of sensitive information:
+- (d) an order (other than an enforcement order) made by the Environment Court or the High Court.
+
+(2) A person commits an offence against this Act who—
+
+- (a) wilfully obstructs, hinders, resists, or deceives any person in the execution of a power conferred on that person by or under this Act; or
+- (b) contravenes or permits a contravention of a summons or order to give evidence issued or made under [section 55](#DLM3956207).
+
+<details><summary>Amendment history</summary>
+
+- Section 134G: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+### Penalties
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644016"></a>
+
+#### 134H Penalties
+
+(1) A person who commits an offence against this Act (other than against [section 134G](#DLM6644014)) is liable on conviction,—
+
+- (a) in the case of a natural person, to a fine not exceeding $300,000:
+- (b) in the case of a person other than a natural person, to a fine not exceeding $10 million.
+
+(2) The person is also liable on conviction, if the offence is a continuing one, to a fine not exceeding $10,000 for every day or part of a day during which the offence continues.
+
+(3) The continued existence of anything, or the intermittent repetition of any actions, contrary to any provision of this Act is a continuing offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 134H: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644017"></a>
+
+#### 134I Additional penalties for discharge and dumping offences
+
+A person who commits an offence against [section 134](#DLM3956313), [134B](#DLM6644008), [134C](#DLM6644009), or [134D](#DLM6644010) is also liable on conviction to pay such amounts as the court may assess in respect of the costs incurred in respect of or associated with—
+
+- (a) removing, containing, rendering harmless, or dispersing any harmful substance to which the offence relates; and
+- (b) removing or dispersing any waste or other matter to which the offence relates.
+
+<details><summary>Amendment history</summary>
+
+- Section 134I: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644018"></a>
+
+#### 134J Penalties for section 134G offences
+
+(1) A person who commits an offence against [section 134G(1)](#DLM6644014) is liable on conviction to a fine not exceeding $10,000 and, if the offence is a continuing one, to a further fine not exceeding $1,000 for every day or part of a day during which the offence continues.
+
+(2) A person who commits an offence against [section 134G(2)](#DLM6644014) is liable on conviction to a fine not exceeding $1,500.
+
+<details><summary>Amendment history</summary>
+
+- Section 134J: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644019"></a>
+
+#### 134K Court orders
+
+(1) This section applies if a person is convicted of an offence against this Act.
+
+(2) The court may, instead of or in addition to imposing a fine, make 1 or more of the following orders:
+
+- (a) an order specified in [section 115](#DLM3956297):
+- (b) an order requiring the Environmental Protection Authority to serve notice, under [section 76(2)](#DLM3956231), of the review of a marine consent held by the person, but only if the offence involves an act or omission that breaches the consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 134K: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644020"></a>
+
+#### 134L Additional penalty for offence involving commercial gain
+
+(1) A court may order a person convicted of an offence against this Act to pay an amount not exceeding 3 times the value of any commercial gain resulting from the commission of the offence if the court is satisfied that the offence was committed in the course of producing commercial gain.
+
+(2) The penalty imposed under subsection (1) is in addition to any other penalty the court may impose under this Act.
+
+(3) The court must assess the value of any gain for the purpose of subsection (1).
+
+(4) The amount of the additional penalty imposed under subsection (1) is recoverable in the same manner as a fine.
+
+<details><summary>Amendment history</summary>
+
+- Section 134L: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644021"></a>
+
+#### 134M Application of fines for discharge and dumping offences
+
+(1) A court that convicts a person for an offence against [section 134](#DLM3956313), [134B](#DLM6644008), [134C](#DLM6644009), or [134D](#DLM6644010) may order that the whole or part of the fine, or other monetary penalty, imposed on the person under this Act be paid to another person specified by the court.
+
+(2) The specified person must apply the money towards meeting the costs of either or both—
+
+- (a) removing, containing, rendering harmless, or dispersing the harmful substance or waste or other matter:
+- (b) repairing the damage resulting from the discharge of the harmful substance or dumping of waste or matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 134M: inserted, on 31 October 2015, by [section 39](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644876) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956314"></a>
 
@@ -2887,11 +3893,36 @@ No person may serve an abatement notice on a person in respect of anything done 
 
 #### 136 Commencement of offence proceedings
 
-Only an enforcement officer may file a charging document in respect of an offence under this Act.
+Only an enforcement officer may file a charging document in respect of an offence against this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 136: amended, on 31 October 2015, by [section 40](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644899) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 136: amended, on 4 October 2013, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
+
+</details>
+
+<a id="DLM6644401"></a>
+
+#### 136A Commencement of proceedings against natural person
+
+(1) Criminal proceedings may not be commenced against a natural person in relation to an offence under this Act unless—
+
+- (a) the natural person is—
+  - (i) a New Zealand citizen; or
+  - (ii) a person who is ordinarily resident in New Zealand; or
+- (b) in the case of any other person, the Attorney-General consents to the commencement of the proceedings and certifies that it is expedient to do so.
+
+(2) However, before the Attorney-General's consent has been obtained,—
+
+- (a) a person described in subsection (1)(b) may be arrested or a warrant for the person's arrest may be issued and executed; and
+- (b) the person may be remanded in custody or on bail.
+
+(3) This section overrides any other enactment that is inconsistent with this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 136A: inserted, on 31 October 2015, by [section 41](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644900) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -3042,6 +4073,12 @@ The following persons are not liable for any loss or damage caused or any expens
 
 - (a) is determined by calculations that involve an averaging of costs or potential costs:
 - (b) takes into account costs or potential costs of functions or services that do not directly benefit the person who pays the charge, but which are an indirect or potential cost arising from the performance of the function or service in question to a class of persons.
+
+<details><summary>Amendment history</summary>
+
+- Section 143(2)(c): amended, on 31 October 2015, by [section 42](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644902) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM3956334"></a>
 
@@ -3476,6 +4513,86 @@ The [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/
 (2) The activity may continue for a prescribed period.
 
 (3) Subsection (2) overrides [sections 20](#DLM4312100) and [37(3)](#DLM3956186).
+
+### Transitional provisions relating to discharges and dumping
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 31 October 2015, by [section 44](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644905) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644406"></a>
+
+#### 164A Dumping permits issued under Maritime Transport Act 1994
+
+A permit issued before the commencement of this section by the Director of Maritime New Zealand under [section 262](../1994/104-maritime-transport-act-1994.md#DLM337385) of the Maritime Transport Act 1994 must be treated as if it were a marine dumping consent granted under [section 87F](#DLM6643746) of this Act on the same terms and conditions as apply to the permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 164A: inserted, on 31 October 2015, by [section 44](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644905) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644407"></a>
+
+#### 164B Provisions of discharge management plans approved under Maritime Transport Act 1994 become marine discharge consents
+
+(1) This section applies to a discharge management plan for an offshore installation approved before the commencement of this section by the Director of Maritime New Zealand in accordance with rule 200.7 of Part 200 of the Marine Protection Rules.
+
+(2) The provisions of the discharge management plan that specify the following matters must be treated as if they were a marine discharge consent granted under [section 87F](#DLM6643746) for a term that is the same as the remaining duration of the discharge management plan:
+
+- (a) harmful substances that may be discharged in accordance with the discharge management plan:
+- (b) a method for continuously measuring the oil content of production water, displacement water, or offshore processing drainage discharged from the offshore installation:
+- (c) procedures for reporting oil spills:
+- (d) environmental monitoring methods for identifying the environmental impacts of discharges:
+- (e) matters described in clause 1(2) to (6) of Schedule 1 of Part 200 of the Marine Protection Rules as if the words “in a form acceptable to the Director” were replaced with “in the prescribed form”:
+- (f) matters described in Schedule 2 of Part 200 of the Marine Protection Rules other than in clause 5(f).
+
+(3) Part 200 of the Marine Protection Rules does not apply to the provisions of the discharge management plan that are to be treated as a marine discharge consent under subsection (2).
+
+(4) Despite subsection (3), the following marine protection rules, as they were on the day before this section comes into force, must be treated as if they were conditions of the consent:
+
+- (a) rule 200.13:
+- (b) rule 200.14(1), (2), and (5)(a), as if a reference to the Director in those provisions were a reference to the Environmental Protection Authority, and (8):
+- (c) rule 200.15:
+- (d) rule 200.16(1):
+- (e) rule 200.17, as if the reference to rule 200.19 were a reference to that rule as it was before this section comes into force:
+- (f) rule 200.18:
+- (g) rule 200.22, as if—
+  - (i) the words “in a form approved by the Director” in subrule (1) were replaced with “in the prescribed form”:
+  - (ii) the reference in subrule (4) to the Director were a reference to the Environmental Protection Authority:
+- (h) rule 200.23(1) and (3), as if in each case paragraph (b) were replaced with:
+  > - (b) the Environmental Protection Authority and the Director, if the spill occurs in the exclusive economic zone; or
+  > - (c) the Director, if the spill occurs beyond the exclusive economic zone,
+- (i) rule 200.24 as if the reference to the Director in subrule (2)(a) included a reference to the Environmental Protection Authority:
+- (j) rule 200.25 as if the reference to the Director in subrule (2) were a reference to the Environmental Protection Authority.
+
+(5) The marine protection rules described in subsection (4) and treated as conditions of a marine discharge consent by that subsection may be amended, cancelled, or replaced as if they were conditions imposed under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 164B: inserted, on 31 October 2015, by [section 44](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644905) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6644408"></a>
+
+#### 164C Completion of certain matters pending at commencement of sections 164A and 164B
+
+(1) If a person makes an application for a permit under [section 262](../1994/104-maritime-transport-act-1994.md#DLM337385) of the Maritime Transport Act 1994 and it has not been decided before [section 164A](#DLM6644406) comes into force, the application is to be continued and completed under that Act as it was before section 164A comes into force.
+
+(2) [Section 164A](#DLM6644406) applies to a permit issued after being continued and completed under subsection (1).
+
+(3) If a person makes an application for the approval of a discharge management plan under rule 200.5 of Part 200 of the Marine Protection Rules and that application has not been decided before [section 164B](#DLM6644407) comes into force, the application is to be continued and completed under the marine protection rules as they were before section 164B comes into force.
+
+(4) [Section 164B](#DLM6644407) applies to a discharge management plan approved after being continued and completed under subsection (3).
+
+<details><summary>Amendment history</summary>
+
+- Section 164C: inserted, on 31 October 2015, by [section 44](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644905) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 ### Mineral prospecting and exploration under Continental Shelf Act 1964
 
