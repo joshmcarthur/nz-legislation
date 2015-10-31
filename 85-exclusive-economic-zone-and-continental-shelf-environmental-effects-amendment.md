@@ -9,9 +9,9 @@ assent: "2013-10-22"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/85/en/2014-02-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/85/en/2015-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 February 2014
+**Version as at:** 31 October 2015
 
 **Assent:** 22 October 2013
 
@@ -40,6 +40,7 @@ This Act comes into force on a date appointed by the Governor-General by Order i
 <details><summary>Amendment history</summary>
 
 - Section 2: Sections 4(2), 5(1), 13(1), 15, 18, 25–32, 34–38, 43, 45, and 46 brought into force, on 28 February 2014, by the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/42-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5933800) (LI 2014/42).
+- Section 2: sections 4(1) and (3) to (5), 5(2) to (6), 6 to 12, 13(2) to (4), 14, 16, 17, 19 to 24, 33, 39 to 42, 44, and 47 (including the amendments set out in Schedule 1) brought into force, on 31 October 2015, by the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/227-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM6593477) (LI 2015/227).
 
 </details>
 
@@ -2104,5 +2105,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/227-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM6593477) (LI 2015/227)
 
 [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 Commencement Order 2014](../../../secondary-legislation/pco-drafted/2014/42-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5933800) (LI 2014/42)
