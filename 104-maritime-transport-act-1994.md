@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2015-06-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2015-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 June 2015
+**Version as at:** 31 October 2015
 
 **Assent:** 17 November 1994
 
@@ -6357,6 +6357,8 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **dumping** has the meaning given to it by [section 257](#DLM337352)
 
+**emergency dumping permit** has the meaning given in [section 257](#DLM337352)
+
 **exclusive economic zone of New Zealand** has the meaning given to it by [section 9](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442682) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977; and **exclusive economic zone** has the same meaning
 
 **Fund Convention** has the meaning given to it by [section 370](#DLM338172)
@@ -6375,7 +6377,7 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **marine protection document** means—
 
-- (a) any permit issued by the Director under [section 262](#DLM337385):
+- (a) any permit issued by the Director under [section 262](#DLM337385) or [262A](#DLM6641184):
 - (b) any certificate of insurance issued, recognised, or accepted by the Director under [section 363](#DLM338160), [363A](#DLM6276223), or [385H](#DLM5692741):
 - (c) any permit, certificate, licence, or other document issued or recognised by the Director under [section 270](#DLM337601) or any permit, certificate, licence, or other document issued by another person and accepted by the Director under [section 271](#DLM337602)
 
@@ -6386,6 +6388,10 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 **MARPOL** has the meaning given to it by [section 225](#DLM337265)
 
 **mineral** has the same meaning as in [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543) of the Crown Minerals Act 1991
+
+**mining activity** has the meaning given in [section 225](#DLM337265)
+
+**mining discharge** has the meaning given in [section 225](#DLM337265)
 
 **National On-Scene Commander** has the meaning given to it by [section 281](#DLM337618)
 
@@ -6402,6 +6408,8 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 - (b) the waters of the exclusive economic zone of New Zealand
 
 **New Zealand Oil Pollution Fund** has the meaning given to it by [section 281](#DLM337618)
+
+**New Zealand structure** has the meaning given in [section 257](#DLM337352)
 
 **noxious liquid substance** has the meaning given to it by [section 225](#DLM337265)
 
@@ -6442,6 +6450,8 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 **site marine oil spill contingency plan** has the meaning given to it by [section 281](#DLM337618)
 
+**structure** has the meaning given in [section 257](#DLM337352)
+
 **toxic or hazardous waste** has the meaning given to it by [section 257](#DLM337352)
 
 **transfer**, in relation to oil or any other harmful substance, means transfer to or from a cargo or fuel tank
@@ -6474,12 +6484,18 @@ shall take action to enforce that indemnity within 2 years of the liability aris
 
 <details><summary>Amendment history</summary>
 
+- Section 222(1) **emergency dumping permit**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **exclusive economic zone of New Zealand**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 222(1) **harbourmaster**: repealed, on 23 October 2013, by [section 41(1)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **marine protection document** paragraph (a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **marine protection document** paragraph (b): amended, on 1 October 2014, by [section 91](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644507) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 222(1) **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1) **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 222(1) **New Zealand structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 222(1) **oil**: amended, on 23 October 2013, by [section 41(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698861) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 222(1) **region**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 222(1) **regional council** or **council**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 222(1) **structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -6507,6 +6523,36 @@ Without limiting [section 4(2)](#DLM335618), [Parts 19 to 27](#DLM337264) shall 
 
 ## Part 19 Protection of marine environment from harmful substances
 
+<a id="DLM6641102"></a>
+
+#### 224A Regulation under this Part and Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 of discharges
+
+(1) This section describes how the discharge of harmful substances is regulated under this Part and the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), but it does not affect the interpretation or the application of this Part or that enactment.
+
+(2) This Part regulates—
+
+- (a) the discharge of harmful substances (other than a mining discharge) from a ship into the sea or seabed of the exclusive economic zone:
+- (b) the discharge of harmful substances (other than a mining discharge) into the sea above the continental shelf beyond the exclusive economic zone and the seabed below that sea from a New Zealand ship or from a foreign ship involved in a mining activity:
+- (c) the discharge of harmful substances from a New Zealand ship into the sea beyond the continental shelf or the seabed below that sea.
+
+(3) In relation to the discharge of harmful substances, the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) regulates—
+
+- (a) discharges into the exclusive economic zone and into or onto the seabed below it from—
+  - (i) structures:
+  - (ii) submarine pipelines:
+  - (iii) ships, if the discharge is a mining discharge:
+- (b) discharges into or onto the continental shelf beyond the exclusive economic zone or into the sea above that part of the continental shelf from—
+  - (i) New Zealand structures:
+  - (ii) structures (other than New Zealand structures) involved in a mining activity:
+  - (iii) submarine pipelines:
+  - (iv) ships, if the discharge is a mining discharge.
+
+<details><summary>Amendment history</summary>
+
+- Section 224A: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 <a id="DLM337265"></a>
 
 #### 225 Interpretation
@@ -6533,9 +6579,17 @@ and includes anything that is specified as a marine protection product for the p
 
 **MARPOL** means the International Convention for the Prevention of Pollution from Ships, 1973, as modified by the Protocol of 1978 relating thereto; and includes any subsequent protocol or amendment to, or revision of, that convention accepted or ratified by New Zealand
 
+**mining activity** means an activity carried out for, or in connection with,—
+
+- (a) the identification of areas of the seabed likely to contain mineral deposits; or
+- (b) the identification of mineral deposits; or
+- (c) the taking or extraction of minerals from the sea or seabed, and associated processing of those minerals
+
+**mining discharge**, in relation to a harmful substance, means a discharge made as an integral part of, or as a direct result of, mining activity
+
 **noxious liquid substance** means any substance specified as a noxious liquid substance for the purposes of this definition by the marine protection rules
 
-**pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)
+**pollution incident** means an event involving the probable discharge or escape into the sea or seabed of a harmful substance in contravention of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
 
 **reception facility** means a facility for the reception of harmful substances from ships
 
@@ -6543,57 +6597,107 @@ and includes anything that is specified as a marine protection product for the p
 
 1974 No 14 s 2(1), (3)
 
+<details><summary>Amendment history</summary>
+
+- Section 225 **mining activity**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 225 **mining discharge**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 225 **pollution incident**: amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
 ### Obligations to protect marine environment from harmful substances
 
 <a id="DLM337285"></a>
 
 #### 226 Harmful substances not to be discharged into sea or seabed of exclusive economic zone or continental shelf
 
-Harmful substances shall not be discharged or escape, otherwise than in accordance with the marine protection rules,—
+(1) This section applies to the discharge of harmful substances (other than a mining discharge).
 
-- (a) from any ship, offshore installation, or pipeline—
-  - (i) into the sea within the exclusive economic zone of New Zealand; or
-  - (ii) onto or into the seabed below that sea; or
-- (b) from any ship or offshore installation involved with the exploration or exploitation of the sea or the seabed, or any pipeline,—
-  - (i) into the sea beyond the outer limits of the exclusive economic zone of New Zealand but over the continental shelf of New Zealand; or
-  - (ii) onto or into the seabed below that sea; or
-- (c) from any New Zealand ship—
-  - (i) into the sea beyond the outer limits of the exclusive economic zone of New Zealand; or
-  - (ii) onto or into the seabed below that sea; or
-- (d) as a result of any marine operations,—
-  - (i) into the sea within the exclusive economic zone of New Zealand or beyond the outer limits of that exclusive economic zone but over the continental shelf of New Zealand; or
-  - (ii) onto or into the seabed below that sea.
+(2) Harmful substances must not be discharged from a ship—
 
-1974 No 14 s 3(1), 4(1), 5(1)
+- (a) into the sea within the exclusive economic zone; or
+- (b) into or onto the seabed below that sea.
+
+(3) Harmful substances must not be discharged from a New Zealand ship or from a foreign ship that is involved in mining activity—
+
+- (a) into the sea beyond the outer limits of the exclusive economic zone but over the continental shelf; or
+- (b) into or onto the seabed below that sea.
+
+(4) However, a harmful substance may be discharged if the substance is discharged in accordance with the marine protection rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 226: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6641115"></a>
+
+#### 226A Harmful substances not to be discharged into sea or seabed beyond New Zealand continental waters from New Zealand ships
+
+(1) Harmful substances must not be discharged from a New Zealand ship—
+
+- (a) into the sea beyond New Zealand continental waters; or
+- (b) onto or into the seabed below that sea.
+
+(2) However, a harmful substance may be discharged if the substance is discharged in accordance with the marine protection rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 226A: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337286"></a>
 
 #### 227 Duty to report discharge or escape of harmful substances
 
-(1) Notice of any discharge or escape of a harmful substance into the sea, or onto or into the seabed, in breach of [section 226](#DLM337285) of this Act or of [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991 shall, forthwith after such discharge or escape, be given in accordance with the requirements of the marine protection rules (and whether or not any defence may be available under this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264)) to the Director or, where a discharge or escape has occurred within the internal waters or the territorial sea of New Zealand, the Director or the regional council within whose region the discharge or escape has occurred.
+(1) This section applies to the discharge or escape of a harmful substance into the sea, or onto or into the seabed, in breach of—
 
-(2) Each of the following persons shall be under a duty to give notice of a discharge or escape of a harmful substance in accordance with subsection (1), namely,—
+- (a) [section 226](#DLM337285) or [226A](#DLM6641115); or
+- (b) [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991; or
+- (c) [section 20B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642354) or [20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+
+(2) Notice of the discharge or escape must be given,—
+
+- (a) if the discharge or escape occurred beyond New Zealand continental waters, to the Director; or
+- (b) if the discharge or escape occurred within the internal waters or the territorial sea, to the Director and the regional council within whose region the discharge or escape occurred; or
+- (c) if the discharge or escape occurred in the exclusive economic zone or in relation to the continental shelf, to the Director and the Environmental Protection Authority.
+
+(3) Each of the following persons is under a duty to give notice of the discharge or escape of a harmful substance:
 
 - (a) if the discharge or escape was from a ship, the owner and the master of the ship:
-- (b) if the discharge or escape was from an offshore installation, the owner of the offshore installation:
+- (b) if the discharge or escape was from an offshore installation, the owner of the installation:
 - (c) if the discharge or escape was from a pipeline, the owner of the pipeline:
-- (d) if the discharge or escape was a result of any marine operations, the person in charge of and the person carrying on such operations.
+- (d) if the discharge or escape was a result of a marine operation, the person in charge of and the person carrying on the operation.
 
-(3) The giving of notice of a discharge or escape in accordance with subsection (2) by one person shall be sufficient to relieve every other person from a duty to give such notice in respect of that discharge or escape.
+(4) If one person gives notice of the discharge or escape of a harmful substance in accordance with subsection (3), no other person is required to give notice of the discharge or escape.
 
-(4) Where any discharge or escape of a harmful substance in breach of [section 226(c)](#DLM337285) occurs, the master of the ship shall, as soon as is practicable, report the discharge or escape to the appropriate authority of the nearest State.
+(5) If the discharge or escape of a harmful substance breaches [section 226A](#DLM6641115), the master of the ship must, as soon as practicable, report the discharge or escape to the appropriate authority of the nearest State.
 
-1974 No 14 s 16
+(6) This section applies whether or not a defence may be available under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
+
+<details><summary>Amendment history</summary>
+
+- Section 227: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337287"></a>
 
 #### 228 Notice of pollution incidents
 
-(1) The Director or, where a pollution incident occurs within the internal waters or the territorial sea of New Zealand, the Director or the regional council within whose region the incident occurs, shall be given notice in accordance with the requirements of the marine protection rules, of any pollution incident involving—
+(1) This section applies to a pollution incident involving—
 
 - (a) a ship in the internal waters of New Zealand or New Zealand marine waters; or
 - (b) a ship involved with marine operations or an offshore installation or pipeline within New Zealand continental waters; or
 - (c) any marine operations within New Zealand continental waters.
+
+(1A) Notice of the pollution incident must be given—
+
+- (a) to the Director; or
+- (b) if the incident occurs in the internal waters or the territorial sea, to the Director and the regional council in whose region the incident occurs; or
+- (c) if the incident occurs in the exclusive economic zone or in relation to the continental shelf, to the Director and the Environmental Protection Authority.
 
 (2) Each of the following persons shall be under a duty to give notice of the occurrence of a pollution incident in accordance with subsection (1):
 
@@ -6607,6 +6711,13 @@ Harmful substances shall not be discharged or escape, otherwise than in accordan
 (4) Where any pollution incident involving a New Zealand ship occurs beyond the outer limits of the exclusive economic zone of New Zealand, the master of the ship shall, as soon as is practicable, report the incident to the appropriate authority of the nearest State.
 
 1974 No 14 s 16A; 1990 No 34 s 3
+
+<details><summary>Amendment history</summary>
+
+- Section 228(1): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 228(1A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337288"></a>
 
@@ -6638,12 +6749,24 @@ unless notice has been given by the master or owner of the ship to the Director 
 
 <a id="DLM337290"></a>
 
-#### 231 Obligations of Director and regional councils to share information concerning notices
+#### 231 Obligations of Director, Environmental Protection Authority, and regional councils to share information concerning notices
 
-Where any notice is given under any of [sections 227](#DLM337286), [228](#DLM337287), [229](#DLM337288), [230](#DLM337289), and [299](#DLM337683)—
+(1) This section applies if a notice is given under any of [sections 227](#DLM337286), [228](#DLM337287), [229](#DLM337288), [230](#DLM337289), and [299](#DLM337683) to a regional council, the Environmental Protection Authority, or the Director.
 
-- (a) to a regional council, the regional council shall forthwith inform the Director of the matters about which it has been notified; or
-- (b) to the Director, the Director shall, where the matters about which he or she has been notified have occurred or may occur within the region of a regional council, forthwith inform the relevant regional council of the matters about which he or she has been notified.
+(2) The regional council must, without delay, inform the Director of the matters about which it has been notified.
+
+(3) The Environmental Protection Authority must, without delay, inform the Director of the matters about which it has been notified.
+
+(4) The Director must, without delay, inform—
+
+- (a) a regional council of the matters about which the Director has been notified if the matters have occurred or may occur in the region of the council; or
+- (b) the Environmental Protection Authority of the matters about which the Director has been notified if the matters have occurred or may occur in New Zealand continental waters.
+
+<details><summary>Amendment history</summary>
+
+- Section 231: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 ### Powers of Director in relation to protection of marine environment from harmful substances
 
@@ -6651,17 +6774,39 @@ Where any notice is given under any of [sections 227](#DLM337286), [228](#DLM337
 
 #### 232 Director may require provision of financial security
 
-(1) If the Director has reasonable cause to believe that a harmful substance has been discharged or has escaped from a ship in breach of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), the Director may require the owner of that ship to provide a contract of insurance or other financial security of a kind and for an amount that is sufficient security for the payment of any amounts that may be payable by the owner, or the master of the ship, under this Act or the Resource Management Act 1991, in respect of that discharge or escape.
+(1) This section applies if the Director has reasonable cause to believe that a harmful substance has been discharged or has escaped from a ship in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410).
 
-(2) The Director shall not exercise his or her powers under subsection (1) in relation to a ship in respect of which an insurance certificate under [section 363](#DLM338160) or the marine protection rules has been issued, recognised, or accepted.
+(1A) The Director may require the owner of the ship to provide a contract of insurance or other financial security of a kind and for an amount that is sufficient security for the payment of any amounts that may be payable by the owner, or the master of the ship, under this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge or escape.
+
+(2) The Director shall not exercise his or her powers under subsection (1A) in relation to a ship in respect of which an insurance certificate under [section 363](#DLM338160) or the marine protection rules has been issued, recognised, or accepted.
+
+<details><summary>Amendment history</summary>
+
+- Section 232(1): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 232(1A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 232(2): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337293"></a>
 
 #### 233 Rectification of hazardous conditions
 
-(1) The Director may require the owner of any ship, offshore installation, or pipeline to take all necessary steps to rectify any conditions on the ship, offshore installation, or pipeline that the Director believes on reasonable grounds have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or pose an unreasonable threat of harm to the marine environment.
+(1) This section applies if the Director believes on reasonable grounds that the conditions on a ship, offshore installation, or pipeline—
+
+- (a) have been or are likely to be responsible for a discharge or escape of a harmful substance into the sea or onto or into the seabed in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (b) pose an unreasonable threat of harm to the marine environment.
+
+(1A) The Director may require the owner of the ship, offshore installation, or pipeline to take all necessary steps to rectify the conditions.
 
 (2) Any owner of any ship, offshore installation, or pipeline whom the Director requires to do anything under this section may appeal against that requirement to a District Court under [section 424](#DLM338389).
+
+<details><summary>Amendment history</summary>
+
+- Section 233(1): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 233(1A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM5691076"></a>
 
@@ -6689,7 +6834,7 @@ Where any notice is given under any of [sections 227](#DLM337286), [228](#DLM337
 
 #### 235 Powers of investigation of Director
 
-(1) The Director may investigate any discharge or escape of a harmful substance in breach of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or any pollution incident.
+(1) The Director may investigate any discharge or escape of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), or any pollution incident.
 
 (2) For the purposes of carrying out an investigation under this section, the Director (or a person authorised for the purpose by the Director) may—
 
@@ -6714,6 +6859,7 @@ Where any notice is given under any of [sections 227](#DLM337286), [228](#DLM337
 <details><summary>Amendment history</summary>
 
 - Section 235: substituted, on 9 June 1999, by [section 25](../1999/68-maritime-transport-amendment-act-1999.md#DLM30578) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 235(1): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 235(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -6744,15 +6890,17 @@ The Director may from time to time, by notice in writing, require any person who
 
 <a id="DLM337302"></a>
 
-#### 237 Discharge or escape of harmful substances into sea or seabed
+#### 237 Discharge or escape of harmful substances from ship into sea or seabed
 
-If any harmful substance is discharged or escapes into the sea or onto or into the seabed in breach of [section 226](#DLM337285), the following persons commit an offence:
+(1) If a harmful substance is discharged or escapes from a ship into the sea or onto or into the seabed in breach of [section 226](#DLM337285) or [226A](#DLM6641115), the master and the owner of the ship each commit an offence.
 
-- (a) if the discharge or escape is from a ship, the master and owner of the ship:
-- (b) if the discharge or escape is from an offshore installation, the owner of the offshore installation:
-- (c) if the discharge or escape is from a pipeline, the owner of the pipeline:
-- (d) if the discharge or escape is as a result of any marine operations, the person in charge of and the person carrying on such marine operations:
-- (e) if the discharge or escape is of a kind referred to in paragraph (a) or paragraph (b) or paragraph (c) or paragraph (d), and results from intentional damage caused by a person not referred to in that paragraph, the person who committed the damage.
+(2) If the discharge or escape results from intentional damage caused by a person other than the master or the owner of the ship, the person who caused the damage commits an offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 237: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337303"></a>
 
@@ -6826,14 +6974,18 @@ If, without reasonable excuse, any oil or noxious liquid substance is transferre
 
 #### 243 Defences to offence against section 237
 
-It shall be a defence to proceedings for an offence against [section 237](#DLM337302) if the defendant proves that—
+It is a defence to proceedings for an offence against [section 237](#DLM337302) if the defendant proves that—
 
-- (a) the harmful substance was discharged for the purpose of securing the safety of a ship or offshore installation or for the purpose of saving life, and the discharge was a reasonable step to take to effect that purpose; or
-- (b) the harmful substance escaped as a consequence of damage to a ship or its equipment, to an offshore installation or its equipment, to a pipeline, or to any apparatus (other than a ship) used in connection with any marine operations; and—
-  - (i) such damage occurred without the negligence or deliberate act of the defendant; and
-  - (ii) as soon as practicable after that damage occurred, all reasonable steps were taken to prevent the escape of the harmful substance or, if any such escape could not be prevented, to minimise the escape.
+- (a) the harmful substance was discharged for the purpose of securing the safety of a ship or for the purpose of saving life, and the discharge was a reasonable step to take to effect that purpose; or
+- (b) the harmful substance escaped as a consequence of damage to the ship or its equipment and—
+  - (i) the damage occurred without the negligence or deliberate act of the defendant; and
+  - (ii) as soon as practicable after the damage occurred, all reasonable steps were taken to prevent the escape of the harmful substance or, if an escape could not be prevented, to minimise the escape.
 
-1974 No 14 s 6
+<details><summary>Amendment history</summary>
+
+- Section 243: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 ### Penalties
 
@@ -7021,14 +7173,17 @@ In this Part, unless the context otherwise requires,—
 
 #### 250 Exercise of power by Director
 
-The Director must not issue any instructions, or take any measures, under [section 248](#DLM337335) or [249](#DLM337336) unless the Director considers the issue of such instructions, or the taking of such measures, necessary to avoid, reduce, or remedy pollution, or a significant risk of pollution, by—
+(1) The Director must not issue any instructions, or take any measures, under [section 248](#DLM337335) or [249](#DLM337336) unless the Director considers the issue of such instructions, or the taking of such measures, necessary to avoid, reduce, or remedy pollution, or a significant risk of pollution, by—
 
 - (a) a hazardous substance other than oil; or
 - (b) oil or any other harmful substance that is causing, will cause, or will be likely to cause serious harmful consequences to the marine environment or marine interests.
 
+(2) The Director must notify the Environmental Protection Authority as soon as practicable after the Director decides to issue instructions or take measures if the instructions or measures (which the Director intends to issue or take) affect the exclusive economic zone or New Zealand continental waters.
+
 <details><summary>Amendment history</summary>
 
 - Section 250: replaced, on 23 October 2013, by [section 49](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698876) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 250(2): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -7154,7 +7309,13 @@ then, subject to [section 251](#DLM337338), neither the Director nor that person
 
 <a id="DLM337351"></a>
 
-## Part 21 Protection of marine environment from dumping, incineration, and storing of wastes
+## Part 21 Protection of marine environment beyond New Zealand continental waters from dumping, incineration, and storing of wastes
+
+<details><summary>Amendment history</summary>
+
+- Part 21 heading: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337352"></a>
 
@@ -7182,6 +7343,8 @@ In this Part, unless the context otherwise requires,—
   - (iii) abandonment in the sea of matter (for example cables, pipelines, and marine research devices) placed for a purpose other than the mere disposal of them; and
 - (c) does not include the disposal or storage of wastes or other matter directly arising from, or related to, the exploration, exploitation, and associated offshore processing of seabed mineral resources
 
+**emergency dumping permit** means a permit granted under [section 262A](#DLM6641184)
+
 **incinerated at sea**—
 
 - (a) means the deliberate disposal of waste or other matter by thermal destruction on board a ship, platform, or other artificial structure at sea; but
@@ -7197,7 +7360,15 @@ In this Part, unless the context otherwise requires,—
 - (b) a person who is ordinarily resident in New Zealand; or
 - (c) a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
 
+**New Zealand structure** means a structure that is owned by—
+
+- (a) a New Zealand citizen; or
+- (b) a person who is ordinarily resident in New Zealand; or
+- (c) a company registered under the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)
+
 **radioactive waste or other radioactive matter** means any waste or other matter containing any radioactive material within the meaning of the [Radiation Protection Act 1965](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md)
+
+**structure** includes an offshore installation, artificial island, or floating platform, but does not include a submarine pipeline
 
 **toxic or hazardous waste** means any waste or other matter specified as toxic or hazardous waste for the purposes of this definition by the marine protection rules
 
@@ -7206,9 +7377,36 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 257 **dumping**: substituted, on 9 June 1999, by [section 27](../1999/68-maritime-transport-amendment-act-1999.md#DLM30580) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 257 **emergency dumping permit**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 257 **incinerated at sea**: inserted, on 9 June 1999, by [section 27](../1999/68-maritime-transport-amendment-act-1999.md#DLM30580) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 **incineration**: repealed, on 9 June 1999, by [section 27](../1999/68-maritime-transport-amendment-act-1999.md#DLM30580) of the Maritime Transport Amendment Act 1999 (1999 No 68).
 - Section 257 **New Zealand marine incineration facility** paragraph (c): amended, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
+- Section 257 **New Zealand structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 257 **structure**: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6641163"></a>
+
+#### 257A Regulation under this Part and Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 of dumping
+
+(1) This section describes how the dumping of waste or other matter is regulated under this Part and the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), but it does not affect the interpretation or the application of this Part or that enactment.
+
+(2) This Part regulates the dumping of waste or other matter into the waters beyond the continental shelf.
+
+(3) In relation to the exclusive economic zone and the continental shelf, the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)—
+
+- (a) prohibits—
+  - (i) the dumping of radioactive waste or other radioactive matter:
+  - (ii) the dumping of toxic or hazardous waste:
+  - (iii) the incineration of waste or other matter at sea; and
+- (b) regulates—
+  - (i) the disposal of human remains other than ashes:
+  - (ii) the dumping of waste or other matter (other than waste or other matter described in paragraph (a)).
+
+<details><summary>Amendment history</summary>
+
+- Section 257A: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -7218,81 +7416,152 @@ In this Part, unless the context otherwise requires,—
 
 #### 258 Dumping of radioactive waste or other radioactive matter
 
-Radioactive waste or other radioactive matter shall not be—
+(1) Radioactive waste or other radioactive matter shall not be—
 
 - (a) taken on board any ship or aircraft in New Zealand or in the internal waters of New Zealand or in New Zealand marine waters for the purpose of dumping that radioactive waste or other radioactive matter; or
 - (b) taken on board any ship or aircraft at any controlled offshore installation for the purpose of dumping that radioactive waste or other radioactive matter; or
-- (c) dumped from any ship or aircraft into the sea or onto or into the seabed within the exclusive economic zone of New Zealand or onto or into the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone or the sea above that continental shelf; or
-- (d) dumped from a controlled offshore installation; or
+- (c) dumped from any ship or aircraft into the sea above the continental shelf beyond the outer limits of the exclusive economic zone; or
+- (d) *\[Repealed\]*
 - (e) dumped from any New Zealand ship or any New Zealand aircraft into the sea or onto or into the seabed beyond New Zealand continental waters.
 
+(2) No person may incinerate radioactive waste or other radioactive matter at sea—
+
+- (a) in the internal waters of New Zealand; or
+- (b) beyond New Zealand continental waters on a New Zealand ship, a New Zealand structure, or a New Zealand aircraft.
+
+(3) No person may export radioactive waste or other radioactive matter to another country for dumping at sea or incineration at sea.
+
 1974 No 14 s 21A; 1980 No 53 s 4
+
+<details><summary>Amendment history</summary>
+
+- Section 258(1)(c): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 258(1)(d): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 258(2): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 258(3): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337380"></a>
 
 #### 259 Storing of radioactive waste or other radioactive matter
 
-Radioactive waste or other radioactive matter shall not be stored in the sea or in or on the seabed within the exclusive economic zone of New Zealand or in the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone or the sea above that continental shelf.
+<details><summary>Amendment history</summary>
 
-1974 No 14 s 21B; 1980 No 53 s 4
+- Section 259: repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337381"></a>
 
 #### 260 Storing of toxic or hazardous waste
 
-Toxic or hazardous waste shall not be stored in the sea or in or on the seabed within the exclusive economic zone of New Zealand or in the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone or in the sea above that continental shelf.
+<details><summary>Amendment history</summary>
+
+- Section 260: repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM337382"></a>
 
 #### 261 Dumping and incineration of waste or other matter
 
-(1) Unless authorised by and done in accordance with a permit issued by the Director under [section 262](#DLM337385), waste or other matter may not be dumped from a ship, aircraft, or controlled offshore installation—
+(1) No person may dump waste or other matter from a New Zealand ship or a New Zealand aircraft or a New Zealand structure into the sea, or into or onto the seabed, beyond New Zealand continental waters, unless the dumping is authorised by—
 
-- (a) into the sea, or onto or into the seabed, within the exclusive economic zone of New Zealand; or
-- (b) onto or into the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone, or into the sea above that part of the continental shelf.
+- (a) a permit issued under [section 262](#DLM337385); or
+- (b) a permit issued by a Convention State; or
+- (c) an emergency dumping permit issued under [section 262A](#DLM6641184).
 
-(2) Waste or other matter may not be taken on board a ship or aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter into the sea within any of those waters unless that dumping is authorised by a permit issued by the Director under [section 262](#DLM337385) or a resource consent under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264).
+(2) No person may dump a New Zealand ship or a New Zealand aircraft or a New Zealand structure into the sea or onto or into the seabed beyond New Zealand continental waters, unless the dumping is authorised by—
 
-(3) Unless authorised by and done in accordance with a permit issued by the Director under [section 262](#DLM337385) or a permit issued under the corresponding law of a Convention State, waste or other matter may not be dumped from a New Zealand ship or New Zealand aircraft into the sea, or onto or into the seabed, beyond New Zealand continental waters.
+- (a) a permit issued under [section 262](#DLM337385); or
+- (b) a permit issued by a Convention State; or
+- (c) an emergency dumping permit issued under [section 262A](#DLM6641184).
 
-(4) No ship or aircraft shall be dumped into the sea or onto or into the seabed within the exclusive economic zone of New Zealand otherwise than in accordance with a permit issued by the Director under [section 262](#DLM337385).
+(3) No person may incinerate waste or other matter at sea—
 
-(5) No offshore installation shall be dumped into the sea or onto or into the seabed within the exclusive economic zone of New Zealand, or onto or into the continental shelf of New Zealand beyond the outer limits of that exclusive economic zone or the sea above that continental shelf, otherwise than in accordance with a permit issued by the Director under [section 262](#DLM337385).
+- (a) in the internal waters of New Zealand; or
+- (b) beyond New Zealand continental waters on a New Zealand ship, a New Zealand structure, or a New Zealand aircraft.
 
-(6) No New Zealand ship or New Zealand aircraft shall be dumped into the sea or onto or into the seabed beyond the exclusive economic zone of New Zealand otherwise than in accordance with a permit issued under [section 262](#DLM337385) or a permit issued under the corresponding law of a Convention State.
+(4) No person may export waste or other matter to another country for dumping at sea or incineration at sea.
 
-(6A) Waste or other matter may not be—
+(5) No person may take waste or other matter on board a ship or an aircraft in New Zealand, or within the internal waters of New Zealand or New Zealand continental waters, for the purpose of dumping that waste or other matter within any of those waters unless the dumping is authorised by—
 
-- (a) incinerated at sea in the internal waters of New Zealand or New Zealand continental waters, or on a New Zealand ship or New Zealand aircraft beyond New Zealand continental waters; or
-- (b) exported to another country for dumping at sea or incineration at sea.
+- (a) a resource consent granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) a marine consent granted under [section 87F](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6643746) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+- (c) a permit granted under [section 262](#DLM337385).
 
-(7) Nothing in this section limits [section 258](#DLM337379).
+(6) This section does not—
 
-(8) Nothing in this section shall be read as—
-
-- (a) obliging the Director to obtain a permit under [section 262](#DLM337385) before exercising any power conferred by [section 248](#DLM337335) or [section 249](#DLM337336); or
-- (b) making the exercise of any such power subject to [section 262](#DLM337385).
-
-1974 No 14 s 22; 1980 No 53 s 4
+- (a) require the Director to obtain a permit under [section 262](#DLM337385) or [262A](#DLM6641184) before he or she exercises a power conferred by [section 248](#DLM337335) or [249](#DLM337336); or
+- (b) apply to the exercise of any of those powers by the Director.
 
 <details><summary>Amendment history</summary>
 
-- Section 261(1): substituted, on 9 June 1999, by [section 28(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30581) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 261(2): substituted, on 9 June 1999, by [section 28(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30581) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 261(3): substituted, on 9 June 1999, by [section 28(1)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30581) of the Maritime Transport Amendment Act 1999 (1999 No 68).
-- Section 261(6A): inserted, on 9 June 1999, by [section 28(2)](../1999/68-maritime-transport-amendment-act-1999.md#DLM30581) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 261: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
 <a id="DLM337385"></a>
 
-#### 262 Power of Director to issue permits for dumping of waste or other matter
+#### 262 Permits for dumping waste or other matter
 
-The Director may, in accordance with [section 270](#DLM337601) and the marine protection rules, issue permits authorising the dumping of any waste or other matter, ship, aircraft, or offshore installation.
+The Director may, in accordance with [section 270](#DLM337601) and the marine protection rules, issue permits authorising the dumping of any waste or other matter (including ships, aircraft, or offshore installations) from a New Zealand ship, or a New Zealand aircraft, beyond New Zealand continental waters.
 
 <details><summary>Amendment history</summary>
 
-- Section 262: substituted, on 9 June 1999, by [section 29](../1999/68-maritime-transport-amendment-act-1999.md#DLM30582) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 262: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6641184"></a>
+
+#### 262A Emergency dumping permit
+
+(1) This section and [section 262B](#DLM6641186) apply if a situation arises which poses an unacceptable risk to human health, human safety, or the marine environment (**an emergency**).
+
+(2) Any person may apply to the Director, in an emergency, for an emergency dumping permit to dump waste or other matter into the sea beyond New Zealand continental waters (which would otherwise contravene [section 261](#DLM337382)).
+
+(3) The Director may issue the permit in accordance with [section 270](#DLM337601) and the marine protection rules, if he or she is satisfied that—
+
+- (a) an emergency exists; and
+- (b) the dumping of the waste or other matter is necessary to remove or reduce the risk; and
+- (c) there is no practical alternative to the dumping of the waste or other matter.
+
+(4) Before the Director issues a permit under subsection (3), the Director must—
+
+- (a) consult with the appropriate competent authority of any country that is likely to be affected by the dumping of the waste or other matter; and
+- (b) notify the International Maritime Organization that he or she has received an application for an emergency dumping permit.
+
+<details><summary>Amendment history</summary>
+
+- Section 262A: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
+
+<a id="DLM6641186"></a>
+
+#### 262B Conditions of emergency dumping permit
+
+(1) An emergency dumping permit may be granted subject to conditions.
+
+(2) The Director must include as a condition on an emergency dumping permit a requirement that the person granted the permit complies with any procedures for dumping recommended by the International Maritime Organization and specified on the permit.
+
+(3) Subsection (2) applies only to the extent that the Director considers the conditions practicable after taking into account the urgency of the situation.
+
+(4) The Director may include any conditions that he or she considers appropriate to deal with the effects of the dumping of waste or other matter on the environment or on human health or safety, including conditions that require the person issued with the permit to—
+
+- (a) monitor, and report to the Director on, the exercise of the permit and the effects of the dumping on the environment and human health and safety:
+- (b) keep and maintain records of the waste or other matter dumped and the location of the dumping:
+- (c) provide the Director with any specified information that relates to the permit or its exercise.
+
+<details><summary>Amendment history</summary>
+
+- Section 262B: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -7300,28 +7569,34 @@ The Director may, in accordance with [section 270](#DLM337601) and the marine pr
 
 <a id="DLM337388"></a>
 
-#### 263 Offences in respect of radioactive waste, other radioactive matter, toxic waste, and hazardous waste
+#### 263 Offences in respect of radioactive waste and other radioactive matter
 
 (1) The master and the owner of a ship each commits an offence if radioactive waste or other radioactive matter is—
 
-- (a) taken on board the ship in breach of paragraph (a) or paragraph (b) of [section 258](#DLM337379); or
-- (b) dumped from the ship in breach of [section 258(c)](#DLM337379); or
-- (c) dumped from the ship (being a New Zealand ship) in breach of [section 258(e)](#DLM337379).
+- (a) taken on board the ship in breach of paragraph (a) or paragraph (b) of [section 258(1)](#DLM337379); or
+- (b) dumped from the ship in breach of [section 258(1)(c)](#DLM337379); or
+- (c) dumped from the ship (being a New Zealand ship) in breach of [section 258(1)(e)](#DLM337379).
 
 (2) The person in possession of, and the owner of, an aircraft each commits an offence if radioactive waste or other radioactive matter is—
 
-- (a) taken on board the aircraft in breach of paragraph (a) or paragraph (b) of [section 258](#DLM337379); or
-- (b) dumped from the aircraft in breach of [section 258(c)](#DLM337379); or
-- (c) dumped from the aircraft (being a New Zealand aircraft) in breach of [section 258(e)](#DLM337379).
+- (a) taken on board the aircraft in breach of paragraph (a) or paragraph (b) of [section 258(1)](#DLM337379); or
+- (b) dumped from the aircraft in breach of [section 258(1)(c)](#DLM337379); or
+- (c) dumped from the aircraft (being a New Zealand aircraft) in breach of [section 258(1)(e)](#DLM337379).
 
-(3) The owner of a controlled offshore installation commits an offence if radioactive waste or other radioactive matter is—
+(3) The owner of a controlled offshore installation commits an offence if radioactive waste or other radioactive matter is taken on board any ship or aircraft at the offshore installation in breach of [section 258(1)(b)](#DLM337379).
 
-- (a) taken on board any ship or aircraft at the offshore installation in breach of [section 258(b)](#DLM337379); or
-- (b) dumped from the offshore installation in breach of [section 258(d)](#DLM337379).
+(4) *\[Repealed\]*
 
-(4) Every person commits an offence who stores radioactive waste or other radioactive matter in breach of [section 259](#DLM337380).
+(5) *\[Repealed\]*
 
-(5) Every person commits an offence who stores toxic or hazardous waste in breach of [section 260](#DLM337381).
+<details><summary>Amendment history</summary>
+
+- Section 263 heading: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 263(3): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 263(4): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 263(5): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337389"></a>
 
@@ -7329,38 +7604,46 @@ The Director may, in accordance with [section 270](#DLM337601) and the marine pr
 
 (1) The master and the owner of a ship each commits an offence if waste or other matter is—
 
-- (a) taken on board the ship in breach of [section 261(2)](#DLM337382); or
-- (b) dumped from the ship in breach of [section 261(1)](#DLM337382); or
-- (c) dumped from the ship (being a New Zealand ship) in breach of [section 261(3)](#DLM337382).
+- (a) taken on board the ship in breach of [section 261(5)](#DLM337382); or
+- (b) *\[Repealed\]*
+- (c) dumped from the ship (being a New Zealand ship) in breach of [section 261(1)](#DLM337382).
 
-(2) The master and the owner of a ship each commits an offence if—
-
-- (a) the ship is dumped in breach of [section 261(4)](#DLM337382); or
-- (b) the ship (being a New Zealand ship) is dumped in breach of [section 261(6)](#DLM337382).
+(2) The master and owner of a ship each commits an offence if the ship (being a New Zealand ship) is dumped in breach of [section 261(2)](#DLM337382).
 
 (3) A person in possession, and the owner, of an aircraft each commits an offence if waste or other matter is—
 
-- (a) taken on board the aircraft in breach of [section 261(2)](#DLM337382); or
-- (b) dumped from the aircraft in breach of [section 261(1)](#DLM337382); or
-- (c) dumped from the aircraft (being a New Zealand aircraft) in breach of [section 261(3)](#DLM337382).
+- (a) taken on board the aircraft in breach of [section 261(5)](#DLM337382); or
+- (b) *\[Repealed\]*
+- (c) dumped from the aircraft (being a New Zealand aircraft) in breach of [section 261(1)](#DLM337382).
 
-(4) A person in possession, and the owner, of an aircraft each commits an offence if—
+(4) A person in possession, and the owner, of an aircraft each commits an offence if the aircraft (being a New Zealand aircraft) is dumped in breach of [section 261(2)](#DLM337382).
 
-- (a) the aircraft is dumped in breach of [section 261(4)](#DLM337382); or
-- (b) the aircraft (being a New Zealand aircraft) is dumped in breach of [section 261(6)](#DLM337382).
+(5) *\[Repealed\]*
 
-(5) An owner of a controlled offshore installation commits an offence if—
+(6) The owner and master of a ship, and the owner of a platform or other artificial structure, each commits an offence if waste or other matter is incinerated on it in breach of [section 261(3)](#DLM337382).
 
-- (a) waste or other matter is dumped from the offshore installation in breach of [section 261(1)](#DLM337382); or
-- (b) the controlled offshore installation is dumped in breach of [section 261(5)](#DLM337382).
+(7) A person commits an offence if the person exports waste or other matter in breach of [section 261(4)](#DLM337382).
 
-(6) The owner and master of a ship, and the owner of a platform or other artificial structure, each commits an offence if waste or other matter is incinerated on it in breach of [section 261(6A)(a)](#DLM337382).
+(8) The master and the owner of a ship who are authorised to dump waste or other matter from the ship by an emergency dumping permit each commits an offence if a condition of the permit is breached.
 
-(7) A person commits an offence if the person exports waste or other matter in breach of [section 261(6A)(b)](#DLM337382).
+(9) The person in possession of an aircraft and the owner of the aircraft who are authorised to dump waste or other matter from the aircraft by an emergency dumping permit each commits an offence if a condition of the permit is breached.
 
 <details><summary>Amendment history</summary>
 
 - Section 264: substituted, on 9 June 1999, by [section 30](../1999/68-maritime-transport-amendment-act-1999.md#DLM30583) of the Maritime Transport Amendment Act 1999 (1999 No 68).
+- Section 264(1)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(1)(b): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(1)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(2): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(3)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(3)(b): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(3)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(4): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(5): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(6): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(7): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(8): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 264(9): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -7529,6 +7812,8 @@ if he or she considers such action necessary in the interests of protecting the 
   - (ii) any regulations or marine protection rules made under this Act; or
   - (iii) [section 15A](../1991/69-resource-management-act-1991.md#DLM231983) or [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) or [section 15C](../1991/69-resource-management-act-1991.md#DLM231988) of the Resource Management Act 1991; or
   - (iv) any regulations made under any of paragraphs (ha) to (he) of [section 360(1)](../1991/69-resource-management-act-1991.md#DLM239372) of the Resource Management Act 1991; or
+  - (v) [section 20B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642354) or [20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
+  - (vi) any regulations made under [section 29A](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965677) or [29B](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM5965678) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012; or
 - (f) considers that the privileges or duties for which the marine protection document has been granted, or the relevant document has been recognised as a marine protection document, are being or have been carried out by the holder in a careless or incompetent manner.
 
 (2) The suspension of any marine protection document, or the suspension of recognition of any document as a marine protection document, or the imposition of conditions in respect of any such document, by the Director, shall remain in force until the Director has determined, after due investigation, the action to be taken in respect of the causes requiring the suspension or imposition of conditions, but the duration of any such suspension or conditions shall not exceed 14 days unless the Director directs that a further specified period is necessary for the purposes of the investigation.
@@ -7542,6 +7827,13 @@ if he or she considers such action necessary in the interests of protecting the 
 (6) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 272(1)(e)(v): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 272(1)(e)(vi): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM337604"></a>
 
@@ -7611,11 +7903,11 @@ if he or she considers such action necessary in the interests of protecting the 
 
 (2) Where this section applies, the Director may have regard to, and give such weight as the Director considers appropriate to, the following matters:
 
-- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in respect of the discharge of harmful substances:
+- (a) the person’s compliance history with any regulatory requirements relating to protection of the sea from harmful substances and the person’s compliance history with the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances:
 - (b) any conviction for any offence related to the discharge of harmful substances into the sea, whether or not—
   - (i) the conviction was in a New Zealand court; or
   - (ii) the offence was committed before the commencement of this Act:
-- (c) any conviction for any offence under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) in respect of the discharge of harmful substances.
+- (c) any conviction for any offence under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264) or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410) in respect of the discharge of harmful substances.
 
 (3) The Director shall not be confined to consideration of the matters specified in subsection (2) and may take into account such other matters and evidence as may be relevant.
 
@@ -7646,6 +7938,8 @@ if he or she considers such action necessary in the interests of protecting the 
 
 <details><summary>Amendment history</summary>
 
+- Section 276(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 276(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 276(7): substituted, on 15 December 2005, by [section 10](../2005/108-maritime-transport-amendment-act-no-2-2005.md#DLM362235) of the Maritime Transport Amendment Act (No 2) 2005 (2005 No 108).
 
 </details>
@@ -9794,7 +10088,7 @@ The owner and person in charge of a regulated offshore installation each commits
 - (a) New Zealand ships:
 - (b) foreign ships:
 - (c) offshore installations:
-- (d) pipelines:
+- (d) *\[Repealed\]*
 - (e) marine incineration facilities:
 - (f) oil transfer sites:
 - (g) cargo loading and unloading terminals:
@@ -9820,6 +10114,7 @@ The owner and person in charge of a regulated offshore installation each commits
 
 <details><summary>Amendment history</summary>
 
+- Section 387(1)(d): repealed, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 - Section 387(4): amended, on 1 October 2014, by [section 98](../2013/84-maritime-transport-amendment-act-2013.md#DLM5644526) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 
 </details>
@@ -9839,7 +10134,7 @@ The Minister may from time to time make marine protection rules for all or any o
 - (f) prescribing areas of ships where harmful substances, or any specified harmful substance, or ballast water, may not be held:
 - (g) prescribing the maximum quantities of harmful substances, or any specified harmful substance, that may be held on ships or any class of ship:
 - (h) prescribing standards and requirements in respect of marine protection products and reception facilities:
-- (i) regulating or prohibiting, in relation to ships and offshore installations, all or any of the following:
+- (i) regulating or prohibiting, in relation to ships, all or any of the following:
   - (i) the discharge of harmful substances or any specified harmful substance, whether generally or in any specified area:
   - (ii) the removal or retention on board of harmful substances:
   - (iii) the stowage, packaging, containment, marking, labelling, documentation, and notification of harmful substances carried in packaged form:
@@ -9851,12 +10146,14 @@ The Minister may from time to time make marine protection rules for all or any o
   - (iv) surveys and inspections:
   - (v) records to be kept in respect of activities involving harmful substances or any specified harmful substance:
 - (k) prescribing shipping exclusion zones and navigation and shipping lanes within the territorial sea of New Zealand:
-- (l) prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in New Zealand continental waters:
+- (l) prescribing the requirements and procedures for the discharge or escape of water produced from geologic formations by marine operations in the high seas:
 - (m) prescribing the requirements and procedures for the transfer of oil or noxious liquid substances to or from transfer facilities or ships.
 
 <details><summary>Amendment history</summary>
 
 - Section 388(ca): inserted, on 23 October 2013, by [section 64](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698940) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 388(i): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 388(l): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
@@ -9867,17 +10164,33 @@ The Minister may from time to time make marine protection rules for all or any o
 (1) The Minister may from time to time make marine protection rules for all or any of the following purposes:
 
 - (a) to specify the types of waste or other matter that are toxic or hazardous wastes for the purposes of [section 257](#DLM337352):
-- (b) to specify the types of waste or other matter for which permits, or any class of permit, may not be granted under [section 262](#DLM337385):
-- (c) to specify the types of waste or other matter for which permits, or any class of permit, may be granted under [section 262](#DLM337385):
-- (d) to specify the application procedure for permits, or any class of permit, under [section 262](#DLM337385), including the persons (if any) who are to receive notice of the application:
-- (e) to specify the procedure for the persons (if any) who are to receive notice of an application for a permit under [section 262](#DLM337385) to make submissions:
+- (b) to specify the types of waste or other matter for which permits, or any class of permit, may not be granted under [section 262](#DLM337385) or [262A](#DLM6641184):
+- (c) to specify the types of waste or other matter for which permits, or any class of permit, may be granted under [section 262](#DLM337385) or [262A](#DLM6641184):
+- (d) to specify the application procedure for permits, or any class of permit, under [section 262](#DLM337385) or [262A](#DLM6641184), including the persons (if any) who are to receive notice of the application:
+- (e) to specify the procedure for the persons (if any) who are to receive notice of an application for a permit under [section 262](#DLM337385) or [262A](#DLM6641184) to make submissions:
 - (f) to specify the requirements to be satisfied for a permit, or any class of permit, under [section 262](#DLM337385) to be issued:
-- (g) to specify the terms and conditions, and maximum period of validity, of permits or any class of permit granted under [section 262](#DLM337385):
+- (g) to specify the terms and conditions of permits or any class of permit granted under [section 262](#DLM337385):
+- (ga) to specify the maximum duration of permits or any class of permit granted under [section 262](#DLM337385) or [262A](#DLM6641184):
+- (gb) to authorise the Director to specify the duration of a permit granted under [section 262](#DLM337385) or [262A](#DLM6641184) by reference to—
+  - (i) a period of time that must be no longer than the maximum duration specified for the permit under paragraph (ga) (if one is specified); or
+  - (ii) the duration of the dumping operation authorised by the permit:
 - (h) to specify the persons (if any) with whom the Director must consult before granting a permit or any class of permit under [section 262](#DLM337385):
 - (i) to provide for the issue or renewal of permits or any class of permit granted under [section 262](#DLM337385):
 - (j) to provide for the operational requirements in respect of, and for the survey, testing, and monitoring of, marine incineration facilities.
 
 (2) The Minister shall, before making any marine protection rules under subsection (1), consult with such other Ministers as he or she considers appropriate having regard to the particular subject matter of the proposed rules.
+
+<details><summary>Amendment history</summary>
+
+- Section 389(1)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(1)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(1)(d): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(1)(e): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(1)(g): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(1)(ga): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 389(1)(gb): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM338338"></a>
 
@@ -10069,9 +10382,9 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 (2) The powers under subsection (1) may be exercised where the Director believes on clear grounds that—
 
-- (a) there is an existing discharge from the ship of a harmful substance in breach of this Act or of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-- (b) there is likely to be a discharge from the ship of a harmful substance in breach of this Act or of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-- (c) ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act or of the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (a) there is an existing discharge from the ship of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (b) there is likely to be a discharge from the ship of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
+- (c) ships of a particular class are likely to give rise to a discharge of a harmful substance in breach of this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410); or
 - (d) there has not been issued in respect of the ship or the marine protection product, as the case may be, a marine protection document as required by this Act or any regulations or marine protection rules made under this Act; or
 - (e) a marine protection document in respect of the ship or marine protection product, as the case may be, has expired; or
 - (f) any provision or condition of a marine protection document in respect of the ship, or marine protection product, as the case may be, is not being met; or
@@ -10086,7 +10399,7 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 
 (6) Subject to subsections (7) and (8), any detention or seizure under subsection (1) shall be maintained for only such time as the grounds under subsection (2) which gave rise to the detention or seizure continue.
 
-(7) If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
+(7) If ships, marine protection products, or parts thereof are required for the purpose of evidence in any prosecution under a provision in this Act, the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), those ships, products, or parts thereof may be retained by the Director for such period as the Director considers necessary for that purpose.
 
 (8) Any detention under subsection (4) shall be maintained until the Director is satisfied that either—
 
@@ -10100,6 +10413,15 @@ to undergo, or carry out, such inspections or audits, or both, as the Director c
 (11) Any person in respect of whom any decision is taken under this section may appeal against that decision to a District Court under [section 424](#DLM338389).
 
 1990 No 98 [s 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); 1992 No 75 [s 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 397(2)(a): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(2)(b): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(2)(c): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 397(7): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM338351"></a>
 
@@ -11525,14 +11847,21 @@ the costs of and incidental to the detention and to any inspection and audit und
 
 (1) For the purposes of this section, where the owner of a ship is a corporation, it shall be deemed to reside in New Zealand if it has an office in New Zealand at which service can be effected.
 
-(2) Subject to subsection (3), where a person has been convicted of an offence under this Act in respect of the discharge of a harmful substance from a ship or convicted of an offence of contravening or permitting a contravention of [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991 in respect of the discharge of a harmful marine substance and,—
+(2) A District Court Judge may order a Customs officer or another officer named by the Judge to detain a ship if—
 
-- (a) property has been or is likely to be damaged by that discharge; and
-- (b) none of the owners of that ship reside in New Zealand,—
+- (a) a person has been convicted of an offence described in subsection (2B) in relation to the ship; and
+- (b) property has been, or is likely to be, damaged by the discharge; and
+- (c) none of the owners of the ship reside in New Zealand.
 
-a District Court Judge may, on being satisfied as to the matters in paragraphs (a) and (b), order any Customs officer or other officer named by the District Court Judge to detain that ship until such time as security for costs, damages, or other money that may be payable as a result of any civil proceedings has been given.
+(2A) The ship may be detained until security has been provided for costs, damages, or other money that may be payable as a result of civil proceedings.
 
-(3) A certificate issued under [section 363](#DLM338160) or a certificate complying with the terms of Article VII of the Civil Liability Convention shall be sufficient security for the purposes of this section.
+(2B) The offences relate to—
+
+- (a) the discharge of a harmful substance from a ship in breach of this Act:
+- (b) contravening or permitting a contravention of [section 15B](../1991/69-resource-management-act-1991.md#DLM231985) of the Resource Management Act 1991:
+- (c) a breach of [section 20C](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642355) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
+
+(3) Despite subsection (2), a certificate issued under [section 363](#DLM338160) or a certificate complying with the terms of Article VII of the Civil Liability Convention shall be sufficient security for the purposes of this section.
 
 (4) On any order being made under subsection (2), the officer to whom the order is directed shall detain the ship.
 
@@ -11544,19 +11873,28 @@ a District Court Judge may, on being satisfied as to the matters in paragraphs (
 
 <details><summary>Amendment history</summary>
 
-- Section 463(2): amended, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 463(2): replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 463(2A): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 463(2B): inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+- Section 463(3): amended, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
 
 </details>
 
 <a id="DLM338895"></a>
 
-#### 464 Agents’ contracts of indemnity
+#### 464 Agents' contracts of indemnity
 
-(1) Where any person enters into an agreement to act as the agent in New Zealand of the owner, charterer, manager, or operator of a ship, he or she shall be entitled to enter into a contract of indemnity whereby the owner, charterer, manager, or operator agrees to indemnify the agent for any sum for which the agent may become liable as a result of any proceedings (whether civil or criminal) against the agent, in the capacity of such agency, in any court under any provision of this Act or the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or both.
+(1) This section applies to a person (the **agent**) who enters into an agreement to act as the agent in New Zealand of the owner, charterer, manager, or operator of a ship.
 
-(2) Where any proceedings are brought in a New Zealand court by an agent seeking to enforce a contract of indemnity entered into with the owner, charterer, manager, or operator of a ship, the court may enforce the contract of indemnity except where the proceedings have resulted from the wilful act or neglect or default of the agent.
+(2) The agent may enter into a contract of indemnity under which the owner, charterer, manager, or operator agrees to indemnify the agent for any sum for which the agent may become liable as a result of proceedings (whether civil or criminal) against the agent, in that capacity, in any court under any provision of any 1 or more of this Act, the Resource Management Act 1991, and the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012.
 
-1974 No 14 s 65A; 1977 No 12 s 7
+(3) A New Zealand court may enforce the contract of indemnity only if the proceedings do not result from the wilful act or neglect or default of the agent.
+
+<details><summary>Amendment history</summary>
+
+- Section 464: replaced, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM338896"></a>
 
@@ -11595,6 +11933,25 @@ The provisions of [sections 9](../1991/69-resource-management-act-1991.md#DLM231
   - (ii) by any person in accordance with any instructions issued by the Director—
 
   under [section 305](#DLM337689) or [section 311](#DLM337696).
+
+<a id="DLM6641440"></a>
+
+#### 467A Provisions of Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 not to apply
+
+[Section 20](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM4312100) and [subpart 2](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM6642351) of Part 2 of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 do not apply to—
+
+- (a) anything done by or on behalf of the Director under [section 248](#DLM337335) or [249](#DLM337336) or by or on behalf of any person in accordance with any instructions under either of those sections; or
+- (b) anything done by or on behalf of an on-scene commander—
+  - (i) under [section 305](#DLM337689) or [311](#DLM337696); or
+  - (ii) in accordance with a direction given under [section 310](#DLM337694); or
+- (c) anything done by or on behalf of the master or owner of any ship, or the owner or operator of any oil storage or transfer site or offshore installation or any other person in accordance with a direction given under [section 305](#DLM337689) or [311](#DLM337696); or
+- (d) anything done by or on behalf of the Director, or by any person in accordance with any instruction issued by the Director, under [section 305](#DLM337689) or [311](#DLM337696).
+
+<details><summary>Amendment history</summary>
+
+- Section 467A: inserted, on 31 October 2015, by [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85).
+
+</details>
 
 <a id="DLM338899"></a>
 
@@ -14317,6 +14674,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475001) (LI 2015/111)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
+
+Exclusive Economic Zone and Continental Shelf (Environmental Effects) Amendment Act 2013 (2013 No 85): [section 47(1)](../2013/85-exclusive-economic-zone-and-continental-shelf-environmental-effects-amendment.md#DLM5644910)
 
 [Maritime Transport Amendment Act 2013](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698442) (2013 No 84)
 
