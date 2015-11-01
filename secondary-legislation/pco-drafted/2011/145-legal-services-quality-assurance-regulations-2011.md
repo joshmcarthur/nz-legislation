@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services (Quality Assurance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2013-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/145-legal-services-quality-assurance-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/145/en/2015-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 October 2013
+**Version as at:** 1 November 2015
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 23rd day of May 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -128,27 +128,65 @@ These regulations come into force on 1 July 2011.
 
 (3) For the purposes of subclause (2)(c), the Secretary may take into account any course that the applicant has successfully completed and that the Secretary considers relevant to an area of law to which the application relates.
 
-(4) Subclauses (5) to (7) apply to an applicant who, in relation to the relevant experience and competence requirements set out in the [Schedule](#DLM3744314), does not satisfy the requirement that his or her relevant experience be recent experience.
-
-(5) The Secretary may decide that the applicant meets the criteria in subclause (1) if, having taken into account the applicant's experience as a lawyer, the Secretary—
-
-- (a) is satisfied that the applicant meets the relevant experience and competence requirements in all other respects; and
-- (b) is satisfied of the matter in subclause (2)(c).
-
-(6) The Secretary may require the applicant to provide other proof of the applicant's current legal knowledge and experience.
-
-(7) Subclause (2)(a) is subject to subclause (5).
+(4) This regulation is subject to [regulations 6A](#DLM6642201) and [6B](#DLM6642202).
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(1): amended, on 8 September 2011, by [regulation 4(1)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
-- Regulation 6(2)(b): amended, on 20 October 2011, by [regulation 4](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996107) of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011 (SR 2011/319).
-- Regulation 6(2)(c): amended, on 8 September 2011, by [regulation 4(2)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
-- Regulation 6(3): amended, on 8 September 2011, by [regulation 4(3)](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920918) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
-- Regulation 6(4): replaced, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
-- Regulation 6(5): replaced, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
-- Regulation 6(6): inserted, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
-- Regulation 6(7): inserted, on 2 July 2012, by [regulation 4](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462708) of the Legal Services (Quality Assurance) Amendment Regulations 2012 (SR 2012/96).
+- Regulation 6: replaced, on 1 November 2015, by [regulation 4](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590647) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
+
+</details>
+
+<a id="DLM6642201"></a>
+
+#### 6A General waiver of requirement for recent experience
+
+(1) This regulation applies to an applicant who—
+
+- (a) is a lawyer and is applying to be a lead provider or to provide specified legal services; but
+- (b) in relation to the experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the [Schedule](#DLM3744314), does not satisfy the requirement that his or her relevant experience must be recent experience.
+
+(2) The Secretary may waive the requirement for the applicant’s relevant experience to be recent experience if the Secretary is satisfied that the applicant meets the relevant experience and competence requirements in all other respects.
+
+(3) The Secretary may require the applicant to provide proof (in addition to that required by any other provision of these regulations) of the applicant's current legal knowledge and experience.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6A: inserted, on 1 November 2015, by [regulation 4](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590647) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
+
+</details>
+
+<a id="DLM6642202"></a>
+
+#### 6B Waiver of experience and competence requirements for specified purpose
+
+(1) This regulation applies to an applicant who—
+
+- (a) is a lawyer and is applying to be a lead provider or to provide specified legal services; but
+- (b) does not satisfy 1 or more of the relevant experience and competence requirements referred to in [regulation 6(2)(a)](#DLM3744326) and set out in the [Schedule](#DLM3744314) (including the requirement that his or her relevant experience be recent experience).
+
+(2) The Secretary may waive 1 or more relevant experience and competence requirements to allow the applicant to act—
+
+- (a) in a proceeding that relates to another proceeding in which the applicant is acting, or has acted; or
+- (b) in a proceeding, or type of proceeding, for which the applicant has specialist skills or experience; or
+- (c) in a proceeding, or type of proceeding, taking place in a region with a shortage of existing providers with the necessary skills and experience to act in the proceeding, or type of proceeding.
+
+(3) Before waiving a requirement under subclause (2), the Secretary—
+
+- (a) must take into account—
+  - (i) the nature of the requirement or requirements to be waived; and
+  - (ii) the extent to which the applicant fails to meet the requirement or requirements; and
+- (b) must be satisfied that—
+  - (i) the applicant is suitable to act in the proceeding, or type of proceeding, to which the waiver relates; and
+  - (ii) it would be more efficient for the applicant, rather than another lawyer, to act in the proceeding or type of proceeding.
+
+(4) The Secretary may require the applicant to provide any information that the Secretary considers necessary to determine the application, including either or both of the following:
+
+- (a) proof (in addition to that required by any other provision of these regulations) of the applicant's current legal knowledge and experience:
+- (b) an explanation of how granting a waiver to the applicant would assist in meeting a need for legal aid services or specified legal services.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6B: inserted, on 1 November 2015, by [regulation 4](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590647) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
 
 </details>
 
@@ -291,13 +329,15 @@ These regulations come into force on 1 July 2011.
 - (a) the condition that the provider must be supervised in a manner specified by the Secretary:
 - (b) the condition that the provider be mentored in a manner specified by the Secretary:
 - (c) the condition that the provider undergo training specified by the Secretary:
-- (d) where a provider has approval to provide legal aid services or specified legal services in an area of law, the condition that the provider may provide those services only for the types of proceedings specified by the Secretary.
+- (d) where a provider has approval to provide legal aid services or specified legal services in an area of law, the condition that the provider may provide those services only for the types of proceedings specified by the Secretary:
+- (e) where a provider has approval to provide legal aid services or specified legal services in a specific proceeding, the condition that the provider may provide those services only for that proceeding.
 
 (2) A condition imposed under subclause (1) may specify a period of time during which the condition is to have effect, or a date by which any act specified in the condition must be done.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 10(1)(d): amended, on 8 September 2011, by [regulation 6](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920920) of the Legal Services (Quality Assurance) Amendment Regulations 2011 (SR 2011/269).
+- Regulation 10(1)(e): inserted, on 1 November 2015, by [regulation 5](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590651) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
 
 </details>
 
@@ -509,11 +549,12 @@ A person who has made an application for review to the Review Authority may, at 
 
 ## Schedule Experience and competence requirements
 
-[r 6](#DLM3744326)
+[rr 6](#DLM3744326), [6A](#DLM6642201), [6B](#DLM6642202)
 
 <details><summary>Amendment history</summary>
 
 - Schedule: replaced, on 1 July 2013, by [regulation 7](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201808) of the Legal Services (Quality Assurance) Amendment Regulations 2013 (SR 2013/187).
+- Schedule heading: amended, on 1 November 2015, by [regulation 6](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590652) of the Legal Services (Quality Assurance) Amendment Regulations 2015 (LI 2015/225).
 
 </details>
 
@@ -706,7 +747,7 @@ For proceedings before the Court of Appeal or Supreme Court, the applicant must�
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 May 2011.
 
@@ -714,11 +755,11 @@ Date of notification in *Gazette*: 26 May 2011.
 
 ### 1 General
 
-This is a reprint of the Legal Services (Quality Assurance) Amendment Regulations (No 2) 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+This is a reprint of the Legal Services (Quality Assurance) Regulations 2011 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -726,12 +767,12 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Legal Services (Quality Assurance) Amendment Regulations 2015](../2015/225-legal-services-quality-assurance-amendment-regulations-2015.md#DLM6590639) (LI 2015/225)
+
 [Legal Services (Quality Assurance) Amendment Regulations (No 2) 2013](../2013/433-legal-services-quality-assurance-amendment-regulations-no-2-2013.md#DLM5676200) (SR 2013/433)
 
 [Legal Services (Quality Assurance) Amendment Regulations 2013](../2013/187-legal-services-quality-assurance-amendment-regulations-2013.md#DLM5201813) (SR 2013/187)
 
 [Legal Services (Quality Assurance) Amendment Regulations 2012](../2012/96-legal-services-quality-assurance-amendment-regulations-2012.md#DLM4462700) (SR 2012/96)
-
-[Legal Services (Quality Assurance) Amendment Regulations (No 2) 2011](319-legal-services-quality-assurance-amendment-regulations-no-2-2011.md#DLM3996100) (SR 2011/319)
 
 [Legal Services (Quality Assurance) Amendment Regulations 2011](269-legal-services-quality-assurance-amendment-regulations-2011.md#DLM3920911) (SR 2011/269)
