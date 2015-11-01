@@ -10,9 +10,17 @@ gazetted: "2011-07-21"
 
 # Deposit Takers (Nelson Building Society) Exemption Notice 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/259/en/2011-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/259-deposit-takers-nelson-building-society-exemption-notice-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/259/en/2015-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-Pursuant to [section 157G](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the Reserve Bank of New Zealand Act 1989, the Reserve Bank of New Zealand gives the following notice (to which is appended a statement of reasons of the Bank).
+**Version as at:** 1 November 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Reserve Bank of New Zealand.
+
+Pursuant to [section 157G](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351) of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363), the Reserve Bank of New Zealand gives the following notice (to which is appended a statement of reasons of the Bank).
 
 **Notice**
 
@@ -32,11 +40,17 @@ This notice comes into force on the day after the date of its notification in th
 
 #### 3 Expiry
 
-This notice expires on the close of 30 November 2016.
+This notice expires on the close of 1 November 2025.
 
-2016-12-01
+2025-11-02
 
 [Deposit Takers (Nelson Building Society) Exemption Notice 2011](#DLM3879038)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: amended, on 1 November 2015, by clause 4 of the Deposit Takers (Nelson Building Society) Exemption Amendment Notice 2015 (*Gazette* 2015-au6470).
+
+</details>
 
 <a id="DLM3879045"></a>
 
@@ -75,6 +89,10 @@ Alan Bollard,<br>Governor.
 
 ## Statement of reasons
 
+**Note: the following statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Deposit Takers (Nelson Building Society) Exemption Amendment Notice 2015**
+
 *This note is not part of the notice, but is intended to indicate its general effect.*
 
 This notice comes into force on the day after its notification in the *Gazette* and expires on 30 November 2016.
@@ -87,8 +105,28 @@ The Reserve Bank of New Zealand, after taking into account the principles set ou
 - the limited nature of the exemption will not be prejudicial to the maintenance of a sound and efficient financial system. The proposed exemption will allow NBS to be treated similarly to other mutual organisations that lack ordinary share capital, while providing a suitable period of time to achieve compliance:
 - as this will be a conditional exemption for an individual firm and as the exemption will be limited in duration, it will not be broader than is reasonably necessary to address the matters that gave rise to the exemption.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+**Note: the preceding statement of reasons should be read in conjunction with the statement(s) of reasons appended to the:**
+
+- **Deposit Takers (Nelson Building Society) Exemption Amendment Notice 2015**
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 July 2011.
 
-This notice is administered by the Reserve Bank of New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Deposit Takers (Nelson Building Society) Exemption Notice 2011 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Deposit Takers (Nelson Building Society) Exemption Amendment Notice 2015 (*Gazette* 2015–au6470)
