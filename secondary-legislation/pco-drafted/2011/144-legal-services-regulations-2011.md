@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2015-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2013
+**Version as at:** 1 November 2015
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 23rd day of May 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -56,7 +56,7 @@ These regulations come into force on 1 July 2011.
 
 **Commissioner** means the Legal Services Commissioner.
 
-(2) Any term that is defined in the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) and used, but not defined, in these regulations has the same meaning as in the Act.
+(2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
 
 <a id="DLM3743613"></a>
 
@@ -155,7 +155,7 @@ The allowance for the purpose of [clause 3(1)(a)](../../../act/public/2011/4-leg
 (3) The resources referred to in subclause (1) include—
 
 - (a) any resources that the applicant has transferred to another person; and
-- (b) any resources that the applicant has converted into resources that would be wholly or partly disregarded under the [Act](../../../act/public/2011/4-legal-services-act-2011.md#DLM3142702) or these regulations.
+- (b) any resources that the applicant has converted into resources that would be wholly or partly disregarded under the Act or these regulations.
 
 ### User charge
 
@@ -174,6 +174,58 @@ For the purposes of [section 18A](../../../act/public/2011/4-legal-services-act-
 <details><summary>Amendment history</summary>
 
 - Regulation 9A: inserted, on 2 September 2013, by [regulation 4](../2013/309-legal-services-amendment-regulations-2013.md#DLM5383815) of the Legal Services Amendment Regulations 2013 (SR 2013/309).
+
+</details>
+
+<a id="DLM6642402"></a>
+
+#### 9B Exemption from user charge for proceedings relating to historical abuse
+
+(1) The following proceedings are exempt from the user charge payable under [section 18A](../../../act/public/2011/4-legal-services-act-2011.md#DLM5588311) of the Act:
+
+- (a) the proceedings described in subclause (2); and
+- (b) any appeals made in connection with those proceedings.
+
+(2) The proceedings referred to in subclause (1)(a) are proceedings commenced by an aided person against the Crown in respect of an incident, or an alleged incident, that—
+
+- (a) occurred before 1 July 1993; and
+- (b) involved the abuse (whether physical, sexual, or psychological) or ill-treatment of the aided person; and
+- (c) occurred while the aided person—
+  - (i) had a disability or was under 18; and
+  - (ii) was in the care of the Crown.
+
+(3) In this regulation,—
+
+**care of the Crown** means care provided under the direction or supervision of a specified agency in—
+
+- (a) a psychiatric hospital; or
+- (b) a hospital care institution as defined in [section 58(4)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001; or
+- (c) an institution as defined in section 2 of the Child Welfare Act 1925; or
+- (d) a residence as defined in [section 2(1)](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989; or
+- (e) a residential special school; or
+- (f) any other place—
+  - (i) defined or referred to in a repealed enactment and carrying a similar meaning to a place described in paragraphs (a) to (e); or
+  - (ii) that is otherwise closely associated with, or similar to, a place described in paragraphs (a) to (e)
+
+**disability** has the meaning given in [section 21(1)(h)](../../../act/public/1993/82-human-rights-act-1993.md#DLM304475) of the Human Rights Act 1993
+
+**psychiatric hospital** means a hospital within the meaning of [section 2(1)](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
+
+**residential special school** means a special school established under [section 98(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 that has a boarding facility for students attending the school
+
+**specified agency** means—
+
+- (a) the Ministry of Education and the Ministry of Social Development; and
+- (b) any former government department that exercised substantially the same functions as a Ministry specified in paragraph (a) but operated under a different name; and
+- (c) a board of trustees constituted under [Part 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
+- (d) any of the following whose liabilities have since been transferred to the Crown under [section 28(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/41-new-zealand-public-health-and-disability-amendment-act-2012.md) of the New Zealand Public Health and Disability Amendment Act 2012:
+  - (i) a hospital board:
+  - (ii) an area health board:
+  - (iii) any other organisation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9B: inserted, on 1 November 2015, by [regulation 4](../2015/224-legal-services-amendment-regulations-2015.md#DLM6590675) of the Legal Services Amendment Regulations 2015 (LI 2015/224).
 
 </details>
 
@@ -287,7 +339,7 @@ The period referred to in [section 40(2)](../../../act/public/2011/4-legal-servi
   - (i) 2 hours to prepare those submissions; and
   - (ii) the hours or parts of hours necessary to present those submissions or to otherwise attend hearings agreed to under [section 38](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md#DLM351469) of the Prisoners' and Victims' Claims Act 2005.
 
-(2) In this regulation, **Tribunal**  means a tribunal within the meaning of [section 4](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md#DLM350828) of the Prisoners and Victims' Claims Act 2005.
+(2) In this regulation, **Tribunal** means a tribunal within the meaning of [section 4](../../../act/public/2005/74-prisoners-and-victims-claims-act-2005.md#DLM350828) of the Prisoners and Victims' Claims Act 2005.
 
 ### Applications in respect of minors and others
 
@@ -365,9 +417,8 @@ An application for legal aid in respect of a civil matter for a person who, by r
 
 [r 11](#DLM3743623)
 
-|  |  |  |
-| --- | --- | --- |
 | **Maximum amount payable based on capital**<br>**($)** | **Capital thresholds for single applicants without children**<br>**($)** | **Capital thresholds for all other applicants**<br>**($)** |
+| --- | --- | --- |
 | 0 | 0–1,500 | 0–2,000 |
 | 50 | 1,501–1,900 | 2,001–2,400 |
 | 145 | 1,901–2,300 | 2,401–2,800 |
@@ -388,10 +439,8 @@ An application for legal aid in respect of a civil matter for a person who, by r
 
 ### Table 1 Maximum amount payable by applicant with spouse or partner
 
-|  |  |  |  |  |  |  |  |  |  |  |
+| **Maximum amount payable based on income**<br>**($)** | **No children**<br>**($)** | **Income thresholds** | **1 child**<br>**($)** |  | **2 children**<br>**($)** |  | **3 children**<br>**($)** |  | **4+ children**<br>**($)** |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Maximum amount payable based on income**<br>**($)** |  | **Income thresholds** |  |  |  |  |  |  |  |  |
-|  | **No children**<br>**($)** |  | **1 child**<br>**($)** |  | **2 children**<br>**($)** |  | **3 children**<br>**($)** |  | **4+ children**<br>**($)** |  |
 | 0 |  | 0–23,004 |  | 0–26,784 |  | 0–28,944 |  | 0–31,104 |  | 0–33,156 |
 | 1,300 |  | 23,005–28,728 |  | 26,785–33,480 |  | 28,945–36,180 |  | 31,105–38,880 |  | 33,157–41,472 |
 | 2,860 |  | 28,729–31,104 |  | 33,481–35,748 |  | 36,181–38,448 |  | 38,881–41,148 |  | 41,473–43,740 |
@@ -404,10 +453,8 @@ An application for legal aid in respect of a civil matter for a person who, by r
 
 ### Table 2 Maximum amount payable by single applicant
 
-|  |  |  |  |  |  |  |  |  |  |  |
+| **Maximum amount payable based on income**<br>**($)** | **No children**<br>**($)** | **Income thresholds** | **1 child**<br>**($)** |  | **2 children**<br>**($)** |  | **3 children**<br>**($)** |  | **4+ children**<br>**($)** |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Maximum amount payable based on income**<br>**($)** |  | **Income thresholds** |  |  |  |  |  |  |  |  |
-|  | **No children**<br>**($)** |  | **1 child**<br>**($)** |  | **2 children**<br>**($)** |  | **3 children**<br>**($)** |  | **4+ children**<br>**($)** |  |
 | 0 |  | 0–14,364 |  | 0–26,676 |  | 0–28,944 |  | 0–31,104 |  | 0–33,156 |
 | 1,300 |  | 14,365–17,928 |  | 26,677–33,372 |  | 28,945–36,072 |  | 31,105–38,772 |  | 33,157–41,364 |
 | 2,860 |  | 17,929–19,980 |  | 33,373–34,128 |  | 36,073–36,828 |  | 38,773–39,420 |  | 41,365–42,120 |
@@ -416,9 +463,9 @@ An application for legal aid in respect of a civil matter for a person who, by r
 | 7,540 |  | 23,977–26,028 |  | 35,533–36,288 |  | 38,233–38,880 |  | 40,825–41,580 |  | 43,525–44,172 |
 | 10,000 |  | 26,029–27,540 |  | 36,289–37,260 |  | 38,881–43,416 |  | 41,581–49,572 |  | 44,173–55,620 |
 
-Michael Webster,<br> for Clerk of the Executive Council.
+Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 May 2011.
 
@@ -430,13 +477,15 @@ This is a reprint of the Legal Services Regulations 2011 that incorporates all t
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Legal Services Amendment Regulations 2015](../2015/224-legal-services-amendment-regulations-2015.md#DLM6590667) (LI 2015/224)
 
 [Legal Services Amendment Regulations 2013](../2013/309-legal-services-amendment-regulations-2013.md#DLM5383808) (SR 2013/309)
 
