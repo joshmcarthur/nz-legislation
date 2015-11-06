@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Carriers' Information Obligations) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/238-immigration-carriers-information-obligations-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/238/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 6 November 2015
 
 Anand Satyanand, Governor-General
 
@@ -56,27 +56,30 @@ These regulations come into force at 2 am on 29 November 2010.
 
 #### 4 Obligation in relation to information for advance passenger processing
 
-(1) For the purposes of [section 96(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act, a carrier, or a person in charge, of a commercial craft to whom section 96 of the Act applies must—
+(1) For the purposes of [section 96(2)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440730) of the Act, a carrier, or a person in charge, of a commercial craft to whom section 96 of the Act applies must provide to the chief executive,—
 
-- (a) obtain from every person who intends to board the craft for the purpose of travelling to New Zealand the information specified in subclause (2); and
-- (b) provide that information to the chief executive.
+- (a) for every person who intends to board the craft for the purpose of travelling to New Zealand,—
+  - (i) the information specified in subsection (2); and
+  - (ii) the person’s status as a traveller (including, but not limited to, whether the person is a member of the craft’s crew, a passenger whose destination is New Zealand, or a passenger whose destination is other than New Zealand); and
+  - (iii) the type of travel document produced by the person before boarding the craft; and
+  - (iv) a description of the location of the information about the person that is specified in [regulation 6(2)](#DLM3143433) (including, if applicable, the electronic address for the information); and
+- (b) information identifying the craft and its intended movements.
 
-(2) The information is as follows:
+(2) The information referred to in subclause (1)(a)(i) is—
 
-- (a) the person's name:
-- (b) the person's date of birth:
-- (c) the person's nationality:
-- (d) the person's gender:
-- (e) the number of the person's passport or certificate of identity (if any):
-- (f) the expiry date of the person's passport or certificate of identity (if any):
-- (g) the issuer of the person's certificate of identity (if any), if it is not the person's country of nationality:
-- (h) the person's status as a traveller (including, but not limited to, whether the person is a member of the craft's crew, a passenger whose destination is New Zealand, or a passenger whose destination is other than New Zealand):
-- (i) information identifying the craft and its intended movements:
-- (j) type of travel document.
+- (a) the following details exactly as shown in the person’s passport or certificate of identity:
+  - (i) the person’s name; and
+  - (ii) the number of the person’s passport or certificate of identity; and
+- (b) the following details specified in the person’s passport or certificate of identity:
+  - (i) the person’s date of birth; and
+  - (ii) the person’s nationality; and
+  - (iii) the person’s gender; and
+  - (iv) the expiry date of the person’s passport or certificate of identity; and
+  - (v) the issuer of the person’s certificate of identity (if any), if it is not the person’s country of nationality.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(2)(j): inserted, on 1 July 2012, by [regulation 4](../2012/105-immigration-carriers-information-obligations-amendment-regulations-2012.md#DLM4478907) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2012 (SR 2012/105).
+- Regulation 4: replaced, on 6 November 2015, by [regulation 4](../2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md#DLM6595108) of the Immigration (Carriers' Information Obligations) Amendment Regulations 2015 (LI 2015/231).
 
 </details>
 
@@ -150,6 +153,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Immigration Amendment Act 2015 (2015 No 48): [section 64](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655115)
+[Immigration (Carriers' Information Obligations) Amendment Regulations 2015](../2015/231-immigration-carriers-information-obligations-amendment-regulations-2015.md#DLM6595100) (LI 2015/231)
 
-[Immigration (Carriers' Information Obligations) Amendment Regulations 2012](../2012/105-immigration-carriers-information-obligations-amendment-regulations-2012.md#DLM4478900) (SR 2012/105)
+Immigration Amendment Act 2015 (2015 No 48): [section 64](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM5655115)
