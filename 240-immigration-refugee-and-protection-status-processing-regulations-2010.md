@@ -10,7 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Refugee and Protection Status Processing) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/240/en/2010-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/240-immigration-refugee-and-protection-status-processing-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/240/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 6 November 2015
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 9th day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 400](../../../act/public/2009/51-immigration-act-2009.md#DLM1441233) and [403](../../../act/public/2009/51-immigration-act-2009.md#DLM1441236) of the Immigration Act 2009, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -91,7 +99,7 @@ These regulations come into force at 2 am on 29 November 2010.
 (3) The form must also be accompanied by the following details:
 
 - (a) a current residential address for the claimant:
-- (b) a current address to which communications relating to the case may be sent, including a fax number if appropriate:
+- (b) a current address in New Zealand to which communications relating to the case may be sent, including a fax number if appropriate:
 - (c) the name of any lawyer or agent authorised to represent the claimant; and
 - (d) the current postal address of the lawyer or agent referred to in paragraph (c), including a fax number for the lawyer or agent if appropriate.
 
@@ -103,12 +111,18 @@ These regulations come into force at 2 am on 29 November 2010.
   - (iii) evidence of any identity documents that contain a different spelling of the claimant's name or a different date of birth for the claimant:
 - (b) evidence of the claimant's country of origin:
 - (c) any evidence supporting the claimant's claim:
-- (d) any evidence supporting any other potential claim by the claimant under section [129](../../../act/public/2009/51-immigration-act-2009.md#DLM1440799), [130](../../../act/public/2009/51-immigration-act-2009.md#DLM1440802), or [131](../../../act/public/2009/51-immigration-act-2009.md#DLM1440804) of the Act.
+- (d) any evidence supporting any other potential claim by the claimant under [section 129](../../../act/public/2009/51-immigration-act-2009.md#DLM1440799), [130](../../../act/public/2009/51-immigration-act-2009.md#DLM1440802), or [131](../../../act/public/2009/51-immigration-act-2009.md#DLM1440804) of the Act.
 
 (5) If more than 1 person in a family has made a claim or a subsequent claim,—
 
 - (a) a separate form confirming the claim or, as the case may be, the subsequent claim must be completed for, and signed by, each claimant; and
 - (b) all those forms should be lodged together with a refugee and protection officer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(3)(b): amended, on 6 November 2015, by [regulation 4](../2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md#DLM6594708) of the Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015 (LI 2015/232).
+
+</details>
 
 <a id="DLM3149429"></a>
 
@@ -266,20 +280,34 @@ If a refugee and protection officer accepts a claim for consideration, the claim
 
 #### 12 Receipt of communication
 
-(1) If a document is given, served, or supplied in the ordinary course of post or by registered post, the document is to be treated as having been received 5 working days after the date on which it was posted.
+(1) If a document is given, served, or supplied in the ordinary course of post or by registered post, the document is to be treated as having been received 7 days after the date on which it was posted.
 
-(2) If a document is given, served, or supplied by fax, the document is to be treated as having been received at the date and time specified in a record of the successful transmission of the fax that is generated by the machine sending the fax.
+(2) If a document is given, served, or supplied by fax, the document is to be treated as having been received 3 working days after the date on which it was sent.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 6 November 2015, by [regulation 5(1)](../2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md#DLM6594709) of the Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015 (LI 2015/232).
+- Regulation 12(2): replaced, on 6 November 2015, by [regulation 5(2)](../2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md#DLM6594709) of the Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015 (LI 2015/232).
+
+</details>
 
 <a id="DLM3149439"></a>
 
 #### 13 Requirement to provide fax number, if available
 
-(1) A person who is required under [section 133(5)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440809) of the Act to provide a current address in New Zealand to a refugee and protection officer must,—
+(1) A person who is required under [section 133(5)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440809) of the Act to provide a contact address and an address for service to a refugee and protection officer must,—
 
 - (a) at the time of providing that address, notify the officer of a fax number to which communications can be sent, if a fax number is available; and
 - (b) in a timely manner, notify the officer of any subsequent changes to that fax number.
 
-(2) If the Act or these regulations allow reliance to be placed on, or a notification to be addressed to, the latest address provided to a refugee and protection officer for the purpose of communication, reliance may also be placed on, and a notification may be addressed to, the latest fax number provided to a refugee and protection officer.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 6 November 2015, by [regulation 6(1)](../2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md#DLM6594710) of the Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015 (LI 2015/232).
+- Regulation 13(2): revoked, on 6 November 2015, by [regulation 6(2)](../2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md#DLM6594710) of the Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015 (LI 2015/232).
+
+</details>
 
 ### Miscellaneous
 
@@ -325,22 +353,24 @@ If a refugee and protection officer accepts a claim for consideration, the claim
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3149448"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force at 2 am on 29 November 2010, provide for various procedural matters relating to—
-
-- claims by persons in New Zealand for recognition as—
-  - a refugee in New Zealand under [section 126](../../../act/public/2009/51-immigration-act-2009.md#DLM1440794) or [129](../../../act/public/2009/51-immigration-act-2009.md#DLM1440799) of the Immigration Act 2009; or
-  - a protected person in New Zealand under [section 130](../../../act/public/2009/51-immigration-act-2009.md#DLM1440802) or [131](../../../act/public/2009/51-immigration-act-2009.md#DLM1440804) of that Act; and
-- decisions to cease or cancel the recognition of persons as a refugee or protected person under the [Immigration Act 2009](../../../act/public/2009/51-immigration-act-2009.md#DLM1440300); and
-- determinations under [section 164(5)](../../../act/public/2009/51-immigration-act-2009.md#DLM1440853) of the Immigration Act 2009 in relation to the matters in section 164(3) and (4) of that Act about whether a claimant for recognition as a refugee, or a refugee or a protected person, may be deported.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 August 2010.
 
-These regulations are administered by the Department of Labour.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Immigration (Refugee and Protection Status Processing) Regulations 2010 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Immigration (Refugee and Protection Status Processing) Amendment Regulations 2015](../2015/232-immigration-refugee-and-protection-status-processing-amendment-regulations-2015.md#DLM6594700) (LI 2015/232)
