@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 6 November 2015
 
 Anand Satyanand, Governor-General
 
@@ -520,7 +520,13 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 <a id="DLM3148136"></a>
 
-## Part 3 Transit visas
+## Part 3 Transit visas and transit periods
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 6 November 2015, by [regulation 4](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595127) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015 (LI 2015/230).
+
+</details>
 
 <a id="DLM3148137"></a>
 
@@ -612,9 +618,15 @@ The following people are not required to apply for or obtain a transit visa befo
 
 <a id="DLM3148139"></a>
 
-#### 17 Holder of transit visa may be in New Zealand for up to 24-hour period
+#### 17 Transit period
 
-A person who holds a transit visa may be in New Zealand for a period not exceeding 24 hours.
+A person who holds a transit visa or to whom a transit visa waiver applies may be in New Zealand for a transit period not exceeding 24 hours.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17: replaced, on 6 November 2015, by [regulation 5](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595128) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015 (LI 2015/230).
+
+</details>
 
 <a id="DLM3148140"></a>
 
@@ -1314,6 +1326,28 @@ The following people are exempt from the requirement to present themselves to an
 
 </details>
 
+<a id="DLM6646939"></a>
+
+#### 35 Application for refund of excess deportation or repatriation costs recovered
+
+(1) This regulation applies to an application made under [section 398(6)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441230) of the Act for a refund of excess deportation or repatriation costs recovered.
+
+(2) An application must—
+
+- (a) be made on the approved form; and
+- (b) provide details of the refund sought; and
+- (c) be signed by the applicant, unless the applicant is a sponsor who is not a natural person, in which case the application must be signed by the individual nominated by the sponsor under [section 48(5)](../../../act/public/2009/51-immigration-act-2009.md#DLM2386202) of the Act as the authorised contact; and
+- (d) be sent to the Department at the address specified in the approved form; and
+- (e) be accompanied by a copy of a form of identification that provides evidence of the identity of the person who signed the application and that includes that person’s signature.
+
+(3) The applicant must provide any information or produce any evidence that may be required by an immigration officer in order to process the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35: inserted, on 6 November 2015, by [regulation 6](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595130) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015 (LI 2015/230).
+
+</details>
+
 <a id="DLM3148160"></a>
 
 ## Schedule 1 Temporary entry class visas for which application must be made online
@@ -1712,6 +1746,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595119) (LI 2015/230)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480513) (LI 2015/108)
 
