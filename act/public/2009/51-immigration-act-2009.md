@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2015-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 June 2015
+**Version as at:** 6 November 2015
 
 **Assent:** 16 November 2009
 
@@ -407,7 +407,9 @@ In this Act, unless the context otherwise requires,—
 
 **transit instructions** means immigration instructions that relate to the grant of transit visas
 
-**transit period** means the period prescribed for the purposes of [section 88(1)](#DLM1440712)
+**transit passenger** means a person who arrives in New Zealand from another country while in transit to another overseas destination, not intending to enter or remain in New Zealand
+
+**transit period** means the period prescribed in accordance with [section 401(d)](#DLM1441234) for the purpose of [section 86A](#DLM6647410)
 
 **travelling to New Zealand** includes, but is not limited to, travelling to New Zealand from another country in transit to another destination outside New Zealand
 
@@ -452,6 +454,8 @@ In this Act, unless the context otherwise requires,—
 - Section 4 **mass arrival group**: inserted, on 19 June 2013, by [section 4(1)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 - Section 4 **New Zealand** paragraph (c): amended, on 7 May 2015, by [section 4(4)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **New Zealand address**: repealed, on 7 May 2015, by [section 4(7)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **transit passenger**: inserted, on 6 November 2015, by [section 4(5)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
+- Section 4 **transit period**: replaced, on 6 November 2015, by [section 4(6)](../2015/48-immigration-amendment-act-2015.md#DLM5655027) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 4 **warrant of commitment**: replaced, on 19 June 2013, by [section 4(2)](../2013/39-immigration-amendment-act-2013.md#DLM4439217) of the Immigration Amendment Act 2013 (2013 No 39).
 
 </details>
@@ -2232,13 +2236,7 @@ The following persons may apply for a limited visa:
 
 (6) A special direction made under subsection (4) may not be effectively continued in force by the making of a further special direction to the same or similar effect.
 
-(7) In this section, **transit passenger** means a person who—
-
-- (a) arrives in New Zealand from another country while in transit to another overseas destination; and
-- (b) throughout the entire period during which he or she is in New Zealand, remains—
-  - (i) on board the craft concerned; or
-  - (ii) in an immigration control area; or
-  - (iii) in the custody of the Police.
+(7) *\[Repealed\]*
 
 1987 No 74 [s 14E(1)–(2D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
 
@@ -2246,6 +2244,25 @@ The following persons may apply for a limited visa:
 
 - Section 86(5)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 86(5)(c): inserted, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 86(7): repealed, on 6 November 2015, by [section 22](../2015/48-immigration-amendment-act-2015.md#DLM5655060) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6647410"></a>
+
+#### 86A Obligation of transit passenger
+
+(1) During the transit period applying to a transit passenger, the transit passenger must remain—
+
+- (a) on the craft concerned; or
+- (b) in an immigration control area; or
+- (c) in the custody of the Police.
+
+(2) If a transit passenger fails to comply with subsection (1), the relevant transit period immediately expires (and [section 115(1)(f)](#DLM1440760) therefore applies).
+
+<details><summary>Amendment history</summary>
+
+- Section 86A: inserted, on 6 November 2015, by [section 23](../2015/48-immigration-amendment-act-2015.md#DLM5655061) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -2257,13 +2274,17 @@ The Minister or an immigration officer may, in his or her absolute discretion, g
 
 <a id="DLM1440712"></a>
 
-#### 88 Currency and nature of transit visa
+#### 88 Currency of transit visa
 
-(1) Regulations made under [section 400](#DLM1441233) may prescribe the period for which a person may be in New Zealand as the holder of a transit visa.
-
-(2) A transit visa is current for the period or until the date specified in it, and may be expressed to be effective for any number of journeys to New Zealand in that period or before that date.
+A transit visa is current for the period or until the date specified in it, and may be expressed to be effective for any number of journeys to New Zealand in that period or until that date.
 
 1987 No 74 [s 14E(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 88: replaced, on 6 November 2015, by [section 24](../2015/48-immigration-amendment-act-2015.md#DLM5655063) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440714"></a>
 
@@ -2285,12 +2306,16 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 
 #### 91 Expiry of transit period
 
-(1) Where the holder of a transit visa is still in New Zealand on the expiry of the transit period, an immigration officer may, in his or her absolute discretion,—
+At any time before the transit period of a transit passenger expires, an immigration officer may, in his or her absolute discretion,—
 
-- (a) extend the period for which the person may remain in New Zealand as the holder of the visa; or
-- (b) grant the person a visa and entry permission.
+- (a) extend the transit passenger's transit period beyond the transit period prescribed under [section 401(d)](#DLM1441234); or
+- (b) grant the transit passenger a visa and entry permission.
 
-(2) If the immigration officer does neither of the things referred to in subsection (1), the person is liable for turnaround.
+<details><summary>Amendment history</summary>
+
+- Section 91: replaced, on 6 November 2015, by [section 25](../2015/48-immigration-amendment-act-2015.md#DLM5655065) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 ### Invitation to apply for visa
 
@@ -2587,7 +2612,7 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
   - (i) the person is a New Zealand citizen and holds and produces a New Zealand passport; or
   - (ii) the person is a New Zealand citizen and holds and produces a foreign passport containing an endorsement of a type described in [section 384](#DLM1441203); or
   - (iii) the person is a New Zealand citizen and holds and produces a foreign passport containing a returning resident's visa (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md) of the former Act); or
-  - (iv) the person is a transit passenger (within the meaning of [section 86(7)](#DLM1440709)):
+  - (iv) the person is a transit passenger who holds a transit visa or is a person to whom a transit visa waiver applies:
 - (da) to produce, on demand by an immigration officer, the person's passport or certificate of identity and any travel tickets held by the person:
 - (e) in the case of a New Zealand citizen who is entering New Zealand as a New Zealand citizen, to comply with any requirements prescribed for the purpose of confirming the person’s status as a New Zealand citizen:
 - (f) to comply with any direction of an immigration officer to remain in the immigration control area or other prescribed place, or a specified part of the area or place:
@@ -2608,6 +2633,7 @@ An immigration officer may cancel a transit visa at any time but, if he or she c
 
 <details><summary>Amendment history</summary>
 
+- Section 103(1)(d)(iv): replaced, on 6 November 2015, by [section 29(1)](../2015/48-immigration-amendment-act-2015.md#DLM5655074) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 103(1)(da): inserted, on 7 May 2015, by [section 29(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655074) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
@@ -2930,7 +2956,7 @@ A constable may arrest a person, and present him or her to an immigration office
   - (ii) the visa is cancelled under [section 67](#DLM1440679) while the person is in an immigration control area (unless some other visa is granted to the person or the person is a New Zealand citizen); or
 - (d) is a stowaway; or
 - (e) after arriving in New Zealand, is a person whose transit visa is cancelled by an immigration officer under [section 90](#DLM1440716); or
-- (f) is the holder of a transit visa and the transit period concerned has expired.
+- (f) is a transit passenger who holds a transit visa or is a person to whom a transit visa waiver applies, and the transit period concerned has expired.
 
 (2) The person—
 
@@ -2938,6 +2964,12 @@ A constable may arrest a person, and present him or her to an immigration office
 - (b) does not have any rights of appeal on humanitarian grounds so long as this section applies to the person; and
 - (c) is liable to be arrested and detained under [Part 9](#DLM1441096); and
 - (d) is liable for turnaround.
+
+<details><summary>Amendment history</summary>
+
+- Section 115(1)(f): replaced, on 6 November 2015, by [section 35](../2015/48-immigration-amendment-act-2015.md#DLM5655084) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1440761"></a>
 
@@ -10006,8 +10038,14 @@ Without limiting [section 400](#DLM1441233), regulations made under that section
   - (i) at a place designated by the chief executive under [section 383](#DLM2391801); or
   - (ii) on arrival in New Zealand at an immigration control area or other prescribed place:
 - (c) classify persons to whom a transit visa waiver applies for the purposes of [section 86](#DLM1440709):
-- (d) prescribe the period for which a person may be in New Zealand as the holder of a transit visa for the purposes of [section 88(1)](#DLM1440712):
+- (d) prescribe 1 or more transit periods, and different periods may be prescribed for the holders of transit visas and persons to whom a transit visa waiver applies:
 - (e) prescribe the manner in which an expression of interest must be made for the purposes of [section 92(1)](#DLM1440719).
+
+<details><summary>Amendment history</summary>
+
+- Section 401(d): replaced, on 6 November 2015, by [section 104](../2015/48-immigration-amendment-act-2015.md#DLM5655192) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
 
 <a id="DLM1441235"></a>
 
