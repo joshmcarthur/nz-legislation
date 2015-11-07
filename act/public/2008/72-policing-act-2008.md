@@ -9,15 +9,15 @@ assent: "2008-09-16"
 
 # Policing Act 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/72-policing-act-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2008/72-policing-act-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2008/72-policing-act-2008.md) · [Official version](https://www.legislation.govt.nz/act/public/2008/72/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 7 November 2015
 
 **Assent:** 16 September 2008
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1631,6 +1631,147 @@ Any employee whose act or omission would, if it had occurred in New Zealand, be 
 
 Nothing in [sections 91 to 94](#DLM1102322) limits or affects the provisions of any enactment or rule of law relating to the liability of persons in respect of acts done or omitted beyond New Zealand.
 
+### International policing: information sharing to assist corresponding overseas agency
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
+<a id="DLM6651502"></a>
+
+#### 95A Interpretation
+
+In this section and in [sections 95B to 95F](#DLM6651515), unless the context otherwise requires,—
+
+**agency-to-agency agreement** means an international disclosure instrument that is an agreement between the Police and 1 or more corresponding overseas agencies
+
+**biometric information** means information that relates to an individual, whether or not currently identifiable, that is 1 or more of the following:
+
+- (a) fingerprints:
+- (b) palm-prints:
+- (c) an iris scan
+
+**corresponding overseas agency**—
+
+- (a) means an overseas person, body, or agency that is empowered to perform functions that correspond, wholly or partly, to any of the functions set out in [section 9](#DLM1102187); and
+- (b) includes Interpol and every overseas person, body, or agency appointed under article 32 of the constitution of Interpol to co-operate with Interpol
+
+**international disclosure instrument** means an instrument that provides for the disclosure of personal information to a corresponding overseas agency, being an instrument that is—
+
+- (a) an international arrangement or agreement to which the Government of New Zealand is a party; or
+- (b) an agency-to-agency agreement; or
+- (c) the constitution of Interpol and any instrument adopted under article 44 of that constitution
+
+**Interpol** means the International Criminal Police Organization
+
+**personal information** means information about an identifiable individual and includes biometric information.
+
+<details><summary>Amendment history</summary>
+
+- Section 95A: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
+<a id="DLM6651515"></a>
+
+#### 95B Disclosure of personal information
+
+(1) If the requirements of this section are met, the Commissioner may disclose any personal information held by the Police to a corresponding overseas agency.
+
+(2) The disclosure of the personal information must be reasonably necessary to enable the corresponding overseas agency to perform a function in its jurisdiction that the Police perform in New Zealand under [section 9](#DLM1102187).
+
+(3) Personal information under this section may be disclosed only—
+
+- (a) in accordance with an international disclosure instrument; or
+- (b) in accordance with directions issued by the Commissioner under [section 95C](#DLM6651516) for the disclosure of personal information outside of an international disclosure instrument.
+
+(4) For the purposes of this section, personal information may be disclosed to a corresponding overseas agency by disclosing the information to an overseas person, body, or agency that is authorised to act on behalf of the corresponding overseas agency.
+
+(5) Subsections (1) to (4) do not affect any other enactment that requires or allows disclosure of personal information (whether or not of a particular kind and whether or not disclosure is required to be made in a prescribed manner).
+
+(6) For the purposes of [Part 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993, a person is taken to have breached an information privacy principle under [section 66(1)(a)(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act if the person contravenes a provision of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 95B: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
+<a id="DLM6651516"></a>
+
+#### 95C Commissioner may issue directions to certain Police employees
+
+(1) The Commissioner may issue written directions relating to the disclosure of personal information outside of an international disclosure instrument under [section 95B](#DLM6651515) to any Police employees authorised to make that disclosure under delegated authority.
+
+(2) The directions must identify authorised Police employees but need not identify particular individuals and may instead identify the positions that the employees hold or the groups to which they belong.
+
+(3) Without limiting the generality of subsection (1), the directions may do either or both of the following:
+
+- (a) describe the circumstances in which personal information may be disclosed without a request from the corresponding overseas agency:
+- (b) set out any criteria in addition to those stated in [section 95B](#DLM6651515) for disclosing any personal information.
+
+<details><summary>Amendment history</summary>
+
+- Section 95C: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
+<a id="DLM6651517"></a>
+
+#### 95D Agency-to-agency agreements subject to consultation with Privacy Commissioner
+
+The Commissioner must consult the Privacy Commissioner before any agency-to-agency agreement is entered into or varied.
+
+<details><summary>Amendment history</summary>
+
+- Section 95D: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
+<a id="DLM6651518"></a>
+
+#### 95E Publication of certain agency-to-agency agreements and directions
+
+(1) As soon as practicable after an agency-to-agency agreement enters into force at any time after the commencement of this section, the Commissioner must make a copy of the agreement publicly available.
+
+(2) When an agency-to-agency agreement that is in effect before the commencement of this section is first reviewed following that commencement, the Commissioner must, as soon as practicable after that review, make a copy of the agreement (as modified or proposed to be modified by the review) publicly available.
+
+(3) As soon as practicable after issuing any directions under [section 95C](#DLM6651516), the Commissioner must make a copy of the directions publicly available.
+
+(4) However, this section does not apply to—
+
+- (a) an agency-to-agency agreement, or to any directions, that may be withheld under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) or whose existence need not be confirmed or denied under that Act:
+- (b) any provision of an agency-to-agency agreement, or of any directions, that may be withheld under the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784).
+
+(5) For the purposes of this section, a copy is **publicly available** if it is—
+
+- (a) available for inspection, free of charge, at the Police National Headquarters on any working day; and
+- (b) accessible, free of charge, on an Internet site maintained by or on behalf of the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 95E: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
+<a id="DLM6651519"></a>
+
+#### 95F Saving for existing international disclosure instruments
+
+(1) [Sections 95B to 95E](#DLM6651515) do not affect an international disclosure instrument that entered into force before the commencement of this section and every such instrument continues in force according to its tenor until it expires or is terminated.
+
+(2) Despite subsection (1), an agency-to-agency agreement that entered into force before the commencement of this section becomes subject to [sections 95B to 95E](#DLM6651515) immediately after the conclusion of the first review of the agreement that is, in accordance with the provisions of that agreement, undertaken after that commencement.
+
+(3) Despite subsection (1), an agency-to-agency agreement that entered into force before the commencement of this section expires on the close of the day that is the 5th anniversary of the commencement of this section if the agreement has not been reviewed before that anniversary.
+
+<details><summary>Amendment history</summary>
+
+- Section 95F: inserted, on 7 November 2015, by [section 4](../2015/108-policing-amendment-act-2015.md#DLM6604008) of the Policing Amendment Act 2015 (2015 No 108).
+
+</details>
+
 <a id="DLM1102333"></a>
 
 ### Subpart 3 Miscellaneous provisions
@@ -2087,13 +2228,9 @@ The Schedule 1C set out in [Schedule 3](#DLM1102407) of this Act is inserted aft
 >
 > **Police dog handler** has the meaning given in section 4 of the Policing Act 2008
 
-.
-
 (2) [Section 2](../1981/113-summary-offences-act-1981.md#DLM53353) is amended by repealing the definition of **constable** and inserting the following definition in its appropriate alphabetical order:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
-
-.
 
 <a id="DLM1102378"></a>
 
@@ -2613,8 +2750,6 @@ Definition of **member of the Police** in section 2: repeal and substitute:
 
 > **member of the Police** means a Police employee within the meaning of section 4 of the Policing Act 2008
 
-.
-
 Section 72(1): omit “rank” and substitute “level of position”.
 
 Section 72(3): omit “rank” and substitute “level of position”.
@@ -2723,15 +2858,11 @@ Definition of **constable** in section 2: repeal and substitute:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
 
-.
-
 Section 312Q: omit “section 65 of the Police Act 1958” and substitute “section 101 of the Policing Act 2008”.
 
 Section 312Q: insert after paragraph (g):
 
 > - (ga) the number of occasions on which the police used an interception device in reliance on section 216B(3)(b):
-
-.
 
 Section 312Q: insert after paragraph (k):
 
@@ -2739,8 +2870,6 @@ Section 312Q: insert after paragraph (k):
 >   - (i) the number of road blocks authorised; and
 >   - (ii) the reason for each authorisation; and
 >   - (iii) the number of persons (if any) arrested as a result of that authorisation; and
-
-.
 
 Section 317B(1): omit “rank” and substitute “level of position”.
 
@@ -3018,8 +3147,6 @@ Definition of **constable** in section 2: repeal and substitute:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
 
-.
-
 <a id="DLM1351247"></a>
 
 #### [Sports Anti-Doping Act 2006](../2006/58-sports-anti-doping-act-2006.md#DLM390106) (2006 No 58)
@@ -3039,8 +3166,6 @@ Section 24(a): omit “constable” and substitute “Police employee”.
 Definition of **constable** in section 2: repeal and substitute:
 
 > **constable** has the meaning given in section 4 of the Policing Act 2008
-
-.
 
 Section 192: repeal.
 
@@ -3134,8 +3259,6 @@ Regulation 4(d): add the following subparagraph:
 
 > - (iv) the New Zealand Police (within the meaning of the Policing Act 2008):
 
-.
-
 <a id="DLM1102492"></a>
 
 #### [Sale of Liquor Regulations 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/61-sale-of-liquor-regulations-1990.md) (SR 1990/61)
@@ -3196,13 +3319,15 @@ This is a reprint of the Policing Act 2008 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Policing Amendment Act 2015](../2015/108-policing-amendment-act-2015.md#DLM6604002) (2015 No 108)
 
 Auctioneers Act 2013 (2013 No 148): [section 27](../2013/148-auctioneers-act-2013.md#DLM5788557)
 
