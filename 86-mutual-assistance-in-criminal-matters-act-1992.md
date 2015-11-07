@@ -9,17 +9,17 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 7 November 2015
 
 **Assent:** 25 September 1992
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Justice.
 
@@ -1800,7 +1800,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 |  | [105](../1961/43-crimes-act-1961.md#DLM328753) |  | corruption and bribery of official |  |
 |  | [116](../1961/43-crimes-act-1961.md#DLM329005) |  | conspiring to defeat justice |  |
 |  | [117](../1961/43-crimes-act-1961.md#DLM329007) |  | corrupting juries and witnesses |  |
-|  | [257A](../1961/43-crimes-act-1961.md#DLM330448) |  | money laundering |  |
+|  | 257A |  | money laundering |  |
 |  |  | Any offence against any Act if—<br>- (a) it is punishable by imprisonment for a term of 4 years or more; and<br>- (b) there are reasonable grounds to suspect that it is transnational in nature (as defined in Articles 3(2) and 18(1) of the convention referred to in column 1) and involves an organised criminal group (as defined in Article 2(a) of that convention) |  |  |
 | - (21) The Protocol against the Smuggling of Migrants, by Land, Sea and Air, supplementing the United Nations Convention against Transnational Organised Crime, done at New York on 15 November 2000 |  | An offence against the, following section of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381): |  |  |
 |  | *section* |  | *subject matter* |  |
@@ -1856,6 +1856,34 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 | - (31) The Second Protocol to the Hague Convention of 1954 for the Protection of Cultural Property in the Event of Armed Conflict, done at The Hague on 26 March 1999. |  | An offence against the following section of the [Cultural Property (Protection in Armed Conflict) Act 2012](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559800): |  |  |
 |  | *section* |  | *subject matter* |  |
 |  | [7](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559839) |  | Serious violations of the Second Protocol. |  |
+| - (32) The United Nations Convention against Corruption (2003) |  | An offence against any of the following sections of the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381): |  |  |
+|  | *section* |  | *subject matter* |  |
+|  | [100](../1961/43-crimes-act-1961.md#DLM328743) |  | judicial corruption |  |
+|  | [101](../1961/43-crimes-act-1961.md#DLM328744) |  | bribery of judicial officer, etc |  |
+|  | [102](../1961/43-crimes-act-1961.md#DLM328746) |  | corruption and bribery of Minister of the Crown |  |
+|  | [103](../1961/43-crimes-act-1961.md#DLM328748) |  | corruption and bribery of member of Parliament |  |
+|  | [104](../1961/43-crimes-act-1961.md#DLM328751) |  | corruption and bribery of law enforcement officer |  |
+|  |  | [105](../1961/43-crimes-act-1961.md#DLM328753) |  | corruption and bribery of official |
+|  |  | [105A](../1961/43-crimes-act-1961.md#DLM328755) |  | corrupt use of official information |
+|  |  | [105B](../1961/43-crimes-act-1961.md#DLM328758) |  | use or disclosure of personal information disclosed in breach of [section 105A](../1961/43-crimes-act-1961.md#DLM328755) |
+|  |  | [105C](../1961/43-crimes-act-1961.md#DLM328761) |  | bribery of foreign public official |
+|  |  | [105D](../1961/43-crimes-act-1961.md#DLM328779) |  | bribery outside New Zealand of foreign public official |
+|  |  | [105E](../1961/43-crimes-act-1961.md#DLM328781) |  | corruption of foreign public officials |
+|  |  | [105F](../1961/43-crimes-act-1961.md#DLM6650930) |  | trading in influence |
+|  |  | [116](../1961/43-crimes-act-1961.md#DLM329005) |  | conspiring to defeat justice |
+|  |  | [117](../1961/43-crimes-act-1961.md#DLM329007) |  | corrupting juries and witnesses |
+|  |  | [219](../1961/43-crimes-act-1961.md#DLM329897) |  | theft or stealing |
+|  |  | [220](../1961/43-crimes-act-1961.md#DLM330201) |  | theft by person in special relationship |
+|  |  | [228](../1961/43-crimes-act-1961.md#DLM330230) |  | dishonestly taking or using document |
+|  |  | [240](../1961/43-crimes-act-1961.md#DLM330275) |  | obtaining by deception or causing loss by deception |
+|  |  | [243](../1961/43-crimes-act-1961.md#DLM330289) |  | money laundering |
+|  |  | [246](../1961/43-crimes-act-1961.md#DLM330408) |  | receiving |
+|  |  | [249](../1961/43-crimes-act-1961.md#DLM330422) |  | accessing computer system for dishonest purpose |
+|  |  | An offence against any of the following sections of the [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642): |  |  |
+|  |  | *section* |  | *subject matter* |
+|  |  | [3](../1910/40-secret-commissions-act-1910.md#DLM177655) |  | gifts to agent without consent of principal an offence |
+|  |  | [4](../1910/40-secret-commissions-act-1910.md#DLM177657) |  | acceptance of such gifts by agent an offence |
+|  |  | [8](../1910/40-secret-commissions-act-1910.md#DLM177662) |  | receiving secret reward for procuring contracts an offence |
 
 |  |  |
 | --- | --- |
@@ -1889,6 +1917,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 - Schedule 1 item 29: amended, on 17 August 2011, by [section 9](../2011/60-adoption-amendment-act-2011.md#DLM3314957) of the Adoption Amendment Act 2011 (2011 No 60).
 - Schedule 1 item 30: added, on 20 November 2007, by [section 48(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034488) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Schedule 1 item 31: inserted, on 1 July 2013, by [section 47](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559932) of the Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118).
+- Schedule 1 item 32: inserted, on 7 November 2015, by [section 5](../2015/107-mutual-assistance-in-criminal-matters-amendment-act-2015.md#DLM6603910) of the Mutual Assistance in Criminal Matters Amendment Act 2015 (2015 No 107).
 
 </details>
 
@@ -1935,50 +1964,23 @@ The Mutual Assistance in Criminal Matters Act 1992 continues in force as it did 
 - (c) enforcing orders made or registered under that Act; and
 - (d) the exercise of any power or function under the Act in relation to any matter in paragraph (a).
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Mutual Assistance in Criminal Matters Act 1992. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Mutual Assistance in Criminal Matters Act 1992 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Mutual Assistance in Criminal Matters Amendment Act 2015](../2015/107-mutual-assistance-in-criminal-matters-amendment-act-2015.md#DLM6603902) (2015 No 107)
 
 Cultural Property (Protection in Armed Conflict) Act 2012 (2012 No 118): [section 47](../2012/118-cultural-property-protection-in-armed-conflict-act-2012.md#DLM1559932)
 
