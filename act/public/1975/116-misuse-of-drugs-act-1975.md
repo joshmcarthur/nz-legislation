@@ -9,9 +9,9 @@ assent: "1975-10-10"
 
 # Misuse of Drugs Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/116-misuse-of-drugs-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/116-misuse-of-drugs-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/116/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 7 November 2015
 
 **Assent:** 10 October 1975
 
@@ -808,112 +808,25 @@ with the intention that the equipment, material, or substance is to be used in, 
 
 #### 12B Laundering proceeds of drug offences
 
-(1) In this section and [section 12BA](#DLM5348346),—
-
-**conceal**, in relation to property,—
-
-- (a) means to conceal or disguise the property; and
-- (b) includes (without limitation)—
-  - (i) to convert the property from one form to another:
-  - (ii) to conceal or disguise the nature, source, location, disposition, or ownership of the property or of any interest in the property
-
-**deal with**, in relation to property,—
-
-- (a) means to deal with the property in any manner and by any means; and
-- (b) includes (without limitation)—
-  - (i) to dispose of the property, whether by way of sale, purchase, gift, or otherwise:
-  - (ii) to transfer possession of the property:
-  - (iii) to bring the property into New Zealand:
-  - (iv) to remove property from New Zealand
-
-**interest**, in relation to property, means—
-
-- (a) a legal or equitable estate or interest in the property:
-- (b) a right, power, or privilege in connection with the property
-
-**proceeds**, in relation to a specified drug offence, means any property that is derived or realised, directly or indirectly, by any person from the commission of the offence
-
-**property**—
-
-- (a) means real or personal property of any description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and
-- (b) includes an interest in any such real or personal property
-
-**serious offence** has the same meaning as it has in [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961
-
-**specified drug offence**—
-
-- (a) means an offence against [section 6](#DLM436222) or [section 9](#DLM436264) or [section 12A](#DLM436279) or [section 12AB](#DLM436281); and
-- (b) includes any act, wherever committed, which if committed in New Zealand would constitute an offence against any of those sections.
-
-(2) Subject to subsections (6) to (8), every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of a specified drug offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
-
-(3) Subject to subsections (6) to (8), every person commits an offence and is liable on conviction to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (which property is the proceeds of a specified drug offence committed by another person)—
-
-- (a) with intent to engage in a money laundering transaction concerning that property; and
-- (b) knowing or believing that all or part of the property is the proceeds of a specified drug offence, or being reckless as to whether or not the property is the proceeds of a specified drug offence.
-
-(4) For the purposes of this section, a person **engages in a money laundering transaction** if that person—
-
-- (a) deals with any property; or
-- (b) assists any other person, whether directly or indirectly, to deal with any property—
-
-for the purpose of—
-
-- (c) concealing that property; or
-- (d) enabling another person to conceal that property.
-
-(5) In any prosecution for an offence against subsection (2) or subsection (3),—
-
-- (a) it is not necessary for the prosecution to prove that the defendant knew or believed that the property was the proceeds of a particular specified drug offence or a particular class of specified drug offence:
-- (b) it is no defence that the defendant believed any property to be the proceeds of a particular specified drug offence, when in fact the property was the proceeds of another specified drug offence.
-
-(6) It is a defence to a charge under this section if the act to which the charge relates was done by that person, in good faith, for the purpose of or in connection with—
-
-- (a) the enforcement or intended enforcement of this section or any other provision of this Act or any other enactment relating to a specified drug offence or any other serious offence; or
-- (b) the enforcement or intended enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
-- (ba) the enforcement or intended enforcement of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
-- (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
-
-(7) Subject to subsection (8), this section does not apply if—
-
-- (a) any property is alleged to be the proceeds of a serious offence; and
-- (b) the act that is alleged to constitute that serious offence was committed outside New Zealand; and
-- (c) the act was not, at the time of its commission, an offence under the law of the place where the act was done.
-
-(8) If a person is charged with an offence against this section and the act that is alleged to constitute the serious offence resulting in proceeds was committed outside New Zealand, it is to be presumed, unless the person charged puts the matter at issue, that the act was an offence under the law of the place where the act was done.
-
-(9) Nothing in this section limits or restricts the operation of any other provision of this Act or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 12B: inserted, on 12 May 1998, by [section 5](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425321) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
-- Section 12B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(1) **serious offence**: amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 12B(1) **specified drug offence** paragraph (a): amended, on 22 June 2005, by [section 11](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356240) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
-- Section 12B(2): replaced, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 12B(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(3): replaced, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
-- Section 12B(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(5)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(5)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 12B(6)(b): amended, on 1 December 2009, by [section 212](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451464) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
-- Section 12B(6)(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
+- Section 12B: repealed, on 7 November 2015, by [section 4](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603808) of the Misuse of Drugs Amendment Act 2015 (2015 No 106).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5348346"></a>
 
 #### 12BA Charges for money laundering
 
-A person charged with an offence against [section 12B](#DLM436285) or [section 243(2) or (3)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961 in respect of any property that is the proceeds of a serious offence may be charged whether or not the person who committed that serious offence has been charged or convicted or is amenable to justice.
-
-1961 No 43 [s 344AA](../1961/43-crimes-act-1961.md#DLM331435)
-
 <details><summary>Amendment history</summary>
 
-- Section 12BA: inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 12BA: repealed, on 7 November 2015, by [section 5](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603809) of the Misuse of Drugs Amendment Act 2015 (2015 No 106).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM436404"></a>
 
@@ -924,8 +837,8 @@ A person charged with an offence against [section 12B](#DLM436285) or [section 2
 - (a) [section 6](#DLM436222); or
 - (b) [section 9](#DLM436264); or
 - (c) [section 12A](#DLM436279); or
-- (ca) [section 12AB](#DLM436281); or
-- (d) [section 12B](#DLM436285).
+- (ca) [section 12AB](#DLM436281).
+- (d) *\[Repealed\]*
 
 (2) No proceedings for an offence against subsection (1) may be brought unless—
 
@@ -944,6 +857,8 @@ A person charged with an offence against [section 12B](#DLM436285) or [section 2
 
 - Section 12C: inserted, on 12 May 1998, by [section 5](../1998/14-misuse-of-drugs-amendment-act-1998.md#DLM425321) of the Misuse of Drugs Amendment Act 1998 (1998 No 14).
 - Section 12C(1)(ca): inserted, on 22 June 2005, by [section 12](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356241) of the Misuse of Drugs Amendment Act 2005 (2005 No 81).
+- Section 12C(1)(ca): amended, on 7 November 2015, by [section 6(1)](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603810) of the Misuse of Drugs Amendment Act 2015 (2015 No 106).
+- Section 12C(1)(d): repealed, on 7 November 2015, by [section 6(2)](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603810) of the Misuse of Drugs Amendment Act 2015 (2015 No 106).
 - Section 12C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4012,6 +3927,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Misuse of Drugs Amendment Act 2015](../2015/106-misuse-of-drugs-amendment-act-2015.md#DLM6603802) (2015 No 106)
+
 Medicines Amendment Act 2013 (2013 No 141): [sections 41–47](../2013/141-medicines-amendment-act-2013.md#DLM4640409)
 
 Psychoactive Substances Act 2013 (2013 No 53): [section 110(1)](../2013/53-psychoactive-substances-act-2013.md#DLM5043149)
@@ -4035,10 +3952,6 @@ Misuse of Drugs (Classification of Tapentadol) Order 2011 (SR 2011/247): [clause
 [Misuse of Drugs (Classification of Ketamine) Order 2009](../../../secondary-legislation/pco-drafted/2009/255-misuse-of-drugs-classification-of-ketamine-order-2009.md#DLM2267867) (SR 2009/255)
 
 [Misuse of Drugs Amendment Act 2010](../2010/72-misuse-of-drugs-amendment-act-2010.md#DLM3042900) (2010 No 72)
-
-Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35): [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072)
-
-Criminal Proceeds (Recovery) Act 2009 (2009 No 8): [section 212](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451464)
 
 Policing Act 2008 (2008 No 72): [sections 116(a)(i), (ii), (iv), (b)](../2008/72-policing-act-2008.md#DLM1102349), [130(1)](../2008/72-policing-act-2008.md#DLM1102383)
 
