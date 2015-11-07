@@ -9,15 +9,15 @@ assent: "1999-05-20"
 
 # Extradition Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/55-extradition-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/55-extradition-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/55-extradition-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/55/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 7 November 2015
 
 **Assent:** 20 May 1999
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1671,7 +1671,7 @@ then, unless the Minister otherwise directs, the certificate from the extraditio
 
 If a person is surrendered to New Zealand in relation to an extradition offence against the law of New Zealand of which the person is accused or for which the person has been convicted (whether or not pursuant to a request under [section 61](#DLM26732)), the person must be brought into New Zealand and delivered to the appropriate authorities to be dealt with according to law.
 
-Extradition 1988 s 41 (Aust)
+Extradition Act 1988 s 41 (Aust)
 
 <a id="DLM26738"></a>
 
@@ -1978,12 +1978,15 @@ An Order in Council made under [section 15](#DLM26205) or [section 16](#DLM26207
 
 (3) Nothing in this section limits or affects any power under [section 11](../2012/24-search-and-surveillance-act-2012.md#DLM2136643) of the Search and Surveillance Act 2012.
 
+(4) If a person is arrested on a warrant issued or endorsed under this Act, a constable may take the identifying particulars of that person in accordance with [section 32](../2008/72-policing-act-2008.md#DLM1351201) of the Policing Act 2008 as if that person is detained in lawful custody for committing an offence against New Zealand law.
+
 Extradition Act 1988 s 13(1) (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 82(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 82(3): replaced, on 1 October 2012, by [section 240(2)](../2012/24-search-and-surveillance-act-2012.md#DLM2136973) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 82(4): inserted, on 7 November 2015, by [section 4](../2015/101-extradition-amendment-act-2015.md#DLM6603108) of the Extradition Amendment Act 2015 (2015 No 101).
 
 </details>
 
@@ -2157,7 +2160,7 @@ that person is not required to hold a visa under the [Immigration Act 2009](../2
 
 #### 93 Minister must make removal order or issue certificate
 
-(1) If this section applies, the Minister must make a removal order under [section 96](#DLM26786) in respect of the person unless, the Minister is satisfied that, because of special circumstances in relation to the person, it would be inappropriate to order the removal of the person.
+(1) If this section applies, the Minister must make a removal order under [section 96](#DLM26786) in respect of the person unless the Minister is satisfied that, because of special circumstances in relation to the person, it would be inappropriate to order the removal of the person.
 
 (2) If the Minister does not make a removal order in respect of the person, the Minister must issue a certificate under [section 94](#DLM26783).
 
@@ -2966,13 +2969,15 @@ This is a reprint of the Extradition Act 1999 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Extradition Amendment Act 2015](../2015/101-extradition-amendment-act-2015.md#DLM6603102) (2015 No 101)
 
 [Extradition Amendment Act 2013](../2013/116-extradition-amendment-act-2013.md#DLM5621900) (2013 No 116)
 
