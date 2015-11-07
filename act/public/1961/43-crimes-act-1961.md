@@ -9,9 +9,9 @@ assent: "1961-11-01"
 
 # Crimes Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/43-crimes-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/43-crimes-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/43-crimes-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/43/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2015
+**Version as at:** 7 November 2015
 
 **Assent:** 1 November 1961
 
@@ -99,7 +99,11 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 
 **constable** has the meaning given in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008
 
-**crime involving dishonesty** means any crime described in [Part 10](#DLM329883) except the crimes described in [sections 267 to 272](#DLM330497)
+**crime involving dishonesty** means any of the crimes or offences described in—
+
+- (a) [sections 100 to 105F](#DLM328743):
+- (b) [Part 10](#DLM329883), except [sections 267 to 272](#DLM330497), [298A](#DLM330766), and [298B](#DLM330768):
+- (c) the [Secret Commissions Act 1910](../1910/40-secret-commissions-act-1910.md#DLM177642)
 
 **criminally responsible** means liable to punishment for an offence
 
@@ -208,7 +212,7 @@ An Act to consolidate and amend the Crimes Act 1908 and certain other enactments
 - Section 2(1) **colour of right**: repealed, on 1 October 2003, by [section 4(1)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 2(1) **constable**: replaced, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 - Section 2(1) **crime**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
-- Section 2(1) **crime involving dishonesty**: replaced, on 1 October 2003, by [section 4(2)](../2003/39-crimes-amendment-act-2003.md#DLM199774) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 2(1) **crime involving dishonesty**: replaced, on 7 November 2015, by [section 4](../2015/95-crimes-amendment-act-2015.md#DLM6602004) of the Crimes Amendment Act 2015 (2015 No 95).
 - Section 2(1) **depositions**: repealed, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
 - Section 2(1) **firearm**: inserted, on 28 October 1986, by section 2 of the Crimes Amendment Act (No 2) 1986 (1986 No 71).
 - Section 2(1) **for a material benefit**: inserted, on 20 May 2005, by [section 3(1)](../2005/41-crimes-amendment-act-2005.md#DLM346161) of the Crimes Amendment Act 2005 (2005 No 41).
@@ -2173,25 +2177,35 @@ In [sections 98C to 98F](#DLM328720), unless the context otherwise requires,—
 
 <a id="DLM328722"></a>
 
-#### 98D Trafficking in people by means of coercion or deception
+#### 98D Trafficking in persons
 
-(1) Every one is liable to the penalty stated in subsection (2) who—
+(1) Every person is liable to the penalty stated in subsection (2) who arranges, organises, or procures—
 
-- (a) arranges the entry of a person into New Zealand or any other State by 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both; or
-- (b) arranges, organises, or procures the reception, concealment, or harbouring in New Zealand or any other State of a person, knowing that the person's entry into New Zealand or that State was arranged by 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both.
+- (a) the entry of a person into, or the exit of a person out of, New Zealand or any other State—
+  - (i) for the purpose of exploiting or facilitating the exploitation of the person; or
+  - (ii) knowing that the entry or exit of the person involves 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both; or
+- (b) the reception, recruitment, transport, transfer, concealment, or harbouring of a person in New Zealand or any other State—
+  - (i) for the purpose of exploiting or facilitating the exploitation of the person; or
+  - (ii) knowing that the reception, recruitment, transport, transfer, concealment, or harbouring of the person involves 1 or more acts of coercion against the person, 1 or more acts of deception of the person, or both.
 
 (2) The penalty is imprisonment for a term not exceeding 20 years, a fine not exceeding $500,000, or both.
 
-(3) Proceedings may be brought under this section even if the person coerced or deceived—
+(3) Proceedings may be brought under this section even if—
 
-- (a) did not in fact enter the State concerned; or (as the case may be)
-- (b) was not in fact received, concealed, or harboured in the State concerned.
+- (a) parts of the process by which the person was exploited, coerced, or deceived were accomplished without an act of exploitation, coercion, or deception:
+- (b) the person exploited, coerced, or deceived—
+  - (i) did not in fact enter or exit the State concerned; or
+  - (ii) was not in fact received, recruited, transported, transferred, concealed, or harboured in the State concerned.
 
-(4) Proceedings may be brought under this section even if parts of the process by which the person coerced or deceived was brought or came to or towards the State concerned were accomplished without an act of coercion or deception.
+(4) For the purposes of this section, **exploit**, in relation to a person, means to cause, or to have caused, that person, by an act of deception or coercion, to be involved in—
+
+- (a) prostitution or other sexual services:
+- (b) slavery, practices similar to slavery, servitude, forced labour, or other forced services:
+- (c) the removal of organs.
 
 <details><summary>Amendment history</summary>
 
-- Section 98D: inserted, on 18 June 2002, by [section 5](../2002/20-crimes-amendment-act-2002.md#DLM145431) of the Crimes Amendment Act 2002 (2002 No 20).
+- Section 98D: replaced, on 7 November 2015, by [section 5](../2015/95-crimes-amendment-act-2015.md#DLM6602008) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -2403,6 +2417,10 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 **benefit** means any money, valuable consideration, office, or employment, or any benefit, whether direct or indirect
 
+**business** includes the provision of international aid
+
+**employee**, in relation to a body corporate or corporation sole, means an individual who is an employee, agent, director, or officer of that body corporate or corporation sole
+
 **foreign country** includes—
 
 - (a) a territory for whose international relations the Government of a foreign country is responsible; and
@@ -2440,23 +2458,57 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
   - (i) whether to award new business; or
   - (ii) whether to continue existing business with any particular person or body; or
   - (iii) the terms of new business or existing business; or
-- (b) any action that is outside the scope of the ordinary duties of that official.
+- (b) any action that is outside the scope of the ordinary duties of that official; or
+- (c) any action that provides—
+  - (i) an undue material benefit to a person who makes a payment; or
+  - (ii) an undue material disadvantage to any other person.
 
-(2) Every one is liable to imprisonment for a term not exceeding 7 years who corruptly gives or offers or agrees to give a bribe to a person with intent to influence a foreign public official in respect of any act or omission by that official in his or her official capacity (whether or not the act or omission is within the scope of the official's authority) in order to—
+(2) Every person commits an offence who corruptly gives or offers or agrees to give a bribe to a person with intent to influence a foreign public official in respect of any act or omission by that official in his or her official capacity (whether or not the act or omission is within the scope of the official's authority) in order to—
 
 - (a) obtain or retain business; or
 - (b) obtain any improper advantage in the conduct of business.
+
+(2A) A body corporate or corporation sole commits an offence against subsection (2) if—
+
+- (a) an employee of the body corporate or corporation sole does an act that would constitute an offence under subsection (2); and
+- (b) the employee does the act, in whole or in part, with the intent to benefit the body corporate or corporation sole; and
+- (c) the employee, in doing the act, is acting within the scope of their authority as an employee of the body corporate or corporation sole.
+
+(2B) A body corporate or corporation sole does not commit an offence under subsection (2) if it has taken reasonable steps to prevent the offence.
+
+(2C) If a body corporate or corporation sole is charged with an offence under subsection (2), it is to be presumed, unless the body corporate or corporation sole puts the matter at issue, that it did not take reasonable steps.
+
+(2D) Every person who commits an offence against this section is liable to imprisonment for a term not exceeding 7 years, or a fine, or both.
+
+(2E) A fine imposed under subsection (2D) cannot exceed the greater of—
+
+- (a) $5 million; or
+- (b) if a court is satisfied that an offence occurred in the course of producing a commercial gain, and if the value of that commercial gain can be readily ascertained, 3 times the value of that commercial gain.
 
 (3) This section does not apply if—
 
 - (a) the act that is alleged to constitute the offence was committed for the sole or primary purpose of ensuring or expediting the performance by a foreign public official of a routine government action; and
 - (b) the value of the benefit is small.
 
-(4) This section is subject to [section 105E](#DLM328781).
+(4) Subsections (2A), (2B), and (2C)—
+
+- (a) apply only in respect of offences under subsection (2) and [section 105D](#DLM328779); and
+- (b) do not preclude the liability of a body corporate or corporation sole under any other provision of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 105C: inserted, on 3 May 2001, by [section 8](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91253) of the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001 (2001 No 28).
+- Section 105C(1) **business**: inserted, on 7 November 2015, by [section 6(1)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(1) **employee**: inserted, on 7 November 2015, by [section 6(1)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(1) **routine government action** paragraph (b): amended, on 7 November 2015, by [section 6(2)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(1) **routine government action** paragraph (c): inserted, on 7 November 2015, by [section 6(3)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(2): amended, on 7 November 2015, by [section 6(4)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(2A): inserted, on 7 November 2015, by [section 6(5)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(2B): inserted, on 7 November 2015, by [section 6(5)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(2C): inserted, on 7 November 2015, by [section 6(5)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(2D): inserted, on 7 November 2015, by [section 6(5)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(2E): inserted, on 7 November 2015, by [section 6(5)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 105C(4): replaced, on 7 November 2015, by [section 6(6)](../2015/95-crimes-amendment-act-2015.md#DLM6602011) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -2475,28 +2527,47 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 (3) Every one who commits an offence against this section is liable to the same penalty to which the person would have been liable if the person had been convicted of an offence against [section 105C](#DLM328761).
 
-(4) This section is subject to [section 105E](#DLM328781).
+(4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 105D: inserted, on 3 May 2001, by [section 8](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91253) of the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001 (2001 No 28).
+- Section 105D(4): repealed, on 7 November 2015, by [section 7](../2015/95-crimes-amendment-act-2015.md#DLM6602018) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
 <a id="DLM328781"></a>
 
-#### 105E Exception for acts lawful in country of foreign public official
+#### 105E Corruption of foreign public officials
 
-(1) [Sections 105C](#DLM328761) and [105D](#DLM328779) do not apply if the act that is alleged to constitute an offence under either of those sections—
+(1) Every person specified in subsection (2) who corruptly accepts or obtains, or agrees or offers to accept or attempts to obtain, a bribe for that person or another person in respect of any act or omission by an official in the official's official capacity (whether or not the act or omission is within the scope of the official's authority) is liable to imprisonment for a term not exceeding 7 years.
 
-- (a) was done outside New Zealand; and
-- (b) was not, at the time of its commission, an offence under the laws of the foreign country in which the principal office of the person, organisation, or other body for whom the foreign public official is employed or otherwise provides services, is situated.
+(2) Subsection (1) applies to—
 
-(2) If a person is charged with an offence under [section 105C](#DLM328761) or [section 105D](#DLM328779), it is to be presumed, unless the person charged puts the matter at issue, that the act was an offence under the laws of the foreign country referred to in subsection (1)(b).
+- (a) any foreign public official who has committed the offence while in New Zealand:
+- (b) any person employed as a foreign public official who has committed the offence while outside New Zealand if the person is—
+  - (i) a New Zealand citizen; or
+  - (ii) ordinarily resident in New Zealand; or
+  - (iii) a body corporate incorporated in New Zealand; or
+  - (iv) a corporation sole incorporated in New Zealand.
+
+(3) Nothing in this section limits any immunity that a foreign public official or person has under this Act or any other enactment.
 
 <details><summary>Amendment history</summary>
 
-- Section 105E: inserted, on 3 May 2001, by [section 8](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91253) of the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001 (2001 No 28).
+- Section 105E: replaced, on 7 November 2015, by [section 8](../2015/95-crimes-amendment-act-2015.md#DLM6602019) of the Crimes Amendment Act 2015 (2015 No 95).
+
+</details>
+
+<a id="DLM6650930"></a>
+
+#### 105F Trading in influence
+
+Every person is liable to imprisonment for a term not exceeding 7 years who corruptly accepts or obtains, or agrees or offers to accept or attempts to obtain, a bribe for that person or another person with intent to influence an official in respect of any act or omission by that official in the official's official capacity (whether or not the act or omission is within the scope of the official's authority).
+
+<details><summary>Amendment history</summary>
+
+- Section 105F: inserted, on 7 November 2015, by [section 8](../2015/95-crimes-amendment-act-2015.md#DLM6602019) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -2504,7 +2575,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 #### 106 Restrictions on prosecution
 
-(1) No one shall be prosecuted for an offence against any of the provisions of [sections 100](#DLM328743), [101](#DLM328744), [104](#DLM328751), [105](#DLM328753), [105A](#DLM328755), [105B](#DLM328758), [105C](#DLM328761), and [105D](#DLM328779) without the leave of the Attorney-General, who before giving leave may make such inquiries as he or she thinks fit.
+(1) No one shall be prosecuted for an offence against any of the provisions of [sections 100](#DLM328743), [101](#DLM328744), [104](#DLM328751), [105](#DLM328753), [105A](#DLM328755), [105B](#DLM328758), [105C](#DLM328761), [105D](#DLM328779), [105E](#DLM328781), and [105F](#DLM6650930) without the leave of the Attorney-General, who before giving leave may make such inquiries as he or she thinks fit.
 
 (2) No Judge who holds his or her office subject to a power of removal by the Sovereign on an address of the House of Representatives shall be prosecuted for any such offence except by the Attorney-General in pursuance of a resolution of that House.
 
@@ -2512,6 +2583,7 @@ uses or discloses that information to obtain, directly or indirectly, an advanta
 
 <details><summary>Amendment history</summary>
 
+- Section 106(1): amended, on 7 November 2015, by [section 9](../2015/95-crimes-amendment-act-2015.md#DLM6602022) of the Crimes Amendment Act 2015 (2015 No 95).
 - Section 106(1): amended, on 3 May 2001, by [section 9](../2001/28-crimes-bribery-of-foreign-public-officials-amendment-act-2001.md#DLM91273) of the Crimes (Bribery of Foreign Public Officials) Amendment Act 2001 (2001 No 28).
 - Section 106(1): amended, on 1 July 1993, by section 3(2) of the Crimes Amendment Act 1993 (1993 No 33).
 - Section 106(1): amended, on 1 July 1983, by section 3(2) of the Crimes Amendment Act (No 2) 1982 (1982 No 157).
@@ -5563,16 +5635,58 @@ Every one is liable to imprisonment for a term not exceeding 1 year who, without
 
 #### 228 Dishonestly taking or using document
 
-Every one is liable to imprisonment for a term not exceeding 7 years who, with intent to obtain any property, service, pecuniary advantage, or valuable consideration,—
+(1) Every one is liable to imprisonment for a term not exceeding 7 years who, with intent to obtain any property, service, pecuniary advantage, or valuable consideration,—
 
 - (a) dishonestly and without claim of right, takes or obtains any document; or
 - (b) dishonestly and without claim of right, uses or attempts to use any document.
+
+(2) Every person is liable to imprisonment for a term not exceeding 3 years who, without reasonable excuse, sells, transfers, or otherwise makes available any document knowing that—
+
+- (a) the document was, dishonestly and without claim of right, taken, obtained, or used; and
+- (b) the document was dealt with in the manner specified in paragraph (a) with intent to obtain any property, service, pecuniary advantage, or valuable consideration.
 
 1961 No 43 s 229A
 
 <details><summary>Amendment history</summary>
 
 - Section 228: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 228(2): inserted, on 7 November 2015, by [section 10](../2015/95-crimes-amendment-act-2015.md#DLM6602023) of the Crimes Amendment Act 2015 (2015 No 95).
+
+</details>
+
+<a id="DLM6650936"></a>
+
+#### 228A Designing, manufacturing, or adapting goods with intent to facilitate commission of crimes involving dishonesty
+
+Every person is liable to imprisonment for a term not exceeding 3 years who designs, manufactures, or adapts goods with intent to facilitate the commission of a crime involving dishonesty.
+
+<details><summary>Amendment history</summary>
+
+- Section 228A: inserted, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
+
+</details>
+
+<a id="DLM6650937"></a>
+
+#### 228B Possessing, selling, or disposing of goods designed, manufactured, or adapted with intent to facilitate commission of crimes involving dishonesty
+
+Every person is liable to imprisonment for a term not exceeding 3 years who, without lawful authority or excuse, possesses, sells, or disposes of any goods designed, manufactured, or adapted to facilitate the commission of a crime involving dishonesty, with intent to use, or to enable another person to use, the goods to facilitate the commission of a crime involving dishonesty.
+
+<details><summary>Amendment history</summary>
+
+- Section 228B: inserted, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
+
+</details>
+
+<a id="DLM6650938"></a>
+
+#### 228C Possessing goods capable of being used to facilitate crimes involving dishonesty with intent to facilitate commission of those offences
+
+Every person is liable to imprisonment for a term not exceeding 3 years who, without lawful authority or excuse, possesses any goods capable of being used to facilitate the commission of a crime involving dishonesty (other than those specified in [sections 227](#DLM330218), [233](#DLM330247), and [264](#DLM330479)) with intent to use the goods to facilitate the commission of that offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 228C: inserted, on 7 November 2015, by [section 11](../2015/95-crimes-amendment-act-2015.md#DLM6602024) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -5819,6 +5933,8 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 - (c) induces or causes any other person to deliver over, execute, make, accept, endorse, destroy, or alter any document or thing capable of being used to derive a pecuniary advantage; or
 - (d) causes loss to any other person.
 
+(1A) Every person is liable to imprisonment for a term not exceeding 3 years who, without reasonable excuse, sells, transfers, or otherwise makes available any document or thing capable of being used to derive a pecuniary advantage knowing that, by deception and without claim of right, the document or thing was, or was caused to be, delivered, executed, made, accepted, endorsed, or altered.
+
 (2) In this section, **deception** means—
 
 - (a) a false representation, whether oral, documentary, or by conduct, where the person making the representation intends to deceive any other person and—
@@ -5832,6 +5948,7 @@ Every one who commits blackmail is liable to imprisonment for a term not exceedi
 <details><summary>Amendment history</summary>
 
 - Section 240: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 240(1A): inserted, on 7 November 2015, by [section 12](../2015/95-crimes-amendment-act-2015.md#DLM6602028) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -5914,6 +6031,8 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 
 (1) For the purposes of this section and [sections 243A,](#DLM5339651) [244](#DLM330403) and [245](#DLM330405),—
 
+**act** includes an omission
+
 **conceal**, in relation to property, means to conceal or disguise the property; and includes, without limitation,—
 
 - (a) to convert the property from one form to another:
@@ -5931,30 +6050,37 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 - (a) a legal or equitable estate or interest in the property; or
 - (b) a right, power, or privilege in connection with the property
 
-**proceeds**, in relation to a serious offence, means any property that is derived or realised, directly or indirectly, by any person from the commission of the offence
+**offence** means an offence (or any offence described as a crime) that is punishable under New Zealand law, including any act, wherever committed, that would be an offence in New Zealand if committed in New Zealand
 
-**property** means real or personal property of any description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and includes an interest in any such real or personal property
+**proceeds**, in relation to an offence, means any property that is derived or realised, directly or indirectly, by any person from the commission of the offence
 
-**serious offence** means an offence punishable by imprisonment for a term of 5 years or more; and includes any act, wherever committed, that, if committed in New Zealand, would constitute an offence punishable by imprisonment for a term of 5 years or more.
+**property** means real or personal property of any description, whether situated in New Zealand or elsewhere and whether tangible or intangible; and includes an interest in any such real or personal property.
 
-(2) Subject to [sections 244](#DLM330403) and [245](#DLM330405), every one is liable to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of a serious offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of a serious offence, or being reckless as to whether or not the property is the proceeds of a serious offence.
+(2) Subject to [sections 244](#DLM330403) and [245](#DLM330405), every one is liable to imprisonment for a term not exceeding 7 years who, in respect of any property that is the proceeds of an offence, engages in a money laundering transaction, knowing or believing that all or part of the property is the proceeds of an offence, or being reckless as to whether or not the property is the proceeds of an offence.
 
-(3) Subject to [sections 244](#DLM330403) and [245](#DLM330405), every one is liable to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (being property that is the proceeds of a serious offence committed by another person)—
+(3) Subject to [sections 244](#DLM330403) and [245](#DLM330405), every one is liable to imprisonment for a term not exceeding 5 years who obtains or has in his or her possession any property (being property that is the proceeds of an offence committed by another person)—
 
 - (a) with intent to engage in a money laundering transaction in respect of that property; and
-- (b) knowing or believing that all or part of the property is the proceeds of a serious offence, or being reckless as to whether or not the property is the proceeds of a serious offence.
+- (b) knowing or believing that all or part of the property is the proceeds of an offence, or being reckless as to whether or not the property is the proceeds of an offence.
 
-(4) For the purposes of this section, a person engages in a money laundering transaction if, for the purpose of concealing any property or enabling another person to conceal any property, that person—
+(4) For the purposes of this section, a person engages in a money laundering transaction if, in concealing any property or by enabling any person to conceal any property, that person—
 
 - (a) deals with that property; or
 - (b) assists any other person, whether directly or indirectly, to deal with that property.
 
+(4A) Despite anything in subsection (4), the prosecution is not required to prove that the defendant had an intent to—
+
+- (a) conceal any property; or
+- (b) enable any person to conceal any property.
+
 (5) In any prosecution for an offence against subsection (2) or subsection (3),—
 
-- (a) it is not necessary for the prosecution to prove that the defendant knew or believed that the property was the proceeds of a particular serious offence or a particular class of serious offence:
-- (b) it is no defence that the defendant believed any property to be the proceeds of a particular serious offence when in fact the property was the proceeds of another serious offence.
+- (a) it is not necessary for the prosecution to prove that the defendant knew or believed that the property was the proceeds of a particular offence or a particular class of offence:
+- (b) it is no defence that the defendant believed any property to be the proceeds of a particular offence when in fact the property was the proceeds of another offence.
 
 (6) Nothing in this section or in [sections 244](#DLM330403) or [245](#DLM330405) limits or restricts the operation of any other provision of this Act or any other enactment.
+
+(7) To avoid doubt, for the purposes of the definition of offence in subsection (1), New Zealand law includes, but is not limited to, the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100).
 
 1961 No 43 [ss 233](#DLM330247), 257A(1)–(5)
 
@@ -5962,8 +6088,20 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 
 - Section 243: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
 - Section 243(1): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 243(1) **act**: inserted, on 7 November 2015, by [section 13(1)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(1) **offence**: inserted, on 7 November 2015, by [section 13(1)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(1) **proceeds**: amended, on 7 November 2015, by [section 13(2)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(1) **serious offence**: repealed, on 7 November 2015, by [section 13(3)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(2): amended, on 7 November 2015, by [section 13(4)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(3): amended, on 7 November 2015, by [section 13(4)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(3)(b): amended, on 7 November 2015, by [section 13(4)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(4): amended, on 7 November 2015, by [section 13(5)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(4A): inserted, on 7 November 2015, by [section 13(6)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
+- Section 243(5)(a): amended, on 7 November 2015, by [section 13(7)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
 - Section 243(5)(a): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 243(5)(b): amended, on 7 November 2015, by [section 13(7)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
 - Section 243(5)(b): amended, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 243(7): inserted, on 7 November 2015, by [section 13(8)](../2015/95-crimes-amendment-act-2015.md#DLM6602029) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -5971,11 +6109,14 @@ Every one who is guilty of obtaining by deception or causing loss by deception i
 
 #### 243A Charges for money laundering
 
-A person charged with an offence against [section 243(2) or (3)](#DLM330289) of this Act or [section 12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) of the Misuse of Drugs Act 1975 in respect of any property that is the proceeds of a serious offence may be charged whether or not the person who committed that serious offence has been charged or convicted or is amenable to justice.
+A person may be charged under [section 243(2) or (3)](#DLM330289) in respect of any property that is the proceeds of an offence to which section 243(2) or (3) applies even though the person who committed the offence—
+
+- (a) has not been charged with that offence; or
+- (b) has not been convicted of that offence.
 
 <details><summary>Amendment history</summary>
 
-- Section 243A: inserted, on 1 July 2013, by [section 6](../2011/85-crimes-amendment-act-no-4-2011.md#DLM4057909) of the Crimes Amendment Act (No 4) 2011 (2011 No 85).
+- Section 243A: replaced, on 7 November 2015, by [section 14](../2015/95-crimes-amendment-act-2015.md#DLM6602036) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -5985,7 +6126,7 @@ A person charged with an offence against [section 243(2) or (3)](#DLM330289) of 
 
 It is a defence to a charge under [section 243](#DLM330289) if the person charged proves that the act to which the charge relates was done by that person, in good faith, for the purpose of, or in connection with,—
 
-- (a) the enforcement or intended enforcement of this section, any other provision of this Act, or any other enactment relating to a serious offence; or
+- (a) the enforcement or intended enforcement of [section 243](#DLM330289); or
 - (b) the enforcement or intended enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242); or
 - (ba) the enforcement or intended enforcement of the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
 - (c) the enforcement or intended enforcement of the [Financial Transactions Reporting Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md).
@@ -5995,6 +6136,7 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 <details><summary>Amendment history</summary>
 
 - Section 244: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 244(a): amended, on 7 November 2015, by [section 15](../2015/95-crimes-amendment-act-2015.md#DLM6602038) of the Crimes Amendment Act 2015 (2015 No 95).
 - Section 244(b): amended, on 1 December 2009, by [section 176](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451409) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 244(ba): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 
@@ -6002,21 +6144,19 @@ It is a defence to a charge under [section 243](#DLM330289) if the person charge
 
 <a id="DLM330405"></a>
 
-#### 245 Section 243 not to apply to certain acts committed outside New Zealand
+#### 245 Application of section 243 to acts outside New Zealand
 
-(1) Subject to subsection (2), [section 243](#DLM330289) does not apply if—
+(1) [Section 243](#DLM330289) applies to an act that has occurred outside New Zealand and that is alleged to constitute an offence resulting in proceeds only if—
 
-- (a) any property is alleged to be the proceeds of a serious offence; and
-- (b) the act that is alleged to constitute that serious offence was committed outside New Zealand; and
-- (c) the act was not, at the time of its commission, an offence under the law of the place where the act was done.
+- (a) the act was an offence under the law of the place where and when it occurred; or
+- (b) it is an act to which [section 7](#DLM328024) or [7A](#DLM328025) of this Act applies; or
+- (c) an enactment provides that the act is an offence in New Zealand, and no additional requirement exists for the act to be an offence in the place where and when it occurred.
 
-(2) If a person is charged with an offence under this section and the act that is alleged to constitute the serious offence resulting in the proceeds was committed outside New Zealand, it is to be presumed, unless the person charged puts the matter at issue, that the act was an offence under the law of the place where the act was done.
-
-1961 No 43 s 257A(6A), (6B)
+(2) If a person is charged with an offence under [section 243](#DLM330289) and subsection (1)(a) applies, it is to be presumed, unless that person puts the matter at issue, that the act was an offence under the law of the place where and when it occurred.
 
 <details><summary>Amendment history</summary>
 
-- Section 245: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 245: replaced, on 7 November 2015, by [section 16](../2015/95-crimes-amendment-act-2015.md#DLM6602039) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -6265,11 +6405,14 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 
 (4) Forgery is complete even though the false document may be incomplete, or may not purport to be such a document as would be binding or sufficient in law, if it is so made and is such as to indicate that it was intended to be acted upon as genuine.
 
+(5) Every person is liable to imprisonment for a term not exceeding 3 years who, without reasonable excuse, sells, transfers, or otherwise makes available any false document knowing it to be false and to have been made with the intention that it be used or acted on (in New Zealand or elsewhere) as genuine.
+
 1961 No 43 [ss 264](#DLM330479), [265](#DLM330481)
 
 <details><summary>Amendment history</summary>
 
 - Section 256: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 256(5): inserted, on 7 November 2015, by [section 17](../2015/95-crimes-amendment-act-2015.md#DLM6602041) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -6308,11 +6451,19 @@ For the purposes of this section and [sections 256](#DLM330444) and [263](#DLM33
 - (b) act on the basis of the absence of the document concealed or destroyed; or
 - (c) be induced to do or refrain from doing anything.
 
+(3) Every person is liable to imprisonment for a term not exceeding 3 years who, without reasonable excuse, sells, transfers, or otherwise makes available any document knowing that—
+
+- (a) the document was altered, concealed, or made, in whole or in part, as a reproduction of another document; and
+- (b) the document was dealt with in the manner specified in paragraph (a) with intent to—
+  - (i) obtain any property, privilege, service, pecuniary advantage, benefit, or valuable consideration; or
+  - (ii) cause loss to any other person.
+
 1961 No 43 [ss 231](#DLM330242), [256](#DLM330444), 266A
 
 <details><summary>Amendment history</summary>
 
 - Section 258: replaced, on 1 October 2003, by [section 15](../2003/39-crimes-amendment-act-2003.md#DLM200200) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 258(3): inserted, on 7 November 2015, by [section 18](../2015/95-crimes-amendment-act-2015.md#DLM6602042) of the Crimes Amendment Act 2015 (2015 No 95).
 
 </details>
 
@@ -7172,6 +7323,288 @@ Every one who is accessory after the fact to any imprisonable offence, being an 
 <details><summary>Amendment history</summary>
 
 - Part 11A: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+### Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="DLM330902"></a>
+
+#### 312A Interpretation
+
+<details><summary>Amendment history</summary>
+
+- Section 312A: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+### Applications for interception warrants in relation to organised criminal enterprises
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="DLM330932"></a>
+
+#### 312B Application by Police for warrant to intercept private communications
+
+<details><summary>Amendment history</summary>
+
+- Section 312B: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330938"></a>
+
+#### 312C Matters on which Judge must be satisfied in respect of applications
+
+<details><summary>Amendment history</summary>
+
+- Section 312C: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+### Applications for interception warrants in relation to serious violent offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="DLM330945"></a>
+
+#### 312CA Application by Police for warrant to intercept private communications in relation to serious violent offences
+
+<details><summary>Amendment history</summary>
+
+- Section 312CA: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330949"></a>
+
+#### 312CB Matters on which Judge must be satisfied in respect of applications relating to serious violent offences
+
+<details><summary>Amendment history</summary>
+
+- Section 312CB: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330952"></a>
+
+#### 312CC Application by Police for warrant to intercept private communications relating to terrorist offences
+
+<details><summary>Amendment history</summary>
+
+- Section 312CC: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330954"></a>
+
+#### 312CD Matters of which Judge must be satisfied in respect of applications relating to terrorist offences
+
+<details><summary>Amendment history</summary>
+
+- Section 312CD: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+### General provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+<a id="DLM330958"></a>
+
+#### 312D Contents and term of warrant
+
+<details><summary>Amendment history</summary>
+
+- Section 312D: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330965"></a>
+
+#### 312E Effect of warrant
+
+<details><summary>Amendment history</summary>
+
+- Section 312E: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330968"></a>
+
+#### 312F Renewal of warrants
+
+<details><summary>Amendment history</summary>
+
+- Section 312F: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330972"></a>
+
+#### 312G Emergency permits
+
+<details><summary>Amendment history</summary>
+
+- Section 312G: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330979"></a>
+
+#### 312H Security of applications
+
+<details><summary>Amendment history</summary>
+
+- Section 312H: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330981"></a>
+
+#### 312I Destruction of irrelevant records made by use of interception device
+
+<details><summary>Amendment history</summary>
+
+- Section 312I: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330985"></a>
+
+#### 312J Destruction of relevant records made by use of interception device
+
+<details><summary>Amendment history</summary>
+
+- Section 312J: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330989"></a>
+
+#### 312K Prohibition on disclosure of private communications lawfully intercepted
+
+<details><summary>Amendment history</summary>
+
+- Section 312K: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330991"></a>
+
+#### 312L Notice to be given of intention to produce evidence of private communication
+
+<details><summary>Amendment history</summary>
+
+- Section 312L: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Not-in-force\]*
+
+<a id="DLM330994"></a>
+
+#### 312M Inadmissibility of evidence of private communications unlawfully intercepted
+
+<details><summary>Amendment history</summary>
+
+- Section 312M: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM330998"></a>
+
+#### 312N Restriction on admissibility of evidence of private communications lawfully intercepted
+
+<details><summary>Amendment history</summary>
+
+- Section 312N: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM331204"></a>
+
+#### 312O Privileged evidence
+
+<details><summary>Amendment history</summary>
+
+- Section 312O: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM331206"></a>
+
+#### 312P Report to be made to Judge on use of warrant or permit
+
+<details><summary>Amendment history</summary>
+
+- Section 312P: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
+
+</details>
+
+*\[Repealed\]*
+
+<a id="DLM331209"></a>
+
+#### 312Q Commissioner of Police to give information to Parliament
+
+<details><summary>Amendment history</summary>
+
+- Section 312Q: repealed, on 18 April 2012, by [section 325(9)](../2012/24-search-and-surveillance-act-2012.md#DLM2137120) of the Search and Surveillance Act 2012 (2012 No 24).
 
 </details>
 
@@ -9892,6 +10325,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Crimes Amendment Act 2015](../2015/95-crimes-amendment-act-2015.md#DLM6150601) (2015 No 95)
 
 Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 1](../2015/63-harmful-digital-communications-act-2015.md#DLM5711869)
 
