@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 7 November 2015
 
 **Assent:** 4 June 1996
 
@@ -2588,6 +2588,10 @@ The chief executive may, at any time, review the operation of any Customs-approv
 
 - (a) any of the goods specified in [Schedule 1](#DLM380213); or
 - (aa) all publications as defined in [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993 that are objectionable within the meaning of that Act in the hands of all persons and for all purposes; and all other indecent or obscene articles; or
+- (ab) goods designed, manufactured, or adapted with intent to facilitate the commission of a crime involving dishonesty; or
+- (ac) goods that, having regard to all relevant circumstances, can reasonably be considered—
+  - (i) part of, or involved in, an attempt to commit a crime involving dishonesty to which [section 72](../1961/43-crimes-act-1961.md#DLM328517) of the Crimes Act 1961 applies; or
+  - (ii) related to a conspiracy to commit a crime involving dishonesty to which [section 310](../1961/43-crimes-act-1961.md#DLM330794) of the Crimes Act 1961 applies; or
 - (b) goods the importation of which is prohibited by an Order in Council made under subsection (2).
 
 (1A) Electronic publications the importation of which is prohibited by subsection (1)(aa) must be treated as if they were goods for the purposes of this Act (except for [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985 which is deemed by [section 1(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM81039) of that Act to be part of this Act).
@@ -2621,25 +2625,9 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 (8) All Orders in Council made under the Customs Act 1966 in force at the commencement of this Act prohibiting the importation of goods into New Zealand are deemed to have been made and confirmed under this section and shall continue in force in accordance with the provisions of [section 55](#DLM378464).
 
+(9) In this section, **crime involving dishonesty** has the same meaning as in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961.
+
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
-
-2016-01-01
-
-[Customs Import Prohibition Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/255-customs-import-prohibition-order-2014.md)
-
-This order deemed expired on close of 31 December 2015 unless confirmed prior to that date.
-
-2016-01-01
-
-[Customs Export Prohibition Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/256-customs-export-prohibition-order-2014.md)
-
-This order deemed expired on close of 31 December 2015 unless confirmed prior to that date.
-
-2016-01-01
-
-[Customs Import Prohibition (Toothfish) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/64-customs-import-prohibition-toothfish-order-2015.md)
-
-This order deemed expired on close of 31 December 2015 unless confirmed prior to that date.
 
 2017-01-01
 
@@ -2650,7 +2638,10 @@ This order expires on the close of 31 December 2016 except so far as it is expre
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(aa): substituted, on 22 February 2005, by [section 40](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333749) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 54(1)(ab): inserted, on 7 November 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
+- Section 54(1)(ac): inserted, on 7 November 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 54(1A): inserted, on 9 October 2002, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 54(9): inserted, on 7 November 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 
 </details>
 
@@ -2677,6 +2668,10 @@ This order expires on the close of 31 December 2016 except so far as it is expre
 (1) It is unlawful to export from New Zealand—
 
 - (a) all publications as defined in [section 2](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM313301) of the Films, Videos, and Publications Classification Act 1993 that are objectionable within the meaning of that Act in the hands of all persons and for all purposes; and
+- (ab) goods designed, manufactured, or adapted with intent to facilitate the commission of a crime involving dishonesty; and
+- (ac) goods that, having regard to all relevant circumstances, can reasonably be considered—
+  - (i) part of, or involved in, an attempt to commit a crime involving dishonesty to which [section 72](../1961/43-crimes-act-1961.md#DLM328517) of the Crimes Act 1961 applies; or
+  - (ii) related to a conspiracy to commit a crime involving dishonesty to which [section 310](../1961/43-crimes-act-1961.md#DLM330794) of the Crimes Act 1961 applies; and
 - (b) goods or electronic publications the exportation of which is prohibited by an order under subsection (2)(a) or (b); and
 - (c) goods or electronic publications the exportation of which the Secretary has determined is prohibited under an order under subsection (2)(c).
 
@@ -2696,6 +2691,8 @@ This order expires on the close of 31 December 2016 except so far as it is expre
   - (iii) any information capable of being derived from them may be put.
 
 (2A) For the purposes of this section,—
+
+**crime involving dishonesty** has the same meaning as in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961
 
 **military** includes any armed force, paramilitary force, Police force, or militia
 
@@ -2756,21 +2753,18 @@ This order expires on the close of 31 December 2016 except so far as it is expre
 
 1966 No 19 s 70(2)–(4), (8), (9)
 
-2016-01-01
-
-[Customs Export Prohibition (Toothfish) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/65-customs-export-prohibition-toothfish-order-2015.md)
-
-This order deemed expired on close of 31 December 2015 unless confirmed prior to that date.
-
 <details><summary>Amendment history</summary>
 
 - Section 56(1): substituted, on 22 February 2005, by [section 41](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333750) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 56(1)(ab): inserted, on 7 November 2015, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
+- Section 56(1)(ac): inserted, on 7 November 2015, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 56(1)(b): substituted, on 6 March 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(1)(c): added, on 6 March 2007, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(1A): inserted, on 22 February 2005, by [section 41](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333750) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 56(1A): amended, on 6 March 2007, by [section 8(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2): substituted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2A): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(2A) **crime involving dishonesty**: inserted, on 7 November 2015, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 56(2B): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2C): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(2D): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -7680,8 +7674,13 @@ For the purposes of this Act,—
 
 - (a) imports into New Zealand or unships or lands in New Zealand goods the importation of which is prohibited by or under [section 54](#DLM378460); or
 - (b) exports, or transports with intent to export, goods from New Zealand the exportation of which is prohibited by or under [section 56](#DLM378465); or
-- (c) is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) applies; or
+- (c) except for the conduct described in paragraph (cab), is knowingly concerned in any importation, exportation, transportation, shipment, unshipment, or landing of goods (other than objectionable publications) to which paragraph (a) or (b) applies; or
 - (ca) fails, in breach of [section 56(2F)](#DLM378465), to inform the Secretary of Foreign Affairs and Trade that any goods or electronic publications he or she wishes to export are intended for or may have any of the uses described in an order made under section 56(2)(c); or
+- (cab) is knowingly concerned in any importation or exportation of—
+  - (i) goods that are designed, manufactured, or adapted with intent to facilitate the commission of a crime involving dishonesty; or
+  - (ii) goods that, having regard to all relevant circumstances, can reasonably be considered—
+    - (A) part of, or involved in, an attempt to commit a crime involving dishonesty to which [section 72](../1961/43-crimes-act-1961.md#DLM328517) of the Crimes Act 1961 applies; or
+    - (B) related to a conspiracy to commit a crime involving dishonesty to which [section 310](../1961/43-crimes-act-1961.md#DLM330794) of the Crimes Act 1961 applies; or
 - (d) without lawful justification or excuse, removes from a Customs controlled area imported goods the importation of which is prohibited by or under [section 54](#DLM378460); or
 - (e) is knowingly concerned or conspires, in the removal from a Customs controlled area of goods (other than objectionable publications) the importation of which is prohibited by or under [section 54](#DLM378460); or
 - (f) commits a breach of, or fails to comply with, a term or condition on or subject to which a licence, permit, or consent has been granted, under an Order in Council made under [section 54(2)](#DLM378460) or [section 56(2)](#DLM378465); or
@@ -7702,6 +7701,8 @@ For the purposes of this Act,—
 - (a) in the case of an individual, to imprisonment for a term not exceeding 6 months or to a fine not exceeding $10,000; or
 - (b) in the case of a body corporate, to a fine not exceeding $50,000; or
 - (c) in either case, to a fine of an amount not exceeding 3 times the value of the goods to which the offence relates.
+
+(2A) Every person who commits an offence against subsection (1)(cab) is liable on conviction to imprisonment for a term not exceeding 3 years.
 
 (3) Every person who commits an offence against paragraph (a), (b), (ca), (d), or (f) of subsection (1) is liable on conviction,—
 
@@ -7725,25 +7726,31 @@ For the purposes of this Act,—
   - (ii) the publication that was the subject of the offence is objectionable (within the meaning of that Act) because it does (to any extent) any or all of the things specified in [section 132A(2)(a) to (c)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314174) of that Act; and
 - (c) is a **relevant offence** as defined in [section 145A(1)](../1993/94-films-videos-and-publications-classification-act-1993.md#DLM314196) of that Act (which relates to extraterritorial jurisdiction).
 
+(7) In this section, **crime involving dishonesty** has the same meaning as in [section 2(1)](../1961/43-crimes-act-1961.md#DLM327394) of the Crimes Act 1961.
+
 1966 No 19 ss 48(7), (8), 70(6)
 
 <details><summary>Amendment history</summary>
 
 - Section 209(1)(a): amended, on 22 February 2005, by [section 42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(b): amended, on 22 February 2005, by [section 42(2)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(1)(c): amended, on 7 November 2015, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 209(1)(c): amended, on 22 February 2005, by [section 42(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(ca): inserted, on 6 March 2007, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 209(1)(cab): inserted, on 7 November 2015, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 209(1)(d): amended, on 22 February 2005, by [section 42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(e): amended, on 22 February 2005, by [section 42(1)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1)(e): amended, on 22 February 2005, by [section 42(4)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(1A): substituted, on 17 September 2008, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/68-customs-and-excise-amendment-act-no-3-2008.md) of the Customs and Excise Amendment Act (No 3) 2008 (2008 No 68).
 - Section 209(1B): inserted, on 22 February 2005, by [section 42(3)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
+- Section 209(2A): inserted, on 7 November 2015, by [section 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 209(3): amended, on 6 March 2007, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(4A): inserted, on 6 March 2007, by [section 20(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 209(5): added, on 22 February 2005, by [section 42(5)](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333751) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
 - Section 209(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 209(5)(a): amended, on 7 May 2015, by [section 4(1)](../../../secondary-legislation/pco-drafted/2015/43-land-transport-management-road-tolling-scheme-for-tauranga-eastern-link-order.md#DLM6393914) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
 - Section 209(6): replaced, on 7 May 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/43-customs-and-excise-objectionable-publications-amendment-act-2015.md) of the Customs and Excise (Objectionable Publications) Amendment Act 2015 (2015 No 43).
+- Section 209(7): inserted, on 7 November 2015, by [section 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 
 </details>
 
@@ -12785,6 +12792,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Customs and Excise Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) (2015 No 100)
 
 Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 (LI 2015/112): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/112-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md)
 
