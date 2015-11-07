@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2015
+**Version as at:** 7 November 2015
 
 **Assent:** 1 November 2007
 
@@ -14873,17 +14873,11 @@ amount, capital limitation, deduction, general limitation, general permission, i
 
 <a id="DLM1513696"></a>
 
-#### DB 45 Bribes paid to public officials
+#### DB 45 Bribes
 
 **When this section applies**
 
-(1) This section applies when—
-
-- (a) a person (**person A**) corruptly gives a bribe to another person; and
-- (b) person A gives the bribe intending to influence a public official to act, or to fail to act, in their official capacity in order to—
-  - (i) obtain or retain business for person A; or
-  - (ii) obtain an improper advantage for person A in the conduct of business; and
-- (c) the official either has or does not have the authority to act or to fail to act.
+(1) This section applies when a person (**person A**) gives or offers, or agrees to give, a bribe in the circumstances specified in [section 101](../1961/43-crimes-act-1961.md#DLM328744), [102(2)](../1961/43-crimes-act-1961.md#DLM328746), [103(2)](../1961/43-crimes-act-1961.md#DLM328748), [104(2)](../1961/43-crimes-act-1961.md#DLM328751), [105(2)](../1961/43-crimes-act-1961.md#DLM328753), [105C](../1961/43-crimes-act-1961.md#DLM328761), or [105D(1)](../1961/43-crimes-act-1961.md#DLM328779) of the Crimes Act 1961.
 
 **No deduction**
 
@@ -14891,34 +14885,25 @@ amount, capital limitation, deduction, general limitation, general permission, i
 
 **Exclusions**
 
-(3) This section does not apply if—
+(3) This section does not apply in the circumstances specified in [section 105C(3)](../1961/43-crimes-act-1961.md#DLM328761) of the Crimes Act 1961.
 
-- (a) person A gives the bribe outside New Zealand and, at the time, the bribe is not an offence under the laws of the foreign country where the principal office of the person, organisation, or other body that employs the foreign public official or for whom the official provides services is situated:
-- (b) the bribe is given wholly or mainly to ensure or expedite the performance by a foreign public official of a routine government action when the value of the benefit is small.
+**Definition**
 
-**Some definitions**
-
-(4) In this section,—
-
-**benefit**, **foreign country**, and **foreign public official** are defined in [section 105C](../1961/43-crimes-act-1961.md#DLM328761) of the Crimes Act 1961
-
-**bribe** is defined in [section 99](../1961/43-crimes-act-1961.md#DLM328730) of the Crimes Act 1961
-
-**public official** means—
-
-- (a) a member of Parliament or a Minister of the Crown; and
-- (b) a judicial officer, a law enforcement officer, or an official, as those terms are defined in [section 99](../1961/43-crimes-act-1961.md#DLM328730) of the Crimes Act 1961; and
-- (c) a foreign public official
-
-**routine government action** is defined in [section 105C](../1961/43-crimes-act-1961.md#DLM328761) of the Crimes Act 1961.
+(4) In this section, **bribe** is defined in [section 99](../1961/43-crimes-act-1961.md#DLM328730) of the Crimes Act 1961.
 
 **Link with subpart DA**
 
 (5) This section overrides the general permission.
 
-amount, benefit, bribe, business, deduction, foreign country, foreign public official, general permission, New Zealand, pay, public official, routine government action
+bribe, deduction, general permission, New Zealand
 
-2004 No 35 s [DB 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+2004 No 35 [s DB 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 45: replaced, on 7 November 2015, by [section 4](../2015/104-income-tax-amendment-act-2015.md#DLM6603508) of the Income Tax Amendment Act 2015 (2015 No 104).
+
+</details>
 
 ### Pollution control
 
@@ -93021,7 +93006,7 @@ In this Act, unless the context requires otherwise,—
 
 **beneficiary income** is defined in [section HC 6](#DLM1517263) (Beneficiary income)
 
-**benefit** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
+**benefit**
 
 **benefit fund PIE** means a defined benefit fund that—
 
@@ -93081,7 +93066,7 @@ In this Act, unless the context requires otherwise,—
 
 **branch equivalent tax debit** means a debit referred to in [section OA 6(5)](#DLM1518651) (Debits)
 
-**bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
+**bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
 **broodmare** means a broodmare that is bloodstock
 
@@ -94458,7 +94443,7 @@ In this Act, unless the context requires otherwise,—
 - (a) meets the definition of **overseas limited partnership** in [section 4](../2008/1-limited-partnerships-act-2008.md#DLM1139110) of the Limited Partnerships Act 2008; and
 - (b) is treated as a separate legal entity under the laws (other than taxation laws) of the country, territory, or jurisdiction where it is established
 
-**foreign country** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
+**foreign country** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
 **foreign crew of fishing vessels instructions** means the immigration instructions for foreign crew of fishing vessels, certified under [section 22(1)](../2009/51-immigration-act-2009.md#DLM1440613) of the Immigration Act 2009
 
@@ -94512,7 +94497,7 @@ In this Act, unless the context requires otherwise,—
 
 **foreign PIE equivalent** is defined in [section HM 3](#DLM2888706) (Foreign PIE equivalents)
 
-**foreign public official** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
+**foreign public official**
 
 **foreign source income** is defined in [section EG 1(10)](#DLM1514791) (Election to use balance date used in foreign country) for the purposes of that section
 
@@ -96598,7 +96583,7 @@ In this Act, unless the context requires otherwise,—
 
 **public entertainer** is defined in [section CW 19(3)](#DLM1513188) (Amounts derived during short-term visits) for the purposes of that section
 
-**public official** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
+**public official**
 
 **public unit trust** means—
 
@@ -96933,7 +96918,7 @@ In this Act, unless the context requires otherwise,—
 
 **rolling average value** is defined in [section EZ 4(5)](#DLM1515987) (Valuation of livestock bailed or leased as at 2 September 1992) for the purposes of that section
 
-**routine government action** is defined in [section DB 45(4)](#DLM1513696) (Bribes paid to public officials) for the purposes of that section
+**routine government action**
 
 **royalty** is defined in [section CC 9(2) and (3)](#DLM1512525) (Royalties)
 
@@ -97902,6 +97887,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **basic tax rate** paragraph (a): amended, on 1 April 2008, by [section 550(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **beneficial interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **benefit**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **benefit fund PIE**: inserted, on 1 April 2010, by [section 557(19)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **best estimate assumptions**: inserted, on 1 July 2010, by [section 557(20)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **BETA company**: repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(5)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -97913,6 +97899,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **branch equivalent loss**: amended (with effect on 30 June 2009), on 6 October 2009, by [section 557(23)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **branch equivalent method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section YA 1 **bribe**: amended, on 7 November 2015, by [section 5(2)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **building**: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -98113,6 +98100,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign attributed income** paragraph (b): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(19)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign attributed loss offsets**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(20)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **foreign corporate limited partnership**: inserted, on 1 April 2008, by [section 23(6)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section YA 1 **foreign country**: amended, on 7 November 2015, by [section 5(3)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1**foreign crew of fishing vessels instructions**: inserted, on 1 October 2014, by [section 144(17)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **foreign defined contribution scheme**: inserted, on 1 April 2014, by [section 127(10)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **foreign dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(77)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -98126,6 +98114,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **foreign investment zero-rate PIE** paragraph (a): amended, on 2 November 2012, by [section 154(16)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **foreign non-dividend income**: substituted, on 21 December 2010, by [section 132(18)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 557(81)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **foreign public official**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **foreign superannuation withdrawal**: inserted, on 1 April 2014, by [section 127(11)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **forest land emissions unit**: substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(9)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **forest land unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(82)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -98514,6 +98503,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **public authority** paragraph (b): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **public authority** paragraph (d): amended, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
 - Section YA 1 **public authority** paragraph (e): inserted, on 30 June 2012, by [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252) of the Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45).
+- Section YA 1 **public official**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **public unit trust** paragraph (a): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **public unit trust** paragraph (b)(vi): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section YA 1 **public unit trust** paragraph (b)(vii): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
@@ -98579,6 +98569,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **revenue account property** paragraph (d): added (with effect on 1 January 2009), on 29 August 2011, by [section 130(14)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **rights date**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(42)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **RMBS special purpose vehicle**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 117(25)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **routine government action**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **RSCT**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RSCT rules**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **RWT proxy**: amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(27)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -122402,6 +122393,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Income Tax Amendment Act 2015](../2015/104-income-tax-amendment-act-2015.md#DLM6603502) (2015 No 104)
 
 [Taxation (New Zealand Superannuation and Retirement Income) Act 2015](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509500) (2015 No 94)
 
