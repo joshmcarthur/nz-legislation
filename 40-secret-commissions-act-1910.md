@@ -9,15 +9,13 @@ assent: "1910-12-03"
 
 # Secret Commissions Act 1910
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/40-secret-commissions-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/40-secret-commissions-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/40-secret-commissions-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/40/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1910/40-secret-commissions-act-1910.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1910/40-secret-commissions-act-1910.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1910/40-secret-commissions-act-1910.md) · [Official version](https://www.legislation.govt.nz/act/public/1910/40/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 7 November 2015
 
 **Assent:** 3 December 1910
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Ministry of Justice.
 
@@ -37,9 +35,17 @@ In this Act, unless a contrary intention appears,—
 
 **agent** includes any person who is or has been, or desires or intends to be, employed by or acting for any other person, whether as agent, servant, broker, auctioneer, architect, solicitor, director, or in any other capacity whatever, either alone or jointly with any other person
 
+**child of any agent** includes a child of a spouse or a civil union partner or a de facto partner of an agent and in [section 5(2)](#DLM177658) **child** has a corresponding meaning
+
 **principal** includes any person by whom an agent is or has been, or intends or desires to be, employed, or for whom an agent acts or has acted, or intends or desires to act
 
 **consideration** means valuable consideration of any kind; and particularly includes discounts, commissions, rebates, bonuses, deductions, percentages, employment, payment of money (whether by way of loan, gift, or otherwise howsoever), and forbearance to demand any money or valuable thing.
+
+<details><summary>Amendment history</summary>
+
+- Section 2 **child of any agent**: inserted, on 7 November 2015, by [section 4](../2015/109-secret-commissions-amendment-act-2015.md#DLM6604108) of the Secret Commissions Amendment Act 2015 (2015 No 109).
+
+</details>
 
 <a id="DLM177655"></a>
 
@@ -142,11 +148,11 @@ Every person is guilty of an offence who, with or without authority, does on beh
 
 #### 13 Penalty on conviction
 
-Any person convicted of an offence against this Act is liable, if a corporation, to a fine not exceeding $2,000; and if any other person, to imprisonment for any period not exceeding 2 years or to a fine not exceeding $1,000.
+A person who commits an offence against this Act is liable to imprisonment for a term not exceeding 7 years.
 
 <details><summary>Amendment history</summary>
 
-- Section 13: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13: replaced, on 7 November 2015, by [section 5](../2015/109-secret-commissions-amendment-act-2015.md#DLM6604112) of the Secret Commissions Amendment Act 2015 (2015 No 109).
 
 </details>
 
@@ -187,18 +193,18 @@ No person shall in any civil or criminal proceedings be excused from answering a
 
 (3) Nothing in this section shall be so construed as to restrict in any manner the meaning of the terms **agent** or **principal** as used in this Act.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Secret Commissions Act 1910. The eprint incorporates all the amendments to the Act as at 1 July 2013. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the eprint are also included, after the principal enactment, in chronological order.
+This is an eprint of the Secret Commissions Act 1910 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about eprints and officialisation, please *see* http://www.pco.parliament.govt.nz/eprints/.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+[Secret Commissions Amendment Act 2015](../2015/109-secret-commissions-amendment-act-2015.md#DLM6604102) (2015 No 109)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
