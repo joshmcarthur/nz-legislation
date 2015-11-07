@@ -9,9 +9,9 @@ assent: "1996-04-01"
 
 # Financial Transactions Reporting Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/9-financial-transactions-reporting-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/9/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 7 November 2015
 
 **Assent:** 1 April 1996
 
@@ -757,7 +757,7 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 
 - (a) the detection, investigation, and prosecution of—
   - (i) money laundering offences; and
-  - (ii) any serious offence (within the meaning of [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961), in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that serious offence:
+  - (ii) an offence within the meaning of [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961, in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that offence:
 - (ab) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
 - (b) the enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (c) any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
@@ -772,7 +772,8 @@ then, notwithstanding that the disclosure would otherwise constitute a breach of
 
 - Section 21(1)(c): added, on 3 June 1998, by [section 4(1)](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426616) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
 - Section 21(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
-- Section 21(2)(a)(ii): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 21(2)(a)(ii): amended, on 7 November 2015, by [section 4(1)](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603308) of the Financial Transactions Reporting Amendment Act 2015 (2015 No 103).
+- Section 21(2)(a)(ii): amended, on 7 November 2015, by [section 4(2)](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603308) of the Financial Transactions Reporting Amendment Act 2015 (2015 No 103).
 - Section 21(2)(ab): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
 - Section 21(2)(b): amended, on 1 December 2009, by [section 191(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451431) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 21(2)(c): substituted, on 1 December 2009, by [section 191(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451431) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
@@ -941,7 +942,7 @@ Any information contained in a suspicious transaction report or supplied in conn
 - (a) the detection, investigation, and prosecution of offences against this Act:
 - (b) the detection, investigation, and prosecution of—
   - (i) money laundering offences; and
-  - (ii) any serious offence (within the meaning of [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961), in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that serious offence:
+  - (ii) an offence within the meaning of [section 243](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961, in any case where any property (being property that is suspected of being connected with any money laundering transaction) is suspected of being the proceeds of that offence:
 - (c) the enforcement of the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (d) any activity relating to an application for a restraining order, assets forfeiture order, or profit forfeiture order under the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (da) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
@@ -951,7 +952,8 @@ Any information contained in a suspicious transaction report or supplied in conn
 <details><summary>Amendment history</summary>
 
 - Section 28: amended, on 3 June 1998, by [section 6](../1998/46-financial-transactions-reporting-amendment-act-1998.md#DLM426618) of the Financial Transactions Reporting Amendment Act 1998 (1998 No 46).
-- Section 28(b)(ii): amended, on 1 October 2003, by [section 34](../2003/39-crimes-amendment-act-2003.md#DLM200436) of the Crimes Amendment Act 2003 (2003 No 39).
+- Section 28(b)(ii): amended, on 7 November 2015, by [section 5(1)](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603309) of the Financial Transactions Reporting Amendment Act 2015 (2015 No 103).
+- Section 28(b)(ii): amended, on 7 November 2015, by [section 5(2)](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603309) of the Financial Transactions Reporting Amendment Act 2015 (2015 No 103).
 - Section 28(c): amended, on 1 December 2009, by [section 194(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451434) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 28(d): substituted, on 1 December 2009, by [section 194(2)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451434) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 28(da): inserted, on 17 October 2009, by [section 161(2)](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141072) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (2009 No 35).
@@ -1416,7 +1418,7 @@ The Minister of Justice is not required to comply with [section 56(2)](#DLM37419
 
 #### 57 Consequential amendments to Crimes Act 1961
 
-*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM330448).*
+*Amendment(s) incorporated in the [Act(s)](../1961/43-crimes-act-1961.md#DLM327381).*
 
 <a id="DLM374196"></a>
 
@@ -1460,6 +1462,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Transactions Reporting Amendment Act 2015](../2015/103-financial-transactions-reporting-amendment-act-2015.md#DLM6603302) (2015 No 103)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
