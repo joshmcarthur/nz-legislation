@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2015
+**Version as at:** 7 November 2015
 
 **Assent:** 28 September 1993
 
@@ -4375,6 +4375,8 @@ direct that the records need not be made available for inspection or limit the i
 - (b) will enable the company to ensure that the financial statements or group financial statements of the company comply with generally accepted accounting practice (if the company is required to prepare such statements under this Act or any other enactment); and
 - (c) will enable the financial statements or group financial statements of the company to be readily and properly audited (if those statements are required to be audited).
 
+(1A) For the purpose of subsection (1), the transactions of the company include any transaction that constitutes an act of the type described in [section 105C(3)](../1961/43-crimes-act-1961.md#DLM328761) of the Crimes Act 1961.
+
 (2) The board of a company must establish and maintain a satisfactory system of control of its accounting records.
 
 (3) The accounting records must be kept—
@@ -4387,6 +4389,7 @@ direct that the records need not be made available for inspection or limit the i
 <details><summary>Amendment history</summary>
 
 - Section 194: replaced, on 1 April 2014, by [section 30](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5739987) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 194(1A): inserted, on 7 November 2015, by [section 4](../2015/97-companies-amendment-act-2015.md#DLM6602508) of the Companies Amendment Act 2015 (2015 No 97).
 
 </details>
 
@@ -9170,7 +9173,7 @@ Corporations Act 2001 s 451D (Aust)
 
 Where there have been mutual credits, mutual debts, or other mutual dealings between a company and a person who seeks or, but for the operation of this section, would seek to have a claim admitted under a deed of company arrangement,—
 
-- (a) an account must be taken of what is due from the one party to the other in respect of those credits, debts, or dealings; and
+- (a) an account must be taken of what is due from one party to the other in respect of those credits, debts, or dealings; and
 - (b) an amount due from one party must be set off against an amount due from the other party; and
 - (c) only the balance of the account may be admitted under the deed of company arrangement, or is payable to the company, as the case may be.
 
@@ -11127,7 +11130,7 @@ the liquidator may recover from the person, relative, company, or related compan
 
 (3) For the purposes of this section,—
 
-- (a) the value of a business or property includes the value of any goodwill attaching to the business or property;
+- (a) the value of a business or property includes the value of any goodwill attaching to the business or property; and
 - (b) the provisions of [section 7](#DLM320102) apply with such modifications as may be necessary to determine control of a company.
 
 (4) For the purposes of subsections (1) and (2), **specified period** means—
@@ -11703,8 +11706,8 @@ The filing of a notice under [section 294](#DLM322302) in respect of any transac
 
 (2) In determining whether a declaration should be made, varied, or revoked under [section 310K](#DLM322392), the Bank may have regard to any of the following matters:
 
-- (a) the type of transactions that may be effected through the clearing house; and
-- (b) any laws or regulatory requirements relating to the operation of that clearing house and compliance with those laws or regulatory requirements; and
+- (a) the type of transactions that may be effected through the clearing house; or
+- (b) any laws or regulatory requirements relating to the operation of that clearing house and compliance with those laws or regulatory requirements; or
 - (c) any other matters that the Bank may, in any particular case, consider appropriate.
 
 <details><summary>Amendment history</summary>
@@ -13455,7 +13458,7 @@ must, if directed to do so by the Registrar, give the document, information, or 
   - (ii) any offence under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700); or
   - (iii) a money laundering offence (within the meaning of [section 5](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009); or
   - (iv) any offence under [section 143B](../1994/166-tax-administration-act-1994.md#DLM356698) of the Tax Administration Act 1994; or
-  - (v) any serious offence (within the meaning of [section 243(1)](../1961/43-crimes-act-1961.md#DLM330289) of the Crimes Act 1961):
+  - (v) any offence that is punishable by imprisonment for a term of 5 years or more and includes any act, wherever committed, that if committed in New Zealand would constitute an offence punishable by imprisonment for a term of 5 years or more:
 - (c) the enforcement of the [Proceeds of Crime Act 1991](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/120-proceeds-of-crime-act-1991.md) or the [Criminal Proceeds (Recovery) Act 2009](../2009/8-criminal-proceeds-recovery-act-2009.md#BILL-SCDRAFT-7242):
 - (d) the enforcement of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
 - (e) the enforcement of the [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490):
@@ -13496,6 +13499,7 @@ must not disclose that document, information, or report except—
 - Section 366(1)(g): amended, on 1 May 2015, by [section 49(2)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1A): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(1B): inserted, on 1 May 2015, by [section 49(3)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
+- Section 366(1B) **law enforcement purposes** paragraph (b)(v): replaced, on 7 November 2015, by [section 5](../2015/97-companies-amendment-act-2015.md#DLM6602509) of the Companies Amendment Act 2015 (2015 No 97).
 - Section 366(2): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(3): amended, on 1 May 2015, by [section 49(4)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 366(3)(c): amended, on 1 May 2015, by [section 49(5)](../2014/46-companies-amendment-act-2014.md#DLM6144145) of the Companies Amendment Act 2014 (2014 No 46).
@@ -15965,6 +15969,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Companies Amendment Act 2015](../2015/97-companies-amendment-act-2015.md#DLM6602502) (2015 No 97)
 
 Companies (Maximum Priority Amount) Order 2015 (LI 2015/201): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/201-companies-maximum-priority-amount-order-2015.md)
 
