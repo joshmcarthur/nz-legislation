@@ -10,19 +10,17 @@ gazetted: "2001-11-06"
 
 # Customs Import Prohibition (Trout) Order 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/329/en/2007-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/329-customs-import-prohibition-trout-order-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/329/en/2015-11-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 November 2007
+**Version as at:** 8 November 2015
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
-
-This order is administered in the New Zealand Customs Service.
+This order is administered by the New Zealand Customs Service.
 
 <details><summary>Amendment history</summary>
 
-- Customs Import Prohibition (Trout) Order 2001: expired, on 8 November 2007, by [clause 3](#DLM90585).
+- Customs Import Prohibition (Trout) Order 2001: revoked (after expiring on 8 November 2007), on 8 November 2015, by [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md) of the Customs Import Prohibition (Trout) Order 2015 (LI 2015/241).
 
 </details>
 
@@ -111,18 +109,22 @@ Clerk of the Executive Council.
 
 This order, which comes into force on 8 November 2001, prohibits the importation of trout and trout products in quantities of 10 or more kilograms, or less than 10 kilograms if the goods are intended for sale, except with the consent of and subject to such conditions as may be imposed by the Minister of Conservation. The order expires at the close of 7 November 2004.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 November 2001.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Customs Import Prohibition (Trout) Order 2001. It incorporates all the amendments to the Customs Import Prohibition (Trout) Order 2001 as at 8 November 2007. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 3 September 2007. Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the Principal enactment, in chronological order.
+This is an eprint of the Customs Import Prohibition (Trout) Order 2001 that incorporates all the amendments to that order as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please see "Making online legislation official" under "Status of legislation on this site" in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Customs Import Prohibition (Trout) Order 2015 (LI 2015/241): [clause 5(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md)
+
+Customs Import Prohibition (Trout) Order 2001 (SR 2001/329): [clause 3](#DLM90585)
