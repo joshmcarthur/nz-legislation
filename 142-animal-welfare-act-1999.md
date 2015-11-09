@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-08-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 August 2015
+**Version as at:** 9 November 2015
 
 **Assent:** 14 October 1999
 
@@ -2355,6 +2355,9 @@ In considering any application for the approval of a project and in setting, var
 - (d) the harm to, or the distress felt by, the animals as a result of the manipulation, and the extent to which that harm or distress can be alleviated by any means (including, where the pain or distress cannot be held within reasonable levels, the abandonment of the manipulation or the humane destruction of animals); and
 - (e) whether the design of the experiment or demonstration is such that it is reasonable to expect that the objectives of the experiment or demonstration will be met; and
 - (f) the factors that have been taken into account in the choice of animal species; and
+- (fa) the extent to which there has been—
+  - (i) assessment of the suitability of using non-sentient or non-living alternatives in the project; and
+  - (ii) replacement of animals as subjects with suitable non-sentient or non-living alternatives; and
 - (g) whether the number of animals to be used is the minimum necessary to ensure a meaningful interpretation of the findings and the statistical validity of the findings; and
 - (h) whether adequate measures will be taken to ensure the general health and welfare of animals before, during, and after manipulation; and
 - (i) whether suitably qualified persons will be engaged in supervising and undertaking the research, testing, or teaching; and
@@ -2364,6 +2367,12 @@ In considering any application for the approval of a project and in setting, var
 - (k) whether the same animals are to be used repeatedly in successive projects, and, if so, the cumulative effect of the successive projects on the welfare of the animals; and
 - (l) whether there is a commitment to ensuring that findings of any experiment will be adequately used, promoted, or published; and
 - (m) any other matters that the committee considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 100(fa): inserted, on 9 November 2015, by [section 41(3)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174866) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM51226"></a>
 
@@ -5325,7 +5334,7 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../2008/72-policing-act-200
 
 Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-act-2005.md#DLM364675)
 
-[Animal Welfare Amendment Act 2005 (2005 No 90)](../2005/90-animal-welfare-amendment-act-2005.md#DLM360697)
+[Animal Welfare Amendment Act 2005](../2005/90-animal-welfare-amendment-act-2005.md#DLM360697) (2005 No 90)
 
 Supreme Court Act 2003 (2003 No 53): [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md)
 
