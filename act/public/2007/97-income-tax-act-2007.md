@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 16 November 2015
 
 **Assent:** 1 November 2007
 
@@ -829,6 +829,67 @@ amount, business, income, personal property
 
 ### Land
 
+<a id="DLM6662300"></a>
+
+#### CB 6A Disposal within 2 years: bright-line test for residential land
+
+**Disposal within 2 years**
+
+(1) An amount that a person derives from disposing of residential land is income of the person, if the bright-line date for the residential land is within 2 years of—
+
+- (a) the date on which the instrument to transfer the land to the person was registered––
+  - (i) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+  - (ii) under foreign laws of a similar nature to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), if the land is outside New Zealand; or
+- (b) their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
+
+**Subdivision**
+
+(2) Despite subsection (1), an amount that a person derives from disposing of residential land that results from the person subdividing other land (the **undivided land**) is income of the person if the bright-line date for the residential land is within 2 years of—
+
+- (a) the date on which the instrument to transfer the undivided land to the person was registered––
+  - (i) under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+  - (ii) under foreign laws of a similar nature to the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), if the land is outside New Zealand; or
+- (b) their date of acquisition of the undivided land, if the land is not registered as described in paragraph (a) at the bright-line date.
+
+**Leases with perpetual right of renewal**
+
+(3) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 2 years of the grant of the leasehold estate.
+
+**Contingent interest**
+
+(4) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 2 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
+
+**Exception: disposal of land by executor, administrator, or beneficiary**
+
+(5) This section does not apply to an amount that an executor or administrator described in [section FC 1(1)(a)](#DLM1516374) (What this subpart does), or a beneficiary described in section FC 1(1)(b), derives from disposing of residential land that was transferred to them on the death of a person.
+
+**Relationship with subject matter**
+
+(6) This section applies if none of [sections CB 6 to CB 12](#DLM1512414) apply.
+
+**Some definitions**
+
+(7) In this section and [section CB 16A](#DLM6663109),—
+
+**bright-line date** means, for a disposal of residential land,—
+
+- (a) the earliest of—
+  - (i) the date that the person enters into an agreement for the disposal:
+  - (ii) the date on which the person makes a gift of the residential land:
+  - (iii) the date on which the person’s residential land is compulsorily acquired under any Act by the Crown, a local authority, or a public authority:
+  - (iv) if there is a mortgage secured on the residential land, the date on which the land is disposed of by or for the mortgagee as a result of the mortgagor’s defaulting; or
+- (b) if none of paragraph (a)(i) to (iv) apply, the date on which the estate or interest in the residential land is disposed of
+
+**date of acquisition** means the latest date on which the person acquires the estate or interest in the residential land.
+
+amount, bright-line date, date of acquisition, dispose, estate, income, interest, land, mortgage, person, residential land, year
+
+<details><summary>Amendment history</summary>
+
+- Section CB 6A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 4(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567212) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
 <a id="DLM1512414"></a>
 
 #### CB 6 Disposal: land acquired for purpose or with intention of disposal
@@ -1016,7 +1077,7 @@ amount, business, dispose, income, land, year
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of [sections CB 6 to CB 12](#DLM1512414) and [CB 14](#DLM1512439); and
+- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300) and [CB 14](#DLM1512439); and
 - (b) the amount is derived in the following circumstances:
   - (i) an undertaking or scheme, which is not necessarily in the nature of a business, is carried on; and
   - (ii) the undertaking or scheme involves the development of the land or the division of the land into lots; and
@@ -1037,6 +1098,7 @@ amount, business, deduction, dispose, income, land
 
 <details><summary>Amendment history</summary>
 
+- Section CB 13(1)(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 5(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6595002) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section CB 13(2) heading: substituted, on 1 April 2008, by [section 309](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172358) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section CB 13(2): substituted, on 1 April 2008, by [section 309](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172358) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -1050,7 +1112,7 @@ amount, business, deduction, dispose, income, land
 
 (1) An amount that a person derives from disposing of land is income of the person if—
 
-- (a) the amount is not income under any of [sections CB 6 to CB 12](#DLM1512414); and
+- (a) the amount is not income under any of [sections CB 6A to CB 12](#DLM6662300); and
 - (b) the person disposed of the land within 10 years of acquiring it; and
 - (c) the total amount that they derive from its disposal is more than the cost of the land; and
 - (d) at least 20% of the excess arises from a factor, or more than 1 factor, that—
@@ -1083,6 +1145,12 @@ amount, dispose, income, land, year
 
 2004 No 35 s [CB 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section CB 14(1)(a): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 6(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6595001) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
 <a id="DLM1512439"></a>
 
 #### CB 15 Transactions between associated persons
@@ -1110,7 +1178,7 @@ amount, associated person, dispose, income, land
 
 **General rule**
 
-(1) For the purposes of this subpart, a person acquires an estate, interest, or option that is land (the **land**) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
+(1) For the purposes of this subpart except [section CB 6A](#DLM6662300), a person acquires an estate, interest, or option that is land (the **land**) on the date that begins a period in which the person has an estate or interest in, or an option to acquire, the land, alone or jointly or in common with another person.
 
 **First exception: acquisition of land by company to be formed**
 
@@ -1129,10 +1197,43 @@ company, estate, interest, land
 <details><summary>Amendment history</summary>
 
 - Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by [section 7(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047301) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CB 15B(1): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 7(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567219) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
 
 ### Exclusions for residential land
+
+<a id="DLM6663109"></a>
+
+#### CB 16A Main home exclusion for disposal within 2 years
+
+**Main home exclusion**
+
+(1) [Section CB 6A](#DLM6662300) does not apply to a person who disposes of residential land, if the land has been used predominantly, for most of the time the person owns the land, for a dwelling that was the main home for––
+
+- (a) the person; or
+- (b) a beneficiary of a trust, if the person is a trustee of the trust and––
+  - (i) a principal settlor of the trust does not have a main home; or
+  - (ii) if a principal settlor of the trust does have a main home, it is that main home which the person is disposing of.
+
+**When this section does not apply**
+
+(2) The exclusion in subsection (1) does not apply to a person who disposes of residential land if—
+
+- (a) the exclusion has been used by the person 2 or more times within the 2 years immediately preceding the bright-line date for the residential land:
+- (b) the person has engaged in a regular pattern of acquiring and disposing of residential land.
+
+**A definition**
+
+(3) In this section, **principal settlor** means, for a trust, a settlor whose settlements for the trust are the greatest or greatest equal, by market value.
+
+beneficiary, bright-line date, dispose, dwelling, land, main home, person, principal settlor, residential land, settlement, settlor, trustee, year
+
+<details><summary>Amendment history</summary>
+
+- Section CB 16A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 8(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567220) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
 
 <a id="DLM1512444"></a>
 
@@ -1343,7 +1444,7 @@ income, land
 
 #### CB 23B Land partially sold or sold with other land
 
-[Sections CB 6 to CB 23](#DLM1512414) apply to an amount derived from the disposal of land if the land is—
+[Sections CB 6A to CB 23](#DLM6662300) apply to an amount derived from the disposal of land if the land is—
 
 - (a) part of the land to which the relevant section applies:
 - (b) the whole of the land to which the relevant section applies:
@@ -1356,6 +1457,7 @@ amount, dispose, land
 <details><summary>Amendment history</summary>
 
 - Section CB 23B: inserted, on 1 April 2008, by [section 313](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172362) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 23B: amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 9(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567224) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
 
@@ -9376,7 +9478,7 @@ exempt income
 - (a) Public Trust:
 - (b) State enterprises:
 - (c) Crown Research Institutes:
-- (d) a Fund investment vehicle as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001:
+- (d) a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001:
 - (e) a company that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund).
 
 **Exclusion: mixed-ownership enterprises**
@@ -11720,7 +11822,7 @@ amount, excluded income, share-lending arrangement, share-lending collateral
 
 - (a) a portfolio investment entity other than a life fund PIE:
 - (b) the Crown as owner of the New Zealand Superannuation Fund:
-- (bb) a Fund investment vehicle, as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund):
+- (bb) a Fund investment vehicle, as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, that is treated as being wholly owned by the Crown under [section HR 4B](#DLM4035400) (Activities relating to New Zealand Superannuation Fund):
 - (bc) a company that is treated as being wholly owned by the Crown under[section HR 4B](#DLM4035400):
 - (c) a life insurer.
 
@@ -13757,6 +13859,69 @@ amount, deduction, imputation credit, pay, replacement payment, share-lending ar
 
 ### Premises or land costs
 
+<a id="DLM6663117"></a>
+
+#### DB 18A Ring-fenced allocations: disposal of residential land within 2 years
+
+**When this section applies**
+
+(1) This section applies to an amount of a person’s deductions (**bright-line deductions**) under [section DB 23](#DLM1513625), for an income year, that relate to residential land for which the person derives income solely under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land).
+
+**Basis for allocation of deductions: formula**
+
+(2) The amount of bright-line deductions allocated to an income year, including an amount that has been carried forward and allocated under subsection (4), is no more than the amount calculated by the formula—
+
+bright-line income + land net income.
+
+**Definition of items in formula**
+
+(3) In the formula,––
+
+- (a) **bright-line income** is income derived solely under [section CB 6A](#DLM6662300):
+- (b) **land net income** is the amount of net income for the year that the person would have if the only income they derived was from the disposal of land under [sections CB 6 to CB 14](#DLM1512414) (which relate to income from land).
+
+**Excess allocations: carried forward and reinstated next year**
+
+(4) Any excess deductions not allocated to the income year because of subsection (2) are carried forward and treated as––
+
+- (a) deductions under [section DB 23](#DLM1513625) that relate to residential land for which the person derives income solely under [section CB 6A](#DLM6662300); and
+- (b) allocated to the next income year.
+
+**Restriction on reinstating excess allocations: continuity for companies**
+
+(5) Despite subsection (3), the excess is not allocated to the next income year, and no deduction is allowed or allocated to any income year for the excess, if [sections IA 5](#DLM1517695) and [IP 3](#DLM1517785) (which relate to the carrying forward of tax losses for companies) would not have allowed the excess to be carried forward to that next income year in a loss balance, treating the excess as a tax loss component arising on the last day of the income year.
+
+deduction, dispose, income, income year, land, loss balance, net income, residential land, tax loss component
+
+<details><summary>Amendment history</summary>
+
+- Section DB 18A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 10(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567225) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
+<a id="DLM6663120"></a>
+
+#### DB 18AB Deduction cap: disposal of residential land within 2 years to associated persons
+
+**When this section applies**
+
+(1) This section applies to a person (**person A**) if, for an income year,—
+
+- (a) person A derives income solely under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) from disposing of residential land to an associated person; and
+- (b) person A has deductions for expenditure or loss in relation to the disposal of the land (**residential land deductions**).
+
+**Deduction cap for person A and transfer to associated person**
+
+(2) The total residential land deductions that person A is allowed are no more than the amount of income they derive under [section CB 6A](#DLM6662300) from the disposal of the land. Deductions not allowed to person A under this section are treated as expenditure that the associated person has in relation to acquiring the land.
+
+associated person, deduction, dispose, income, income year, land, person, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section DB 18AB: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 10(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567225) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
 <a id="DLM1513614"></a>
 
 #### DB 18 Transaction costs: leases
@@ -14182,11 +14347,17 @@ amount, deduction, general limitation, general permission, income, land, profit,
 
 #### DB 29 Apportionment when land acquired with other property
 
-If a person derives income under [sections CB 6 to CB 14](#DLM1512414) (which relate to the disposal of land) from the disposal of land, and the land is acquired together with other property, the cost of acquisition must be apportioned between the land and the other property.
+If a person derives income under [sections CB 6A to CB 14](#DLM6662300) (which relate to the disposal of land) from the disposal of land, and the land is acquired together with other property, the cost of acquisition must be apportioned between the land and the other property.
 
 income, land, property
 
 2004 No 35 s [FB 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DB 29: amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 11(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567231) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
 
 <a id="DLM1513647"></a>
 
@@ -46411,6 +46582,30 @@ amount, business, settlement of relationship property
 
 2004 No 35 s [FF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<a id="DLM6663126"></a>
+
+#### FB 3A Residential land
+
+**When this section applies**
+
+(1) This section applies for the purposes of [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) and [Part D](#DLM1513553) (Deductions) when residential land is transferred on a settlement of relationship property.
+
+**Transfer at cost**
+
+(2) The transfer is treated as a disposal and acquisition for an amount that equals the total cost of the residential land to the transferor at the date of transfer.
+
+**Date of acquisition**
+
+(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [section CB 6A(1)(a) or (b)](#DLM6662300).
+
+date of transfer, dispose, residential land, settlement of relationship property
+
+<details><summary>Amendment history</summary>
+
+- Section FB 3A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 12(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567232) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
 <a id="DLM1516333"></a>
 
 #### FB 3 Land acquired for certain purposes or under certain conditions
@@ -46976,9 +47171,21 @@ dispose, market value
 
 (2) The transfer of property to the surviving spouse, civil union partner, or de facto partner of the deceased person, including any intervening transfer to an executor or administrator, is treated as a transfer of property under a settlement of relationship property under [subpart FB](#DLM1516327) (Transfers of relationship property).
 
-close relative, de facto partner, settlement of relationship property, tax-base property
+**Relationship with subject matter**
+
+(3) [Section FC 9](#DLM6663140) overrides this section for certain transfers of residential land.
+
+close relative, de facto partner, residential land, settlement of relationship property, tax-base property
 
 2004 No 35 s [FI 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FC 3(3) heading: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 13(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626802) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 3(3): inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 13(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626802) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 3 list of defined terms **residential land**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 13(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626802) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
 
 <a id="DLM1516385"></a>
 
@@ -47001,7 +47208,11 @@ close relative, de facto partner, settlement of relationship property, tax-base 
   - (i) under the will or the rules governing intestacy; and
   - (ii) by the trustee’s legal obligations.
 
-close relative, net income, settlement of relationship property, tax-base property, trustee
+**Relationship with subject matter**
+
+(3) [Section FC 9](#DLM6663140) overrides this section for certain transfers of residential land.
+
+close relative, net income, residential land, settlement of relationship property, tax-base property, trustee
 
 2004 No 35 s [FI 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -47009,6 +47220,9 @@ close relative, net income, settlement of relationship property, tax-base proper
 
 - Section FC 4(1): substituted, on 6 October 2009, by [section 205(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FC 4(2): amended, on 6 October 2009, by [section 205(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section FC 4(3) heading: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 14(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626803) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 4(3): inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 14(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626803) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FC 4 list of defined terms **residential land**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 14(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626803) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section FC 4 list of defined terms **tax-base property**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 205(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178545) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -47093,6 +47307,33 @@ income year, year
 cash basis person, financial arrangement, trustee
 
 2004 No 35 s [FI 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM6663140"></a>
+
+#### FC 9 Residential land transferred to executor, administrator, or beneficiary on death of person
+
+**What this section applies to**
+
+(1) This section applies in the circumstances described in [section FC 1(1)(a) or (b)](#DLM1516374) when residential land is transferred on a person’s death and [section FC 5](#DLM1516387) does not apply.
+
+**Residential land**
+
+(2) [Section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) does not apply to the transfer of the residential land, including any intervening transfer to an executor or administrator.
+
+**Cost of residential land**
+
+(3) If the residential land is transferred to a person who disposes of it, and the person derives income, the cost of the land to the person is—
+
+- (a) the cost of the land incurred by the deceased person; and
+- (b) all other expenditure incurred by the person, the deceased person, or the administrator or executor of the deceased person, as applicable, for which no deduction has been allowed.
+
+deduction, dispose, income, land, person, residential land
+
+<details><summary>Amendment history</summary>
+
+- Section FC 9: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 15(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567235) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
 
 <a id="DLM1516396"></a>
 
@@ -51299,7 +51540,7 @@ amalgamated company, amalgamating company, amalgamation, amount, income year, pr
 
 **Revenue account property**
 
-(6) If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation. But this subsection does not apply to land that is revenue account property merely because of the 10-year rule in [sections CB 9 to CB 11](#DLM1512421)and [CB 14](#DLM1512437) (which relate to the disposal of land), in which case [section FO 17(3)](#DLM1516815) may apply.
+(6) If the property is revenue account property of the amalgamating company but not revenue account property of the amalgamated company, the consideration for the disposal and acquisition is taken as the market value of the property at the time of the amalgamation. But this subsection does not apply to land that is revenue account property merely because of the 2-year bright-line test or the 10-year rule in any of [sections CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437) (which relate to the disposal of land), in which case [section FO 17(3)](#DLM1516815) may apply.
 
 **Depreciation loss**
 
@@ -51308,6 +51549,12 @@ amalgamated company, amalgamating company, amalgamation, amount, income year, pr
 amalgamated company, amalgamating company, amortising property, amount, deduction, financial arrangement, income year, land, market value, resident’s restricted amalgamation, revenue account property, trading stock
 
 2004 No 35 ss [FE 6(1)–(3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [FE 6A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FO 10(6): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 16(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567238) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
 
 <a id="DLM1516803"></a>
 
@@ -51466,15 +51713,27 @@ acquire, adjusted tax value, amalgamated company, amalgamating company, amortisi
 
 **Disposal at market value**
 
-(2) If the land is not revenue account property of the amalgamating company, but the disposal of the land would give rise to income for the amalgamated company under any of [sections CB 6 to CB 14](#DLM1512414) (which relate to the disposal of land), the amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation.
+(2) The amalgamating company is treated as having disposed of the land to the amalgamated company at the market value of the land at the date of the amalgamation if––
 
-**Disposal of land within 10-year period**
+- (a) the land is not revenue account property of the amalgamating company, and the disposal of the land would give rise to income for the amalgamated company under any of sections [CB 6A to CB 14](#DLM6662300) (which relate to the disposal of land):
+- (b) the land is revenue account property of the amalgamating company but not merely because of the 2-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the land is, or may be, revenue account property of the amalgamated company because of the 2-year bright-line test or the 10-year rule in any of sections CB 6A, CB 9 to CB 11, and CB 14.
 
-(3) If the land is, or may be, revenue account property of the amalgamating company because of the 10-year rule in any of [sections CB 9 to CB 11](#DLM1512421)and [CB 14](#DLM1512437), and the amalgamated company disposes of the land within the 10-year period after the amalgamating company acquired it, an amount derived from the disposal is income of the amalgamated company under whichever is applicable of [sections CB 6 to CB 14](#DLM1512414).
+**Disposal of land within 2-year bright-line test or 10-year rule**
+
+(3) If the land is, or may be, revenue account property of the amalgamating company because of the 2-year bright-line test or the 10-year rule in any of sections [CB 6A](#DLM6662300), [CB 9 to CB 11](#DLM1512421), and [CB 14](#DLM1512437), and the amalgamated company disposes of the land within the relevant 2-year or 10-year period after the amalgamating company acquired it, an amount derived from the disposal is income of the amalgamated company under whichever is applicable of sections CB 6A to CB 14.
 
 amalgamated company, amalgamating company, amount, income, land, resident’s restricted amalgamation, revenue account property
 
 2004 No 35 s [FE 6(3A), (3B)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FO 17(2) heading: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(2): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(3) heading: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FO 17(3): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 17](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567239) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
 
 ### Treatment of financial arrangements between amalgamating companies
 
@@ -53803,6 +54062,66 @@ company, ownership interest
 <details><summary>Amendment history</summary>
 
 - Section GB 51: inserted, on 1 April 2015, by [section 120](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047363) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+
+</details>
+
+### **Arrangements involving residential land**
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
+<a id="DLM6663157"></a>
+
+#### GB 52 Arrangements involving residential land: companies’ shares
+
+**When this section applies**
+
+(1) This section applies when––
+
+- (a) a company owns residential land directly or indirectly for which the relevant date in [sections CB 6A(1)(a) or (b)](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) is within 2 years of a disposal of shares that paragraph (c) of this section applies to (**company residential land**); and
+- (b) residential land owned directly or indirectly by the company makes up 50% or more, by market value, of the assets of the company; and
+- (c) 50% or more of the shares in the company, by market value, are disposed of within a 12-month period, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300).
+
+**Disposal at cost, reacquisition at market**
+
+(2) The company is treated as disposing of the relevant shareholder portion of company residential land to the relevant shareholder for an amount of consideration equal to the total cost to the company of the portion, and the shareholder is treated as acquiring the portion for that total cost and then disposing of it, back to the company, for an amount of consideration equal to the market value of the portion. The company is treated as reacquiring the portion for the market value.
+
+**A definition**
+
+(3) In this section, **shareholder portion** means the proportion that the market value of the shares disposed of by a shareholder bears to the total market value of the shares in the company.
+
+company, dispose, residential land, share, shareholder
+
+<details><summary>Amendment history</summary>
+
+- Section GB 52: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+
+</details>
+
+<a id="DLM6663160"></a>
+
+#### GB 53 Arrangements involving residential land: trusts
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) the trustees of a trust own residential land directly or indirectly (**trust residential land**); and
+- (b) trust residential land makes up 50% or more, by market value, of the assets of the trust; and
+- (c) the trust’s trust deed changes, a decision-maker under the trust deed changes, or an arrangement under the trust changes, with a purpose or effect of defeating the intent and application of [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land).
+
+**Market value disposal**
+
+(2) The trustees are treated as disposing of the trust residential land affected by a change described in subsection (1)(c) for an amount of consideration equal to the market value of the land at the time of the change.
+
+amount, arrangement, dispose, land, residential land, trustee
+
+<details><summary>Amendment history</summary>
+
+- Section GB 53: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 18](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567240) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
 
@@ -63054,7 +63373,7 @@ income tax, Government Superannuation Fund, superannuation scheme, trust, truste
 
 **Fund investment vehicles**
 
-(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund, to a Fund investment vehicle as referred to in section 59A of the New Zealand Superannuation and Retirement Income Act 2001, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
+(3) The consolidation rules, continuity provisions, and other rules relating to groups of companies apply to the Crown as owner of the Fund, to a Fund investment vehicle as referred to in [section 59A](../2001/84-new-zealand-superannuation-act-2001.md#DLM6636409) of the New Zealand Superannuation and Retirement Income Act 2001, and to a company in which the Guardians of New Zealand Superannuation (the **Guardians**) hold interests for the Crown, as if—
 
 - (a) the Crown were the Fund company; and
 - (b) interests in the Fund investment vehicle or company held by the Guardians were owned by the Crown as the Fund company.
@@ -93068,6 +93387,8 @@ In this Act, unless the context requires otherwise,—
 
 **bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
+**bright-line date** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section and [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years)
+
 **broodmare** means a broodmare that is bloodstock
 
 **building**, in [subparts EE](#DLM1514489) and [EZ](#DLM1515972), does not include—
@@ -93589,6 +93910,8 @@ In this Act, unless the context requires otherwise,—
 
 **current value** is defined in [section HR 3(4)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
 
+**date of acquisition** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section and [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years)
+
 **date of transfer**, in [subpart FB](#DLM1516327) (Transfers of relationship property), and in the definitions of **year of transfer**, for property transferred under a relationship agreement, means the date on which the property was transferred
 
 **date the deposit ends**—
@@ -93741,7 +94064,7 @@ In this Act, unless the context requires otherwise,—
 
 **dispose**,—
 
-- (a) in [sections CB 6 to CB 16](#DLM1512414), [CB 18](#DLM1512448), [CB 19](#DLM1512452), [CB 21](#DLM1512458), and [CB 22](#DLM1512460) (which relate to the disposal of land), for land, includes—
+- (a) in [sections CB 6A to CB 16](#DLM6662300), [CB 18](#DLM1512448), [CB 19](#DLM1512452), [CB 21](#DLM1512458), and [CB 22](#DLM1512460) (which relate to the disposal of land), for land, includes—
   - (i) compulsory acquisition under any Act by the Crown, a local authority, or a public authority:
   - (ii) if there is a mortgage secured on the land, a disposal by or for the mortgagee as a result of the mortgagor’s defaulting under the mortgage:
 - (b) in [sections CB 24](#DLM1512468) (Disposal of timber or right to take timber), [CB 25](#DLM1512470) (Disposal of land with standing timber), [DP 10](#DLM1513997) (Cost of acquiring timber or right to take timber: other cases), [DP 11](#DLM1514001) (Cost of timber), and GC 2 (Disposals of timber rights or standing timber), includes—
@@ -93814,13 +94137,16 @@ In this Act, unless the context requires otherwise,—
 **dwelling**—
 
 - (a) means any place used predominantly as a place of residence or abode, including any appurtenances belonging to or enjoyed with the place; but
-- (b) does not include any of the following:
+- (b) does not include any of the following, in whole or part:
   - (i) a hospital:
   - (ii) a hotel, motel, inn, hostel, or boardinghouse:
   - (iii) a serviced apartment for which paid services in addition to the supply of accommodation are provided to a resident, and in relation to which a resident does not have quiet enjoyment, as that term is used in [section 38](../1986/120-residential-tenancies-act-1986.md#DLM95082) of the Residential Tenancies Act 1986:
   - (iv) a convalescent home, nursing home, or hospice:
   - (v) a rest home or retirement village, except to the extent that, in relation to a relevant place, it is, or can reasonably be foreseen to be, occupied as a person's principal place of residence for independent living:
   - (vi) a camping ground
+- (c) despite paragraph (b)(iii) and (v), for the purposes of [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years) and the definition of **residential land**—
+  - (i) includes a serviced apartment described in paragraph (b)(iii):
+  - (ii) does not include, in whole or part, a rest home or retirement village
 
 **early balance date** has the meaning given in [section YE 1(6)](#DLM1523164) (References to balance dates and years)
 
@@ -93996,14 +94322,14 @@ In this Act, unless the context requires otherwise,—
 
 **established activity** is defined in [section IZ 1(12)](#DLM1517853) (Use of specified activity net losses) for the purposes of that section
 
-**estate**, for land,—
+**estate** in relation to land, **interest** in relation to land, **estate or interest in land**, **estate in land**, **interest in land**, and similar terms––
 
-- (a) means an estate in the land, whether legal or equitable, and whether vested or contingent, in possession, reversion, or remainder; and
-- (b) includes a right, whether direct or through a trustee or otherwise, to—
-  - (i) the possession of the land:
+- (a) mean an estate or interest in the land, whether legal or equitable, and whether vested or contingent, in possession, reversion, or remainder; and
+- (b) include a right, whether direct or through a trustee or otherwise, to—
+  - (i) the possession of the land (for example: a licence to occupy, as that term is defined in [section 121A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952):
   - (ii) the receipt of the rents or profits from the land:
   - (iii) the proceeds of the disposal of the land; and
-- (c) does not include a mortgage
+- (c) do not include a mortgage
 
 **estimated residual market value**,—
 
@@ -94175,6 +94501,11 @@ In this Act, unless the context requires otherwise,—
   - (ix) become entitled to a rental, royalty, or other consideration of whatever nature calculated by reference to the profits, however, measured, from petroleum or a listed industrial mineral, as applicable, from the permit area of the farm-out party's permit:
 - (b) is defined in [section CZ 8(2)](#DLM1513516) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section:
 - (c) is defined in [section DZ 5(6)](#DLM1514215) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
+
+**farmland** means land that––
+
+- (a) is being worked in the farming or agricultural business of the land’s owner:
+- (b) because of its area and nature, is capable of being worked as a farming or agricultural business
 
 **FBT** has the same meaning as **fringe benefit tax**
 
@@ -94978,7 +95309,7 @@ In this Act, unless the context requires otherwise,—
 - (c) in [sections DB 6](#DLM1513584) (Interest: not capital expenditure), [DB 7](#DLM1513586) (Interest: most companies need no nexus with income), and [DB 8](#DLM1513590) (Interest: money borrowed to acquire shares in group companies),—
   - (i) includes expenditure incurred under the financial arrangements rules or the old financial arrangements rules; and
   - (ii) does not include interest to which [section DB 1(1)(e)](#DLM1513572) (Taxes, other than GST, and penalties) applies:
-- (d) for land, has the same meaning as **estate**
+- (d) in relation to land, **interest in land**, **estate or interest in land**, and similar terms are defined under the definition of **estate**
 
 **interest expenditure** is defined in [section DG 5](#DLM5494514) (Meaning and treatment of interest expenditure for this subpart) for the purposes of [subpart DG](#DLM5494500) (Expenditure related to use of certain assets)
 
@@ -95396,6 +95727,11 @@ In this Act, unless the context requires otherwise,—
 **MACA** means **Maori authority credit account**
 
 **main deposit** is defined in [section EH 36](#DLM1514902) (Other definitions)
+
+**main home** means, for a person, the 1 dwelling—
+
+- (a) that is mainly used as a residence by the person (a **home**); and
+- (b) with which the person has the greatest connection, if they have more than 1 home
 
 **main income equalisation account** is defined in [section EH 36](#DLM1514902) (Other definitions)
 
@@ -96464,6 +96800,8 @@ In this Act, unless the context requires otherwise,—
 
 **principal caregiver** is defined in [section MC 10](#DLM1518492) (Principal caregiver) for the purposes of the child tax credit, WFF tax credit, in-work tax credit, and parental tax credit
 
+**principal settlor** is defined in [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years) for the purposes of that section
+
 **private domestic worker** means a person employed by any other person if—
 
 - (a) the employer is the occupier, or 1 of the occupiers, of a dwellinghouse or other premises used exclusively for residential purposes; and
@@ -96824,6 +97162,16 @@ In this Act, unless the context requires otherwise,—
 - (a) is defined in [section RE 2(1)](#DLM1520194) (Resident passive income); and
 - (b) unless the context otherwise requires, includes RWT required to be withheld under the RWT rules
 
+**residential land**,—
+
+- (a) means—
+  - (i) land that has a dwelling on it:
+  - (ii) land for which the owner has an arrangement that relates to erecting a dwelling:
+  - (iii) bare land that may be used for erecting a dwelling under rules in the relevant operative district plan; but
+- (b) does not include land that is—
+  - (i) used predominantly as business premises:
+  - (ii) farmland
+
 **residential mortgage backed security** means a security that is backed by New Zealand-originated first mortgages on New Zealand residential property
 
 **residential purposes** is defined in [section CB 18(3)](#DLM1512448) (Residential exclusion from [section CB 14](#DLM1512437)) for the purposes of that section
@@ -97028,7 +97376,13 @@ In this Act, unless the context requires otherwise,—
 - (a) means—
   - (i) an act or failure to act on the part of a person that has the effect of making the person a settlor; or
   - (ii) a transaction or series of transactions that a person enters into and that has the effect of making the person a settlor; and
-- (b) includes a settlement that a person is treated as making because the person is treated as being a settlor of the settlement
+- (b) includes a settlement that a person is treated as making because the person is treated as being a settlor of the settlement; but
+- (c) in the definition of **principal settlor** in [section CB 16A(3)](#DLM6663109) (Main home exclusion for disposal within 2 years), does not include either services provided to a trust for less than market value, or a transfer of value except if that value is transferred by 1 or more of the following:
+  - (i) a beneficiary:
+  - (ii) a trustee:
+  - (iii) a person with power of appointment or removal of trustees:
+  - (iv) a person with a contingent interest in the trust property, in the case that the trust fails:
+  - (v) a decision-maker under the trust
 
 **settlement of relationship property** is defined in [section FB 1(3)](#DLM1516328) (What this subpart does) for the purposes of [subpart FB](#DLM1516327) (Transfers of relationship property)
 
@@ -97124,6 +97478,8 @@ In this Act, unless the context requires otherwise,—
 - (c) does not include an owner of a look-through company or a person who has a look-through interest for a look-through company
 
 **shareholder FDP ratio** is defined in [section OC 39](#DLM1519085) (Meaning of shareholder FDP ratio) for the purposes of [sections OC 23](#DLM1519014) and [OC 36](#DLM1519058) (which relate to FDP credits and debits)
+
+**shareholder portion** is defined in [section GB 52](#DLM6663157) (Arrangements involving residential land: companies’ shares) for the purposes of that section
 
 **shares of the same class** means any 2 or more shares of a company—
 
@@ -97623,7 +97979,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) includes anything acquired for the purposes of manufacture or disposal:
   - (iii) includes livestock:
   - (iv) includes timber or a right to take timber:
-  - (v) includes land whose disposal would produce income under any of [sections CB 6 to CB 15](#DLM1512414) (which relate to income from land):
+  - (v) includes land whose disposal would produce income under any of [sections CB 6A to CB 15](#DLM6662300) (which relate to income from land):
   - (vi) includes any thing for which expenditure is incurred and which would be trading stock if possession of it were taken:
   - (vii) does not include a financial arrangement to which the financial arrangements rules or the old financial arrangements rules apply:
 - (c) for the purposes of [section GC 1](#DLM1517069) (Disposals of trading stock at below market value), has an expanded meaning as set out in section GC 1(4):
@@ -97678,7 +98034,7 @@ In this Act, unless the context requires otherwise,—
 - (e) [subpart HC](#DLM1517249) (Trusts):
 - (f) [subpart HZ](#DLM1517678) (Terminating provisions):
 - (g) [sections LE 4](#DLM1518036), [LE 5](#DLM1518038), [LF 2](#DLM1518068), [LF 3](#DLM1518070), and [LO 2](#DLM1518263) (which relate to tax credits for beneficiary minors):
-- (h) [sections 59](../1994/166-tax-administration-act-1994.md#DLM351597) and [93B](../1994/166-tax-administration-act-1994.md#DLM1264858) of the Tax Administration Act 1994
+- (h) [sections 43B](../1994/166-tax-administration-act-1994.md#DLM6661704), [59](../1994/166-tax-administration-act-1994.md#DLM351597), and [93B](../1994/166-tax-administration-act-1994.md#DLM1264858) of the Tax Administration Act 1994
 
 **trustee**,—
 
@@ -97900,6 +98256,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **branch equivalent method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **bribe**: amended, on 7 November 2015, by [section 5(2)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
+- Section YA 1 **bright-line date**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **building**: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -97970,6 +98327,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **CTR ratio**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **CTRA**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **date of acquisition**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(3)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **day of final decision**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(12)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -97987,6 +98345,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **development**: amended, on 1 April 2008, by [section 550(10)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **development investments**: repealed (with effect on 1 April 2013 and applying for the 2013–14 and later income years), on 17 July 2013, by [section 98(15)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **direct income interest**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(42)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **dispose** paragraph (a): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(4)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **dispose** paragraph (c): amended, on 1 April 2014, by [section 127(7)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **dispose** paragraph (e): amended, on 1 April 2014, by [section 127(7)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **dispose** paragraph (g): amended, on 1 April 2008, by [section 23(4)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -98001,6 +98360,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **dividend** paragraph (f): added (with effect on 1 April 2008), on 7 December 2009, by [section 118(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **donee organisation**: inserted, on 6 January 2010, by [section 557(45)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **dwelling**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(11)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **dwelling** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **dwelling** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(5)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **early life regime application day**: inserted, on 1 July 2010, by [section 557(46)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **effective look-through interest**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(12)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **election commencement year**: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 154(8)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -98045,6 +98406,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **equity instrument**: inserted, on 1 April 2008, by [section 550(14)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ESCT**: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(58)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **ESCT rate threshold amount**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(59)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **estate**: replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(6)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **ETS unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 557(60)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(61)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excess credit amount**: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(17)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -98066,6 +98428,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **family plus**: repealed, on 1 April 2008, by [section 550(17)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **family support**: repealed, on 1 April 2008, by [section 550(18)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **farm-out arrangement**: replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **farmland**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(7)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **FDP rules**: substituted (with effect on 30 June 2009), on 6 October 2009, by [section 557(70)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **FDP rules** paragraph (d): repealed (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 98(18)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **FIF net loss**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(18)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -98184,6 +98547,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **interest** paragraph (d): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(8)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **interest expenditure**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(20)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **internal software development**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **internal software development controller**: inserted, on 1 April 2008, by [section 550(25)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -98260,6 +98624,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **loss** paragraph (c): replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(24)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **loss-attributing qualifying company**: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(28)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **loss balance**: substituted (with effect on 1 April 2008), on 7 December 2009, by [section 118(13)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **main home**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(9)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **major shareholder** paragraph (c): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(19)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **major shareholder** paragraph (c): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 130(10)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **major shareholder** paragraph (d): amended, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(19)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -98486,6 +98851,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **present value (gross)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **present value (net)**: inserted, on 1 July 2010, by [section 557(168)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **principal caregiver**: amended, on 1 April 2008, by [section 550(49)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **principal settlor**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(10)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **private use**: replaced (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(33)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **profit distribution plan**: inserted (with effect on 1 October 2012), on 2 November 2012, by [section 154(31)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **profit participation policy**: inserted, on 1 July 2010, by [section 557(169)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -98552,6 +98918,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **resident group member**: amended (with effect on 30 June 2009), on 29 August 2011 (applying for income years beginning on or after 1 July 2009), by [section 130(8)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident in Australia**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident mining operator**: repealed, on 1 April 2014, by [section 127(47)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **residential land**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(11)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **residential mortgage backed security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(184)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **residual expenditure** paragraph (b)(i): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(48)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residual income tax** paragraph (b)(iiib): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -98589,6 +98956,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **secured amounts**: substituted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(40)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **separated person**: amended, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(13)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **settlement**: amended (with effect on 4 September 2010), on 27 February 2014, by [section 127(50)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section YA 1 **settlement** paragraph (b): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(a)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **settlement** paragraph (c): inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(12)(b)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **settlor**: amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(41)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **settlor** paragraph (a): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(51)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **settlor** paragraph (c): added, on 1 April 2010, by [section 557(196)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -98605,6 +98974,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **shareholder base income**: inserted, on 1 July 2010, by [section 557(201)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **shareholder-employee** paragraph (b)(ii): amended, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(42)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **shareholder-employee** paragraph (c): added, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(42)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **shareholder portion**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(13)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **significant capital activity**: amended (with effect on 1 April 2011 and applying for the 2011–12 and later income years), on 17 July 2013, by [section 98(40)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section YA 1 **significant financial hardship**: repealed, on 1 April 2011, by [section 117(27)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
@@ -98652,14 +99022,16 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **tracking account**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(212)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **tracking associate**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(213)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **trading stock** paragraph (b): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section YA 1 **trading stock** paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **trading stock** paragraph (b)(v): amended (with effect on 1 October 2015), on 16 November 2015, by [section 19(14)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **trading stock** paragraph (c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(214)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **trading stock** paragraph (c): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(28)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **trading transaction**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **transaction shares**: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 117(29)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **transfer**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(45)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **transfer of value** paragraph (b)(ii): amended (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 132(46)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **transitional period**: inserted, on 1 April 2008, by [section 550(66)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **trust rules** paragraph (a): repealed, on 1 April 2011, by [section 117(30)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **trust rules** paragraph (h): replaced (with effect on 1 October 2015), on 16 November 2015, by [section 19(15)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section YA 1 **turnover**: amended, on 1 April 2008, by [section 23(14)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **UFTC**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(215)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **UFTC accounting period**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(216)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -122393,6 +122765,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 1](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567210)
 
 [Income Tax Amendment Act 2015](../2015/104-income-tax-amendment-act-2015.md#DLM6603502) (2015 No 104)
 
