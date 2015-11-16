@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2015-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2015-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2015
+**Version as at:** 16 November 2015
 
 **Assent:** 20 December 1994
 
@@ -513,6 +513,8 @@ and ends at the expiry of the day that, in relation to the deferrable tax, is th
 
 **proceedings** means proceedings commenced before a hearing authority under [Part 8](#DLM355624) or [Part 8A](#DLM355922); and includes a document that a tax law requires to be filed with a hearing authority, or to be served on a person, in connection with the proceedings
 
+**professional trustee**, in [section 43B](#DLM6661704), means a person whose profession, employment, or business is or includes acting as a trustee or investing money on behalf of others
+
 **promoter** is defined in [section 141EC](#DLM356481)
 
 **property**, in [section 90](#DLM353323), has the same meaning as in paragraph (b) of the definition of that term in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
@@ -1003,6 +1005,7 @@ under the tax law
 - Section 3(1) **prescribed**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **primary employment earnings**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **proceedings**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(46)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **professional trustee**: inserted, on 16 November 2015, by [section 20](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6626808) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 - Section 3(1) **promoter**: inserted, on 7 September 2010, by [section 126(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 3(1) **property**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **property**: amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(e)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -5593,6 +5596,45 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 43A(6)(b)(i): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(6)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+
+</details>
+
+<a id="DLM6661704"></a>
+
+#### 43B Non-active trusts may be excused from filing returns
+
+(1) A trustee of a trust is not required to furnish a return of income for the trust for a tax year if—
+
+- (a) throughout that tax year; the trust is—
+  - (i) a non-active trust; and
+  - (ii) a complying trust as described in [section HC 10](../2007/97-income-tax-act-2007.md#DLM1517274) of the Income Tax Act 2007; and
+- (b) a trustee of the trust has made and furnished to the Commissioner, in a form approved by the Commissioner,—
+  - (i) a declaration that the trust is a non-active trust, and that it will notify the Commissioner if it stops being a non-active trust; and
+  - (ii) a statement of such other matters as the Commissioner may require; and
+- (c) the trust has not since the making of the declaration stopped being a non-active trust.
+
+(2) For the purposes of this section, a trust is a non-active trust for a tax year if, throughout that tax year, the trustee of the trust—
+
+- (a) has not derived or been deemed to have derived any income; and
+- (b) has no deductions; and
+- (c) has not been a party to or perpetuated or continued with any transactions with assets of the trust which, during the tax year,—
+  - (i) give rise to income in any person’s hands; or
+  - (ii) give rise to fringe benefits to any employee or to any former employee.
+
+(3) In determining whether a trust complies with the requirements of subsection (2), no account shall be taken of any—
+
+- (a) reasonable fees paid to professional trustees to administer the trust; or
+- (b) bank charges or other minimal administration costs totalling not more than $200 in the tax year; or
+- (c) interest earned on trust assets in any bank account during the tax year, to the extent to which the total interest does not exceed $200; or
+- (d) insurance, rates, and other expenditure incidental to the occupation of a dwelling owned by the trust and incurred by the beneficiaries of the trust.
+
+(4) Where at any time any paragraph of subsection (2) ceases to apply to a trust for which a declaration under this section has been made, a trustee of the trust must notify the Commissioner that the trust has ceased to be a non-active trust.
+
+(5) Despite subsection (1), trustees of a non-active trust shall furnish a return of income if required by the Commissioner to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 43B: inserted, on 16 November 2015, by [section 21](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567269) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
 
 </details>
 
@@ -21853,6 +21895,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 2](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567268)
 
 [Tax Administration Amendment Act 2015](../2015/83-tax-administration-amendment-act-2015.md#DLM6581600) (2015 No 83)
 
