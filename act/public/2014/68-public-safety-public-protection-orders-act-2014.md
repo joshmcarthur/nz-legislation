@@ -9,11 +9,19 @@ assent: "2014-12-11"
 
 # Public Safety (Public Protection Orders) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2014-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/68-public-safety-public-protection-orders-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/68/en/2015-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 November 2015
 
 **Assent:** 11 December 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Corrections.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -215,11 +223,24 @@ This Act binds the Crown.
 - (d) the person—
   - (i) has arrived in New Zealand within 6 months of ceasing to be subject to any sentence, supervision conditions, or order imposed on the person for a serious sexual or violent offence by an overseas court; and
   - (ii) has, since that arrival, been in New Zealand for less than 6 months; and
-  - (iii) resides or intends to reside in New Zealand.
+  - (iii) resides or intends to reside in New Zealand; or
+- (e) the person—
+  - (i) has committed a serious sexual or violent offence; and
+  - (ii) in respect of that offence,—
+    - (A) has been determined to be a returning prisoner under the [Returning Offenders (Management and Information) Act 2015](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660002); or
+    - (B) is a returning offender to whom [subpart 3](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660097) of Part 2 of that Act applies; and
+  - (iii) is subject to release conditions under the [Returning Offenders (Management and Information) Act 2015](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660002).
 
 (2) For the purposes of this Act, a person meets the threshold for a public protection order if the person meets the threshold at the time that the chief executive applies for that order against the person.
 
 (3) In this section, **extended supervision order** means an order imposed, whether before, on, or after the commencement of this section, under [section 107I](../2002/10-parole-act-2002.md#DLM139630) of the Parole Act 2002 on a person who was an eligible offender (within the meaning of [section 107C(1)](../2002/10-parole-act-2002.md#DLM139611) of that Act) because the person had been sentenced to imprisonment for a relevant offence (within the meaning of that section) that is also a serious sexual or violent offence (within the meaning of [section 3](#DLM4751022)).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(d)(iii): amended, on 18 November 2015, by [section 36(2)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660105) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+- Section 7(1)(e): inserted, on 18 November 2015, by [section 36(3)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660105) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+
+</details>
 
 <a id="DLM4751101"></a>
 
@@ -2194,8 +2215,6 @@ A person is not a person under control or supervision within the meaning of [sec
 
 > - (bb) being subject to a public protection order made under the Public Safety (Public Protection Orders) Act 2014, escapes from the residence in which he or she is required to stay under that Act; or
 
-.
-
 2014-12-12
 
 [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381)
@@ -2212,8 +2231,6 @@ A person is not a person under control or supervision within the meaning of [sec
 
 > - (ca) by a person who is a respondent to an application under the Public Safety (Public Protection Orders) Act 2014, or who is subject to an order under that Act, in respect of an application under that Act; or
 
-.
-
 2014-12-12
 
 [Legal Services Act 2011](../2011/4-legal-services-act-2011.md#DLM3142702)
@@ -2228,13 +2245,11 @@ A person is not a person under control or supervision within the meaning of [sec
 
 (2) In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), under the heading *“Police records”*, items relating to protection orders and restraining orders, paragraph (d), after “conditions”, insert “; or”.
 
-(3) In [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)5, under the heading *“Police records”*, items relating to protection orders and restraining orders, after paragraph (d), insert:
+(3) In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), under the heading *“Police records”*, items relating to protection orders and restraining orders, after paragraph (d), insert:
 
 > - (e) a public protection order, a prison detention order, or a protective supervision order under the Public Safety (Public Protection Orders) Act 2014
 
-.
-
-(4) In [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)5, under the heading *“Police records”*, items relating to protection orders and restraining orders, replace “offender's sentence and any post-sentence conditions” with “offender's sentence, any post-sentence conditions, or any order under the Public Safety (Public Protection Orders) Act 2014”.
+(4) In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), under the heading *“Police records”*, items relating to protection orders and restraining orders, replace “offender's sentence and any post-sentence conditions” with “offender's sentence, any post-sentence conditions, or any order under the Public Safety (Public Protection Orders) Act 2014”.
 
 2014-12-12
 
@@ -2264,13 +2279,9 @@ After [section 25(1)(ad)](../2004/50-corrections-act-2004.md#DLM295424), insert:
 
 > - (ae) to supervise persons released subject to a protective supervision order under the Public Safety (Public Protection Orders) Act 2014 and to ensure that the requirements included in the order are complied with:
 
-.
-
 After [section 65(2)(ab),](../2004/50-corrections-act-2004.md#DLM295481) insert:
 
 > - (ac) a prisoner is the subject of an application for a public protection order under the Public Safety (Public Protection Orders) Act 2014; or
-
-.
 
 <a id="DLM4751280"></a>
 
@@ -2279,8 +2290,6 @@ After [section 65(2)(ab),](../2004/50-corrections-act-2004.md#DLM295481) insert:
 In [section 16](../1989/106-crimes-of-torture-act-1989.md#DLM192871), definition of **place of detention**, after paragraph (f), insert:
 
 > - (fa) a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014:
-
-.
 
 <a id="DLM4751281"></a>
 
@@ -2291,8 +2300,6 @@ In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-
 In [section 45(1](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090)), definition of **institution**, after paragraph (b), insert:
 
 > - (c) a residence established under section 114 of the Public Safety (Public Protection Orders) Act 2014
-
-.
 
 In [section 45(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090), definition of **superintendent**, paragraph (b), after “that institution”, insert “; and”.
 
@@ -2312,20 +2319,20 @@ After [section 48(1)(d)(iii)](../1992/46-mental-health-compulsory-assessment-and
 
 > - (iv) in the case of a person subject to a public protection order under the Public Safety (Public Protection Orders) Act 2014, the date on which that order is cancelled.
 
-**Legislative history**
+**Reprints notes**
 
-2012-09-18 Introduction (Bill 68–1)
+### 1 General
 
-2013-09-18 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Public Safety (Public Protection Orders) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-04-15 Reported from Justice and Electoral Committee (Bill 68–2)
+### 2 Legal status
 
-2014-11-26 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-12-02 Committee of the whole House (Bill 68–3)
+### 3 Editorial and format changes
 
-2014-12-04 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-12-11 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Corrections.
+Returning Offenders (Management and Information) Act 2015 (2015 No 112): [section 36](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660105)
