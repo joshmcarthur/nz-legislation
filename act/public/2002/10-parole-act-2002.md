@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Parole Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2015-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/10-parole-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/10-parole-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/10-parole-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/10/en/2015-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 September 2015
+**Version as at:** 18 November 2015
 
 **Assent:** 5 May 2002
 
@@ -3167,13 +3167,18 @@ This Part—
 - (b) is a person who—
   - (i) has arrived in New Zealand within 6 months of ceasing to be subject to any sentence, supervision conditions, or order imposed on the person for a relevant offence by an overseas court; and
   - (ii) has, since that arrival, been in New Zealand for less than 6 months; and
-  - (iii) resides or intends to reside in New Zealand.
+  - (iii) resides or intends to reside in New Zealand; or
+- (c) has been convicted of a relevant offence and in respect of that offence has been determined to be a returning prisoner under the [Returning Offenders (Management and Information) Act 2015](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660002):
+- (d) is a person to whom [subpart 3](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660097) of Part 2 of the Returning Offenders (Management and Information) Act 2015 applies.
 
 (2) To avoid doubt, and to confirm the retrospective application of this provision, despite any enactment or rule of law, an offender may be an eligible offender even if he or she committed a relevant offence, was most recently convicted, or became subject to release conditions or an extended supervision order before this Part and any amendments to it came into force.
 
 <details><summary>Amendment history</summary>
 
 - Section 107C: replaced, on 12 December 2014, by [section 8](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010222) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107C(1)(b)(iii): amended, on 18 November 2015, by [section 35(2)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+- Section 107C(1)(c): inserted, on 18 November 2015, by [section 35(3)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+- Section 107C(1)(d): inserted, on 18 November 2015, by [section 35(3)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
 
 </details>
 
@@ -3220,7 +3225,8 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
   - (i) the sentence expiry date of the sentence to which the offender is subject that has the latest sentence expiry date, regardless of whether that sentence is for a relevant offence; and
   - (ii) the date on which the offender ceases to be subject to any release conditions; or
 - (b) where the offender is subject to an extended supervision order, at any time before the expiry of the order; or
-- (c) where the offender is a person described in [section 107C(1)(b)](#DLM139611), at any time within 6 months of the person’s arrival in New Zealand.
+- (c) where the offender is a person described in [section 107C(1)(b)](#DLM139611), at any time within 6 months of the person’s arrival in New Zealand; or
+- (d) where the offender is a person described in [section 107C(1)(c) or (d)](#DLM139611), at any time before the end of the period for which the offender is subject to release conditions under the [Returning Offenders (Management and Information) Act 2015](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660002).
 
 (2) An application under this section must be accompanied by a report by a health assessor (as defined in [section 4](9-sentencing-act-2002.md#DLM135350) of the Sentencing Act 2002).
 
@@ -3239,6 +3245,8 @@ In this Part, **sentencing court**, in relation to an offender, means the High C
 
 - Section 107F: inserted, on 7 July 2004, by [section 11](../2004/67-parole-extended-supervision-amendment-act-2004.md#DLM304079) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 107F(1): replaced, on 12 December 2014, by [section 11(1)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
+- Section 107F(1)(c): amended, on 18 November 2015, by [section 35(4)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
+- Section 107F(1)(d): inserted, on 18 November 2015, by [section 35(5)](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104) of the Returning Offenders (Management and Information) Act 2015 (2015 No 112).
 - Section 107F(2): replaced, on 12 December 2014, by [section 11(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107F(2A): inserted, on 12 December 2014, by [section 11(2)](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010226) of the Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69).
 - Section 107F(3): added, on 1 October 2007, by [section 57](../2007/28-parole-amendment-act-2007.md#DLM411425) of the Parole Amendment Act 2007 (2007 No 28).
@@ -4678,6 +4686,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Returning Offenders (Management and Information) Act 2015 (2015 No 112): [section 35](../2015/112-returning-offenders-management-and-information-act-2015.md#DLM6660104)
 
 [Parole Amendment Act 2015](../2015/4-parole-amendment-act-2015.md#DLM4769537) (2015 No 4)
 
