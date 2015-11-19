@@ -9,9 +9,9 @@ assent: "1993-08-17"
 
 # Electoral Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/87-electoral-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/87-electoral-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/87-electoral-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/87/en/2015-11-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 19 November 2015
 
 **Assent:** 17 August 1993
 
@@ -1249,7 +1249,7 @@ A delegation under [section 20C](#DLM308168) may be revoked at will by—
 - (a) that is not yet in being; or
 - (b) in respect of which a roll has not been compiled.
 
-(10) All appointments made under [section 22](#DLM308175) as repealed on 1 July 2012 by [section 31](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367644) of the Electoral (Administration) Act 2011 and in force at the close of 30 June 2012 continue on and after 1 July 2012, and may be amended, revoked, or revoked and replaced, as if they had been made under this section.
+(10) All appointments made under [section 22](#DLM308175) as repealed on 1 July 2012 by [section 31](../2011/57-electoral-administration-amendment-act-2011.md#DLM3367644) of the Electoral (Administration) Amendment Act 2011 and in force at the close of 30 June 2012 continue on and after 1 July 2012, and may be amended, revoked, or revoked and replaced, as if they had been made under this section.
 
 1956 No 107 s 7A; 1986 No 124 [s 32(1)](../1986/124-state-owned-enterprises-act-1986.md#DLM98437)
 
@@ -1909,7 +1909,7 @@ he or she shall, on the date on which his or her election is so given to his or 
 - (a) come into office as the member of Parliament for that electoral district on the day after the day of the return of that writ; and
 - (b) vacate that office at the close of polling day at the next general election.
 
-(2) Where any person whose name is entered on a party list submitted pursuant to [section 127](#DLM309429), is declared by the Electoral Commission to be elected as a member of Parliament, the person shall, subject to this Act,—
+(2) Where any person whose name is entered on a party list submitted pursuant to [section 127](#DLM309429) is declared by the Electoral Commission to be elected as a member of Parliament, the person shall, subject to this Act,—
 
 - (a) come into office on the date after the date of the return made by the Electoral Commission pursuant to [section 193](#DLM310045); and
 - (b) vacate that office at the close of polling day at the next general election.
@@ -1944,7 +1944,7 @@ he or she shall, on the date on which his or her election is so given to his or 
 - (f) if he or she resigns his or her seat by signing a written notice that is addressed and delivered to the Speaker; or
 - (g) if on an election petition the High Court or Court of Appeal declares his or her election void; or
 - (h) if he or she dies; or
-- (i) if he or she becomes mentally disordered, as provided in [section 56](#DLM308554); or
+- (i) if he or she becomes mentally disordered, as provided in [section 56](#DLM308554).
 - (j) *\[Repealed\]*
 
 (2) Notwithstanding anything in subsection (1)(c), where a member of Parliament marries a person who is a subject or citizen of a foreign State or Power and the laws of that foreign State or Power confer on that member of Parliament by reason of that marriage, citizenship of that foreign State or Power or the rights, privileges, or immunities of a subject or citizen of that foreign State or Power, the seat of a member of Parliament shall not become vacant by reason only of the marriage.
@@ -2369,7 +2369,7 @@ The Electoral Commission shall refuse an application for the registration of a p
 - (b) to notify the Electoral Commission of any changes in the address for service of correspondence; and
 - (c) to notify the Electoral Commission whenever a new secretary of the party is appointed; and
 - (d) to notify the Electoral Commission if the number of current financial members of the party who are eligible to enrol as electors falls below 500; and
-- (e) subject to subsection (4), to notify the Electoral Commission by way of a declaration in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957 whenever there is any change in the details recorded in the Register of Political Parties in respect of the party under subsection (1)(a)(iii); and
+- (e) subject to subsection (4), to notify the Electoral Commission by way of a declaration in the manner provided by [section 9](../1957/88-oaths-and-declarations-act-1957.md#DLM314584) of the Oaths and Declarations Act 1957 whenever there is any change in the details recorded in the Register of Political Parties in respect of the party under subsection (1)(a)(iii).
 - (f) *\[Repealed\]*
 
 (4) *\[Repealed\]*
@@ -8166,7 +8166,7 @@ In this Part, unless the context otherwise requires,—
 - (a) a party secretary:
 - (b) a candidate:
 - (c) a registered promoter:
-- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,500 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
+- (d) an unregistered promoter who does not incur advertising expenses exceeding $12,600 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) in relation to election advertisements published during the regulated period.
 
 (2) The amount in subsection (1)(d) is inclusive of goods and services tax.
 
@@ -8177,7 +8177,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 204B: inserted, on 1 January 2011, by [section 7](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926341) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 204B(1)(d): amended, on 1 July 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 204B(1)(d): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
 
 </details>
 
@@ -8265,7 +8265,7 @@ In this Part, unless the context otherwise requires,—
 
 (7) A person who wilfully contravenes any of subsections (1) to (6) is guilty of an illegal practice.
 
-1993 No 87 s 221(2)(b), (3)(b), (4) (pre-January 2011)
+1993 No 87 s 221(2)(b), (3)(b), (4) (pre-1 January 2011)
 
 <details><summary>Amendment history</summary>
 
@@ -8708,7 +8708,7 @@ Every person is guilty of—
 (1) The total election expenses of a candidate in respect of any regulated period must not exceed—
 
 - (a) $26,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a general election; and
-- (b) $52,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
+- (b) $52,200 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)), in the case of a candidate at a by-election.
 
 (2) The amounts in subsection (1) are inclusive of goods and services tax.
 
@@ -8717,8 +8717,8 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 205C: substituted, on 1 January 2011, by [section 8](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926387) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 205C(1)(a): amended, on 1 July 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
-- Section 205C(1)(b): amended, on 1 July 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 205C(1)(a): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
+- Section 205C(1)(b): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
 
 </details>
 
@@ -9137,7 +9137,7 @@ Every person is guilty of—
 
 (1) If a party is listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed—
 
-- (a) $1,109,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
+- (a) $1,111,000 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)); and
 - (b) $26,100 (or such other amount as is prescribed by the Governor-General by Order in Council under [section 266A](#DLM3491607)) for each electoral district contested by a candidate for the party.
 
 (2) If a party is not listed in the part of the ballot paper that relates to the party vote, the total election expenses of that party in respect of any regulated period must not exceed $26,100 for each electoral district contested by a candidate for the party.
@@ -9149,9 +9149,9 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206C: substituted, on 1 January 2011, by [section 12](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM2926410) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206C(1)(a): amended, on 1 July 2015, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
-- Section 206C(1)(b): amended, on 1 July 2015, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
-- Section 206C(2): amended, on 1 July 2015, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 206C(1)(a): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
+- Section 206C(1)(b): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
+- Section 206C(2): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
 
 </details>
 
@@ -9623,7 +9623,7 @@ Every person is guilty of—
 <details><summary>Amendment history</summary>
 
 - Section 206V: inserted, on 1 January 2011, by [section 15](../2010/137-electoral-finance-reform-and-advance-voting-amendment-act-2010.md#DLM3383735) of the Electoral (Finance Reform and Advance Voting) Amendment Act 2010 (2010 No 137).
-- Section 206V(1): amended, on 1 July 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) of the Electoral (Expenditure Limit) Order 2015 (LI 2015/101).
+- Section 206V(1): amended (with effect on 1 July 2015), on 19 November 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md) of the Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266).
 
 </details>
 
@@ -12188,7 +12188,7 @@ On the hearing of a petition presented pursuant to [section 258](#DLM310465), no
 
 #### 261 Provisions applied
 
-Where any petition is presented under [section 258](#DLM310465), the provisions of [sections 232 to 235](#DLM310434), subsections (1) to (3) and (8) of [section 236](#DLM310439), [sections 240 to 242](#DLM310443), [sections 245 to 250](#DLM310448), and [section 252](#DLM310458) (other than subsection (2)), shall apply, with any necessary modifications, as if references to the High Court were references to the Court of Appeal.
+Where any petition is presented under [section 258](#DLM310465), the provisions of [sections 232 to 235](#DLM310434), subsections (1) to (3) and (8) of [section 236](#DLM310439), [sections 240 to 242](#DLM310443), [sections 245 to 250](#DLM310448), and [section 252](#DLM310458) (other than subsection (2))  shall apply, with any necessary modifications, as if references to the High Court were references to the Court of Appeal.
 
 <details><summary>Amendment history</summary>
 
@@ -14060,7 +14060,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Electoral (Expenditure Limit) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/101-electoral-expenditure-limit-order-2015.md) (LI 2015/101
+Electoral (Expenditure Limit) Order (No 2) 2015 (LI 2015/266): [clauses 3–6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/266-electoral-expenditure-limit-order-no-2-2015.md)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2013/101-financial-reporting-act-2013.md#DLM4632907)
 
