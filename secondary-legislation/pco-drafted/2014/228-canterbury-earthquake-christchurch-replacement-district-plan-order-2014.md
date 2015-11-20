@@ -10,9 +10,9 @@ gazetted: "2014-07-10"
 
 # Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2015-10-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/228/en/2015-11-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 October 2015
+**Version as at:** 20 November 2015
 
 Jerry Mateparae, Governor-General
 
@@ -210,9 +210,15 @@ This order comes into force on the day after the date on which the order is made
 (4) The council must—
 
 - (a) notify 1 or more proposals not later than the date that is 37 working days after the commencement of this order; and
-- (b) ensure that it notifies all proposals for the replacement district plan in sufficient time to enable the hearings panel to make all decisions not later than 9 March 2016.
+- (b) *\[Revoked\]*
 
 (5) Any action taken under subclause (1) before the commencement of this order is to be treated as having been taken under and in accordance with this clause, except to the extent that [clause 3(2)](#DLM6189945) of Schedule 1 applies.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(4)(b): revoked, on 20 November 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/239-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 3) 2015 (LI 2015/239).
+
+</details>
 
 <a id="DLM6190441"></a>
 
@@ -299,7 +305,13 @@ This order comes into force on the day after the date on which the order is made
   - (ii) in the case of all other provisions of a proposal, make a decision; and
   - (iii) in both cases, report on the decision or draft decision in accordance with [Schedule 3](#DLM6189964).
 
-(2) The hearings panel must complete its obligations under subclause (1) within the time limits specified in any terms of reference given under clause 9, and in any case not later than 9 March 2016.
+(2) The hearings panel must complete its obligations under subclause (1) within the time limits specified in any terms of reference given under [clause 9](#DLM6189954).
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(2): amended, on 20 November 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/239-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 3) 2015 (LI 2015/239).
+
+</details>
 
 <a id="DLM6190447"></a>
 
@@ -511,7 +523,7 @@ This order comes into force on the day after the date on which the order is made
 (5) The hearings panel may also reject a request if—
 
 - (a) the hearings panel considers that—
-  - (i) it would be unable to make a decision on the proposal by 9 March 2016; or
+  - (i) it would be unable to make a decision on the proposal before any time limit specified in the terms of reference under [clause 9](#DLM6189954) (which may be the date on which the order is revoked or any later date); or
   - (ii) it has insufficient information to enable it to consider or approve the request; or
 - (b) the substance of the request—
   - (i) is included in a proposal that has been notified under this order; or
@@ -523,6 +535,12 @@ This order comes into force on the day after the date on which the order is made
   - (i) the provisions of [Schedule 1](#DLM6189940) (other than [clauses 3](#DLM6189945) and [4](#DLM6189903) of that schedule); and
   - (ii) any time limits specified by the panel; and
 - (b) the hearings panel must comply with this clause, any time limits specified in any terms of reference given under [clause 9](#DLM6189954), and [Schedule 3](#DLM6189964).
+
+<details><summary>Amendment history</summary>
+
+- Clause 21(5)(a)(i): amended, on 20 November 2015, by [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/239-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) of the Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 3) 2015 (LI 2015/239).
+
+</details>
 
 <a id="DLM6190805"></a>
 
@@ -1261,6 +1279,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 3) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/239-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) (LI 2015/239)
 
 [Canterbury Earthquake (Christchurch Replacement District Plan) Amendment Order (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/235-canterbury-earthquake-christchurch-replacement-district-plan-amendment-order-no.md) (LI 2015/235)
 
