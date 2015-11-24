@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 24 November 2015
 
 **Assent:** 4 December 1964
 
@@ -7922,9 +7922,9 @@ but does not include—
 (4) If a stand down period applies under this section, benefits commence as follows:
 
 - (a) benefits except those described in paragraph (b) commence on the later of—
-  - (i) the day on which the stand down period ends; or
+  - (i) the day after the stand down period ends; or
   - (ii) the day on which the application for the benefit is received:
-- (b) a benefit commences on the day on which the stand down period ends if the application for the benefit is received within 28 days after the date on which the person becomes entitled to the benefit, and the benefit is—
+- (b) a benefit commences on the day after the stand down period ends if the application for the benefit is received within 28 days after the date on which the person becomes entitled to the benefit, and the benefit is—
   - (i) sole parent support; or
   - (ii) a supported living payment; or
   - (iii) jobseeker support granted on the ground of sickness, injury, or disability; or
@@ -7941,9 +7941,11 @@ but does not include—
 - Section 80BA(1A): inserted, on 1 May 2005, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 80BA(3)(b): amended, on 3 June 1998, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4): replaced (with effect on 1 April 1997), on 17 September 1997, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/63-social-security-amendment-act-no-4-1997.md) of the Social Security Amendment Act (No 4) 1997 (1997 No 63).
+- Section 80BA(4)(a)(i): amended (with effect on 3 June 1998 (except as set out in [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md))), on 24 November 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) of the Social Security (Commencement of Benefits) Amendment Act 2015 (2015 No 113).
 - Section 80BA(4)(a)(i): amended, on 3 June 1998, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(a)(ii): amended, on 3 June 1998, by [section 9(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/60-social-security-amendment-act-no-2-1998.md) of the Social Security Amendment Act (No 2) 1998 (1998 No 60).
 - Section 80BA(4)(b): replaced, on 15 July 2013, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 80BA(4)(b): amended (with effect on 3 June 1998 (except as set out in [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md))), on 24 November 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) of the Social Security (Commencement of Benefits) Amendment Act 2015 (2015 No 113).
 
 </details>
 
@@ -17043,6 +17045,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Commencement of Benefits) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) (2015 No 113)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 3](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222926)
 
