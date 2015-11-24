@@ -9,15 +9,15 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2013-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2015-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2013
+**Version as at:** 24 November 2015
 
 **Assent:** 14 June 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -797,7 +797,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 - (b) rates remission under [section 109](../2002/84-local-government-act-2002.md#DLM172372) of the Local Government Act 2002:
 - (c) rates postponement under [section 110](../2002/84-local-government-act-2002.md#DLM172374) of the Local Government Act 2002.
 
-(3) Despite subsections (1) and (2), [Parts 1](../2002/84-local-government-act-2002.md#DLM176046) and [2](../2002/84-local-government-act-2002.md#DLM176046) of Schedule 10 of the Local Government Act 2002 do not apply to the planning document.
+(3) Despite subsections (1) and (2), [Parts 1](../2002/84-local-government-act-2002.md#DLM3419209) and [2](../2002/84-local-government-act-2002.md#DLM3419227) of Schedule 10 of the Local Government Act 2002 do not apply to the planning document.
 
 (4) The Council may amend the planning document—
 
@@ -922,7 +922,7 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 (1) A receiving entity must complete and adopt a report prepared by its terminating organisation under section 40(3) of the Reorganisation Act.
 
-(2) [Sections 67](../2002/84-local-government-act-2002.md#DLM175171) and [68](../2002/84-local-government-act-2002.md#DLM175173) of the Local Government Act 2002 apply, with any necessary modifications, to a report completed and adopted under subsection (1) as if the report were an annual report.
+(2) [Sections 67](../2002/84-local-government-act-2002.md#DLM171897) and [68](../2002/84-local-government-act-2002.md#DLM171899) of the Local Government Act 2002 apply, with any necessary modifications, to a report completed and adopted under subsection (1) as if the report were an annual report.
 
 ### Development contributions
 
@@ -1174,13 +1174,13 @@ To avoid doubt, nothing in this Part affects the ability of the Council to charg
 
 (2) On and from 1 November 2010, the policies are deemed to have been made by the Auckland Council.
 
-(3) Subject to [section 156](../2003/118-land-transport-management-act-2003.md#DLM5285467) of the Land Transport Management Act 2003, each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
+(3) Subject to section 156 of the Land Transport Management Act 2003, each policy remains in force in the area to which it applied at the close of 31 October 2010 until one of the following occurs:
 
 - (a) the Auckland Council confirms it, in which case the confirmed policy becomes a policy made by the Auckland Council and remains in force until it expires or is revoked:
 - (b) the Auckland Council amends it, in which case the policy as amended becomes a policy made by the Auckland Council and remains in force until it expires or is revoked:
 - (c) the Auckland Council revokes it.
 
-(4) Subject to [section 156](../2003/118-land-transport-management-act-2003.md#DLM5285467) of the Land Transport Management Act 2003, the Auckland Council must review each policy and confirm, amend, or revoke it before the close of 31 October 2015.
+(4) Subject to section 156 of the Land Transport Management Act 2003, the Auckland Council must review each policy and confirm, amend, or revoke it before the close of 31 October 2015.
 
 <details><summary>Amendment history</summary>
 
@@ -1776,7 +1776,7 @@ Until the Auckland Council appoints a Principal Rural Fire Officer for Auckland 
 - (b) Waikato District Council:
 - (c) Waikato Regional Council.
 
-(2) [Section 95](../2002/84-local-government-act-2002.md#DLM172347) and [Schedule 10](../2002/84-local-government-act-2002.md#DLM176046) of the Local Government Act 2002 apply to the preparation of each annual plan subject to the modifications required by [section 89](#DLM3016824) of this Act.
+(2) [Section 95](../2002/84-local-government-act-2002.md#DLM172347) and [Schedule 10](../2002/84-local-government-act-2002.md#DLM3418900) of the Local Government Act 2002 apply to the preparation of each annual plan subject to the modifications required by [section 89](#DLM3016824) of this Act.
 
 <a id="DLM3016826"></a>
 
@@ -2292,8 +2292,9 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 - (g) the Council then forwards all relevant information obtained up to this point to a specialist Hearings Panel appointed by the Minister for the Environment and the Minister of Conservation:
 - (h) the Hearings Panel holds a Hearing into submissions on the proposed plan by means of hearing sessions conducted in accordance with the procedural and other requirements of this Part:
 - (i) the Council must attend the hearing sessions and otherwise assist the Hearings Panel with the task of the Hearing:
-- (j) on the completion of the hearing of submissions, but no later than 50 working days before the expiry of 3 years from the date the Council notifies the proposed plan, the Hearings Panel must make recommendations to the Council on the proposed plan (unless that period is extended by the Minister for the Environment by up to 1 year):
-- (k) the Council must make decisions on the recommendations of the Hearings Panel no later than 20 working days after receiving the recommendations (unless that period is extended by the Minister for the Environment by up to a further 20 working days) and publicly notify the recommendations of the Hearings Panel and the Council's decisions on the recommendations:
+- (j) no later than 50 working days before the expiry of 3 years from the date the Council notifies the proposed plan, the Hearings Panel must make recommendations to the Council on the proposed plan (unless that period is extended by the Minister for the Environment by up to 1 year):
+- (ja) the Hearings Panel may make recommendations to the Council in respect of a particular topic once it has finished hearing submissions on that topic:
+- (k) after it has received all of the Hearings Panel’s recommendations, the Council must make decisions on the recommendations within 20 working days (unless that period is extended by the Minister for the Environment by up to a further 20 working days) and publicly notify the recommendations of the Hearings Panel and the Council's decisions on the recommendations:
 - (l) the proposed plan is amended in accordance with the Council's decisions on the recommendations and is deemed, subject to the appeal rights of submitters, to be approved or adopted, as the case may be:
 - (m) submitters on the proposed plan may appeal to the Environment Court on those recommendations of the Hearings Panel that the Council rejects:
 - (n) submitters on the proposed plan may appeal to the High Court, on a point of law only, on those recommendations of the Hearings Panel that the Council accepts:
@@ -2304,6 +2305,9 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 <details><summary>Amendment history</summary>
 
 - Section 115: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 115(1)(j): amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 115(1)(ja): inserted, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 115(1)(k): amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -2408,7 +2412,7 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 
 (1) This section provides for regulations to be made that specifically relate to the preparation of the Auckland combined plan.
 
-(2) Regulations may be made under [section 360(1)](../1991/69-resource-management-act-1991.md#DLM235494) of the RMA for the purposes of the preparation of that plan and as if references to the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) in that subsection include references to this Part.
+(2) Regulations may be made under [section 360(1)](../1991/69-resource-management-act-1991.md#DLM235494) of the RMA for the purposes of the preparation of that plan and as if references to the RMA in that subsection include references to this Part.
 
 <details><summary>Amendment history</summary>
 
@@ -2451,13 +2455,13 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 (1) The Auckland combined plan, and the documents that make up the plan, must be prepared in accordance with—
 
 - (a) this Part; and
-- (b) the [RMA](../1991/69-resource-management-act-1991.md#DLM230264), except the provisions of the RMA that—
+- (b) the RMA, except the provisions of the RMA that—
   - (i) are excluded from applying by this Part; or
   - (ii) correspond to provisions of this Part.
 
-(2) Anything done under a provision of this Part is to be treated as if it were done under any provision of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) that corresponds to the provision of this Part.
+(2) Anything done under a provision of this Part is to be treated as if it were done under any provision of the RMA that corresponds to the provision of this Part.
 
-(3) In this section, a provision of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) **corresponds** to a provision of this Part if the provision of the RMA—
+(3) In this section, a provision of the RMA **corresponds** to a provision of this Part if the provision of the RMA—
 
 - (a) is replaced, with or without modification, by the provision of this Part; or
 - (b) otherwise corresponds to the provision of this Part.
@@ -2485,7 +2489,7 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 - (a) the provisions of the document that are the regional policy statement, the regional plan, the regional coastal plan, or the district plan, as the case may be; and
 - (b) the objectives, policies, and methods set out or described in the document that have the effect of being provisions of the regional policy statement.
 
-(3) Once the Auckland combined plan is approved by the Auckland Council, it is deemed, for the purposes of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264), to be a plan or regional policy statement separately prepared and approved by the Council for its region or district, as the case may be.
+(3) Once the Auckland combined plan is approved by the Auckland Council, it is deemed, for the purposes of the RMA, to be a plan or regional policy statement separately prepared and approved by the Council for its region or district, as the case may be.
 
 <details><summary>Amendment history</summary>
 
@@ -2534,7 +2538,7 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
 
 (2) The Auckland Council may amend the proposed plan—
 
-- (a) under any provision of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264) or another enactment that provides for amendments to be made to a proposed regional policy statement or proposed plan without using the process in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the RMA; or
+- (a) under any provision of the RMA or another enactment that provides for amendments to be made to a proposed regional policy statement or proposed plan without using the process in [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the RMA; or
 - (b) as a result of the Council's decisions on the recommendations of the Hearings Panel.
 
 (3) If the Auckland Council amends the proposed plan under a provision described in subsection (2)(a), the Council must—
@@ -2551,19 +2555,21 @@ Not in database: Auckland Metropolitan Drainage Amendment Act 1951
   - (i) to give effect to a provision in a national policy statement, or New Zealand coastal policy statement, that affects the proposed plan; or
   - (ii) to give effect, in the provisions of the proposed plan comprising the regional plan or district plan, to the provisions of the proposed plan comprising the regional policy statement; or
   - (iii) to correct a substantial error in the proposed plan; and
-- (b) the Panel is able to deal with the variation as provided in subsection (7) before the deadline for providing its report under [section 146](#DLM5600687) or [147](#DLM5600688).
+- (b) the Panel is able to deal with the variation as provided in subsection (7) before the deadline for providing its report (or reports) under [section 146](#DLM5600687) or [147](#DLM5600688).
 
 (6) The Auckland Council must deal with the variation under [section 125](#DLM5600663).
 
 (7) The Hearings Panel must deal with the variation under [sections 128 to 145](#DLM5600667) as if the variation were the proposed plan, except that in [section 145(1)(d)](#DLM5600686) the proposed plan includes the variation.
 
-(8) [Clause 16B(1) and (2)](../1991/69-resource-management-act-1991.md#DLM241286) of Schedule 1 of the RMA apply to the variation, and the variation must be merged in and become part of the proposed plan in time for the Hearings Panel's report under [section 144(5)](#DLM5600685) to provide recommendations on the proposed plan as varied.
+(8) [Clause 16B(1) and (2)](../1991/69-resource-management-act-1991.md#DLM241286) of Schedule 1 of the RMA apply to the variation, and the variation must be merged in and become part of the proposed plan in time for the Hearings Panel to provide, in a report under [section 144(7)](#DLM5600685), recommendations on the proposed plan as varied.
 
 (9) In [sections 148 to 159](#DLM5600691), references to the proposed plan include references to the variation.
 
 <details><summary>Amendment history</summary>
 
 - Section 124: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 124(5)(b): amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 124(8): amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -2861,7 +2867,7 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 
 #### 136 Hearing procedure
 
-(1) At each hearing session, no fewer than 3 members of the Hearings Panel must be present.
+(1) At each hearing session, no fewer than 2 members of the Hearings Panel must be present.
 
 (2) If the chairperson is not present, he or she must appoint another member as chairperson for the purposes of the hearing session.
 
@@ -2882,6 +2888,7 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 <details><summary>Amendment history</summary>
 
 - Section 136: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 136(1): amended, on 24 November 2015, by [section 4](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614817) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3078,37 +3085,45 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 
 #### 144 Hearings Panel must make recommendations to Council on proposed plan
 
-(1) The Hearings Panel must make recommendations on the proposed plan after it has finished hearing submissions, including any recommended changes to the proposed plan.
+(1) The Hearings Panel must make recommendations on the proposed plan, including any recommended changes to the proposed plan.
 
-(2) The recommendations must include recommendations on any provision included in the proposed plan under [clause 4(5) or (6)](../1991/69-resource-management-act-1991.md#DLM241208) of Schedule 1 of the RMA, as applied by [section 123](#DLM5600661) of this Part (which relate to designations and heritage orders).
+(2) The Hearings Panel may make recommendations in respect of a particular topic after it has finished hearing submissions on that topic.
 
-(3) However, the Hearings Panel—
+(3) The Hearings Panel must make any remaining recommendations after it has finished hearing all of the submissions that will be heard on the proposed plan.
+
+**Scope of recommendations**
+
+(4) The Hearings Panel must make recommendations on any provision included in the proposed plan under [clause 4(5) or (6)](../1991/69-resource-management-act-1991.md#DLM241208) of Schedule 1 of the RMA (which relates to designations and heritage orders), as applied by [section 123](#DLM5600661).
+
+(5) However, the Hearings Panel—
 
 - (a) is not limited to making recommendations only within the scope of the submissions made on the proposed plan; and
 - (b) may make recommendations on any other matters relating to the proposed plan identified by the Panel or any other person during the Hearing.
 
-(4) The Hearings Panel must not make a recommendation on any existing designations or heritage orders that are included in the proposed plan without modification and on which no submissions are received.
+(6) The Hearings Panel must not make a recommendation on any existing designations or heritage orders that are included in the proposed plan without modification and on which no submissions are received.
 
-(5) The Hearings Panel must provide the recommendations, in a report, to the Council.
+**Recommendations must be provided in reports**
 
-(6) The report must include—
+(7) The Hearings Panel must provide its recommendations to the Council in 1 or more reports.
 
-- (a) the Panel's recommendations, and identify any recommendations that are beyond the scope of the submissions made on the proposed plan; and
-- (b) the Panel's decisions on the provisions and matters raised in submissions; and
+(8) Each report must include—
+
+- (a) the Panel’s recommendations on the topic or topics covered by the report, and identify any recommendations that are beyond the scope of the submissions made in respect of that topic or those topics; and
+- (b) the Panel’s decisions on the provisions and matters raised in submissions made in respect of the topic or topics covered by the report; and
 - (c) the reasons for accepting or rejecting submissions and, for this purpose, may address the submissions by grouping them according to—
   - (i) the provisions of the proposed plan to which they relate; or
   - (ii) the matters to which they relate.
 
-(7) The report may also include—
+(9) Each report may also include—
 
 - (a) matters relating to any consequential alterations necessary to the proposed plan arising from submissions; and
 - (b) any other matter that the Hearings Panel considers relevant to the proposed plan that arises from submissions or otherwise.
 
-(8) To avoid doubt, the Hearings Panel is not required to make recommendations that address each submission individually.
+(10) To avoid doubt, the Hearings Panel is not required to make recommendations that address each submission individually.
 
 <details><summary>Amendment history</summary>
 
-- Section 144: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 144: replaced, on 24 November 2015, by [section 5](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614818) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3125,7 +3140,7 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 - (e) if a rule to which [section 165H(1)](../1991/69-resource-management-act-1991.md#DLM236036) of the RMA applies is to be recommended, include in the recommendations a report prepared under section 165H(1A) of the RMA by the Hearings Panel as if it were a regional council; and
 - (f) ensure that, were the Auckland Council to accept the recommendations, the following would be complied with:
   - (i) [sections 43B(3)](../1991/69-resource-management-act-1991.md#DLM233317), [61](../1991/69-resource-management-act-1991.md#DLM233389), [62](../1991/69-resource-management-act-1991.md#DLM233397), [66 to 70B](../1991/69-resource-management-act-1991.md#DLM233620), [74 to 77D](../1991/69-resource-management-act-1991.md#DLM233671), [85A](../1991/69-resource-management-act-1991.md#DLM233840), [85B(2)](../1991/69-resource-management-act-1991.md#DLM233842), [165F](../1991/69-resource-management-act-1991.md#DLM236032), [165G](../1991/69-resource-management-act-1991.md#DLM236034), [168A(3)](../1991/69-resource-management-act-1991.md#DLM236227), [171](../1991/69-resource-management-act-1991.md#DLM236241), [189A(10)](../1991/69-resource-management-act-1991.md#DLM236722), and [191](../1991/69-resource-management-act-1991.md#DLM236729) of the RMA:
-  - (ii) any other provision of the [RMA](../1991/69-resource-management-act-1991.md#DLM230264), or another enactment, that applies to the Council's preparation of the plan.
+  - (ii) any other provision of the RMA, or another enactment, that applies to the Council's preparation of the plan.
 
 (2) To avoid doubt, when complying with subsection (1)(f) in respect of [section 66](../1991/69-resource-management-act-1991.md#DLM233620) of the RMA, the Hearings Panel must ensure that regard has been had to the spatial plan for Auckland prepared and adopted under [section 79](../2009/32-local-government-auckland-council-act-2009.md#DLM3338660) of the Local Government (Auckland Council) Act 2009.
 
@@ -3139,11 +3154,12 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 
 #### 146 Deadline for recommendations
 
-The Hearings Panel must provide its report under [section 144(5)](#DLM5600685) to the Auckland Council no later than the date that is 50 working days before the expiry of 3 years from the date on which the Council has notified the proposed plan in accordance with [section 123](#DLM5600661), unless [section 147](#DLM5600688) applies.
+The Hearings Panel must provide its report or reports under [section 144(7)](#DLM5600685) to the Auckland Council no later than the date that is 50 working days before the expiry of 3 years from the date on which the Council has notified the proposed plan in accordance with [section 123](#DLM5600661), unless [section 147](#DLM5600688) applies.
 
 <details><summary>Amendment history</summary>
 
 - Section 146: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 146: amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3192,11 +3208,11 @@ The Hearings Panel must provide its report under [section 144(5)](#DLM5600685) t
 (2) When making decisions under subsection (1),—
 
 - (a) the Council is not required to consult any person or consider submissions or other evidence from any person; and
-- (b) the Council must not consider any submission or other evidence that was not made available to the Hearings Panel.
+- (b) the Council must not consider any submission or other evidence unless it was made available to the Hearings Panel before the Panel made the recommendation that is the subject of the Council’s decision.
 
 (3) To avoid doubt, the Council may accept recommendations of the Hearings Panel that are beyond the scope of the submissions made on the proposed plan.
 
-(4) The Council must, no later than 20 working days after it is provided with the report under [section 146](#DLM5600687),—
+(4) The Council must, no later than 20 working days after it is provided with the report (or, if there is more than 1 report, the last of the reports) under [section 146](#DLM5600687),—
 
 - (a) publicly notify its decisions under subsection (1) in a way that sets out the following information:
   - (i) each recommendation of the Hearings Panel that it accepts; and
@@ -3215,6 +3231,8 @@ The Hearings Panel must provide its report under [section 144(5)](#DLM5600685) t
 <details><summary>Amendment history</summary>
 
 - Section 148: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 148(2)(b): amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 148(4): amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3242,7 +3260,7 @@ The Hearings Panel must provide its report under [section 144(5)](#DLM5600685) t
 
 #### 150 Auckland Council to release Hearings Panel report
 
-At the same time as the Auckland Council publicly notifies its decisions under [section 148(4)(a)](#DLM5600691), the Council must make the report of the Hearings Panel required under [section 144(5)](#DLM5600685) available—
+At the same time as the Auckland Council publicly notifies its decisions under [section 148(4)(a)](#DLM5600691), the Council must make the report or reports provided by the Hearings Panel under [section 144(7)](#DLM5600685) available—
 
 - (a) on the Council's Internet site; and
 - (b) for inspection during working hours, free of charge, at the offices of the Council and anywhere else that the Council determines is appropriate.
@@ -3250,6 +3268,7 @@ At the same time as the Auckland Council publicly notifies its decisions under [
 <details><summary>Amendment history</summary>
 
 - Section 150: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 150: amended, on 24 November 2015, by [section 10](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614829) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3505,13 +3524,17 @@ The only appeal rights available in respect of the proposed plan are as follows:
 
 (5) Except as otherwise provided in this section, [sections 299(2)](../1991/69-resource-management-act-1991.md#DLM238272) and [300 to 307](../1991/69-resource-management-act-1991.md#DLM238277) of the RMA apply, with all necessary modifications, to an appeal under this section.
 
-(6) Notice of the appeal must be filed with the High Court, and served on the Auckland Council, no later than 20 working days after the Council notifies the matters under [section 148(4)(a)](#DLM5600691).
+(6) Notice of the appeal must be filed with the High Court, and served on the Auckland Council, no later than 20 working days after the Council notifies the matters under—
+
+- (a) [section 148(4)(a)](#DLM5600691), in the case of an appeal under subsection (1) or (3); or
+- (b) [section 151(5)](#DLM5600696), in the case of an appeal under subsection (2).
 
 (7) If the subject matter of the notice of appeal relates to the coastal marine area, the person must also serve a copy of the notice on the Minister of Conservation no later than 5 working days after the notice is filed with the High Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 158: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 158(6): replaced, on 24 November 2015, by [section 6](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614820) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3568,7 +3591,7 @@ The Auckland Council must notify the date on which the plan, or each part of the
 (2) The Hearings Panel comprises—
 
 - (a) a chairperson; and
-- (b) 3 to 7 other members.
+- (b) 3 to 10 other members.
 
 (3) The chairperson and other members must be appointed jointly by the Ministers after consulting the Auckland Council and the Independent Māori Statutory Board.
 
@@ -3584,9 +3607,11 @@ The Auckland Council must notify the date on which the plan, or each part of the
 
 (6) A member must be appointed in accordance with [section 162](#DLM5600712).
 
-(7) To avoid doubt, the Ministers may appoint additional members after the initial appointment of members so long as the total number is no more than 7 members and a chairperson.
+(7) To avoid doubt, the Ministers may appoint additional members after the initial appointment of members so long as the total number is no more than 10 members and a chairperson.
 
 (8) The Ministers may appoint a member to replace a member who ceases to hold office.
+
+(8A) The Ministers may appoint an additional member or a replacement member only after consulting the Auckland Council, the Independent Māori Statutory Board, and the chairperson of the Hearings Panel (or the existing members of the Hearings Panel if there is no chairperson).
 
 (9) Subsections (4) to (6) apply to the appointment of an additional member or a replacement member.
 
@@ -3598,6 +3623,9 @@ The Auckland Council must notify the date on which the plan, or each part of the
 <details><summary>Amendment history</summary>
 
 - Section 161: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 161(2)(b): amended, on 24 November 2015, by [section 7(1)](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614821) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 161(7): amended, on 24 November 2015, by [section 7(1)](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614821) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 161(8A): inserted, on 24 November 2015, by [section 7(2)](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614821) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3676,13 +3704,16 @@ The Hearings Panel has the following functions and powers for the purposes of ho
 The chairperson of the Hearings Panel has the following powers:
 
 - (a) to decide how many, and which, members of the Hearings Panel are to be present at each hearing session:
-- (b) to appoint another member to act as chairperson for any hearing sessions at which he or she will not be present:
+- (aa) to direct that the Hearings Panel hold 2 or more hearing sessions concurrently:
+- (b) to appoint another member to act as chairperson for the purposes of any hearing session at which he or she will not be present for any reason, including because hearing sessions are being held concurrently:
 - (c) to decide whether to accept any late submissions:
 - (d) to deal with any complaints in respect of the Hearings Panel or any member of the Panel.
 
 <details><summary>Amendment history</summary>
 
 - Section 165: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
+- Section 165(aa): inserted, on 24 November 2015, by [section 8(1)](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614822) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 165(b): replaced, on 24 November 2015, by [section 8(2)](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614822) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
 
 </details>
 
@@ -3746,6 +3777,45 @@ The [Local Government Official Information and Meetings Act 1987](../1987/174-lo
 
 </details>
 
+### Validations
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 24 November 2015, by [section 9](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614824) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+
+</details>
+
+<a id="DLM6670602"></a>
+
+#### 170 Closing date for submissions to Council on proposed plan
+
+Despite [section 123(7) and (9)](#DLM5600661), 28 February 2014 must be treated as if it is, and always was, the closing date for submissions on the proposed plan (other than further submissions) for the purposes of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 170: inserted, on 24 November 2015, by [section 9](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614824) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+
+</details>
+
+<a id="DLM6670603"></a>
+
+#### 171 Concurrent hearing sessions held before 2015 amendments
+
+(1) This section applies to any hearing session that was held concurrently with another hearing session before the commencement of the [Local Government (Auckland Transitional Provisions) Amendment Act 2015](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614801) (the **2015 Act**).
+
+(2) The hearing session must be treated as if—
+
+- (a) this Act as amended by the 2015 Act applied in relation to the hearing session; and
+- (b) the hearing session was—
+  - (i) held in accordance with a direction given under [section 165(aa)](#DLM5600716) (as inserted by the 2015 Act); and
+  - (ii) chaired by a chairperson appointed under [section 165(b)](#DLM5600716) (as amended by the 2015 Act) if the hearing session was chaired by a member other than the chairperson of the Hearings Panel appointed under [section 161](#DLM5600711).
+
+<details><summary>Amendment history</summary>
+
+- Section 171: inserted, on 24 November 2015, by [section 9](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614824) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+
+</details>
+
 <a id="DLM3016882"></a>
 
 ## Schedule Enactments amended, repealed, or revoked
@@ -3770,8 +3840,6 @@ Paragraph (b)(vii) of the definition of **local authority** in [section 2(1)](..
 
 > - (vii) Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 
-.
-
 <a id="DLM3016887"></a>
 
 #### Government Roading Powers Act 1989 (1989 No 75)
@@ -3787,8 +3855,6 @@ Paragraph (b)(vii) of the definition of **local authority** in [section 2(1)](..
 [Section 16(2)](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53153): insert after paragraph (c):
 
 > - (ca) 7 representatives appointed by the Auckland Council:
-
-.
 
 [Section 16(2)(d)(i), (ii), (iii), (v), (vii), (viii), and (xii), and (f)](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53153): repeal.
 
@@ -3821,8 +3887,6 @@ Paragraph (b)(vii) of the definition of **local authority** in [section YA 1](..
 
 > - (vii) Auckland Transport (as established by section 38 of the Local Government (Auckland Council) Act 2009):
 
-.
-
 <a id="DLM3016894"></a>
 
 #### Land Transport Management Act 2003 (2003 No 118)
@@ -3837,8 +3901,6 @@ Definitions of **ARTA**, **Auckland local authority**, **Auckland Region**, **Au
 >
 > **Auckland Transport** means the entity established under section 38 of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definition of **public road controlling authority** in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238): repeal and substitute:
 
 > **public road controlling authority**, in relation to a concession road or a toll road, means the following persons, regardless of whether any other person is also a controlling authority for the road:
@@ -3846,8 +3908,6 @@ Definition of **public road controlling authority** in [section 5(1)](../2003/11
 > - (a) the Agency; or
 > - (b) a territorial authority; or
 > - (c) Auckland Transport
-
-.
 
 Definition of **regional council** in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238): repeal and substitute:
 
@@ -3858,8 +3918,6 @@ Definition of **regional council** in [section 5(1)](../2003/118-land-transport-
 >   - (i) subparts 1 and 2 of Part 2, includes a unitary authority except the Auckland Council:
 >   - (ii) subpart 3 of Part 2 and Part 3, includes a unitary authority
 
-.
-
 Definition of **regional transport committee** in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238): omit “or clause 11 of Schedule 7”.
 
 Definition of **road controlling authority** in [section 5(1)](../2003/118-land-transport-management-act-2003.md#DLM226238): repeal and substitute:
@@ -3868,8 +3926,6 @@ Definition of **road controlling authority** in [section 5(1)](../2003/118-land-
 >
 > - (a) in relation to a road, means the Minister, department of State, Crown entity, State enterprise, or territorial authority that controls the road; but
 > - (b) in relation to a road within Auckland that is controlled by Auckland Transport, means Auckland Transport
-
-.
 
 [Section 10(4) and (5)](../2003/118-land-transport-management-act-2003.md#DLM227138): repeal.
 
@@ -3951,8 +4007,6 @@ Definition of **road controlling authority** in [section 5(1)](../2003/118-land-
 
 > - (ab) the Auckland Council, if affected; and
 
-.
-
 [Section 18](../2003/118-land-transport-management-act-2003.md#DLM227170): add as subsection (2):
 
 > (2) If consulting the Auckland Council, a regional land transport committee or Auckland Transport must consult both the governing body and each affected local board of the Council.
@@ -3997,8 +4051,6 @@ Heading to [section 18C](../2003/118-land-transport-management-act-2003.md#DLM14
 
 > - (da) made from Auckland Transport's land transport disbursement account if the payment is made to the Auckland Council's land transport disbursement account; or
 
-.
-
 [Section 35](../2003/118-land-transport-management-act-2003.md#DLM227525): omit “ARTA,” and substitute “Auckland Transport,”.
 
 [Section 38(4)](../2003/118-land-transport-management-act-2003.md#DLM227534): repeal.
@@ -4021,13 +4073,9 @@ Paragraph (d) of the definition of **project agency** in [section 65C](../2003/1
 
 > **regional transport committee**, in relation to Auckland, means the Auckland Council
 
-.
-
 [Section 65D(3)(b)](../2003/118-land-transport-management-act-2003.md#DLM1472469): repeal and substitute:
 
 > - (b) in relation to Auckland, means Auckland (as defined in section 4(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 [Section 65D(4)](../2003/118-land-transport-management-act-2003.md#DLM1472469): repeal.
 
@@ -4128,8 +4176,6 @@ Definition of **public authority** in [section 2(1)](../1979/41-litter-act-1979.
 
 > - (ha) prescribing the amount for each elector for the purposes of section 111(1A)(a):
 
-.
-
 <a id="DLM3016926"></a>
 
 #### Local Government Act 1974 (1974 No 66)
@@ -4186,8 +4232,6 @@ Definition of **waterworks** in [section 5(1)](../2002/84-local-government-act-2
 >   - (i) reservoirs, dams, bores, tanks, and pipes; and
 >   - (ii) buildings, machinery, and appliances
 
-.
-
 [Section 23(5)](../2002/84-local-government-act-2002.md#DLM171831): repeal and substitute:
 
 > (5) Despite subsection (1), the Auckland Council and the Chatham Islands Council are territorial authorities.
@@ -4223,8 +4267,6 @@ Heading to [section 225](../2002/84-local-government-act-2002.md#DLM174012): omi
 > The board established under Part 7 of the Local Government (Auckland Council) Act 2009
 >
 > The selection body established under Schedule 2 of the Local Government (Auckland Council) Act 2009
-
-.
 
 <a id="DLM3016937"></a>
 
@@ -4294,19 +4336,13 @@ Section 4: insert in their appropriate alphabetical order:
 >
 > **Auckland Transport** has the same meaning as in section 4(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Paragraph (a)(i) of the definition of **regional council** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md): repeal and substitute:
 
 > - (i) Auckland Transport, in relation to Auckland; and
 
-.
-
 Paragraph (b) of the definition of **regional council** in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md): repeal and substitute:
 
 > - (b) does not include the Auckland Council
-
-.
 
 Heading to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md): omit “**ARTA**” and substitute “**Auckland Transport**”.
 
@@ -4327,8 +4363,6 @@ Heading to [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide
 [Section 20(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md): repeal and substitute:
 
 > - (d) in the case of Auckland, to the Auckland Council, in accordance with section 22; or
-
-.
 
 [Section 20(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md): omit “ARTA” and substitute “Auckland Transport”.
 
@@ -4616,8 +4650,6 @@ Definition of **Auckland Regional Authority** in [section 2](../../local/1967/8-
 
 > **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 [Section 4(2)](../../local/1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65810): omit “Regional Authority” and substitute “Council”.
 
 [Section 5A](../../local/1967/8-auckland-harbour-board-reclamations-empowering-act-1967.md#DLM65818): omit “Regional Authority” in each place where it appears and substitute in each case “Council”.
@@ -4653,8 +4685,6 @@ Definitions of **adjusted revenue from rates**, **contributing authority**, **di
 [Section 4](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140130): insert in its appropriate alphabetical order:
 
 > **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Definition of **Auckland region** in [section 4](../../private/2008/3-auckland-regional-amenities-funding-act-2008.md#DLM1140130): omit “region of the Auckland Regional Council” and substitute “district of the Auckland Council”.
 
@@ -4906,8 +4936,6 @@ Repeal.
 
 > **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definitions of **Auckland Museum Electoral College**, **contributing authorities**, and **Electoral College** in [section 2](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83375): repeal.
 
 [Section 4(1)(a)](../../local/1996/4-auckland-war-memorial-museum-act-1996.md#DLM83603): omit “contributing authorities in accordance with section 13 of this Act” and substitute “Auckland Council”.
@@ -5018,8 +5046,6 @@ Definition of **Authority** in [section 2](../../local/1985/10-mount-smart-regio
 
 > **Council** means local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Heading to [section 3](../../local/1985/10-mount-smart-regional-recreation-centre-act-1985.md#DLM77362): omit “**Authority**” and substitute “**Council**”.
 
 [Section 3](../../local/1985/10-mount-smart-regional-recreation-centre-act-1985.md#DLM77362): omit “Authority” and substitute “Council”.
@@ -5067,8 +5093,6 @@ Heading to [section 15](../../local/1985/10-mount-smart-regional-recreation-cent
 [Section 3](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119392): insert in its appropriate alphabetical order:
 
 > **Auckland Council** means the local authority established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Definitions of **contributing authorities** and **Electoral College** in [section 3](../../private/2000/1-museum-of-transport-and-technology-act-2000.md#DLM119392): repeal.
 
@@ -5160,8 +5184,6 @@ Definition of **Council** in [section 2](../../local/1977/6-rodney-county-counci
 
 > **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 [Section 9(1)](../../local/1977/6-rodney-county-council-gulf-harbour-vesting-and-empowering-act-1977.md#DLM73241): omit “on behalf of the Corporation”.
 
 <a id="DLM3017026"></a>
@@ -5171,8 +5193,6 @@ Definition of **Council** in [section 2](../../local/1977/6-rodney-county-counci
 Definition of **Council** in [section 2](../../local/1977/16-rodney-county-council-mahurangi-harbour-vesting-and-empowering-act-1977.md#DLM73260): repeal and substitute:
 
 > **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 [Section 4(3)](../../local/1977/16-rodney-county-council-mahurangi-harbour-vesting-and-empowering-act-1977.md#DLM73266): omit “by the Council”.
 
@@ -5199,8 +5219,6 @@ Definitions of **ARC**, **local authority**, and **territorial authority** in se
 [Section 4(1)](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076045): insert in its appropriate alphabetical order:
 
 > **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 Definition of **Waitakere Ranges Regional Park** in [section 4(1)](../../local/2008/1-waitakere-ranges-heritage-area-act-2008.md#DLM1076045): omit “ARC” and substitute “the Council”.
 
@@ -5304,13 +5322,9 @@ Definition of **Council** in [section 2](../../local/1979/17-waitemata-city-coun
 
 > **Council** means the Auckland Council
 
-.
-
 Definition of **district** in [section 2](../../local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md#DLM74700): repeal and substitute:
 
 > **district** means Auckland
-
-.
 
 [Section 6(1)(a)](../../local/1979/17-waitemata-city-council-west-harbour-empowering-act-1979.md#DLM74714): omit “the City of Waitemata” and substitute “Auckland”.
 
@@ -5330,13 +5344,9 @@ Definition of **Corporation** in [section 2](../../local/1971/7-waitemata-county
 
 > **Corporation** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
 
-.
-
 Definition of **Council** in [section 2](../../local/1971/7-waitemata-county-council-empowering-act-1971.md#DLM68240): repeal and substitute:
 
 > **Council** means the Auckland Council established by section 6(1) of the Local Government (Auckland Council) Act 2009
-
-.
 
 [Heading to section 5](../../local/1971/7-waitemata-county-council-empowering-act-1971.md#DLM68247): omit “**Waitemata County**” and substitute “**Auckland**”.
 
@@ -5380,8 +5390,6 @@ Clause 7(1)(a): revoke and substitute:
 >   - (vii) the chairperson of a local board of the Auckland Council; or
 >   - (viii) the Secretary:
 
-.
-
 <a id="DLM3017060"></a>
 
 #### Local Government (Auckland) Amendment Act Order 2007 (SR 2007/293)
@@ -5414,13 +5422,15 @@ This is a reprint of the Local Government (Auckland Transitional Provisions) Act
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Auckland Transitional Provisions) Amendment Act 2015](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614801) (2015 No 114)
 
 [Local Government (Auckland Transitional Provisions) Amendment Act 2013](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464005) (2013 No 64)
 
