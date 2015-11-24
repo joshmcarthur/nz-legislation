@@ -9,17 +9,17 @@ assent: "1932-12-09"
 
 # Waitangi National Trust Board Act 1932
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/28/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1932/28-waitangi-national-trust-board-act-1932.md) · [Official version](https://www.legislation.govt.nz/act/public/1932/28/en/2015-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 24 November 2015
 
 **Assent:** 9 December 1932
 
 **Commencement:** 9 December 1932
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Department of Conservation.
 
@@ -47,9 +47,28 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 (2) The Board shall as soon as practicable after the commencement of this subsection appoint as a representative member of the Board a suitable person as a representative of the family of the late James Busby. The appointment shall be made by resolution duly passed at a meeting specially called for the purpose and confirmed at a subsequent meeting of the Board, and upon that confirmation all the provisions of the said declaration or deed of trust relating to members of the Board shall, as far as they are applicable and with any necessary modifications, apply with respect to the person so appointed as if he had been appointed by the said declaration or deed of trust to be a representative member of the Board.
 
+(3) When the term of office of the representative member holding the position first held by Riri Maihi Kawiti ends in accordance with [section 11(2)](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714427) of the Waitangi National Trust Board Amendment Act 2015,—
+
+- (a) that position is disestablished; and
+- (b) the Board must appoint as representative members of the Board—
+  - (i) a member of the family of Hone Heke; and
+  - (ii) a member of the family of Maihi Kawiti; and
+  - (iii) a member of the family of Tamati Waka Nene; and
+  - (iv) a member of the family of Pomare.
+
+(4) The appointments referred to in subsection (3)(b) must be—
+
+- (a) made by resolution duly passed at a meeting of the Board specially called for the purpose; and
+- (b) confirmed at a subsequent meeting of the Board.
+
+(5) Upon confirmation of the appointments referred to in subsection (3)(b), all the provisions of the declaration or deed of trust relating to members of the Board (as far as they are applicable and with any necessary modifications) apply with respect to the persons appointed as if they had been appointed by the declaration or deed of trust to be representative members of the Board.
+
 <details><summary>Amendment history</summary>
 
 - Section 2(2): inserted, on 2 October 1958, by section 2 of the Waitangi National Trust Board Amendment Act 1958 (1958 No 102).
+- Section 2(3): inserted, on 24 November 2015, by [section 4](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM6456500) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+- Section 2(4): inserted, on 24 November 2015, by [section 4](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM6456500) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+- Section 2(5): inserted, on 24 November 2015, by [section 4](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM6456500) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 
 </details>
 
@@ -59,7 +78,7 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 (1) The Board shall have all the powers, authorities, and discretions set out in the said deed or declaration of trust.
 
-(2) In addition to the powers conferred on the Board by paragraph (xviii) of clause 15 of the said declaration or deed of trust, the Board may pay the actual charges for accommodation and meals incurred and disbursed by any member of the Board in travelling from or to his usual place of residence to or from a meeting of the Board.
+(2) *\[Repealed\]*
 
 (3) In addition to the powers conferred on the Board by paragraph (xii) of clause 15 of the said declaration or deed of trust, and notwithstanding the provisions of the said declaration or deed of trust, the Board may, in respect of any land for the time being vested in it and in such manner as it thinks fit, grant leases for a term not exceeding 33 years, with or without a right of renewal, perpetual or otherwise, but with no right of acquiring the fee simple, and at such rent and upon such terms and conditions as the Board thinks fit; and the Board may accept surrenders of any such leases on such conditions as it thinks fit.
 
@@ -69,7 +88,7 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 <details><summary>Amendment history</summary>
 
-- Section 3(2): inserted, on 2 October 1958, by section 3 of the Waitangi National Trust Board Amendment Act 1958 (1958 No 102).
+- Section 3(2): repealed, on 24 November 2015, by [section 5](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714417) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 - Section 3(3): inserted, on 13 December 1968, by section 2 of the Waitangi National Trust Board Amendment Act 1968 (1968 No 116).
 - Section 3(4): inserted, on 13 December 1979, by section 2(1) of the Waitangi National Trust Board Amendment Act 1979 (1979 No 117).
 - Section 3(5): inserted, on 23 November 1982, by section 2 of the Waitangi National Trust Board Amendment Act 1982 (1982 No 108).
@@ -82,15 +101,56 @@ This Act may be cited as the Waitangi National Trust Board Act 1932.
 
 (1) All the provisions of the said deed or declaration of trust shall enure and take effect as fully in all respects as if they were expressly hereby enacted.
 
-(2) However, the deed or declaration of trust has effect for these purposes as if, in place of paragraph (c) of [clause 8](#DLM213258), there were substituted the following paragraph:
-
-> - (c) become subject to a property order made under section 31 of the Protection of Personal and Property Rights Act 1988; or
-
-.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 4(2): inserted, on 10 September 2008, by [section 23](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404074) of the Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64).
+- Section 4(2): repealed, on 24 November 2015, by [section 6](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714418) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
+<a id="DLM6670707"></a>
+
+#### 4A Crown representatives group
+
+(1) The Crown representatives group in relation to the Board comprises—
+
+- (a) the Prime Minister; and
+- (b) the Minister for Arts, Culture and Heritage; and
+- (c) the Minister for Māori Development.
+
+(2) The functions of the Crown representatives group are—
+
+- (a) to foster good relations between the Government and the Board; and
+- (b) to facilitate the exchange of information between the Government and the Board on matters relevant to the trust.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 24 November 2015, by [section 7](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714419) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
+<a id="DLM6670708"></a>
+
+#### 4B Nominated members of Board
+
+(1) The nominated members of the Board consist of—
+
+- (a) 1 member appointed by the Prime Minister to represent the Government; and
+- (b) 1 member appointed by the Leader of the Opposition, following consultation with the leader of each party that is not in Government or in coalition with the Government.
+
+(2) A nominated member's term ends—
+
+- (a) if he or she is appointed to the Executive Council; or
+- (b) at the end of the parliamentary term in which he or she is appointed to the Board.
+
+(3) Despite subsection (2), a nominated member ceases to be a member of the Board if he or she ceases to be a member of the House of Representatives.
+
+1996 No 46 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/46-intelligence-and-security-committee-act-1996.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 24 November 2015, by [section 7](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714419) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
 
 </details>
 
@@ -205,6 +265,18 @@ All land from time to time vested in the Board is not rateable under the [Local 
 
 </details>
 
+<a id="DLM6670712"></a>
+
+#### 11 Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 11: inserted, on 24 November 2015, by [section 8](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714422) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
 <a id="DLM213239"></a>
 
 ## Schedule 1 Copy of Trust Deed
@@ -229,50 +301,67 @@ Now know ye by these presents and it is hereby declared in manner following that
 
 <a id="DLM213249"></a>
 
-#### 1. Power to obtain incorporation
+#### 1 Power to obtain incorporation
 
 The Trustees shall have power to seek and obtain either under some general statute or by a special Act of Parliament incorporation as a corporate body or board of trustees (hereinafter referred to as “the Board”).
 
 <a id="DLM213250"></a>
 
-#### 2. First members
+#### 2 First members
 
 The first members of the Board shall be the Trustees or the survivors of them at the time of incorporation.
 
 <a id="DLM213251"></a>
 
-#### 3. Life members
+#### 3 Life members
 
-The following shall be life members of the Board:—
+<details><summary>Amendment history</summary>
 
-- (i) The said Charles, Baron Bledisloe;
-- (ii) The said Alina Kate Elaine, Lady Bledisloe.
+- Schedule 1 clause 3: repealed, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213252"></a>
 
-#### 4. *Ex officio* members
+#### 4 Nominated members
 
-The following shall be *ex officio* members of the Board during and by virtue of their tenure of the offices by which they are hereunder described:—
+The nominated members of the Board shall consist of 2 members of the House of Representatives appointed under [section 4B](#DLM6670708) of the Waitangi National Trust Board Act 1932.
 
-- (i) The said George William Forbes, Prime Minister of New Zealand:
-- (ii) The said Ethelbert Alfred Ransom, the Minister charged for the time being with the administration of the Scenery Preservation Act 1908:
-- (iii) The said Sir Apirana Turupa Ngata, the Native Minister (that is to say, the Member of the Executive Council charged with the administration of Native Affairs).
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 4: replaced, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
 
 <a id="DLM213255"></a>
 
-#### 5.
+#### 5 Honorary patron
 
-At all times after the expiration of the term of office as Governor-General of the said Charles, Baron Bledisloe, the Governor-General of New Zealand for the time being shall, on his signifying in writing his willingness to act, be *ex officio* a member of the Board during and by virtue of his tenure of that office.
+The Governor-General shall, at his or her pleasure, be an honorary patron of the trust.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 5: replaced, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
 
 <a id="DLM213256"></a>
 
-#### 6. Succession of *ex officio* members
+#### 6 Succession of *ex officio* members
 
-Upon ceasing to hold the office by which he is described every *ex officio* member of the Board shall cease to be a member of the Board, and his successor in office for the time being shall be *ex officio* a member of the Board during and by virtue of his tenure of office.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 6: repealed, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM213257"></a>
 
-#### 7. Representative members
+#### 7 Representative members
 
 The following shall be deemed representative members of the Board in the capacities in which they are hereunder described:—
 
@@ -287,44 +376,92 @@ The following shall be deemed representative members of the Board in the capacit
 
 <a id="DLM213258"></a>
 
-#### 8. Vacancy in position of representative member
+#### 8 Terms of office of representative member
 
-Whenever either before or after the incorporation of the Board any Trustee declared to be a representative member of the Board or any person hereafter becoming a representative member of the Board shall—
+(1) A representative member holds office for a term of 3 years unless the member's position becomes vacant at an earlier date under subclause (2).
 
-- (a) Become bankrupt within the meaning of the laws relating to bankruptcy;
-- (b) Be convicted of any crime punishable by imprisonment for a term of one year or upwards; or
-- (c) Become mentally defective and be received or detained in any mental hospital or other place as a mentally defective person under any Act in force relating to mental defectives; or
-- (d) Resign by writing under his hand addressed and delivered to the Chairman; or
-- (e) Be absent from the Dominion longer than two years without the consent of the majority of his co-trustees or co-members; or
-- (f) Die,—
+(2) A representative member's term in office ends, and the position of that member becomes vacant, if he or she—
 
-the position on the Board of such trustee or other member shall become vacant.
+- (a) becomes bankrupt:
+- (b) becomes a person prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any of the following:
+  - (i) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+  - (ii) [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+  - (iii) [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+  - (iv) [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) becomes subject to a property order under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
+- (d) is convicted of an offence punishable by imprisonment for a term of 1 year or more:
+- (e) is sentenced to imprisonment for any offence:
+- (f) resigns in writing to the Chairman:
+- (g) is absent without leave of the Board from 3 consecutive Board meetings:
+- (h) dies.
+
+(3) Except where a representative member's position becomes vacant under subclause (2), the representative member continues in office after the expiry of his or her term in office until a successor is appointed (or the member is reappointed) under [clause 9](#DLM213259).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8: replaced, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
 
 <a id="DLM213259"></a>
 
-#### 9. Succession to representative members
+#### 9 Succession to representative members
 
 Whenever the position on the Board of a representative member so becomes vacant the Board shall, as soon as circumstances conveniently permit, by resolution duly passed at a meeting specially called for the purpose and confirmed at a subsequent meeting, appoint another person who in the opinion of the Board is qualified for the particular representative position to be filled to be a representative member of the Board in the place of the member whose position has become vacant as aforesaid.
 
+<a id="DLM6670727"></a>
+
+#### 9A Eligibility to be representative member
+
+A person is ineligible to be a representative member if he or she—
+
+- (a) is an undischarged bankrupt:
+- (b) is a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under any of the following:
+  - (i) [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+  - (ii) [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md):
+  - (iii) [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md):
+  - (iv) [Takeovers Act 1993](../1993/107-takeovers-act-1993.md#DLM325508):
+- (c) is subject to a property order under [section 31](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127010) of the Protection of Personal and Property Rights Act 1988:
+- (d) has been convicted of an offence punishable by imprisonment for a term of 1 year or more, or has been sentenced to imprisonment for any other offence, unless that person has obtained a pardon, served the sentence, or otherwise suffered the penalty that was imposed:
+- (e) has served as a representative member for 9 or more years.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9A: inserted, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
 <a id="DLM213260"></a>
 
-#### 10.
+#### 10 Succession to Joseph Gordon Coates
 
 Upon a vacancy in the position first held by the said Joseph Gordon Coates such position shall be filled by the appointment of a person who in the opinion of the Board is a person prominent in the life of the country as a statesman, historian, archaeologist, natural historian, or otherwise.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10 heading: inserted, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
+
 <a id="DLM213261"></a>
 
-#### 11. Validation of proceedings during vacancy or irregular membership
+#### 11 Validation of proceedings during vacancy or irregular membership
 
 Subject to the next succeeding clause hereof, no act or proceeding of the Board or of any person acting as a member of the Board shall be invalidated in consequence of there being a vacancy in the membership of the Board at the time of such act or proceeding, or by reason of the fact that there was some defect in the appointment of any person so acting, or that any person purporting to act as a member of the Board was not qualified so to act.
 
 <a id="DLM213262"></a>
 
-#### 12. Vacancies to be filled
+#### 12 Vacancies to be filled
 
-If the number of members of the Board other than life members and *ex officio* members should at any time fall below four, then the Board shall not exercise any of the powers hereby conferred upon it, save the power of making appointments to membership of the Board and any ancillary powers:
+If the number of representative members should at any time fall below four, then the Board shall not exercise any of the powers hereby conferred upon it, save the power of making appointments to membership of the Board and any ancillary powers:
 
 Provided always that no person dealing or contracting with the Board or taking any assurance from the Board shall be affected by the provisions of this clause or be affected by any notice or information as to the number of members of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12: amended, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
 
 <a id="DLM213263"></a>
 
@@ -332,19 +469,19 @@ Provided always that no person dealing or contracting with the Board or taking a
 
 <a id="DLM213264"></a>
 
-#### 13. Trust of lands
+#### 13 Trust of lands
 
 The said lands, when assured or vested as hereinafter provided, shall be held by the Board under the name of The Waitangi National Trust upon trust as a place of historic interest, recreation, enjoyment, and benefit for the people of the Dominion of New Zealand.
 
 <a id="DLM213265"></a>
 
-#### 14. Vesting of lands
+#### 14 Vesting of lands
 
 The Board shall have power to accept an assurance of the said lands or otherwise to procure the said lands to be vested in the Board.
 
 <a id="DLM213266"></a>
 
-#### 15. General powers
+#### 15 General powers
 
 The Board in furtherance of the purposes and objects of the trust may—
 
@@ -368,17 +505,23 @@ The Board in furtherance of the purposes and objects of the trust may—
 - (xv) Delegate to any responsible person all or any of the powers of management of the trust property, or any part thereof hereinbefore set out, without being liable for any loss occasioned by the acts or defaults of the person to whom such powers are delegated:
 - (xvi) Apply for and promote legislation for the furtherance of any of the purposes of these presents, or for compelling the observance of any by-laws, orders, or regulations with respect to the trust property, or for punishing the non-observance thereof:
 - (xvii) From time to time appoint expert advisory committees for the purpose of furnishing the Board with expert or technical advice in relation to Maori life and customs and to archaeological, artistic, agricultural, pastoral, forestal, geological, botanical, recreational, or other matters incidental to the use, development, improvement, or equipment of the trust property, and to determine such appointment or appointments as to the Board may seem meet:
-- (xviii) Pay the actual locomotion-expenses incurred and disbursed by any member of the Board in travelling from or to his usual place of residence to or from a meeting of the Board.
+- (xviii) pay the actual and reasonable costs of travel, accommodation, and meals incurred by any member of the Board in travelling from or to his or her usual place of residence to or from a meeting of the Board.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15(xviii): replaced, on 24 November 2015, by [section 9](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714424) of the Waitangi National Trust Board Amendment Act 2015 (2015 No 115).
+
+</details>
 
 <a id="DLM213267"></a>
 
-#### 16. Trusts of revenue
+#### 16 Trusts of revenue
 
 All moneys received by the Board by way of revenue shall be applied in managing, administering, and improving the trust property and generally in carrying into execution the purposes and objects of these presents in such manner as the Board in its absolute discretion may think fit, and, pending disbursement thereof, may be accumulated by the Board (so far as legally may be) by investment in such securities as are permitted to trustees by the law for the time being in force.
 
 <a id="DLM213268"></a>
 
-#### 17. Exclusion of public
+#### 17 Exclusion of public
 
 For the better government, regulation, management, and control by the Board of the trust property the Board may wholly or partially close the said lands and buildings or any part thereof when and as the Board from time to time may think fit; and, notwithstanding anything contained in these presents, no person shall be entitled to be admitted to or to use the said lands, buildings, and premises without the permission of the Board, or against the will of the Board, or contrary to the desire, instructions, directions, or regulations of the Board; and, without limiting the general powers hereby conferred, the Board may refuse to allow any person whom the Board may consider objectionable or undesirable to enter or come, or be or remain in or upon, or to use any of the aforesaid lands, buildings, and premises, or any part of the trust property; and the Board may, if and when in its absolute and uncontrolled discretion it thinks proper, expel and exclude, or cause to be expelled and excluded, any person or persons therefrom.
 
@@ -388,73 +531,73 @@ For the better government, regulation, management, and control by the Board of t
 
 <a id="DLM213270"></a>
 
-#### 18. Meetings
+#### 18 Meetings
 
 The Board shall hold meetings at such times and places as the Board may from time to time decide, or it may at any time delegate to one or more of its members the power to call meetings and fix the place and time thereof.
 
 <a id="DLM213271"></a>
 
-#### 19. Annual meeting
+#### 19 Annual meeting
 
 The Board shall hold an annual meeting as soon as conveniently may be after the annual date on which the books of account are to be closed, and shall thereat consider the audited accounts of the trust and conduct a periodic survey of the affairs of the trust.
 
 <a id="DLM213272"></a>
 
-#### 20. Chairman
+#### 20 Chairman
 
 The Board shall, as soon as conveniently may be, elect from among its members a Chairman and Deputy Chairman, who shall hold office till the close of the annual meeting held next after the meeting at which they are elected, and shall at every annual meeting proceed to the election of a Chairman and Deputy Chairman.
 
 <a id="DLM213273"></a>
 
-#### 21.
+#### 21
 
 At every meeting of the Board the Chairman or in his absence the Deputy Chairman shall preside, and in the absence of both of them the members present shall choose one of their number to preside, and in the case of an equality of votes the person presiding shall, in addition to a deliberative vote, have a second or casting vote.
 
 <a id="DLM213274"></a>
 
-#### 22. Proxies
+#### 22 Proxies
 
 Any member of the Board absent from a meeting may in writing given either generally or for a particular meeting or for a particular matter appoint any other member of the Board to cast a vote on his behalf at a meeting of the Board.
 
 <a id="DLM213275"></a>
 
-#### 23. Minutes
+#### 23 Minutes
 
 The Board shall cause minutes to be kept of all its meetings and proceedings in relation to the trust premises, and the production of any minute so recorded purporting to be signed in confirmation thereof by the Chairman, Deputy Chairman, or other member presiding at a meeting at which such minute was confirmed shall be *prima facie* evidence, whether in favour of the Board or of any other person, of the correctness of the record contained therein, and that the matter referred to therein was authorized, done, or passed by the Board.
 
 <a id="DLM213276"></a>
 
-#### 24. Standing orders
+#### 24 Standing orders
 
 Subject to the foregoing provisions, the Board may from time to time, by resolution, make provision for the conduct of its meetings, the fixing of a quorum for business or any class of business, the regulation of its proceedings, and generally for all matters affecting its administration of the trust property.
 
 <a id="DLM213277"></a>
 
-#### 25. Accounts
+#### 25 Accounts
 
 The Board shall cause proper books of account to be kept for all matters relating to the trust property.
 
 <a id="DLM213278"></a>
 
-#### 26. Annual balance
+#### 26 Annual balance
 
 The Board shall from time to time appoint an annual date for the closing of the books of account, and prepare a statement of the revenue and expenditure of the trust for the year then closed and a balance-sheet of the assets and liabilities of the trust at the end of such year.
 
 <a id="DLM213279"></a>
 
-#### 27. Audit
+#### 27 Audit
 
 The Board shall procure its books of account and the aforesaid annual statement of revenue and expenditure and balance-sheet of assets and liabilities to be audited by a qualified Auditor, whose report shall be laid before the annual meeting of the Board, together with the said accounts.
 
 <a id="DLM213280"></a>
 
-#### 28. Headings and marginal notes excluded
+#### 28 Headings and marginal notes excluded
 
 The headings prefixed and marginal notes affixed to the clauses hereof, being intended solely for convenience of reference, shall not be deemed part hereof or in any way control or affect the interpretation hereof.
 
 In witness whereof these presents have been executed this 18th day of November, one thousand nine hundred and thirty-two (1932).
 
-![Image](28-waitangi-national-trust-board-act-1932/act_nzl_pub.1932_028_end_sch.first_conv_gph.17_v1.jpg)
+![witnesses to trust deed](28-waitangi-national-trust-board-act-1932/act_nzl_pub.1932_028_end_sch.first_conv_gph.17_v1.jpg)
 
 <a id="DLM213282"></a>
 
@@ -468,54 +611,63 @@ All that area in the North Auckland Land District, situated in Block IV, Kawakaw
 
 All that area in the North Auckland Land District, situated in Block IV, Kawakawa Survey District, containing by admeasurement 40 acres 10.8 perches, more or less, being lands taken for historic purposes by Proclamation dated 9 July 1932, published in the *New Zealand Gazette* of 21 July 1932, and shown coloured as indicated within the said Proclamation on plan marked PWD 84155, deposited in the office of the Minister of Public Works at Wellington.
 
-**Notes**
+**Waitangi National Trust Board Amendment Act 2015**
+
+2015-11-23
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Waitangi National Trust Board Amendment Act 2015](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714401).
+
+#### 2 Commencement
+
+This Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act
+
+This Act amends the Waitangi National Trust Board Act 1932 (the **principal Act**).
+
+<a id="DLM6677603"></a>
+
+## Part 2 Miscellaneous provisions
+
+<a id="DLM6677604"></a>
+
+#### 10 Effect of amendments
+
+The deed or declaration of trust referred to in the principal Act has effect as if amended directly in the manner provided in the Schedule of this Act.
+
+<a id="DLM6677605"></a>
+
+#### 11 Transitional provisions
+
+(1) This section applies to any person who was a representative member of the Board on the day immediately before the day on which this Act comes into force.
+
+(2) That person's term in office ends on the next triennial anniversary of his or her appointment to office that occurs after the coming into force of this Act or in accordance with clause 8(2) of the declaration or deed of trust.
+
+(3) A person who, at the end of his or her term in office under subsection (2), has served 9 or more years as a representative member is eligible for reappointment for 1 further term of 3 years despite clause 9A(e) of the trust deed.
+
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Waitangi National Trust Board Act 1932. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Waitangi National Trust Board Act 1932 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Waitangi National Trust Board Amendment Act 2015](../2015/115-waitangi-national-trust-board-amendment-act-2015.md#DLM5714401) (2015 No 115)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 23](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404074)
 
 Local Government (Rating) Act 2002 (2002 No 6): [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500)
 
