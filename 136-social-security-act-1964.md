@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2015
+**Version as at:** 26 November 2015
 
 **Assent:** 4 December 1964
 
@@ -5882,12 +5882,6 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 (6) The validity of any Order in Council made under this section shall not be affected by reason only of the repeal of an Act of Parliament validating and confirming it.
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
-
-2016-03-02
-
-[Social Security (Rates of Benefits and Allowances) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
-
-This order deemed expired on 2 March 2016 (1 year after it was laid before the House) unless expressly validated and confirmed before that date.
 
 <details><summary>Amendment history</summary>
 
@@ -14891,13 +14885,13 @@ In determining the base rate in relation to a person in respect of any period th
 
 (1) This clause specifies the applicable asset thresholds that apply annually for the year 1 July 2012 to 30 June 2013 and for all later years beginning on 1 July.
 
-(2) Threshold A is $218,598 and applies to every resident assessed as requiring care—
+(2) Threshold A is $218,973 and applies to every resident assessed as requiring care—
 
 - (a) who has no spouse or partner; or
 - (b) whose spouse or partner is also a resident assessed as requiring care; or
 - (c) whose spouse or partner is not a resident assessed as requiring care but who has elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her rather than Threshold B.
 
-(3) Threshold B is $119,709 and applies to every resident assessed as requiring care—
+(3) Threshold B is $119,915 and applies to every resident assessed as requiring care—
 
 - (a) whose spouse or partner is not a resident assessed as requiring care; and
 - (b) who has not elected, under [clause 2](#DLM367452), to have Threshold A apply to him or her.
@@ -14905,8 +14899,8 @@ In determining the base rate in relation to a person in respect of any period th
 <details><summary>Amendment history</summary>
 
 - Schedule 27 clause 1: replaced, on 1 July 2012 (applying in respect of residents assessed as requiring care before, on, or after that date), by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/40-social-security-long-term-residential-carebudget-measures-amendment-act-2012.md) of the Social Security (Long-term Residential Care—Budget Measures) Amendment Act 2012 (2012 No 40).
-- Schedule 27 clause 1(2): amended, on 1 July 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/100-social-security-long-term-residential-care-amendment-regulations-no-2-2015.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015 (LI 2015/100).
-- Schedule 27 clause 1(3): amended, on 1 July 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/100-social-security-long-term-residential-care-amendment-regulations-no-2-2015.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015 (LI 2015/100).
+- Schedule 27 clause 1(2): amended (with effect on 1 July 2015), on 26 November 2015, by [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/291-social-security-long-term-residential-care-amendment-regulations-no-3-2015.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015 (LI 2015/291).
+- Schedule 27 clause 1(3): amended (with effect on 1 July 2015), on 26 November 2015, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/291-social-security-long-term-residential-care-amendment-regulations-no-3-2015.md) of the Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015 (LI 2015/291).
 
 </details>
 
@@ -17046,11 +17040,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/291-social-security-long-term-residential-care-amendment-regulations-no-3-2015.md) (LI 2015/291)
+
 [Social Security (Commencement of Benefits) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) (2015 No 113)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 3](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222926)
-
-[Social Security (Long-term Residential Care) Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/100-social-security-long-term-residential-care-amendment-regulations-no-2-2015.md) (LI 2015/100)
 
 [Social Security Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md) (2015 No 41)
 
