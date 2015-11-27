@@ -9,11 +9,19 @@ assent: "2015-07-02"
 
 # Harmful Digital Communications Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2015-07-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/63-harmful-digital-communications-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/63-harmful-digital-communications-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/63/en/2015-11-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 November 2015
 
 **Assent:** 2 July 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Justice.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -36,6 +44,12 @@ This Act is the Harmful Digital Communications Act 2015.
 
 (3) One or more Orders in Council may be made under subsection (2) appointing different dates for different provisions.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 3, 4, 5, and 6 brought into force, on 27 November 2015, by the [Harmful Digital Communications Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md#DLM6626512) (LI 2015/248).
+
+</details>
+
 <a id="DLM5711815"></a>
 
 ## Part 1 Approved Agency and enforcement
@@ -52,12 +66,6 @@ The purpose of this Act is to—
 
 - (a) deter, prevent, and mitigate harm caused to individuals by digital communications; and
 - (b) provide victims of harmful digital communications with a quick and efficient means of redress.
-
-OIC LI 2015/248 2015-11-27
-
-[Harmful Digital Communications Act 2015](#DLM5711800)
-
-Sections 3–6 come into force on 27 November 2015
 
 <a id="DLM5711818"></a>
 
@@ -772,20 +780,20 @@ In [section 4](../2005/40-public-records-act-2005.md#DLM345537), definition of *
 
 > - (xa) the Approved Agency under the Harmful Digital Communications Act 2015, in its role under that Act; and
 
-**Legislative history**
+**Reprints notes**
 
-2013-11-05 Introduction (Bill 168–1)
+### 1 General
 
-2013-12-03 First reading and referral to Justice and Electoral Committee
+This is a reprint of the Harmful Digital Communications Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-05-27 Reported from Justice and Electoral Committee (Bill 168–2)
+### 2 Legal status
 
-2015-03-24 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-06-23 Committee of the whole House (Bill 168–3)
+### 3 Editorial and format changes
 
-2015-06-30 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2015-07-02 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Justice.
+[Harmful Digital Communications Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/248-harmful-digital-communications-act-commencement-order-2015.md#DLM6626512) (LI 2015/248)
