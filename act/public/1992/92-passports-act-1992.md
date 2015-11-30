@@ -9,9 +9,9 @@ assent: "1992-10-13"
 
 # Passports Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/92-passports-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/92-passports-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/92-passports-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/92/en/2015-11-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 30 November 2015
 
 **Assent:** 13 October 1992
 
@@ -51,7 +51,7 @@ In this Act, unless the context otherwise requires,—
 
 **holder**, in relation to a New Zealand travel document, means the person in whose name the document has been issued
 
-**Minister** means the Minister of Internal Affairs
+**Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **New Zealand passport** means a passport issued by or on behalf of the Government of New Zealand to a New Zealand citizen
 
@@ -59,9 +59,11 @@ In this Act, unless the context otherwise requires,—
 
 **New Zealand travel document** means a document that is a New Zealand passport, a New Zealand certificate of identity, an emergency travel document, or a New Zealand refugee travel document
 
-**officer** means an officer of the Department of Internal Affairs; and includes an overseas representative, an officer of Customs, and a constable; and also includes a person or a member of a class of persons authorised by the Minister to exercise the powers conferred on officers by this Act
+**New Zealand travel document database** means a file, register, or device in or on which information is or is to be recorded, whether electronically or otherwise, for the purposes of this Act
 
-**passport** means a document that is issued by or on behalf of the Government of any country, and that purports to establish the identity and nationality of the holder; but does not include such a document that has expired and is incapable of being renewed, or that has been cancelled
+**officer** means an officer of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act; and includes an overseas representative, an officer of Customs, and a constable; and also includes a person or a member of a class of persons authorised by the Minister to exercise the powers conferred on officers by this Act
+
+**passport** means a document that is issued by or on behalf of the Government of any country, and that purports to establish the identity and nationality of the holder; but does not include such a document that has expired or that has been cancelled
 
 **refugee** means a person who—
 
@@ -88,25 +90,48 @@ In this Act, unless the context otherwise requires,—
 - Section 2 **conviction on indictment**: repealed, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 2 **emergency travel document**: amended, on 21 April 2005, by [section 4(2)(b)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **holder**: substituted, on 21 April 2005, by [section 4(3)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 **Minister**: replaced, on 30 November 2015, by [section 4(1)](../2015/89-passports-amendment-act-2015.md#DLM6506214) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 **New Zealand refugee travel document**: inserted, on 21 April 2005, by [section 4(4)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 2 **New Zealand travel document**: inserted, on 18 June 2002, by [section 3](../2002/24-passports-amendment-act-2002.md#DLM146270) of the Passports Amendment Act 2002 (2002 No 24).
 - Section 2 **New Zealand travel document**: amended, on 21 April 2005, by [section 4(5)](../2005/44-passports-amendment-act-2005.md#DLM346790) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 2 **New Zealand travel document database**: inserted, on 30 November 2015, by [section 4(2)](../2015/89-passports-amendment-act-2015.md#DLM6506214) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 2 **officer**: amended, on 30 November 2015, by [section 4(3)](../2015/89-passports-amendment-act-2015.md#DLM6506214) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 **officer**: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 2 **passport**: amended, on 30 November 2015, by [section 4(4)](../2015/89-passports-amendment-act-2015.md#DLM6506214) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 2 **refugee**: substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
+<a id="DLM6673309"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM6674127) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 30 November 2015, by [section 5](../2015/89-passports-amendment-act-2015.md#DLM6506222) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
 <a id="DLM277478"></a>
 
-## Part 1 Issue, renewal, and cancellation of New Zealand travel documents
+## Part 1 Issue and cancellation of New Zealand travel documents
 
 <details><summary>Amendment history</summary>
 
+- Part 1 heading: amended, on 30 November 2015, by [section 6](../2015/89-passports-amendment-act-2015.md#DLM6506224) of the Passports Amendment Act 2015 (2015 No 89).
 - Part 1 heading: amended, on 21 April 2005, by [section 5](../2005/44-passports-amendment-act-2005.md#DLM346799) of the Passports Amendment Act 2005 (2005 No 44).
 
 </details>
 
-### Issue, renewal, and endorsement of passports
+### Issue of passports
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 30 November 2015, by [section 7](../2015/89-passports-amendment-act-2015.md#DLM6506225) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM277481"></a>
 
@@ -192,21 +217,26 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 
 #### 5 Life of passport
 
-(1) Subject to subsections (1A) and (2), every New Zealand passport is valid for 5 years from the date of issue, unless sooner cancelled under this Act.
+(1) Unless cancelled sooner under this Act,—
+
+- (a) every New Zealand passport issued to a person who is at least 16 years old is valid for 10 years from the date of issue:
+- (b) every New Zealand passport issued to a person who is less than 16 years old is valid for 5 years from the date of issue.
 
 (1A) Despite subsection (1),—
 
-- (a) a New Zealand passport issued before the date of commencement of this section continues to be valid for the period for which it was issued, unless sooner cancelled under this Act:
+- (a) a New Zealand passport issued before the date of commencement of [section 8](../2015/89-passports-amendment-act-2015.md#DLM6506226) of the Passports Amendment Act 2015 continues to be valid for the period for which it was issued, unless sooner cancelled under this Act:
 - (b) a New Zealand passport applied for before that commencement date must be issued in accordance with [section 5(1) and (2)](#DLM277496) of the principal Act as in force before that date, and continues to be valid for the period for which it was issued unless sooner cancelled under this Act.
 
-(2) Notwithstanding subsection (1), the Minister may, in any particular case, if satisfied that good reasons exist and that it would be in the interests of the proper administration of this Act to do so, determine that any New Zealand passport shall be issued for a period shorter than that stated in that subsection.
+(2) Despite subsection (1), the Minister may, in any particular case, if satisfied that good reasons exist and that it would be in the interests of the proper administration of this Act to do so, determine that any New Zealand passport shall be issued for a period shorter than that stated in that subsection.
 
 1980 No 58 s 4(3)
 
 <details><summary>Amendment history</summary>
 
-- Section 5(1): substituted, on 21 April 2005, by [section 8](../2005/44-passports-amendment-act-2005.md#DLM347003) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 5(1): replaced, on 30 November 2015, by [section 8(1)](../2015/89-passports-amendment-act-2015.md#DLM6506226) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 5(1A): inserted, on 21 April 2005, by [section 8](../2005/44-passports-amendment-act-2005.md#DLM347003) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 5(1A)(a): amended, on 30 November 2015, by [section 8(2)](../2015/89-passports-amendment-act-2015.md#DLM6506226) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 5(2): amended, on 30 November 2015, by [section 8(3)](../2015/89-passports-amendment-act-2015.md#DLM6506226) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -214,20 +244,13 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 
 #### 6 Renewal of passport
 
-(1) No New Zealand passport that was issued for a term of 5 years or more may be renewed.
-
-(2) On the application of the holder of a New Zealand passport that was issued for a term of less than 5 years, the Minister may from time to time renew that passport, but so that the original period for which the passport was issued plus the renewed period does not exceed 5 years.
-
-(3) Subject to [section 4(3)](#DLM277482), in any case where the Minister refuses to renew a passport under subsection (2), the Minister shall, on the application of the holder of that passport, issue another New Zealand passport to replace that passport.
-
-1980 No 58 s 6(1), (4)
-
 <details><summary>Amendment history</summary>
 
-- Section 6(1): amended, on 21 April 2005, by [section 9(a)](../2005/44-passports-amendment-act-2005.md#DLM347004) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 6(2): amended, on 21 April 2005, by [section 9(b)](../2005/44-passports-amendment-act-2005.md#DLM347004) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 6: repealed, on 30 November 2015, by [section 9](../2015/89-passports-amendment-act-2015.md#DLM6506227) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM278002"></a>
 
@@ -256,12 +279,12 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 - (e) where the holder has been deprived of New Zealand citizenship under [section 16](../1977/61-citizenship-act-1977.md#DLM443889) or [section 17](../1977/61-citizenship-act-1977.md#DLM443892) of the Citizenship Act 1977; or
 - (f) where 2 or more valid New Zealand passports are in existence in respect of the holder and there is no longer any sufficient reason why that should continue to be the case.
 
-(2) *\[Repealed\]*
+(2) This section is subject to [section 27I](#DLM6673356).
 
 <details><summary>Amendment history</summary>
 
 - Section 8(1)(c): repealed, on 22 October 2003, by [section 4(1)](../2003/92-passports-amendment-act-2003.md#DLM218171) of the Passports Amendment Act 2003 (2003 No 92).
-- Section 8(2): repealed, on 22 October 2003, by [section 4(2)](../2003/92-passports-amendment-act-2003.md#DLM218171) of the Passports Amendment Act 2003 (2003 No 92).
+- Section 8(2): inserted, on 30 November 2015, by [section 10](../2015/89-passports-amendment-act-2015.md#DLM6506228) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -278,6 +301,8 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 - (b) the danger to the security of New Zealand cannot be effectively averted by other means; and
 - (c) the cancellation of the passport, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
 
+(1A) This section is subject to [section 27I](#DLM6673356).
+
 (2) If the Minister cancels or retains possession of a passport under this section,—
 
 - (a) the Minister must notify the person in writing of the cancellation or retention, and the reasons for it; and
@@ -293,6 +318,7 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 <details><summary>Amendment history</summary>
 
 - Section 8A: inserted, on 21 April 2005, by [section 11](../2005/44-passports-amendment-act-2005.md#DLM347006) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 8A(1A): inserted, on 30 November 2015, by [section 11](../2015/89-passports-amendment-act-2015.md#DLM6506229) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -303,16 +329,24 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 (1) The Minister may, by notice in writing, recall any New Zealand passport, and cancel it or retain possession of it, where—
 
 - (a) it is produced in support of an application for the issue of another passport in substitution for the first one; or
-- (b) it has expired and is incapable of being renewed; or
+- (b) it has expired; or
 - (c) it has been so damaged or defaced as to render it, in the opinion of the Minister, unsuitable for use; or
 - (d) there is reasonable cause to believe that particulars recorded in it are incorrect; or
-- (e) there is reasonable cause to believe that the passport, or any renewal or endorsement of the passport, has been obtained by means of any false representation or any statement that is false in a material particular.
+- (e) there is reasonable cause to believe that the passport has been obtained by means of any false representation or any statement that is false in a material particular.
+
+(1A) The Minister may cancel a New Zealand passport if the holder of the passport states, in a declaration that is made in a manner approved by the Secretary, that the passport has been lost or stolen.
 
 (2) Subject to [sections 3](#DLM277481) and [4](#DLM277482), where the Minister retains or cancels a passport under this section, the Minister shall, on the application of the holder of that passport, issue, as soon as practicable, another New Zealand passport to replace that passport.
 
+(3) This section is subject to [section 27I](#DLM6673356).
+
 <details><summary>Amendment history</summary>
 
+- Section 9(1)(b): amended, on 30 November 2015, by [section 12(1)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 9(1)(d): amended, on 21 April 2005, by [section 12](../2005/44-passports-amendment-act-2005.md#DLM347008) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 9(1)(e): amended, on 30 November 2015, by [section 12(2)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 9(1A): inserted, on 30 November 2015, by [section 12(3)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 9(3): inserted, on 30 November 2015, by [section 12(4)](../2015/89-passports-amendment-act-2015.md#DLM6506230) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -320,12 +354,15 @@ Except as provided in this Act, every New Zealand citizen is entitled as of righ
 
 #### 9A Cancellation of passport pursuant to court order
 
-The Minister must recall a New Zealand passport by notice in writing, and cancel it, if an order that it must be cancelled is made under [section 32A](#DLM278312).
+(1) The Minister must recall a New Zealand passport by notice in writing, and cancel it, if an order that it must be cancelled is made under [section 32A](#DLM278312).
+
+(2) This section is subject to [section 27I](#DLM6673356).
 
 <details><summary>Amendment history</summary>
 
 - Section 9A: inserted, on 18 June 2002, by [section 5](../2002/24-passports-amendment-act-2002.md#DLM146274) of the Passports Amendment Act 2002 (2002 No 24).
-- Section 9A: amended, on 21 April 2005, by [section 13](../2005/44-passports-amendment-act-2005.md#DLM347009) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 9A(1): amended, on 21 April 2005, by [section 13](../2005/44-passports-amendment-act-2005.md#DLM347009) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 9A(2): inserted, on 30 November 2015, by [section 13](../2015/89-passports-amendment-act-2015.md#DLM6506231) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -358,6 +395,29 @@ The Minister must recall a New Zealand passport by notice in writing, and cancel
 
 </details>
 
+### Warnings on New Zealand travel document database
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2015, by [section 14](../2015/89-passports-amendment-act-2015.md#DLM6506232) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+<a id="DLM6673326"></a>
+
+#### 11A Warnings on New Zealand travel document database
+
+The Minister may mark the electronic record of a New Zealand travel document on a New Zealand travel document database with a warning to indicate that—
+
+- (a) the New Zealand travel document has been, or is to be, recalled under any of [sections 10](#DLM278015), [21](#DLM278034), [26](#DLM278047), and [27F](#DLM278062):
+- (b) the holder of the New Zealand travel document is, by a court order or the conditions of his or her bail, required to surrender the document or to remain in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 30 November 2015, by [section 14](../2015/89-passports-amendment-act-2015.md#DLM6506232) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
 ### Surrender of passports where proceedings for deprivation of citizenship commenced
 
 <a id="DLM278019"></a>
@@ -386,11 +446,17 @@ The Minister must recall a New Zealand passport by notice in writing, and cancel
 
 (1) Every person who has surrendered a passport under [section 12](#DLM278019) shall be entitled, on application to the Minister in the form provided by the Secretary, to a temporary New Zealand passport unless the surrendered passport has sooner expired or been cancelled or returned.
 
-(2) Every temporary New Zealand passport shall be valid for 6 months from the date of issue, unless it is sooner cancelled under this Act.
+(2) Despite [section 5](#DLM277496), every temporary New Zealand passport is, unless sooner cancelled under this Act, valid for the period for which it is issued, which may not exceed 2 years.
 
 (3) Subject to [section 4(3)](#DLM277482), at the expiry of a temporary New Zealand passport, the Minister shall issue another temporary New Zealand passport to the holder unless the surrendered passport has been sooner returned or a new passport has been issued.
 
 (4) No fee shall be payable in respect of any application for, or upon the issue of, any temporary New Zealand passport under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 13(2): replaced, on 30 November 2015, by [section 15](../2015/89-passports-amendment-act-2015.md#DLM6506235) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278021"></a>
 
@@ -423,7 +489,13 @@ whichever first occurs.
 
 (4) Nothing in this section shall apply if the surrendered passport has sooner expired.
 
-### Issue, renewal, and endorsement of certificates of identity
+### Issue of certificates of identity
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 30 November 2015, by [section 16](../2015/89-passports-amendment-act-2015.md#DLM6506236) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278024"></a>
 
@@ -437,17 +509,25 @@ The Minister may issue a certificate of identity to any person, not being a New 
 
 #### 17 Life of certificate of identity
 
-A certificate of identity shall be valid for 4 years or such shorter time as the Minister may determine in a particular case.
+A certificate of identity shall be valid for 2 years or such shorter time as the Minister may determine in a particular case.
+
+<details><summary>Amendment history</summary>
+
+- Section 17: amended, on 30 November 2015, by [section 17](../2015/89-passports-amendment-act-2015.md#DLM6506237) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278026"></a>
 
 #### 18 Renewal of certificate of identity
 
-(1) No certificate of identity that was issued for a term of 4 years may be renewed.
+<details><summary>Amendment history</summary>
 
-(2) On the application of the holder of a certificate of identity that was issued for a term of less than 4 years, the Minister may from time to time renew that certificate, but so that the original period for which the certificate was issued plus the renewed period does not exceed 4 years.
+- Section 18: repealed, on 30 November 2015, by [section 18](../2015/89-passports-amendment-act-2015.md#DLM6506238) of the Passports Amendment Act 2015 (2015 No 89).
 
-(3) Subject to [section 16](#DLM278024), in any case where the Minister refuses to renew a certificate under subsection (2), the Minister may, on the application of the holder of that certificate, issue another certificate of identity to replace that certificate.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM278027"></a>
 
@@ -470,18 +550,26 @@ A certificate of identity shall be valid for 4 years or such shorter time as the
 (1) The Minister may, by notice in writing, recall any certificate of identity issued to any person by or on behalf of the Government of New Zealand, and cancel it or retain possession of it, where—
 
 - (a) the Minister issues to the holder another certificate of identity in substitution for the first one; or
-- (b) the certificate has expired and is incapable of being renewed; or
+- (b) the certificate has expired; or
 - (c) the certificate has been so damaged or defaced as to render it, in the opinion of the Minister, unsuitable for use; or
 - (d) there is reasonable cause to believe that any particulars recorded in it are incorrect; or
 - (e) there is reasonable cause to believe that the certificate of identity has been obtained by means of any false representation or any statement that is false in a material particular; or
-- (f) 2 or more valid certificates of identity are in existence in respect of the holder and there is no longer any sufficient reason why that should continue to be the case.
+- (f) 2 or more valid certificates of identity are in existence in respect of the holder and there is no longer any sufficient reason why that should continue to be the case; or
 - (g) a New Zealand passport has been issued to the person.
 
-(2) Subject to [section 16](#DLM278024), where the Minister retains or cancels a certificate of identity under any of paragraphs (b) to (e) of subsection (1), the Minister may, on the application of the holder of the certificate, issue another certificate of identity to replace that certificate.
+(1A) The Minister may cancel a certificate of identity if the holder of the certificate states, in a declaration that is made in a manner approved by the Secretary, that the certificate has been lost or stolen.
+
+(2) Subject to [section 16](#DLM278024), where the Minister retains or cancels a certificate of identity under any of paragraphs (b) to (e) of subsection (1) or cancels the certificate under subsection (1A), the Minister may, on the application of the holder of the certificate, issue another certificate of identity to replace that certificate.
+
+(3) This section is subject to [section 27I](#DLM6673356).
 
 <details><summary>Amendment history</summary>
 
+- Section 20(1)(b): amended, on 30 November 2015, by [section 19(1)](../2015/89-passports-amendment-act-2015.md#DLM6506239) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 20(1)(g): added, on 18 June 2002, by [section 7](../2002/24-passports-amendment-act-2002.md#DLM146277) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 20(1A): inserted, on 30 November 2015, by [section 19(2)](../2015/89-passports-amendment-act-2015.md#DLM6506239) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 20(2): amended, on 30 November 2015, by [section 19(3)](../2015/89-passports-amendment-act-2015.md#DLM6506239) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 20(3): inserted, on 30 November 2015, by [section 19(4)](../2015/89-passports-amendment-act-2015.md#DLM6506239) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -498,6 +586,8 @@ A certificate of identity shall be valid for 4 years or such shorter time as the
 - (b) the danger to the security of New Zealand cannot be effectively averted by other means; and
 - (c) the cancellation of the certificate of identity, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
 
+(1A) Subsection (1) is subject to [section 27I](#DLM6673356).
+
 (2) If the Minister cancels or retains possession of a certificate of identity under this section,—
 
 - (a) the Minister must notify the person in writing of the cancellation or retention, and the reasons for it; and
@@ -513,6 +603,7 @@ A certificate of identity shall be valid for 4 years or such shorter time as the
 <details><summary>Amendment history</summary>
 
 - Section 20A: inserted, on 21 April 2005, by [section 15](../2005/44-passports-amendment-act-2005.md#DLM347011) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 20A(1A): inserted, on 30 November 2015, by [section 20](../2015/89-passports-amendment-act-2015.md#DLM6506240) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -609,7 +700,19 @@ An emergency travel document is valid for—
 - (f) there is reasonable cause to believe that it has been obtained by means of any false statement or any statement that is false in a material particular; or
 - (g) 2 or more valid New Zealand emergency travel documents are in existence in respect of the holder and there is no longer any sufficient reason why that should continue to be the case.
 
-(2) Subject to [section 23](#DLM278038), where the Minister retains or cancels an emergency travel document under any of paragraphs (c) to (f) of subsection (1), the Minister may, on the application of the holder of the document, issue another document to replace that document.
+(1A) The Minister may cancel an emergency travel document if the holder of the document states, in a declaration that is made in a manner approved by the Secretary, that the document has been lost or stolen.
+
+(2) Subject to [section 23](#DLM278038), where the Minister retains or cancels an emergency travel document under any of paragraphs (c) to (f) of subsection (1) or cancels the document under subsection (1A), the Minister may, on the application of the holder of the document, issue another document to replace that document.
+
+(3) This section is subject to [section 27I](#DLM6673356).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1A): inserted, on 30 November 2015, by [section 21(1)](../2015/89-passports-amendment-act-2015.md#DLM6506241) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 25(2): amended, on 30 November 2015, by [section 21(2)](../2015/89-passports-amendment-act-2015.md#DLM6506241) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 25(3): inserted, on 30 November 2015, by [section 21(3)](../2015/89-passports-amendment-act-2015.md#DLM6506241) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278045"></a>
 
@@ -623,6 +726,8 @@ An emergency travel document is valid for—
   - (iii) any unlawful activity designed or likely to cause devastating or serious economic damage to New Zealand, carried out for purposes of commercial or economic gain; and
 - (b) the danger to the security of New Zealand cannot be effectively averted by other means; and
 - (c) the cancellation of the emergency travel document, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
+
+(1A) Subsection (1) is subject to [section 27I](#DLM6673356).
 
 (2) If the Minister cancels or retains possession of an emergency travel document under this section,—
 
@@ -639,6 +744,7 @@ An emergency travel document is valid for—
 <details><summary>Amendment history</summary>
 
 - Section 25A: inserted, on 21 April 2005, by [section 19](../2005/44-passports-amendment-act-2005.md#DLM347017) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 25A(1A): inserted, on 30 November 2015, by [section 22](../2015/89-passports-amendment-act-2015.md#DLM6506242) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -694,7 +800,7 @@ An emergency travel document is valid for—
   - (i) on bail; or
   - (ii) subject to a community-based sentence under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
   - (iii) released under [subpart 2](../2002/10-parole-act-2002.md#DLM138435) of Part 1 of the Parole Act 2002; or
-  - (iv) subject to a sentence of home detention under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341):
+  - (iv) subject to a sentence of home detention under the [Sentencing Act 2002](../2002/9-sentencing-act-2002.md#DLM135341); or
 - (e) the applicant is subject to—
   - (i) an order made by a New Zealand court that requires the applicant to remain in New Zealand, or the effect of which requires the applicant to remain in New Zealand; or
   - (ii) a sentence imposed by a New Zealand court, the effect of which requires the applicant to remain in New Zealand.
@@ -741,13 +847,15 @@ An emergency travel document is valid for—
 
 #### 27C Life of refugee travel document
 
-(1) A New Zealand refugee travel document is valid for 2 years, unless sooner cancelled under this Act.
+(1) A New Zealand refugee travel document is valid for 5 years, unless sooner cancelled under this Act.
 
-(2) A New Zealand refugee travel document may on application be renewed, once only, for a further period not exceeding 2 years.
+(2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 27C: inserted, on 21 April 2005, by [section 21](../2005/44-passports-amendment-act-2005.md#DLM347020) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27C(1): amended, on 30 November 2015, by [section 23(1)](../2015/89-passports-amendment-act-2015.md#DLM6506243) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 27C(2): repealed, on 30 November 2015, by [section 23(2)](../2015/89-passports-amendment-act-2015.md#DLM6506243) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -758,7 +866,7 @@ An emergency travel document is valid for—
 (1) The Minister may, by notice in writing, recall any New Zealand refugee travel document, and cancel it or retain possession of it, where—
 
 - (a) the Minister issues to the holder another refugee travel document in substitution for the first one; or
-- (b) the document has expired and is incapable of being renewed; or
+- (b) the document has expired; or
 - (c) the document has been so damaged or defaced as to render it, in the opinion of the Minister, unsuitable for use; or
 - (d) there is reasonable cause to believe that any particulars recorded in it are incorrect; or
 - (e) there is reasonable cause to believe that the document has been obtained by means of a false representation or a statement that is false in a material particular; or
@@ -767,11 +875,19 @@ An emergency travel document is valid for—
 - (h) the holder is no longer recognised as being a refugee; or
 - (i) the document was issued to the holder in the mistaken belief that the holder was, at the time of issue, a refugee.
 
-(2) Subject to [section 27A](#DLM278052), where the Minister retains or cancels a refugee travel document under any of paragraphs (b) to (e) of subsection (1), the Minister may, on the application of the document's holder, issue another refugee travel document to replace that document.
+(1A) The Minister may cancel a refugee travel document if the holder of the document states, in a declaration that is made in a manner approved by the Secretary, that the document has been lost or stolen.
+
+(2) Subject to [section 27A](#DLM278052), where the Minister retains or cancels a refugee travel document under any of paragraphs (b) to (e) of subsection (1) or cancels the document under subsection (1A), the Minister may, on the application of the document's holder, issue another refugee travel document to replace that document.
+
+(3) This section is subject to [section 27I](#DLM6673356).
 
 <details><summary>Amendment history</summary>
 
 - Section 27D: inserted, on 21 April 2005, by [section 21](../2005/44-passports-amendment-act-2005.md#DLM347020) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27D(1)(b): amended, on 30 November 2015, by [section 24(1)](../2015/89-passports-amendment-act-2015.md#DLM6506244) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 27D(1A): inserted, on 30 November 2015, by [section 24(2)](../2015/89-passports-amendment-act-2015.md#DLM6506244) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 27D(2): amended, on 30 November 2015, by [section 24(3)](../2015/89-passports-amendment-act-2015.md#DLM6506244) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 27D(3): inserted, on 30 November 2015, by [section 24(4)](../2015/89-passports-amendment-act-2015.md#DLM6506244) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -787,6 +903,8 @@ An emergency travel document is valid for—
   - (iii) any unlawful activity designed or likely to cause devastating or serious economic damage to New Zealand, carried out for purposes of commercial or economic gain; and
 - (b) the danger to the security of New Zealand cannot be effectively averted by other means; and
 - (c) the cancellation of the refugee travel document, or its retention by the Minister, will prevent or effectively impede the ability of the person to carry out the intended action.
+
+(1A) Subsection (1) is subject to [section 27I](#DLM6673356).
 
 (2) If the Minister cancels or retains possession of a refugee travel document under this section,—
 
@@ -805,6 +923,7 @@ An emergency travel document is valid for—
 <details><summary>Amendment history</summary>
 
 - Section 27E: inserted, on 21 April 2005, by [section 21](../2005/44-passports-amendment-act-2005.md#DLM347020) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 27E(1A): inserted, on 30 November 2015, by [section 25](../2015/89-passports-amendment-act-2015.md#DLM6506245) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -857,13 +976,41 @@ An emergency travel document is valid for—
 
 (1) If the Minister has reasonable grounds to believe that the holder of a New Zealand travel document has died, the Minister may cancel that holder's New Zealand travel document.
 
-(2) Cancellation of a holder's New Zealand travel document under subsection (1) may be effected by cancelling the electronic record of that document stored in or on a passport database.
+(2) This section is subject to [section 27I](#DLM6673356).
 
-(3) For the purposes of subsection (2), **passport database** has the meaning given in [section 30(3)](#DLM278094).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 27H: inserted, on 5 December 2013, by [section 4](../2013/127-passports-amendment-act-2013.md#DLM5623908) of the Passports Amendment Act 2013 (2013 No 127).
+- Section 27H(2): replaced, on 30 November 2015, by [section 26](../2015/89-passports-amendment-act-2015.md#DLM6506246) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 27H(3): repealed, on 30 November 2015, by [section 26](../2015/89-passports-amendment-act-2015.md#DLM6506246) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+### Electronic cancellation of New Zealand travel documents
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 November 2015, by [section 27](../2015/89-passports-amendment-act-2015.md#DLM6506247) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+<a id="DLM6673356"></a>
+
+#### 27I Electronic cancellation of New Zealand travel documents
+
+(1) The Minister may cancel a New Zealand travel document under any of [sections 8](#DLM278005), [8A](#DLM278008), [9](#DLM278010), [9A](#DLM278012), [20](#DLM278030), [20A](#DLM278032), [25](#DLM278044), [25A](#DLM278045), [27D](#DLM278058), [27E](#DLM278060), and [27H](#DLM5822117) by electronically recording the cancellation of that travel document on a New Zealand travel document database.
+
+(2) Despite any provision in any of [sections 8](#DLM278005), [8A](#DLM278008), [9](#DLM278010), [9A](#DLM278012), [20](#DLM278030), [20A](#DLM278032), [25](#DLM278044), [25A](#DLM278045), [27D](#DLM278058), and [27E](#DLM278060), the Minister need not recall a New Zealand travel document, under the relevant section, nor have possession of the document, before cancelling it in accordance with subsection (1).
+
+(3) Where the Minister has cancelled a New Zealand travel document in accordance with subsection (1) but has not recalled it, the Minister must promptly take reasonable steps to notify the person concerned in writing of the cancellation.
+
+(4) Despite subsection (3), the Minister is not required to notify a person whose New Zealand travel document has been cancelled under [section 9(1)(b)](#DLM278010), 9(1A), [20(1)(b)](#DLM278030), 20(1A), [25(1)(c)](#DLM278044), 25(1A), [27D(1)(b)](#DLM278058), 27D(1A), or [27H(1)](#DLM5822117).
+
+<details><summary>Amendment history</summary>
+
+- Section 27I: inserted, on 30 November 2015, by [section 27](../2015/89-passports-amendment-act-2015.md#DLM6506247) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -879,7 +1026,7 @@ An emergency travel document is valid for—
 
 (1) Every person who, being—
 
-- (a) the applicant for the issue or renewal of a New Zealand travel document; or
+- (a) the applicant for the issue of a New Zealand travel document; or
 - (b) the holder of a New Zealand travel document,—
 
 is dissatisfied with any decision of the Minister made in relation to the application or document under [Part 1](#DLM277478) may appeal to the High Court against that decision.
@@ -901,6 +1048,7 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 <details><summary>Amendment history</summary>
 
 - Section 28(1): substituted, on 21 April 2005, by [section 22(1)](../2005/44-passports-amendment-act-2005.md#DLM347029) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 28(1)(a): amended, on 30 November 2015, by [section 28](../2015/89-passports-amendment-act-2015.md#DLM6506250) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 28(5): amended, on 21 April 2005, by [section 22(2)](../2005/44-passports-amendment-act-2005.md#DLM347029) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 28(5A): inserted, on 21 April 2005, by [section 22(3)](../2005/44-passports-amendment-act-2005.md#DLM347029) of the Passports Amendment Act 2005 (2005 No 44).
 
@@ -1086,14 +1234,14 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 <a id="DLM278094"></a>
 
-#### 30 Offences relating to passport information and material
+#### 30 Offences relating to New Zealand travel document information and material
 
 (1) Every person commits an offence who knowingly, and without lawful authority or reasonable excuse,—
 
-- (a) deletes, alters, or copies any information recorded in or on a passport database; or
-- (b) allows any information recorded in or on a passport database to be deleted, altered, or copied; or
-- (c) records any information (whether correct or incorrect) in or on a passport database; or
-- (d) allows any information (whether correct or incorrect) to be recorded in or on a passport database; or
+- (a) deletes, alters, or copies any information recorded in or on a New Zealand travel document database; or
+- (b) allows any information recorded in or on a New Zealand travel document database to be deleted, altered, or copied; or
+- (c) records any information (whether correct or incorrect) in or on a New Zealand travel document database; or
+- (d) allows any information (whether correct or incorrect) to be recorded in or on a New Zealand travel document database; or
 - (e) takes from where it is officially kept—
   - (i) a New Zealand travel document or a blank or incomplete New Zealand travel document; or
   - (ii) a seal, stamp, or other authenticating device or thing, that he or she knows is specially used by the proper authorities for a purpose relating to New Zealand travel documents; or
@@ -1102,18 +1250,26 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 (2) Paragraphs (a) to (d) of subsection (1)—
 
-- (a) apply to the deletion or alteration of information recorded in an electronic passport database, or the recording of information in an electronic passport database, whether it is achieved—
+- (a) apply to the deletion or alteration of information recorded in an electronic New Zealand travel document database, or the recording of information in an electronic New Zealand travel document database, whether it is achieved—
   - (i) directly; or
   - (ii) by altering or damaging the database, its programming, another device, the programming of another device, or any electronic storage; and
-- (b) apply to the copying of information recorded in an electronic passport database whether it is achieved directly from the database, by means of another device, by the interception or copying of an electronic message, or from any form of electronic storage.
+- (b) apply to the copying of information recorded in an electronic New Zealand travel document database whether it is achieved directly from the database, by means of another device, by the interception or copying of an electronic message, or from any form of electronic storage.
 
-(3) In subsection (1), **passport database** means a file, register, or device in or on which information is or is to be recorded by officers for the purposes of this Act.
+(3) *\[Repealed\]*
 
 (4) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 10 years, a fine not exceeding $250,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 30: substituted, on 18 June 2002, by [section 9](../2002/24-passports-amendment-act-2002.md#DLM146279) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 30 heading: amended, on 30 November 2015, by [section 29(1)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(1)(a): amended, on 30 November 2015, by [section 29(2)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(1)(b): amended, on 30 November 2015, by [section 29(2)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(1)(c): amended, on 30 November 2015, by [section 29(2)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(1)(d): amended, on 30 November 2015, by [section 29(2)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(2)(a): amended, on 30 November 2015, by [section 29(2)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(2)(b): amended, on 30 November 2015, by [section 29(2)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 30(3): repealed, on 30 November 2015, by [section 29(3)](../2015/89-passports-amendment-act-2015.md#DLM6506251) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 30(4): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -1177,13 +1333,13 @@ is dissatisfied with any decision of the Minister made in relation to the applic
 
 #### 31A Jurisdiction in respect of actions taken outside New Zealand
 
-Proceedings may be brought for an offence against [section 29A(1)](#DLM278086), [section 30(1)](#DLM278094), [section 30A(1)](#DLM278097), or any of paragraphs (a) to (d) of [section 31(1)](#DLM278099), even if the act or omission alleged to constitute the offence did not occur in New Zealand.
-
 <details><summary>Amendment history</summary>
 
-- Section 31A: inserted, on 18 June 2002, by [section 11](../2002/24-passports-amendment-act-2002.md#DLM146290) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 31A: repealed, on 30 November 2015, by [section 30](../2015/89-passports-amendment-act-2015.md#DLM6506252) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM278310"></a>
 
@@ -1191,15 +1347,29 @@ Proceedings may be brought for an offence against [section 29A(1)](#DLM278086), 
 
 (1) Every person commits an offence who, for the purpose of procuring a New Zealand travel document, or a renewal or endorsement of a New Zealand travel document, whether for his or her benefit or for the benefit of any other person,—
 
-- (a) makes a written or oral statement that he or she knows to be false or misleading in a material particular; or
-- (b) recklessly makes a written or oral statement that is false or misleading in a material particular.
+- (a) makes any statement that he or she knows to be false or misleading in a material particular; or
+- (b) recklessly makes any statement that is false or misleading in a material particular.
 
 (2) Every person who commits an offence against subsection (1) is liable on conviction to imprisonment for a term not exceeding 5 years, a fine not exceeding $15,000, or both.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: substituted, on 18 June 2002, by [section 11](../2002/24-passports-amendment-act-2002.md#DLM146290) of the Passports Amendment Act 2002 (2002 No 24).
+- Section 32(1)(a): amended, on 30 November 2015, by [section 31(1)](../2015/89-passports-amendment-act-2015.md#DLM6506253) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 32(1)(b): amended, on 30 November 2015, by [section 31(2)](../2015/89-passports-amendment-act-2015.md#DLM6506253) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 32(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM6673397"></a>
+
+#### 32AA Jurisdiction in respect of actions taken outside New Zealand
+
+Proceedings may be brought for an offence against [section 29A(1)](#DLM278086), [30(1)](#DLM278094), or [30A(1)](#DLM278097), any of paragraphs (a) to (d) of [section 31(1)](#DLM278099), or [section 32(1)](#DLM278310) even if the act or omission alleged to constitute the offence did not occur in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Section 32AA: inserted, on 30 November 2015, by [section 32](../2015/89-passports-amendment-act-2015.md#DLM6506254) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -1332,7 +1502,7 @@ Proceedings may be brought for an offence against [section 29A(1)](#DLM278086), 
 - (g) the photograph of the holder:
 - (h) the place of birth of the holder:
 - (i) the document type:
-- (j) the passports database key number:
+- (j) the New Zealand travel document database key number:
 - (k) the passport or document number:
 - (l) the date of issue of the passport or document:
 - (m) the date of expiry of the passport or document:
@@ -1351,6 +1521,7 @@ Proceedings may be brought for an offence against [section 29A(1)](#DLM278086), 
 <details><summary>Amendment history</summary>
 
 - Section 37(1): amended, on 21 April 2005, by [section 30(1)](../2005/44-passports-amendment-act-2005.md#DLM347044) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 37(1)(j): amended, on 30 November 2015, by [section 33](../2015/89-passports-amendment-act-2015.md#DLM6506256) of the Passports Amendment Act 2015 (2015 No 89).
 - Section 37(1)(p): added, on 21 April 2005, by [section 30(2)](../2005/44-passports-amendment-act-2005.md#DLM347044) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 37(2): substituted, on 21 April 2005, by [section 30(3)](../2005/44-passports-amendment-act-2005.md#DLM347044) of the Passports Amendment Act 2005 (2005 No 44).
 - Section 37(3): amended, on 21 April 2005, by [section 30(4)](../2005/44-passports-amendment-act-2005.md#DLM347044) of the Passports Amendment Act 2005 (2005 No 44).
@@ -1403,72 +1574,109 @@ Nothing in this Act limits access to information that is recorded under this Act
 
 #### 40 Regulations
 
-The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
+(1) The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) requiring the payment of fees, and prescribing the amount of such fees, in respect of—
-  - (i) applications for and the issue of passports, certificates of identity, emergency travel documents, and refugee travel documents; and
-  - (ii) applications for the renewal of any such document; and
-  - (iii) applications for a set of additional pages for any such document,—
+- (a) requiring the payment of fees, and prescribing the amount of such fees, in respect of applications for and the issue of passports, certificates of identity, emergency travel documents, and refugee travel documents:
+- (b) requiring the payment of fees, and prescribing the amount of such fees, in respect of the provision of any administrative service specified in the regulations, such as the certification of a New Zealand travel document:
+- (c) providing for any other matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
 
-  which fees may differ depending on the time and place at which an application is lodged and depending on whether or not a special service is provided:
+(2) Any fees set under subsection (1) may differ depending on—
 
-- (b) providing for such other matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
-
-1980 No 58 s 18
+- (a) the time at which the application is lodged:
+- (b) the type of travel document:
+- (c) whether the application is lodged in New Zealand or overseas:
+- (d) whether the application is for—
+  - (i) a new travel document; or
+  - (ii) a replacement for a lost or stolen travel document:
+- (e) in the case of an application lodged overseas, the overseas place where the application is lodged:
+- (f) the manner in which the application is lodged, for example, whether the application is lodged in paper form or electronically via an Internet site maintained by or on behalf of the Secretary:
+- (g) whether the applicant is, or is not, under the age of 16 years.
 
 <details><summary>Amendment history</summary>
 
-- Section 40(a)(i): amended, on 21 April 2005, by [section 32(a)](../2005/44-passports-amendment-act-2005.md#DLM347046) of the Passports Amendment Act 2005 (2005 No 44).
-- Section 40(a)(ii): amended, on 21 April 2005, by [section 32(b)](../2005/44-passports-amendment-act-2005.md#DLM347046) of the Passports Amendment Act 2005 (2005 No 44).
+- Section 40: replaced, on 30 November 2015, by [section 34](../2015/89-passports-amendment-act-2015.md#DLM6506257) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
 ### Repeals
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
 <a id="DLM278343"></a>
 
 #### 41 Repeals
 
-The following enactments are hereby repealed:
+<details><summary>Amendment history</summary>
 
-- (a) the Passports Act 1980:
-- (b) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)*:
-- (c) *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md)*:
-- (d) the Passports Amendment Act 1987:
-- (e) the Passports Amendment Act 1991.
+- Section 41: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+*\[Repealed\]*
 
 ### Transitional provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278345"></a>
 
 #### 42 Provisions relating to endorsement of name of child on passport of parent or guardian
 
-(1) Where, prior to the commencement of this Act, the name of a child was endorsed on the passport of a parent or guardian, that endorsement shall continue to have effect until either—
+<details><summary>Amendment history</summary>
 
-- (a) the child attains the age of 16 years; or
-- (b) upon application by the parent or guardian, a separate passport is issued in the name of the child,—
+- Section 42: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
 
-whichever first occurs, and the Minister shall then cancel the endorsement.
+</details>
 
-(2) For the purposes of the cancellation of any endorsement, the holder or other person who has the endorsed passport in his or her possession or under his or her control, shall, on demand by an officer, deliver the passport to the officer.
-
-(3) Every person commits an offence against this Act who knowingly fails without reasonable excuse to comply with subsection (2).
+*\[Repealed\]*
 
 ### Saving
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278347"></a>
 
 #### 43 Existing passports, etc, to continue in force
 
-Without limiting section 20A of the Acts Interpretation Act 1924, every passport and certificate of identity, and every renewal or endorsement of a passport or certificate of identity, issued, granted, or made by or on behalf of the Government of New Zealand before the commencement of this Act shall continue in full force and effect as if it were issued, granted, or made under this Act, and the provisions of this Act shall apply to it accordingly.
+<details><summary>Amendment history</summary>
+
+- Section 43: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+*\[Repealed\]*
 
 ### Validation
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
 
 <a id="DLM278349"></a>
 
 #### 44 Validation of certain prescribed fees
 
-The imposition and recovery of fees under regulation 8 of the Passports Regulations 1981 in respect of a set of additional pages are hereby validated and deemed to have been lawfully imposed and recovered.
+<details><summary>Amendment history</summary>
+
+- Section 44: repealed, on 30 November 2015, by [section 35](../2015/89-passports-amendment-act-2015.md#DLM6506260) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+*\[Repealed\]*
 
 ### Application
 
@@ -1480,22 +1688,22 @@ The imposition and recovery of fees under regulation 8 of the Passports Regulati
 
 <a id="DLM6352503"></a>
 
-#### 45 Application of temporary provisions in Schedule
+#### 45 Application of temporary provisions in Schedule 2
 
-(1) The temporary provisions set out in the [Schedule](#DLM6352505) apply during the period—
+(1) The temporary provisions set out in [Schedule 2](#DLM6352505) apply during the period—
 
 - (a) beginning on 12 December 2014; and
 - (b) ending with the close of 31 March 2017.
 
 (2) The temporary provisions have the following effect while they apply:
 
-- (a) [clause 1](#DLM6352506) of the Schedule replaces [section 4A](#DLM277494):
-- (b) [clause 2](#DLM6352507) of the Schedule replaces [section 8A](#DLM278008):
-- (c) [clause 3](#DLM6352508) of the Schedule replaces [section 20A](#DLM278032):
-- (d) [clause 4](#DLM6352509) of the Schedule replaces [section 25A](#DLM278045):
-- (e) [clause 5](#DLM6352510) of the Schedule replaces [section 27B](#DLM278054):
-- (f) [clause 6](#DLM6352511) of the Schedule replaces [section 27E](#DLM278060):
-- (g) [clauses 7 to 9](#DLM6352512) of the Schedule supplement the provisions set out in the body of this Act.
+- (a) [clause 1](#DLM6352506) of [Schedule 2](#DLM6352505) replaces [section 4A](#DLM277494):
+- (b) [clause 2](#DLM6352507) of [Schedule 2](#DLM6352505) replaces [section 8A](#DLM278008):
+- (c) [clause 3](#DLM6352508) of [Schedule 2](#DLM6352505) replaces [section 20A](#DLM278032):
+- (d) [clause 4](#DLM6352509) of [Schedule 2](#DLM6352505) replaces [section 25A](#DLM278045):
+- (e) [clause 5](#DLM6352510) of [Schedule 2](#DLM6352505) replaces [section 27B](#DLM278054):
+- (f) [clause 6](#DLM6352511) of [Schedule 2](#DLM6352505) replaces [section 27E](#DLM278060):
+- (g) [clauses 7 to 9](#DLM6352512) of [Schedule 2](#DLM6352505) supplement the provisions set out in the body of this Act.
 
 (3) If a temporary provision replaces a provision in the body of this Act, the application of the replaced provision is suspended.
 
@@ -1505,19 +1713,30 @@ The imposition and recovery of fees under regulation 8 of the Passports Regulati
 
 - (a) any replaced provision continues to apply with respect to any relevant matter arising before the commencement of this section:
 - (b) any cross-reference in this Act or any other enactment or document to a replaced provision is to be treated as a cross-reference to the corresponding replacement provision with respect to any relevant matter arising on or after the commencement of this section:
-- (c) [sections 28](#DLM278068) and [29](#DLM278072) apply to [clauses 1 to 6](#DLM6352506) of the Schedule as if those clauses were in [Part 1](#DLM277478).
+- (c) [sections 28](#DLM278068) and [29](#DLM278072) apply to [clauses 1 to 6](#DLM6352506) of [Schedule 2](#DLM6352505) as if those clauses were in [Part 1](#DLM277478).
 
-(6) This section and the [Schedule](#DLM6352505) are repealed on 1 April 2017.
+(6) This section and [Schedule 2](#DLM6352505) are repealed on 1 April 2017.
 
 2017-04-01
 
 [Passports Act 1992](#DLM277432)
 
-Section 45 and the Schedule are repealed on 1 April 2017 as they are self-repealed in section 45(6).
+Section 45 and Schedule 2 are repealed on 1 April 2017 as they are self-repealed in section 45(6).
 
 <details><summary>Amendment history</summary>
 
 - Section 45: inserted, on 12 December 2014, by [section 4](../2014/71-passports-amendment-act-2014.md#DLM6316025) of the Passports Amendment Act 2014 (2014 No 71).
+- Section 45 heading: amended, on 30 November 2015, by [section 36(1)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(1): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(a): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(b): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(c): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(d): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(e): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(f): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(2)(g): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(5)(c): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
+- Section 45(6): amended, on 30 November 2015, by [section 36(2)](../2015/89-passports-amendment-act-2015.md#DLM6594500) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -1525,7 +1744,7 @@ Section 45 and the Schedule are repealed on 1 April 2017 as they are self-repeal
 
 #### 46 Transitional provision
 
-(1) On or after 1 April 2017, any person whose New Zealand travel document was recalled under [clause 2](#DLM6352507), [3](#DLM6352508), [4](#DLM6352509), or [6](#DLM6352511) of the Schedule (as inserted by the [Passports Amendment Act 2014](../2014/71-passports-amendment-act-2014.md#DLM6316000)) may, 12 months after the date on which that person’s New Zealand travel document was recalled, apply for—
+(1) On or after 1 April 2017, any person whose New Zealand travel document was recalled under [clause 2](#DLM6352507), [3](#DLM6352508), [4](#DLM6352509), or [6](#DLM6352511) of [Schedule 2](#DLM6352505) (as inserted by the [Passports Amendment Act 2014](../2014/71-passports-amendment-act-2014.md#DLM6316000)) may, 12 months after the date on which that person’s New Zealand travel document was recalled, apply for—
 
 - (a) the return of that New Zealand travel document; or
 - (b) a new New Zealand travel document.
@@ -1541,18 +1760,38 @@ section 46 is repealed on 1 April 2018 as it is self-repealed as above in sectio
 <details><summary>Amendment history</summary>
 
 - Section 46: inserted, on 12 December 2014, by [section 4](../2014/71-passports-amendment-act-2014.md#DLM6316025) of the Passports Amendment Act 2014 (2014 No 71).
+- Section 46(1): amended, on 30 November 2015, by [section 37](../2015/89-passports-amendment-act-2015.md#DLM6594501) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
+<a id="DLM6674127"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[s 2A](#DLM6673309)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 30 November 2015, by [section 38](../2015/89-passports-amendment-act-2015.md#DLM6506261) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
+<a id="DLM6674128"></a>
+
+#### 1 Savings
+
+Nothing in this Act affects the validity or period of validity of any New Zealand travel document issued or renewed before the commencement of the [Passports Amendment Act 2015](../2015/89-passports-amendment-act-2015.md#DLM6506201).
+
 <a id="DLM6352505"></a>
 
-## Schedule Temporary provisions
+## Schedule 2 Temporary provisions
 
 [s 45](#DLM6352503)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: inserted, on 12 December 2014, by [section 5](../2014/71-passports-amendment-act-2014.md#DLM6316028) of the Passports Amendment Act 2014 (2014 No 71).
+- Schedule 2: inserted as the Schedule, on 12 December 2014, by [section 5](../2014/71-passports-amendment-act-2014.md#DLM6316028) of the Passports Amendment Act 2014 (2014 No 71).
+- Schedule 2 schedule number: inserted, on 30 November 2015, by [section 39(2)](../2015/89-passports-amendment-act-2015.md#DLM6506262) of the Passports Amendment Act 2015 (2015 No 89).
 
 </details>
 
@@ -1864,6 +2103,14 @@ section 46 is repealed on 1 April 2018 as it is self-repealed as above in sectio
 - (a) the Minister must be notified immediately; and
 - (b) the suspension lapses when the Minister is notified.
 
+(3) The Minister may mark the electronic record of a New Zealand travel document on a New Zealand travel document database with a warning to indicate that the New Zealand travel document has been suspended.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 7(3): inserted, on 30 November 2015, by [section 39(1)](../2015/89-passports-amendment-act-2015.md#DLM6506262) of the Passports Amendment Act 2015 (2015 No 89).
+
+</details>
+
 <a id="DLM6352513"></a>
 
 #### 8 Proceedings where national security involved
@@ -1938,6 +2185,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Passports Amendment Act 2015](../2015/89-passports-amendment-act-2015.md#DLM6506201) (2015 No 89)
 
 [Passports Amendment Act 2014](../2014/71-passports-amendment-act-2014.md#DLM6316000) (2014 No 71)
 
