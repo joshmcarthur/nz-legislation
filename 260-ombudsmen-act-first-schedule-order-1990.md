@@ -10,7 +10,9 @@ gazetted: "1990-09-27"
 
 # Ombudsmen Act First Schedule Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/260/en/1990-09-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/260/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2015
 
 Paul Reeves, Governor-General
 
@@ -19,6 +21,16 @@ Paul Reeves, Governor-General
 At Wellington this 24th day of September 1990
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This order is administered by the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Ombudsmen Act First Schedule Order 1990: revoked, on 1 December 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
+
+</details>
 
 Pursuant to [section 32](../../../act/public/1975/9-ombudsmen-act-1975.md#DLM431199) of the Ombudsmen Act 1975, His Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -60,8 +72,20 @@ Marie Shroff,<br>Clerk of the Executive Council.
 
 This order brings [Schedule 1](../../../act/public/1975/9-ombudsmen-act-1975.md#DLM431204) of the Ombudsmen Act 1975 up to date. That schedule names the bodies and organisations to which the Act applies.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 September 1990.
 
-This order is administered by the Ministry of Justice.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Ombudsmen Act First Schedule Order 1990 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246): [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md)
