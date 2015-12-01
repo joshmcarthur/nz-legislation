@@ -9,9 +9,9 @@ assent: "1975-06-26"
 
 # Ombudsmen Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/9-ombudsmen-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/9-ombudsmen-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/9-ombudsmen-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/9/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 1 December 2015
 
 **Assent:** 26 June 1975
 
@@ -897,7 +897,11 @@ Ministry for Culture and Heritage
 
 Ministry for the Environment
 
+Ministry for Pacific Peoples
+
 Ministry for Primary Industries
+
+Ministry for Women
 
 Ministry of Business, Innovation, and Employment
 
@@ -913,13 +917,9 @@ Ministry of Justice
 
 Ministry of Maori Development
 
-Ministry of Pacific Island Affairs
-
 Ministry of Social Development
 
 Ministry of Transport
-
-Ministry of Women's Affairs
 
 National Provident Fund Department
 
@@ -979,7 +979,9 @@ Treasury
 - Schedule 1 Part 1 Mines Department: repealed, on 1 April 1978, by section 26 of the Ministry of Energy Act 1977 (1977 No 33).
 - Schedule 1 Part 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
 - Schedule 1 Part 1 Ministry for the Environment: inserted, on 17 December 1985, by section 7(3) of the State Services Amendment Act (No 2) 1985 (1985 No 197).
+- Schedule 1 Part 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 - Schedule 1 Part 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361558) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
+- Schedule 1 Part 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627352) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 - Schedule 1 Part 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministries of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Part 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Schedule 1 Part 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/56-ombudsmen-act-schedule-1ministry-for-primary-industries-order-2012.md#DLM4361558) of the Ombudsmen Act (Schedule 1—Ministry for Primary Industries) Order 2012 (SR 2012/56).
@@ -1001,12 +1003,12 @@ Treasury
 - Schedule 1 Part 1 Ministry of Justice: inserted, on 1 October 1995, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Schedule 1 Part 1 Ministry of Maori Affairs: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Schedule 1 Part 1 Ministry of Maori Development: inserted, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
-- Schedule 1 Part 1 Ministry of Pacific Island Affairs: inserted, on 28 September 1990, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) of the Ombudsmen Act Schedule 1 Order 1990 (SR 1990/260).
+- Schedule 1 Part 1 Ministry of Pacific Island Affairs: repealed, on 1 December 2015, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627335) of the Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015 (LI 2015/246).
 - Schedule 1 Part 1 Ministry of Recreation and Sport: repealed, on 1 January 2003, by [clause 3](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171047) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Part 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/90-ombudsmen-act-schedule-1ministry-of-business-innovation-and-employment-order.md#DLM4441506) of the Ombudsmen Act (Schedule 1—Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/90).
 - Schedule 1 Part 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
-- Schedule 1 Part 1 Ministry of Women's Affairs: inserted, on 29 March 1985, by [section 4](../1985/60-local-government-amendment-act-1985.md#DLM75608) of the State Services Amendment Act 1985 (1985 No 64).
+- Schedule 1 Part 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627352) of the Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015 (LI 2015/247).
 - Schedule 1 Part 1 Ministry of Works and Development: repealed, on 1 April 1988, by section 2(a) of the Ombudsmen Amendment Act 1988 (1988 No 77).
 - Schedule 1 Part 1 Ministry of Youth Affairs: repealed, on 1 November 2004, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/351-ombudsmen-schedule-1-order-2004.md) of the Ombudsmen (Schedule 1) Order 2004 (SR 2004/351).
 - Schedule 1 Part 1 National Library Department: repealed, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
@@ -1306,8 +1308,6 @@ Television New Zealand Limited
 
 Tertiary Education Commission
 
-Timberlands West Coast Limited
-
 Transitional New Zealand Fish and Game Council
 
 Transport Accident Investigation Commission
@@ -1598,7 +1598,7 @@ WorkSafe New Zealand
 - Schedule 1 Part 2 Tertiary Education Commission: inserted, on 1 January 2003, by [section 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Schedule 1 Part 2 Tertiary Research Board: repealed, on 1 January 2003, by [clause 4(1)](../../../secondary-legislation/pco-drafted/2002/385-ombudsmen-first-schedule-order-2002.md#DLM171048) of the Ombudsmen (Schedule 1) Order 2002 (SR 2002/385).
 - Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
-- Schedule 1 Part 2 Timberlands West Coast Limited: inserted, on 13 December 1991, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
+- Schedule 1 Part 2 Timberlands West Coast Limited: repealed, on 1 December 2015, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 - Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by [section 12](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280654) of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 - Schedule 1 Part 2 Trans Power New Zealand Limited: repealed, on 21 November 1997, by clause 3(1) of the State-Owned Enterprises (Transpower New Zealand Limited) Order 1997 (SR 1997/299).
 - Schedule 1 Part 2 Transfund New Zealand: repealed, on 1 December 2004, by [section 19(1)](../2004/97-land-transport-management-amendment-act-2004.md#DLM321838) of the Land Transport Management Amendment Act 2004 (2004 No 97).
@@ -1924,6 +1924,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ombudsmen Act (Schedule 1—Ministry for Women) Order 2015](../../../secondary-legislation/pco-drafted/2015/247-ombudsmen-act-schedule-1ministry-for-women-order-2015.md#DLM6627346) (LI 2015/247)
+
+[Ombudsmen Act (Schedule 1—Ministry for Pacific Peoples) Order 2015](../../../secondary-legislation/pco-drafted/2015/246-ombudsmen-act-schedule-1ministry-for-pacific-peoples-order-2015.md#DLM6627329) (LI 2015/246)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
@@ -2289,23 +2293,21 @@ Ombudsmen Amendment Act 1991 (1991 No 121)
 
 New Zealand Tourism Board Act 1991 (1991 No 110): [section 18(2)](../1991/110-new-zealand-tourism-board-act-1991.md#DLM249395)
 
-Finance Act 1991 (1991 No 93): [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md)
+Finance Act 1991 (1991 No 93): [sections 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md), [24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md)
 
 Local Government Amendment Act 1991 (1991 No 49): section 25(1), (2), (4)
 
 Maori Language Amendment Act 1991 (1991 No 40): section 2(6)
 
-[Ombudsmen Act Schedule 1 Order 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/260-ombudsmen-act-first-schedule-order-1990.md) (SR 1990/260)
-
 Transport Accident Investigation Commission Act 1990 (1990 No 99): [section 16](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221899)
 
 New Zealand Tourism Department Amendment Act 1990 (1990 No 87): section 3(2)
 
-America's Cup (Planning) Act Repeal Act 1990 (1990 No 76): section 2(2)
+America's Cup (Planning) Act Repeal Act 1990 (1990 No 76): [section 2(2)](../1990/76-americas-cup-planning-act-repeal-act-1990.md#DLM214603)
 
 Education Amendment Act 1990 (1990 No 60): section 50(1), (4)
 
-State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49): section 4(1)
+State-Owned Enterprises Amendment Act (No 2) 1990 (1990 No 49): [section 4(1)](../1990/49-state-owned-enterprises-amendment-act-no-2-1990.md#DLM210987)
 
 State Insurance Act 1990 (1990 No 36): [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md)
 
@@ -2389,8 +2391,6 @@ Higher Salaries Commission Amendment Act (No 2) 1985 (1985 No 135): section 9(2)
 
 Parliamentary Service Act 1985 (1985 No 128): section 67(2)
 
-State Services Amendment Act 1985 (1985 No 64): section 4
-
 Auckland Harbour Bridge Authority Dissolution Act 1983 (1983 No 153): section 17(1)
 
 Soil Conservation and Rivers Control Amendment Act 1983 (1983 No 152): section 2(3)
@@ -2415,12 +2415,12 @@ Urban Transport Act 1980 (1980 No 156): section 52(7)
 
 National Parks Act 1980 (1980 No 66): [sections 72(1)](../1980/66-national-parks-act-1980.md#DLM38516), [80(1)](../1980/66-national-parks-act-1980.md#DLM38526)
 
-Judicature Amendment Act 1979 (1979 No 124): section 12
+Judicature Amendment Act 1979 (1979 No 124): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/124-judicature-amendment-act-1979.md)
 
 Greytown District Trust Lands Act 1979 (1979 No 4 (L)): [section 38](../../local/1979/4-greytown-trust-lands-act-1979.md#DLM73932)
 
 Ministry of Energy Act 1977 (1977 No 33): section 26
 
-Government Superannuation Fund Amendment Act 1976 (1976 No 30): section 3(3)
+Government Superannuation Fund Amendment Act 1976 (1976 No 30): [section 3(3)](../1976/30-government-superannuation-fund-amendment-act-1976.md#DLM439001)
 
 [Ombudsmen Act Commencement Order 1975](../../../secondary-legislation/pco-drafted/1975/260-ombudsmen-act-commencement-order-1975.md#DLM48245) (SR 1975/260)
