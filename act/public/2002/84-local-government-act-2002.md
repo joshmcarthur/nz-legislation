@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 December 2015
 
 **Assent:** 24 December 2002
 
@@ -10086,15 +10086,16 @@ The amendments to [Schedule 10](#DLM3418900) made by the 10th to 13th items in [
 | Wairoa District Council | Local Government (Hawke's Bay Region) Reorganisation Order 1989, *Gazette* 1989, p 2334 |
 | Waitaki District Council | Local Government (Otago Region) Reorganisation Order 1989, *Gazette* 1989, p 2408 |
 | Waitomo District Council | Local Government (Waikato Region) Reorganisation Order 1989, *Gazette* 1989, p 2460 |
-| Wanganui District Council | Local Government (Manawatu–Wanganui Region) Reorganisation Order 1989, *Gazette* 1989, p 2351 |
 | Wellington City Council | Local Government (Wellington Region) Reorganisation Order 1989, *Gazette* 1989, p 2491 |
 | Western Bay of Plenty District Council | Local Government (Bay of Plenty Region) Reorganisation Order 1989, *Gazette* 1989, p 2275 |
 | Westland District Council | Local Government (West Coast Region) Reorganisation Order 1989, *Gazette* 1989, p 2517 |
 | Whakatane District Council | Local Government (Bay of Plenty Region) Reorganisation Order 1989, *Gazette* 1989, p 2275 |
+| Whanganui District Council | Local Government (Manawatu-Wanganui Region) Reorganisation Order 1989, *Gazette* 1989, p 2351 |
 | Whangarei District Council | Local Government (Northland Region) Reorganisation Order 1989, *Gazette* 1989, p 2391 |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 2: amended, on 1 December 2015, by [clause 3](../../../secondary-legislation/pco-drafted/2015/275-local-government-whanganui-district-council-order-2015.md#DLM6645231) of the Local Government (Whanganui District Council) Order 2015 (LI 2015/275).
 - Schedule 2 Part 2: amended, on 12 December 2012, by [section 4](../2012/107-local-government-act-2002-amendment-act-no-2-2012.md#DLM4990310) of the Local Government Act 2002 Amendment Act (No 2) 2012 (2012 No 107).
 - Schedule 2 Part 2: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Schedule 2 Part 2: amended, on 1 March 2004, by [clause 5](../../../secondary-legislation/pco-drafted/2003/275-local-government-tauranga-city-council-order-2003.md#DLM216811) of the Local Government (Tauranga City Council) Order 2003 (SR 2003/275).
@@ -19389,6 +19390,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Whanganui District Council) Order 2015](../../../secondary-legislation/pco-drafted/2015/275-local-government-whanganui-district-council-order-2015.md#DLM6645225) (LI 2015/275)
 
 [Local Government Act 2002 Amendment Act 2015](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403500) (2015 No 21)
 
