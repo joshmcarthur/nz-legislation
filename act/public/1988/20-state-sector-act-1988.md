@@ -9,9 +9,9 @@ assent: "1988-03-30"
 
 # State Sector Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/20-state-sector-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/20-state-sector-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/20/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 December 2015
 
 **Assent:** 30 March 1988
 
@@ -3597,7 +3597,11 @@ Land Information New Zealand
 
 Ministry for Culture and Heritage
 
+Ministry for Pacific Peoples
+
 Ministry for Primary Industries
+
+Ministry for Women
 
 Ministry for the Environment
 
@@ -3615,13 +3619,9 @@ Ministry of Justice
 
 Ministry of Maori Development
 
-Ministry of Pacific Island Affairs
-
 Ministry of Social Development
 
 Ministry of Transport
-
-Ministry of Women's Affairs
 
 New Zealand Customs Service
 
@@ -3659,7 +3659,9 @@ The Treasury
 - Schedule 1 Iwi Transition Agency: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Schedule 1 Land Information New Zealand: inserted, on 1 July 1996, by section 5 of the Survey Amendment Act 1996 (1996 No 55).
 - Schedule 1 Ministry for Culture and Heritage: inserted, on 1 October 2000, by [section 12](../2000/32-archives-culture-and-heritage-reform-act-2000.md#DLM67196) of the Archives, Culture, and Heritage Reform Act 2000 (2000 No 32).
+- Schedule 1 Ministry for Pacific Peoples: inserted, on 1 December 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
 - Schedule 1 Ministry for Primary Industries: inserted, on 30 April 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
+- Schedule 1 Ministry for Women: inserted, on 1 December 2015, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 - Schedule 1 Ministry of Agriculture: repealed, on 1 March 1998, by [section 4](../1997/100-ministries-of-agriculture-and-forestry-restructuring-act-1997.md#DLM418617) of the Ministry of Agriculture and Forestry (Restructuring) Act 1997 (1997 No 100).
 - Schedule 1 Ministry of Agriculture and Fisheries: repealed, on 1 July 1995, by [section 5](../1995/31-ministry-of-agriculture-and-fisheries-restructuring-act-1995.md#DLM366836) of the Ministry of Agriculture and Fisheries (Restructuring) Act 1995 (1995 No 31).
 - Schedule 1 Ministry of Agriculture and Forestry: repealed, on 30 April 2012, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2012/54-state-sector-ministry-for-primary-industries-order-2012.md#DLM4362115) of the State Sector (Ministry for Primary Industries) Order 2012 (SR 2012/54).
@@ -3678,10 +3680,11 @@ The Treasury
 - Schedule 1 Ministry of Justice: inserted, on 1 October 1995, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Schedule 1 Ministry of Maori Affairs: repealed, on 1 January 1992, by [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786) of the Ministry of Maori Development Act 1991 (1991 No 145).
 - Schedule 1 Ministry of Maori Development: inserted, on 1 January 1992, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/95-state-sector-order-1991.md) of the State Sector Order 1991 (SR 1991/95).
-- Schedule 1 Ministry of Pacific Island Affairs: inserted, on 1 July 1990, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) of the State Sector Order 1990 (SR 1990/97).
+- Schedule 1 Ministry of Pacific Island Affairs: repealed, on 1 December 2015, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
 - Schedule 1 Ministry of Research, Science, and Technology: repealed, on 1 February 2011, by [section 18](../2010/131-research-science-and-technology-act-2010.md#DLM3431046) of the Research, Science, and Technology Act 2010 (2010 No 131).
 - Schedule 1 Ministry of Science and Innovation: repealed, on 1 July 2012, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/91-state-sector-ministry-of-business-innovation-and-employment-order-2012.md) of the State Sector (Ministry of Business, Innovation, and Employment) Order 2012 (SR 2012/91).
 - Schedule 1 Ministry of Social Development: inserted (with effect on 1 October 2001), on 2 August 2003, by [section 7(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
+- Schedule 1 Ministry of Women’s Affairs: repealed, on 1 December 2015, by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) of the State Sector (Ministry for Women) Order 2015 (LI 2015/245).
 - Schedule 1 Ministry of Youth Affairs: repealed, on 1 October 2003, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/240-state-sector-ministry-of-youth-affairs-order-2003.md) of the State Sector (Ministry of Youth Affairs) Order 2003 (SR 2003/240).
 - Schedule 1 National Library Department: repealed, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
 - Schedule 1 National Library of New Zealand Te Puna Mātauranga o Aotearoa: repealed, on 1 February 2011, by [section 18](../2010/132-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-amendment-act-2010.md#DLM3430033) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Amendment Act 2010 (2010 No 132).
@@ -4323,6 +4326,66 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 11 December 2014.
 
+**State Sector (Ministry for Pacific Peoples) Order 2015**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 27th day of October 2015
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
+
+#### 1 Title
+
+This order is the [State Sector (Ministry for Pacific Peoples) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 December 2015.
+
+#### 4 Application of consequential changes to reference provisions
+
+Sections 30H and 30I of the State Sector Act 1988 apply to enactments or other things coming into force, entered into, or created during the transitional period beginning 1 December 2015 and ending on 1 October 2016, after the name of the Ministry of Pacific Island Affairs is changed to the Ministry for Pacific Peoples.
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 29 October 2015.
+
+**State Sector (Ministry for Women) Order 2015**
+
+Jerry Mateparae, Governor-General
+
+**Order in Council**
+
+At Wellington this 27th day of October 2015
+
+Present:<br>His Excellency the Governor-General in Council
+
+Pursuant to sections 30A and 30K of the State Sector Act 1988, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
+
+**Order**
+
+#### 1 Title
+
+This order is the [State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md).
+
+#### 2 Commencement
+
+This order comes into force on 1 December 2015.
+
+#### 4 Application of consequential changes to reference provisions
+
+Sections 30H and 30I of the State Sector Act 1988 apply to enactments or other things coming into force, entered into, or created during the transitional period beginning 1 December 2015 and ending on 1 October 2016, after the name of the Ministry of Women’s Affairs is changed to the Ministry for Women.
+
+Michael Webster,<br>Clerk of the Executive Council.
+
+Date of notification in *Gazette*: 29 October 2015.
+
 **Reprints notes**
 
 ### 1 General
@@ -4338,6 +4401,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[State Sector (Ministry for Women) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/245-state-sector-ministry-for-women-order-2015.md) (LI 2015/245)
+
+[State Sector (Ministry for Pacific Peoples) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) (LI 2015/244)
 
 Education Amendment Act 2015 (2015 No 1): [section 46(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md)
 
@@ -4448,8 +4515,6 @@ State Sector Amendment Act 1991 (1991 No 31)
 [State Sector Amendment Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/78-state-sector-amendment-act-1990.md) (1990 No 78)
 
 State Insurance Act 1990 (1990 No 36): [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/36-state-insurance-act-1990.md)
-
-[State Sector Order 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) (SR 1990/97)
 
 Defence Act 1990 (1990 No 28): [section 103](../1990/28-defence-act-1990.md#DLM206944)
 
