@@ -10,7 +10,21 @@ gazetted: "2009-11-05"
 
 # Securities Act (Authorised Futures Contracts) Exemption Amendment Notice 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/336/en/2009-10-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/336-securities-act-authorised-futures-contracts-exemption-amendment-notice-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/336/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Authorised Futures Contracts) Exemption Amendment Notice 2009: revoked, on 1 December 2015, pursuant to [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/234-securities-act-revocation-of-certain-futures-contracts-exemptions-notice-2015.md) of the Securities Act (Revocation of Certain Futures Contracts Exemptions) Notice 2015 (LI 2015/234).
+
+</details>
 
 Pursuant to the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md), the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -69,8 +83,24 @@ The Securities Commission considers that it is appropriate to amend the principa
 - the principal notice exempts futures contracts from the Act to avoid the risk of duplication. This risk arises because many futures contracts are technically securities as defined in the Act, but securities regulation does not provide for disclosure that is tailored to these contracts and the needs of investors in the contracts:
 - Savings & Investments Limited, which will be authorised to deal in futures contracts under the [Securities Markets Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md), is the manager of a unit trust. This unit trust proposes to issue units that are foreign currency futures contracts. The units will be offered to the public. As the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and the [Securities Regulations 1983](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1983/121-securities-regulations-1983.md) specifically provide for offers of units, it is appropriate for that legislation to apply to the futures contracts offered by Savings & Investments Limited.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 November 2009.
 
-This notice is administered by the Securities Commission.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Authorised Futures Contracts) Exemption Amendment Notice 2009 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Securities Act (Revocation of Certain Futures Contracts Exemptions) Notice 2015 (LI 2015/234): [clause 3(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/234-securities-act-revocation-of-certain-futures-contracts-exemptions-notice-2015.md)
