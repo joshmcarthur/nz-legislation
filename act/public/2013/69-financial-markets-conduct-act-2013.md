@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Financial Markets Conduct Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/69-financial-markets-conduct-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/69-financial-markets-conduct-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/69/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 December 2015
 
 **Assent:** 13 September 2013
 
@@ -48,6 +48,7 @@ This Act is the Financial Markets Conduct Act 2013.
 - Section 2(2): Part 1, Part 2 (other than sections 23–27 and 34–37), those provisions of Part 6 not already in force (other than sections 388, 389, 422(a), 429(a) and (b), and subpart 6), Part 7, Part 8 (other than sections 470–473, 510 and 511), section 597 (but only for the purpose of the provisions of Schedule 4 that are coming into force under paragraph (h)), clauses 1, 2, 6, 8, 9, 10, 12–14, 15, 19, 21 (other than paragraph (b)), 25–29, 48 and 49 of Schedule 1, clauses 1–3, 13(2) and (3), 14, 51, 58, and 59 of Schedule 4 brought into force, on 1 April 2014, by [clause 2(1)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 - Section 2(2): sections 23 to 27 brought into force, on 17 June 2014, by [clause 2(2)](../../../secondary-legislation/pco-drafted/2014/51-financial-markets-legislation-phase-1-commencement-order-2014.md#DLM5945615) of the Financial Markets Legislation (Phase 1) Commencement Order 2014 (LI 2014/51).
 - Section 2(2): the remaining provisions that have not earlier been brought into force, except section 310, section 597 in so far as it relates to clause 42(7) and (8) of Schedule 4, and clause 42(7) and (8) of Schedule 4, brought into force, on 1 December 2014, by [clause 2](../../../secondary-legislation/pco-drafted/2014/325-financial-markets-legislation-phase-2-commencement-order-2014.md#DLM6286005) of the Financial Markets Legislation (Phase 2) Commencement Order 2014 (LI 2014/325).
+- Section 2(2): section 310, section 597 in so far as it relates to clause 42(7) and (8) of Schedule 4, and clause 42(7) and (8) of Schedule 4 brought into force, on 1 December 2015, by the [Financial Markets Legislation (Phase 3) Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md#DLM6626527) (LI 2015/252).
 
 </details>
 
@@ -10179,11 +10180,23 @@ This section repealed on close of 14 September 2018. See s 547(3)
 
 [Financial Markets Conduct Regulations 2014](../../../secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md#DLM6292900)
 
-See s. 547(4): Any regulations made under this section that are in force on the 5-year date are revoked on the close of that day. Scott M’s advice: revoke cls 2–30 of Schedule 1
+See s. 547(4): Any regulations made under this section that are in force on the 5-year date are revoked on the close of that day. Scott M’s advice: revoke cls 2–30 of Schedule 1. Also cl 30A of Sch 1, inserted by the 2016 amendment regs.
 
 2018-09-15
 
 [Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md)
+
+See s547(4).
+
+2018-09-15
+
+[Financial Markets Conduct Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848085)
+
+See s. 547(4): Any regulations made under this section that are in force on the 5-year date are revoked on the close of that day. Scott M’s advice: There is one provision in that camp - new clause 30A of Schedule 1 ("Certain superannuation schemes may elect to be treated as registered"). This is inserted by reg 8 of the Amendment Regs. – i.e. revoke r. 8.
+
+2018-09-15
+
+[Financial Markets Conduct Amendment Regulations (No 2) 2016](../../../secondary-legislation/pco-drafted/2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984945)
 
 See s547(4).
 
@@ -13218,6 +13231,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Legislation (Phase 3) Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/252-financial-markets-legislation-phase-3-commencement-order-2015.md#DLM6626527) (LI 2015/252)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
