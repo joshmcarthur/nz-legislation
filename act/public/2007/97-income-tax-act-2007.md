@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2015
+**Version as at:** 1 December 2015
 
 **Assent:** 1 November 2007
 
@@ -103945,8 +103945,6 @@ Airways Corporation of New Zealand Limited
 
 Asure New Zealand Limited
 
-Crown Forestry Management Limited
-
 Electricity Corporation of New Zealand Limited
 
 Government Property Services Limited
@@ -103975,14 +103973,14 @@ Television New Zealand Limited
 
 Terralink NZ Limited
 
-Timberlands West Coast Limited
-
 Transpower New Zealand Limited
 
 Works and Development Services Corporation (NZ)
 
 <details><summary>Amendment history</summary>
 
+- Schedule 36 Part A: amended, on 1 December 2015, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
+- Schedule 36 Part A: amended, on 1 December 2015, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) of the Finance Act (No 2) 1988 (1988 No 128).
 - Schedule 36 Part A: amended, on 7 March 2014, by [section 10(1)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 30 August 2013, by [section 10(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 36 Part A: amended, on 8 March 2013, by [section 10(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326327) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
@@ -122885,3 +122883,7 @@ Taxation (Limited Partnerships) Act 2008 (2008 No 2): [Part 1](../2008/2-taxatio
 Taxation (KiwiSaver) Act 2007 (2007 No 110): [sections 123–137](110-taxation-kiwisaver-act-2007.md#DLM1107388)
 
 Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109): [sections 307–562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172356)
+
+Finance Act 1991 (1991 No 93): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md)
+
+Finance Act (No 2) 1988 (1988 No 128): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md)
