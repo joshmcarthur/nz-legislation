@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 December 2015
 
 **Assent:** 26 November 2002
 
@@ -63,13 +63,24 @@ In this Act,—
 
 - (a) preliminary matters (for example, the interpretation and application of the Act) are set out in [sections 5 to 12](#DLM163070):
 - (b) provisions invalidating any contractual clause that makes payment to any party to a construction contract conditional on the payer first receiving payment from someone else are set out in [section 13](#DLM163272):
-- (c) provisions confirming that parties are free to agree on a mechanism for determining progress payments are set out in [section 14](#DLM163282):
-- (d) default provisions granting an entitlement to progress payments, and setting out a statutory mechanism for determining the amount of, and the due date for, those payments, in circumstances where the relevant construction contract is silent on any of those matters are set out in [sections 15 to 18](#DLM163284):
-- (e) provisions establishing a procedure that allows a party to a construction contract to recover a progress payment by making a payment claim, and the party who is liable for that payment to respond by means of a payment schedule, are set out in [sections 19 to 24](#DLM163290):
-- (f) provisions relating to the adjudication of disputes are set out in [sections 25 to 71](#DLM163406):
-- (g) provisions granting a party to a construction contract who is owed money under the contract a statutory right to suspend the carrying out of construction work until payment is made are set out in [section 72](#DLM163472):
-- (h) provisions enabling an adjudicator's determination to be enforced by entry as a judgment on application to a District Court are set out in [sections 73 to 78](#DLM163477):
+- (c) provisions confirming that parties are free to agree on a mechanism for determining payments are set out in [section 14](#DLM163282):
+- (d) default provisions relating to payments are set out in [sections 15 to 18](#DLM163284):
+- (e) provisions establishing a procedure that allows a party to a construction contract to recover a payment by making a payment claim, and the party who is liable for that payment to respond by means of a payment schedule, are set out in [sections 19 to 24](#DLM163290):
+- (f) provisions granting a party to a construction contract who is owed money a statutory right to suspend work until payment is made are set out in [section 24A](#DLM6675872):
+- (g) provisions relating to the adjudication of disputes are set out in [sections 25 to 71](#DLM163406):
+- (h) provisions enabling an adjudicator's determination to be reviewed or enforced are set out in [sections 71A to 78](#DLM6677161):
 - (i) miscellaneous matters (for example, the method of service of notices) are set out in [sections 79 to 82](#DLM163486).
+
+<details><summary>Amendment history</summary>
+
+- Section 4(c): amended, on 1 December 2015, by [section 4(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 4(d): replaced, on 1 December 2015, by [section 4(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 4(e): amended, on 1 December 2015, by [section 4(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 4(f): replaced, on 1 December 2015, by [section 4(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 4(g): replaced, on 1 December 2015, by [section 4(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 4(h): replaced, on 1 December 2015, by [section 4(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998115) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 ### Interpretation
 
@@ -89,6 +100,8 @@ In this Act, unless the context otherwise requires,—
 
 **authorised nominating authority** means a person authorised by the Minister under [section 65](#DLM163462) to nominate an adjudicator
 
+**chief executive** means the chief executive of the department responsible for the administration of this Act
+
 **civil proceedings** includes—
 
 - (a) arbitral proceedings; and
@@ -102,11 +115,14 @@ In this Act, unless the context otherwise requires,—
 
 **construction contract**—
 
-- (a) means a commercial construction contract or a residential construction contract; and
+- (a) means a contract for carrying out construction work; and
 - (b) includes any variation to the construction contract; but
 - (c) does not include a lease or licence under which a party undertakes to fit out, alter, repair, or reinstate the leased or licensed premises unless the principal purpose of the lease or licence is the carrying out of construction work
 
-**construction site** means the land on which the claimant has been carrying out construction work under the relevant construction contract
+**construction site** means—
+
+- (a) the land on which the claimant has been carrying out construction work under the relevant construction contract:
+- (b) in relation to related services, the land or premises that are the subject of the contract
 
 **construction work** or **work** has the meaning set out in [section 6](#DLM163241)
 
@@ -125,8 +141,7 @@ In this Act, unless the context otherwise requires,—
 **defendant** means a party—
 
 - (a) against whom an adjudication determination is made; and
-- (b) who is liable, or will be liable if certain conditions are met, to pay an amount of money under the determination; and
-- (c) against whom enforcement of the determination is sought
+- (b) against whom enforcement of the determination is sought
 
 **dispute** means a dispute or difference that arises under a construction contract
 
@@ -156,15 +171,17 @@ In this Act, unless the context otherwise requires,—
 **plaintiff** means a party—
 
 - (a) in whose favour an adjudication determination is made; and
-- (b) to whom an amount of money is payable, or will be payable if certain conditions are met, under the determination; and
-- (c) who seeks enforcement of the determination
+- (b) who seeks enforcement of the determination
+
+**premises**, in relation to related services, includes intended premises
 
 **progress payment**—
 
-- (a) means a payment for construction work carried out under a construction contract that is in the nature of an instalment (whether or not of equal value) of the contract price for the contract (other than an amount that is, or is in the nature of, a deposit under the contract); and
-- (b) includes any final payment under the contract
+- (a) means a payment for construction work carried out under a construction contract that is in the nature of an instalment (whether or not of equal value) of the contract price for the contract; and
+- (b) includes any final payment under the contract; but
+- (c) does not include an amount that is, or is in the nature of, a deposit under the contract
 
-**residential construction contract** means a contract for carrying out construction work in which one of the parties is the residential occupier of the premises that are the subject of the contract
+**related services** means construction work of the kind referred to in [section 6(1A)](#DLM163241)
 
 **residential occupier** means an individual who is occupying, or intends to occupy, the premises that are the subject of a construction contract wholly or mainly as a dwellinghouse
 
@@ -182,12 +199,23 @@ In this Act, unless the context otherwise requires,—
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign's birthday, Labour Day, and Waitangi Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) the day observed in the appropriate area as the anniversary of the province of which the area forms a part; and
-- (c) for the purposes of [sections 18](#DLM163288), [22](#DLM163401), [33](#DLM163419), [35 to 37](#DLM163421), [46](#DLM163435), [59](#DLM163452), [66](#DLM163463), and [72](#DLM163472), a day in the period commencing on 24 December in any year and ending with the close of 5 January in the following year; and
-- (d) for the purposes of [sections 53](#DLM163443), [74](#DLM163478), and [75](#DLM163479), a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
+- (c) for the purposes of [sections 18](#DLM163288), [22](#DLM163401), [24A](#DLM6675872), [33](#DLM163419), [35 to 37A](#DLM163421), [46](#DLM163435), [47](#DLM163436), [59](#DLM163452), and [66](#DLM163463), a day in the period commencing on 24 December in any year and ending with the close of 5 January in the following year; and
+- (d) for the purposes of [sections 71B](#DLM6677151), [74](#DLM163478), and [75](#DLM163479), a day in the period commencing on 25 December in any year and ending with the close of 15 January in the following year.
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **chief executive**: inserted, on 1 December 2015, by [section 5(8)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **construction contract** paragraph (a): replaced, on 1 December 2015, by [section 5(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **construction site**: replaced, on 1 December 2015, by [section 5(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **defendant**: replaced, on 1 December 2015, by [section 5(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **plaintiff**: replaced, on 1 December 2015, by [section 5(5)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **premises**: inserted, on 1 December 2015, by [section 5(8)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **progress payment**: replaced, on 1 December 2015, by [section 5(5)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **related services**: inserted, on 1 December 2015, by [section 5(8)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **residential construction contract**: repealed, on 1 December 2015, by [section 5(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 5 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+- Section 5 **working day** paragraph (c): replaced, on 1 December 2015, by [section 5(6)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 5 **working day** paragraph (d): amended, on 1 December 2015, by [section 5(7)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998116) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
 </details>
 
@@ -295,7 +323,7 @@ This Act binds the Crown.
 
 #### 9 When Act applies: general
 
-Subject to [sections 10](#DLM163266) and [11](#DLM163267), this Act applies to every construction contract (whether or not governed by New Zealand law) that—
+Subject to [sections 11](#DLM163267) and [11A](#DLM6675838), this Act applies to every construction contract (whether or not governed by New Zealand law) that—
 
 - (a) relates to carrying out construction work in New Zealand; and
 - (b) is either—
@@ -303,16 +331,23 @@ Subject to [sections 10](#DLM163266) and [11](#DLM163267), this Act applies to e
   - (ii) entered into before the date of commencement of this Act and that is renewed for a further term on or after that date (except that this Act has effect only in relation to obligations that are incurred or undertaken on or after that date); and
 - (c) is written or oral, or partly written and partly oral.
 
+<details><summary>Amendment history</summary>
+
+- Section 9: amended, on 1 December 2015, by [section 7](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998140) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163266"></a>
 
 #### 10 When Act applies: residential construction contracts
 
-To avoid doubt, this Act applies to residential construction contracts, except for the following provisions:
+<details><summary>Amendment history</summary>
 
-- (a) [sections 15 to 18](#DLM163284) (which set out default provisions that relate to progress payments); and
-- (b) [sections 23(2)(b)](#DLM163402), [24(2)(b)](#DLM163403), and [59(2)(b)](#DLM163452) (which relate to the serving of a notice to suspend the carrying out of construction work under a construction contract); and
-- (c) [sections 29](#DLM163415), [30](#DLM163416), [32](#DLM163418), and [49 to 55](#DLM163438) (which relate to the issue of charging orders in respect of construction sites); and
-- (d) [Part 4](#DLM163470) (which relates to other measures for securing payment under this Act).
+- Section 10: repealed, on 1 December 2015, by [section 8](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998141) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163267"></a>
 
@@ -326,7 +361,34 @@ This Act does not apply to—
   - (ii) provisions under which a party undertakes—
     - (A) to lend money or to repay money lent; or
     - (B) to guarantee payment of money owing or repayment of money lent; or
-    - (C) to provide an indemnity for construction work carried out under the construction contract.
+    - (C) to provide an indemnity for construction work carried out under the construction contract; or
+  - (iii) provisions under which a party undertakes to carry out construction work as a condition of an agreement for the sale and purchase of second-hand chattels, fixtures, or fittings; or
+  - (iv) provisions under which a party undertakes to carry out services—
+    - (A) that are for the operation or management of any building or structure or any other part of any land; and
+    - (B) that are not, and do not relate to, construction work.
+
+<details><summary>Amendment history</summary>
+
+- Section 11(b)(ii)(C): amended, on 1 December 2015, by [section 9(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791704) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 11(b)(iii): inserted, on 1 December 2015, by [section 9(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791704) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 11(b)(iv): inserted, on 1 December 2015, by [section 9(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791704) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6675838"></a>
+
+#### 11A Application of this Act: savings provisions relating to Construction Contracts Amendment Act 2015
+
+The amendments made to this Act on 1 December 2015 by the [Construction Contracts Amendment Act 2015](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998102) do not apply to a construction contract that was entered into before 1 December 2015, unless—
+
+- (a) the contract is renewed for a further term on or after 1 December 2015; or
+- (b) the parties agree that the amendments will apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 December 2015, by [section 10](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560041) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 ### No contracting out
 
@@ -351,7 +413,7 @@ This Act has effect despite any provision to the contrary in any agreement or co
 (1) A conditional payment provision of a construction contract has no legal effect and accordingly—
 
 - (a) is not enforceable in any civil proceedings; and
-- (b) may not be used as a basis for withholding progress payments that are due and payable under the contract.
+- (b) may not be used as a basis for withholding payments that are due and payable under the contract.
 
 (2) In this section,—
 
@@ -362,26 +424,62 @@ This Act has effect despite any provision to the contrary in any agreement or co
 - (a) that makes the obligation of one party (**party A**) to pay an amount owed to another party (**party B**) conditional on party A receiving payment from a further party (**party C**); or
 - (b) that makes the due date for payment of an amount owed by party A to party B contingent on the date on which party A receives payment from party C; or
 - (c) that is commonly referred to in the construction industry as a “pay when paid” or “pay if paid” clause of a construction contract; or
+- (ca) that is of a kind described in section 18I(1)(a); or
 - (d) that is of a prescribed kind (if any).
+
+<details><summary>Amendment history</summary>
+
+- Section 13(1)(b): amended, on 1 December 2015, by [section 12(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560044) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 13(2) **conditional payment provision of a construction contract** paragraph (ca): inserted, on 1 December 2015, by [section 12(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560044) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163280"></a>
 
-### Subpart 2 Progress payments
+### Subpart 2 Payment provisions
 
-### Parties may agree on express terms for progress payments
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: replaced, on 1 December 2015, by [section 13](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560046) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+### Parties may agree on express terms for payments
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 December 2015, by [section 14](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560048) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163282"></a>
 
-#### 14 Parties free to agree on progress payment provisions in construction contract
+#### 14 Parties free to agree on payment provisions in construction contract
 
-The parties to a construction contract are free to agree between themselves on a mechanism for determining—
+(1) The parties to a construction contract are free to agree between themselves on a mechanism for determining—
 
-- (a) the number of progress payments under the contract:
+- (a) the number of payments under the contract:
 - (b) the interval between those payments:
 - (c) the amount of each of those payments:
 - (d) the date when each of those payments becomes due.
 
-### Default provisions for progress payments in absence of express terms
+(2) To avoid doubt, the parties to a construction contract may expressly agree to a single payment under subsection (1)(a).
+
+<details><summary>Amendment history</summary>
+
+- Section 14 heading: amended, on 1 December 2015, by [section 15(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791705) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 14(1)(a): amended, on 1 December 2015, by [section 15(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791705) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 14(2): inserted, on 1 December 2015, by [section 15(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791705) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+### Default provisions for payments in absence of express terms
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 1 December 2015, by [section 16](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467105) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163284"></a>
 
@@ -427,7 +525,13 @@ A party who has agreed to carry out construction work under a construction contr
 
 #### 18 Due date for payment
 
-A progress payment under a construction contract becomes due and payable on the date occurring 20 working days after a payment claim is served under [section 20](#DLM163299) in relation to the payment.
+A payment (as that term is defined in [section 19](#DLM163290)) under a construction contract becomes due and payable on the date occurring 20 working days after a payment claim is served under [section 20](#DLM163299) in relation to the payment.
+
+<details><summary>Amendment history</summary>
+
+- Section 18: amended, on 1 December 2015, by [section 17](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467106) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163289"></a>
 
@@ -439,33 +543,48 @@ A progress payment under a construction contract becomes due and payable on the 
 
 In this subpart, unless the context otherwise requires,—
 
-**claimed amount** means an amount of progress payment specified in a payment claim that the payee claims to be due for construction work carried out
+**claimed amount** means an amount of a payment, specified in a payment claim, that the payee claims to be due
 
-**payee** means the party to a construction contract who is entitled to a progress payment
+**payee** means the party to a construction contract who is entitled to a payment
 
 **payer** means the party to a construction contract who is liable for that payment
 
-**scheduled amount** means an amount of progress payment specified in a payment schedule that the payer proposes to pay to the payee in response to a payment claim.
+**payment** means—
+
+- (a) a progress payment for construction work carried out under a construction contract; or
+- (b) another type of payment under a construction contract to which a party who has agreed to carry out construction work under the contract is entitled for, or in relation to, construction work carried out by that party under the contract
+
+**scheduled amount** means an amount of a payment specified in a payment schedule that the payer proposes to pay to the payee in response to a payment claim.
+
+<details><summary>Amendment history</summary>
+
+- Section 19 **claimed amount**: replaced, on 1 December 2015, by [section 19(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467122) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 19 **payee**: amended, on 1 December 2015, by [section 19(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467122) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 19 **payment**: inserted, on 1 December 2015, by [section 19(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467122) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 19 **scheduled amount**: amended, on 1 December 2015, by [section 19(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467122) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163299"></a>
 
 #### 20 Payment claims
 
-(1) A payee may serve a payment claim on the payer for each progress payment,—
+(1) A payee may serve a payment claim on the payer for a payment,—
 
 - (a) if the contract provides for the matter, at the end of the relevant period that is specified in, or is determined in accordance with the terms of, the contract; or
-- (b) if the contract does not provide for the matter, at the end of the relevant period referred to in [section 17(2)](#DLM163286).
+- (b) if the contract does not provide for the matter in the case of a progress payment, at the end of the relevant period referred to in [section 17(2)](#DLM163286); or
+- (c) if the contract does not provide for the matter in the case of a single payment expressly agreed under [section 14(1)(a)](#DLM163282), following the completion of all of the construction work to which the contract relates.
 
 (2) A payment claim must—
 
 - (a) be in writing; and
-- (b) contain sufficient details to identify the construction contract to which the progress payment relates; and
-- (c) identify the construction work and the relevant period to which the progress payment relates; and
-- (d) indicate a claimed amount and the due date for payment; and
+- (b) contain sufficient details to identify the construction contract to which the payment relates; and
+- (c) identify the construction work and the relevant period to which the payment relates; and
+- (d) state a claimed amount and the due date for payment; and
 - (e) indicate the manner in which the payee calculated the claimed amount; and
 - (f) state that it is made under this Act.
 
-(3) If a payment claim is served on a residential occupier, it must be accompanied by—
+(3) A payment claim must be accompanied by—
 
 - (a) an outline of the process for responding to that claim; and
 - (b) an explanation of the consequences of—
@@ -477,6 +596,18 @@ In this subpart, unless the context otherwise requires,—
 - (a) be in writing; and
 - (b) be in the prescribed form (if any).
 
+<details><summary>Amendment history</summary>
+
+- Section 20(1): amended, on 1 December 2015, by [section 20(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 20(1)(b): replaced, on 1 December 2015, by [section 20(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 20(1)(c): inserted, on 1 December 2015, by [section 20(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 20(2)(b): amended, on 1 December 2015, by [section 20(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 20(2)(c): amended, on 1 December 2015, by [section 20(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 20(2)(d): amended, on 1 December 2015, by [section 20(4)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 20(3): amended, on 1 December 2015, by [section 20(5)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998144) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163400"></a>
 
 #### 21 Payment schedules
@@ -487,7 +618,7 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) be in writing; and
 - (b) identify the payment claim to which it relates; and
-- (c) indicate a scheduled amount.
+- (c) state a scheduled amount.
 
 (3) If the scheduled amount is less than the claimed amount, the payment schedule must indicate—
 
@@ -495,16 +626,28 @@ In this subpart, unless the context otherwise requires,—
 - (b) the payer's reason or reasons for the difference between the scheduled amount and the claimed amount; and
 - (c) in a case where the difference is because the payer is withholding payment on any basis, the payer's reason or reasons for withholding payment.
 
+<details><summary>Amendment history</summary>
+
+- Section 21(2)(c): amended, on 1 December 2015, by [section 21](#DLM163400) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163401"></a>
 
 #### 22 Liability for paying claimed amount
 
-A payer becomes liable to pay the claimed amount on the due date for the progress payment to which the payment claim relates if—
+A payer becomes liable to pay the claimed amount on the due date for the payment to which the payment claim relates if—
 
 - (a) a payee serves a payment claim on a payer; and
 - (b) the payer does not provide a payment schedule to the payee within—
   - (i) the time required by the relevant construction contract; or
   - (ii) if the contract does not provide for the matter, 20 working days after the payment claim is served.
+
+<details><summary>Amendment history</summary>
+
+- Section 22: amended, on 1 December 2015, by [section 22](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467131) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163402"></a>
 
@@ -513,7 +656,7 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 (1) The consequences specified in subsection (2) apply if the payer—
 
 - (a) becomes liable to pay the claimed amount to the payee under [section 22](#DLM163401) as a consequence of failing to provide a payment schedule to the payee within the time allowed by section 22(b); and
-- (b) fails to pay the whole, or any part, of the claimed amount on or before the due date for the progress payment to which the payment claim relates.
+- (b) fails to pay the whole, or any part, of the claimed amount on or before the due date for the payment to which the payment claim relates.
 
 (2) The consequences are that the payee—
 
@@ -529,6 +672,12 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 
 (4) In any proceedings for the recovery of a debt under this section, the court must not enter judgment in favour of the payee unless it is satisfied that the circumstances referred to in subsection (1) exist.
 
+<details><summary>Amendment history</summary>
+
+- Section 23(1)(b): amended, on 1 December 2015, by [section 23](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467132) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163403"></a>
 
 #### 24 Consequences of not paying scheduled amount in manner indicated by payment schedule
@@ -538,7 +687,7 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 - (a) a payee serves a payment claim on a payer; and
 - (b) the payer provides a payment schedule to the payee within the time allowed by [section 22(b)](#DLM163401); and
 - (c) the payment schedule indicates a scheduled amount that the payer proposes to pay to the payee; and
-- (d) the payer fails to pay the whole, or any part, of the scheduled amount on or before the due date for the progress payment to which the payment claim relates.
+- (d) the payer fails to pay the whole, or any part, of the scheduled amount on or before the due date for the payment to which the payment claim relates.
 
 (2) The consequences are that the payee—
 
@@ -553,6 +702,60 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 - (b) that the notice is given under this Act.
 
 (4) In any proceedings for the recovery of a debt under this section, the court must not enter judgment in favour of the payee unless it is satisfied that the circumstances referred to in subsection (1) exist.
+
+<details><summary>Amendment history</summary>
+
+- Section 24(1)(d): amended, on 1 December 2015, by [section 24](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467133) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6675871"></a>
+
+### Subpart 4 Suspension of work
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4: inserted, on 1 December 2015, by [section 25](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998145) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6675872"></a>
+
+#### 24A Suspension of construction work
+
+(1) A party who carries out construction work under a construction contract (**party A**) has the right to suspend work under that contract if—
+
+- (a) any of the following circumstances applies:
+  - (i) a claimed amount is not paid in full by the due date for its payment, and no payment schedule has been provided by the party who it is claimed is liable for the payment (**party B**):
+  - (ii) a scheduled amount is not paid in full by the due date for its payment even though a payment schedule given by party B indicates a scheduled amount that party B proposes to pay to party A:
+  - (iii) party B has not complied with an adjudicator's determination that party B must pay an amount to party A by a particular date; and
+- (b) party A has served on party B a notice under [section 23(2)(b)](#DLM163402), [24(2)(b)](#DLM163403), or [59(2)(b)](#DLM163452), as the case may be; and
+- (c) the amount mentioned in paragraph (a)(i) or (ii) is not paid, or the determination mentioned in paragraph (a)(iii) is not complied with, within 5 working days after the date of that notice.
+
+(2) If party A exercises the right conferred by subsection (1), party A—
+
+- (a) is not in breach of the construction contract; and
+- (b) is not liable for any loss or damage suffered by party B, or by any person claiming through party B; and
+- (c) is entitled to an extension of time to complete the contract, but is not entitled solely by reason of this Act to recover any costs incurred as a consequence of the extension of time; and
+- (d) keeps party A's rights under the contract, including any right to terminate the contract; and
+- (e) may at any time lift the suspension, even if the amount has not been paid or the determination has not been complied with.
+
+(3) To avoid doubt, subsection (2)(c) does not affect party A's rights to recover (whether in an adjudication or otherwise) any costs incurred as a consequence of the extension of time that exist other than solely by reason of this Act, nor does it add anything to those rights.
+
+(4) If party A exercises the right conferred by subsection (1), the exercise of that right does not—
+
+- (a) affect any rights that would otherwise have been available to party A under the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); or
+- (b) enable party B to exercise any rights that may otherwise have been available to party B under that Act as a direct consequence of party A exercising the right conferred by subsection (1).
+
+(5) The right to suspend work under a construction contract ceases when party B pays the amount in full or complies with the adjudicator's determination.
+
+2002 No 46 s 72
+
+<details><summary>Amendment history</summary>
+
+- Section 24A: inserted, on 1 December 2015, by [section 25](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998145) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163404"></a>
 
@@ -571,7 +774,10 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 - (a) has the right to refer a dispute to adjudication; and
 - (b) may exercise that right even though the dispute is the subject of proceedings between the same parties in a court or tribunal.
 
-(2) An example of a dispute is a disagreement between the parties to a construction contract about whether or not an amount is payable under the contract (for example, a progress payment) or the reasons given for non-payment of that amount.
+(2) An example of a dispute is a disagreement between the parties to a construction contract about—
+
+- (a) whether an amount is payable under the contract (for example, a progress payment) or the reasons given for non-payment of that amount; or
+- (b) whether there has been a breach of a term of the contract (including a term implied into the contract under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) or any other enactment).
 
 (3) A dispute may not be referred to adjudication without the consent of the parties to the dispute if—
 
@@ -582,6 +788,12 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
   - (iii) covered by the provisions of the Convention on the Settlement of Investment Disputes between States and Nationals of Other States and is an arbitration to which the [Arbitration (International Investment Disputes) Act 1979](../1979/39-arbitration-international-investment-disputes-act-1979.md#DLM32826) applies.
 
 (4) Subsection (3) prevails over subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 25(2): replaced, on 1 December 2015, by [section 26](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467134) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163407"></a>
 
@@ -594,15 +806,21 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 - (a) bring to an end the adjudication proceedings; or
 - (b) otherwise affect the adjudication.
 
-(3) However, an adjudicator must terminate the adjudication proceedings on a dispute if, before the adjudicator determines the dispute, that dispute is determined under another dispute resolution procedure.
+(3) An adjudicator must terminate the adjudication proceedings on a dispute if, before the adjudicator determines the dispute, that dispute is determined under another dispute resolution procedure.
 
 (4) Nothing in any other enactment or rule of law or any contract affects the application of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(3): amended, on 1 December 2015, by [section 27](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998151) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163408"></a>
 
 #### 27 Effect of Part on civil proceedings
 
-(1) Except as provided in this section and [section 61(2)](#DLM163457), nothing done under, or for the purposes of, this Part affects any civil proceedings arising under a construction contract.
+(1) Except as provided in this section, nothing done under, or for the purposes of, this Part affects any civil proceedings arising under a construction contract.
 
 (2) In any proceedings before a court or tribunal, or before a member under the [Weathertight Homes Resolution Services Act 2006](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM403529), in relation to any matter arising under a construction contract, the court or tribunal or member—
 
@@ -611,6 +829,7 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 1 December 2015, by [section 28](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560053) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 - Section 27(2): amended, on 1 April 2007, by [section 127(2)(a)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 27(2): amended, on 1 April 2007, by [section 127(2)(b)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
 - Section 27(2): amended, on 1 April 2007, by [section 127(2)(c)](../2006/84-weathertight-homes-resolution-services-act-2006.md#DLM404184) of the Weathertight Homes Resolution Services Act 2006 (2006 No 84).
@@ -646,6 +865,17 @@ A payer becomes liable to pay the claimed amount on the due date for the progres
   - (i) the names and addresses of the parties to the contract; and
   - (ii) if available, the addresses that the parties have specified for the service of notices.
 
+(3) A notice of adjudication must also set out prominently, in the prescribed form (if any),—
+
+- (a) a statement of the respondent's rights and obligations in the adjudication; and
+- (b) a brief explanation of the adjudication process.
+
+<details><summary>Amendment history</summary>
+
+- Section 28(3): inserted, on 1 December 2015, by [section 29](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998152) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163415"></a>
 
 #### 29 Claimant may seek approval for issue of charging order in respect of construction site owned by respondent
@@ -665,7 +895,47 @@ A claimant may, in the notice of adjudication, seek—
 
 #### 31 When claimant may not seek approval for issue of charging order
 
-A claimant may not seek any of the matters referred to in [section 29](#DLM163415) or [section 30](#DLM163416) against an owner who is a residential occupier of the construction site.
+(1) A claimant may not seek any of the matters referred to in [section 29](#DLM163415) or [30](#DLM163416) against an owner who is—
+
+- (a) an individual who is occupying, or intends to occupy, wholly or mainly as a dwellinghouse, the premises that are the subject of a construction contract:
+- (b) a trustee of a family trust, where the premises that are the subject of a construction contract are—
+  - (i) owned by the trust; and
+  - (ii) occupied, or intended to be occupied, wholly or mainly as a dwellinghouse, by any beneficiary of the trust.
+
+(2) In this section, **family trust** means a trust that is established primarily to benefit a natural person for whom the settlor has natural love and affection.
+
+<details><summary>Amendment history</summary>
+
+- Section 31: replaced, on 1 December 2015, by [section 30](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998153) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6675890"></a>
+
+#### 31A Compliance with requirements of Act relating to supply of certain information
+
+(1) No notice of adjudication is invalid for any failure to comply strictly with the requirements of [section 28(2)(a) to (d) and (g)](#DLM163413) as long as—
+
+- (a) the notice is in writing; and
+- (b) the nature of the dispute and the names of the parties involved are stated in the notice; and
+- (c) any non-compliance does not mislead or unjustly affect the interests of the recipient.
+
+(2) If a notice of adjudication fails, in accordance with [section 28(2)(e) or (f)](#DLM163413), to state whether a charging order is being sought, approval for the issue of a charging order may not be given.
+
+(3) A notice of adjudication that fails to comply with [section 28(3)](#DLM163413) has no effect and—
+
+- (a) this Part applies as if no notice of adjudication had been served; and
+- (b) the claimant may serve on the respondent a new notice of adjudication that complies with [section 28(3)](#DLM163413).
+
+(4) If a party to an adjudication wishes to provide another party or the adjudicator with copies of, or extracts from, the construction contract but is for any reason unable to do so (for example, in a case where the contract is oral), that party may provide the missing information in the form of a statutory declaration together with any supporting documents that are available.
+
+2002 No 46 s 64
+
+<details><summary>Amendment history</summary>
+
+- Section 31A: inserted, on 1 December 2015, by [section 30](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998153) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163418"></a>
 
@@ -682,8 +952,14 @@ A claimant may not seek any of the matters referred to in [section 29](#DLM16341
 
 (2) Unless the context otherwise requires, the following references must be treated as including references to the owner of a construction site (whether or not the owner is also the respondent):
 
-- (a) a reference to a respondent in [sections 37](#DLM163424), [39](#DLM163427), [43](#DLM163431), [45](#DLM163434), [46](#DLM163435), and [57](#DLM163449); and
+- (a) a reference to a respondent in [sections 37](#DLM163424), [37A](#DLM6677109), [39](#DLM163427), [43](#DLM163431), [45](#DLM163434), [46](#DLM163435), and [57](#DLM163449); and
 - (b) a reference to a party, or the parties, to an, or the, adjudication in this Part or in [section 73](#DLM163477).
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2)(a): amended, on 1 December 2015, by [section 31](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467135) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163419"></a>
 
@@ -699,7 +975,8 @@ A claimant may not seek any of the matters referred to in [section 29](#DLM16341
 (2) The time required is,—
 
 - (a) for the purposes of subsection (1)(a) and (b), as soon as practicable after the notice of adjudication has been served; and
-- (b) for the purposes of subsection (1)(c) and (d), 5 working days after the notice of adjudication has been served or any further period that the parties may agree.
+- (b) for the purposes of subsection (1)(c), 5 working days after the notice of adjudication has been served or any further period that the parties may agree; and
+- (c) for the purposes of subsection (1)(d), 2 to 5 working days after the notice of adjudication has been served or any further period that the parties may agree.
 
 (3) An agreement about the choice of an adjudicator or a nominating body or an authorised nominating authority is not binding on the parties to the adjudication if that agreement was made (whether under the relevant construction contract or otherwise) before the dispute between them arose.
 
@@ -710,6 +987,13 @@ A claimant may not seek any of the matters referred to in [section 29](#DLM16341
 - (a) be in writing; and
 - (b) be accompanied by a copy of the notice of adjudication; and
 - (c) state that it is made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2)(b): replaced, on 1 December 2015, by [section 32](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791711) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 33(2)(c): inserted, on 1 December 2015, by [section 32](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791711) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163420"></a>
 
@@ -730,15 +1014,38 @@ A claimant may not seek any of the matters referred to in [section 29](#DLM16341
 
 (1) A person requested to act as an adjudicator in accordance with [section 33](#DLM163419) must, within 2 working days of receiving the request, indicate whether he or she is willing and able to act in that capacity.
 
-(2) If the person is willing and able to act as an adjudicator, he or she must serve a notice of acceptance on the parties to the adjudication and, as the case may be, the nominating body or the authorised nominating authority.
+(2) If the person is willing and able to act as an adjudicator, he or she must serve a notice of acceptance (a **notice of acceptance**) on the parties to the adjudication and, as the case may be, the nominating body or the authorised nominating authority.
 
 (3) However, if the person has a conflict of interest, he or she must not serve a notice of acceptance under subsection (2) until the parties have confirmed (whether orally or in writing) that they agree to the person acting as an adjudicator.
 
-(4) The notice of acceptance must confirm that the person meets the eligibility criteria for adjudicators under [section 34](#DLM163420).
+(4) *\[Repealed\]*
 
-(5) A notice of acceptance that fails to confirm that the person meets the eligibility criteria for adjudicators under [section 34](#DLM163420) has no effect.
+(5) *\[Repealed\]*
 
-(6) A person is appointed as an adjudicator to determine the dispute on serving a notice of acceptance that confirms the person meets the eligibility criteria for adjudicators under [section 34](#DLM163420).
+(6) A person is appointed as an adjudicator to determine the dispute on serving a notice of acceptance that complies with [section 35A](#DLM6677103).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(2): amended, on 1 December 2015, by [section 33(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998157) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 35(4): repealed, on 1 December 2015, by [section 33(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998157) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 35(5): repealed, on 1 December 2015, by [section 33(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998157) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 35(6): amended, on 1 December 2015, by [section 33(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998157) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677103"></a>
+
+#### 35A Notice of acceptance
+
+(1) A notice of acceptance must be in the form (if any) prescribed in regulations made under this Act.
+
+(2) A notice of acceptance that fails to confirm that the adjudicator meets the eligibility criteria for adjudicators under [section 34](#DLM163420) has no effect.
+
+<details><summary>Amendment history</summary>
+
+- Section 35A: inserted, on 1 December 2015, by [section 34](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791712) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163422"></a>
 
@@ -757,15 +1064,53 @@ A claimant may not seek any of the matters referred to in [section 29](#DLM16341
 
 #### 37 Response to adjudication claim
 
-(1) A respondent may serve on the adjudicator a written response to the adjudication claim—
+(1) A respondent may serve a written response to the adjudication claim on the adjudicator—
 
-- (a) within 5 working days after receiving that claim; or
+- (a) within 5 working days after receiving that claim or the adjudicator's notice of acceptance (whichever is the later); or
 - (b) within any further time that the parties to the adjudication agree; or
-- (c) within any further time that the adjudicator may allow if the adjudicator considers that, in the circumstances, the additional time is reasonably required to enable the respondent to complete the written response.
+- (c) within any further time that the adjudicator allows.
 
 (2) The response may be accompanied by any other documents.
 
 (3) The respondent must serve a copy of the response and any accompanying documents on the claimant and every other party to the adjudication either before or immediately after they are served on the adjudicator.
+
+(4) Subsection (5) applies if, before the end of the period referred to in subsection (1)(a), the respondent requests additional time to serve a written response.
+
+(5) For the purpose of subsection (1)(c), an adjudicator—
+
+- (a) must allow the respondent additional time to serve a written response if the adjudicator considers it necessary—
+  - (i) having regard to the size or complexity of the claim; or
+  - (ii) because, in the adjudicator's opinion, the claim has been served with undue haste and, as a result, the respondent has had insufficient time to prepare his or her response:
+- (b) may allow the respondent additional time to serve a written response if the adjudicator considers that additional time is reasonably required for any reason.
+
+<details><summary>Amendment history</summary>
+
+- Section 37(1): replaced, on 1 December 2015, by [section 35(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998160) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 37(4): inserted, on 1 December 2015, by [section 35(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998160) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 37(5): inserted, on 1 December 2015, by [section 35(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998160) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677109"></a>
+
+#### 37A Reply to response to adjudication claim
+
+(1) A claimant may serve on the adjudicator a written reply to the response under [section 37(1)](#DLM163424).
+
+(2) The claimant's written reply must be served within 5 working days after a copy of the response is served on the claimant under [section 37(3)](#DLM163424).
+
+(3) The claimant must serve a copy of the reply and any accompanying documents on the respondent and every other party to the adjudication either before or immediately after they are served on the adjudicator.
+
+(4) An adjudicator who receives a claimant's written reply under subsection (1) may—
+
+- (a) refuse to consider any new material or issues raised in the reply:
+- (b) allow the respondent up to 2 working days to serve a rejoinder to the claimant's reply.
+
+<details><summary>Amendment history</summary>
+
+- Section 37A: inserted, on 1 December 2015, by [section 36](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791714) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163425"></a>
 
@@ -781,6 +1126,39 @@ A claimant may not seek any of the matters referred to in [section 29](#DLM16341
 - (b) any other matters that are of a consequential or ancillary nature necessary to exercise or complete the exercise of the jurisdiction conferred by paragraph (a).
 
 (2) However, the parties to an adjudication may, at any time, by written agreement, extend the jurisdiction of an adjudicator to determine any matters in addition to those mentioned in subsection (1).
+
+<a id="DLM6677113"></a>
+
+#### 38A Special provisions for adjudication if approval for charging order sought by claimant
+
+An adjudication in which the claimant seeks approval for the issue of a charging order in respect of a construction site must be conducted by an adjudicator who—
+
+- (a) is nominated for the purpose by an authorised nominating authority; and
+- (b) has the specific additional qualifications, expertise, and experience that may be prescribed for the purposes of this section (if any).
+
+2002 No 46 s 63
+
+<details><summary>Amendment history</summary>
+
+- Section 38A: inserted, on 1 December 2015, by [section 37](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998161) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677114"></a>
+
+#### 38B Parties may be represented at adjudication proceedings
+
+(1) Any party to a dispute that has been referred to adjudication may be represented by the representatives (whether legally qualified or not) that the party considers appropriate.
+
+(2) Subsection (1) is subject to the adjudicator's power to direct that the number of representatives present at a conference of the parties is to be limited to allow for the efficient conduct of proceedings.
+
+2002 No 46 s 67
+
+<details><summary>Amendment history</summary>
+
+- Section 38B: inserted, on 1 December 2015, by [section 37](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998161) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163427"></a>
 
@@ -862,11 +1240,18 @@ In determining a dispute, an adjudicator must consider only the following matter
 
 - (a) the provisions of this Act:
 - (b) the provisions of the construction contract to which the dispute relates:
-- (c) the adjudication claim referred to in [section 36](#DLM163422), together with all submissions (including relevant documentation) that have been made by the claimant:
-- (d) the respondent's response (if any) referred to in [section 37](#DLM163424), together with all submissions (including relevant documentation) that have been made by the respondent:
+- (c) the adjudication claim referred to in [section 36](#DLM163422) and the claimant’s written reply (if any) referred to in [section 37A](#DLM6677109), together with all submissions (including relevant documentation) that have been made by the claimant:
+- (d) the respondent's response (if any) referred to in [section 37](#DLM163424) and the respondent’s rejoinder (if any) referred to in [section 37A(4)(b)](#DLM6677109), together with all submissions (including relevant documentation) that have been made by the respondent:
 - (e) the report of the experts appointed to advise on specific issues (if any):
 - (f) the results of any inspection carried out by the adjudicator:
 - (g) any other matters that the adjudicator reasonably considers to be relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(c): amended, on 1 December 2015, by [section 38(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467136) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 45(d): amended, on 1 December 2015, by [section 38(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467136) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163435"></a>
 
@@ -896,12 +1281,20 @@ In determining a dispute, an adjudicator must consider only the following matter
 - (a) must be in the prescribed form (if any); or
 - (b) if there is no prescribed form,—
   - (i) must be in writing; and
+  - (ia) must be dated; and
   - (ii) must contain the reasons for the determination (unless the parties to the adjudication, by written agreement, indicate that the requirement for the adjudicator to give reasons may be dispensed with); and
-  - (iii) in a case where the adjudicator determines that a party to the adjudication is liable to make a payment, must include a statement setting out the consequences for the defendant if the defendant takes no steps in relation to an application from the plaintiff to enforce the adjudicator's determination by entry as a judgment.
+  - (iii) must include a statement setting out the consequences for the defendant if the defendant takes no steps in relation to an application from the plaintiff to enforce the adjudicator's determination by entry as a judgment.
 
 (2) A failure to comply with subsection (1) does not affect the validity of an adjudicator's determination.
 
 (3) Within 2 working days after the date on which a copy of the determination is given to the parties to the adjudication under [section 46(3)](#DLM163435), an adjudicator may, on his or her own initiative, correct in the determination any errors in computation or any clerical or typographical errors or any errors of a similar nature.
+
+<details><summary>Amendment history</summary>
+
+- Section 47(1)(b)(ia): inserted, on 1 December 2015, by [section 39(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998164) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 47(1)(b)(iii): amended, on 1 December 2015, by [section 39(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998164) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163437"></a>
 
@@ -989,55 +1382,59 @@ In determining a dispute, an adjudicator must consider only the following matter
 
 ### Review of adjudicator's determination in respect of owner who is not respondent
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 1 December 2015, pursuant to [section 40](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998165) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163442"></a>
 
 #### 52 Owner who is not respondent may apply to District Court for review of adjudicator's determination
 
-(1) An owner who is not a respondent may apply to a District Court for a review of—
+<details><summary>Amendment history</summary>
 
-- (a) an adjudicator's determination that the owner is jointly and severally liable with the respondent to make a payment to the claimant; and
-- (b) an adjudicator's approval for the issue of a charging order in respect of the construction site.
+- Section 52: repealed, on 1 December 2015, by [section 40](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998165) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-(2) A District Court has the jurisdiction to hear and determine an application for review under this section despite any limits imposed on District Courts in their ordinary civil jurisdiction by [sections 29 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163443"></a>
 
 #### 53 Procedure for seeking review
 
-(1) An application for review under [section 52](#DLM163442) must be made by filing a notice, in the prescribed form (if any), in the District Court nearest to the place at which the adjudication proceedings to which the application for review relates were held.
+<details><summary>Amendment history</summary>
 
-(2) The notice must be filed—
+- Section 53: repealed, on 1 December 2015, by [section 40](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998165) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-- (a) within 20 working days after the date of the determination to which the application for review relates; or
-- (b) within any further time that the District Court may allow on application made before or after the expiration of the period referred to in paragraph (a).
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163444"></a>
 
 #### 54 Powers of District Court on review
 
-(1) For the purpose of hearing the application for review, the District Court—
+<details><summary>Amendment history</summary>
 
-- (a) must conduct the review as a hearing *de novo* of the relevant dispute; and
-- (b) has all the powers, duties, functions, and discretions of the adjudicator in making the determination to which the application for review relates; and
-- (c) has all the powers vested in a District Court in its civil jurisdiction.
+- Section 54: repealed, on 1 December 2015, by [section 40](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998165) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-(2) On hearing the application for review, the District Court may—
+</details>
 
-- (a) quash the determination, and substitute for it any other determination that the adjudicator could have made in respect of the original proceedings; or
-- (b) refuse the application.
-
-(3) A District Court's determination under subsection (2)(a)—
-
-- (a) has effect as if it were a determination made by an adjudicator for the purposes of this Act; and
-- (b) is not a final determination of the dispute between the claimant and respondent to the adjudication under review.
-
-(4) Subsection (3)(b) does not prevent any proceedings between the claimant and respondent to the adjudication under review from being heard and determined at the same time as the application for review under this section.
+*\[Repealed\]*
 
 <a id="DLM163445"></a>
 
 #### 55 Effect of review on adjudicator's determination
 
-An application for review under [section 52](#DLM163442) does not operate as a stay of the adjudicator's determination unless a District Court Judge, on application, so determines.
+<details><summary>Amendment history</summary>
+
+- Section 55: repealed, on 1 December 2015, by [section 40](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998165) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 ### Costs of adjudication proceedings
 
@@ -1096,9 +1493,16 @@ An application for review under [section 52](#DLM163442) does not operate as a s
 
 (1) An adjudicator's determination under [section 48(1)(a)](#DLM163437) is enforceable in accordance with [section 59](#DLM163452).
 
-(2) An adjudicator's determination under [section 48(1)(b) or (2)](#DLM163437) about the parties' rights and obligations under the construction contract is not enforceable.
+(2) An adjudicator's determination under [section 48(1)(b) or (2)](#DLM163437) about the parties' rights and obligations under the construction contract is enforceable in accordance with [section 59A](#DLM6677132).
 
-(3) However, [section 61](#DLM163457) applies if the determination referred to in subsection (2) is not complied with.
+(3) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 58(2): amended, on 1 December 2015, by [section 41(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998166) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 58(3): repealed, on 1 December 2015, by [section 41(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998166) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163452"></a>
 
@@ -1126,22 +1530,47 @@ An application for review under [section 52](#DLM163442) does not operate as a s
 - (a) the date that occurs 2 working days after the date on which a copy of the relevant determination is given to the parties to the adjudication under [section 46(3)](#DLM163435); or
 - (b) if the adjudicator determines a later date under [section 48(3)(a)(ii)](#DLM163437), that later date.
 
+<a id="DLM6677132"></a>
+
+#### 59A Consequence of not complying with adjudicator's determination under section 48(1)(b) or (2)
+
+(1) This section applies if a party against whom an adjudication determination is made fails to comply with the adjudicator's determination under [section 48(1)(b) or (2)](#DLM163437) in respect of rights and obligations under the contract.
+
+(2) The party in whose favour the determination was made may apply for the determination to be enforced by entry as a judgment in accordance with [sections 73 to 78](#DLM163477) (but only after such date, if any, specified in the adjudicator's determination for compliance).
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 1 December 2015, by [section 42](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998167) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163456"></a>
 
-#### 60 Effect of review or other proceeding on adjudicator's determination under section 48(1)(a)
+#### 60 Effect of review or other proceeding on adjudicator's determination
 
-An adjudicator's determination under [section 48(1)(a)](#DLM163437) is binding on the parties to the adjudication and continues to be of full effect even though—
+An adjudicator's determination is binding on the parties to the adjudication and continues to be of full effect even though—
 
 - (a) a party has applied for judicial review of the determination; or
 - (b) any other proceeding relating to the dispute between the parties has been commenced.
+
+<details><summary>Amendment history</summary>
+
+- Section 60 heading: amended, on 1 December 2015, by [section 43](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998169) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 60: amended, on 1 December 2015, by [section 43](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998169) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163457"></a>
 
 #### 61 Consequence of not complying with adjudicator's determination under section 48(1)(b) or (2)
 
-(1) If a party to an adjudication fails to comply fully with the adjudicator's determination under [section 48(1)(b)](#DLM163437) or (2) about the parties' rights and obligations under the relevant construction contract, any other party to the adjudication may bring proceedings in any court to enforce that other party's rights under that contract.
+<details><summary>Amendment history</summary>
 
-(2) In any proceedings under subsection (1), the court must have regard to, but is not bound by, the adjudicator's determination.
+- Section 61: repealed, on 1 December 2015, by [section 44](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998170) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163458"></a>
 
@@ -1151,44 +1580,37 @@ An adjudicator's determination under [section 48(1)(a)](#DLM163437) is binding o
 
 #### 62 Special provisions for residential construction contracts
 
-(1) A notice of adjudication to be served on a residential occupier in a dispute under a residential construction contract must, in addition to the matters in [section 28(2)](#DLM163413), set out prominently—
+<details><summary>Amendment history</summary>
 
-- (a) a statement of the residential occupier's rights and obligations in the adjudication; and
-- (b) a brief explanation of the adjudication process.
+- Section 62: repealed, on 1 December 2015, by [section 45](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998171) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-(2) The matters referred to in subsection (1) must be in the prescribed form (if any).
+</details>
 
-(3) A notice of adjudication that fails to comply with subsection (1) has no effect.
-
-(4) If subsection (3) applies,—
-
-- (a) the claimant may serve on a residential occupier a new notice of adjudication that complies with subsection (1); and
-- (b) this Part applies as if no notice of adjudication had been served previously.
+*\[Repealed\]*
 
 <a id="DLM163460"></a>
 
 #### 63 Special provisions for adjudication if approval for charging order is sought by claimant
 
-An adjudication in which the claimant seeks approval for the issue of a charging order in respect of a construction site must be conducted—
+<details><summary>Amendment history</summary>
 
-- (a) by an adjudicator nominated for the purpose by an authorised nominating authority; and
-- (b) by an adjudicator who has the specific additional qualifications, expertise, and experience that may be prescribed for the purposes of this section (if any).
+- Section 63: repealed, on 1 December 2015, by [section 45](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998171) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163461"></a>
 
 #### 64 Compliance with requirements of Act relating to supply of certain information
 
-(1) No notice of adjudication is invalid for any failure to comply strictly with the requirements of [section 28(2)(a) to (d)](#DLM163413) and (g) as long as—
+<details><summary>Amendment history</summary>
 
-- (a) the notice is in writing; and
-- (b) the nature of the dispute and the names of the parties involved are stated clearly in the notice; and
-- (c) any non-compliance does not mislead or unjustly affect the interests of the recipient.
+- Section 64: repealed, on 1 December 2015, by [section 45](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998171) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-(2) To avoid doubt, subsection (1) does not limit [section 62](#DLM163459).
+</details>
 
-(3) If a notice of adjudication fails to state, in accordance with [section 28(2)(e) or (f)](#DLM163413), whether approval for the issue of a charging order is being sought, that approval may not be given.
-
-(4) If a party to an adjudication wishes to provide another party or the adjudicator with copies of, or extracts from, the construction contract but is for any reason unable to do so (for example, in a case where the contract is oral), it is sufficient if that party gives the missing information in the form of a statutory declaration together with any supporting documents that are available.
+*\[Repealed\]*
 
 <a id="DLM163462"></a>
 
@@ -1225,9 +1647,13 @@ An adjudication in which the claimant seeks approval for the issue of a charging
 
 #### 67 Parties may be represented at adjudication proceedings
 
-(1) Any party to a dispute that has been referred to adjudication may be represented by the representatives (whether legally qualified or not) that the party considers appropriate.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) is subject to the adjudicator's power to direct that the number of representatives present at a conference of the parties is to be limited to allow for the efficient conduct of proceedings.
+- Section 67: repealed, on 1 December 2015, by [section 45](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998171) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM163465"></a>
 
@@ -1273,52 +1699,149 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 - (a) proceedings for the purposes of [section 76](../2006/55-insolvency-act-2006.md#DLM385968) of the Insolvency Act 2006; and
 - (b) actions or proceedings for the purposes of [section 42](../1989/11-corporations-investigation-and-management-act-1989.md#DLM144948) of the Corporations (Investigation and Management) Act 1989; and
-- (c) legal proceedings for the purposes of [section 248](../1993/105-companies-act-1993.md#DLM321697) of the Companies Act 1993.
+- (c) legal proceedings for the purposes of [section 248](../1993/105-companies-act-1993.md#DLM321697) of the Companies Act 1993; and
+- (d) civil proceedings against a person for the purposes of [section 393(2)](../2004/72-building-act-2004.md#DLM309055) of the Building Act 2004.
 
 <details><summary>Amendment history</summary>
 
 - Section 71(1): substituted, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 - Section 71(2)(a): amended, on 3 December 2007, by [section 445](../2006/55-insolvency-act-2006.md#DLM387857) of the Insolvency Act 2006 (2006 No 55).
+- Section 71(2)(c): amended, on 1 December 2015, by [section 46(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467137) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 71(2)(d): inserted, on 1 December 2015, by [section 46(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM6467137) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
 </details>
 
 <a id="DLM163470"></a>
 
-## Part 4 Other measures for securing payment under this Act
+## Part 4 Review and enforcement of adjudicator's determination
+
+<details><summary>Amendment history</summary>
+
+- Part 4 heading: replaced, on 1 December 2015, by [section 47](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998173) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677148"></a>
+
+### Subpart 1AA Review of adjudicator's determination
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1AA: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+### Review of adjudicator's determination in respect of owner who is not respondent
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677161"></a>
+
+#### 71A Owner who is not respondent may apply to District Court for review of adjudicator's determination
+
+(1) An owner who is not a respondent may apply to a District Court for a review of—
+
+- (a) an adjudicator's determination that the owner is jointly and severally liable with the respondent to make a payment to the claimant; and
+- (b) an adjudicator's approval for the issue of a charging order in respect of the construction site.
+
+(2) A District Court has the jurisdiction to hear and determine an application for review under this section despite any limits imposed on District Courts in their ordinary civil jurisdiction by [sections 29 to 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
+
+2002 No 46 s 52
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677151"></a>
+
+#### 71B Procedure for seeking review
+
+(1) An application for review under [section 71A](#DLM6677161) must be made by filing a notice, in the prescribed form (if any), in the District Court nearest to the place at which the adjudication proceedings to which the application for review relates were held.
+
+(2) The notice must be filed—
+
+- (a) within 20 working days after the date of the determination to which the application for review relates; or
+- (b) within any further time that the District Court may allow on application made before or after the expiration of the period referred to in paragraph (a).
+
+2002 No 46 s 53
+
+<details><summary>Amendment history</summary>
+
+- Section 71B: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677152"></a>
+
+#### 71C Powers of District Court on review
+
+(1) For the purpose of hearing the application for review, the District Court—
+
+- (a) must conduct the review as a hearing *de novo* of the relevant dispute; and
+- (b) has all the powers, duties, functions, and discretions of the adjudicator in making the determination to which the application for review relates; and
+- (c) has all the powers vested in a District Court in its civil jurisdiction.
+
+(2) On hearing the application for review, the District Court may—
+
+- (a) quash the determination, and substitute for it any other determination that the adjudicator could have made in respect of the original proceedings; or
+- (b) refuse the application.
+
+(3) A District Court's determination under subsection (2)(a)—
+
+- (a) has effect as if it were a determination made by an adjudicator for the purposes of this Act; and
+- (b) is not a final determination of the dispute between the claimant and respondent to the adjudication under review.
+
+(4) Subsection (3)(b) does not prevent any proceedings between the claimant and respondent to the adjudication under review from being heard and determined at the same time as the application for review under this section.
+
+2002 No 46 s 54
+
+<details><summary>Amendment history</summary>
+
+- Section 71C: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677153"></a>
+
+#### 71D Effect of review on adjudicator's determination
+
+An application for review under [section 71A](#DLM6677161) does not operate as a stay of the adjudicator's determination unless a District Court Judge, on application, so determines.
+
+2002 No 46 s 55
+
+<details><summary>Amendment history</summary>
+
+- Section 71D: inserted, on 1 December 2015, by [section 48](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998175) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163471"></a>
 
 ### Subpart 1 Suspension of work
 
+<details><summary>Amendment history</summary>
+
+- Subpart 1: repealed, on 1 December 2015, by [section 49](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998181) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163472"></a>
 
 #### 72 Suspension of construction work
 
-(1) A party who carries out construction work under a construction contract (**party A**) has the right to suspend work under that contract if—
+<details><summary>Amendment history</summary>
 
-- (a) any of the following circumstances applies:
-  - (i) a claimed amount is not paid in full by the due date for its payment and no payment schedule has been provided by the party who it is claimed is liable for the payment (**party B**):
-  - (ii) a scheduled amount is not paid in full by the due date for its payment even though a payment schedule given by party B indicates a scheduled amount that party B proposes to pay to party A:
-  - (iii) party B has not complied with an adjudicator's determination that party B must pay an amount to party A by a particular date; and
-- (b) party A has served on party B a notice under [section 23(2)(b)](#DLM163402) or [section 24(2)(b)](#DLM163403) or [section 59(2)(b)](#DLM163452), as the case may be; and
-- (c) the amount mentioned in subsection (1)(a)(i) or subsection (1)(a)(ii) is not paid, or the determination mentioned in subsection (1)(a)(iii) is not complied with, within 5 working days after the date of that notice.
+- Section 72: repealed, on 1 December 2015, by [section 49](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998181) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
-(2) If party A exercises the right conferred by subsection (1), party A—
+</details>
 
-- (a) is not in breach of the construction contract; and
-- (b) is not liable for any loss or damage suffered by party B, or by any person claiming through party B; and
-- (c) is entitled to an extension of time to complete the contract, but is not entitled solely by reason of this Act to recover any costs incurred as a consequence of the extension of time; and
-- (d) keeps party A's rights under the contract, including any right to terminate the contract; and
-- (e) may at any time lift the suspension, even if the amount has not been paid or the determination has not been complied with.
-
-(3) To avoid doubt, subsection (2)(c) does not affect party A's rights to recover (whether in an adjudication or otherwise) any costs incurred as a consequence of the extension of time that exist other than solely by reason of this Act, nor does it add anything to those rights.
-
-(4) If party A exercises the right conferred by subsection (1), the exercise of that right does not—
-
-- (a) affect any rights that would otherwise have been available to party A under the [Contractual Remedies Act 1979](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/11-contractual-remedies-act-1979.md); or
-- (b) enable party B to exercise any rights that may otherwise have been available to party B under that Act as a direct consequence of party A exercising the right conferred by subsection (1).
-
-(5) The right to suspend work under a construction contract ceases when party B pays the amount in full or complies with the determination.
+*\[Repealed\]*
 
 <a id="DLM163475"></a>
 
@@ -1330,12 +1853,9 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 
 #### 73 Enforcement of adjudicator's determination
 
-(1) This section applies if an adjudicator determines that a party to the adjudication is liable, or will be liable if certain conditions are met, to pay another party either or both of the following:
+(1) *\[Repealed\]*
 
-- (a) an amount of money under the construction contract:
-- (b) any costs and expenses incurred in the adjudication (including any amount of contribution to the adjudicator's fees and expenses that the adjudicator has determined is payable by one party but that has been paid by another party).
-
-(2) If this section applies, a plaintiff may apply for the adjudicator's determination in respect of the matters referred to in subsection (1) to be enforced by entry as a judgment in accordance with this subpart.
+(2) A plaintiff may apply for an adjudicator's determination to be enforced by entry as a judgment in accordance with this subpart.
 
 (3) The application—
 
@@ -1347,19 +1867,34 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 - (a) a copy of the application; and
 - (b) a statement setting out the consequences for the defendant if the defendant takes no steps in relation to the application.
 
-(5) Despite subsection (2), a plaintiff (to whom an amount of money will be payable under an adjudicator's determination if certain conditions are met) may only apply for that determination to be enforced by entry as a judgment after those conditions have been met.
+(5) Despite subsection (2), a plaintiff in whose favour a determination has been made may only apply for that determination to be enforced by entry as a judgment—
+
+- (a) if any conditions imposed by the adjudicator have been met; and
+- (b) after the date (if any) specified in the adjudicator's determination for compliance.
+
+<details><summary>Amendment history</summary>
+
+- Section 73(1): repealed, on 1 December 2015, by [section 50(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998182) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 73(2): replaced, on 1 December 2015, by [section 50(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998182) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 73(5): replaced, on 1 December 2015, by [section 50(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998182) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163478"></a>
 
 #### 74 Defendant may oppose entry as judgment
 
-(1) If the defendant wishes to oppose the application under [section 73](#DLM163477), the defendant must, within 15 working days after the date on which the defendant is served a copy of the application, apply to the District Court for an order that entry of the adjudicator's determination as a judgment be refused.
+(1) If the defendant wishes to oppose the application under [section 73](#DLM163477), the defendant must, within 5 working days after the date on which the defendant is served a copy of the application, apply to the District Court for an order that entry of the adjudicator's determination as a judgment be refused.
 
 (2) The application for an order referred to in subsection (1) may be made only on the following grounds:
 
 - (a) that the amount payable under the adjudicator's determination has been paid to the plaintiff by the defendant:
 - (b) that the contract to which the adjudicator's determination relates is not a construction contract to which this Act applies:
-- (c) that a condition imposed by the adjudicator in his or her determination has not been met.
+- (c) that a condition imposed by the adjudicator in his or her determination has not been met:
+- (d) that due to a change in circumstances, which was not caused in any part by the defendant, it is not possible to comply with the adjudicator's determination:
+- (e) that the date (if any) specified in the adjudicator's determination for compliance has not (yet) passed.
+
+(2A) Subsection (2)(d) applies only if the adjudicator’s determination is a determination under [section 48(1)(b) or (2)](#DLM163437).
 
 (3) If the District Court is satisfied that any of the grounds set out in subsection (2) applies, the District Court must—
 
@@ -1371,11 +1906,26 @@ An adjudicator may not be required to give evidence in any civil proceedings on 
 - (a) accept the application under [section 73](#DLM163477) to enforce the adjudicator's determination by entry as a judgment; and
 - (b) enter the adjudicator's determination as a judgment accordingly.
 
+<details><summary>Amendment history</summary>
+
+- Section 74(1): amended, on 1 December 2015, by [section 51(1)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998183) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 74(2)(d): inserted, on 1 December 2015, by [section 51(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998183) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 74(2)(e): inserted, on 1 December 2015, by [section 51(2)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998183) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 74(2A): inserted, on 1 December 2015, by [section 51(3)](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998183) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
 <a id="DLM163479"></a>
 
 #### 75 Entry as judgment if defendant takes no steps
 
-If the defendant takes no steps within 15 working days after the date on which a copy of the application under [section 73](#DLM163477) to enforce the adjudicator's determination is served on the defendant, the District Court must, at the request of the plaintiff, enter the adjudicator's determination as a judgment as soon as practicable.
+If the defendant takes no steps within 5 working days after the date on which a copy of the application under [section 73](#DLM163477) to enforce the adjudicator's determination is served on the defendant, the District Court must, at the request of the plaintiff, enter the adjudicator's determination as a judgment as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 75: amended, on 1 December 2015, by [section 52](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998184) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 ### Enforcement of adjudicator's determination involving charging order in respect of construction site
 
@@ -1426,7 +1976,13 @@ Any notice or any other document required to be served on, or given to, any pers
 - (a) the notice or document is delivered to that person; or
 - (b) the notice or document is left at that person's usual or last known place of residence or business in New Zealand; or
 - (c) the notice or document is posted in a letter addressed to the person at that person's place of residence or business in New Zealand; or
-- (d) the notice or document is sent in the prescribed manner (if any).
+- (d) the notice or document is sent in the manner (if any) prescribed in regulations made under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 80(d): amended, on 1 December 2015, by [section 53](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791716) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163488"></a>
 
@@ -1445,7 +2001,44 @@ Any notice or any other document required to be served on, or given to, any pers
 
 #### 82 Regulations
 
-The Governor-General may, by Order in Council, make regulations providing for any matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+(1) The Governor-General may, by Order in Council, make regulations providing for any matters contemplated by this Act, necessary for its administration, or necessary for giving it full effect.
+
+(2) Regulations prescribing the form of a notice of acceptance may, for example, require that the notice—
+
+- (a) state that the adjudicator has accepted appointment as adjudicator:
+- (b) if the adjudicator has been appointed by a nominating body agreed between the parties, state that the nominating body has appointed the adjudicator because the parties could not or did not agree on an adjudicator:
+- (c) if an authorised nominating authority has appointed the adjudicator, state that the authorised nominating authority has appointed the adjudicator because the parties could not or did not agree on an adjudicator:
+- (d) confirm that the adjudicator meets the eligibility criteria for adjudicators under [section 34](#DLM163420):
+- (e) set out all of the relevant time frames for the adjudication process:
+- (f) identify which time frames have already commenced:
+- (g) note which time frames the respondent can ask the adjudicator to extend:
+- (h) indicate the likely costs of the adjudication:
+- (i) identify alternative options which may be available to the parties to resolve their dispute (other than by continuing the adjudication process).
+
+<details><summary>Amendment history</summary>
+
+- Section 82(2): inserted, on 1 December 2015, by [section 54](../2015/92-construction-contracts-amendment-act-2015.md#DLM5791717) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
+
+<a id="DLM6677177"></a>
+
+#### 83 Chief executive may require adjudication information
+
+(1) The chief executive may, for statistical or research purposes, require adjudicators, nominating authorities, or nominating bodies to provide any information (in their possession or under their control) regarding adjudications, including, for example, the number, nature, or outcome of adjudications initiated under this Act.
+
+(2) A person must not disclose information under subsection (1) except—
+
+- (a) with the consent of the relevant party to the dispute and any identifiable person to whom it relates; or
+- (b) to the extent that the information is already in the public domain; or
+- (c) in statistical or summary form arranged in a manner that prevents any information disclosed from being identified by any person as relating to any particular person; or
+- (d) if the information is to be used for statistical or research purposes and will not be published in a form that could reasonably be expected to identify any particular person.
+
+<details><summary>Amendment history</summary>
+
+- Section 83: inserted, on 1 December 2015, by [section 55](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998186) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 **Reprints notes**
 
@@ -1462,6 +2055,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Construction Contracts Amendment Act 2015](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998102) (2015 No 92)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
