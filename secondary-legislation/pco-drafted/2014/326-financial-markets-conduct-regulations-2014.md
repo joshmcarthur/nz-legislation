@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2015
+**Version as at:** 1 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -128,7 +128,11 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **borrowing group**, in relation to an NBDT, has the same meaning as in [section 4](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
 
+**closed for applications status**, in relation to a PDS, means that the PDS has, or should have, a closed for applications status under [regulation 280](#DLM6293759)
+
 **continuous issue PDS** means a PDS that relates to financial products that the issuer, in the ordinary course of its business, continuously offers
+
+**convertible** means a financial product that will be converted, or is or may become convertible, into another financial product
 
 **co-operative shares** means—
 
@@ -156,7 +160,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **disclosure year** means,—
 
-- (a) in the case of a managed investment product, a period starting on 1 April in a year and ending on 31 March in the following year:
+- (a) in the case of a managed investment product (other than a product referred to in paragraph (ab)), a period starting on 1 April in a year and ending on 31 March in the following year:
+- (ab) in the case of a managed investment product in a KiwiSaver scheme, a superannuation scheme, or a workplace savings scheme under which benefits payable from the scheme are based on the investment return of scheme property at the end of the scheme’s accounting period (but excluding a scheme that is operated on a unitised basis), a 12-month period ending on the scheme’s balance date:
 - (b) in the case of a DIMS provided to an investor, a 12-month period starting on 1 April or any other date in each year that is determined by the provider in respect of the investor, and if, as a result of a change of that date, the period ending on that date is longer or shorter than 12 months, that longer or shorter period is a disclosure year (*see* subclause (5))
 
 **dividend** means,—
@@ -237,6 +242,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - (a) in relation to a fund, the residual value of the fund's assets after all liabilities, other than net assets attributable to investors, have been deducted; and
 - (b) in relation to information required by these regulations to be included in a fund update, the net asset value at the date to which the fund update relates (unless otherwise provided in these regulations)
 
+**new product**, in relation to a convertible, means the financial product into which the convertible is or may be converted
+
 **NZ IAS 34** means the financial reporting standard known as the New Zealand Equivalent to International Accounting Standard 34 (Interim Financial Reporting) that is in effect under the [Financial Reporting Act 2013](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632802)
 
 **offer register** means the register of offers of financial products kept under [Schedule 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092497) of the Act
@@ -261,7 +268,10 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **publicly available** has the meaning set out in subclause (3)
 
-**quarter** means each of the 4 quarters of a year ending on 30 June, 30 September, 31 December, and 31 March
+**quarter**,—
+
+- (a) in the case of [regulations 56](#DLM6293184), [57](#DLM6293186), and [220](#DLM6293615) and [Schedule 4](#DLM6294143), means each of the 4 quarters of a year ending on 30 June, 30 September, 31 December, and 31 March:
+- (b) in any other case, means each 3-month period of a 12-month period (where each quarter ends on the date that the manager or provider determines)
 
 **register kept by the Registrar**—
 
@@ -288,6 +298,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
   - (ii) overseas law that regulates the supply of any financial service, any dealing in financial products, or the management of an entity; or
 - (b) a regulatory or disciplinary action for a breach of a professional or industry code of conduct or the rules of a financial product market (whether in New Zealand or overseas)
 
+**retail investor**, in relation to an offer of financial products, financial products that have previously been offered, or the supply of a DIMS, means a person who is not a wholesale investor (as defined in subclause (5A)) in relation to the offer, financial products, or service
+
 **returns** means capital, earnings, or other financial returns
 
 **scheme participant’s accumulation** has the meaning set out in [regulation 82(5)](#DLM6293238)
@@ -300,6 +312,10 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 - (a) the form of the transaction; and
 - (b) the identity of the person who has title to the property that is subject to the security interest
+
+**simplified disclosure offer** has the meaning set out in [regulation 49G(2)](#DLM6679218)
+
+**simplified disclosure PDS** means a PDS of a class that is declared to be a class of simplified disclosure PDSs under [regulation 22(4)](#DLM6293110) or [23(3)](#DLM6293111)
 
 **SIPO** means a statement of investment policy and objectives
 
@@ -366,7 +382,31 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 (5) For the purposes of paragraph (b) of the definition of **disclosure year** in subclause (1), if the provider changes the date on which a disclosure year starts, the period between any 2 starting dates of disclosure years must not exceed 15 months.
 
+(5A) For the purposes of the definition of **retail investor** in subclause (1) and [regulation 65](#DLM6293199), **wholesale investor**,—
+
+- (a) in relation to an offer of financial products, has the same meaning as in [clause 36(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702332) of Schedule 1 of the Act and includes an entity that is controlled (within the meaning of [clause 48](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092495) of Schedule 1 of the Act) by—
+  - (i) a wholesale investor in relation to the offer; or
+  - (ii) a close business associate of the offeror (within the meaning of [clause 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092374) of Schedule 1 of the Act); or
+  - (iii) a relative of the offeror or of a director of the offeror (within the meaning of [clause 5](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092378) of Schedule 1 of the Act):
+- (b) in relation to financial products that have previously been offered, means a person who, if the previous offer had been made to the person, would have been a wholesale investor in relation to the offer under paragraph (a):
+- (c) in relation to the supply of a DIMS, has the same meaning as in [clause 36(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702332) of Schedule 1 of the Act and includes an entity that is controlled (within the meaning of [clause 48](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092495) of Schedule 1 of the Act) by a wholesale investor in relation to the DIMS.
+
 (6) Terms defined in other provisions of these regulations have the meanings given unless the context otherwise requires.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1) **closed for applications status**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **convertible**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **disclosure year** paragraph (a): replaced, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **disclosure year** paragraph (ab): inserted, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **simplified disclosure offer**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **simplified disclosure PDS**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(5A): inserted, on 1 December 2015, by [regulation 4(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293074"></a>
 
@@ -438,6 +478,14 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
   - (iii) to ensure that the statement is grammatically correct; and
 - (b) the issuer or provider reasonably considers that the differences are not broader than is reasonably necessary to address the matters referred to in paragraph (a)(i) to (iii).
 
+(3) Nothing in this regulation limits any other provision of these regulations that requires or permits a statement referred to in subclause (1) to be modified.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3): inserted, on 1 December 2015, by [regulation 5](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649755) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293087"></a>
 
 #### 10 Name of financial products or services
@@ -462,7 +510,18 @@ If a section of a PDS or other disclosure document is not included because it is
 
 #### 12 PDS, other disclosure document, or register entry not required to refer to matter that is not applicable
 
-If a matter that is required by these regulations to be contained in a disclosure document or register entry is not applicable to the offer, the financial products, or the service for which the disclosure document or register entry is required, the disclosure document or register entry is not required to refer to that matter and, in particular, is not required to state that the matter is not applicable.
+(1) If a matter that is required by these regulations to be contained in a disclosure document or register entry is not applicable to the offer, the financial products, or the service for which the disclosure document or register entry is required, the disclosure document or register entry is not required to refer to that matter and, in particular, is not required to state that the matter is not applicable.
+
+(2) If the name or contact details of an offeror are required by—
+
+- (a) these regulations to be contained in a disclosure document but that information is not known by the issuer at the date of the disclosure document, the disclosure document is not required to contain that information:
+- (b) any of [regulations 37 to 41](#DLM6293136) and [43](#DLM6293142) to be contained in a register entry but that information is not known by the issuer at the date on which the information is required to be lodged on the register entry, the register entry is not required to contain that information under those regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(2): inserted, on 1 December 2015, by [regulation 6](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649756) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293090"></a>
 
@@ -649,15 +708,28 @@ This document provides important information about \[*name of financial product 
 
 (1) Every PDS for an offer of debt securities must contain all of the information specified in [Part 1](#DLM6293922) of Schedule 2 that is applicable.
 
-(2) However, in the case of an offer of NBDT category 2 debt securities, the PDS must—
+(2) However,—
 
-- (a) contain all of the information specified in [Schedule 7](#DLM6294526) that is applicable (in which case subclause (1) does not apply); or
-- (b) comply with subclause (1).
+- (a) in the case of an offer of NBDT category 2 debt securities, the PDS must—
+  - (i) contain all of the information specified in Schedule 7 that is applicable (in which case subclause (1) does not apply); or
+  - (ii) comply with subclause (1):
+- (b) in the case of a simplified disclosure offer of debt securities, the PDS must—
+  - (i) contain all of the information specified in [Part 1](#DLM6293922) of Schedule 2 that is applicable (as modified in accordance with [Part 1A](#DLM6682019) of Schedule 2); or
+  - (ii) comply with subclause (1).
 
 (3) The PDS under subclause (1) or (2) must comply with at least 1 of the following length limits:
 
 - (a) 30 A4 pages when printed:
 - (b) 15 000 words.
+
+(4) PDSs that comply with subclause (2)(b)(i) are declared to be a class of simplified disclosure PDSs for the purposes of [section 470](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155275) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(2): replaced, on 1 December 2015, by [regulation 7(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649757) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 22(4): inserted, on 1 December 2015, by [regulation 7(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649757) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293111"></a>
 
@@ -665,10 +737,25 @@ This document provides important information about \[*name of financial product 
 
 (1) Every PDS for an offer of equity securities must contain all of the information specified in [Part 1](#DLM6294055) of Schedule 3 that is applicable.
 
-(2) The PDS must comply with at least 1 of the following length limits:
+(1A) However, in the case of a simplified disclosure offer of equity securities, the PDS must—
+
+- (a) contain all of the information specified in [Part 1](#DLM6294055) of Schedule 3 that is applicable (as modified in accordance with [Part 1A](#DLM6682059) of Schedule 3); or
+- (b) comply with subclause (1).
+
+(2) The PDS under subclause (1) or (1A) must comply with at least 1 of the following length limits:
 
 - (a) 60 A4 pages when printed:
 - (b) 30 000 words.
+
+(3) PDSs that comply with subclause (1A)(a) are declared to be a class of simplified disclosure PDSs for the purposes of [section 470](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155275) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1A): inserted, on 1 December 2015, by [regulation 8(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649758) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 23(2): amended, on 1 December 2015, by [regulation 8(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649758) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 23(3): inserted, on 1 December 2015, by [regulation 8(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649758) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293112"></a>
 
@@ -795,6 +882,14 @@ Blank pages must be disregarded when determining whether the KIS or PDS complies
 
 (2) However, subclause (1) applies only if the issuer reasonably considers that disclosing information about those classes, registered schemes, or types in 1 document is useful to investors.
 
+(3) In the case of an offer referred to in [section 44](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090976) of the Act (convertible financial products), the PDS may, in accordance with [regulations 49A to 49F](#DLM6679209), relate to the convertibles and the new products.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 32(3): inserted, on 1 December 2015, by [regulation 9](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649759) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293126"></a>
 
 #### 33 Incorporation by reference
@@ -829,23 +924,32 @@ Blank pages must be disregarded when determining whether the KIS or PDS complies
 
 (2) *See* also [section 61](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091008) of the Act (which requires the information in the PDS to be worded and presented in a clear, concise, and effective manner).
 
-(3) This regulation does not limit [regulation 29(3) and (4)](#DLM6293119).
+(3) This regulation does not limit any other permission to include additional information in the PDS.
 
 (4) In this regulation,—
 
 **relevant section** means, in relation to a PDS for an offer of—
 
-- (a) debt securities, section 9 of the PDS (unless paragraph (f) applies):
+- (a) debt securities, section 9 of the PDS (unless paragraph (f) or (g) applies):
 - (b) equity securities, section 9 of the PDS:
 - (c) managed investment products in a managed fund, section 6 of the PDS:
 - (d) managed investment products in a scheme other than a managed fund, section 9 of the PDS:
 - (e) derivatives, section 6 of the PDS:
-- (f) NBDT category 2 debt securities (in the case of a PDS under [regulation 22(2)(a)](#DLM6293110)), section 6 of the PDS
+- (f) NBDT category 2 debt securities (in the case of a PDS under [regulation 22(2)(a)](#DLM6293110)), section 6 of the PDS:
+- (g) convertibles to which [regulation 49D](#DLM6679212) applies, section 7 of the PDS
 
 **required or permitted information** means the information that is required or permitted to be contained in the PDS by—
 
 - (a) the Act, these regulations, or an exemption; or
 - (b) any other Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(3): amended, on 1 December 2015, by [regulation 10(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649760) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 34(4) **relevant section** paragraph (a): amended, on 1 December 2015, by [regulation 10(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649760) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 34(4) **relevant section** paragraph (g): inserted, on 1 December 2015, by [regulation 10(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649760) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293132"></a>
 
@@ -924,6 +1028,18 @@ Every register entry for an offer of derivatives must contain all of the informa
 
 - (a) [section 57(1)(b)(ii) and (iv)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act (which require the register entry to contain all material information relating to the regulated offer that is not contained in the PDS and to contain information concerning consents for expert statements or endorsements):
 - (b) other provisions of these regulations or any other enactment that require information to be lodged with the Registrar.
+
+<a id="DLM6679204"></a>
+
+#### 42A Requirement to include all material information does not apply to simplified disclosure offers
+
+[Section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act does not apply to a simplified disclosure offer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42A: inserted, on 1 December 2015, by [regulation 11](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649763) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293142"></a>
 
@@ -1027,6 +1143,291 @@ An offeror must, when acting under [section 80](../../../act/public/2013/69-fina
 - (a) in the name of the issuer, offeror, supervisor, or custodian; and
 - (b) that is designated as a trust account.
 
+### Provisions relating to convertibles
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679209"></a>
+
+#### 49A Offers of convertible financial products
+
+[Regulations 49B to 49F](#DLM6679210) apply to an offer referred to in [section 44](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090976) of the Act (convertible financial products) if—
+
+- (a) the convertible is—
+  - (i) a debt security; or
+  - (ii) an equity security; or
+  - (iii) a managed investment product in a managed investment scheme other than a managed fund; and
+- (b) the issuer of the convertible is—
+  - (i) the issuer of the new product; or
+  - (ii) a related body corporate of the issuer of the new product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49A: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679210"></a>
+
+#### 49B Requirements that apply to convertibles
+
+The requirements in [regulations 49C to 49E](#DLM6679211) apply instead of the requirements that would otherwise apply to the offer.
+
+**Example**
+
+**Example**
+
+XYZ Limited makes an offer of debt securities that will convert into ordinary shares.
+
+The convertibles are debt securities, while the new products are equity securities.
+
+The PDS must comply with the requirements for a PDS for debt securities (in Schedule 2 or, in the case of a registered bank, Schedule 9) rather than those that apply to equity securities (in Schedule 3). The PDS must include the additional information about the new products that is required by the relevant debt security schedule.
+
+The register entry must comply with the requirements for debt securities (in Part 2 of Schedule 2) rather than those that apply to equity securities (in Part 2 of Schedule 3).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49B: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679211"></a>
+
+#### 49C PDS and register entry requirements
+
+(1) The PDS must comply with—
+
+- (a) [regulation 22](#DLM6293110) if the convertibles are debt securities:
+- (b) [regulation 23](#DLM6293111) if the convertibles are equity securities:
+- (c) [regulation 24(3) and (4)](#DLM6293112) if the convertibles are managed investment products.
+
+(2) The KIS must comply with—
+
+- (a) [regulation 29(2)(a)](#DLM6293119) if the convertibles are debt securities:
+- (b) [regulation 29(2)(b)](#DLM6293119) if the convertibles are equity securities:
+- (c) [regulation 29(2)(d)](#DLM6293119) if the convertibles are managed investment products.
+
+(3) Despite subclauses (1)(a) and (2)(a), if the convertibles are debt securities and the new products are equity securities or managed investment products,—
+
+- (a) [regulations 22(3)](#DLM6293110) and [29(2)(a)](#DLM6293119) do not apply; and
+- (b) the PDS must instead comply with—
+  - (i) [regulation 23(2)](#DLM6293111) if the new products are equity securities:
+  - (ii) [regulation 24(4)](#DLM6293112) if the new products are managed investment products; and
+- (c) the KIS must instead comply with—
+  - (i) [regulation 29(2)(b)](#DLM6293119) if the new products are equity securities:
+  - (ii) [regulation 29(2)(d)](#DLM6293119) if the new products are managed investment products.
+
+(4) The register entry must comply with—
+
+- (a) [regulation 38](#DLM6293137) if the convertibles are debt securities:
+- (b) [regulation 39](#DLM6293138) if the convertibles are equity securities:
+- (c) [regulation 40(2)](#DLM6293139) if the convertibles are managed investment products.
+
+(5) For the purposes of this regulation, unless the context otherwise requires, each reference to the debt securities in [Schedule 2](#DLM6293903), the equity securities in [Schedule 3](#DLM6294020), or the managed investment products in [Schedule 5](#DLM6294342) (as the case may be) is a reference to the convertibles (rather than to the new products).
+
+(6) This regulation does not apply if [regulation 49D](#DLM6679212) applies.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49C: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679212"></a>
+
+#### 49D Convertible debt securities issued by registered banks
+
+(1) This regulation applies if—
+
+- (a) the convertible is a debt security issued by a registered bank; and
+- (b) the new product is an equity security.
+
+(2) The PDS must—
+
+- (a) contain all of the information specified in [Schedule 9](#DLM6294691) that is applicable (applied with all necessary modifications as if the PDS were a limited disclosure document); and
+- (b) comply with [regulation 23(2)](#DLM6293111).
+
+(3) The KIS must comply with [regulation 29(2)(b)](#DLM6293119).
+
+(4) The register entry must comply with [regulation 38](#DLM6293137).
+
+(5) Despite subclause (4), [clause 64](#DLM6294012) of Schedule 2 (which requires the register entry to contain certain financial information) does not apply if the issuer lodges with the Registrar a notice referring to the availability of its disclosure statements (including a link to the page on its Internet site where its disclosure statements are published).
+
+(6) In subclause (5), **disclosure statements** has the same meaning as in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+
+(7) For the purposes of this regulation, unless the context otherwise requires, each reference to the debt securities in [Schedule 2](#DLM6293903) or [9](#DLM6294691) is a reference to the convertibles (rather than to the new products).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49D: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679214"></a>
+
+#### 49E Modification of statement at start of PDS
+
+If the convertibles will be converted into new products in connection with an event or a circumstance relating to the insolvency or a financial difficulty of the issuer, the statement under [regulation 20(1)(e)](#DLM6293107) must be in the following form:
+
+This document gives you important information about this investment to help you decide whether you want to invest. There is other useful information about this offer on \[*specify Internet site address of offer register*\].
+
+This investment is riskier than a bank deposit.\* These \[*name of convertibles*\] are complex financial products that are not suitable for many investors. If you do not fully understand how they work or the risks associated with them, you should not invest in them. You can seek advice from a financial adviser to help you make an investment decision.
+
+\[*Name of issuer*\] has prepared this document in accordance with the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
+
+|  |
+| --- |
+| \*Include this sentence if the issuer is a registered bank. |
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49E: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679216"></a>
+
+#### 49F Additional information
+
+(1) The PDS may include additional information if that information is of a kind that would be required or permitted to be disclosed in a PDS if the offer related only to the new products (for example, information about the issuing group of the new products).
+
+(2) The additional information under this regulation may be included in any section of the PDS where the issuer reasonably considers the information is useful to investors.
+
+(3) However, the additional information may be included in the KIS only if it is of a kind that would be required or permitted to be disclosed in a KIS if the offer related only to the new products.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49F: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+### Simplified disclosure offers for listed issuers
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679218"></a>
+
+#### 49G Simplified disclosure offers for listed issuers
+
+(1) The purpose of this regulation is to define the offers for which—
+
+- (a) a simplified disclosure PDS may be used (*see* [regulations 22(4)](#DLM6293110) and [23(3)](#DLM6293111)); and
+- (b) all material information in the register entry is not required (*see* [regulation 42A](#DLM6679204)).
+
+(2) An offer of financial products is a **simplified disclosure offer** if—
+
+- (a) the offer is an offer—
+  - (i) of debt securities or equity securities that rank equally with, or in priority to, existing quoted products of the issuer; or
+  - (ii) of options referred to in [section 43](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090975) of the Act where the underlying financial products are equity securities that rank equally with, or in priority to, existing quoted products of the issuer; or
+  - (iii) referred to in [section 44](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090976) of the Act where—
+    - (A) the convertibles are debt securities or equity securities that rank equally with, or in priority to, existing quoted products of the issuer; and
+    - (B) the new products are debt securities, equity securities, or managed investment products that rank equally with, or in priority to, existing quoted products of the issuer; and
+- (b) the existing quoted products have been quoted on a licensed market (the **licensed market**) at all times during the 3-month period before the time of the offer; and
+- (c) trading in the existing quoted products on the licensed market was not suspended for more than a total of 5 trading days during the 3-month period referred to in paragraph (b); and
+- (d) the market rules of the licensed market contain continuous disclosure provisions; and
+- (e) the issuer has, at a relevant time, provided a notice that complies with [regulation 49H](#DLM6679225) to the licensed market operator that operates the licensed market for the purpose of that notice being notified to the market.
+
+(3) In this regulation,—
+
+**existing quoted products** means the financial products that are quoted at the time of the offer
+
+**relevant time**, in relation to an offer of financial products, means—
+
+- (a) a time within the 24-hour period before the offer is made; or
+- (b) an earlier time required by the licensed market operator; or
+- (c) if a similar notice is also being given for the purposes of an offer of the financial products in Australia, an earlier time required by ASX Limited (a company incorporated in Australia) for giving the similar notice.
+
+(4) In this regulation, a financial product ranks equally with, or in priority to, another financial product if—
+
+- (a) it has that ranking on a liquidation of the issuer; and
+- (b) in the case of equity securities in relation to other equity securities, it has that ranking on a liquidation of the issuer and on the payment of dividends.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49G: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679225"></a>
+
+#### 49H Cleansing notice
+
+(1) This regulation applies to a notice under [regulation 49G(2)(e)](#DLM6679218).
+
+(2) The notice must—
+
+- (a) state that an offer for issue or sale is being made using short-form disclosure; and
+- (b) state that the notice is provided under [regulation 49G(2)(e)](#DLM6679218); and
+- (c) state that, as at the date of the notice, the issuer is in compliance with the continuous disclosure obligations that apply to it in relation to the existing quoted products; and
+- (d) state that, as at the date of the notice, the issuer is in compliance with its financial reporting obligations; and
+- (e) set out the information (if any) that is excluded information as at the date of the notice; and
+- (f) in the case of an offer involving equity securities, describe—
+  - (i) the potential effect that the offer will have on the control of the issuer; and
+  - (ii) the consequences of that effect.
+
+(3) If the offer is an offer referred to in [section 44](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090976) of the Act and the convertibles are equity securities, subclause (2)(f) applies to the convertibles and, if the new products are equity securities, subclause (2)(f) also applies to those securities.
+
+(4) The notice must contain information under subclause (2)(e) and (f) only to the extent to which it is material information.
+
+(5) If the licensed market on which the existing quoted products are quoted is the NXT market,—
+
+- (a) subclause (2)(c) and (e) does not apply; but
+- (b) the notice must—
+  - (i) state that, as at the date of the notice, the issuer is in compliance with the continuous disclosure obligations and all other alternative disclosure obligations under the listing rules of the NXT market that apply to it in relation to the existing quoted products; and
+  - (ii) set out the material information that is not generally available to the market and that has not been disclosed to the market under a continuous disclosure obligation or an alternative disclosure obligation.
+
+(6) *See* [regulation 54A](#DLM6679409) (which provides for the correction of a defect in a notice under this regulation).
+
+(7) In this regulation,—
+
+**control** has the same meaning as in [clause 48](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092495) of Schedule 1 of the Act
+
+**excluded information** means information to which a continuous disclosure obligation would apply but which has not been disclosed under such an obligation as a result of an exclusion in, or a waiver given under, the listing rules for the licensed market upon which the existing quoted products are quoted
+
+**existing quoted products** means the quoted financial products referred to in [regulation 49G(2)](#DLM6679218)
+
+**financial reporting obligations**, in relation to an issuer, means requirements imposed under—
+
+- (a) the Act or another enactment to prepare financial statements or group financial statements in relation to the issuer, its group, or (if it is a manager) a scheme of which it is a manager for the most recently completed accounting period, to have those statements audited, and to lodge or register those statements; and
+- (b) any listing rules of the licensed market that provide for financial statements to be released to the market for a more recent interim accounting period than the period referred to in paragraph (a)
+
+**NXT market** means the licensed market operated by NZX Limited under that name.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49H: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679236"></a>
+
+#### 49I Cleansing notice may not be provided in certain circumstances
+
+(1) A notice under [regulation 49H](#DLM6679225) may not be provided under [regulation 49G(2)(e)](#DLM6679218) (and, accordingly, the requirements of regulation 49G(2) are not satisfied) if—
+
+- (a) the offer is made within 3 months after a change to the essential nature of the issuer’s business; or
+- (b) the offer is made within 3 months after a transaction for which the issuer has provided disclosure to the licensed market as if it were listing on that market; or
+- (c) the offer is made in connection with enabling—
+  - (i) a change to the essential nature of the issuer’s business; or
+  - (ii) a transaction for which the issuer will be required to provide disclosure to the licensed market as if it were listing on that market; or
+- (d) the FMA has, in the 12-month period before the offer is made, made an order under [section 474](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702258) of the Act in respect of the issuer.
+
+(2) [Regulation 49G](#DLM6679218) is subject to this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49I: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293159"></a>
 
 ### Subpart 2 Ongoing disclosure and updating of registers
@@ -1042,19 +1443,6 @@ An offeror must, when acting under [section 80](../../../act/public/2013/69-fina
 - (a) if, at the time of the change, the PDS for the regulated offer has an open for applications status,—
   - (i) a change relating to the information disclosed under a relevant clause that makes that information in the register entry incorrect:
   - (ii) a change of circumstances that has arisen that would have required different information to have been disclosed under a relevant clause had it arisen before the date of the PDS:
-
-    **Example**
-
-    **Example**
-
-    Clause 63(1)(f) of Schedule 2 requires a register entry for an offer of debt securities to include a statement of the interest rate (if the rate is fixed at the date of the PDS).
-
-    If the rate is not fixed, the register entry must state the basis on which or the method by which the interest rate will be ascertained.
-
-    When the rate becomes fixed, there will be a change of circumstance referred to in paragraph (a)(ii).
-
-    Under section 95 of the Act, the issuer must notify the Registrar of that change (in practice, by updating the information on the register) within 5 working days after becoming aware of the change.
-
 - (b) a change to an address for communications that is specified in the register entry for the issuer or any other person.
 
 (2) In this regulation, **relevant clause** means,—
@@ -1064,6 +1452,12 @@ An offeror must, when acting under [section 80](../../../act/public/2013/69-fina
 - (c) in relation to managed investment products in a managed fund, [clause 51](#DLM6293163) of Schedule 4:
 - (d) in relation to other managed investment products, [clause 47](#DLM6294444) of Schedule 5:
 - (e) in relation to derivatives, [clause 28](#DLM6294524) of Schedule 6.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 50(1)(a)(ii) example: revoked, on 1 December 2015, by [regulation 13](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649794) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293163"></a>
 
@@ -1125,7 +1519,7 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 
 #### 54 Disclosure for unquoted convertible financial products where holder has option to convert
 
-(1) This regulation applies in respect of a convertible financial product if—
+(1) This regulation applies in respect of a specified convertible if—
 
 - (a) the new product is not quoted at any time at which a product holder may exercise the option to convert; and
 - (b) the issuer becomes aware—
@@ -1134,26 +1528,69 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
   - (iii) of a circumstance that has arisen since the PDS was lodged with the Registrar that would have been required by the Act or these regulations to be disclosed or otherwise contained in the PDS, or the register entry, if it had arisen before the PDS was lodged, and the circumstance is not so disclosed or otherwise contained in the PDS or the register entry; and
 - (c) the matter referred to in paragraph (b) is materially adverse from the point of view of an investor.
 
-(2) For the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act, the issuer must, as soon as practicable after becoming aware of the matter in subclause (1)(b), send a copy of a correcting document (or a notice of how to obtain a copy of a correcting document) to all product holders of the convertible financial product.
+(2) For the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act, the issuer must, as soon as practicable after becoming aware of the matter in subclause (1)(b), send a copy of a correcting document (or a notice of how to obtain a copy of a correcting document) to all product holders of the specified convertible.
 
 (3) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, the issuer must, as soon as practicable after becoming aware of the matter in subclause (1)(b), make publicly available a correcting document.
 
 (4) *See* [regulation 5(3)](#DLM6292909) (which defines publicly available).
 
-(5) In this clause,—
-
-**convertible financial product** means a regulated product that will be converted, or is or may become convertible, into another financial product (the **new product**) at the option of the product holder (whether or not the financial product will be converted, or is or may become convertible, in any other circumstances)
+(5) In this regulation,—
 
 **correcting document**, in relation to a deficiency referred to in subclause (1)(b), means a document that—
 
 - (a) corrects the deficiency; and
 - (b) states the reason why this regulation applies
 
-**option to convert** means the option of the product holder referred to in the definition of convertible financial product
+**option to convert** means the option of the product holder referred to in the definition of specified convertible
 
-**PDS** means the PDS for the offer of the convertible financial product
+**PDS** means the PDS for the offer of the specified convertible
 
-**register entry** means the register entry for the offer of the convertible financial product.
+**register entry** means the register entry for the offer of the specified convertible
+
+**specified convertible** means a convertible that will be converted, or is or may become convertible, into another financial product at the option of the product holder (whether or not the financial product will be converted, or is or may become convertible, in any other circumstances).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(1): amended, on 1 December 2015, by [regulation 16(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650002) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 54(2): amended, on 1 December 2015, by [regulation 16(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650002) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 54(5): replaced, on 1 December 2015, by [regulation 16(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650002) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+### Correcting defective cleansing notice
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2015, by [regulation 17](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6679409"></a>
+
+#### 54A Correcting defective cleansing notice
+
+(1) This regulation applies if—
+
+- (a) a notice to which [regulation 49H](#DLM6679225) applies is defective; and
+- (b) the issuer becomes aware of the defect in the notice before the close of the offer to which the notice relates.
+
+(2) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, the issuer must, within a reasonable time after becoming aware of the defect, provide a notice to the licensed market operator that sets out the information necessary to correct the defect (for the purpose of the licensed market operator notifying that information to the market).
+
+(3) For the purposes of [section 98(2)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702195) of the Act, section 98(1) of the Act does not apply to information provided under this regulation.
+
+(4) In this regulation, a notice is **defective** if—
+
+- (a) there is—
+  - (i) a statement in the notice that is false or misleading or that is likely to mislead; or
+  - (ii) an omission from the notice of information that is required to be contained in the notice by [regulation 49H](#DLM6679225); or
+  - (iii) a circumstance that has arisen since the notice was provided to the licensed market operator that would have been required by [regulation 49H](#DLM6679225) to be contained in the notice if it had arisen before the notice was provided, and the circumstance is not so contained in the notice; and
+- (b) the matter referred to in paragraph (a) is materially adverse from the point of view of an investor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54A: inserted, on 1 December 2015, by [regulation 17](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Event disclosures
 
@@ -1332,7 +1769,7 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 - (b) when a regulated product is transferred to a person (other than a wholesale investor); or
 - (c) when a regulated product held by a person (other than a wholesale investor) is redeemed.
 
-(2) In subclause (1), **wholesale investor**, in relation to a regulated product, includes a person who, at the time of the issue, transfer, or redemption, would be a wholesale investor if an offer of the product were to be made to the person.
+(2) *See* the definition of wholesale investor in [regulation 5(5A)](#DLM6292909).
 
 (3) [Regulations 66 to 68](#DLM6293201) apply for the purposes of confirmation in the circumstances specified in subclause (1).
 
@@ -1340,6 +1777,12 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 
 - (a) do not apply to KiwiSaver schemes, superannuation schemes, or workplace savings schemes:
 - (b) apply to a regulated product that is a derivative only when the derivative is issued.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 65(2): replaced, on 1 December 2015, by [regulation 22](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650026) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293201"></a>
 
@@ -1377,7 +1820,7 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 
 (1) The confirmation information must be provided to the product holder—
 
-- (a) through an electronic facility on a substantially continuous basis (but only if the product holder has agreed to this method); or
+- (a) by making it available through an electronic facility on a substantially continuous basis (but only if the product holder has agreed to this method); or
 - (b) by giving it to the product holder or delivering or sending it to the product holder’s address not later than 10 working days after the last day of each reporting period in each year (but only if the products were issued under a continuous issue PDS and the product holder has agreed to this method); or
 - (c) by giving it to the product holder or delivering or sending it to the product holder’s address not later than 5 working days after a financial product is issued or transferred or redeemed.
 
@@ -1393,9 +1836,19 @@ Every annual report under [regulation 62](#DLM6293193) must contain,—
 - (a) the information must cover the transactions entered into in the last reporting period:
 - (b) the information must state the reporting period that it covers:
 - (c) no information is required to be made available under that paragraph for a reporting period if no transactions are entered into in that period:
-- (d) the requirement in that paragraph for the product holder to agree to the method does not apply if, before 1 December 2014, the issuer provided similar information to the product holder on a periodic basis (for example, under the [Securities Act (Unit Trust Certificates) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/295-securities-act-unit-trust-certificates-exemption-notice-2012.md)).
+- (d) the requirement in that paragraph for the product holder to agree to the method does not apply if, before 1 December 2014 or during the transition period, the issuer provided similar information to the product holder on a periodic basis in accordance with the former enactments (for example, under the [Securities Act (Unit Trust Certificates) Exemption Notice 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/295-securities-act-unit-trust-certificates-exemption-notice-2012.md)).
+
+(4A) In subclause (4)(d), **former enactments** and **transition period** have the same meanings as in [clause 16(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702373) of Schedule 4 of the Act.
 
 (5) In this regulation, **reporting period** means each 6-month period of a year (where each period ends on the date that the issuer determines).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 68(1)(a): amended, on 1 December 2015, by [regulation 23(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650027) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 68(4)(d): replaced, on 1 December 2015, by [regulation 23(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650027) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 68(4A): inserted, on 1 December 2015, by [regulation 23(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650027) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293212"></a>
 
@@ -1422,8 +1875,14 @@ The confirmation information that must be provided is, in relation to the accoun
 
 The confirmation information must, not later than 3 months after the expiry of the scheme’s accounting period, be provided to the scheme participant (**A**)—
 
-- (a) through an electronic facility (but only if A has agreed to this method); or
+- (a) by making it available through an electronic facility (but only if A has agreed to this method); or
 - (b) by giving it to A or delivering or sending it to A’s address.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(a): amended, on 1 December 2015, by [regulation 24](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293217"></a>
 
@@ -1704,14 +2163,42 @@ The identification of the type of scheme may be selected from a drop-down list o
 
 #### 87 Custodian must obtain assurance engagement
 
-(1) A custodian must obtain, within 4 months after the close of the custodian's accounting period, an assurance engagement with a qualified auditor done in accordance with applicable auditing and assurance standards.
+(1) A custodian must obtain, within 4 months after the relevant date, an assurance engagement with a qualified auditor done in accordance with applicable auditing and assurance standards.
 
-(2) The custodian must, within 20 working days after obtaining an assurance report, provide a copy of the assurance report to—
-
-- (a) the manager of the scheme; and
-- (b) the supervisor of the scheme, if any (unless the supervisor is the custodian).
+(2) The custodian must, within 20 working days after obtaining an assurance report, provide a copy of the assurance report to each of the relevant persons.
 
 (3) This regulation does not apply to a sub-custodian (**A**) if the custodian that appointed A has complied with this regulation in respect of the scheme property held by A.
+
+(4) In this regulation and [regulation 88](#DLM6293252),—
+
+**relevant date**, in relation to a custodian, means—
+
+- (a) the custodian’s balance date; or
+- (b) a date in each calendar year that is—
+  - (i) determined by the custodian; and
+  - (ii) notified in writing, within 10 working days after the determination is made, to each of the relevant persons
+
+**relevant persons** means,—
+
+- (a) in the case of a restricted scheme, the FMA and (unless the manager is the custodian) the manager of the scheme:
+- (b) in the case of any other scheme, the manager of the scheme and (unless the supervisor is the custodian) the supervisor of the scheme.
+
+(5) The following apply for the purposes of the date under paragraph (b) of the definition of **relevant date** in subclause (4):
+
+- (a) in the case of a date that is adopted as the first relevant date, the date must be within the first 12 months of this regulation applying to the custodian in respect of the scheme; and
+- (b) the custodian may change the date if—
+  - (i) the period between any 2 dates does not exceed 15 months; and
+  - (ii) the change is notified in writing, within 10 working days after the custodian decides to make the change, to each of the relevant persons; and
+- (c) if the custodian adopts a date in accordance with paragraph (a) or changes the date in accordance with paragraph (b), it need not have a date in a particular calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 87(1): replaced, on 1 December 2015, by [regulation 26(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 87(2): replaced, on 1 December 2015, by [regulation 26(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 87(4): inserted, on 1 December 2015, by [regulation 26(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 87(5): inserted, on 1 December 2015, by [regulation 26(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650044) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293252"></a>
 
@@ -1719,8 +2206,8 @@ The identification of the type of scheme may be selected from a drop-down list o
 
 (1) An assurance engagement referred to in [regulation 87(1)](#DLM6293250) must determine whether, in the auditor’s opinion, there is reasonable assurance that—
 
-- (a) the custodian’s processes, procedures, and controls were suitably designed to meet the objectives in subclause (3) throughout the most recently completed accounting period; and
-- (b) the custodian's processes, procedures, and controls operated effectively throughout that accounting period.
+- (a) the custodian’s processes, procedures, and controls were suitably designed to meet the objectives in subclause (3) throughout the most recently completed relevant period; and
+- (b) the custodian's processes, procedures, and controls operated effectively throughout that relevant period.
 
 (2) Subclause (1)(a) applies in respect of—
 
@@ -1740,6 +2227,16 @@ The identification of the type of scheme may be selected from a drop-down list o
   - (i) complete and accurate; and
   - (ii) provided within the time frames specified in the Act, these regulations, and the governing document:
 - (g) information technology systems and processes are appropriate to allow the custodian to accurately and reliably meet the objectives in paragraphs (a) to (f).
+
+(4) In this regulation, **relevant period**, in relation to a custodian, means a 12-month period ending on the relevant date of the custodian, and if, as a result of the date on which it became a custodian or a change of the relevant date of the custodian, the period ending on that date is longer or shorter than 12 months, that longer or shorter period is a relevant period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 88(1)(a): amended, on 1 December 2015, by [regulation 27(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650050) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 88(1)(b): amended, on 1 December 2015, by [regulation 27(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650050) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 88(4): inserted, on 1 December 2015, by [regulation 27(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650050) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Meetings of scheme participants
 
@@ -2086,11 +2583,20 @@ Every issuer of regulated products must ensure that registers kept by, or on beh
 
 #### 109 Audit of particular register
 
-(1) An audit of a register of regulated products must be carried out every year within 4 months after the issuer's balance date.
+(1) An audit of a register of regulated products must,—
+
+- (a) in the case of managed investment products, be carried out every year within 4 months after the balance date of the registered scheme:
+- (b) in any other case, be carried out every year within 4 months after the issuer's balance date.
 
 (2) The audit must be carried out in accordance with applicable auditing and assurance standards.
 
 (3) The audit must determine whether, in the auditor’s opinion, there is reasonable assurance that the register, in all material respects, correctly contains the information referred to in [section 217](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091241) of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 109(1): replaced, on 1 December 2015, by [regulation 28](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650052) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293296"></a>
 
@@ -4292,6 +4798,26 @@ For the purpose of [section 442(1)(b)](../../../act/public/2013/69-financial-mar
 
 The reports that a DIMS licensee must provide to the FMA after the expiry of each quarter may be combined in a single report.
 
+### Circumstance in which custodian requirements do not apply
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 December 2015, by [regulation 29](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650053) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6680754"></a>
+
+#### 237A Requirements do not apply if money or property held solely for completing transaction or securing obligation
+
+[Section 445](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091654) of the Act does not apply to investor money or investor property if it is held solely for completing a transaction, securing an obligation, or both.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 237A: inserted, on 1 December 2015, by [regulation 29](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650053) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 ### Holding and application of investor funds and property by derivatives issuers
 
 <a id="DLM6293646"></a>
@@ -4409,6 +4935,7 @@ SR 1990/227 rr 3, 4
 
 - (a) is repaid to the investor:
 - (b) is used in the settlement of the derivative with the investor:
+- (ba) is used to acquire a derivative with the issuer in accordance with the investor’s express instructions:
 - (c) is used to meet obligations relating to exchange-traded derivatives and the client agreement authorises the money to be used in this way:
 - (d) is used for authorised hedging activities, but—
   - (i) only if the client agreement authorises the money to be used in this way; and
@@ -4417,7 +4944,19 @@ SR 1990/227 rr 3, 4
 - (f) is paid to a third person in accordance with the investor’s express instructions given after the money is received by the derivatives issuer:
 - (g) is withdrawn in accordance with [regulation 244(4)](#DLM6293676).
 
+(1A) Money referred to in subclause (1) ceases to be derivatives investor money when it ceases to be held on trust under that subclause.
+
+(1B) Subclause (1)(ba) does not include using money to meet any current or future margin or collateral requirement.
+
 (2) In this regulation, **third person** means a person other than the derivatives issuer or any of its associated persons.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 242(1)(ba): inserted, on 1 December 2015, by [regulation 30(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650056) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 242(1A): inserted, on 1 December 2015, by [regulation 30(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650056) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 242(1B): inserted, on 1 December 2015, by [regulation 30(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650056) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293674"></a>
 
@@ -4434,26 +4973,118 @@ SR 1990/227 rr 3, 4
 - (e) is used to pay brokerage or other fees and charges authorised by the client agreement:
 - (f) is disposed of to a third person in accordance with the investor’s express instructions given after the property is received by the derivatives issuer.
 
+(1A) Property referred to in subclause (1) ceases to be derivatives investor property when it ceases to be held on trust under that subclause.
+
 (2) In this regulation, **third person** means a person other than the derivatives issuer or any of its associated persons.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 243(1A): inserted, on 1 December 2015, by [regulation 31](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650057) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293676"></a>
 
 #### 244 Responsibilities of derivatives issuer in event of shortfall
 
-(1) The derivatives issuer must, at least daily, reconcile the derivatives issuer’s records of the amount of derivatives investor money (the **required amount**) with the amount of money in the trust account.
+(1) The derivatives issuer must,—
 
-(2) If, on any day, the required amount exceeds the amount of money in the trust account,—
+- (a) if it carries out authorised hedging activities, carry out an equity-based reconciliation in accordance with [regulation 244A](#DLM6680781); or
+- (b) in any other case, carry out an equity-based reconciliation in accordance with [regulation 244A](#DLM6680781) or a cash-based reconciliation in accordance with [regulation 244B](#DLM6680785).
+
+(2) If, on any day, the required amount exceeds the specified aggregate,—
 
 - (a) the derivatives issuer must immediately deposit in the trust account an amount of money equal to the amount of the shortfall; and
 - (b) the amount deposited is for the purposes of these regulations deemed to be derivatives investor money.
 
-(3) The derivatives issuer may deposit in the trust account amounts of money that it considers reasonable to cover the risk of a shortfall arising at any time (and each amount deposited is for the purposes of these regulations deemed to be derivatives investor money).
+(3) The derivatives issuer may deposit in the trust account amounts of money that it considers reasonable to cover the risk of a shortfall arising at any time.
 
-(4) If the derivatives issuer has deposited money in the trust account under subclause (2) or (3) and the amount of money in the trust account subsequently exceeds the required amount, the derivatives issuer may withdraw from the account an amount up to the amount of the excess.
+(3A) If the derivatives issuer has deposited money in the trust account under subclause (3), that money—
 
-(5) The derivatives issuer must take reasonable steps to ensure that the amount of money in the trust account does not exceed the required amount by more than what is reasonable to cover the risk of a shortfall.
+- (a) does not become derivatives investor money for the purposes of calculating the required amount; but
+- (b) is deemed to be derivatives investor money for all other purposes (subject to [regulation 242(1A)](#DLM6293672)).
 
-(6) In this regulation, a **shortfall** is a difference between the required amount and the amount of money in the trust account.
+(4) If the derivatives issuer has deposited money in the trust account under subclause (2) or (3) and the specified aggregate subsequently exceeds the required amount, the derivatives issuer may withdraw from the account an amount up to the amount of the excess.
+
+(5) The derivatives issuer must take reasonable steps to ensure that the specified aggregate does not exceed the required amount by more than what is reasonable to cover the risk of a shortfall.
+
+(6) In this regulation,—
+
+**required amount**,—
+
+- (a) in relation to a reconciliation under [regulation 244A](#DLM6680781), means the required amount calculated under regulation 244A(2):
+- (b) in relation to a reconciliation under [regulation 244B](#DLM6680785), has the same meaning as in regulation 244B
+
+**shortfall** is the amount by which the required amount exceeds the specified aggregate
+
+**specified aggregate**,—
+
+- (a) in relation to a reconciliation under [regulation 244A](#DLM6680781), means the specified aggregate under regulation 244A(3):
+- (b) in relation to a reconciliation under [regulation 244B](#DLM6680785), has the same meaning as in regulation 244B.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 244(1): replaced, on 1 December 2015, by [regulation 32(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 244(2): amended, on 1 December 2015, by [regulation 32(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 244(3): amended, on 1 December 2015, by [regulation 32(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 244(3A): inserted, on 1 December 2015, by [regulation 32(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 244(4): amended, on 1 December 2015, by [regulation 32(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 244(5): amended, on 1 December 2015, by [regulation 32(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 244(6): replaced, on 1 December 2015, by [regulation 32(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650058) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6680781"></a>
+
+#### 244A Equity-based reconciliation
+
+(1) A derivatives issuer that carries out an equity-based reconciliation must, at least daily, reconcile the derivatives issuer’s records of the required amount with the specified aggregate.
+
+(2) In this regulation, to calculate the required amount the derivatives issuer must take the following steps:
+
+- (a) first, for each investor, the issuer must calculate the sum of the following from its records:
+  - (i) the amount of derivatives investor money in respect of the investor:
+  - (ii) the net realisable value to the investor of derivatives issued by the derivatives issuer to the investor:
+- (b) second, the issuer must disregard the total amounts under paragraph (a) that are negative:
+- (c) third, the issuer must calculate the sum of all of the total amounts under paragraph (a) that are positive (the result being the **required amount**).
+
+(3) In this regulation, the **specified aggregate** is the sum of the following:
+
+- (a) the amount of money in the trust account:
+- (b) the net realisable value to the derivatives issuer of the derivatives held by the derivatives issuer with any hedging counterparty:
+- (c) the net realisable value of the following types of derivatives investor property:
+  - (i) the assets referred to in [regulation 239(5)(a)](#DLM6293663):
+  - (ii) the property referred to in [regulation 239(5)(c)](#DLM6293663):
+- (d) the money held by a hedging counterparty on behalf of the derivatives issuer as a result of the use of derivatives investor money or property in authorised hedging activities under [regulation 242(1)(d)](#DLM6293672) or [243(1)(d)](#DLM6293674).
+
+(4) In this regulation, the **net realisable value** on a particular day is,—
+
+- (a) in the case of a derivative, the fair value of the derivative on that day determined in accordance with GAAP; and
+- (b) in any other case, the net amount that the issuer could reasonably expect to realise on that day for the relevant property.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 244A: inserted, on 1 December 2015, by [regulation 33](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650065) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6680785"></a>
+
+#### 244B Cash-based reconciliation
+
+(1) A derivatives issuer that carries out a cash-based reconciliation must, at least daily, reconcile the derivatives issuer’s records of the required amount with the specified aggregate.
+
+(2) In this regulation,—
+
+**required amount** is the total amount of derivatives investor money in respect of all investors
+
+**specified aggregate** is the amount of money in the trust account.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 244B: inserted, on 1 December 2015, by [regulation 33](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650065) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293679"></a>
 
@@ -4475,10 +5106,16 @@ SR 1990/227 rr 3, 4
 
 - (a) derivatives investor money:
 - (b) derivatives investor property:
-- (c) any money or property held by a hedging counterparty on behalf of the derivatives issuer as a result of the use of derivatives investor money or property in authorised hedging activities under [regulation 242(1)(d)](#DLM6293672) or [243(1)(d)](#DLM6293674):
+- (c) any money or property held by a hedging counterparty on behalf of the derivatives issuer as a result of the use of derivatives investor money or property in authorised hedging activities under [regulation 242(1)(d)](#DLM6293672) or [243(1)(d)](#DLM6293674) (less any obligations owed by the derivatives issuer to the hedging counterparty that have arisen from this use):
 - (d) any obligations owed by a hedging counterparty to the derivatives issuer that have arisen from the use of derivatives investor money under [regulation 242(1)(d)](#DLM6293672) or the use of derivatives investor property under [regulation 243(1)(d)](#DLM6293674).
 
 (2) The trustee of a trust created under subclause (1) is a person appointed by the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 246(1)(c): amended, on 1 December 2015, by [regulation 34](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650075) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293681"></a>
 
@@ -4757,9 +5394,18 @@ SR 2008/153 [r 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) A person must not, except in accordance with subclause (2), distribute an advertisement of the offer or intended offer on or before the day on which the offer is first made in New Zealand.
 
-(2) A person may distribute an advertisement of the offer or intended offer if the person complies with section 734 or 1018A of the Corporations Act 2001 (Aust).
+(2) A person may distribute an advertisement of the offer or intended offer if the person complies with either of the following (subject to any Australian exemption or declaration):
+
+- (a) section 734 or 1018A of the Corporations Act 2001 (Aust) and any regulations made under that Act that relate to those provisions; or
+- (b) any legislation enacted or made in substitution for those sections or regulations (whether with or without modification).
 
 (3) Subclause (1) applies in relation to an offer by an Australian offeror only if the advertisement is authorised or instigated by, or on behalf of, the Australian offeror or an associated person of the Australian offeror.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 264(2): replaced, on 1 December 2015, by [regulation 35](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650076) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293740"></a>
 
@@ -5004,7 +5650,13 @@ SR 2008/153 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <a id="DLM6293757"></a>
 
-### Subpart 4 Prescribed rate of interest, status of PDS, and other miscellaneous matters
+### Subpart 4 Miscellaneous matters
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: amended, on 1 December 2015, by [regulation 36](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650077) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293758"></a>
 
@@ -5042,6 +5694,59 @@ The prescribed rate of interest under [sections 36(1)(b) and (2)(c)](../../../ac
 
 (3) *See* [clause 3(1)(h)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092501) of Schedule 2 of the Act.
 
+<a id="DLM6680799"></a>
+
+#### 280A Notices or other documents given, provided, or served by FMA
+
+(1) Any notice or other document that the FMA may or must give to, provide to, or serve on any person under the Act is sufficiently given, provided, or served if it is—
+
+- (a) in writing; and
+- (b) signed by 1 or more of the members of the FMA or by any person purporting to act with the authority of the FMA; and
+- (c) sent, provided, or served in accordance with [regulation 280B](#DLM6681000).
+
+(2) This regulation and [regulation 280B](#DLM6681000) do not apply—
+
+- (a) to a requirement to give, provide, or serve any notice or other document in any proceeding in a court; or
+- (b) if the Act or these regulations provide for the notice or other document to be given, provided, or served in a particular manner.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 280A: inserted, on 1 December 2015, by [regulation 37](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650078) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6681000"></a>
+
+#### 280B How FMA notices or other documents are given, provided, or served
+
+(1) Any notice or other document required or authorised under the Act to be given to, provided to, or served on any person by the FMA may—
+
+- (a) be given, provided, or served on an individual—
+  - (i) by delivering it personally or by an agent (such as a courier) to the person; or
+  - (ii) by sending it by post addressed to the person at the person's usual or last known place of residence or business; or
+  - (iii) by sending it by fax or email to the person's fax number or email address provided by the person for the purpose; or
+  - (iv) in any other manner that a District Court Judge directs:
+- (b) be given to, provided to, or served on a company, within the meaning of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), in a manner provided for in [section 388](../../../act/public/1993/105-companies-act-1993.md#DLM323273) of that Act:
+- (c) be given to, provided to, or served on an overseas company in a manner provided for in [section 390](../../../act/public/1993/105-companies-act-1993.md#DLM323275) of the Companies Act 1993:
+- (d) be given to, provided to, or served on any other body corporate in a manner in which it could be served if the body corporate were a company within the meaning of the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569).
+
+(2) In the absence of proof to the contrary, a notice, document, or notification sent to a person in accordance with—
+
+- (a) subclause (1)(a)(ii) must be treated as having been given to, provided to, or served on the person when it would have been delivered in the ordinary course of post; and, in proving the delivery, it is sufficient to prove that the letter was properly addressed and posted:
+- (b) subclause (1)(a)(iii) must be treated as having been given to, provided to, or served on the person on the second working day after the day on which it is sent.
+
+(3) [Section 392](../../../act/public/1993/105-companies-act-1993.md#DLM323277) of the Companies Act 1993 applies for the purposes of subclause (1)(b) to (d).
+
+(4) If a person is absent from New Zealand, a notice given to, provided to, or served on the person's agent in New Zealand in accordance with subclause (1) must be treated as having been given to, provided to, or served on the person.
+
+(5) If a person has died, the notice may be given, provided, or served, in accordance with subclause (1), on his or her personal representative.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 280B: inserted, on 1 December 2015, by [regulation 37](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650078) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293760"></a>
 
 #### 281 Revocation of Financial Markets Conduct (Phase 1) Regulations 2014
@@ -5062,7 +5767,16 @@ The [Financial Markets Conduct (Phase 1) Regulations 2014](https://github.com/jo
 
 #### 1 Overview
 
-This schedule provides for transitional, savings, and related provisions relating to the enactment of the Act.
+This schedule provides for transitional, savings, and related provisions relating to—
+
+- (a) the enactment of the Act; and
+- (b) amendments made to these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1: replaced, on 1 December 2015, by [regulation 38(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649712) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293763"></a>
 
@@ -5498,6 +6212,7 @@ The prescribed date for the purposes of [clause 57(1)(a)](../../../act/public/20
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 17(1): ceased to apply, on 1 December 2015, by clause 17(2).
 - Schedule 1 clause 17(6): ceased to apply, on 1 March 2015, by clause 17(7).
 
 </details>
@@ -5734,6 +6449,57 @@ During the transitional period, in [section 474(1)(a)](../../../act/public/2013/
 - (d) paragraph (a) of the definition of **specified non-KiwiSaver scheme** or **scheme** in [regulation 10(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005 must be treated as including a reference to a pre-transition superannuation scheme:
 - (e) the definition of **non-KiwiSaver scheme** in [regulation 8B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) of the Social Security (Temporary Additional Support) Regulations 2005 must be treated as including a reference to a pre-transition superannuation scheme.
 
+<a id="DLM6681801"></a>
+
+## Part 2 Transitional provisions relating to Financial Markets Conduct Amendment Regulations 2015
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 December 2015, by [regulation 38(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649712) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6681802"></a>
+
+#### 31 Certain requirements need not be complied with before 1 December 2016
+
+**Fund updates for multi-fund investment options and life cycle stages**
+
+(1) A manager may, during the transition period, comply with these regulations as if the following were not in force:
+
+- (a) [regulations 18(1) and (2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017), [19](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650017), [20](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650018), and [41(1), (4), (7) to (10), (12), and (13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the 2015 regulations:
+- (b) [regulation 41(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the 2015 regulations (to the extent that it relates to [clause 24(3)](#DLM6294229) of Schedule 4).
+
+**Certain other fund update requirements**
+
+(2) A manager may, during the transition period, comply with these regulations as if [regulation 41(24), (26), (28), and (31) to (33)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the 2015 regulations were not in force.
+
+**Ongoing confirmation information for derivatives**
+
+(3) A derivatives issuer may, during the transition period, comply with these regulations as if [regulation 25](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649019) of the 2015 regulations were not in force.
+
+**Investment proposal for DIMS**
+
+(4) A provider may, during the transition period, comply with these regulations as if [regulation 46(1) and (2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the 2015 regulations were not in force.
+
+**Responsibilities of derivatives issuers in event of shortfall**
+
+(5) During the period from the beginning of 1 December 2015 until the close of 30 November 2016, [regulations 244 to 244B](#DLM6293676) do not apply to a derivatives issuer if the derivatives issuer complies with the conditions in [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/120-financial-markets-conduct-derivatives-issuersresponsibilities-in-event-of.md) of the Financial Markets Conduct (Derivatives Issuers—Responsibilities in Event of Shortfall) Exemption Notice 2015 (applied with all necessary modifications as if that clause were still in force).
+
+**Interpretation**
+
+(6) In this regulation,—
+
+**2015 regulations** means the [Financial Markets Conduct Amendment Regulations 2015](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649715)
+
+**transition period** means the period from the beginning of 17 December 2015 until the close of 30 November 2016.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 31: inserted, on 1 December 2015, by [regulation 38(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649712) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293903"></a>
 
 ## Schedule 2 Debt securities
@@ -5768,6 +6534,21 @@ During the transitional period, in [section 474(1)(a)](../../../act/public/2013/
 
 - (a) the requirements relating to interest or the interest rate apply in relation to dividends or the dividend rate under those shares; and
 - (b) the PDS or register entry may refer to dividends or the dividend rate rather than interest or the interest rate.
+
+(4) If the debt securities are offered for the purposes of a managed investment scheme, the following apply (unless the context otherwise requires) with all necessary modifications:
+
+- (a) a reference in this schedule to the issuing group must be treated as a reference to the scheme and all subsidiaries of the scheme at the date of the PDS (and the scheme and those subsidiaries must be treated as members of the issuing group); and
+- (b) a reference in this schedule to the liquidation of the issuer must be treated as a reference to the winding up of the scheme; and
+- (c) a reference in this schedule to the issuer’s liabilities, assets, equity, financial position, performance, or balance date must be treated as a reference to the scheme’s liabilities, assets, equity, financial position, performance, or balance date; and
+- (d) a reference in this schedule to the issuer’s credit rating must be treated as a reference to the scheme’s credit rating; and
+- (e) a reference to the issuer in [clause 37(4)](#DLM6293966), [38](#DLM6293968), [39(6)](#DLM6293969), or [48(2)(a)](#DLM6293988) must be treated as a reference to the scheme; and
+- (f) a reference to the issuer in [clause 58](#DLM6294003) must treated as a reference to both the issuer and the scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 1(4): inserted, on 1 December 2015, by [regulation 39(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293919"></a>
 
@@ -5887,9 +6668,22 @@ What is \[*name of issuer*\]’s credit rating?/What is \[*name of issuer’s ho
 
 #### 6 What is this?
 
-The KIS must contain a statement in the following form:
+(1) The KIS must contain a statement in the following form:
 
 This is an offer of \[*name of financial products*\]. \[*Name of financial products*\] are debt securities issued by \[*name of issuer*\]. You give \[*name of issuer*\] money, and in return \[*name of issuer*\] promises to pay you interest and repay the money at the end of the term. If \[*name of issuer*\] runs into financial trouble, you might lose some or all of the money you invested.
+
+(2) In the case of convertibles, the statement in subclause (1) must be modified with the effect that the statement—
+
+- (a) identifies the debt securities as being convertible; and
+- (b) includes the name of the new products and the name of the issuer of the new products; and
+- (c) briefly specifies how or when the conversion may or will occur (for example, at the investor’s option, at the issuer’s option, on a specified date, or on the occurrence of a particular event); and
+- (d) briefly specifies how the conversion will affect the form of returns.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 6(2): inserted, on 1 December 2015, by [regulation 39(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293928"></a>
 
@@ -5913,7 +6707,7 @@ The KIS must contain a brief description of the purpose of the offer (including 
 
 #### 9 Key terms of the offer
 
-The KIS must contain the key terms of the offer briefly summarised in a table, including—
+(1) The KIS must contain the key terms of the offer briefly summarised in a table, including—
 
 - (a) a brief description of the debt securities (for example, an unsecured, unsubordinated bond); and
 - (b) a brief description of the term of the debt securities; and
@@ -5924,6 +6718,18 @@ The KIS must contain the key terms of the offer briefly summarised in a table, i
 - (e) the dates on which, or frequency with which, the interest from the debt securities will be due and paid; and
 - (f) if a holder of the debt securities will or may be liable to make further payments or to pay fees or charges relating to those securities, a brief description of the nature of that liability or of those fees or charges; and
 - (g) if the issuer has the right to extend the time for payment of the principal or interest, or to reduce or cancel the principal or interest, under the debt securities, a statement to that effect and a reference to the section of the PDS where more information on that matter can be found.
+
+(2) In the case of convertibles, the table must also include a brief description of—
+
+- (a) the new products; and
+- (b) the circumstances in which the conversion may or will occur; and
+- (c) the terms of the conversion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 9(2): inserted, on 1 December 2015, by [regulation 39(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293931"></a>
 
@@ -5957,6 +6763,18 @@ The KIS must—
 (4) If the debt securities are not transferable and have a term of 1 year or more, the KIS must include a statement to the following effect:
 
 These \[*name of financial products*\] cannot be sold to anyone else.
+
+(5) In the case of convertibles, the statement in subclause (2) must be modified with the effect that the statement also—
+
+- (a) states whether or not the new products are quoted or approved for trading, or the issuer intends that those products will be quoted or approved for trading, on a market licensed in New Zealand or on another established market; and
+- (b) if the issuer does not intend that the new products will be quoted or approved for trading on an established market, includes a statement that the investor may not be able to sell those new products; and
+- (c) if the new products cannot be sold or transferred, includes a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 11(5): inserted, on 1 December 2015, by [regulation 39(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293933"></a>
 
@@ -6010,6 +6828,20 @@ The interest rate for these \[*name of financial products*\] should also reflect
 (3) The KIS must include a statement in the following form after the statement in subclause (1):
 
 This summary does not cover all of the risks of investing in \[*name of financial products*\]. You should also read \[*references to section 8 of the PDS (risks of investing) and to other places in the PDS that describe risk factors (for example, the key features of the product)*\].
+
+(4) In the case of convertibles where the new products are equity securities, the KIS must include a statement in the following form after the statement in subclause (1) and before the statement in subclause (3):
+
+If/When\* these \[*name of financial products*\] convert into shares, these risks will change significantly. You should consider whether the degree of uncertainty about \[*name of issuing group*\]’s future performance and returns is suitable for you.
+
+|  |
+| --- |
+| \*Select one. |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 15(4): inserted, on 1 December 2015, by [regulation 39(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293937"></a>
 
@@ -6144,7 +6976,7 @@ After the KIS and the table of contents, the PDS may include a letter from the c
 
 #### 23 Comparable pricing
 
-(1) The purpose of this clause is to enable information to be provided that investors may use to assess the risk premium of the debt securities (by comparing information about the debt securities with market pricing information).
+(1) The purpose of this clause is to enable information to be provided to assist investors to assess whether the returns offered under the debt securities adequately compensate for the risks of investing (by comparing the risk premium offered with market pricing information).
 
 (2) The PDS may, under the table referred to in [clause 22](#DLM6293946), include either or both of the following:
 
@@ -6158,6 +6990,12 @@ After the KIS and the table of contents, the PDS may include a letter from the c
 
 - (a) subclause (2)(a) must be accompanied by information to assist investors to use the diagram:
 - (b) subclause (2)(b) must be accompanied by information about the debt securities to assist investors to use the tool.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 23(1): replaced, on 1 December 2015, by [regulation 39(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### \[*Name of issuing group*\] and what it does
 
@@ -6300,6 +7138,20 @@ After the KIS and the table of contents, the PDS may include a letter from the c
 
 (5) If, in relation to subclause (2)(b), the issuer reasonably considers that information about the liabilities and equity of the issuing group provides more useful information to investors about the ranking of the debt securities (as compared to information about the issuer’s liabilities and equity), information about the liabilities and equity of the issuing group may replace or be added to the information required by subclause (2)(b) and [clause 31](#DLM6293959) (and, in that case, references to the issuer’s liabilities, equity, or financial position must be treated as references to the issuing group’s liabilities, equity, or financial position).
 
+(6) In the case of convertibles, the following apply:
+
+- (a) if the new products are of the same class as financial products that are quoted at the time of the offer, the PDS must include a statement that those products are already quoted:
+- (b) if the new products are equity securities that are not quoted at the time of the offer, the PDS must include a description of the key features of the equity securities (to the extent that those features are not already disclosed in section 3 of the PDS (terms of the offer) and are not features that apply to ordinary shares in a company generally).
+
+(7) The description under subclause (6)(b) must be sufficient to make it clear why a feature is of significance to investors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 30(6): inserted, on 1 December 2015, by [regulation 39(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 30(7): inserted, on 1 December 2015, by [regulation 39(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293959"></a>
 
 #### 31 Diagram showing ranking of debt securities
@@ -6436,8 +7288,25 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
 
 (5) If this subclause applies, either or both of the following paragraphs must be complied with:
 
-- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (i) and (k) for the business, subsidiary, or body corporate for a relevant period if it was not part of the issuing group for any part of that period (but this paragraph does not require information for a relevant period after it ceased to be a part of the issuing group):
+- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (i) and (k) for the business, subsidiary, or body corporate for each period referred to in subclause (6) if it was not part of the issuing group for the whole of that period (but this paragraph does not require information for such a period after it ceased to be a part of the issuing group):
 - (b) pro forma financial information relating to the matters in subclause (1) that is prepared as if the business, subsidiary, or body corporate were a part of the issuing group for each of the relevant periods must be substituted for financial information referred to in subclause (1).
+
+(6) For the purposes of subclause (5)(a), the periods are, in respect of a business, subsidiary, or body corporate (**A**),—
+
+- (a) A’s most recently completed accounting period before the date of the PDS:
+- (b) A’s accounting period that immediately precedes the period referred to in paragraph (a):
+- (c) A’s accounting period that immediately precedes the period referred to in paragraph (b):
+- (d) if the period referred to in paragraph (a) ended more than 9 months before the date of the PDS and A became or will become part of the issuing group during or after the issuing group’s most recent period, an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months).
+
+(7) Despite subclauses (5)(a) and (6), information is not required under subclause (5)(a) for an accounting period of A if it ends before the start of the first relevant period for which information is included under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 37(5)(a): replaced, on 1 December 2015, by [regulation 39(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 37(6): inserted, on 1 December 2015, by [regulation 39(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 37(7): inserted, on 1 December 2015, by [regulation 39(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293968"></a>
 
@@ -6497,7 +7366,8 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
   - (i) identify any information derived from financial statements or other information that has not been prepared in accordance with GAAP; and
   - (ii) briefly describe the basis on which pro forma information has been prepared; and
   - (iii) refer to where information on the principal assumptions on which the pro forma financial information is based can be obtained on the offer register; and
-  - (iv) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register.
+  - (iv) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register:
+- (j) if [clause 37(5)](#DLM6293966) applies in respect of a business, subsidiary, or body corporate (**A**) and information is provided under clause 37(5)(b), A must be treated as being a member of the issuing group for the purposes of paragraph (a) of the definition of relevant period in [clause 1(1)](#DLM6293904).
 
 (2) If a PDS includes a non-GAAP profit measure, the PDS must—
 
@@ -6522,6 +7392,12 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
 **non-GAAP financial measure** means a numerical measure of an issuer's or issuing group’s historical or future financial performance, financial position, or cash flows that is used as an alternative to, or to supplement, a GAAP financial measure
 
 **non-GAAP profit measure** means a non-GAAP financial measure that is used as an alternative to, or to supplement, net profit after tax.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 39(1)(j): inserted, on 1 December 2015, by [regulation 39(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293978"></a>
 
@@ -6625,6 +7501,21 @@ If the PDS is a continuous issue PDS, the following apply:
 
 - (a) the risk that the issuer becomes insolvent and is unable to meet its obligations under the debt securities; and
 - (b) if the investor wishes to sell the debt securities before maturity, the risk that the investor is unable to find a buyer or that the amount received is less than the principal amount paid for the debt securities.
+
+(3) In the case of convertibles, the PDS must—
+
+- (a) include a statement to the effect that if or when the debt securities convert into other financial products, the risks will change significantly; and
+- (b) identify the following general risks if the new products are equity securities:
+  - (i) that an investor may receive a return only if dividends are paid or the issuer increases in value and the investor is able to sell his or her equity securities at a higher price than the investor paid for the convertibles:
+  - (ii) that the price of the equity securities may go up or down:
+  - (iii) that if the issuer of the equity securities runs into financial difficulties and is wound up, an investor will be paid only after all creditors and, if applicable, holders of preference shares have been paid:
+  - (iv) that an investor may lose some or all of his or her investment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 48(3): inserted, on 1 December 2015, by [regulation 39(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293989"></a>
 
@@ -6796,6 +7687,93 @@ The PDS—
 
 (2) The contact details must include an address and a business telephone number.
 
+<a id="DLM6682019"></a>
+
+## Part 1A Modifications for simplified disclosure PDS
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1A: inserted, on 1 December 2015, by [regulation 39(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682020"></a>
+
+#### 62A Application
+
+(1) This Part applies to a simplified disclosure PDS for a simplified disclosure offer of debt securities.
+
+(2) *See* [regulation 22(2)(b)(i)](#DLM6293110), which refers to the information requirements in [Part 1](#DLM6293922) of this schedule being modified by this Part in the case of a simplified disclosure PDS.
+
+(3) [Part 1](#DLM6293922) of this schedule as modified by this Part applies with all other modifications that are necessary to ensure that the PDS is consistent with the modifications made by this Part.
+
+(4) If, under this Part, a PDS is not required to contain certain information, the issuer may nevertheless elect to include that information in the PDS (in whole or in part).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 62A: inserted, on 1 December 2015, by [regulation 39(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682021"></a>
+
+#### 62B PDS sections
+
+(1) This clause modifies [clauses 4](#DLM6293924), [24 to 26](#DLM6293949), and [35 to 46](#DLM6293964).
+
+(2) The PDS is not required to have—
+
+- (a) a section headed “\[*Name of issuing group*\] and what it does” (and, accordingly, [clauses 24 to 26](#DLM6293949) do not apply):
+- (b) a section headed “\[*Name of issuing group*\]’s financial information” (and, accordingly, [clauses 35 to 46](#DLM6293964) do not apply).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 62B: inserted, on 1 December 2015, by [regulation 39(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682022"></a>
+
+#### 62C Key information summary
+
+(1) This clause modifies [clauses 5 and 14](#DLM6293926).
+
+(2) The KIS is not required to have a section headed “Where you can find \[*name of issuing group*\]’s financial information” (and, accordingly, [clause 14](#DLM6293935) does not apply).
+
+(3) The KIS must have, as the last section of the KIS, a section headed “Where you can find other market information about \[*name of issuer*\]”.
+
+(4) The section referred to in subclause (3) must include—
+
+- (a) a statement that short-form disclosure is being used for the offer; and
+- (b) a statement of the reasons why short-form disclosure may be made (for example, because the debt securities being offered rank equally with, or in priority to, quoted financial products of the issuer); and
+- (c) a brief description of the existing quoted financial products referred to in [regulation 49G(2)](#DLM6679218); and
+- (d) a statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a licensed market operator for the purpose of that information being made available to participants in the market; and
+- (e) if the existing quoted financial products referred to in [regulation 49G(2)](#DLM6679218) are debt securities, a statement to the effect that investors should look at the market price of the quoted debt securities of the issuer in order to find out how the market assesses the returns and risk premium for those debt securities; and
+- (f) the URL of the issuer’s page on the licensed market operator’s Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 62C: inserted, on 1 December 2015, by [regulation 39(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682023"></a>
+
+#### 62D Diagram showing ranking of debt securities
+
+(1) This clause modifies [clauses 30(2)(b)](#DLM6293958) and [31](#DLM6293959).
+
+(2) If the existing quoted financial products referred to in [regulation 49G(2)](#DLM6679218) are—
+
+- (a) debt securities, the diagram under [clause 30(2)(b)](#DLM6293958) must also indicate which class referred to in [clause 31(1)(a)](#DLM6293959) those products fall within:
+- (b) equity securities, the reference to the total amount of the issuer’s equity in the diagram under [clause 30(2)(b)](#DLM6293958) must also include a statement to the effect that the amount includes an amount in relation to those quoted equity securities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 62D: inserted, on 1 December 2015, by [regulation 39(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294010"></a>
 
 ## Part 2 Register entry for debt securities when PDS is lodged
@@ -6828,11 +7806,12 @@ The PDS—
   - (ii) a link to or URL for the page of the Internet site maintained by the licensed market operator that relates to the debt securities or the issuer (if a link or URL is known by the issuer at the date of the PDS):
 - (j) the intended dates on which the offer opens and, if applicable, closes:
 - (k) if the PDS is a continuous issue PDS, confirmation of the fact that the debt securities are continuously offered:
+- (ka) if the offer is a simplified disclosure offer, confirmation (if applicable) that short-form disclosure is being used for the offer:
 - (l) a statement of the credit rating included in the diagram under [clause 16](#DLM6293937) (if any), the name of the approved rating agency, and the date of that rating:
 - (m) if there is a minimum amount that an investor who applies for the debt securities is required to invest, a statement of the minimum amount:
 - (n) if the debt securities will not be issued or transferred unless a minimum amount is raised, a statement of the minimum amount:
 - (o) if the debt securities are not transferable or there are restrictions on the right to transfer, confirmation of that fact:
-- (p) if a debt security is or may become convertible into a financial product of another kind, confirmation of that fact:
+- (p) if a debt security is or may become convertible into a financial product of another kind, confirmation of that fact and a brief description of the new product:
 - (q) if the offer is made in reliance on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act, confirmation of that fact and the name of the exemption notice:
 - (r) if a declaration under [subpart 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091826) of Part 9 of the Act applies to the debt securities, confirmation of that fact:
 - (s) if the offer is made under [subpart 3](#DLM6293753) of Part 9 of these regulations (mutual recognition), confirmation of that fact:
@@ -6843,6 +7822,13 @@ The PDS—
 - (a) a restriction in connection with a lien that the issuer has over a debt security:
 - (b) a restriction to prevent a product holder from having less than a minimum holding:
 - (c) a restriction that is otherwise expressly permitted by the market rules of a licensed market on which the debt security is quoted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 63(1)(ka): inserted, on 1 December 2015, by [regulation 39(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 63(1)(p): amended, on 1 December 2015, by [regulation 39(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294012"></a>
 
@@ -6880,6 +7866,14 @@ The PDS—
 - (b) disclose each material adjustment; and
 - (c) include explanatory notes about those adjustments if those notes are necessary or desirable in order to explain the tabular information.
 
+(7) This clause does not apply if the offer is a simplified disclosure offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 64(7): inserted, on 1 December 2015, by [regulation 39(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294013"></a>
 
 #### 65 Information about guarantees, credit rating, material contracts, and issue expenses to be lodged on register entry
@@ -6915,9 +7909,17 @@ The PDS—
 - (a) all of the key terms of the contract (including the terms that are material information) are summarised or otherwise disclosed in the PDS; or
 - (b) it is entered into in the ordinary course of business of a member of the issuing group.
 
+(3A) Subclause (1)(c) does not apply if the offer is a simplified disclosure offer.
+
 (4) Subclause (1)(d) to (f) does not apply to a continuous issue PDS.
 
 (5) In subclause (1)(d), **relevant person** means the issuer, an offeror, or an associated person of an issuer or offeror.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 65(3A): inserted, on 1 December 2015, by [regulation 39(16)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294015"></a>
 
@@ -7127,6 +8129,19 @@ If \[*name of issuer*\] runs into financial difficulties and is wound up, you wi
 
 You could receive a return reflecting the performance of \[*name of issuer*\] through \[*specify mechanism for receiving returns (for example, rebates)*\].
 
+(3) In the case of convertibles, the statement in subclause (1) must be modified with the effect that the statement—
+
+- (a) identifies the equity securities as being convertible; and
+- (b) includes the name of the new products and the name of the issuer of the new products; and
+- (c) briefly specifies how or when the conversion may or will occur (for example, at the investor’s option, at the issuer’s option, on a specified date, or on the occurrence of a particular event); and
+- (d) briefly specifies how the conversion will affect the form of returns.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 5(3): inserted, on 1 December 2015, by [regulation 40(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294062"></a>
 
 #### 6 About \[*name of issuing group*\]
@@ -7168,6 +8183,18 @@ The KIS must contain a brief description of the purpose of the offer (including 
 
 (5) Subclause (1)(d) does not apply to a continuous issue PDS.
 
+(6) In the case of convertibles, the table in subclause (1) must also include a brief description of—
+
+- (a) the new products; and
+- (b) the circumstances in which the conversion may or will occur; and
+- (c) the terms of the conversion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8(6): inserted, on 1 December 2015, by [regulation 40(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294067"></a>
 
 #### 9 How pricing of \[*name of financial products*\] is fixed
@@ -7190,6 +8217,18 @@ The KIS must contain a brief description of the purpose of the offer (including 
 (2) For the purposes of subclause (1)(a), if the issuer intends that the equity securities will be approved for trading on an overseas market (as well as being quoted on a licensed market), the statement in that paragraph may be amended to refer to the name of the overseas market as well as the name of the licensed market.
 
 (3) The KIS must contain a description of the ability to redeem the equity securities (if any).
+
+(4) In the case of convertibles, the statement in subclause (1) must be modified with the effect that the statement also—
+
+- (a) states whether or not the new products are quoted or approved for trading, or the issuer intends that those products will be quoted or approved for trading, on a market licensed in New Zealand or on another established market; and
+- (b) if the issuer does not intend that the new products will be quoted or approved for trading on an established market, includes a statement that the investor may not be able to sell those new products; and
+- (c) if the new products cannot be sold or transferred, includes a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 10(4): inserted, on 1 December 2015, by [regulation 40(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294069"></a>
 
@@ -7563,6 +8602,20 @@ The PDS must describe—
 - (a) the information under subclause (3)(a) may be incorporated by reference; and
 - (b) the information under subclause (3)(a) must be included in the offer register if the information is incorporated by reference under paragraph (a).
 
+(6) In the case of convertibles, the following apply:
+
+- (a) if the new products are of the same class as financial products that are quoted at the time of the offer, the PDS must include a statement that those products are already quoted:
+- (b) if the new products are equity securities that are not quoted at the time of the offer, the PDS must include a description of the key features of the new products (to the extent that those features are not already disclosed in section 5 of the PDS (terms of the offer) and are not features that apply to ordinary shares in a company generally).
+
+(7) The description under subclause (6)(b) must be sufficient to make it clear why a feature is of significance to investors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 32(6): inserted, on 1 December 2015, by [regulation 40(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 32(7): inserted, on 1 December 2015, by [regulation 40(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 ### \[*Name of issuing group*\]'s financial information
 
 <a id="DLM6294104"></a>
@@ -7606,10 +8659,27 @@ These tables provide key financial information about \[*name of issuing group*\]
 
 (3) If this subclause applies, either or both of the following paragraphs must be complied with:
 
-- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (c) and (e) to (i) for the business, subsidiary, or body corporate for a relevant period if it was not part of the issuing group for any part of that period (but this paragraph does not require information for a relevant period after it ceased to be a part of the issuing group):
+- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (c) and (e) to (i) for the business, subsidiary, or body corporate for each period referred to in subclause (5) if it was not part of the issuing group for the whole of that period (but this paragraph does not require information for such a period after it ceased to be a part of the issuing group):
 - (b) pro forma financial information in relation to the matters in subclause (1) that is prepared as if the business, subsidiary, or body corporate were a part of the issuing group for each of the relevant periods must be substituted for financial information referred to in subclause (1) (*see* [clause 39(l) and (m)](#DLM6294115)).
 
 (4) In this clause, **equity securities** means any equity securities (and not only those being offered under the PDS).
+
+(5) For the purposes of subclause (3)(a), the periods are, in respect of a business, subsidiary, or body corporate (**A**),—
+
+- (a) A’s most recently completed accounting period before the date of the PDS:
+- (b) A’s accounting period that immediately precedes the period referred to in paragraph (a):
+- (c) A’s accounting period that immediately precedes the period referred to in paragraph (b):
+- (d) if the period referred to in paragraph (a) ended more than 9 months before the date of the PDS and A became or will become part of the issuing group during or after the issuing group’s most recent period, an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months).
+
+(6) Despite subclauses (3)(a) and (5), information is not required under subclause (3)(a) for an accounting period of A if it ends before the start of the first relevant period for which information is included under subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 35(3)(a): replaced, on 1 December 2015, by [regulation 40(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 35(5): inserted, on 1 December 2015, by [regulation 40(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 35(6): inserted, on 1 December 2015, by [regulation 40(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294109"></a>
 
@@ -7696,7 +8766,7 @@ Implied enterprise value (**EV**) is a measure of the total value of the busines
 - (c) price/earnings per equity security (where earnings is as determined in accordance with GAAP):
 - (d) implied enterprise value/EBITDA:
 - (e) implied dividend yield-cash (being the dividend per equity security divided by its price):
-- (f) implied dividend yield-net (being the implied dividend yield-cash adjusted for imputation credits, and other tax credits, expected to be attached to the dividend).
+- (f) implied dividend yield-gross (being the implied dividend yield-cash adjusted for imputation credits, and other tax credits, expected to be attached to the dividend).
 
 (3) For the purposes of subclause (2)(c), (e), and (f),—
 
@@ -7708,6 +8778,12 @@ Implied enterprise value (**EV**) is a measure of the total value of the busines
 - (a) the implied enterprise value must be calculated in accordance with [clause 36](#DLM6294109) (applied with all necessary modifications):
 - (b) EBITDA is net profit after tax plus interest, tax, depreciation, and amortisation as each of those items is determined in accordance with GAAP:
 - (c) if, in accordance with [clause 39(f) or (g)](#DLM6294115), other financial information is substituted for EBITDA in table 1, financial information of that kind must be used (rather than EBITDA).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 38(2)(f): amended, on 1 December 2015, by [regulation 40(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294115"></a>
 
@@ -7745,7 +8821,14 @@ The following rules apply to information that is prepared under [clauses 35](#DL
   - (i) identify any information derived from financial statements or other information that has not been prepared in accordance with GAAP; and
   - (ii) briefly describe the basis on which pro forma information has been prepared; and
   - (iii) refer to where information about the principal assumptions on which the pro forma financial information is based can be obtained on the offer register; and
-  - (iv) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register.
+  - (iv) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register:
+- (n) if [clause 35(3)](#DLM6294106) applies in respect of a business, subsidiary, or body corporate (**A**) and information is provided under clause 35(3)(b), A must be treated as being a member of the issuing group for the purposes of paragraph (a) of the definition of relevant period in [clause 1(1)](#DLM6294021).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 39(n): inserted, on 1 December 2015, by [regulation 40(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294116"></a>
 
@@ -7880,6 +8963,96 @@ The PDS—
 
 (2) The contact details must include an address and a business telephone number.
 
+<a id="DLM6682059"></a>
+
+## Part 1A Modifications for simplified disclosure PDS
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 Part 1A: inserted, on 1 December 2015, by [regulation 40(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682060"></a>
+
+#### 51A Application
+
+(1) This Part applies to a simplified disclosure PDS for a simplified disclosure offer of equity securities.
+
+(2) *See* [regulation 23(1A)(a)](#DLM6293111), which refers to the information requirements in [Part 1](#DLM6294055) of this schedule being modified by this Part in the case of a simplified disclosure PDS.
+
+(3) [Part 1](#DLM6294055) of this schedule as modified by this Part applies with all other modifications that are necessary to ensure that the PDS is consistent with the modifications made by this Part.
+
+(4) If, under this Part, a PDS is not required to contain certain information, the issuer may nevertheless elect to include that information in the PDS (in whole or in part).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 51A: inserted, on 1 December 2015, by [regulation 40(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682061"></a>
+
+#### 51B PDS sections
+
+(1) This clause modifies [clauses 3](#DLM6294057), [16 to 24](#DLM6294075), and [33 to 43](#DLM6294104).
+
+(2) The PDS is not required to have—
+
+- (a) a section headed “\[*Name of issuing group*\] and what it does” (and, accordingly, [clauses 16 to 24](#DLM6294075) do not apply):
+- (b) a section headed “\[*Name of issuing group*\]’s financial information” (and, accordingly, [clauses 33 to 40](#DLM6294104) do not apply):
+- (c) a section headed “Risks to \[*name of issuing group*\]’s business and plans” (and, accordingly, [clauses 41 to 43](#DLM6294118) do not apply).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 51B: inserted, on 1 December 2015, by [regulation 40(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682062"></a>
+
+#### 51C Key information summary
+
+(1) This clause modifies [clauses 4](#DLM6294059) and [11 to 13](#DLM6294069).
+
+(2) The KIS is not required to have—
+
+- (a) a section headed “Key drivers of returns” (and, accordingly, [clause 11](#DLM6294069) does not apply):
+- (b) a section headed “Key risks affecting this investment” (and, accordingly, [clause 12](#DLM6294070) does not apply):
+- (c) a section headed “Where you can find \[*name of issuing group*\]’s financial information” (and, accordingly, [clause 13](#DLM6294071) does not apply).
+
+(3) The KIS must have, as the last section of the KIS, a section headed “Where you can find other market information about \[*name of issuer*\]”.
+
+(4) The section referred to in subclause (3) must include—
+
+- (a) a statement that short-form disclosure is being used for the offer; and
+- (b) a statement of the reasons why short-form disclosure may be made (for example, because the equity securities being offered rank equally with, or in priority to, quoted financial products of the issuer); and
+- (c) a brief description of the existing quoted financial products referred to in [regulation 49G(2)](#DLM6679218); and
+- (d) a statement to the effect that the issuer is subject to a disclosure obligation that requires it to notify certain material information to a licensed market operator for the purpose of that information being made available to participants in the market; and
+- (e) a statement to the effect that investors should look at the market price of the issuer’s quoted financial products in order to find out how the market assesses the value of those financial products; and
+- (f) the URL of the issuer’s page on the licensed market operator’s Internet site.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 51C: inserted, on 1 December 2015, by [regulation 40(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6682063"></a>
+
+#### 51D Key features of \[*name of financial products*\]
+
+In the section headed “Key features of \[*name of financial products*\]” (*see* [clause 32](#DLM6294102)), the PDS must include a description of the ranking of the equity securities as compared with each of the issuer’s quoted equity securities in respect of—
+
+- (a) a liquidation of the issuer; and
+- (b) the payment of dividends.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 51D: inserted, on 1 December 2015, by [regulation 40(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294133"></a>
 
 ## Part 2 Register entry for equity securities when PDS lodged
@@ -7900,11 +9073,12 @@ The PDS—
   - (ii) a link to or URL for the page of the Internet site maintained by the licensed market operator that relates to the equity securities or the issuer (if a link or URL is known by the issuer at the date of the PDS):
 - (g) the intended dates on which the offer opens and, if applicable, closes:
 - (h) if the PDS is a continuous issue PDS, confirmation of the fact that the equity securities are continuously offered:
+- (ha) if the offer is a simplified disclosure offer, confirmation (if applicable) that short-form disclosure is being used for the offer:
 - (i) if there is a minimum amount that an investor who applies for the equity securities is required to invest, a statement of the minimum amount:
 - (j) if the equity securities will not be issued or transferred unless a minimum amount is raised, a statement of the minimum amount:
 - (k) if there are restrictions, under the terms of the offer, on the investors in New Zealand who are able to acquire the equity securities, a statement to that effect and a brief description of those restrictions (for example, a brief description of eligibility criteria that an investor must satisfy):
 - (l) if the equity securities are not transferable or there are restrictions on the right to transfer, confirmation of that fact:
-- (m) if an equity security is or may become convertible into a financial product of another kind, confirmation of that fact:
+- (m) if an equity security is or may become convertible into a financial product of another kind, confirmation of that fact and a brief description of the new product:
 - (n) if the offer is made in reliance on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act, confirmation of that fact and the name of the exemption notice:
 - (o) if a declaration under [subpart 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091826) of Part 9 of the Act applies to the equity securities, confirmation of that fact:
 - (p) if the offer is made under [subpart 3](#DLM6293753) of Part 9 of these regulations (mutual recognition), confirmation of that fact.
@@ -7915,6 +9089,13 @@ The PDS—
 - (b) a restriction to prevent a product holder from having less than a minimum holding:
 - (c) a restriction that is otherwise expressly permitted by the market rules of a licensed market on which the financial product is quoted.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 52(1)(ha): inserted, on 1 December 2015, by [regulation 40(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 52(1)(m): amended, on 1 December 2015, by [regulation 40(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294135"></a>
 
 #### 53 Financial information on register entry
@@ -7922,10 +9103,7 @@ The PDS—
 (1) The register entry must contain the following:
 
 - (a) group financial statements for the issuing group for each relevant period for which financial information is required under [clause 35](#DLM6294106) (other than P<sub>+1</sub> and P<sub>+2</sub>) together with any auditor’s report on those statements (*see* subclause (2)):
-- (b) financial statements for each business, subsidiary, or body corporate referred to in [clause 35(2)](#DLM6294106) for each of the following periods if the business, subsidiary, or body corporate was not a part of the issuing group during any part of that period:
-  - (i) the most recent period (*see* subclause (4)):
-  - (ii) P<sub>-1</sub>:
-  - (iii) P<sub>-2</sub>:
+- (b) if a table prepared under [clause 35](#DLM6294106) includes financial information under clause 35(2) and (3) for a business, subsidiary, or body corporate, the financial statements from which that information is taken or derived, together with any auditor’s report on those statements:
 - (c) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes prospective financial information, prospective financial statements prepared in accordance with FRS-42:
 - (d) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes interim financial information derived from interim financial statements, those interim financial statements:
 - (e) if a table prepared under any of [clauses 35 to 38](#DLM6294106) includes pro forma financial information, a description of the principal assumptions on which the pro forma financial information contained in the PDS is based:
@@ -7939,11 +9117,11 @@ The PDS—
 
 (3) For the purposes of subclause (1)(a) and without limiting subclause (2), the register entry may, instead of including separate group financial statements for each of the most recent period, P<sub>-1</sub>, and P<sub>-2</sub>, include group financial statements for the issuing group for the most recent period that incorporate comparative information for P<sub>-1</sub> and P<sub>-2</sub>.
 
-(4) For the purposes of subclause (1)(b), the financial statements for the most recent period must be prepared in accordance with GAAP and audited by a qualified auditor, and the register entry must include a copy of the auditor’s report on those statements.
+(4) *\[Revoked\]*
 
-(5) Despite subclauses (2) to (4), group financial statements or financial statements included in the register entry are not required to include comparative information for any period before P<sub>-2</sub>.
+(5) Despite subclauses (2) and (3), group financial statements or financial statements included in the register entry are not required to include comparative information for any period before P<sub>-2</sub>.
 
-(6) If group financial statements or interim financial statements referred to in subclause (1) are not prepared in accordance with GAAP, the register entry must include—
+(6) If financial statements referred to in subclause (1)(a), (b), or (d) are not prepared in accordance with GAAP, the register entry must include—
 
 - (a) a statement to that effect; and
 - (b) a statement that those financial statements may contain different financial information from the information in the table headed “**Selected financial information**” in the PDS; and
@@ -7959,6 +9137,18 @@ The PDS—
 - (a) be a tabular reconciliation to GAAP; and
 - (b) disclose each material adjustment; and
 - (c) include explanatory notes about those adjustments if those notes are necessary or desirable in order to explain the tabular information.
+
+(9) This clause does not apply if the offer is a simplified disclosure offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 53(1)(b): replaced, on 1 December 2015, by [regulation 40(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 53(4): revoked, on 1 December 2015, by [regulation 40(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 53(5): amended, on 1 December 2015, by [regulation 40(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 53(6): amended, on 1 December 2015, by [regulation 40(16)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 53(9): inserted, on 1 December 2015, by [regulation 40(17)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294136"></a>
 
@@ -7989,9 +9179,17 @@ The PDS—
 - (a) all of the key terms of the contract (including the terms that are material information) are summarised or otherwise disclosed in the PDS; or
 - (b) it is entered into in the ordinary course of business of a member of the issuing group.
 
+(2A) Subclause (1)(b) does not apply if the offer is a simplified disclosure offer.
+
 (3) Subclause (1)(c) to (e) does not apply to a continuous issue PDS.
 
 (4) In subclause (1)(c), **relevant person** means the issuer, an offeror, or an associated person of an issuer or offeror.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 54(2A): inserted, on 1 December 2015, by [regulation 40(18)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294138"></a>
 
@@ -8001,7 +9199,7 @@ The PDS—
 
 #### 55 Information to be lodged with Registrar for updating register
 
-(1) This clause applies if the equity securities are continuously offered in the ordinary course of the issuer’s business.
+(1) Subclause (2) applies if the equity securities are continuously offered in the ordinary course of the issuer’s business.
 
 (2) The information to be lodged with the Registrar under [regulation 51](#DLM6293163) is as follows:
 
@@ -8021,6 +9219,12 @@ The PDS—
 
 - (a) in the case of subclause (2)(a), on lodging each confirmation notice under [regulation 52](#DLM6294134):
 - (b) in the case of subclause (2)(b) or (c), within 4 months after each balance date of the issuer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 55(1): amended, on 1 December 2015, by [regulation 40(19)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294140"></a>
 
@@ -9931,9 +11135,22 @@ How will your investment be taxed?
 
 #### 4 What is this?
 
-The KIS must contain a statement in the following form:
+(1) The KIS must contain a statement in the following form:
 
 This is an offer of \[*name of financial products*\]. Your money will be pooled with other investors’ money and invested. \[*Name of manager*\] invests the money in assets, such as \[*specify relevant examples*\], and takes fees. The assets and fees are described in this document. By investing in this scheme, you are relying on the investment decisions of \[*name of manager*\] and returns from the assets that the scheme invests in. There is a risk that you may lose some or all of the money you invest.
+
+(2) In the case of convertibles, the statement in subclause (1) must be modified with the effect that the statement—
+
+- (a) identifies the managed investment products as being convertible; and
+- (b) includes the name of the new products and the name of the issuer of the new products; and
+- (c) briefly specifies how or when the conversion may or will occur (for example, at the investor’s option, at the manager’s option, on a specified date, or on the occurrence of a particular event); and
+- (d) briefly specifies how the conversion will affect the form of returns.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 4(2): inserted, on 1 December 2015, by [regulation 42(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294366"></a>
 
@@ -9993,6 +11210,18 @@ The KIS must—
 
 (3) Subclause (1)(d) does not apply to payments of fees and expenses of a kind that are disclosed under section 8 of the PDS (what are the fees?).
 
+(4) In the case of convertibles, the table in subclause (1) must also include a brief description of—
+
+- (a) the new products; and
+- (b) the circumstances in which the conversion may or will occur; and
+- (c) the terms of the conversion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 7(4): inserted, on 1 December 2015, by [regulation 42(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294369"></a>
 
 #### 8 How you can get your money out
@@ -10010,6 +11239,18 @@ The KIS must—
 - (d) “Your investment in \[*name of managed investment products*\] cannot be sold or transferred to anyone else.”
 
 (3) For the purposes of subclause (2)(a), if the manager intends that the managed investment products will be approved for trading on an overseas market (as well as being quoted on a licensed market), the statement in that paragraph may be amended to refer to the name of the overseas market as well as the name of the licensed market.
+
+(4) In the case of convertibles, the statement in subclause (2) must be modified with the effect that the statement also—
+
+- (a) states whether or not the new products are quoted or approved for trading, or the manager intends that those products will be quoted or approved for trading, on a market licensed in New Zealand or on another established market; and
+- (b) if the manager does not intend that the new products will be quoted or approved for trading on an established market, includes a statement that the investor may not be able to sell those new products; and
+- (c) if the new products cannot be sold or transferred, includes a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 8(4): inserted, on 1 December 2015, by [regulation 42(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294370"></a>
 
@@ -10249,6 +11490,14 @@ After the KIS, the PDS must include a table of contents showing the number of ea
 
 - (a) to any terms implied by law; or
 - (b) to a term set by the governing document or any other deed or agreement that the manager considers is not a key term of the offer.
+
+(6) In the case of convertibles, if the new products are of the same class as financial products that are quoted at the time of the offer, the PDS must include a statement that those products are already quoted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 22(6): inserted, on 1 December 2015, by [regulation 42(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### How \[*name of scheme*\] works
 
@@ -10640,7 +11889,7 @@ The PDS—
 - (g) if there is a minimum amount that an investor who applies for the managed investment products is required to invest, a statement of the minimum amount:
 - (h) if the managed investment products will not be issued or transferred unless a minimum amount is raised, a statement of the minimum amount:
 - (i) if the managed investment products are not transferable or there are restrictions on the right to transfer, confirmation of that fact:
-- (j) if a managed investment product is or may become convertible into a financial product of another kind, confirmation of that fact:
+- (j) if a managed investment product is or may become convertible into a financial product of another kind, confirmation of that fact and a brief description of the new product:
 - (k) if the offer is made in reliance on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act, confirmation of that fact and the name of the exemption notice:
 - (l) if a declaration under [subpart 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091826) of Part 9 of the Act applies to the managed investment products, confirmation of that fact:
 - (m) if the offer is made under [subpart 3](#DLM6293753) of Part 9 of these regulations (mutual recognition), confirmation of that fact.
@@ -10650,6 +11899,12 @@ The PDS—
 - (a) a restriction in connection with a lien that the manager has over a managed investment product:
 - (b) a restriction to prevent a product holder from having less than a minimum holding:
 - (c) a restriction that is otherwise expressly permitted by the market rules of a licensed market on which the managed investment product is quoted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 clause 47(1)(j): amended, on 1 December 2015, by [regulation 42(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294445"></a>
 
@@ -10727,7 +11982,13 @@ The register entry must contain the following:
 
 <a id="DLM6294449"></a>
 
-## Part 3 Ongoing disclosure and updating register entry
+## Part 3 Ongoing disclosure
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 3 heading: amended, on 1 December 2015, by [regulation 42(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650126) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294450"></a>
 
@@ -11353,10 +12614,17 @@ The register entry must contain the following:
 
 The register entry must contain—
 
-- (a) a link to a copy of—
+- (a) a copy of—
   - (i) the issuer’s financial statements or group financial statements for the most recently completed accounting period before the date of the PDS that comply with GAAP and have been audited by a qualified auditor; and
   - (ii) the qualified auditor’s report on those statements; and
-- (b) if the issuer is a registered bank, a link to the bank’s disclosure statements (within the meaning of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
+- (b) if the issuer is a registered bank, a link to the page on its Internet site where its disclosure statements are published (and in this paragraph **disclosure statements** has the same meaning as in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 clause 29(a): amended, on 1 December 2015, by [regulation 43(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649023) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 6 clause 29(b): replaced, on 1 December 2015, by [regulation 43(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649023) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294526"></a>
 
@@ -11985,7 +13253,7 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (1) A must not offer the financial products, or issue or transfer those products, unless—
 
-- (a) the issuer has, within the 24-hour period before the offer is made, provided a notice to the licensed market operator that operates the licensed market on which the quoted financial products are quoted for the purpose of that notice being notified to the market; and
+- (a) the issuer has, at a relevant time, provided a notice to the licensed market operator that operates the licensed market on which the quoted financial products are quoted for the purpose of that notice being notified to the market; and
 - (b) the issuer, as at the date of the notice, is in compliance with the continuous disclosure obligations that apply to it in relation to the quoted financial products; and
 - (c) the issuer, as at the date of the notice, is in compliance with its financial reporting obligations.
 
@@ -12025,7 +13293,20 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 **NXT market** means the licensed market operated by NZX Limited under that name
 
-**quoted financial products** means the quoted financial products that are of the same class as those that are being offered.
+**quoted financial products** means the quoted financial products that are of the same class as those that are being offered
+
+**relevant time**, in relation to an offer of financial products, means—
+
+- (a) a time within the 24-hour period before the offer is made; or
+- (b) an earlier time required by the licensed market operator; or
+- (c) if a similar notice is also being given for the purposes of an offer of the financial products in Australia, an earlier time required by ASX Limited (a company incorporated in Australia) for giving the similar notice.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 20(1)(a): amended, on 1 December 2015, by [regulation 44(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 20(5) **relevant time**: inserted, on 1 December 2015, by [regulation 44(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294633"></a>
 
@@ -12072,7 +13353,16 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (1) [Clauses 24 to 26](#DLM6294640) apply to a person (**A**) who offers financial products to another person (**B**) in reliance upon [clause 21(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
 
-(2) However, those clauses do not apply if the debt securities are category 2 products.
+(2) However, those clauses do not apply if—
+
+- (a) the debt securities are category 2 products; or
+- (b) the debt securities have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 23(2): replaced, on 1 December 2015, by [regulation 44(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294640"></a>
 
@@ -12102,7 +13392,18 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (1) [Clause 64](#DLM6294012) of Schedule 2 (which requires the register entry to contain certain financial information) does not apply for the purposes of [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule if A lodges with the Registrar a notice referring to the availability of its disclosure statements (including a link to the page on its Internet site where its disclosure statements are published).
 
+(1A) [Clause 65(1)(c)](#DLM6294013) of Schedule 2 (which requires the register entry to contain information about material contracts) does not apply for the purposes of [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule.
+
+(1B) Despite [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule, information contained in a disclosure statement is not required to be supplied to the Registrar or contained in the register entry under those provisions if that information would otherwise be required to be supplied or contained only as a result of the application of [section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act (which relates to material information).
+
 (2) In this clause, **disclosure statements** has the same meaning as in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 26(1A): inserted, on 1 December 2015, by [regulation 44(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 26(1B): inserted, on 1 December 2015, by [regulation 44(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294645"></a>
 
@@ -12133,10 +13434,17 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (1) [Clauses 30](#DLM6294653) and [31](#DLM6294654) apply to the Crown or a person (**A**) who offers financial products to another person (**B**) in reliance upon [clause 22(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act.
 
-(2) However, those clauses do not apply to—
+(2) However, those clauses do not apply—
 
-- (a) an offer of financial products by the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563):
-- (b) an offer of category 2 products by Public Trust in reliance on [clause 22(1)(f)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act.
+- (a) to an offer of financial products by the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563); or
+- (b) to an offer of category 2 products by Public Trust in reliance on [clause 22(1)(f)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act; or
+- (c) if the financial products have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 29(2): replaced, on 1 December 2015, by [regulation 44(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294653"></a>
 
@@ -12162,13 +13470,29 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (4) [Clause 64](#DLM6294012) of Schedule 2 (which requires the register entry to contain certain financial information) does not apply for the purposes of [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule if A lodges with the Registrar a notice referring to the availability of the Crown's financial statements published under the [Public Finance Act 1989](../../../act/public/1989/44-public-finance-act-1989.md#DLM160808).
 
+(5) Despite [clause 38(1)(c) and (2)(b)](#DLM6294672) of this schedule, in the case of an offer of debt securities issued by the Crown (whether those securities are offered by way of issue or sale), information is not required to be supplied to the Registrar or contained in the register entry under those provisions if that information would otherwise be required to be supplied or contained only as a result of the application of [section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act (which relates to material information).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 31(5): inserted, on 1 December 2015, by [regulation 44(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 ### Variations exclusion
 
 <a id="DLM6294657"></a>
 
 #### 32 Application
 
-[Clauses 33 to 35](#DLM6294660) apply to a person (**A**) who offers financial products to another person (**B**) in reliance upon [clause 24](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092429) of Schedule 1 of the Act in relation to a variation of the terms or conditions of a financial product.
+(1) [Clauses 33 to 35](#DLM6294660) apply to a person (**A**) who offers financial products to another person (**B**) in reliance upon [clause 24](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092429) of Schedule 1 of the Act in relation to a variation of the terms or conditions of a financial product.
+
+(2) However, those clauses do not apply if the financial products (as varied) have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 32(2): inserted, on 1 December 2015, by [regulation 44(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294660"></a>
 
@@ -12290,7 +13614,13 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (3) *See* [regulation 37](#DLM6293136), which provides for the content of the register entry.
 
-(4) This clause is subject to [clauses 26](#DLM6294643) and [31(4)](#DLM6294654).
+(4) This clause is subject to [clauses 26](#DLM6294643) and [31(4) and (5)](#DLM6294654).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 38(4): amended, on 1 December 2015, by [regulation 44(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294673"></a>
 
@@ -12318,6 +13648,18 @@ Ask questions, read all documents carefully, and seek independent financial advi
   - (ii) the form was copied, or directly derived, by the person making the application from a form referred to in subparagraph (i).
 
 (2) The identification of the limited disclosure document under subclause (1)(b) must be reasonably prominent.
+
+<a id="DLM6682225"></a>
+
+#### 40A Supplementary document or replacement limited disclosure document
+
+[Sections 71 to 73](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091019) of the Act apply to a limited disclosure document with all necessary modifications as if it were a PDS and the offer to which it relates were a regulated offer.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 40A: inserted, on 1 December 2015, by [regulation 44(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294677"></a>
 
@@ -12374,12 +13716,22 @@ If this clause applies, the offeror must comply with [section 80](../../../act/p
 - (b) a PIE term fund unit:
 - (c) a bank notice product that is a specified unit.
 
-(2) A currency forward for which settlement is at a time no later than 12 months after the time at which the currency forward is entered into is prescribed for the purposes of [clause 21(d)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
+(2) A currency forward for which settlement is at a time no later than 12 months and 3 working days after the time at which the currency forward is entered into is prescribed for the purposes of [clause 21(d)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
 
 (3) In this clause,—
 
 - (a) **PIE call fund unit**, **PIE term fund unit**, and **specified unit** have the same meanings as in [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011:
-- (b) **bank notice product** has the same meaning as in [regulation 7B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011.
+- (b) **bank notice product** has the same meaning as in [regulation 7B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011:
+- (c) **working day**, in relation to a currency forward,—
+  - (i) has the same meaning as in [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999; but
+  - (ii) if a payment or delivery under the currency forward is made or received in an overseas jurisdiction, does not include a day that, under the law of that jurisdiction, is a public holiday or a bank holiday in that jurisdiction.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 44(2): amended, on 1 December 2015, by [regulation 44(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 44(3)(c): inserted, on 1 December 2015, by [regulation 44(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294686"></a>
 
@@ -12481,6 +13833,11 @@ It is an offence to give a certificate knowing that it is false or misleading in
 
 (1) In this schedule,—
 
+**bank hybrid products** means debt securities issued by a registered bank if either or both of the following may occur in connection with an event or a circumstance relating to the insolvency or a financial difficulty of the registered bank:
+
+- (a) the debt securities are converted into another financial product:
+- (b) the principal or interest under the debt securities is reduced or cancelled
+
 **continuous issue LDD** means an LDD that relates to debt securities that the issuer, in the ordinary course of its business, continuously offers
 
 **Crown debt securities** means debt securities issued by the Crown
@@ -12498,6 +13855,12 @@ It is an offence to give a certificate knowing that it is false or misleading in
 
 - (a) the requirements relating to interest or the interest rate apply in relation to dividends or the dividend rate under those shares; and
 - (b) the LDD or register entry may refer to dividends or the dividend rate rather than interest or the interest rate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 1(1) **bank hybrid products**: inserted, on 1 December 2015, by [regulation 45(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294703"></a>
 
@@ -12586,9 +13949,29 @@ What is \[*name of issuer*\]’s credit rating?/What is \[*name of issuer’s ho
 
 #### 5 What is this?
 
-The KIS must contain a statement in the following form:
+(1) The KIS must contain a statement in the following form:
 
 This is an offer of \[*name of financial products*\]. \[*Name of financial products*\] are debt securities issued by \[*name of issuer*\]. You give \[*name of issuer*\] money, and in return \[*name of issuer*\] promises to pay you interest and repay the money at the end of the term. If \[*name of issuer*\] runs into financial trouble, you might lose some or all of the money you invested.
+
+(2) In the case of convertibles, the statement in subclause (1) must be modified with the effect that the statement—
+
+- (a) identifies the debt securities as being convertible; and
+- (b) includes the name of the new products and the name of the issuer of the new products; and
+- (c) briefly specifies how or when the conversion may or will occur (for example, at the investor’s option, at the issuer’s option, on a specified date, or on the occurrence of a particular event); and
+- (d) briefly specifies how the conversion will affect the form of returns.
+
+(3) In the case of bank hybrid products, the KIS must include a statement in the following form after the statement in subclause (1):
+
+**Warning**
+
+These \[*name of debt securities*\] carry similar risks to shares but do not have the same opportunity for growth as shares. If \[*name of issuer*\] experiences financial difficulty, \[*name of debt securities*\] can be converted into \[*name of new products*\] (which may be worth less than your investment) or even written off completely. This means you could lose all of your investment.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 5(2): inserted, on 1 December 2015, by [regulation 45(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 9 clause 5(3): inserted, on 1 December 2015, by [regulation 45(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294709"></a>
 
@@ -12615,7 +13998,7 @@ The KIS must contain a brief description of the purpose of the offer (including 
 
 #### 8 Key terms of the offer
 
-The KIS must contain the key terms of the offer briefly summarised in a table, including—
+(1) The KIS must contain the key terms of the offer briefly summarised in a table, including—
 
 - (a) a brief description of the debt securities (for example, an unsecured, unsubordinated bond); and
 - (b) a brief description of the term of the debt securities; and
@@ -12626,6 +14009,18 @@ The KIS must contain the key terms of the offer briefly summarised in a table, i
 - (e) the dates on which, or frequency with which, the interest from the debt securities will be due and paid; and
 - (f) if a holder of the debt securities will or may be liable to make further payments or to pay fees or charges relating to those securities, a brief description of the nature of that liability or of those fees or charges; and
 - (g) if the issuer has the right to extend the time for payment of the principal or interest, or to reduce or cancel the principal or interest, under the debt securities, a statement to that effect and a reference to the section of the LDD where more information on that matter can be found.
+
+(2) In the case of convertibles, the table must also include a brief description of—
+
+- (a) the new products; and
+- (b) the circumstances in which the conversion may or will occur; and
+- (c) the terms of the conversion.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 8(2): inserted, on 1 December 2015, by [regulation 45(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294713"></a>
 
@@ -12661,6 +14056,18 @@ The KIS must contain the key terms of the offer briefly summarised in a table, i
 (4) If the debt securities are not transferable and have a term of 1 year or more, the KIS must include a statement to the following effect:
 
 These \[*name of financial products*\] cannot be sold to anyone else.
+
+(5) In the case of convertibles, the statement in subclause (2) must be modified with the effect that the statement—
+
+- (a) states whether or not the new products are quoted or approved for trading, or the issuer intends that those products will be quoted or approved for trading, on a market licensed in New Zealand or on another established market; and
+- (b) if the issuer does not intend that the new products will be quoted or approved for trading on an established market, includes a statement that the investor may not be able to sell those new products; and
+- (c) if the new products cannot be sold or transferred, includes a statement to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 10(5): inserted, on 1 December 2015, by [regulation 45(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294715"></a>
 
@@ -12704,6 +14111,27 @@ This summary does not cover all of the risks of investing in \[*name of financia
 (4) In the case of an offer made in reliance on [clause 22](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act, the KIS must include a statement in the following form:
 
 Investments in debt securities have risks. A key risk is that the Crown does not meet its commitments to repay you or pay you interest (credit risk). Section 6 of this document (risks of investing) discusses this risk. You should also read \[*references to other places in the LDD that describe risk factors (for example, the key features of the product)*\].
+
+(5) In the case of convertibles (other than bank hybrid products) where the new products are equity securities, the KIS must include a statement in the following form after the statement in subclause (1) and before the statement in subclause (3) (or after the statement in subclause (4)):
+
+If/When\* these \[*name of financial products*\] convert into shares, these risks will change significantly. You should consider whether the degree of uncertainty about \[*name of issuing group*\]’s future performance and returns is suitable for you.
+
+|  |
+| --- |
+| \*Select one. |
+
+(6) In the case of bank hybrid products, the KIS must include a statement in the following form before the statement in subclause (1):
+
+If \[*name of issuer*\] experiences financial difficulty, the \[*name of debt securities*\] may be converted into \[*name of new products*\] or written off. You will not have any choice as to whether a conversion or write-off occurs, and you may not have a chance to sell your \[*name of debt securities*\] before the conversion or write-off. The value of the \[*new products*\] that you receive if this occurs is likely to be less than the amount you invest in the \[*name of debt securities*\]. If conversion is required but is not possible, the \[*name of debt securities*\] will be immediately written off in part or in whole and you will lose some or all of your investment.
+
+Interest may not always be paid on \[*name of debt securities*\] and missed payments will not accumulate.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 13(5): inserted, on 1 December 2015, by [regulation 45(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 9 clause 13(6): inserted, on 1 December 2015, by [regulation 45(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294718"></a>
 
@@ -12786,7 +14214,13 @@ After the KIS, the LDD must include a table of contents showing the number of ea
 
 (3) If an investor is required to make payments on specified dates or at a specified frequency, the LDD must specify the payment dates or frequency and the consequences of failing to make the payments.
 
-(4) In relation to subclause (1)(a)(iv), *see* [section 78](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091028) of the Act (which provides that an issue or a transfer is void if a quotation condition is not fulfilled).
+(4) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 17(4): revoked, on 1 December 2015, by [regulation 45(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Terms of the offer
 
@@ -12826,7 +14260,7 @@ After the KIS, the LDD must include a table of contents showing the number of ea
 
 #### 20 Comparable pricing
 
-(1) The purpose of this clause is to enable information to be provided that investors may use to assess the risk premium of the debt securities (by comparing information about the debt securities with market pricing information).
+(1) The purpose of this clause is to enable information to be provided to assist investors to assess whether the returns offered under the debt securities adequately compensate for the risks of investing (by comparing the risk premium offered with market pricing information).
 
 (2) The LDD may, under the table referred to in [clause 19](#DLM6294726), include either or both of the following:
 
@@ -12840,6 +14274,12 @@ After the KIS, the LDD must include a table of contents showing the number of ea
 
 - (a) subclause (2)(a) must be accompanied by information to assist investors to use the diagram:
 - (b) subclause (2)(b) must be accompanied by information about the debt securities to assist investors to use the tool.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 20(1): replaced, on 1 December 2015, by [regulation 45(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Purpose of the offer
 
@@ -12856,7 +14296,7 @@ After the KIS, the LDD must include a table of contents showing the number of ea
 (1) The LDD must give a brief description of the purpose of the offer and of how the money raised under the offer is expected to be allocated to each intended use, including—
 
 - (a) information about whether (and, if so, how) the use of the money raised under the offer may change depending on the total amount that is raised; and
-- (b) if a minimum amount must be raised before the debt securities are issued or transferred, a statement to that effect and of the minimum amount (*see* [section 77(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091027) of the Act); and
+- (b) if a minimum amount must be raised before the debt securities are issued or transferred, a statement to that effect and of the minimum amount; and
 - (c) a statement as to the extent to which the offer is underwritten.
 
 (2) However, a continuous issue LDD is not required to contain information under subclause (1)(a), (b), and (c).
@@ -12871,6 +14311,12 @@ After the KIS, the LDD must include a table of contents showing the number of ea
 - (a) state the name of each of those persons; and
 - (b) state the proportion of the amount that is raised under the offer that is expected to be provided, directly or indirectly and whether by 1 transaction or a series of transactions, for the use of each of those persons; and
 - (c) briefly describe how each of those persons intends to use the money that is provided.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 22(1)(b): amended, on 1 December 2015, by [regulation 45(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Key features of \[*name of financial products*\]
 
@@ -12905,6 +14351,20 @@ After the KIS, the LDD must include a table of contents showing the number of ea
 - (c) if there are no terms of the kind described in paragraph (b), include a statement to that effect.
 
 (5) If, in relation to subclause (2)(b), the issuer reasonably considers that information about the liabilities and equity of the issuing group provides more useful information to investors about the ranking of the debt securities (as compared to information about the issuer’s liabilities and equity), information about the liabilities and equity of the issuing group may replace or be added to the information required by subclause (2)(b) and [clause 25](#DLM6294734) (and, in that case, references to the issuer’s liabilities, equity, or financial position must be treated as references to the issuing group’s liabilities, equity, or financial position).
+
+(6) In the case of convertibles, the following apply:
+
+- (a) if the new products are of the same class as financial products that are quoted at the time of the offer, the LDD must include a statement that those products are already quoted:
+- (b) if the new products are equity securities that are not quoted at the time of the offer, the LDD must include a description of the key features of the equity securities (to the extent that those features are not already disclosed in section 3 of the LDD (terms of the offer) and are not features that apply to ordinary shares in a company generally).
+
+(7) The description under subclause (6)(b) must be sufficient to make it clear why a feature is of significance to investors.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 24(6): inserted, on 1 December 2015, by [regulation 45(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 9 clause 24(7): inserted, on 1 December 2015, by [regulation 45(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294734"></a>
 
@@ -13003,6 +14463,30 @@ If the LDD is a continuous issue LDD, the following apply:
 - (b) if the investor wishes to sell the debt securities before maturity, the risk that the investor is unable to find a buyer or that the amount received is less than the principal amount paid for the debt securities.
 
 (3) In the case of an offer made in reliance on [clause 22](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act, the LDD must also include a brief description of the consequences of the Crown defaulting on its obligations under the debt securities.
+
+(4) In the case of convertibles (other than bank hybrid products), the LDD must—
+
+- (a) include a statement to the effect that if or when the debt securities convert into other financial products, the risks will change significantly; and
+- (b) identify the following general risks if the new products are equity securities:
+  - (i) that an investor may receive a return only if dividends are paid or the issuer increases in value and the investor is able to sell his or her equity securities at a higher price than the investor paid for the convertibles:
+  - (ii) that the price of the equity securities may go up or down:
+  - (iii) that if the issuer of the equity securities runs into financial difficulties and is wound up, an investor will be paid only after all creditors and, if applicable, holders of preference shares have been paid:
+  - (iv) that an investor may lose some or all of his or her investment.
+
+(5) In the case of bank hybrid products, the LDD must—
+
+- (a) include a statement to the effect that if or when the debt securities convert into other financial products, the risks will change significantly; and
+- (b) identify the following general risks if the new products are equity securities:
+  - (i) that if the issuer of the equity securities is wound up, an investor will be paid only after all creditors and, if applicable, holders of preference shares have been paid:
+  - (ii) that an investor may lose some or all of his or her investment:
+  - (iii) an investor may not have a chance to sell his or her equity securities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 9 clause 30(4): inserted, on 1 December 2015, by [regulation 45(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 9 clause 30(5): inserted, on 1 December 2015, by [regulation 45(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650133) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294741"></a>
 
@@ -16161,6 +17645,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct Amendment Regulations 2015](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649715) (LI 2015/276)
 
 [Financial Markets Conduct (KiwiSaver) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/182-financial-markets-conduct-kiwisaver-amendment-regulations-2015.md) (LI 2015/182)
 
