@@ -10,15 +10,21 @@ gazetted: "2010-09-09"
 
 # Futures Contracts (NZCDC Settlement System and NZX Derivatives Market) Exemption Notice 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/304-futures-contracts-nzcdc-settlement-system-and-nzx-derivatives-market-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/304-futures-contracts-nzcdc-settlement-system-and-nzx-derivatives-market-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/304-futures-contracts-nzcdc-settlement-system-and-nzx-derivatives-market-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/304/en/2013-10-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/304-futures-contracts-nzcdc-settlement-system-and-nzx-derivatives-market-exemption.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/304-futures-contracts-nzcdc-settlement-system-and-nzx-derivatives-market-exemption.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/304-futures-contracts-nzcdc-settlement-system-and-nzx-derivatives-market-exemption.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/304/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 October 2013
+**Version as at:** 1 December 2015
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This notice is administered by the Securities Commission.
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Futures Contracts (NZCDC Settlement System and NZX Derivatives Market) Exemption Notice 2010: expired, on 1 December 2015, by [clause 3](#DLM3216071).
+
+</details>
 
 Pursuant to [section 48(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md) of the Securities Markets Act 1988, the Securities Commission gives the following notice (to which is appended a statement of reasons of the Securities Commission).
 
@@ -240,7 +246,7 @@ The Securities Commission considers that it is appropriate to grant the third ty
 
 The Securities Commission is satisfied that these matters provide adequate alternative safeguards for preserving client money and client property.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 September 2010.
 
@@ -252,7 +258,7 @@ This is a reprint of the Futures Contracts (NZCDC Settlement System and NZX Deri
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -261,3 +267,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
+
+Futures Contracts (NZCDC Settlement System and NZX Derivatives Market) Exemption Notice 2010 (SR 2010/304): [clause 3](#DLM3216071)
