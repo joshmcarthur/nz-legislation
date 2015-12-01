@@ -10,7 +10,9 @@ gazetted: "1990-05-03"
 
 # State Sector Order 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/97/en/1990-05-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1990/97-state-sector-order-1990.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1990/97/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 December 2015
 
 Thomas Eichelbaum, Administrator of the Government
 
@@ -19,6 +21,16 @@ Thomas Eichelbaum, Administrator of the Government
 At Wellington this 30th day of April 1990
 
 Present:<br>His Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This order is administered by the State Services Commission.
+
+<details><summary>Amendment history</summary>
+
+- State Sector Order 1990: revoked, on 1 December 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md) of the State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244).
+
+</details>
 
 Pursuant to [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988, His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, hereby makes the following order.
 
@@ -50,8 +62,20 @@ Marie Shroff,<br>Clerk of the Executive Council.
 
 This order, which comes into force on 1 July 1990, adds the name of the Ministry of Pacific Island Affairs to [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988. That schedule lists Departments of the Public Service.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 May 1990.
 
-This order is administered by the State Services Commission.
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the State Sector Order 1990 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+State Sector (Ministry for Pacific Peoples) Order 2015 (LI 2015/244): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/244-state-sector-ministry-for-pacific-peoples-order-2015.md)
