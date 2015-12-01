@@ -9,9 +9,9 @@ assent: "1988-07-30"
 
 # Finance Act (No 2) 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/128-finance-act-no-2-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/128-finance-act-no-2-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/128/en/2012-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/128-finance-act-no-2-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/128-finance-act-no-2-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/128-finance-act-no-2-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/128/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2012
+**Version as at:** 1 December 2015
 
 **Assent:** 30 July 1988
 
@@ -132,6 +132,7 @@ There shall be paid out of the National Roads Fund established under the Nationa
 - Section 6(1): section 13 brought into force, on 15 May 1998, by the [Finance Act (No 2) 1988 Commencement Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/88-finance-act-no-2-1988-commencement-order-1998.md) (SR 1998/88).
 - Section 6(1): section 20 brought into force, on 28 May 2001, by the [Finance Act (No 2) 1988 Commencement Order 2001](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/76-finance-act-no-2-1988-commencement-order-2001.md) (SR 2001/76).
 - Section 6(1): sections 15, 16, 21 and 22 brought into force, on 1 January 2003, by the [Finance Act Commencement Order 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/386-finance-act-commencement-order-2002.md) (SR 2002/386).
+- Section 6(1): section 23 brought into force, on 1 December 2015, by the [Finance Act (No 2) 1988 Commencement Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/242-finance-act-no-2-1988-commencement-order-2015.md) (LI 2015/242).
 - Section 6(2): amended, on 24 October 1997, by [clause 3](../../../secondary-legislation/pco-drafted/1997/277-state-owned-enterprises-solid-energy-new-zealand-limited-order-1997.md#DLM239992) of the State-Owned Enterprises (Solid Energy New Zealand Limited) Order 1997 (SR 1997/277).
 - Section 6(4): amended, on 31 May 1996, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/122-state-owned-enterprises-crown-forestry-management-limited-order-1996.md) of the State-Owned Enterprises (Crown Forestry Management Limited) Order 1996 (SR 1996/122).
 
@@ -440,6 +441,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Finance Act (No 2) 1988 Commencement Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/242-finance-act-no-2-1988-commencement-order-2015.md) (LI 2015/242)
 
 Public Finance (Mixed Ownership Model) Amendment Act 2012 (2012 No 45): [section 11](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538252)
 
