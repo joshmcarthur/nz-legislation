@@ -1,0 +1,79 @@
+---
+title: "Governor-General (Salary) Determination 2015"
+work: "secondary-legislation/pco-drafted/2015/315"
+number: "LI 2015/315"
+made: "2015-12-02"
+gazetted: "2015-12-10"
+---
+
+<a id="DLM6678827"></a>
+
+# Governor-General (Salary) Determination 2015
+
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/315/en/2015-12-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+Pursuant to [section 5](../../../act/public/2010/122-governor-general-act-2010.md#DLM2999122) of the Governor-General Act 2010 and to the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority makes the following determination (to which is appended an explanatory memorandum).
+
+**Determination**
+
+<a id="DLM6678831"></a>
+
+#### 1 Title
+
+This determination is the Governor-General (Salary) Determination 2015.
+
+<a id="DLM6678832"></a>
+
+#### 2 Commencement
+
+This determination is deemed to have come into force on 1 November 2015.
+
+<a id="DLM6678833"></a>
+
+#### 3 Expiry
+
+This determination expires on the close of 31 October 2016.
+
+2016-11-01
+
+[Governor-General (Salary) Determination 2015](#DLM6678827)
+
+<a id="DLM6678834"></a>
+
+#### 4 Salary of Governor-General
+
+The salary payable to the Governor-General under [section 5(1)](../../../act/public/2010/122-governor-general-act-2010.md#DLM2999122) of the Governor-General Act 2010 is $348,000 a year.
+
+<a id="DLM6678835"></a>
+
+#### 5 Revocation
+
+The [Governor-General (Salary) Determination (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) (LI 2014/399) is revoked.
+
+2015-12-11
+
+[Governor-General (Salary) Determination (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md)
+
+Dated at Wellington this 2nd day of December 2015.
+
+Angela Foulkes,<br>Member.
+
+Diane Morcom,<br>Member.
+
+<a id="DLM6678837"></a>
+
+## Explanatory memorandum
+
+*This memorandum is not part of the determination, but is intended to indicate its general effect.*
+
+This determination, which is deemed to have come into force on 1 November 2015, sets a new rate for the salary of the Governor-General. The determination is made under the [Governor-General Act 2010](../../../act/public/2010/122-governor-general-act-2010.md#DLM2999100), which provides for the Governor-General’s salary to be determined from time to time by the Remuneration Authority. The Governor-General's salary is not exempt from income tax and has been set on this basis.
+
+In this determination, the Authority has adjusted the salary to $348,000 a year, in line with adjustments made by the Authority in 2015 for the other senior offices for which it sets remuneration.
+
+The determination replaces the [Governor-General (Salary) Determination (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md), which expired on 31 October 2015. The determination is for a year from 1 November 2015. The making of the determination was delayed beyond the expiry of the previous determination in order to allow the Remuneration Authority to carry out preparatory work on the determination.
+
+This determination expires on the close of 31 October 2016.
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
+
+Date of notification in *Gazette*: 10 December 2015.
