@@ -10,9 +10,9 @@ gazetted: "2010-08-12"
 
 # Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-11-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/241-immigration-visa-entry-permission-and-related-matters-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/2015-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 November 2015
+**Version as at:** 7 December 2015
 
 Anand Satyanand, Governor-General
 
@@ -84,6 +84,8 @@ These regulations come into force at 2 am on 29 November 2010.
 - (a) confirms a person's identity; and
 - (b) includes the person's full name and date of birth, and a photograph of the person's head and shoulders
 
+**immigration levy** means the levy imposed under [regulation 4B](#DLM6682143)
+
 **member of a visiting force** has the meaning given in [section 4(1)](../../../act/public/2004/59-visiting-forces-act-2004.md#DLM302487) of the Visiting Forces Act 2004
 
 **military craft**—
@@ -108,9 +110,22 @@ These regulations come into force at 2 am on 29 November 2010.
 - Regulation 4(1) **Civil Staff**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **dependent child**: replaced, on 2 July 2012, by [regulation 4](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487656) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012 (SR 2012/107).
 - Regulation 4(1) **dependent child** paragraph (b): replaced, on 18 April 2014, by [regulation 4](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975237) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 4(1) **immigration levy**: inserted, on 7 December 2015, by [regulation 5](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651135) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 4(1) **military craft**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **person who previously held a resident visa**: inserted, at 2 am on 29 November 2010, by [regulation 5(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317308) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 4(1) **prescribed fee**: replaced, on 19 September 2014, by [regulation 4](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233609) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
+
+</details>
+
+<a id="DLM6682138"></a>
+
+#### 4AA Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6682304) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4AA: inserted, on 7 December 2015, by [regulation 4](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651133) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -165,6 +180,59 @@ These regulations come into force at 2 am on 29 November 2010.
 
 </details>
 
+<a id="DLM6682143"></a>
+
+#### 4B Immigration levy
+
+(1) An immigration levy is imposed on the applicants in the categories listed in the first column of [Schedule 6](#DLM6682402).
+
+(2) The immigration levy payable by an applicant within a category listed in the first column of [Schedule 6](#DLM6682402) is the amount specified for that category in the second column of Schedule 6.
+
+(3) Subclause (2) is subject to subclauses (4) and (5).
+
+(4) If an application relates to more than 1 person and is not an application for a group visitor visa, only the principal applicant is liable to pay the immigration levy.
+
+(5) Subclause (2) does not apply to an applicant who is exempt from the obligation to pay an immigration levy—
+
+- (a) by a special direction; or
+- (b) under [regulation 4C](#DLM6682145).
+
+(6) An immigration levy is in addition to all other amounts payable by the applicant in respect of his or her application.
+
+(7) In subclause (4), **principal applicant** means a person who is—
+
+- (a) declared to be the principal applicant on the relevant application form; or
+- (b) defined as the principal applicant in the relevant immigration instructions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4B: inserted, on 7 December 2015, by [regulation 6](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651138) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+
+</details>
+
+<a id="DLM6682145"></a>
+
+#### 4C Certain applicants exempt from paying immigration levy
+
+An applicant is exempt from paying the immigration levy imposed under [regulation 4B](#DLM6682143) if the applicant is—
+
+- (a) a person for whom the requirement to hold a visa permitting travel to New Zealand is waived under [regulation 18](#DLM3148141); or
+- (b) a person described in [Schedule 5](#DLM3463820); or
+- (c) a citizen of any country with which New Zealand maintains a reciprocal fee-waiver agreement in respect of the prescribed fee; or
+- (d) a claimant, refugee, or protected person; or
+- (e) applying for a resident visa on the basis of his or her relationship with a refugee or protected person; or
+- (f) applying for a visa under—
+  - (i) the Special Category for Victims of People Trafficking immigration instructions; or
+  - (ii) the Special Category for Victims of Domestic Violence immigration instructions; or
+  - (iii) the Skilled Migrant Category Job Search immigration instructions; or
+- (g) a citizen of Samoa applying for a resident visa.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4C: inserted, on 7 December 2015, by [regulation 6](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651138) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+
+</details>
+
 <a id="DLM3148122"></a>
 
 ## Part 1 Residence class visas
@@ -177,7 +245,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 - (a) certain residence class visa applications where the applicant already holds or has previously held a resident visa, in which case, depending on where the application is made, [regulation 6](#DLM3148124) or [7](#DLM3148126) applies:
 - (b) an application for a resident visa made at an immigration control area by a citizen of Australia or a person who holds a current permanent residence visa (including a resident return visa) issued by the Government of Australia, in which case [regulation 8](#DLM3148128) applies:
-- (c) an application for a residence class visa that is made online, in which case [regulation 23A](#DLM6090115) applies instead.
+- (c) an application for a residence class visa that is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115), in which case regulation 23AA or 23A applies (as the case may be).
 
 (2) An application must be—
 
@@ -187,10 +255,13 @@ These regulations come into force at 2 am on 29 November 2010.
 - (d) given to an immigration officer together with the following material:
   - (i) the applicant's passport or certificate of identity or, if that is unavailable, his or her original full birth certificate (or a certified copy) or other identity document (or a certified copy); and
   - (ii) 2 passport-sized photographs of the applicant's head and shoulders; and
-  - (iia) the prescribed fee; and
+  - (iia) *\[Revoked\]*
   - (iii) the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories of immigration instructions under which the application is being made; and
   - (iv) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the immigration instructions; and
-  - (v) if not supplied under subparagraph (i), the applicant's original full birth certificate (or a certified copy) or, if that is unobtainable, his or her original identity document (or a certified copy).
+  - (v) if not supplied under subparagraph (i), the applicant's original full birth certificate (or a certified copy) or, if that is unobtainable, his or her original identity document (or a certified copy); and
+- (e) accompanied by—
+  - (i) the prescribed fee; and
+  - (ii) the immigration levy payable by the applicant (if any).
 
 (3) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -200,9 +271,11 @@ These regulations come into force at 2 am on 29 November 2010.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1)(c): inserted, on 18 April 2014, by [regulation 5](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975250) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 5(1)(c): replaced, on 7 December 2015, by [regulation 7(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 5(2)(a): amended, at 2 am on 29 November 2010, by [regulation 7(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317321) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 5(2)(d)(iia): inserted, at 2 am on 29 November 2010, by [regulation 7(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317321) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 5(2)(d)(iia): revoked, on 7 December 2015, by [regulation 7(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 5(2)(d)(v): amended, on 7 December 2015, by [regulation 7(3)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 5(2)(e): inserted, on 7 December 2015, by [regulation 7(4)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651142) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -210,7 +283,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 #### 6 Application requirements for holder or former holder of resident visa
 
-(1) This regulation applies to the following applications (except applications that are made online, in which case [regulation 23A](#DLM6090115) applies instead):
+(1) This regulation applies to the following applications (except applications that are made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115)):
 
 - (a) an application for a permanent resident visa by a person holding a resident visa:
 - (b) an application for a permanent resident visa by a person who previously held a resident visa:
@@ -239,7 +312,7 @@ These regulations come into force at 2 am on 29 November 2010.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 6(1): amended, on 18 April 2014, by [regulation 6](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975251) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 6(1): amended, on 7 December 2015, by [regulation 8](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651143) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 6(2)(a): amended, at 2 am on 29 November 2010, by [regulation 8(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317322) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 6(2)(d)(iiia): inserted, at 2 am on 29 November 2010, by [regulation 8(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317322) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 6(4): revoked, at 2 am on 29 November 2010, by [regulation 8(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317322) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -322,11 +395,13 @@ These regulations come into force at 2 am on 29 November 2010.
 
 A person must notify his or her interest in obtaining an invitation to apply for a residence class visa by—
 
-- (a) completing the approved form (in English); and
-- (b) giving the form and the prescribed fee to an immigration officer (either physically or in an electronic form acceptable to the officer).
+- (a) completing the approved form in English; and
+- (b) giving the form and the prescribed fee to an immigration officer (either in hard copy form or in an electronic form acceptable to the officer).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(a): replaced, on 7 December 2015, by [regulation 9(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651144) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 9(b): amended, on 7 December 2015, by [regulation 9(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651144) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 9(b): amended, at 2 am on 29 November 2010, by [regulation 11](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317324) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
@@ -341,9 +416,8 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 (1) This regulation applies to all applications for a temporary entry class visa made anywhere other than at an immigration control area, except the following:
 
-- (a) applications for a temporary entry class visa that must be made online, in which case [regulation 12](#DLM3148133) applies:
-- (ab) applications for a temporary entry class visa made online (other than those that must be made online under [regulation 12](#DLM3148133)), in which case [regulation 23A](#DLM6090115) applies instead:
-- (b) applications by or on behalf of diplomatic or consular officials, in which case [regulation 13](#DLM3148134) applies.
+- (a) applications for a temporary entry class visa made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115):
+- (b) applications by or on behalf of diplomatic or consular officials made under [regulation 13](#DLM3148134).
 
 (2) An application must—
 
@@ -354,9 +428,12 @@ A person must notify his or her interest in obtaining an invitation to apply for
 - (e) be given to an immigration officer together with the following material:
   - (i) the applicant's passport or certificate of identity or, if that is unavailable, his or her original full birth certificate (or a certified copy) or other identity document (or a certified copy); and
   - (ii) 2 passport-sized photographs of the applicant's head and shoulders; and
-  - (iia) the prescribed fee; and
+  - (iia) *\[Revoked\]*
   - (iii) the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories of immigration instructions under which the application is being made; and
-  - (iv) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the relevant immigration instructions.
+  - (iv) any other information, evidence, or submissions that the applicant considers shows that he or she is eligible to be granted a visa in terms of the relevant immigration instructions; and
+- (f) be accompanied by—
+  - (i) the prescribed fee; and
+  - (ii) the immigration levy payable by the applicant (if any).
 
 (3) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
 
@@ -368,9 +445,11 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(1)(ab): inserted, on 18 April 2014, by [regulation 7](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975252) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 10(1): replaced, on 7 December 2015, by [regulation 10(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 10(2)(a): amended, at 2 am on 29 November 2010, by [regulation 12(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317325) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 10(2)(e)(iia): inserted, at 2 am on 29 November 2010, by [regulation 12(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317325) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 10(2)(e)(iia): revoked, on 7 December 2015, by [regulation 10(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 10(2)(e)(iv): amended, on 7 December 2015, by [regulation 10(3)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 10(2)(f): inserted, on 7 December 2015, by [regulation 10(4)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651145) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -416,48 +495,13 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 #### 12 Applications that must be made online
 
-(1) This regulation applies to applications for the following categories of temporary entry class visa:
-
-- (a) Silver Fern Job Search immigration instructions:
-- (b) all working holiday schemes.
-
-(1A) However, this regulation does not apply to an application by a holder of a working holiday scheme category of temporary entry class visa for a further visa of the same kind.
-
-(2) An application must be made—
-
-- (a) online on an Internet site maintained by or on behalf of the Department; and
-- (b) using the electronic form provided on the site for the purpose.
-
-(3) Without limiting subclause (2)(b), the electronic form must require the applicant to—
-
-- (aa) complete the form in English; and
-- (a) state his or her full name; and
-- (b) state his or her date of birth; and
-- (c) state the details of his or her passport or other certificate of identity and, if applicable, confirm that he or she has the appropriate status for the visa category under which the application is being made; and
-- (d) produce the information and evidence required by the relevant working holiday scheme, or immigration instructions, to demonstrate that the applicant fits the category or categories under which the application is being made; and
-- (e) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
-- (f) agree that, if the applicant's circumstances change before any visa is granted, the applicant will notify an immigration officer of the change in circumstances; and
-- (g) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application.
-
-(4) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
-
-- (a) be interviewed by an immigration officer:
-- (b) produce his or her passport or other certificate of identity:
-- (c) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
-- (d) produce travel tickets to a country that the person has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application:
-- (e) produce evidence of the applicant's funds for maintenance while in New Zealand or evidence of the applicant's sponsorship that the officer thinks necessary for him or her to determine the application.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): replaced, on 18 April 2014, by [regulation 8(1)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975253) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 12(1A): inserted, on 18 April 2014, by [regulation 8(1)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975253) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 12(2)(a): replaced, on 18 April 2014, by [regulation 8(2)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975253) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 12(3)(aa): inserted, on 18 April 2014, by [regulation 8(3)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975253) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 12(3)(c): amended, on 18 April 2014, by [regulation 8(4)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975253) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Regulation 12(3)(f): amended, at 2 am on 29 November 2010, by [regulation 14](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317327) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 12(3)(g): added, at 2 am on 29 November 2010, by [regulation 14](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317327) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 12: revoked, on 7 December 2015, by [regulation 11](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651146) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3148134"></a>
 
@@ -532,7 +576,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
 
 #### 15 Application requirements
 
-(1AA) This regulation applies to an application for a transit visa unless the application is made online, in which case [regulation 23A](#DLM6090115) applies instead.
+(1AA) This regulation applies to an application for a transit visa unless the application is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115).
 
 (1) An application must be—
 
@@ -556,6 +600,7 @@ A person must notify his or her interest in obtaining an invitation to apply for
 <details><summary>Amendment history</summary>
 
 - Regulation 15(1AA): inserted, on 18 April 2014, by [regulation 10(1)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975255) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 15(1AA): amended, on 7 December 2015, by [regulation 12](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651147) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 15(1): amended, on 18 April 2014, by [regulation 10(2)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975255) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
 - Regulation 15(1)(a): amended, at 2 am on 29 November 2010, by [regulation 16(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317329) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 15(1)(d)(iia): inserted, at 2 am on 29 November 2010, by [regulation 16(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317329) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
@@ -604,7 +649,7 @@ The following people are not required to apply for or obtain a transit visa befo
   - (va) residents of Macau travelling on Macau Special Administrative Region passports:
   - (vi) permanent residents of Taiwan travelling on Taiwanese passports:
   - (vii) people who are travelling on a United Nations laissez passer that was issued by the Secretariat of the United Nations pursuant to either the United Nations Convention on the Privileges and Immunities of the United Nations, done at New York on 13 February 1946 or the United Nations Convention on the Privileges and Immunities of the Specialised Agencies of the United Nations, done at New York on 21 November 1947:
-  - (viii) citizens of the countries specified in paragraph 8(1) to (54) of [Schedule 2](#DLM3148162):
+  - (viii) citizens of the countries specified in paragraph 8(1) to (54) of [Schedule 2](#DLM3148162).
 - (e) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
@@ -709,7 +754,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (b) the applicant who is declared to be the principal applicant on the application form is deemed to be the principal applicant; and
 - (c) the requirements in relation to the application (including any that an immigration officer may require an applicant to meet before determining an application) must be met in relation to the principal applicant and each applicant, except that—
   - (i) any applicant less than 18 years old is not required to sign the application; and
-  - (ii) only 1 fee is required for the application; and
+  - (ii) if the application is not an application for a group visitor visa or a group transit visa, only 1 fee is required for the application; and
 - (d) evidence of the relationship of each applicant to the principal applicant must be given with the application.
 
 (6) To avoid doubt, except as provided in this regulation, a child (regardless of age or dependency), spouse, or partner of an applicant for a visa must make a separate application for the appropriate visa and pay the prescribed fee.
@@ -717,6 +762,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 <details><summary>Amendment history</summary>
 
 - Regulation 20(5)(c): substituted, at 2 am on 29 November 2010, by [regulation 19(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317330) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 20(5)(c)(ii): replaced, on 7 December 2015, by [regulation 13](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651148) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 20(6): amended, at 2 am on 29 November 2010, by [regulation 19(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317330) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
 </details>
@@ -745,6 +791,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (a) acknowledging that the details supplied in support of the application are true and correct to the best of his or her knowledge; and
 - (b) agreeing that, if his or her circumstances change before any visa is granted, he or she will notify an immigration officer of the change in circumstances; and
 - (ba) paying the prescribed fee or arranging for its payment in a manner acceptable to the immigration officer processing the application (unless the application is made at an immigration control area, in which case no fee is payable); and
+- (bb) paying the immigration levy that is payable by the applicant (if any), or arranging for its payment in a manner acceptable to the immigration officer processing the application (unless the application is made at an immigration control area, in which case no immigration levy is payable); and
 - (c) signing the application (except if the application is made in an electronic format).
 
 (4) If the applicant is less than 18 years old, subclause (3)(c) does not apply. Instead, the application must be signed by his or her parent or guardian, except if the application is made in an electronic format or at an immigration control area (in which case the form must be signed by the parent or guardian only if the applicant is accompanied by that person).
@@ -771,7 +818,7 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (b) the applicant who is declared to be the principal applicant on the application form is deemed to be the principal applicant; and
 - (c) the requirements in relation to the application (including any that an immigration officer may require an applicant to meet before determining an application) must be met in relation to the principal applicant and each applicant, except that—
   - (i) any applicant less than 18 years old is not required to sign the application; and
-  - (ii) only 1 fee is required for the application; and
+  - (ii) if the application is not an application for a group visitor visa or a group transit visa, only 1 fee is required for the application; and
 - (d) evidence of the relationship of each applicant to the principal applicant must be given with the application.
 
 (8) Without limiting the way in which an applicant or an immigration officer may communicate or supply information for the purposes of this regulation, an applicant or officer may communicate or supply information in person, in writing, by telephone, or by fax or other electronic means.
@@ -783,7 +830,9 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 21(1)(a): amended, at 2 am on 29 November 2010, by [regulation 20(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 21(1)(b): amended, at 2 am on 29 November 2010, by [regulation 20(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 21(3)(ba): inserted, at 2 am on 29 November 2010, by [regulation 20(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 21(3)(bb): inserted, on 7 December 2015, by [regulation 14(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651149) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 21(7)(c): substituted, at 2 am on 29 November 2010, by [regulation 20(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317331) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 21(7)(c)(ii): replaced, on 7 December 2015, by [regulation 14(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651149) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -797,7 +846,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 
 - (a) the application made under [regulation 21](#DLM3148144) must be treated as not having been made; and
 - (b) the applicant must apply for the visa in the normal way in accordance with the other provisions of these regulations and using the approved form; and
-- (c) any prescribed fee paid in relation to the application under regulation 21 must be refunded or applied towards any application made in accordance with paragraph (b).
+- (c) any prescribed fee paid in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b); and
+- (d) any immigration levy paid by the applicant in relation to the application under [regulation 21](#DLM3148144) must be refunded or applied towards any application made in accordance with paragraph (b).
 
 <details><summary>Amendment history</summary>
 
@@ -805,6 +855,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - Regulation 22(2)(b): amended, at 2 am on 29 November 2010, by [regulation 21(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 22(2)(b): amended, at 2 am on 29 November 2010, by [regulation 21(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 22(2)(c): added, at 2 am on 29 November 2010, by [regulation 21(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317332) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 22(2)(c): amended, on 7 December 2015, by [regulation 15(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651150) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 22(2)(d): inserted, on 7 December 2015, by [regulation 15(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651150) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -818,6 +870,47 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (b) the requirements to apply for the particular visa or circumstances in which the application for the particular visa is to be made are not provided for elsewhere in these regulations.
 
 (2) The Minister may, by special direction, require that the application be made in accordance with whichever of these regulations as appears to the Minister to be most appropriate, and those regulations apply accordingly, with any necessary modifications.
+
+<a id="DLM6682179"></a>
+
+#### 23AA Chief executive may require certain visa applications to be made online
+
+(1) The chief executive may require certain visa applications to be made online.
+
+(2) If the chief executive requires certain visa applications to be made online, a list of those applications must be made publicly available on an Internet site maintained by or on behalf of the Department.
+
+(3) Subclauses (4) to (6) apply in respect of an application that the chief executive requires to be made online.
+
+(4) The application must be made—
+
+- (a) online on an Internet site maintained by or on behalf of the Department; and
+- (b) using the electronic form provided on the site for the purpose.
+
+(5) Without limiting subclause (4)(b), the applicant must—
+
+- (a) complete the electronic form in English and include—
+  - (i) his or her full name; and
+  - (ii) his or her date of birth; and
+  - (iii) the details of his or her passport or other certificate of identity and, if applicable, confirm that he or she has the appropriate status for the visa category under which the application is being made; and
+- (b) produce the information and evidence required by the relevant immigration instructions to demonstrate that the applicant fits the category or categories under which the application is being made; and
+- (c) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant’s knowledge; and
+- (d) agree that, if the applicant’s circumstances change before any visa is granted, the applicant will notify an immigration officer of the change in circumstances; and
+- (e) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
+- (f) pay the immigration levy that is payable (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
+
+(6) The immigration officer processing the application may require the applicant to do 1 or more of the following before determining the application:
+
+- (a) be interviewed by an immigration officer:
+- (b) produce his or her passport or other certificate of identity:
+- (c) produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application:
+- (d) produce travel tickets to a country that the applicant has right of entry to or other evidence of onward travel arrangements that the officer thinks necessary for him or her to determine the application:
+- (e) produce evidence of the applicant’s funds for maintenance while in New Zealand or evidence of the applicant’s sponsorship that the officer thinks necessary for him or her to determine the application.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23AA: inserted, on 7 December 2015, by [regulation 16](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651151) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+
+</details>
 
 <a id="DLM6090115"></a>
 
@@ -846,7 +939,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 - (f) produce the information and evidence required by immigration instructions to demonstrate he or she fits the category under which he or she is applying; and
 - (g) acknowledge that the details supplied in support of the application are true and correct to the best of the applicant's knowledge; and
 - (h) agree that, if his or her circumstances change before any visa is granted, or before the application is determined, the applicant will notify an immigration officer of the change; and
-- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application.
+- (i) pay the prescribed fee or arrange for its payment in a manner acceptable to the immigration officer processing the application; and
+- (j) pay the immigration levy that is payable by the applicant (if any), or arrange for its payment in a manner acceptable to the immigration officer processing the application.
 
 (5) The immigration officer processing the application may require the applicant to do 1 or more of the following before the immigration officer determines the application:
 
@@ -859,6 +953,8 @@ A person who holds a transit visa or to whom a transit visa waiver applies may b
 <details><summary>Amendment history</summary>
 
 - Regulation 23A: inserted, on 18 April 2014, by [regulation 11](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975256) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 23A(4)(i): amended, on 7 December 2015, by [regulation 17(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651153) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 23A(4)(j): inserted, on 7 December 2015, by [regulation 17(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651153) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -966,7 +1062,7 @@ A prescribed fee is imposed for the following matters:
 
 <a id="DLM3463813"></a>
 
-#### 26AAB Exemptions from or reductions in prescribed fees
+#### 26AAB Exemptions from prescribed fees
 
 (1) Despite anything to the contrary in these regulations, a prescribed fee is not payable by—
 
@@ -981,43 +1077,23 @@ A prescribed fee is imposed for the following matters:
 - (a) an application for a visa under Skilled Migrant Category Job Search immigration instructions; or
 - (b) an application for a visa that is associated with an application to which paragraph (a) applies.
 
-(4) The prescribed fee for the following applications for a residence class visa specified in [Schedule 4](#DLM3463818) is reduced by NZ$92:
+(4) *\[Revoked\]*
 
-- (a) an application by a citizen of Samoa (other than an application that—
-  - (i) relates to the Samoan Quota scheme immigration instructions; or
-  - (ii) is made for a permanent resident visa or a resident visa by a person who holds or has previously held a resident visa):
-- (b) an application associated with the Victims of Domestic Violence immigration instructions (other than an application for a permanent resident visa or a resident visa made by a person who holds or has previously held a resident visa):
-- (c) an application (other than an application for a permanent resident visa or a resident visa made by a person who holds or has previously held a resident visa) made by a person who, on a previous application made on or after 1 July 2003, paid—
-  - (i) the applicable fee for a temporary visa (Long-term Business); or
-  - (ii) the applicable fee for a temporary visa (work visa under Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports) immigration instructions, Talent (Employer Accreditation) immigration instructions, or Talent (Long-term Skills Shortage List) immigration instructions); or
-  - (iii) the applicable fee for a temporary visa (Entrepreneur Work Visa); or
-  - (iv) the applicable fee under the [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) for—
-    - (A) a work permit, or a work visa, under the Talent (Accredited Employers) work policy, Talent (Arts, Culture, and Sports) work policy, and priority occupations list work policy; or
-    - (B) a long-term business visa or permit.
+(5) *\[Revoked\]*
 
-(5) The prescribed fee for an application for a specified visa is reduced by NZ$92 where the applicant is—
+(5A) *\[Revoked\]*
 
-- (a) a citizen of Samoa; or
-- (b) a person who, on a previous application made on or after 1 July 2003, paid the applicable fee for a specified visa; or
-- (c) a person who, on a previous application made on or after 1 July 2003, paid the applicable fee for a temporary visa (Long-term Business); or
-- (d) a person who, on a previous application made on or after 1 July 2003, paid the applicable fee under the [Immigration Regulations 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/284-immigration-regulations-1999.md) for—
-  - (i) a work permit, or a work visa, under the Talent (Accredited Employers) work policy, Talent (Arts, Culture, and Sports) work policy, and priority occupations list work policy; or
-  - (ii) a long-term business visa or permit.
-
-(5A) In subclause (5), **specified visa** means—
-
-- (a) a temporary visa (Entrepreneur Work Visa); or
-- (b) a temporary work visa under the Work Partnership/Work to Residence: Talent (Arts, Culture, and Sports) immigration instructions, the Talent (Employer Accreditation) immigration instructions, or the Talent (Long-term Skills Shortage List) immigration instructions.
-
-(6) A person to whom subclause (4) or (5) applies and who satisfies more than 1 of the criteria for a reduction in the prescribed fee is only entitled to a single fee reduction of NZ$92.
+(6) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26AAB: inserted, at 2 am on 29 November 2010, by [regulation 24](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317335) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26AAB heading: amended, on 7 December 2015, by [regulation 18(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 26AAB(3)(a): amended, on 25 July 2011, by [regulation 5](../2011/214-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2011.md#DLM3812819) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2011 (SR 2011/214).
-- Regulation 26AAB(4): replaced, on 22 August 2014, by [regulation 9(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233619) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
-- Regulation 26AAB(5): replaced, on 9 January 2015, by [regulation 4](../2014/391-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6322513) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2014 (LI 2014/391).
-- Regulation 26AAB(5A): inserted, on 9 January 2015, by [regulation 4](../2014/391-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6322513) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2014 (LI 2014/391).
+- Regulation 26AAB(4): revoked, on 7 December 2015, by [regulation 18(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 26AAB(5): revoked, on 7 December 2015, by [regulation 18(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 26AAB(5A): revoked, on 7 December 2015, by [regulation 18(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+- Regulation 26AAB(6): revoked, on 7 December 2015, by [regulation 18(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651154) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -1035,39 +1111,13 @@ A prescribed fee may be paid in cash only at the offices of the Department situa
 
 <a id="DLM3148151"></a>
 
-#### 26 Migrant levy
+#### 26 Prescribed fees and immigration levy inclusive of GST
 
-(1) A migrant levy of NZ$310 is payable by every person who is granted a residence class visa—
-
-- (a) at any time and place other than on arrival in New Zealand at an immigration control area; and
-- (b) in accordance with any category of immigration instructions; and
-- (c) whether the person was an applicant for the visa in his or her own right or included in another person's application.
-
-(2) However, for the following people, the migrant levy is NZ$155:
-
-- (a) a person described in subclause (1) who is—
-  - (i) granted a resident visa; and
-  - (ii) less than 5 years old:
-- (b) a person described in subclause (1) who is granted a resident visa under the Pacific Access Category immigration instructions.
-
-(3) Despite subclauses (1) and (2), the maximum total migrant levy payable for a group of people who have been granted visas as a result of a single visa application is the sum of the amounts payable by the 4 oldest people included in the application.
-
-(4) To avoid doubt, the migrant levy payable in accordance with this regulation is in addition to any other amount payable for the application for the relevant visa (or visas), or the granting of the relevant visa (or visas), or both.
-
-(5) This regulation applies to a person unless—
-
-- (a) the Minister provides otherwise by way of special direction; or
-- (b) the person is exempt from the requirement to pay the levy under regulation 28.
-
-(6) *\[Revoked\]*
+The prescribed fees and immigration levy imposed by these regulations are inclusive of goods and services tax.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 26(1): amended, at 2 am on 29 November 2010, by [regulation 25(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 26(2): amended, at 2 am on 29 November 2010, by [regulation 25(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 26(2)(b): amended, at 2 am on 29 November 2010, by [regulation 25(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 26(5): substituted, at 2 am on 29 November 2010, by [regulation 25(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 26(6): revoked, at 2 am on 29 November 2010, by [regulation 25(4)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317339) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 26: replaced, on 7 December 2015, by [regulation 19](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651155) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -1075,43 +1125,37 @@ A prescribed fee may be paid in cash only at the offices of the Department situa
 
 #### 27 Migrant levy must be deposited with chief executive before visa granted
 
-The migrant levy payable under [regulation 26](#DLM3148151) must be deposited with the chief executive before the relevant visa is granted to the person concerned.
+<details><summary>Amendment history</summary>
+
+- Regulation 27: revoked, on 7 December 2015, by [regulation 19](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651155) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM3148153"></a>
 
 #### 28 Exemption from payment of migrant levy
 
-The following people are exempt from paying the migrant levy imposed under [regulation 26](#DLM3148151):
-
-- (a) a person who has previously paid a migrant levy:
-- (b) a citizen of Samoa granted a residence class visa under any of the following categories of immigration instructions:
-  - (i) the Samoan Quota scheme:
-  - (ii) the Special Quota Places Category:
-  - (iii) a family category:
-- (c) a refugee or a protected person granted a residence class visa:
-- (d) a person granted a residence class visa on the basis of his or her relationship with a person described in paragraph (c):
-- (e) a person granted a residence class visa under the Special Category for Victims of Domestic Violence:
-- (f) a person granted a residence class visa under the Special Category for Victims of People Trafficking immigration instructions.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28(b): amended, at 2 am on 29 November 2010, by [regulation 26(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317340) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 28(b)(iii): amended, at 2 am on 29 November 2010, by [regulation 26(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317340) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 28(f): added, at 2 am on 29 November 2010, by [regulation 26(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317340) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 28: revoked, on 7 December 2015, by [regulation 19](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651155) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3463815"></a>
 
 #### 28A Prescribed fees and migrant levy inclusive of GST
 
-The prescribed fees and the migrant levy imposed by these regulations are inclusive of goods and services tax.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 28A: inserted, at 2 am on 29 November 2010, by [regulation 27](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317341) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Regulation 28A: revoked, on 7 December 2015, by [regulation 19](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651155) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM3463816"></a>
 
@@ -1239,22 +1283,23 @@ The following people are exempt from the requirement to present themselves to an
 
 (2) A person must make an application on an approved form.
 
-(3) An application must be given to an immigration officer at an office of the Department together with the following material:
+(3) An application must be given to an immigration officer together with the following material:
 
 - (a) the applicant's passport or certificate of identity; and
 - (b) if applicable, any previous or expired passport or certificate of identity; and
 - (c) evidence of the applicant's current visa; and
 - (d) the prescribed fee.
 
-(3A) However, subclause (3) does not apply to an application that is made online, in which case [regulation 23A](#DLM6090115) applies instead.
+(3A) However, subclause (3) does not apply to an application that is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115).
 
 (4) The immigration officer processing the application may before determining the application require the applicant to produce further information or evidence (including photographs) that the officer thinks necessary for him or her to determine the application.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 32(3): amended, on 7 December 2015, by [regulation 20(1)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651157) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 32(3)(c): amended, at 2 am on 29 November 2010, by [regulation 30](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317348) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 32(3)(d): added, at 2 am on 29 November 2010, by [regulation 30](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317348) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
-- Regulation 32(3A): inserted, on 18 April 2014, by [regulation 16](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975261) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 32(3A): replaced, on 7 December 2015, by [regulation 20(2)](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651157) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -1262,7 +1307,7 @@ The following people are exempt from the requirement to present themselves to an
 
 #### 33 Application for endorsement of New Zealand citizenship in foreign passport
 
-(1AA) This regulation applies to an application for endorsement of New Zealand citizenship in a foreign passport (unless the application is made online, in which case [regulation 23A](#DLM6090115) applies instead).
+(1AA) This regulation applies to an application for endorsement of New Zealand citizenship in a foreign passport unless the application is made online under [regulation 23AA](#DLM6682179) or [23A](#DLM6090115).
 
 (1) A first-time application for endorsement of New Zealand citizenship in a foreign passport must—
 
@@ -1294,7 +1339,7 @@ The following people are exempt from the requirement to present themselves to an
 
 <details><summary>Amendment history</summary>
 
-- Regulation 33(1AA): inserted, on 18 April 2014, by [regulation 17](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975262) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
+- Regulation 33(1AA): replaced, on 7 December 2015, by [regulation 21](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651158) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 - Regulation 33(1)(e)(ia): inserted, at 2 am on 29 November 2010, by [regulation 31(1)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317349) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Regulation 33(2)(e)(ia): inserted, at 2 am on 29 November 2010, by [regulation 31(2)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317349) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 
@@ -1347,6 +1392,38 @@ The following people are exempt from the requirement to present themselves to an
 - Regulation 35: inserted, on 6 November 2015, by [regulation 6](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595130) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015 (LI 2015/230).
 
 </details>
+
+<a id="DLM6682304"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to these regulations after 1 December 2015
+
+[r 4AA](#DLM6682138)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 7 December 2015, by [regulation 22](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651111) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+
+</details>
+
+<a id="DLM6682305"></a>
+
+## Part 1 Provisions relating to Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015
+
+<a id="DLM6682306"></a>
+
+#### 1 Interpretation
+
+In [clause 2](#DLM6682311),—
+
+**amendment regulations** means the [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651125)
+
+**relevant person** has the meaning given to it by [section 399(7)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441231) of the Act.
+
+<a id="DLM6682311"></a>
+
+#### 2 Transitional provision
+
+Regulations 26 to 28, as in force immediately before the commencement of the amendment regulations, continue to apply in respect of a relevant person who under [section 399(8)(b)](../../../act/public/2009/51-immigration-act-2009.md#DLM1441231) of the Act would have been liable to pay the migrant levy.
 
 <a id="DLM3148160"></a>
 
@@ -1405,6 +1482,12 @@ Each member of a visiting force (including a member of the civilian component of
 - (a) each person is travelling to New Zealand in the ordinary course of the person's duty or employment; and
 - (b) each person is seeking a temporary entry class visa at an immigration control area; and
 - (c) the craft transporting the visiting force is a commercial craft.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 paragraph 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+
+</details>
 
 <a id="DLM3148167"></a>
 
@@ -1514,7 +1597,6 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2 paragraph 4: substituted, at 2 am on 29 November 2010, by [regulation 33(3)](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317351) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
 - Schedule 2 paragraph 8(10A): inserted, on 1 July 2013, by [regulation 4](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207517) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013 (SR 2013/229).
 
 </details>
@@ -1569,111 +1651,102 @@ Citizens of the following countries, but only if the person concerned is seeking
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4: replaced, on 2 July 2012, by [regulation 5](../2012/107-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487645) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2012 (SR 2012/107).
+- Schedule 4: replaced, on 7 December 2015, by [regulation 23](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651113) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
-| **Regulation under which fee prescribed** | **Matter for which fee prescribed**<br>**New Zealand** | **Fee (NZ$)**<br>**Pacific** | **Rest of World** |  |
+| **Regulation under which fee prescribed** | **Matter for which fee prescribed**<br>**New Zealand** | **Fee (NZ$)**<br>**Pacific** | **Rest of world** |  |
 | --- | --- | --- | --- | --- |
-| [5(1) and (2)(d)(iia)](#DLM3148123) | Residence class visa application—Skilled Migrant Category | 1,810 | 1,550 | 2,400 |
-|  | Residence class visa application—Investor Plus (Investor 1 Category) | 4,100 | 3,990 | 3,990 |
-|  | Residence class visa application—Investor (Investor 2 Category) | 4,100 | 3,990 | 3,990 |
-|  | Residence class visa application—Entrepreneur Residence Category | 3,200 | 3,200 | 3,200 |
-|  | Residence class visa application—Family Category | 930 | 930 | 1,600 |
-|  | Residence class visa application—Samoan Quota scheme | 710 | 690 |  |
-|  | Residence class visa application—Pacific Access Category | 770 | 750 |  |
-|  | Residence class visa application—Refugee Family Support Category | 580 | 570 | 800 |
-|  | Residence class visa application—Residence from Work Category | 930 |  |  |
-|  | Residence class visa application—Parent Retirement Category | 3,200 | 3,200 | 3,200 |
-|  | Residence class visa application—any other residence category | 930 | 930 | 1,600 |
-| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 180 | 180 | 180 |
-| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa | 180 | 180 | 180 |
-| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa | 180 | 180 | 180 |
-| [6(1)(d) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa | 180 | 180 | 180 |
-| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (physical) | 650 | 650 | 650 |
-|  | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (electronic) | 510 | 510 | 510 |
-|  | Notification of expression of interest in applying for residence class visa—Investor 2 Category | 595 | 595 | 595 |
-|  | Notification of expression of interest in applying for residence class visa—Parent Category (physical) | 420 | 420 | 420 |
-|  | Notification of expression of interest in applying for residence class visa—Parent Category (electronic) | 330 | 330 | 330 |
-|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 70 | 70 | 70 |
+| *Residence class visa* |  |  |  |  |
+| [5(1) and (2)(e)(i)](#DLM3148123) | Residence class visa application—Skilled Migrant Category | 1,890 | 1,620 | 2,505 |
+|  | Residence class visa application—Investor Plus (Investor 1 Category) | 4,280 | 4,165 | 4,165 |
+|  | Residence class visa application—Investor (Investor 2 Category) | 4,280 | 4,165 | 4,165 |
+|  | Residence class visa application—Entrepreneur Residence Category | 3,340 | 3,340 | 3,340 |
+|  | Residence class visa application—Residence from Work Category | 970 | - | - |
+|  | Residence class visa application—Family Category | 970 | 970 | 1,670 |
+|  | Residence class visa application—Parent Retirement Category | 3,340 | 3,340 | 3,340 |
+|  | Residence class visa application—Samoan Quota scheme | 740 | 720 | - |
+|  | Residence class visa application—Pacific Access Category | 805 | 785 | - |
+|  | Residence class visa application—Refugee Family Support Category | 605 | 595 | 835 |
+|  | Residence class visa application—any other residence category | 970 | 970 | 1,670 |
+| *Residence class visa—application by holder or former holder of resident visa* |  |  |  |  |
+| [6(1)(a) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person holding resident visa | 190 | 190 | 190 |
+| [6(1)(b) and (2)(d)(iiia)](#DLM3148124) | Permanent resident visa application by person who previously held resident visa | 190 | 190 | 190 |
+| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Resident visa application by person who previously held resident visa | 190 | 190 | 190 |
+| [6(1)(c) and (2)(d)(iiia)](#DLM3148124) | Variation of travel conditions of visa by person holding resident visa | 190 | 190 | 190 |
+| *Residence class visa—related matters* |  |  |  |  |
+| [9(b)](#DLM3148129) | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (hard copy) | 680 | 680 | 680 |
+|  | Notification of expression of interest in applying for residence class visa—Skilled Migrant Category (online) | 530 | 530 | 530 |
+|  | Notification of expression of interest in applying for residence class visa—Investor 2 Category | 620 | 620 | 620 |
+|  | Notification of expression of interest in applying for residence class visa—Parent Category (hard copy) | 440 | 440 | 440 |
+|  | Notification of expression of interest in applying for residence class visa—Parent Category (online) | 345 | 345 | 345 |
+|  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (first year of notification) | 75 | 75 | 75 |
 |  | Notification of expression of interest in applying for residence class visa—Pacific Access Category (subsequent year of notification) | 30 | 30 | 30 |
-| [10(1) and (2)(e)(iia)](#DLM3148131) | Temporary visa application—visitor visa | 165 | 130 | 165 |
-|  | Temporary visa application—student visa | 250 | 195 | 270 |
-|  | Temporary entry class visa application—limited visa: limited student visa | 250 | 195 | 270 |
-|  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer | 270 | 230 | 270 |
-|  | Temporary entry class visa application—limited visa: any other category | 165 | 130 | 165 |
-|  | Temporary visa application—student visa made online by education provider | 95 |  |  |
-|  | Temporary visa application— group visitor visa per person (made offshore only): Beijing, Shanghai, Taipei |  |  | 80 |
-|  | Temporary visa application— group visitor visa per person (made offshore only): Bangkok (Thai citizens only) |  |  | 80 |
-|  | Temporary visa application— group visitor visa per person (made offshore only): approved destination status (China) |  |  | 50 |
-|  | Temporary visa application— group visitor visa per person (made offshore only): other | 80 | 80 | 80 |
-|  | Temporary visa application— Retirement Category visitor visa | 3,200 | 3,200 | 3,200 |
-| [10(1)(a)](#DLM3148131), [12(1) and (3)(g)](#DLM3148133) | Temporary visa application—work visa under Silver Fern Job Search immigration instructions | 230 | 230 | 230 |
-| [10(1) and (2)(e)(iia)](#DLM3148131), [23A(1)(c) and (4)(i)](#DLM6090115) | Temporary visa application—work visa under working holidaymaker extension | 165 |  | 165 |
-|  | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) | 360 | 360 | 360 |
-|  | Temporary visa application—work visa under any other category of immigration instruction | 270 | 230 | 270 |
-|  | Temporary visa application—Entrepreneur Work Visa | 3,200 | 2,700 | 3,200 |
-| [10(1) and (2)(e)(iia)](#DLM3148131), [12(1), (1A), and (3)(g)](#DLM3148133), [23A(1)(c) and (4)(i)](#DLM6090115) | Temporary visa application—work visa under working holiday scheme | 165 |  | 165 |
-| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa | 185 |  |  |
-| [15(1)(d)(iia)](#DLM3148137) | Transit visa application | 140 | 140 | 140 |
-|  | Transit visa application—group Chinese nationals per person | 80 |  | 80 |
-| [26AA(a)](#DLM3463812) | Request for special direction | 185 | 185 | 185 |
-| [26AA(b)](#DLM3463812) | Residence class visa granted under section 61 of Act | 835 |  |  |
-| [26AA(b)](#DLM3463812) | Temporary entry class visa granted under section 61 of Act | 350 |  |  |
-| [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 165 | 165 | 165 |
-| [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 250 |  |  |
-| [26AA(daa)](#DLM3463812) | Labour hire company accreditation (Essential Skills Category immigration instructions)—first year of accreditation | 1,700 |  |  |
-|  | Labour hire company accreditation (Essential Skills Category immigration instructions)—subsequent year of accreditation | 480 |  |  |
-| [26AA(dab)](#DLM3463812) | Reconsideration of application from labour hire company for accreditation (Essential Skills Category immigration instructions) | 185 |  |  |
-| [26AA(da)](#DLM3463812) | Request under immigration instructions by an employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 4,900 |  |  |
-| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 250 |  |  |
-| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 280 | 280 | 280 |
-| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category | 85 |  |  |
-| [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation | 1,700 |  |  |
-|  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation | 480 |  |  |
-| [26AA(i)](#DLM3463812) | Reconsideration of application from employer for talent employer accreditation | 185 |  |  |
-| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,700 |  |  |
-|  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 480 |  |  |
-| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 835 |  |  |
-| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 220 |  |  |
-| [32(1)(a)](#DLM3148157) | Confirmation of immigration status | 105 |  |  |
-| [32(1)(b)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 105 | 105 | 105 |
-| [33(1)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 130 | 130 | 130 |
-| [33(2)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 80 | 80 | 80 |
-
-<details><summary>Amendment history</summary>
-
-- Schedule 4: amended, on 1 July 2015, by [regulation 5(4)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(a)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(b)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(c)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(d)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(1)(e)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(2)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 12 June 2015, by [regulation 5(3)](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480501) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015 (LI 2015/108).
-- Schedule 4: amended, on 19 September 2014, by [regulation 11(1)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233621) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
-- Schedule 4: amended, on 19 September 2014, by [regulation 11(2)](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233621) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014 (LI 2014/283).
-- Schedule 4: amended, on 18 April 2014, by [regulation 20(2)(a)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Schedule 4: amended, on 18 April 2014, by [regulation 20(3)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Schedule 4: amended, on 18 April 2014, by [regulation 20(4)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Schedule 4: amended, on 24 March 2014, by [regulation 20(1)(a)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Schedule 4: amended, on 24 March 2014, by [regulation 20(1)(b)](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975201) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014 (LI 2014/79).
-- Schedule 4: amended, on 9 September 2013, by [regulation 4](../2013/312-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5450708) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2013 (SR 2013/312).
-- Schedule 4: amended, on 19 February 2013, by [regulation 5](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017915) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013 (SR 2013/6).
-- Schedule 4: amended, on 24 August 2012, by [regulation 4](../2012/224-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4673812) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2012 (SR 2012/224).
-- Schedule 4: amended, on 5 July 2012, by [regulation 5](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487908) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012 (SR 2012/117).
-
-</details>
+| *Temporary visa—visitor visa* |  |  |  |  |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—visitor visa (hard copy) | 151 | 116 | 151 |
+| [10(1)(a), 23A(1)(c) and (4)(i)](#DLM3148131) | Temporary visa application—visitor visa (online) | 151 | 116 | 151 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Retirement Category visitor visa | 3,340 | 3,340 | 3,340 |
+|  | Temporary visa application—group visitor visa per person (made offshore only): approved destination status (China) | - | - | 40 |
+|  | Temporary visa application—group visitor visa per person: other | 70 | 70 | 70 |
+| *Temporary visa—student visa* |  |  |  |  |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (hard copy) | 260 | 205 | 280 |
+| [10(1)(a), 23A(1)(c) and 4(i)](#DLM3148131) | Temporary visa application—student visa (online) | 233 | 178 | 253 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—student visa (submitted by education provider) | 100 | - | - |
+| *Temporary visa—work visa* |  |  |  |  |
+| [10(1)(a), 23AA(1) and (5)(e)](#DLM3148131) | Temporary visa application—work visa under Silver Fern Job Search immigration instructions | 260 | 260 | 260 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) (hard copy) | 375 | 375 | 375 |
+| [10(1)(a), 23A(1)(c) and (4)(i)](#DLM3148131) | Temporary visa application—work visa under Work Partnership/Work to Residence (Talent (Arts, Culture, and Sports), Talent (Employer Accreditation), or Talent (Long-term Skills Shortage List)) (online) | 355 | 355 | 355 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—Entrepreneur Work Visa | 3,340 | 2,820 | 3,340 |
+| [10(1)(a), 23AA(1) and (5)(e)](#DLM3148131) | Temporary visa application—work visa under working holiday scheme (online) | 170 | - | 170 |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary visa application—work visa under working holiday scheme (hard copy) | 170 | - | 170 |
+|  | Temporary visa application—work visa under working holidaymaker extension | 170 | - | 170 |
+|  | Temporary visa application—work visa under any other category of immigration instruction (hard copy) | 280 | 240 | 280 |
+| [10(1)(a), 23A(1)(c) and (4)(i)](#DLM3148131) | Temporary visa application—work visa under any other category of immigration instruction (online) | 260 | 220 | 260 |
+| *Temporary visa—related matters* |  |  |  |  |
+| [14(1)(c)(iii)](#DLM3148135) | Application for reconsideration of decision to decline further temporary visa | 195 | - | - |
+| *Limited visa* |  |  |  |  |
+| [10(1) and (2)(f)(i)](#DLM3148131) | Temporary entry class visa application—limited visa: limited student visa | 260 | 205 | 280 |
+|  | Temporary entry class visa application—limited visa: limited visa for recognised seasonal employer | 280 | 240 | 280 |
+|  | Temporary entry class visa application—limited visa: any other category | 170 | 135 | 170 |
+| *Transit visa* |  |  |  |  |
+| [15(1AA) and (1)(d)(iia)](#DLM3148137) | Transit visa application | 145 | 145 | 145 |
+|  | Transit visa application—group Chinese nationals per person | 85 | - | 85 |
+| *Other matters—applications or requests by employers and organisations* |  |  |  |  |
+| [26AA(d)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers | 400 | - | - |
+| [26AA(da)](#DLM3463812) | Request under immigration instructions by employer for approval in principle to recruit overseas workers under foreign crew of fishing vessels instructions | 5,115 | - | - |
+| [26AA(e)](#DLM3463812) | Request under immigration instructions for supplementary seasonal employment approval in principle | 260 | - | - |
+| [26AA(j)](#DLM3463812) | Recognised Seasonal Employer status | 870 | - | - |
+| [26AA(k)](#DLM3463812) | Agreement to recruit under Recognised Seasonal Employer work immigration instructions | 230 | - | - |
+| [26AA(daa)](#DLM3463812) | Labour hire company accreditation (Essential Skills Category immigration instructions)—first year of accreditation | 1,775 | - | - |
+|  | Labour hire company accreditation (Essential Skills Category immigration instructions)—subsequent year of accreditation | 500 | - | - |
+| [26AA(dab)](#DLM3463812) | Reconsideration of application from labour hire company for accreditation (Essential Skills Category immigration instructions) | 195 | - | - |
+| [26AA(h)](#DLM3463812) | Employer accreditation (under talent work immigration instructions)—first year of accreditation | 1,775 | - | - |
+|  | Employer accreditation (under talent work immigration instructions)—subsequent year accreditation | 500 | - | - |
+| [26AA(i)](#DLM3463812) | Reconsideration of application from employer for talent employer accreditation | 195 | - | - |
+| [26AA(ia)](#DLM3463812) | Entertainment industry accreditation (under specific purpose or events immigration instructions)—first year of accreditation | 1,775 | - | - |
+|  | Entertainment industry accreditation (under specific purpose or events immigration instructions)—subsequent year accreditation | 500 | - | - |
+| *Other matters—general* |  |  |  |  |
+| [26AA(a)](#DLM3463812) | Request for special direction | 195 | 195 | 195 |
+| [26AA(b)](#DLM3463812) | Residence class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 870 | - | - |
+|  | Temporary entry class visa granted under [section 61](../../../act/public/2009/51-immigration-act-2009.md#DLM1440673) of Act | 365 | - | - |
+| [26AA(c)](#DLM3463812) | Application for variation of conditions imposed on any type of temporary entry class visa | 170 | 170 | 170 |
+| [26AA(f)](#DLM3463812) | Call-out fee where office is opened outside normal working hours in order to process immigration matter | 290 | 290 | 290 |
+| [26AA(g)](#DLM3463812) | Registration under Refugee Family Support Category | 90 | - | - |
+| [32(1)(a) and (3)(d)](#DLM3148157) | Confirmation of immigration status | 110 | 110 | 110 |
+| [32(1)(b) and (3)(d)](#DLM3148157) | Transfer fee where visa stamp or label transferred from one passport or certificate of identity to another | 110 | 110 | 110 |
+| [33(1AA) and (1)(e)(ia)](#DLM3148158) | First endorsement of New Zealand citizenship in foreign passport | 135 | 135 | 135 |
+| [33(1AA) and (2)(e)(ia)](#DLM3148158) | Second or subsequent endorsement of New Zealand citizenship in foreign passport | 85 | 85 | 85 |
 
 <a id="DLM3463820"></a>
 
-## Schedule 5 People not required to pay prescribed fee
+## Schedule 5 People exempt from paying prescribed fees and immigration levy
 
-[r 26AAB(1)(b)](#DLM3463813)
+[rr 4C,](#DLM6682145)[26AAB(1)(b)](#DLM3463813)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 5: added, at 2 am on 29 November 2010, by [regulation 36](382-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2010.md#DLM3317356) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2010 (SR 2010/382).
+- Schedule 5 heading: replaced, on 7 December 2015, by [regulation 24](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651159) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
 
 </details>
 
@@ -1725,6 +1798,38 @@ Officials of government entities entering or transiting through New Zealand en r
 
 A holder of a diplomatic or other official passport entering or transiting through New Zealand for the purpose of assisting with the operations of the embassy or consulate (in New Zealand or elsewhere) for which the person holds the passport and on which he or she is travelling.
 
+<a id="DLM6682402"></a>
+
+## Schedule 6 Immigration levy
+
+[r 4B](#DLM6682143)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6: inserted, on 7 December 2015, by [regulation 25](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651115) of the Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015 (LI 2015/274).
+
+</details>
+
+| **Category of applicant** | **Levy (NZ$)** |
+| --- | --- |
+| Applicant for group visitor visa | 10 |
+| Applicant for visitor visa: any other category | 14 |
+| Applicant for student visa | 17 |
+| Applicant for work visa | 38 |
+| Applicant for limited visa: limited visa for recognised seasonal employer | 10 |
+| Applicant for limited visa: limited student visa | 17 |
+| Applicant for limited visa: any other category | 14 |
+| Applicant for resident visa—Skilled Migrant Category | 580 |
+| Applicant for resident visa—Investor Plus (Investor 1 Category) | 580 |
+| Applicant for resident visa—Investor (Investor 2 Category) | 580 |
+| Applicant for resident visa—Entrepreneur Residence Category | 580 |
+| Applicant for resident visa—Residence from Work Category | 580 |
+| Applicant for resident visa—Employees of Relocating Business Category | 580 |
+| Applicant for resident visa—Family Category | 280 |
+| Applicant for resident visa—Pacific Access Category | 280 |
+| Applicant for resident visa—Parent Retirement Category | 280 |
+| Applicant for resident visa—Pitcairn Islanders | 280 |
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -1747,13 +1852,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2015](../2015/274-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6651125) (LI 2015/274)
+
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2015](../2015/230-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6595119) (LI 2015/230)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2015](../2015/108-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2015.md#DLM6480513) (LI 2015/108)
 
 Immigration Amendment Act 2015 (2015 No 48): [section 113](../../../act/public/2015/48-immigration-amendment-act-2015.md#DLM6419119)
-
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2014](../2014/391-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6322505) (LI 2014/391)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2014](../2014/283-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM6233600) (LI 2014/283)
 
@@ -1761,13 +1866,9 @@ Immigration Amendment Act 2015 (2015 No 48): [section 113](../../../act/public/2
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2014](../2014/79-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2014.md#DLM5975241) (LI 2014/79)
 
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2013](../2013/312-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5450700) (SR 2013/312)
-
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 2) 2013](../2013/229-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM5207509) (SR 2013/229)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations 2013](../2013/6-immigration-visa-entry-permission-and-related-matters-amendment-regulations-2013.md#DLM5017906) (SR 2013/6)
-
-[Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 4) 2012](../2012/224-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4673805) (SR 2012/224)
 
 [Immigration (Visa, Entry Permission, and Related Matters) Amendment Regulations (No 3) 2012](../2012/117-immigration-visa-entry-permission-and-related-matters-amendment-regulations-no.md#DLM4487900) (SR 2012/117)
 
