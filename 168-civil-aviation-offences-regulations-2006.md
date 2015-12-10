@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2015-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 10 December 2015
 
 Dame Sian Elias, Administrator of the Government
 
@@ -22,9 +22,9 @@ At Wellington this 26th day of June 2006
 
 Present:<br>Her Excellency the Administrator of the Government in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Transport.
 
@@ -139,7 +139,6 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 19.15(a) | No foreign registered aircraft may be operated for hire or reward (other than on air transport operation) except with approval of Director. | 5,000 | 30,000 |  |  |
 | Rule 19.15(b) | Holder of approval to operate foreign registered aircraft must comply with conditions or limitations imposed. | 4,000 | 25,000 |  |  |
 | Rule 19.103 | Holder of agricultural aircraft operator certificate must provide statistical returns to Director. | 625 | 3,750 | 250 | 1,500 |
-| Rule 19.105(a) | No person may operate pilotless aircraft except with authorisation and in accordance with conditions. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 19.205 | Qualifications required by pilot-in-command carrying out instrument approach under IFR using GPS receiver. | 5,000 |  | 2,000 |  |
 | Rule 19.207(1) | Person operating aircraft under IFR using GPS equipment must ensure equipment approved and form endorsed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 19.207(2) | Person operating aircraft under IFR using GPS equipment must operate equipment in accordance with manual. | 5,000 | 30,000 | 2,000 | 12,000 |
@@ -643,14 +642,15 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | **Part 95** | **Instrument flight procedure registration** |  |  |  |  |
 | Rule 95.51(a)(1) | Person must not promulgate instrument flight procedures unless details are entered in New Zealand Air Navigation Register in accordance with Part 95. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 95.51(a)(2) | Person must not promulgate instrument flight procedures unless effective date has been notified in *Gazette* in accordance with rule 95.55. | 5,000 | 30,000 | 2,000 | 12,000 |
-| **Part 101** | **Gyrogliders and parasails; and unmanned balloons, kites, rockets, and model aircraft—operating rules** |  |  |  |  |
-| Rule 101.7(a) | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail within restricted area unless they have approval of prescribed administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 101.7(b) | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail within military operating area unless they have approval of prescribed administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
+| **Part 101** | **Gyrogliders and parasails, unmanned aircraft (including balloons), kites, and rockets—operating rules** |  |  |  |  |
+| Rule 101.7(a) | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail within restricted area unless they have approval of responsible administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 101.7(b) | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail within military operating area unless they have approval of responsible administering authority. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.7(c) | Person may not operate gyroglider or parasail within danger area unless person has established that danger area activity will not adversely affect safety of flight. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 101.9 | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail within low flying zone. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.11 | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail in controlled airspace without prior authorisation from responsible ATC unit. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.13 | Person may not operate moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail in manner that creates hazard to aircraft, persons, or property. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.15 | Person operating moored balloon, kite, free balloon, rocket, model aircraft, gyroglider, or parasail may not allow object to be dropped in flight if it creates hazard to other persons or property. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.9 | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail within low flying zone. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.11 | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail in controlled airspace without prior authorisation from responsible ATC unit. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.12 | Person operating unmanned aircraft, kite, rocket, gyroglider, or parasail must be aware of airspace designation or applicable airspace restrictions, or be under supervision of person who does. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.13 | Person must not operate unmanned aircraft, kite, rocket, gyroglider, or parasail without taking all practicable steps to minimise hazards to other aircraft, persons, and property. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.15 | Person operating unmanned aircraft, kite, rocket, gyroglider, or parasail must not allow object to be dropped in flight if it creates hazard to other persons or property. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.53 | Person may not operate moored balloon or kite in prescribed aerodrome area. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.55 | Person may not operate moored balloon or kite within 4 km of aerodrome boundary unless prescribed requirements are met. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.57(a) | Responsibilities of person operating moored balloon or kite above 400 feet AGL. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -680,13 +680,18 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 101.159 | Person may not operate rocket at night. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.161 | Responsibilities of person operating rocket: pre-launch notice to New Zealand NOTAM office. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 101.203 | No person may operate control line model aircraft with single or multiple wire system longer than 30 m. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.205(a) | Responsibilities of person operating model aircraft on or within 4 km of aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.205(b) | No person may operate model aircraft on or over active movement area or active runway strips of aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.207 | Responsibilities of person operating radio controlled model aircraft more than 4 km from aerodrome boundary and above 400 feet AGL. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.209 | Responsibilities of person operating model aircraft: meteorological limitations. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 101.211 | Responsibilities of person operating model aircraft at night. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 101.213 | Responsibilities of person operating model aircraft: giving way to and remaining clear of manned aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 101.215 | Responsibilities of person operating radio controlled model aircraft: construction and operation approval from prescribed model aircraft association. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 101.205(a) | Responsibilities of person operating remotely piloted aircraft or free flight model aircraft within 4 km of aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.205(b) | No person may operate remotely piloted aircraft, control line model aircraft, or free flight model aircraft on or over active movement area or active runway strip of aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.207(a)(1)(i) | Person operating remotely piloted aircraft must avoid operating in airspace above person who has not given consent for aircraft to operate in that airspace. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.207(a)(1)(ii) | Person operating remotely piloted aircraft must avoid operating in airspace above property unless prior consent has been obtained from any persons occupying that property or property owner. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.207(a)(2) | Person operating remotely piloted aircraft must maintain observation of whole surrounding airspace in which aircraft is operating. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.207(a)(3) | Person operating remotely piloted aircraft must not operate aircraft at any height above 400 feet above ground level. | 2,500 | 15,000 | 500 | 3,000 |
+| Rule 101.207(c) | Responsibilities of person operating remotely piloted aircraft more than 4 km from aerodrome boundary and above 400 feet above ground level. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.209 | Responsibilities of person operating remotely piloted aircraft or free flight model aircraft in relation to visual line of sight operation. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 101.211 | Responsibilities of person operating remotely piloted aircraft or free flight model aircraft at night. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 101.213(a) | Responsibilities of person operating remotely piloted aircraft or control line model aircraft to give way to, and remain clear of, manned aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.213(b) | Responsibilities of person operating free flight model aircraft to remain clear of all manned aircraft on the ground and in flight during operation of aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 101.215(b) | Responsibilities of person operating remotely piloted aircraft with gross mass of between 15 kg and 25 kg. | 2,500 | 15,000 | 500 | 3,000 |
 | Rule 101.253(a) | Responsibilities of person operating gyroglider or parasail on or within 4 km of aerodrome boundary. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.253(b) | No person may operate gyroglider or parasail on or over aircraft movement area, or active runway or runway strip area. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 101.255 | Responsibilities of person operating gyroglider or parasail above 400 feet AGL. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -701,6 +706,14 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 101.271(2) | Person operating a parasail must not conduct parasail operation when sustained wind speed exceeds 20 knots. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.273(1) | Person conducting a parasail operation must not perform operation with maximum towline length of more than 300 feet when carrying a solo passenger under 12 years old. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 101.273(2) | Person conducting a parasail operation must not conduct operation with a passenger under 8 years old unless passenger is accompanied by another passenger who is 18 years or over. | 5,000 | 30,000 | 2,000 | 12,000 |
+| **Part 102** | **Unmanned aircraft operator—certification** |  |  |  |  |
+| Rule 102.7 | Person must not perform unmanned aircraft operation except under authority of, and in accordance with, unmanned aircraft operator certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 102.17 | Operator of unmanned aircraft must ensure compliance with conditions of certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 102.21(a) | Responsibilities of unmanned aircraft operator certificate holder to comply with conditions of unmanned aircraft operator certificate. | 5,000 | 30,000 | 1,000 | 6,000 |
+| Rule 102.23(a)(1) | Responsibilities of unmanned aircraft operator certificate holder to ensure exposition is current and that amendments to exposition meet requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 102.23(a)(2) | Responsibilities of unmanned aircraft operator certificate holder to provide Director with copy of amendment to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 102.23(a)(3) | Responsibilities of unmanned aircraft operator certificate holder to amend exposition as Director considers necessary. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 102.23(b) | Unmanned aircraft operator certificate holder must obtain approval of Director for specified changes to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
 | **Part 103** | **Microlight aircraft—operating rules** |  |  |  |  |
 | Rule 103.5(a) | Responsibilities of pilot of microlight aircraft to comply with microlight pilot requirements. | 1,250 |  | 500 |  |
 | Rule 103.5(b) | Pilot of microlight aircraft must comply with privileges and limitations of licence or certificate, and applicable ratings. | 1,250 |  | 500 |  |
@@ -1493,52 +1506,46 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 137.257 | Operator of agricultural aircraft must ensure aircraft equipped with slip indicator. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 137.259 | Operator of agricultural aircraft must ensure aircraft equipped with prescribed equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 139** | **Aerodromes—certification, operation, and use** |  |  |  |  |
-| Rule 139.5(a) | Person may not operate aerodrome serving prescribed aeroplanes except as authorised by aerodrome operating certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.11(c) | Holder of expired or revoked aerodrome operating certificate must surrender certificate to Director. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 139.11(d) | Holder of suspended aerodrome operating certificate must produce certificate to Director for endorsement. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 139.17(b) | Holder of aerodrome operating certificate must provide written report to Director concerning deviation from prescribed requirements in emergency. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.101(1) | Holder of aerodrome operating certificate must hold current and complete copy of aerodrome certification exposition on aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 139.101(2) | Holder of aerodrome operating certificate must comply with exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.101(3) | Holder of aerodrome operating certificate must make exposition available to personnel. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 139.101(4) | Holder of aerodrome operating certificate must continue to meet prescribed standards and requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.101(5) | Holder of aerodrome operating certificate must notify change of address, telephone number, and fax number within prescribed period. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 139.103(a) | Holder of aerodrome operating certificate must employ prescribed maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.103(b) | Holder of aerodrome operating certificate must keep paved manoeuvring areas clear of loose stones and objects. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.103(c) | Holder of aerodrome operating certificate must maintain paved runways in prescribed condition. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.105 | Responsibilities of aerodrome operating certificate holder: maintenance and checking of visual aids for navigation. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.107 | Holder of aerodrome operating certificate must establish procedures ensuring that works carried out on aerodrome do not endanger aircraft operations. | 5,000 | 30,000 |  |  |
-| Rule 139.109 | Responsibilities of aerodrome operating certificate holder: maintenance of emergency plan. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.111(a) | Holder of aerodrome operating certificate must provide rescue and firefighting capability meeting minimum requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.111(b) | Holder of aerodrome operating certificate must increase rescue and firefighting capability in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.111(e) | Holder of aerodrome operating certificate must employ system of preventive maintenance of rescue and firefighting vehicles. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.111(f) | Holder of aerodrome operating certificate to replace inoperative rescue and firefighting vehicles. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.111(g) | Holder of aerodrome operating certificate must respond to each emergency during prescribed operations. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.113 | Holder of aerodrome operating certificate must ensure provision of prescribed air traffic services. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.115(a) | Holder of aerodrome operating certificate must ensure aerodrome provided with apron management service in prescribed conditions. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.115(b) | Holder of aerodrome operating certificate must facilitate transition of aircraft in prescribed circumstances. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.117 | Holder of aerodrome operating certificate must conduct aerodrome inspection programme. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.119 | Responsibilities of aerodrome operating certificate holder: control of ground vehicles on or near aerodrome operational area. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.121 | Holder of aerodrome operating certificate must protect navigation aids and air traffic service facilities. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.123 | Holder of aerodrome operating certificate must give notice of aerodrome operational condition or defect that may affect safe operation of aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.125(a) | Holder of aerodrome operating certificate must establish procedures for restricting aircraft operations where unsafe condition exists on aerodrome. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.127(a) | Holder of aerodrome operating certificate must ensure exposition remains current. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.127(b) | Holder of aerodrome operating certificate must ensure amendments to exposition meet requirements and comply with procedures— |  |  |  |  |
+| Rule 139.5(a) | Person may not operate aerodrome serving prescribed aeroplanes except as authorised by aerodrome operator certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.5A(b) | Person may not operate qualifying aerodrome except as authorised by qualifying aerodrome operator certificate. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.17(b) | Holder of aerodrome operator certificate must provide written report to Director concerning deviation from prescribed requirements in emergency. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.21(d)(3) | Person operating aerodrome, other than certificate holder, must provide aeronautical study meeting prescribed requirements when requested by Director. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.76A | Applicant for aerodrome operator certificate must establish procedures for ensuring works carried out on aerodrome do not endanger aircraft operations. | 5,000 | 30,000 | — | — |
+| Rule 139.101(1) | Holder of aerodrome operator certificate must hold current and complete copy of aerodrome certification exposition on aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.101(2) | Holder of aerodrome operator certificate must comply with exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.101(3) | Holder of aerodrome operator certificate must make exposition available to personnel. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.101(4) | Holder of aerodrome operator certificate must continue to meet prescribed standards and requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.101(5) | Holder of aerodrome operator certificate must notify Director of change of address for service, telephone number, or other contact details within prescribed period. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.103(a) | Holder of aerodrome operator certificate must establish maintenance programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.103(b)(1) | Holder of aerodrome operator certificate must establish aerodrome maintenance programme that provides for keeping paved manoeuvring areas clear of loose objects or debris. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.103(b)(2) | Holder of aerodrome operator certificate must establish aerodrome maintenance programme that provides for maintaining paved runways in prescribed condition. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.105 | Responsibilities of aerodrome operator certificate holder: maintenance and checking of visual aids for navigation. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.109 | Responsibilities of aerodrome operator certificate holder: maintenance of emergency plan. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.111(a) | Holder of aerodrome operator certificate must provide rescue and firefighting capability meeting minimum requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.111(b) | Holder of aerodrome operator certificate must increase rescue and firefighting capability in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.111(e) | Holder of aerodrome operator certificate must employ system of preventive maintenance of rescue and firefighting vehicles. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.111(f) | Holder of aerodrome operator certificate to replace inoperative rescue and firefighting vehicles. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.111(g) | Holder of aerodrome operator certificate must respond to each emergency during prescribed operations. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.113 | Holder of aerodrome operator certificate must ensure provision of prescribed air traffic services. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.115(a) | Holder of aerodrome operator certificate must ensure aerodrome provided with apron management service in prescribed conditions. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.115(b) | Holder of aerodrome operator certificate must facilitate transition of aircraft in prescribed circumstances. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.117 | Holder of aerodrome operator certificate must conduct aerodrome inspection programme. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.119 | Responsibilities of aerodrome operator certificate holder: control of ground vehicles on or near aerodrome operational area. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.121 | Holder of aerodrome operator certificate must protect navigation aids and air traffic service facilities. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.123 | Holder of aerodrome operator certificate must give notice of aerodrome operational condition that may affect safe operation of aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.125 | Holder of aerodrome operator certificate must establish procedures for restricting or prohibiting aircraft operations where unsafe condition exists on aerodrome. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.127(a) | Holder of aerodrome operator certificate must ensure exposition remains current. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.127(b) | Holder of aerodrome operator certificate must ensure amendments to exposition meet requirements and comply with procedures— |  |  |  |  |
 |  | (a) where offence is failing to ensure amendment meets prescribed requirements: | 2,500 | 15,000 | 1,000 | 6,000 |
 |  | (b) where offence is failing to ensure amendment complies with exposition procedures. | 625 | 3,750 | 250 | 1,500 |
-| Rule 139.127(c) | Holder of aerodrome operating certificate must provide Director with copy of each amendment to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.127(d) | Holder of aerodrome operating certificate must notify Director and obtain acceptance of certain changes. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.127(f) | Holder of aerodrome operating certificate must comply with conditions prescribed on changes. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.127(g) | Holder of aerodrome operating certificate must forward certificate for amendment where required. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 139.127(h) | Holder of aerodrome operating certificate must amend exposition as Director considers necessary in interests of safety. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.203(a) | Holder of aerodrome operating certificate must provide barriers for security areas. | 5,000 | 30,000 |  |  |
-| Rule 139.203(d) | Holder of aerodrome operating certificate must meet other requirements for security designated aerodromes. | 5,000 | 30,000 |  |  |
-| Rule 139.205 | Holder of aerodrome operating certificate for non-security designated aerodrome must have prescribed contingency plan and comply with prescribed requirements. | 4,000 | 25,000 |  |  |
-| Rule 139.303 | Aircraft operator: general conditions applying to use of aerodromes. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.305 | Air transport operator: use of place for landing and take-off. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 139.307 | Aircraft operator: use of place for landing or take-off on non-air-transport operations. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.309(a) | Helicopter operator: use of heliport in populous area. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.309(b) | Helicopter operator: use of heliport outside populous area or on external load operation. | 2,500 | 15,000 | 1,000 | 6,000 |
-| Rule 139.309(c) | Helicopter operator must ensure heliport requirements are complied with. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.127(c) | Holder of aerodrome operator certificate must provide Director with copy of each amendment to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.127(d) | Holder of aerodrome operator certificate must notify Director and obtain acceptance of certain changes. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.127(f) | Holder of aerodrome operator certificate must comply with conditions prescribed on changes. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.127(g) | Holder of aerodrome operator certificate must forward certificate for amendment where required. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.127(h) | Holder of aerodrome operator certificate must amend exposition as Director considers necessary in interests of safety. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.203(a) | Holder of aerodrome operator certificate must provide barriers for security areas. | 5,000 | 30,000 |  |  |
+| Rule 139.203(d) | Holder of aerodrome operator certificate must meet other requirements for security designated aerodromes. | 5,000 | 30,000 |  |  |
+| Rule 139.205 | Holder of aerodrome operator certificate for non-security designated aerodrome must have prescribed contingency plan and comply with prescribed requirements. | 4,000 | 25,000 |  |  |
 | Rule 139.351(a)(1) | No person may provide or operate UNICOM service except in prescribed manner. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 139.351(a)(2) | No person may broadcast weather or aerodrome information except in prescribed manner. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 139.353(a) | Person intending to provide UNICOM or AWIB service: application and consent. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -1549,6 +1556,23 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 139.353(g) | Person providing UNICOM service must implement prescribed procedures. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 139.355 | Person operating UNICOM service must be trained and assessed to prescribed requirements. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 139.357 | Person intending to provide UNICOM or AWIB service must provide prescribed information to NZ AIS. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.451(1) | Holder of qualifying aerodrome operator certificate must hold current and complete copy of aerodrome certification exposition on aerodrome. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.451(2) | Holder of qualifying aerodrome operator certificate must comply with exposition. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.451(3) | Holder of qualifying aerodrome operator certificate must make exposition available to personnel. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.451(4) | Holder of qualifying aerodrome operator certificate must continue to meet prescribed standards and requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.451(5) | Holder of qualifying aerodrome operator certificate must notify Director of change of address for service, telephone number, or other contact details within prescribed period. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.453 | Holder of qualifying aerodrome operator certificate must establish procedures for restricting aircraft operations where unsafe condition exists on aerodrome. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.455(a) | Holder of qualifying aerodrome operator certificate must ensure exposition remains current. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.455(b) | Holder of qualifying aerodrome operator certificate must ensure amendments to exposition meet requirements and comply with amendment procedures— |  |  |  |  |
+|  | - (a) where offence is failing to ensure amendments meet prescribed requirements: | 2,500 | 15,000 | 1,000 | 6,000 |
+|  | - (b) where offence is failing to ensure amendment complies with amendment procedures. | 625 | 3,750 | 250 | 1,500 |
+| Rule 139.455(c) | Holder of qualifying aerodrome operator certificate must provide Director with copy of each amendment to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 139.455(d) | Holder of qualifying aerodrome operator certificate must notify Director and obtain acceptance of certain changes. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.455(f) | Holder of qualifying aerodrome operator certificate must comply with conditions prescribed on changes. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.455(g) | Holder of qualifying aerodrome operator certificate must forward certificate to Director for amendment where required. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 139.455(h) | Holder of qualifying aerodrome operator certificate must amend exposition as Director considers necessary in interest of safety. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.503 | Prescribed persons must establish procedures to restrict or prohibit aircraft movements where unsafe condition exists on aerodrome. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 139.505 | Prescribed persons must provide specified data to Director. | 5,000 | 30,000 | 2,000 | 12,000 |
 | **Part 140** | **Aviation security service organisations— certification** |  |  |  |  |
 | Rule 140.5 | No person may provide aviation security services at security designated aerodrome or security designated navigation installation except as authorised by aviation security service certificate. | 5,000 | 30,000 |  |  |
 | Rule 140.13(c) | Holder of expired or revoked aviation security service certificate must surrender certificate to Director. | 1,250 | 7,500 | 500 | 3,000 |
@@ -1807,6 +1831,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 10 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/258-civil-aviation-offences-amendment-regulations-2015.md) of the Civil Aviation (Offences) Amendment Regulations 2015 (LI 2015/258).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 13 June 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) of the Civil Aviation (Offences) Amendment Regulations 2013 (SR 2013/132).
 - Schedule 1: amended, on 5 April 2012, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/31-civil-aviation-offences-amendment-regulations-2012.md) of the Civil Aviation (Offences) Amendment Regulations 2012 (SR 2012/31).
@@ -1843,7 +1868,7 @@ Full name:  \_\_\_\_ Full address:  \_\_\_\_  \_\_\_\_ Occupation:  \_\_\_\_ Dat
 
 ###### Alleged infringement offence(s) details
 
-Date:  \_\_\_\_  Time:  \_\_\_\_ Place:  \_\_\_\_ Aircraft type:  \_\_\_\_ Nationality and registration marks:  \_\_\_\_  \_\_\_\_
+Date:  \_\_\_\_  Time:  \_\_\_\_  Place:  \_\_\_\_  Aircraft type:  \_\_\_\_  Nationality and registration marks:  \_\_\_\_  \_\_\_\_
 
 |  |  |  |
 | --- | --- | --- |
@@ -2081,54 +2106,27 @@ Pursuant to [section 65D(1)(a)(ii)](https://github.com/joshmcarthur/nz-legislati
 
 Rebecca Kitteridge,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 29 June 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Civil Aviation (Offences) Regulations 2006. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Civil Aviation (Offences) Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Civil Aviation (Offences) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/258-civil-aviation-offences-amendment-regulations-2015.md) (LI 2015/258)
 
 [Civil Aviation (Offences) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) (SR 2013/132)
 
