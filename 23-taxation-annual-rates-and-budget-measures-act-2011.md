@@ -9,11 +9,19 @@ assent: "2011-05-24"
 
 # Taxation (Annual Rates and Budget Measures) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/23/en/2011-05-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/23-taxation-annual-rates-and-budget-measures-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/23/en/2015-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 10 December 2015
 
 **Assent:** 24 May 2011
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -31,15 +39,23 @@ This Act is the Taxation (Annual Rates and Budget Measures) Act 2011.
 
 (2) [Section 5(1)](#DLM3741011) comes into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) of the Income Tax Act 2007 for the first Order in Council under section MF 7(1)(a) and (2).
 
-(3) [Section 5(2)](#DLM3741011) comes into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the second Order in Council under section MF 7(1)(a) and (2).
+(3) [Sections 5(2)](#DLM3741011) and [14B(1)](#DLM6694611) come into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the second Order in Council under section MF 7(1)(a) and (2).
 
-(4) [Section 5(3)](#DLM3741011) comes into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the third Order in Council under section MF 7(1)(a) and (2).
+(4) [Sections 5(3)](#DLM3741011) and [14B(2)](#DLM6694611) come into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the third Order in Council under section MF 7(1)(a) and (2).
 
-(5) [Section 5(4)](#DLM3741011) comes into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the fourth Order in Council under section MF 7(1)(a) and (2).
+(5) [Sections 5(4)](#DLM3741011) and [14B(3)](#DLM6694611) come into force on the 1 April that is the day of application required by [section MF 7(3)](../2007/97-income-tax-act-2007.md#DLM1518597) for the fourth Order in Council under section MF 7(1)(a) and (2).
 
 (6) [Section 7](#DLM3741013) comes into force on 1 July 2011.
 
 (7) [Sections 8](#DLM3741014), [9](#DLM3741015), [10](#DLM3741016), [11](#DLM3741017), [12](#DLM3741020), [13](#DLM3741021), and [14](#DLM3741026) come into force on 1 April 2012.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): amended, on 10 December 2015, by [section 7(1)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section 2(4): amended, on 10 December 2015, by [section 7(2)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section 2(5): amended, on 10 December 2015, by [section 7(3)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+
+</details>
 
 <a id="DLM3741007"></a>
 
@@ -61,31 +77,31 @@ Income tax imposed by [section BB 1](../2007/97-income-tax-act-2007.md#DLM151232
 
 #### 4 Income Tax Act 2007
 
-[Sections 5 to 14](#DLM3741011) amend the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+[Sections 5](#DLM3741011) to [14B](#DLM6694611) amend the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
+
+OIC SR 2011/403 2012-04-01
+
+[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
+
+Section 5(1) comes into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007 for the first Order in Council under section MF 7(1)(a) and (2)
 
 OIC
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-Section 5(1) comes into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007
+Sections 5(2) and 14B(1) come into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007 for the second Order in Council under section MF 7(1)(a) and (2)
 
 OIC
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-Section 5(2) comes into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007
+Sections 5(3) and 14B(2) come into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007 for the third Order in Council under section MF 7(1)(a) and (2)
 
 OIC
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-Section 5(3) comes into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007
-
-OIC
-
-[Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
-
-Section 5(4) comes into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007
+Sections 5(4) and 14B(3) come into force on the 1 April that is the day of application required by section MF 7(3) of the Income Tax Act 2007 for the fourth Order in Council under section MF 7(1)(a) and (2)
 
 2011-05-24
 
@@ -105,6 +121,12 @@ Section 7
 
 Sections 8, 9, 10, 11, 12, 13 and 14
 
+<details><summary>Amendment history</summary>
+
+- Section 4: amended, on 10 December 2015, by [section 8](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653415) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+
+</details>
+
 <a id="DLM3741011"></a>
 
 #### 5 Calculation of family credit abatement
@@ -116,18 +138,26 @@ Sections 8, 9, 10, 11, 12, 13 and 14
 
 (2) In [section MD 13(3)(a)](../2007/97-income-tax-act-2007.md#DLM1518553),—
 
-- (a) in subparagraph (i), “\$36,350, 21.25 cents” is replaced by “\$35,900, 22.5 cents”:
-- (b) in subparagraph (ii), “\$36,350, 21.25 cents” is replaced by “\$35,900, 22.5 cents”.
+- (a) in subparagraph (i), replace “\$36,350, 22.5 cents” with “\$35,900, 23.75 cents”:
+- (b) in subparagraph (ii), replace “\$36,350, 22.5 cents” with “\$35,900, 23.75 cents”.
 
 (3) In [section MD 13(3)(a)](../2007/97-income-tax-act-2007.md#DLM1518553),—
 
-- (a) in subparagraph (i), “\$35,900, 22.5 cents” is replaced by “\$35,450, 23.75 cents”:
-- (b) in subparagraph (ii), “\$35,900, 22.5 cents” is replaced by “\$35,450, 23.75 cents”.
+- (a) in subparagraph (i), replace “\$35,900, 23.75 cents” with “\$35,450, 25 cents”:
+- (b) in subparagraph (ii), replace “\$35,900, 23.75 cents” with “\$35,450, 25 cents”.
 
 (4) In [section MD 13(3)(a)](../2007/97-income-tax-act-2007.md#DLM1518553),—
 
-- (a) in subparagraph (i), “\$35,450, 23.75 cents” is replaced by “\$35,000, 25 cents”:
-- (b) in subparagraph (ii), “\$35,450, 23.75 cents” is replaced by “\$35,000, 25 cents”.
+- (a) in subparagraph (i), replace “\$35,450, 25 cents” with “\$35,000, 25 cents”:
+- (b) in subparagraph (ii), replace “\$35,450, 25 cents” with “\$35,000, 25 cents”.
+
+<details><summary>Amendment history</summary>
+
+- Section 5(2): replaced, on 10 December 2015, by [section 9](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653416) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section 5(3): replaced, on 10 December 2015, by [section 9](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653416) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+- Section 5(4): replaced, on 10 December 2015, by [section 9](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653416) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
+
+</details>
 
 <a id="DLM3741012"></a>
 
@@ -140,8 +170,6 @@ Sections 8, 9, 10, 11, 12, 13 and 14
 > - (ab) increase the amount in—
 >   - (i) section MD 3(4)(a)(ii) to equal the corresponding amount in section MD 3(4)(a)(i), if the amount in section MD 3(4)(a)(i) would otherwise be the greater:
 >   - (ii) section MD 3(4)(b)(iii) to equal the corresponding amount in section MD 3(4)(b)(ii), if the amount in section MD 3(4)(b)(ii) would otherwise be the greater:
-
-.
 
 (3) After [section MF 7(2B)](../2007/97-income-tax-act-2007.md#DLM1518597), the following is inserted:
 
@@ -156,7 +184,7 @@ Sections 8, 9, 10, 11, 12, 13 and 14
 
 #### 7 Amount of tax credit
 
-(1) In [section MK 4(2)](../2007/97-income-tax-act-2007.md#DLM1518607),––
+(1) In [section MK 4(2)](../2007/97-income-tax-act-2007.md#DLM1518607),—
 
 - (a) “a person's” is replaced by “half of a person's”; and
 - (b) “\$1042.86” is replaced by “\$521.43”.
@@ -206,8 +234,6 @@ Sections 8, 9, 10, 11, 12, 13 and 14
 >
 > amount, amount of tax, employer, employer's superannuation cash contribution
 
-.
-
 <a id="DLM3741020"></a>
 
 #### 12 Section RD 69 repealed
@@ -227,24 +253,46 @@ Sections 8, 9, 10, 11, 12, 13 and 14
 > - (a) meet all the requirements set out in schedule 28 (Requirements for complying fund rules); and
 > - (b) do not detract from those requirements
 
-.
-
 (3) In the definition of **salary or wages**, paragraph (b) is replaced by the following:
 
 > - (b) is further defined in schedule 28, clause 7 (Requirements for complying fund rules) for the purposes of that schedule
-
-.
 
 <a id="DLM3741026"></a>
 
 #### 14 Schedule 1––Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits
 
-In [schedule 1, part D](../2007/97-income-tax-act-2007.md#DLM1523192),––
+In [schedule 1, part D](../2007/97-income-tax-act-2007.md#DLM1523192),—
 
 - (a) in the heading to [clause 1](../2007/97-income-tax-act-2007.md#DLM1523216) “**(a)**” is omitted; and
 - (b) in [clause 1](../2007/97-income-tax-act-2007.md#DLM1523216), “If section RD 67(a) applies” is replaced by “For the purposes of section RD 67”; and
 - (c) in table 1, in the instructions to use that table, “the amount of salary or wages under section RD 69(1)” is replaced by “the ESCT rate threshold amount”; and
 - (d) [clause 2](../2007/97-income-tax-act-2007.md#DLM1523219) is repealed.
+
+<a id="DLM6694611"></a>
+
+#### 14B Schedule 31 amended
+
+(1) In [Schedule 31](../2007/97-income-tax-act-2007.md#DLM1523391), replace the first and second rows after the heading row with:
+
+> |  |  |
+> | --- | --- |
+> | Amount does not exceed $35,900 | $35,900 |
+> | Amount exceeds $35,900 but does not exceed $36,500 | $36,500 |
+> | Amount exceeds $36,500 but does not exceed $38,000 | $38,000 |
+
+(2) In [Schedule 31](../2007/97-income-tax-act-2007.md#DLM1523391), replace the first and second rows after the heading row with:
+
+> |  |  |
+> | --- | --- |
+> | Amount does not exceed $35,450 | $35,450 |
+> | Amount exceeds $35,450 but does not exceed $36,500 | $36,500 |
+
+(3) In [Schedule 31](../2007/97-income-tax-act-2007.md#DLM1523391), replace the first and second rows after the heading row with:
+
+> |  |  |
+> | --- | --- |
+> | Amount does not exceed $35,000 | $35,000 |
+> | Amount exceeds $35,000 but does not exceed $36,500 | $36,500 |
 
 ### Amendment to KiwiSaver Act 2006
 
@@ -256,7 +304,7 @@ After [section 236](../2006/40-kiwisaver-act-2006.md#DLM2125801) of the KiwiSave
 
 > #### 237 Protection from non-compliance: Taxation (Annual Rates and Budget Measures) Act 2011
 >
-> If, as a result of amendments in sections 7 to 14 of the Taxation (Annual Rates and Budget Measures) Act 2011, there is non-compliance with an enactment related to securities, the non-compliance is ignored, if it starts before 31 July 2011 and does not continue on or after 31 July 2011, or if it relates to––
+> If, as a result of amendments in sections 7 to 14 of the Taxation (Annual Rates and Budget Measures) Act 2011, there is non-compliance with an enactment related to securities, the non-compliance is ignored, if it starts before 31 July 2011 and does not continue on or after 31 July 2011, or if it relates to—
 >
 > - (a) a prospectus that is registered under the Securities Act 1978 on or before 27 May 2011:
 > - (b) an investment statement under the Securities Act 1978 that is dated on or before 27 May 2011.
@@ -265,10 +313,20 @@ After [section 236](../2006/40-kiwisaver-act-2006.md#DLM2125801) of the KiwiSave
 
 [KiwiSaver Act 2006](../2006/40-kiwisaver-act-2006.md#DLM378371)
 
-**Legislative history**
+**Reprints notes**
 
-2011-05-19 Introduction (Bill 305–1), first reading, second reading, committee of the whole House, third reading
+### 1 General
 
-2011-05-24 Royal assent
+This is a reprint of the Taxation (Annual Rates and Budget Measures) Act 2011 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Inland Revenue Department.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): [sections 7–10](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653414)
