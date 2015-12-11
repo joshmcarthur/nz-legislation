@@ -9,11 +9,23 @@ assent: "2014-12-11"
 
 # Subordinate Legislation (Confirmation and Validation) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/70/en/2014-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/70/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 December 2015
 
 **Assent:** 11 December 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+<details><summary>Amendment history</summary>
+
+- Subordinate Legislation (Confirmation and Validation) Act 2014: repealed, on 11 December 2015, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md) of the Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -145,14 +157,20 @@ The [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2
 
 [War Pensions (Rates of Pensions, Lump Sum Payments, and Allowances) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/60-war-pensions-rates-of-pensions-lump-sum-payments-and-allowances-order-2014.md)
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-27 Introduction (Bill 218–1)
+### 1 General
 
-2014-07-22 First reading and referral to Regulations Review Committee
+This is a reprint of the Subordinate Legislation (Confirmation and Validation) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-12-01 Reported from Regulations Review Committee (Bill 218–2)
+### 2 Legal status
 
-2014-12-04 Second reading, third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-12-11 Royal assent
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
