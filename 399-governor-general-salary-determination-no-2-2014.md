@@ -10,9 +10,9 @@ gazetted: "2014-12-18"
 
 # Governor-General (Salary) Determination (No 2) 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/399/en/2015-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/399-governor-general-salary-determination-no-2-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/399/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2015
+**Version as at:** 11 December 2015
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -20,7 +20,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 <details><summary>Amendment history</summary>
 
-- Governor-General (Salary) Determination (No 2) 2014: expired, on 1 November 2015, by [clause 3](#DLM6355906).
+- Governor-General (Salary) Determination (No 2) 2014: revoked (with effect on 1 November 2015), on 11 December 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md) of the Governor-General (Salary) Determination 2015 (LI 2015/315).
 
 </details>
 
@@ -108,4 +108,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Governor-General (Salary) Determination (No 2) 2014 (LI 2014/399): [clause 3](#DLM6355905)
+Governor-General (Salary) Determination 2015 (LI 2015/315): [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/315-governor-general-salary-determination-2015.md)
