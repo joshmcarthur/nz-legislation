@@ -10,9 +10,9 @@ gazetted: "2014-08-14"
 
 # Commodity Levies (Passionfruit) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/271/en/2015-04-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/271-commodity-levies-passionfruit-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/271/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 April 2015
+**Version as at:** 11 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -46,6 +46,12 @@ This order is the Commodity Levies (Passionfruit) Order 2014.
 #### 2 Commencement
 
 This order comes into force on 29 September 2014.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 11 December 2015, by [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md) of the Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119).
+
+</details>
 
 <a id="DLM6235106"></a>
 
@@ -494,5 +500,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 10(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
 
 [Commodity Levies (Passionfruit) Amendment Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/56-commodity-levies-passionfruit-amendment-order-2015.md) (LI 2015/56)
