@@ -10,17 +10,17 @@ gazetted: "2003-10-30"
 
 # Parliamentary Superannuation Determination 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/306/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2003/306-parliamentary-superannuation-determination-2003.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2003/306/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 11 December 2015
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This determination is administered by the Remuneration Authority.
 
-Pursuant to [section 12(1)(ba)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15697) of the Remuneration Authority Act 1977, the Remuneration Authority, after consultation with the Government Actuary, makes the following determination (to which is appended an explanatory memorandum).
+Pursuant to [section 12(1)(ba)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15697) of the [Remuneration Authority Act 1977](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM15636), the Remuneration Authority, after consultation with the Government Actuary, makes the following determination (to which is appended an explanatory memorandum).
 
 **Determination**
 
@@ -46,8 +46,6 @@ In this determination, unless the context otherwise requires,—
 
 **ordinary member** means a member of the House of Representatives who holds no other office in respect of which a salary is payable under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
-**registered superannuation scheme** means any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md)
-
 **salary**, in relation to a member, means the salary payable to that member under the [Members of Parliament (Remuneration and Services) Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
 **year** means—
@@ -59,6 +57,7 @@ In this determination, unless the context otherwise requires,—
 
 - Clause 3 **member**: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 - Clause 3 **ordinary member**: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
+- Clause 3 **registered superannuation scheme**: revoked, on 11 December 2015, by [clause 4](../2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md#DLM6671950) of the Parliamentary Superannuation Determination 2003 Amendment Determination 2015 (LI 2015/317).
 - Clause 3 **salary**: amended, on 16 December 2013, by [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) of the Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93).
 
 </details>
@@ -67,7 +66,13 @@ In this determination, unless the context otherwise requires,—
 
 #### 4 Entitlement to superannuation subsidy
 
-A member who is not a contributor under [Part 6](../../../act/public/1956/47-superannuation-act-1956.md#DLM447560) of the Government Superannuation Fund Act 1956 is entitled to a superannuation subsidy if the member chooses to contribute to a registered superannuation scheme.
+A member who is not a contributor under [Part 6](../../../act/public/1956/47-superannuation-act-1956.md#DLM447560) of the Government Superannuation Fund Act 1956 is entitled to a superannuation subsidy if the member chooses to contribute to a retirement scheme.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4: amended, on 11 December 2015, by [clause 5](../2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md#DLM6671952) of the Parliamentary Superannuation Determination 2003 Amendment Determination 2015 (LI 2015/317).
+
+</details>
 
 <a id="DLM222351"></a>
 
@@ -83,7 +88,13 @@ A member who is not a contributor under [Part 6](../../../act/public/1956/47-sup
 
 #### 6 Ratio of subsidy to member’s contribution
 
-The ratio of superannuation subsidy to the member’s contribution is 2.5 to 1, so that a member must make a contribution to the registered superannuation scheme of $1 for every $2.50 of superannuation subsidy.
+The ratio of superannuation subsidy to the member’s contribution is 2.5 to 1, so that a member must make a contribution to the retirement scheme of $1 for every $2.50 of superannuation subsidy.
+
+<details><summary>Amendment history</summary>
+
+- Clause 6: amended, on 11 December 2015, by [clause 6](../2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md#DLM6671953) of the Parliamentary Superannuation Determination 2003 Amendment Determination 2015 (LI 2015/317).
+
+</details>
 
 <a id="DLM222353"></a>
 
@@ -103,6 +114,10 @@ David Oughton, Member.
 
 ## Explanatory memorandum
 
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Parliamentary Superannuation Determination 2003 Amendment Determination 2015**
+
 *This memorandum is not part of the determination, but is intended to indicate its general effect.*
 
 This determination applies to members of Parliament who are not contributors to the parliamentary superannuation scheme under the [Government Superannuation Fund Act 1956](../../../act/public/1956/47-superannuation-act-1956.md#DLM446000) (**GSF**).
@@ -114,6 +129,10 @@ This determination provides for a maximum superannuation subsidy of 20% of the s
 People who became members of Parliament before 1 July 1992 are eligible to remain members of the parliamentary superannuation scheme under the GSF. The Government Actuary has assessed that the inherent subsidy in the parliamentary superannuation scheme under the GSF is currently 23% gross.
 
 For people who became members of Parliament after 1 July 1992, the available subsidy is currently limited to 16% of the gross salary payable to a backbencher. Parliamentarians do not have any security of tenure. To the contrary, there is a high turnover of members. Recognising the need for parliamentarians to provide for their future and in order to get more equality between the 2 groups, the Authority has raised the available subsidy to post-1992 members to 20% of the gross salary payable to a backbencher.
+
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Parliamentary Superannuation Determination 2003 Amendment Determination 2015**
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
@@ -127,12 +146,14 @@ This is a reprint of the Parliamentary Superannuation Determination 2003 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Parliamentary Superannuation Determination 2003 Amendment Determination 2015](../2015/317-parliamentary-superannuation-determination-2003-amendment-determination-2015.md#DLM6671942) (LI 2015/317)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
