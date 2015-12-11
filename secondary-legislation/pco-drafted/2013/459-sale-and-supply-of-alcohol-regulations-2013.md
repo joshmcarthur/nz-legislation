@@ -10,9 +10,9 @@ gazetted: "2013-11-21"
 
 # Sale and Supply of Alcohol Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2015-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/459-sale-and-supply-of-alcohol-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/459/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 January 2015
+**Version as at:** 11 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -477,7 +477,7 @@ The secretary of a licensing committee must, in relation to each special licence
   - (i) version 8 (or any later version) of unit standard 4646 (which requires a person to demonstrate knowledge of the Act); and
   - (ii) version 5 (or any later version) of unit standard 16705 (which requires a person to demonstrate knowledge of host responsibility requirements as a manager).
 
-(2) Until 1 January 2016, a qualification is also a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act if—
+(2) A qualification is also a prescribed qualification for the purposes of [section 218](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339709) of the Act if—
 
 - (a) it relates to the management of licensed premises; and
 - (b) it was issued, in respect of an industry that involves the sale and supply of alcohol on licensed premises, by an industry training organisation recognised under the [Industry Training and Apprenticeships Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md); and
@@ -493,6 +493,7 @@ The secretary of a licensing committee must, in relation to each special licence
 <details><summary>Amendment history</summary>
 
 - Regulation 23: replaced, on 8 January 2015, by [regulation 4](../2014/359-sale-and-supply-of-alcohol-amendment-regulations-2014.md#DLM6248586) of the Sale and Supply of Alcohol Amendment Regulations 2014 (LI 2014/359).
+- Regulation 23(2): amended, on 11 December 2015, by [regulation 4](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671208) of the Sale and Supply of Alcohol Amendment Regulations 2015 (LI 2015/303).
 
 </details>
 
@@ -690,7 +691,13 @@ A public notice of the making of an application for a new licence (other than a 
 
 (1) This regulation applies to an application for the renewal of a licence for premises or a conveyance in the medium-risk, high-risk, or very high-risk fees category.
 
-(2) A public notice of the making of an application to which subclause (1) applies must be published in the manner required by [regulation 35](#DLM5737127) for applications for new licences.
+(2) A public notice of the making of an application to which subclause (1) applies must be published in the manner required by [regulation 36](#DLM5737129) for applications for new licences.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 38(2): amended, on 11 December 2015, by [regulation 5](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671209) of the Sale and Supply of Alcohol Amendment Regulations 2015 (LI 2015/303).
+
+</details>
 
 <a id="DLM5737132"></a>
 
@@ -1624,7 +1631,7 @@ Dated at: \[*place*, *date*\]
 - is on the premises at the invitation of, and is accompanied by, a member of the club; or
 - is a member of some other club with which the club has an arrangement for reciprocal visiting rights for members.
 
-The authority conferred by this licence must be exercised through a manager or managers appointed by the club in accordance with Part 6 of the Act.
+The authority conferred by this licence must be exercised through a manager or managers appointed by the club in accordance with [subpart 7](../../../act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3951571) of Part 2 of the Act.
 
 ###### Conditions
 
@@ -1656,6 +1663,12 @@ Dated at: \[*place*, *date*\]
 \[*Signature*\]
 
 (Secretary, District Licensing Committee) (*or*) Alcohol Regulatory and Licensing Authority)
+
+<details><summary>Amendment history</summary>
+
+- Schedule form 11: amended, on 11 December 2015, by [regulation 6](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671210) of the Sale and Supply of Alcohol Amendment Regulations 2015 (LI 2015/303).
+
+</details>
 
 <a id="DLM5737150"></a>
 
@@ -2511,5 +2524,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol Amendment Regulations 2015](../2015/303-sale-and-supply-of-alcohol-amendment-regulations-2015.md#DLM6671200) (LI 2015/303)
 
 [Sale and Supply of Alcohol Amendment Regulations 2014](../2014/359-sale-and-supply-of-alcohol-amendment-regulations-2014.md#DLM6248578) (LI 2014/359)
