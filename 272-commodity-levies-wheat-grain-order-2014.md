@@ -10,7 +10,9 @@ gazetted: "2014-08-14"
 
 # Commodity Levies (Wheat Grain) Order 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/272/en/2014-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/272-commodity-levies-wheat-grain-order-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/272/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 11 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 11th day of August 2014
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Primary Industries.
 
 Pursuant to [section 4](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227326) of the Commodity Levies Act 1990, His Excellency the Governor-General makes the following order, acting—
 
@@ -40,6 +48,12 @@ This order is the Commodity Levies (Wheat Grain) Order 2014.
 #### 2 Commencement
 
 This order comes into force on 6 October 2014.
+
+<details><summary>Amendment history</summary>
+
+- Order: confirmed, on 11 December 2015, by [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md) of the Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119).
+
+</details>
 
 <a id="DLM6234731"></a>
 
@@ -395,10 +409,26 @@ Michael Webster,<br>Clerk of the Executive Council.
 
 *This note is not part of the order, but is intended to indicate its general effect.*
 
-This order, which comes into force on 6 October 2014, imposes a levy on wheat grain grown in New Zealand for sale or processing into a value-added product. Wheat growers are primarily responsible for the payment of the levy. However, if a grower sells wheat grain or a wheat grain product to a collection agent, the collection agent must pay the levy and recover it from the grower. The levy is payable to United Wheatgrowers (NZ) Limited.Prior to this order, a levy was imposed on wheat grain by the [Commodity Levies (Wheat Grain) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/370-commodity-levies-wheat-grain-order-2008.md). That order expires at the close of 5 October 2014, and is replaced by this order.Under [section 12](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227337) of the Commodity Levies Act 1990, this order will be deemed to have been revoked at the close of 31 December 2015 unless it is confirmed by an Act of Parliament passed on or before that date. The order will then be deemed to have been revoked 6 years after it is made, by virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990, unless the order is earlier revoked, disallowed, or extended.
+This order, which comes into force on 6 October 2014, imposes a levy on wheat grain grown in New Zealand for sale or processing into a value-added product. Wheat growers are primarily responsible for the payment of the levy. However, if a grower sells wheat grain or a wheat grain product to a collection agent, the collection agent must pay the levy and recover it from the grower. The levy is payable to United Wheatgrowers (NZ) Limited. Prior to this order, a levy was imposed on wheat grain by the [Commodity Levies (Wheat Grain) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/370-commodity-levies-wheat-grain-order-2008.md). That order expires at the close of 5 October 2014, and is replaced by this order. Under [section 12](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227337) of the Commodity Levies Act 1990, this order will be deemed to have been revoked at the close of 31 December 2015 unless it is confirmed by an Act of Parliament passed on or before that date. The order will then be deemed to have been revoked 6 years after it is made, by virtue of [section 13(1)](../../../act/public/1990/127-commodity-levies-act-1990.md#DLM227338) of the Commodity Levies Act 1990, unless the order is earlier revoked, disallowed, or extended.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 August 2014.
 
-This order is administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Commodity Levies (Wheat Grain) Order 2014 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Subordinate Legislation (Confirmation and Validation) Act 2015 (2015 No 119): [section 10(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/119-subordinate-legislation-confirmation-and-validation-act-2015.md)
