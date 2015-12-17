@@ -10,9 +10,9 @@ gazetted: "2011-08-25"
 
 # Financial Markets Authority (Fees) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/280/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/280-financial-markets-authority-fees-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/280/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 17 December 2015
 
 Anand Satyanand, Governor-General
 
@@ -44,13 +44,19 @@ These regulations are the Financial Markets Authority (Fees) Regulations 2011.
 
 These regulations come into force on 1 October 2011.
 
-### Fees payable in respect of Securities Trustees and Statutory Supervisors Act 2011 matters
+### Fees payable in respect of Financial Markets Supervisors Act 2011 matters
+
+<details><summary>Amendment history</summary>
+
+- Heading: amended, on 17 December 2015, by [regulation 4](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643308) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
+
+</details>
 
 <a id="DLM3939307"></a>
 
-#### 3 Fee payable on application for trustee or statutory supervisor licence
+#### 3 Fee payable on application for supervisor licence
 
-(1) The fee payable on an application for a licence under [section 15(1)(a)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651178) of the Securities Trustees and Statutory Supervisors Act 2011 is $8,021.25 plus the fee charged on the hourly basis specified in subclause (1A).
+(1) The fee payable on an application for a licence under [section 15(1)(a)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651178) of the Financial Markets Supervisors Act 2011 is $8,021.25 plus the fee charged on the hourly basis specified in subclause (1A).
 
 (1A) The fee referred to in subclause (1), charged on the hourly basis specified in this subclause,—
 
@@ -60,10 +66,8 @@ These regulations come into force on 1 October 2011.
 - (b) is only payable for hours or part-hours of work (in excess of the specified number) carried out by the persons referred to in the table of hourly rates; and
 - (c) must be determined as follows for each hour or, on a proportional basis, part-hour (in excess of the specified number) of such work carried out after the FMA has notified the applicant in accordance with paragraph (a)(ii):
 
-  |  |  |  |
+  | **Table of hourly rates**<br>**Category** |  | **Fee** |
   | --- | --- | --- |
-  | **Table of hourly rates** |  |  |
-  | **Category** |  | **Fee** |
   | (i) | For each hour of work carried out by a member of the FMA | $230.00 |
   | (ii) | For each hour of work carried out by an employee of the FMA who is qualified in accountancy, auditing, business, commerce, economics, or law | $178.25 |
   | (iii) | For each hour of work carried out by an employee of the FMA who the FMA is satisfied has a professional level of skills, training, or experience in matters of the kind to which the application relates | $178.25 |
@@ -76,19 +80,24 @@ These regulations come into force on 1 October 2011.
 
 (2) To avoid doubt, this fee is also payable on an application for a new licence in advance of, or in the event of, the expiry of a licence.
 
+(3) For the purposes of this regulation and [regulations 4](#DLM3939308) and [5](#DLM3939309), individuals working for the FMA as contractors or secondees must be treated as if they are employees of the FMA.
+
 <details><summary>Amendment history</summary>
 
+- Regulation 3 heading: amended, on 17 December 2015, by [regulation 5(1)](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643309) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
+- Regulation 3(1): amended, on 17 December 2015, by [regulation 5(2)](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643309) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
 - Regulation 3(1): amended, on 1 April 2014, by [regulation 6(1)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999750) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
 - Regulation 3(1A): inserted, on 1 April 2014, by [regulation 6(2)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999750) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
 - Regulation 3(1B): inserted, on 1 April 2014, by [regulation 6(2)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999750) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
+- Regulation 3(3): inserted, on 17 December 2015, by [regulation 5(3)](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643309) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
 
 </details>
 
 <a id="DLM3939308"></a>
 
-#### 4 Fee payable on application for variation of trustee or statutory supervisor licence
+#### 4 Fee payable on application for variation of supervisor licence
 
-(1) The fee payable on an application to vary a licence under [section 15(1)(b)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651178) of the Securities Trustees and Statutory Supervisors Act 2011 is $115 plus a fee calculated at the hourly rates set out in the table in [regulation 3(1A)(c)](#DLM3939307) for each hour or, on a proportional basis, part-hour of work carried out in respect of the application by the persons referred to in that table.
+(1) The fee payable on an application to vary a licence under [section 15(1)(b)](../../../act/public/2011/10-securities-trustees-and-statutory-supervisors-act-2011.md#DLM2651178) of the Financial Markets Supervisors Act 2011 is $115 plus a fee calculated at the hourly rates set out in the table in [regulation 3(1A)(c)](#DLM3939307) for each hour or, on a proportional basis, part-hour of work carried out in respect of the application by the persons referred to in that table.
 
 (2) The fee in this regulation—
 
@@ -98,6 +107,8 @@ These regulations come into force on 1 October 2011.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 4 heading: amended, on 17 December 2015, by [regulation 6(1)](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643310) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
+- Regulation 4(1): amended, on 17 December 2015, by [regulation 6(2)](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643310) of the Financial Markets Authority (Fees) Amendment Regulations 2015 (LI 2015/283).
 - Regulation 4(1): amended, on 1 April 2014, by [regulation 7(1)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999753) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
 - Regulation 4(2): inserted, on 1 April 2014, by [regulation 7(2)](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999753) of the Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111).
 
@@ -178,6 +189,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Authority (Fees) Amendment Regulations 2015](../2015/283-financial-markets-authority-fees-amendment-regulations-2015.md#DLM6643300) (LI 2015/283)
 
 Financial Markets Conduct (Changes to Financial Markets Authority Fees) Regulations 2014 (LI 2014/111): [Part 2](../2014/111-financial-markets-conduct-changes-to-financial-markets-authority-fees.md#DLM5999748)
 
