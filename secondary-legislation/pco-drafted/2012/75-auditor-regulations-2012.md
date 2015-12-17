@@ -10,9 +10,9 @@ gazetted: "2012-04-26"
 
 # Auditor Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/75-auditor-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/75/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 17 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -51,6 +51,14 @@ These regulations come into force on 1 May 2012.
 (1) In these regulations, unless the context otherwise requires, **Act** means the [Auditor Regulation Act 2011](../../../act/public/2011/21-auditor-regulation-act-2011.md#DLM3230554).
 
 (2) Any term that is defined in the Act and used, but not defined, in these regulations has the same meaning as in the Act.
+
+(3) For the purposes of [regulation 12](#DLM4413416) and the [Schedule](#DLM4413426), individuals working for the FMA as contractors or secondees must be treated as if they are employees of the FMA.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(3): inserted, on 17 December 2015, by [regulation 4](../2015/281-auditor-amendment-regulations-no-2-2015.md#DLM6642058) of the Auditor Amendment Regulations (No 2) 2015 (LI 2015/281).
+
+</details>
 
 <a id="DLM4413408"></a>
 
@@ -358,6 +366,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Auditor Amendment Regulations (No 2) 2015](../2015/281-auditor-amendment-regulations-no-2-2015.md#DLM6642050) (LI 2015/281)
 
 [Auditor Amendment Regulations 2015](../2015/113-auditor-amendment-regulations-2015.md#DLM6480444) (LI 2015/113)
 
