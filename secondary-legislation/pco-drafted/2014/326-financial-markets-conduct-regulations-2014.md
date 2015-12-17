@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2015
+**Version as at:** 17 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -171,6 +171,11 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **exemption** means an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act
 
+**existence**,—
+
+- (a) in relation to a fund or scheme, has the meaning set out in subclause (4)(b):
+- (b) in relation to a multi-fund investment option or life cycle stage, has the meaning set out in [clause 8C(a)](#DLM6699804) of Schedule 4
+
 **facility**, in relation to a crowd funding service or a peer-to-peer lending service, means the facility referred to in [regulation 185](#DLM6293529)
 
 **financial covenant** includes any agreement or undertaking to—
@@ -327,6 +332,10 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **specified fund** means a fund that may be, or previously has been, selected as an investment option by holders of a managed investment product
 
+**specified life cycle stage** means a life cycle stage (as defined in [clause 1(1)](#DLM6294145) of Schedule 4) for a life cycle investment option that may be, or previously has been, selected as an investment option by holders of a managed investment product
+
+**specified multi-fund investment option** means a multi-fund investment option (as defined in [clause 1(1)](#DLM6294145) of Schedule 4) that may be, or previously has been, selected as an investment option by holders of a managed investment product
+
 **subsidiary**—
 
 - (a) has the meaning set out in [section 5](../../../act/public/1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; and
@@ -399,11 +408,14 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **convertible**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (a): replaced, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (ab): inserted, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **existence**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure offer**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure PDS**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **specified life cycle stage**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **specified multi-fund investment option**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(5A): inserted, on 1 December 2015, by [regulation 4(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -1513,6 +1525,39 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 
 (4) The document or other information must be provided free of charge (unless a charge is otherwise expressly permitted by these regulations).
 
+<a id="DLM6700433"></a>
+
+#### 53A Certain members of defined benefit schemes may request information
+
+(1) This regulation applies if a member of a defined benefit scheme to whom contributions are not allocated on a defined basis (**A**) requests from the issuer 1 or more of the following:
+
+- (a) an estimate of A’s benefits:
+- (b) a copy of a report of an actuary required under [section 169](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091166) of the Act:
+- (c) a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the value of the assets and liabilities of the scheme for the purposes of the actuarial report:
+- (d) if A is considering a proposed change to A’s benefits,—
+  - (i) a statement of the specific interest, mortality, and other assumptions and bases of calculation applied in determining the benefits under consideration; and
+  - (ii) if different assumptions and bases of calculation have been applied in the last 12 months in determining similar benefits to those under consideration, a statement of the reason why different bases and assumptions applied.
+
+(2) For the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act, the issuer must, after receiving a request from A, provide the document or other information to A as soon as practicable but, in any event, within 5 working days after the issuer receives the request.
+
+(3) The document or other information must be provided by giving it to A or delivering or sending it to A’s address.
+
+(4) The document or other information must be provided free of charge.
+
+(5) In this regulation, **proposed change** includes (without limitation)—
+
+- (a) an election to convert any benefit into a lump sum:
+- (b) an election to defer receipt of a benefit:
+- (c) a change to a benefit regardless of whether or not the benefit is specified in the governing document of the scheme of which A is a member:
+- (d) an election to convert all or part of a benefit into a benefit to be provided to some other person:
+- (e) an election to transfer a benefit to another scheme or from one section of a scheme to another section of the same scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 53A: inserted, on 17 December 2015, by [regulation 15](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649015) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 ### Convertible financial products
 
 <a id="DLM6293169"></a>
@@ -1612,14 +1657,20 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 
 #### 56 Duty to make fund update publicly available
 
-(1) Every manager of a registered scheme that is a managed fund must make a fund update for each fund in the registered scheme publicly available within 20 working days after the last day of each quarter of each disclosure year.
+(1) Every manager of a registered scheme that is a managed fund must make publicly available, within 20 working days after the last day of each quarter of each disclosure year,—
+
+- (a) a fund update for each specified fund in the registered scheme; and
+- (b) a fund update for each specified multi-fund investment option in the registered scheme; and
+- (c) a fund update for each specified life cycle stage in a life cycle investment option in the registered scheme.
 
 (2) However, if the managed fund is a restricted scheme,—
 
 - (a) subclause (1) does not apply; but
-- (b) the manager must make a fund update for each fund in that scheme publicly available within 3 months after—
+- (b) the manager must make a fund update for each specified fund, specified multi-fund investment option, and specified life cycle stage in that scheme publicly available within 3 months after—
   - (i) the last day of each disclosure year; or
   - (ii) the balance date of the scheme in each year.
+
+(2A) If a managed fund is a defined benefit scheme, subclause (1) or (2) applies if, and only if, contributions are allocated on a defined basis to any member.
 
 (3) This regulation and [regulations 57 to 61](#DLM6293186) apply for the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act.
 
@@ -1631,25 +1682,66 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year; or
 - (c) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 56(1): replaced, on 17 December 2015, by [regulation 18(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 56(2)(b): amended, on 17 December 2015, by [regulation 18(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 56(2A): inserted, on 17 December 2015, by [regulation 18(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293186"></a>
 
 #### 57 Information at start of fund update
 
 Every fund update must, at the start of the fund update,—
 
-- (a) include, in a prominent position, the words “Fund Update”; and
-- (b) identify the fund to which the fund update relates; and
-- (c) identify the registered scheme to which that fund relates; and
+- (a) include, in a prominent position, the words “Fund Update” (or, in the case of a specified multi-fund investment option or life cycle stage, the words “Investment update”); and
+- (b) identify the fund, investment option, or stage to which the fund update relates; and
+- (c) identify the registered scheme to which that fund, investment option, or stage relates; and
 - (d) identify, in the case of—
   - (i) [regulation 56(1)](#DLM6293184), the last day of the quarter as at which the fund update is prepared (being the most recently completed quarter):
   - (ii) [regulation 56(2)](#DLM6293184), the last day of the disclosure year or the balance date of the scheme as at which the fund update is prepared (being the last day of the most recently completed disclosure year or the most recent balance date); and
 - (e) state the date on which the fund update is first made publicly available.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 57(a): amended, on 17 December 2015, by [regulation 19(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 57(b): amended, on 17 December 2015, by [regulation 19(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 57(c): amended, on 17 December 2015, by [regulation 19(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6293187"></a>
 
-#### 58 Content of fund update
+#### 58 Content of fund update for funds
 
-Every fund update must contain all of the information specified in [Part 4](#DLM6294282) of Schedule 4 that is applicable.
+Every fund update for a fund must contain all of the information specified in [Part 4](#DLM6294282) of Schedule 4 that is applicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58: replaced, on 17 December 2015, by [regulation 20](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650018) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6700442"></a>
+
+#### 58A Content of fund update for specified multi-fund investment option or specified life cycle stage
+
+(1) Every fund update for a specified multi-fund investment option or specified life cycle stage must contain all of the information specified in [Part 4](#DLM6294282) of Schedule 4 that is applicable (applied with all necessary modifications as if the investment option or stage were a fund).
+
+(2) However, if the manager reasonably considers that it is likely to be useful to investors, the information in [clauses 67 to 72](#DLM6294310) of Schedule 4 may (instead of being provided as would otherwise be required by subclause (1)) be—
+
+- (a) set out on a per-fund basis (that is, on a basis relating to the funds to which the specified multi-fund investment option or specified life cycle stage relates); or
+- (b) incorporated by reference to a relevant fund update for each fund to which the specified multi-fund investment option or specified life cycle stage relates.
+
+(3) In this regulation, **relevant fund update** means a fund update that is publicly available and is prepared as at the same date as the fund update for the specified multi-fund investment option or specified life cycle stage.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 58A: inserted, on 17 December 2015, by [regulation 20](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650018) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6293188"></a>
 
@@ -1712,6 +1804,25 @@ The manager of a registered scheme must—
   - (i) a statement that it is a replacement fund update; and
   - (ii) an identification of the 1 or more fund updates that it replaces; and
   - (iii) a summary of the changes that have been made.
+
+<a id="DLM6700444"></a>
+
+#### 61A Fund update must be given if PDS incorporates it by reference
+
+(1) This regulation applies if a PDS for an offer of managed investment products in a managed fund incorporates by reference a relevant fund update for a fund or other investment option (the **fund or option**) as referred to in [clause 8A](#DLM6699806) of Schedule 4.
+
+(2) For the purposes of [section 96](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091065) of the Act, the manager of the managed fund must, before accepting contributions to, or investments in, the fund or option in respect of a retail investor, give the relevant fund update to the retail investor.
+
+(3) In this regulation, a **relevant fund update** means a fund update for the fund or option that—
+
+- (a) is one of the 4 fund updates most recently made publicly available or (if [regulation 56(2)](#DLM6293184) applies) the fund update most recently made publicly available; and
+- (b) includes the information required in the PDS by [clauses 28](#DLM6294234), [33](#DLM6294241), and [37](#DLM6294246) of Schedule 4 for the fund or option (to the extent that the information is not contained in the PDS).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 61A: inserted, on 17 December 2015, by [regulation 21](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650022) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Annual report for registered scheme
 
@@ -1881,6 +1992,91 @@ The confirmation information must, not later than 3 months after the expiry of t
 <details><summary>Amendment history</summary>
 
 - Regulation 71(a): amended, on 1 December 2015, by [regulation 24](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+### Ongoing confirmation for derivatives investor money or property
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2015, by [regulation 25](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649019) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6700447"></a>
+
+#### 71A Ongoing confirmation for derivatives
+
+(1) This regulation and [regulations 71B](#DLM6697853) and [71C](#DLM6697855)—
+
+- (a) apply to regulated products that are derivatives; and
+- (b) do not limit the application of [regulations 65 to 68](#DLM6293199) to derivatives.
+
+(2) For the purposes of [section 100(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702197) of the Act, a prescribed circumstance is the expiry of a reporting period.
+
+(3) [Regulations 71B](#DLM6697853) and [71C](#DLM6697855) apply for the purposes of confirmation in the circumstance specified in subclause (2).
+
+(4) If there is no information that is required to be provided under [regulation 71B](#DLM6697853) in relation to a reporting period, confirmation information does not need to be provided under this regulation for that period.
+
+(5) In this regulation and [regulations 71B](#DLM6697853) and [71C](#DLM6697855),—
+
+**derivatives investor money** has the same meaning as in [regulation 238](#DLM6293646)
+
+**derivatives investor property** has the same meaning as in [regulation 238](#DLM6293646)
+
+**reporting period** means—
+
+- (a) each 6-month period of a year (where each period ends on the date that the derivatives issuer determines); or
+- (b) each shorter period agreed with the investor.
+
+  **Example**
+
+  **Example**
+
+  The derivatives issuer and an investor agree on a daily reporting period (with the confirmation information being made available through an electronic facility).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71A: inserted, on 17 December 2015, by [regulation 25](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649019) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6697853"></a>
+
+#### 71B Ongoing confirmation information for derivatives
+
+(1) The confirmation information that must be provided is, in relation to an investor, the following (as at the end of the reporting period to which the information relates):
+
+- (a) a list of the investor’s derivatives issued by the derivatives issuer:
+- (b) in the case of a derivative that can be terminated or closed out by the investor at any time, the value of the derivative:
+- (c) the total amount of derivatives investor money held by the derivatives issuer on behalf of the investor:
+- (d) the total amount that is allocated to margins (if any).
+
+(2) In this regulation, **investor** means—
+
+- (a) a retail investor on behalf of whom derivatives investor money is held at the end of the reporting period; or
+- (b) a retail investor who, at the end of the reporting period, holds a derivative with the derivatives issuer that can, under the terms of the derivative, be terminated or closed out by the investor at any time.
+
+(3) For the purposes of subclause (1)(b), the **value** is the amount the investor will receive if the investor chooses to terminate or close out the derivative.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71B: inserted, on 17 December 2015, by [regulation 25](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649019) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6697855"></a>
+
+#### 71C How ongoing confirmation information for derivatives is provided
+
+The confirmation information must, not later than 10 working days after the expiry of the reporting period, be provided to the investor (**A**)—
+
+- (a) by making it available through an electronic facility (but only if A has agreed to this method); or
+- (b) by giving it to A or delivering or sending it to A’s address.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71C: inserted, on 17 December 2015, by [regulation 25](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649019) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
 
@@ -4269,9 +4465,7 @@ The FMA may impose on a market services licence for a provider of a crowd fundin
 - (d) state the date of the SDS; and
 - (e) contain a statement in the following form:
 
-  This document gives you important information about this service to help you decide whether you want to invest using this service. \[*Name of provider*\] has prepared this document in accordance with the Financial Markets Conduct Act 2013.
-
-  ; and
+  “This document gives you important information about this service to help you decide whether you want to invest using this service. \[*Name of provider*\] has prepared this document in accordance with the Financial Markets Conduct Act 2013.”; and
 
 - (f) contain, at the end of the statement under paragraph (e), whichever of the following sentences best applies:
   - (i) “You can also seek advice from a financial adviser to help you decide if this service is appropriate for you.”:
@@ -9267,22 +9461,22 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 **individual asset** means the total holdings of a unique asset, unless otherwise provided
 
-**investment option** means an investment option that may be selected by an investor (for example, an investment in a particular fund, a non-fund investment option, or a life cycle investment option)
+**investment option** means an investment option that may be selected by an investor (for example, an investment in a particular fund, a multi-fund investment option, or a life cycle investment option)
 
 **life cycle investment option** means an investment option under which the allocation of the investor’s investments to funds is automatically adjusted in line with the age of the investor
 
 **life cycle stage**, in relation to a life cycle investment option, means—
 
-- (a) a stage during which an investor’s investment is allocated to a particular fund in accordance with the option; or
-- (b) a stage of a kind described in the PDS
+- (a) a stage during which an investor’s investment is allocated to a particular fund or funds in accordance with the option; or
+- (b) if [clause 24(4)](#DLM6293112) applies, a representative life cycle stage described in the PDS
 
 **managed investment products** means the managed investment products that are being offered under the PDS
 
 **manager’s basic fee**, in relation to a fund, means the fee or fees charged by the manager in respect of the fund
 
-**non-fund investment option**—
+**multi-fund investment option**—
 
-- (a) means an investment option that may be selected by an investor that involves investment in 2 or more funds in allocations set by the provider for that option; but
+- (a) means an investment option that may be selected by an investor that involves investment in 2 or more funds in allocations set by the manager for that option; but
 - (b) does not include a life cycle investment option
 
 **proxy voting policies** means policies relating to the exercise of proxy voting rights in relation to a fund's assets
@@ -9351,6 +9545,16 @@ If the fund is valued on a monthly basis, each month is a valuation period.
 - (c) in any other case, the country in which the issuer or asset is located.
 
 (6) In this schedule, a reference to the **issue** or **sale** means the issue or sale of the managed investment products that are being offered under the PDS.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(1) **investment option**: amended, on 17 December 2015, by [regulation 41(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 1(1) **life cycle stage** paragraph (a): amended, on 17 December 2015, by [regulation 41(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 1(1) **life cycle stage** paragraph (b): replaced, on 17 December 2015, by [regulation 41(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 1(1) **multi-fund investment option**: inserted, on 17 December 2015, by [regulation 41(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 1(1) **non-fund investment option**: revoked, on 17 December 2015, by [regulation 41(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294178"></a>
 
@@ -9497,6 +9701,119 @@ If a risk indicator is calculated and filled in in accordance with [clause 6(2)]
 - (a) an applicable framework or methodology; or
 - (b) if there is no applicable framework or methodology, a method that the manager reasonably considers will allow the risk indicator to reflect the potential future volatility of the fund.
 
+### PDS supplemented by fund updates
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6699806"></a>
+
+#### 8A PDS supplemented by fund updates
+
+(1) A PDS is not required to contain the information specified in subclause (2) for a fund or other investment option (the **fund or option**) if—
+
+- (a) the PDS states that the fund or option is offered under the PDS; and
+- (b) the PDS contains a statement referred to in [clause 12(1)(b)(ii)](#DLM6294215) and incorporates by reference the relevant fund update.
+
+(2) The information is the following information to the extent that it relates to the fund or option:
+
+- (a) the table required by [clause 12(2)](#DLM6294215):
+- (b) the table required by [clause 23](#DLM6294228):
+- (c) the information required by [clause 28](#DLM6294234):
+- (d) the information required by [clauses 31 to 39](#DLM6294238).
+
+(3) In this clause, a **relevant fund update** means a fund update for the fund or option that—
+
+- (a) is one of the 4 fund updates most recently made publicly available or (if [regulation 56(2)](#DLM6293184) applies) the fund update most recently made publicly available; and
+- (b) includes the information required in the PDS by [clauses 28](#DLM6294234), [33](#DLM6294241), and [37](#DLM6294246) for the fund or option (to the extent that the information is not contained in the PDS).
+
+(4) This clause does not apply in relation to information on a specified life cycle stage.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8A: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+### Multiple-participant schemes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6700461"></a>
+
+#### 8B Multiple-participant schemes
+
+(1) This clause applies to a PDS for an offer of interests in a multiple-participant scheme.
+
+(2) The PDS is not required to contain the information specified in subclause (3) if—
+
+- (a) each PDS that is given to an investor under [section 50](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090985) of the Act is accompanied by a relevant supplement; and
+- (b) the PDS incorporates that information by reference to the relevant supplements that are given to investors; and
+- (c) the relevant supplements are included in the offer register.
+
+(3) The information is—
+
+- (a) the information required by the following, to the extent that the information is applicable only to a particular participant or class of participants:
+  - (i) [clause 21(2)(g) to (i)](#DLM6294225) (information relating to joining the scheme, making investments, and withdrawing investments):
+  - (ii) [clauses 32 to 34](#DLM6294239) (information relating to annual fund charges, performance-based fees, and other charges):
+- (b) information relating only to a particular participant, or class of participants, that would otherwise be required to be contained in the PDS.
+
+(4) If information specified in subclause (3) is not contained in the PDS, the manager may modify the information in the KIS to the extent that is necessary to make the KIS consistent with the rest of the PDS by omitting information from the KIS and incorporating that information by reference to the relevant supplements that are given to investors.
+
+(5) In this clause,—
+
+**multiple-participant scheme** means a retirement scheme in which there are at least 2 participants that are not related bodies corporate
+
+**participant** means a person that, by virtue of the person’s participation in the scheme, entitles investors to be admitted as members of the scheme
+
+**relevant supplement**, in relation to an investor to whom it is given along with the PDS, means a document that contains the information referred to in subclause (3) that applies in connection with the particular participant that has participated in the scheme in respect of the investor.
+
+**Example**
+
+**Example**
+
+ABC Limited is a participant of a retirement scheme. The company’s participation in the scheme allows its employees to join the scheme on a particular basis that applies only to ABC Limited and its employees.
+
+A PDS is normally required to include information about how investors may join a scheme.
+
+Under this clause, this information is instead included in a supplement that is given to ABC Limited’s employees with the PDS.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8B: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+### Multi-fund investment option and life cycle stage
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6699804"></a>
+
+#### 8C Multi-fund investment option and life cycle stage
+
+For the purposes of this schedule,—
+
+- (a) a multi-fund investment option or life cycle stage is in **existence** if every fund to which the option or stage relates is in existence under [regulation 5(4)(b)](#DLM6292909):
+- (b) a calculation of the assets or liabilities of a multi-fund investment option or life cycle stage must be carried out by reference to the assets or liabilities of every fund to which the option or stage relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 8C: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294209"></a>
 
 ## Part 1 PDS for managed funds
@@ -9572,9 +9889,16 @@ This is a managed investment scheme. Your money will be pooled with other invest
 
   ABC Investment Trust offers 5 funds for you to invest in.
 
-- (b) contain a statement in the following form:
+- (b) either—
+  - (i) contain a statement in the following form:
 
-  These investment options are summarised below. More information about the investment target and strategy for each investment option is provided at \[*specify PDS cross-reference*\].
+    “These investment options are summarised below. More information about the investment target and strategy for each investment option is provided at \[*specify PDS cross-reference*\].”; or
+
+  - (ii) contain a statement in the following form:
+
+    Some of these investment options are summarised below. More information about the investment target and strategy for each of these investment options is provided at \[*specify PDS cross-reference*\].
+
+    The other investment options offered under this product disclosure statement are listed below. A summary of the investment target and strategy, and other information about performance and fees, for each of these investment options is contained in a separate fund update. These fund updates should be read together with this product disclosure statement. \[*Specify the information required by [regulation 33(2)(c)](#DLM6293126).*\]
 
 (2) The KIS must include a table for each fund covered by the PDS showing the following information:
 
@@ -9636,13 +9960,26 @@ The fees table would refer to administration and member fees of $250 per annum p
 
 (7) For the purposes of subclause (2)(d)(v), the fees table must include, to the extent that the other charges are not fixed as dollar amounts at the date of the PDS, a reference to the nature of the charge and a description of the basis or method of calculating the charge (or a cross-reference to where in the PDS that information is set out).
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 12(1)(b): replaced, on 17 December 2015, by [regulation 41(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294216"></a>
 
-#### 13 Non-fund investment options
+#### 13 Multi-fund and life cycle investment options
 
-(1) If a non-fund investment option is covered by the PDS, the information required by [clause 12](#DLM6294215) must be set out in relation to that option as if the option were a fund.
+(1) If a multi-fund investment option is covered by the PDS, the information required by [clause 12](#DLM6294215) must be set out in relation to that option as if the option were a fund.
 
 (2) If a life cycle investment option is covered by the PDS, the PDS must indicate how the information required by [clause 12](#DLM6294215) applies in relation to each life cycle stage.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 13 heading: replaced, on 17 December 2015, by [regulation 41(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 13(1): amended, on 17 December 2015, by [regulation 41(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294217"></a>
 
@@ -9795,15 +10132,24 @@ After the KIS, the PDS must include a table of contents showing the number of ea
 
 <a id="DLM6294229"></a>
 
-#### 24 Non-fund investment options
+#### 24 Multi-fund and life cycle investment options
 
-(1) If a non-fund investment option is covered by the PDS, the information mentioned in each item of the table under [clause 23](#DLM6294228) must be set out in relation to that option.
+(1) If a multi-fund investment option is covered by the PDS, the information mentioned in each item of the table under [clause 23](#DLM6294228) must be set out in relation to that option.
 
 (2) If a life cycle investment option is covered by the PDS, the information mentioned in each item of the table under [clause 23](#DLM6294228) must be set out in relation to each life cycle stage.
 
-(3) If subclause (1) or (2) applies or both subclauses apply, the table under [clause 23](#DLM6294228) must include a brief description of the non-fund investment option or life cycle investment option (as the case may be).
+(3) If a multi-fund investment option or a life cycle investment option is covered by the PDS, the table under [clause 23](#DLM6294228) must include a brief description of the multi-fund investment option or life cycle investment option.
 
-(4) If a life cycle investment option has life cycle stages of the kind referred to in paragraph (b) of the definition of that term in clause 1, the description under subclause (3) must include information about enough life cycle stages to give a reasonable representation of the entire life cycle to which the option relates.
+(4) The description of a life cycle investment option under subclause (3) only needs to relate to enough life cycle stages to give a reasonable representation of the entire life cycle to which the option relates.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 24 heading: replaced, on 17 December 2015, by [regulation 41(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 24(1): amended, on 17 December 2015, by [regulation 41(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 24(3): replaced, on 17 December 2015, by [regulation 41(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 24(4): replaced, on 17 December 2015, by [regulation 41(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### What are the risks of investing?
 
@@ -9960,11 +10306,18 @@ The PDS would refer to administration and member fees of $250 per annum per inve
 
 <a id="DLM6294244"></a>
 
-#### 35 Fees for non-fund investment options
+#### 35 Fees for multi-fund and life cycle investment options
 
-(1) If a non-fund investment option is covered by the PDS, the PDS must include the information required under [clauses 32 to 34](#DLM6294239) in relation to that option as if it were a fund.
+(1) If a multi-fund investment option is covered by the PDS, the PDS must include the information required under [clauses 32 to 34](#DLM6294239) in relation to that option as if it were a fund.
 
 (2) If a life cycle investment option is covered by the PDS, the PDS must indicate how the information required by [clauses 32 to 34](#DLM6294239) applies in relation to each life cycle stage.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 35 heading: amended, on 17 December 2015, by [regulation 41(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 35(1): amended, on 17 December 2015, by [regulation 41(13)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294245"></a>
 
@@ -10379,9 +10732,15 @@ where—
 (3) The manager must comply with [regulation 51](#DLM6293163),—
 
 - (a) in the case of subclause (1)(a) to (c), at the same time as or before each fund update is lodged with the Registrar:
-- (b) in the case of subclause (1)(d), within 40 working days after 31 March or 30 September in each year.
+- (b) in the case of subclause (1)(d), within 40 working days after 31 March and 30 September in each year.
 
 (4) In this clause, **conflict of interest** has the same meaning as in [clause 52(5)](#DLM6294268).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 54(3)(b): amended, on 17 December 2015, by [regulation 41(18)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294282"></a>
 
@@ -10407,10 +10766,6 @@ Example of how this applies to an investor
 
 What does the fund invest in?
 
-Target investment mix
-
-Top 10 investments
-
 Key personnel
 
 Further information
@@ -10418,6 +10773,16 @@ Further information
 Notes
 
 (2) [Clauses 56 to 74](#DLM6294285) specify the information that must be contained in the fund update under each of the headings in subclause (1).
+
+(3) The fund update may, after the section headed “Description of this fund”, also have a section headed “Market update” that provides a brief update on market conditions relevant to the specified fund’s performance and risks.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 55(1): amended, on 17 December 2015, by [regulation 41(19)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 55(1): amended, on 17 December 2015, by [regulation 41(20)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 55(3): inserted, on 17 December 2015, by [regulation 41(21)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### What is the purpose of this update?
 
@@ -10478,13 +10843,11 @@ This document tells you how \[*name of specified fund*\] has performed and what 
 
 - (a) include a sentence in the following form:
 
-  See the product disclosure statement (PDS) for more information about the risks associated with investing in this fund.
-
-  ; or
+  “See the product disclosure statement (PDS) for more information about the risks associated with investing in this fund.”; or
 
 - (b) describe the specific risks for investing in the specified fund.
 
-(3) If subclause (2)(b) applies, the fund update must briefly describe the circumstances that the manager is aware of that exist or are likely to arise that significantly increase the risk to returns for investors, other than circumstances that are already reflected in the risk indicator.
+(3) If subclause (2)(b) applies, the fund update must include a description of the circumstances that the manager is aware of that exist or are likely to arise that significantly increase the risk to returns for investors, other than circumstances that are already reflected in the risk indicator.
 
 (4) The description under subclause (3) of the circumstances must include—
 
@@ -10492,6 +10855,12 @@ This document tells you how \[*name of specified fund*\] has performed and what 
 - (b) particulars that will, to the extent that is reasonably practicable, assist an investor to assess the likelihood of any impact arising from those circumstances, the nature of that impact, and the potential magnitude of that impact.
 
 (5) The description under subclause (3) is required to include information about circumstances only to the extent that the information is material information.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 58(3): amended, on 17 December 2015, by [regulation 41(22)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### How has the fund performed?
 
@@ -10502,8 +10871,8 @@ This document tells you how \[*name of specified fund*\] has performed and what 
 (1) The fund update must, in a table and otherwise in accordance with this clause and clauses 60 and 61, disclose—
 
 - (a) the return for the specified fund for each of the relevant periods,—
-  - (i) in the case of a fund that is a PIE, net of fund charges, trading expenses, and tax for a New Zealand resident individual paying tax at the highest prescribed investor rate that applied throughout the period to which the return relates; and
-  - (ii) in the case of a fund that is not a PIE, net of fund charges, trading expenses, and tax; and
+  - (i) in the case of a fund that is a PIE, net of fund charges, trading expenses, and accrued tax for a New Zealand resident individual paying tax at the highest prescribed investor rate that applied throughout the period to which the return relates; and
+  - (ii) in the case of a fund that is not a PIE, net of fund charges, trading expenses, and accrued tax; and
 - (b) the return for the specified fund for each of the relevant periods,—
   - (i) in the case of a fund that is a PIE, net of fund charges, trading expenses, and accrued tax and applying a 0% prescribed investor rate; and
   - (ii) in the case of a fund that is not a PIE, net of fund charges and trading expenses and before tax; and
@@ -10535,6 +10904,13 @@ This document tells you how \[*name of specified fund*\] has performed and what 
 - (a) a brief description of the market index on which the market index annual return is based; and
 - (b) if the market index has changed since the last fund update, a statement to that effect and of the reasons for the change; and
 - (c) a statement that additional information about the market index is available on the offer register.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 59(1)(a)(i): amended, on 17 December 2015, by [regulation 41(23)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 59(1)(a)(ii): amended, on 17 December 2015, by [regulation 41(23)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294294"></a>
 
@@ -10579,18 +10955,18 @@ For the purposes of providing the information required under [clauses 59](#DLM62
 - (a) the return for the specified fund, indicated by a bar on the graph and as a figure near the corresponding bar,—
   - (i) for each complete disclosure year since the date on which the fund started accepting contributions, if the fund has been in existence for less than 10 complete disclosure years; or
   - (ii) for each of the last 10 complete disclosure years, if the fund has been in existence for 10 or more complete disclosure years; and
-- (b) as the last bar on the graph, the return for the period beginning on the date on which the fund started accepting contributions and ending on the relevant date.
+- (b) as the last bar on the graph, the return for the period beginning on the date on which the fund started accepting contributions and ending on the relevant date (or, if the fund has been in existence for 10 or more complete disclosure years, the return for the 10-year period ending on the relevant date).
 
 (2) The return indicated on the bar graph must be,—
 
-- (a) in the case of a fund that is a PIE, net of fund charges, trading expenses, and tax for a New Zealand resident individual paying tax at the highest prescribed investor rate that applied throughout the period to which the return relates; and
-- (b) in the case of a fund that is not a PIE, net of fund charges, trading expenses, and tax.
+- (a) in the case of a fund that is a PIE, net of fund charges, trading expenses, and accrued tax for a New Zealand resident individual paying tax at the highest prescribed investor rate that applied throughout the period to which the return relates; and
+- (b) in the case of a fund that is not a PIE, net of fund charges, trading expenses, and accrued tax.
 
 (3) The information under subclause (1) must also be provided for the market index used for the purposes of clause 61 (and the bars relating to the market index must be clearly identified).
 
 (4) The fund update must include a statement below the bar graph in the following form:
 
-This shows the return after fund charges and tax for each year ending 31 March since the fund started/for each of the last 10 years ending 31 March\*. The last bar shows the average annual return since the fund started, up to \[*specify date*\].
+This shows the return after fund charges and tax for each year ending 31 March since the fund started/for each of the last 10 years ending 31 March\*. The last bar shows the average annual return since the fund started/for the last 10 years\*, up to \[*specify date*\].
 
 **Important**: This does not tell you how the fund will perform in the future.
 
@@ -10608,6 +10984,15 @@ This shows the return after fund charges and tax for each year ending 31 March s
 
 (6) This clause does not apply if the fund has been in existence for less than 1 complete disclosure year.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 62(1)(b): amended, on 17 December 2015, by [regulation 41(24)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 62(2)(a): amended, on 17 December 2015, by [regulation 41(25)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 62(2)(b): amended, on 17 December 2015, by [regulation 41(25)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 62(4): amended, on 17 December 2015, by [regulation 41(26)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 ### What fees are investors charged?
 
 <a id="DLM6294302"></a>
@@ -10619,7 +11004,7 @@ This shows the return after fund charges and tax for each year ending 31 March s
 (2) The fund update must show how the actual total fund charges for that period are made up by showing—
 
 - (a) the total management and administration charges:
-- (b) the portion of the total management and administration charges that is the manager’s basic fee:
+- (b) the amount of the total management and administration charges that is the manager’s basic fee:
 - (c) the balance of the total management and administration charges after deducting the amount under paragraph (b):
 - (d) the total performance-based fees.
 
@@ -10649,10 +11034,25 @@ This shows the return after fund charges and tax for each year ending 31 March s
 - (a) a note indicator beside the fund charges information; and
 - (b) an explanatory note, under the table, briefly describing the expected differences in fund charges.
 
+(7A) The fund update must—
+
+- (a) include a statement in the following form:
+
+  “See the product disclosure statement for more information about the basis on which performance fees are charged.”; or
+
+- (b) set out the information required by [clause 33](#DLM6294241) for the specified fund.
+
 (8) In this clause and clause 64, **most recent scheme year** means,—
 
 - (a) if the relevant date is more than 60 working days after the scheme’s most recent balance date, the 12-month period ending on that balance date; or
 - (b) in any other case, the 12-month period ending on the scheme’s balance date that immediately precedes the scheme’s most recent balance date (or the 12-month period ending on the scheme’s most recent balance date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 63(2)(b): amended, on 17 December 2015, by [regulation 41(27)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 63(7A): inserted, on 17 December 2015, by [regulation 41(28)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294304"></a>
 
@@ -10752,6 +11152,12 @@ Under the subheading “**Actual investment mix**”, the fund update must conta
 
 ### Target investment mix
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 December 2015, by [regulation 41(29)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
 <a id="DLM6294313"></a>
 
 #### 69 Target investment mix
@@ -10759,6 +11165,12 @@ Under the subheading “**Actual investment mix**”, the fund update must conta
 Under the subheading “**Target investment mix**”, the fund update must contain a pie graph or table showing, as at the relevant date, the specified fund's target asset mix according to the asset categories specified in [clause 1(4)](#DLM6294145).
 
 ### Top 10 investments
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 17 December 2015, by [regulation 41(30)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294315"></a>
 
@@ -10769,7 +11181,7 @@ Under the subheading “**Target investment mix**”, the fund update must conta
 - (a) against that list, the following information about each individual asset:
   - (i) the name of the individual asset:
   - (ii) the country of the individual asset:
-  - (iii) the type of the individual asset according to one of the categories specified in [clause 1(4)](#DLM6294145) (however, if subclause (5) applies, the type of the individual asset is an interest in a fund of a particular asset type or an interest in a diversified fund):
+  - (iii) the type of the individual asset according to one of the categories specified in [clause 1(4)](#DLM6294145) (however, if subclause (5) applies, the type of the individual asset is an interest in a diversified fund):
   - (iv) if the individual asset is a debt security, the credit rating of the debt security that the manager reasonably considers to be reliable or, if there is no reliable credit rating of the security, the credit rating of its issuer that the manager reasonably considers to be reliable (or the classification “unrated” if neither the debt security nor the issuer has a reliable credit rating):
   - (v) the value of the individual asset as a percentage of the net asset value of the specified fund; and
 - (b) below the list, a statement of the total value of the 10 individual assets as a percentage of the net asset value of the fund.
@@ -10783,17 +11195,14 @@ Under the subheading “**Target investment mix**”, the fund update must conta
 
 (4) If the category “other” is used in providing the information under subclause (1)(a)(iii), the fund update must include, as a note to the list, an explanation of the nature of each of the assets included in that category.
 
-(5) For the purposes of subclause (1)(a)(iii), if an individual asset is an interest in a fund that is not a related underlying fund, the asset must be—
+(5) For the purposes of subclause (1)(a)(iii), if an individual asset is an interest in a fund that is not a related underlying fund and there is no one asset type that is judged to be the most appropriate, the asset must be classified as an interest in a diversified fund.
 
-- (a) classified as an interest in a fund of the asset type (according to one of the categories specified in clause 1(4)) that the manager judges to be the most appropriate; or
+<details><summary>Amendment history</summary>
 
-  **Example**
+- Schedule 4 clause 70(1)(a)(iii): amended, on 17 December 2015, by [regulation 41(31)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 70(5): replaced, on 17 December 2015, by [regulation 41(32)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
-  **Example**
-
-  The fund includes an interest in the XYZ fund. The XYZ fund invests predominantly in Australasian equities. The asset must be classified as an interest in an Australasian equities fund.
-
-- (b) if there is no one asset type that is judged to be the most appropriate, classified as an interest in a diversified fund.
+</details>
 
 <a id="DLM6294316"></a>
 
@@ -10808,6 +11217,14 @@ Under the subheading “**Target investment mix**”, the fund update must conta
 **Example**
 
 If an underlying fund in which the specified fund invests is a US equities fund, then, for the purposes of the pie graph or table, the manager may judge the most appropriate classification of the specified fund's holdings of that underlying fund to be international equities with an allowance for some cash held by the underlying fund.
+
+(3) The fund update must include a statement of the extent of currency hedging if that information is material information for the specified fund.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 71(3): inserted, on 17 December 2015, by [regulation 41(33)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Key personnel
 
@@ -12420,9 +12837,7 @@ The PDS must describe—
 - (a) in the case of a registered bank, the information must include a link to the page on its Internet site where its disclosure statements (within the meaning of the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363)) are published:
 - (b) in the case of an issuer with a current credit rating from an approved rating agency, the PDS must include the credit rating, a statement in the following form, and a diagram referred to in subclause (5):
 
-  A credit rating is an independent opinion of the capability and willingness of an entity to meet its financial obligations (in other words, its creditworthiness). It is not a guarantee that the issuer will be able to meet its obligations under derivatives.
-
-  :
+  “A credit rating is an independent opinion of the capability and willingness of an entity to meet its financial obligations (in other words, its creditworthiness). It is not a guarantee that the issuer will be able to meet its obligations under derivatives.”:
 
 - (c) in any other case, the PDS must include a statement in the following form:
 
@@ -13315,7 +13730,9 @@ Ask questions, read all documents carefully, and seek independent financial advi
 (1) This clause applies if—
 
 - (a) the notice given under [clause 20(1)(a)](#DLM6294622) is defective; and
-- (b) A becomes aware of the defect in the notice within 12 months after the relevant financial products are issued or transferred.
+- (b) A becomes aware of the defect in the notice,—
+  - (i) in the case of subclause (3)(a)(i) or (ii), within 12 months after the relevant financial products are issued or transferred; or
+  - (ii) in the case of subclause (3)(a)(iii), before the offer closes.
 
 (2) A must, within a reasonable time after becoming aware of the defect, provide a notice to the licensed market operator that sets out the information necessary to correct the defect (for the purpose of the licensed market operator notifying that information to the market).
 
@@ -13323,8 +13740,17 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 - (a) there is—
   - (i) a statement in the notice that is false or misleading or is likely to mislead; or
-  - (ii) an omission from the notice of information that is required to be contained in the notice by [clause 20](#DLM6294622); and
+  - (ii) an omission from the notice of information that is required to be contained in the notice by [clause 20](#DLM6294622); or
+  - (iii) a circumstance that has arisen since the notice was given but before the offer closes that would have been required by [clause 20](#DLM6294622) to be disclosed or otherwise contained in the notice if it had arisen before the notice was given, and the circumstance is not so disclosed or contained in the notice; and
 - (b) the matter referred to in paragraph (a) is materially adverse from the point of view of an investor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 21(1): replaced, on 17 December 2015, by [regulation 44(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 21(3)(a)(ii): replaced, on 17 December 2015, by [regulation 44(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 21(3)(a)(iii): inserted, on 17 December 2015, by [regulation 44(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294635"></a>
 
@@ -16960,26 +17386,23 @@ The SDS—
 - (b) a list of the 10 highest-value individual assets of that model portfolio and, against that list, the following information about each individual asset:
   - (i) the name of the individual asset:
   - (ii) the country of the individual asset:
-  - (iii) the type of the individual asset according to one of the categories specified in [clause 1(2)](#DLM6294852) (however, if subclause (4) applies, the type of the individual asset is an interest in a fund of a particular asset type or an interest in a diversified fund):
+  - (iii) the type of the individual asset according to one of the categories specified in [clause 1(2)](#DLM6294852) (however, if subclause (4) applies, the type of the individual asset is an interest in a diversified fund):
   - (iv) if the individual asset is a debt security, the credit rating of the debt security that the provider reasonably considers to be reliable or, if there is no reliable credit rating of the security, the credit rating of its issuer that the provider reasonably considers to be reliable (or the classification “unrated” if neither the debt security nor the issuer has a reliable credit rating):
   - (v) the proportion of the model portfolio that is invested in the individual asset; and
 - (c) a description of any differences between the financial products that are likely to be held under the investment strategy and the model portfolio.
 
-(4) For the purposes of subclause (3)(b), if the model portfolio of assets includes an interest in a fund, the asset must be—
-
-- (a) classified as an interest in a fund of the asset type (according to one of the categories specified in [clause 1(2)](#DLM6294852)) that the provider judges to be the most appropriate; or
-
-  **Example**
-
-  **Example**
-
-  The model portfolio includes an interest in the XYZ fund. The XYZ fund invests predominantly in Australasian equities. The asset must be classified as an interest in an Australasian equities fund.
-
-- (b) if there is no one asset type that is judged to be the most appropriate, classified as an interest in a diversified fund.
+(4) For the purposes of subclause (3)(b)(iii), if the model portfolio of assets includes an interest in a fund and there is no one asset type that is judged to be the most appropriate, the asset must be classified as an interest in a diversified fund.
 
 (5) The stated date under subclause (3) must be no earlier than 12 months before the date on which the investment proposal is made available to the investor.
 
 (6) The information referred to in subclause (3) may be included by incorporating by reference a document that contains that information (being a document that is available to investors in accordance with [regulation 208](#DLM6293583)).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 27(3)(b)(iii): amended, on 17 December 2015, by [regulation 46(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 21 clause 27(4): replaced, on 17 December 2015, by [regulation 46(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294908"></a>
 
@@ -17193,12 +17616,18 @@ For the purposes of providing the information required under [clauses 30 to 33](
 - (b) includes fees charged by any person in respect of a fund that affects an investor in proportion to the investor’s interest in the fund, being a fund—
   - (i) in which money is invested under the service; and
   - (ii) that is managed by the provider or by an associated person of the provider; but
-- (c) does not include trading expenses
+- (c) does not include trading expenses or individual action fees
 
 **trading expense**—
 
 - (a) means the actual costs of buying and selling investments, such as brokerage fees and spreads; but
 - (b) does not include custodial fees.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 37(2) **percentage-based charges** paragraph (c): amended, on 17 December 2015, by [regulation 46(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294936"></a>
 
@@ -17283,9 +17712,7 @@ You will also pay \[*specify the types of trading expenses that will be deducted
 - (a) state whether and, if so, how the fees payable by an investor in respect of the service may change; and
 - (b) include a statement in the following form:
 
-  \[*Name of provider*\] must give you regular information showing the fees and expenses actually charged.
-
-  ; and
+  “\[*Name of provider*\] must give you regular information showing the fees and expenses actually charged.”; and
 
 - (c) state how the information referred to in paragraph (b) will be made available (*see* [regulations 210 to 212](#DLM6293585), which relate to ongoing reporting).
 
