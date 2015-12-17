@@ -2,16 +2,16 @@
 title: "Maori Trust Boards Act 1955"
 work: "act/public/1955/37"
 number: "1955 No 37"
-assent: "1955-10-20"
+assent: "1955-10-19"
 ---
 
 <a id="DLM289314"></a>
 
 # Maori Trust Boards Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/37-maori-trust-boards-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/37-maori-trust-boards-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/37/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 17 December 2015
 
 **Assent:** 20 October 1955
 
@@ -112,50 +112,23 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 ### Aupouri Maori Trust Board
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 17 December 2015, pursuant to [section 206(2)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576990) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
+
+</details>
+
 <a id="DLM289341"></a>
 
 #### 5 Aupouri Maori Trust Board
 
-(1) The body corporate constituted pursuant to [section 21](../1953/112-maori-purposes-act-1953.md#DLM283888) of the Maori Purposes Act 1953, under the name of the Aupouri Trust Board, shall continue to exist and shall henceforth be known as the Aupouri Maori Trust Board.
-
-(2) The beneficiaries of the Board are hereby declared to be the members of the Aupouri tribe and their descendants.
-
-(3) The Māori Trustee shall, from time to time, pay to the Board:
-
-- (a) the income derived from the investment of the money held by the Māori Trustee, being the proceeds of the sale of certain of the communal businesses and undertakings at Te Kao and elsewhere and referred to in subsection (1) of [section 10](../1946/37-native-purposes-act-1946.md#DLM241758) of the Maori Purposes Act 1946; and
-- (b) the income derived from the lands at Te Kao and elsewhere, described in subsection (4), and the income derived from the investment of the purchase money obtained from the sale by the Māori Trustee of the said lands or any part of the said lands.
-
-(4) The lands to which paragraph (b) of subsection (3) relates are particularly described as follows:
-
-- (a) 2 840 acres, more or less, situate in Blocks IV and VIII, Muriwhenua Survey District, and known as Parengarenga 5B 1, vested in the Māori Trustee under [section 8](../1943/24-native-purposes-act-1943.md#DLM236478) of the Maori Purposes Act 1943 by an order of the Maori Land Court dated 11 December 1947; and
-- (b) 1 acre 3 roods and 16 perches, more or less, being part of Te Kao No 71, vested in the Māori Trustee under [section 10](../1946/37-native-purposes-act-1946.md#DLM241758) of the Maori Purposes Act 1946 by an order of the Maori Land Court dated 23 September 1952.
-
-(5) The trustees in whom for the time being the land or any part thereof described in subsection (6) is vested shall, from time to time, pay to the Board the income derived from the said land and the income derived from the investment of the purchase money obtained from the sale by the trustees of the said land or any part of the said land.
-
-(6) The land to which subsection (5) relates is particularly described as follows:
-
-865 acres 3 roods and 32 perches, more or less, being Sections 4, 5, 6, 7, and 8, Block XVI, Muriwhenua Survey District, known locally as part of “Wairahi”, vested in trustees by an order of the Maori Land Court under section 29 of the Maori Land Act 1931 dated 30 April 1953.
-
-(7) Where pursuant to the foregoing provisions of this section any income derived from any property is payable to the Board, all or any part of the property, whether real or personal, may, on the application of the Board or of the Māori Trustee, be vested in the Board by order of the Maori Land Court.
-
-(8) Any property vested in it under subsection (7) shall become assets of the Board and shall be administered in accordance with this Act.
-
-(9) All property which immediately before the date of the vesting order was held by the Māori Trustee as a capital asset shall, when vested in the Board, become a capital asset of the Board.
-
 <details><summary>Amendment history</summary>
 
-- Section 5(3): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5(3)(a): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5(3)(b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5(4)(a): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5(4)(b): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5(7): inserted, on 5 December 1962, by section 2 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).
-- Section 5(7): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 5(8): inserted, on 5 December 1962, by section 2 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).
-- Section 5(9): inserted, on 5 December 1962, by section 2 of the Maori Trust Boards Amendment Act 1962 (1962 No 47).
-- Section 5(9): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 5: repealed, on 17 December 2015, by [section 206(2)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576990) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
 
 </details>
+
+*\[Repealed\]*
 
 ### Ngaitahu Maori Trust Board
 
@@ -288,7 +261,7 @@ An Act to make better provision for the administration of certain Maori Trust Bo
 
 (2) The beneficiaries of the Board are hereby declared to be the members of the Ngati Kahungunu tribe residing in the Borough of Wairoa or the County of Wairoa together with the persons (wherever resident) whose names are comprised in the Ngati Kahungunu portion of the list of owners of Lake Waikaremoana, as certified by the Registrar of the Maori Land Court pursuant to subsection (3) of [section 9](../1971/152-lake-waikaremoana-act-1971.md#DLM405568) of the Lake Waikaremoana Act 1971, and the descendants (wherever resident) of those persons.
 
-(3) The sum of 20,000 pounds of the Board's funds shall be invested by the Board in any manner authorized by or under the Trustee Act 1908 or any other Act for the investment of trust funds.
+(3) The sum of 20,000 pounds of the Board's funds shall be invested by the Board in any manner authorised by or under the Trustee Act 1908 or any other Act for the investment of trust funds.
 
 (4) Any investment made pursuant to subsection (3) may, with the approval of the Minister, be converted into money for expenditure by the Board on purposes approved by him.
 
@@ -593,15 +566,15 @@ Each committee shall be subject in all things to the control of the Board by whi
 
 - (a) the promotion of health:
   - (i) by installing or making grants or loans towards the cost of installing water supplies, sanitation works, and drainage in Maori settlements;
-  - (ii) by promoting, carrying out, or subsidizing housing schemes, or by making grants or loans for any such schemes; or
-  - (iii) by providing, subsidizing, or making grants for medical, nursing, or dental services:
+  - (ii) by promoting, carrying out, or subsidising housing schemes, or by making grants or loans for any such schemes; or
+  - (iii) by providing, subsidising, or making grants for medical, nursing, or dental services:
 - (b) the promotion of social and economic welfare:
   - (i) by making grants or loans for the relief of indigence or distress;
-  - (ii) by developing, subsidizing, or making grants or loans for farming or other industries;
+  - (ii) by developing, subsidising, or making grants or loans for farming or other industries;
   - (iii) by making grants or loans towards the cost of the construction, establishment, management, maintenance, repair, or improvement of Maori meeting houses, halls, churches and church halls, villages, maraes, or cemeteries;
   - (iv) by establishing, maintaining, and equipping hostels for the purpose of providing either permanent or temporary accommodation;
   - (v) by making grants or loans towards the establishment of recreational centres for the common use of any Maori community and for such other uses as the Board thinks fit;
-  - (vi) by promoting, carrying out, or subsidizing roading schemes, power schemes, or such other schemes as the Board thinks fit, or by making grants or loans for any such schemes; or
+  - (vi) by promoting, carrying out, or subsidising roading schemes, power schemes, or such other schemes as the Board thinks fit, or by making grants or loans for any such schemes; or
   - (vii) by purchasing, acquiring, holding, selling, disposing of, or otherwise turning to account shares in any body corporate that has as one of its principal objects the economic or social advancement of Maoris, or the development of land:
 - (c) the promotion of education and vocational training:
   - (i) by assisting in the establishment of schools, and in the equipping, managing, and conducting of schools; by making grants of money, equipment, or material to schools or other educational or training institutions; or by making grants to funds established or bodies formed for the promotion of the education of Maoris or for assisting Maoris to obtain training or practical experience necessary or desirable for any trade or occupation;
@@ -794,7 +767,7 @@ For any of the purposes of this Act, each Board may, from time to time,—
 
 <a id="DLM289546"></a>
 
-#### 29 Minister may authorize countersigning officer
+#### 29 Minister may authorise countersigning officer
 
 <details><summary>Amendment history</summary>
 
@@ -810,7 +783,7 @@ For any of the purposes of this Act, each Board may, from time to time,—
 
 (1) Each Board shall cause full and accurate accounts to be kept of all money received and paid by it.
 
-(2) Any member or any duly authorized officer of a Board, or any person duly authorized in that behalf by the Minister, or any beneficiary, may at all reasonable times inspect the books of the Board and take copies of or extracts from them free of charge.
+(2) Any member or any duly authorised officer of a Board, or any person duly authorised in that behalf by the Minister, or any beneficiary, may at all reasonable times inspect the books of the Board and take copies of or extracts from them free of charge.
 
 <a id="DLM289553"></a>
 
@@ -937,7 +910,7 @@ Before the start of an accounting period, a Board must prepare a budget for the 
 - (b) require the Board to terminate the employment or appointment of any of its servants or officers:
 - (c) require the Board to exercise any power or do any act which it may lawfully exercise or do.
 
-(8) If within 1 month after the receipt by the Board of a requisition in writing by the Minister under paragraph (b) or paragraph (c) of subsection (7), the Board fails or neglects to comply with the requisition, or, having commenced any action required, at any time thereafter fails or neglects to complete the action to the satisfaction of the Minister, the Minister may, by writing under his hand, authorize some officer of the Public Service to take action in the name of the Board to fulfil the requisition.
+(8) If within 1 month after the receipt by the Board of a requisition in writing by the Minister under paragraph (b) or paragraph (c) of subsection (7), the Board fails or neglects to comply with the requisition, or, having commenced any action required, at any time thereafter fails or neglects to complete the action to the satisfaction of the Minister, the Minister may, by writing under his hand, authorise some officer of the Public Service to take action in the name of the Board to fulfil the requisition.
 
 (9) Every act done pursuant to an authority given by the Minister under subsection (8) shall have the same force and effect as if it had been done by the Board concerned, and every instrument of alienation executed pursuant to any such authority shall have the same force and effect and may be registered in the same manner as if it had been lawfully executed by the Board.
 
@@ -1470,9 +1443,15 @@ This order comes into force on 10 August 2012.
 
 For the purpose of implementing sections 23C, 23D, and 31 to 32 of the Maori Trust Boards Act 1955 (as amended by the Maori Trust Boards Amendment Act 2011), the transition date for—
 
-- (a) the Tauranga Māori Trust Board is 1 July 2012:
+- (a) the Tauranga Moana Māori Trust Board is 1 July 2012:
 - (b) the Tūwharetoa Māori Trust Board is 1 July 2012:
 - (c) the Whakatōhea Māori Trust Board is 1 July 2012.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3(a): amended, on 12 May 2017, by [section 17](../2017/18-maori-purposes-act-2017.md#DLM6532434) of the Māori Purposes Act 2017 (2017 No 18).
+
+</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -1494,6 +1473,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Te Aupouri Claims Settlement Act 2015 (2015 No 77): [section 206](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576990)
+
 Tūhoe Claims Settlement Act 2014 (2014 No 50): [section 107](../2014/50-tuhoe-claims-settlement-act-2014.md#DLM5481541)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
@@ -1501,8 +1482,6 @@ Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [se
 Ngāti Whātua Ōrākei Claims Settlement Act 2012 (2012 No 91): [section 101](../2012/91-ngati-whatua-orakei-claims-settlement-act-2012.md#DLM4326284)
 
 [Maori Trust Boards Amendment Act 2011](../2011/75-maori-trust-boards-amendment-act-2011.md#DLM4009700) (2011 No 75)
-
-Māori Trustee Amendment Act 2009 (2009 No 12): [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888)
 
 Disability (United Nations Convention on the Rights of Persons with Disabilities) Act 2008 (2008 No 64): [section 8(2)](../2008/64-disability-united-nations-convention-on-the-rights-of-persons-with-disabilities.md#DLM1404040)
 
@@ -1522,7 +1501,7 @@ Te Runanga o Ngai Tahu Act 1996 (1996 No 1 (P)): [section 34(1)](../../private/1
 
 Waikato Raupatu Claims Settlement Act 1995 (1995 No 58): [section 28(4)(a)](../1995/58-waikato-raupatu-claims-settlement-act-1995.md#DLM370599)
 
-Ministry of Maori Development Act 1991 (1991 No 145): [section 9(1)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786), [(3)(b)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786)
+Ministry of Maori Development Act 1991 (1991 No 145): [section 9(1), (3)(b)](../1991/145-ministry-of-maori-development-act-1991.md#DLM257786)
 
 Orakei Act 1991 (1991 No 122): [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/122-orakei-act-1991.md)
 
