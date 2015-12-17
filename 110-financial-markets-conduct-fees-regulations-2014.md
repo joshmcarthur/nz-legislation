@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 17 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -51,7 +51,7 @@ These regulations come into force on 1 April 2014.
 
 #### 3 Interpretation
 
-In these regulations, unless the context otherwise requires,—
+(1) In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503)
 
@@ -61,9 +61,12 @@ In these regulations, unless the context otherwise requires,—
 
 **vary**, in relation to the conditions of a licence, means to vary, revoke, add to, or substitute any of those conditions.
 
+(2) For the purposes of these regulations, individuals working for the FMA as contractors or secondees must be treated as if they are employees of the FMA.
+
 <details><summary>Amendment history</summary>
 
 - Regulation 3: replaced, on 1 December 2014, by [regulation 4](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299608) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
+- Regulation 3(2): inserted, on 17 December 2015, by [regulation 4](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644614) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
 
 </details>
 
@@ -216,6 +219,7 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 | 2 | Application under [section 404](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091585) of the Act to vary 1 or more conditions of a market services licence (except if the application is to vary 1 or more conditions of a market services licence so that the licence covers 1 or more types of market service in addition to the 1 or more types of market service already covered) | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
 | 3 | Application under [section 404](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091585) of the Act to vary 1 or more conditions of a market services licence so that the licence covers 1 or more types of market service in addition to the 1 or more types of market service that it already covers | In respect of each additional type of market service, the same fee (including the fee charged on an hourly basis) as is payable under this Part for an application under [section 395](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091573) of the Act for a market services licence to cover that type of market service |
 | 4 | Application for an exemption under [section 556](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091821) of the Act | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
+| 4A | Application for a declaration under [section 562](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091827) of the Act | $115 plus fee charged on the hourly basis specified in [Part 2](#DLM6001512) |
 | 5 | Application under [section 315](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091465) of the Act for a licence to operate a financial product market | On the hourly basis specified in [Part 2](#DLM6001512) |
 | 6 | Application under [section 322](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091474) of the Act to vary the conditions of a licence to operate a financial product market | On the hourly basis specified in [Part 2](#DLM6001512) |
 | 7 | Application under [section 330](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091484) of the Act for approval of a market rule or market rule change | On the hourly basis specified in [Part 2](#DLM6001512) |
@@ -225,6 +229,7 @@ The fees and charges prescribed by these regulations are inclusive of goods and 
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1 item 1: amended, on 1 August 2014, by [regulation 4](250-financial-markets-conduct-fees-amendment-regulations-2014.md#DLM6204308) of the Financial Markets Conduct (Fees) Amendment Regulations 2014 (LI 2014/250).
+- Schedule 1 Part 1 item 4A: inserted, on 17 December 2015, by [regulation 5](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644617) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
 - Schedule 1 Part 1 item 5: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
 - Schedule 1 Part 1 item 6: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
 - Schedule 1 Part 1 item 7: inserted, on 1 December 2014, by [regulation 6(2)](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299625) of the Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014 (LI 2014/327).
@@ -360,6 +365,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Fees) Amendment Regulations 2015](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644627) (LI 2015/279)
 
 [Financial Markets Conduct (Fees) Amendment Regulations (No 2) 2014](327-financial-markets-conduct-fees-amendment-regulations-no-2-2014.md#DLM6299600) (LI 2014/327)
 
