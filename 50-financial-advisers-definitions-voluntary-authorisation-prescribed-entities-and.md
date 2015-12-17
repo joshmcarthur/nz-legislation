@@ -10,9 +10,9 @@ gazetted: "2011-03-24"
 
 # Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/50-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/50/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 17 December 2015
 
 Anand Satyanand, Governor-General
 
@@ -363,6 +363,38 @@ Cases specified for the purposes of [section 55(1)(d)](https://github.com/joshmc
 
 </details>
 
+<a id="DLM6698401"></a>
+
+#### 13 Broker obligations for handling money and property do not apply to money or property regulated under Financial Markets Conduct Regulations 2014
+
+(1) A derivatives issuer is exempt from the application of [sections 77P to 77T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act in respect of a service to the extent that the client money or client property to which the service relates is derivatives investor money or derivatives investor property.
+
+(2) In this regulation,—
+
+**derivatives investor money** has the meaning set out in [regulation 239(1) to (3)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293663) of the Financial Markets Conduct Regulations 2014
+
+**derivatives investor property** has the meaning set out in [regulation 239(4) and (5)](../2014/326-financial-markets-conduct-regulations-2014.md#DLM6293663) of the Financial Markets Conduct Regulations 2014
+
+**derivatives issuer** has the meaning set out in [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: inserted, on 17 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/278-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2015 (LI 2015/278).
+
+</details>
+
+<a id="DLM6698408"></a>
+
+#### 14 Custodian requirements do not apply if money or property held solely for completing transaction or securing obligation
+
+[Section 44](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act does not apply to client money or client property if it is held solely for completing a transaction, securing an obligation, or both.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: inserted, on 17 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/278-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) of the Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2015 (LI 2015/278).
+
+</details>
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -384,6 +416,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/278-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (LI 2015/278)
 
 [Financial Advisers (Definitions, Voluntary Authorisation, Prescribed Entities, and Exemptions) Amendment Regulations (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/330-financial-advisers-definitions-voluntary-authorisation-prescribed-entities-and.md) (LI 2014/330)
 
