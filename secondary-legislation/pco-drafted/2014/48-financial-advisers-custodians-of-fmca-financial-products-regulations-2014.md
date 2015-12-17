@@ -10,9 +10,9 @@ gazetted: "2014-02-27"
 
 # Financial Advisers (Custodians of FMCA Financial Products) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/48/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/48-financial-advisers-custodians-of-fmca-financial-products-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/48/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 17 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -69,7 +69,7 @@ In these regulations, unless the context otherwise requires,—
 **FMCA custodial service** means a custodial service (as that term is defined in [section 77B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act) that—
 
 - (a) is provided in respect of client money or client property that relates to an FMCA financial product; and
-- (b) does not include any service to the extent that an FMCA financial product is held solely for completing a transaction, securing an obligation, or both
+- (b) does not include any service to the extent that client money or client property is held solely for completing a transaction, securing an obligation, or both
 
 **FMCA financial product** means each of the following within the meaning of the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503):
 
@@ -81,6 +81,12 @@ In these regulations, unless the context otherwise requires,—
 **qualified auditor** has the meaning given to it in [section 461E](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM6027074) of the Financial Markets Conduct Act 2013
 
 **sub-custodian** means a person who provides FMCA custodial services under an arrangement with a custodian where the custodian holds a beneficial interest in the FMCA financial product (to which the FMCA custodial services relate) in trust for, or on behalf of, the client.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **FMCA custodial service** paragraph (b): amended, on 17 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+
+</details>
 
 <a id="DLM5946829"></a>
 
@@ -189,12 +195,35 @@ If a client has made a written request to the custodian for any information requ
 
 #### 9 Custodian must obtain assurance engagement
 
-(1) A custodian must obtain, within 4 months after the close of the custodian's accounting period, an assurance engagement with a qualified auditor done in accordance with applicable auditing and assurance standards.
+(1) A custodian must obtain, within 4 months after the relevant date, an assurance engagement with a qualified auditor done in accordance with applicable auditing and assurance standards.
 
 (2) The custodian must,—
 
 - (a) within 20 working days after obtaining an assurance report, provide a copy of the report to the FMA unless the FMA waives this requirement; and
 - (b) at the request of a client, send the client a copy of the most recent assurance report within 10 working days after receiving the request.
+
+(3) In this regulation and [regulation 10](#DLM5946837), **relevant date**, in relation to a custodian, means—
+
+- (a) the custodian’s balance date; or
+- (b) a date in each calendar year that is—
+  - (i) determined by the custodian; and
+  - (ii) notified to the FMA in writing within 10 working days after the determination is made.
+
+(4) The following apply for the purposes of the date under subclause (3)(b):
+
+- (a) in the case of a date that is adopted as the first relevant date, the date must be within the first 12 months of this regulation applying to the custodian in respect of a client; and
+- (b) the custodian may change the date if—
+  - (i) the period between any 2 dates does not exceed 15 months; and
+  - (ii) the change is notified to the FMA in writing within 10 working days after the custodian decides to make the change; and
+- (c) if the custodian adopts a date in accordance with paragraph (a) or changes the date in accordance with paragraph (b), it need not have a date in a particular calendar year.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): replaced, on 17 December 2015, by [regulation 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+- Regulation 9(3): inserted, on 17 December 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+- Regulation 9(4): inserted, on 17 December 2015, by [regulation 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+
+</details>
 
 <a id="DLM5946837"></a>
 
@@ -202,8 +231,8 @@ If a client has made a written request to the custodian for any information requ
 
 (1) An assurance report must state whether, in the auditor’s opinion,—
 
-- (a) the custodian’s processes, procedures, and controls were suitably designed to meet the control objectives in subclause (2) throughout the accounting period; and
-- (b) the custodian's processes, procedures, and controls operated effectively throughout the accounting period.
+- (a) the custodian’s processes, procedures, and controls were suitably designed to meet the control objectives in subclause (2) throughout the most recently completed relevant period; and
+- (b) the custodian's processes, procedures, and controls operated effectively throughout that relevant period.
 
 (2) The control objectives are—
 
@@ -221,6 +250,16 @@ If a client has made a written request to the custodian for any information requ
   - (ii) are provided within the time frames in the Act, these regulations, and client agreements:
 - (i) information technology systems and processes are appropriate to allow the custodian to accurately and reliably meet the objectives in paragraphs (a) to (h).
 
+(3) In this regulation, **relevant period**, in relation to a custodian, means a 12-month period ending on the relevant date of the custodian, and if, as a result of the date on which it became a custodian or a change of the relevant date of the custodian, the period ending on that date is longer or shorter than 12 months, that longer or shorter period is a relevant period.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): amended, on 17 December 2015, by [regulation 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+- Regulation 10(1)(b): amended, on 17 December 2015, by [regulation 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+- Regulation 10(3): inserted, on 17 December 2015, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+
+</details>
+
 <a id="DLM5946839"></a>
 
 #### 11 Application of sections 77P to 77T of Act and these regulations to wholesale clients
@@ -231,9 +270,16 @@ If a client has made a written request to the custodian for any information requ
 
 - (a) investment businesses within the meaning of [clause 37 of Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092469) of the Financial Markets Conduct Act 2013:
 - (b) large persons within the meaning of [clause 39 of Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092474) of the Financial Markets Conduct Act 2013:
-- (c) government agencies within the meaning of [clause 40 of Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092477) of the Financial Markets Conduct Act 2013.
+- (c) government agencies within the meaning of [clause 40 of Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092477) of the Financial Markets Conduct Act 2013:
+- (d) entities that are under the control of a person referred to in any of paragraphs (a) to (c) (where **control** has the same meaning as in [clause 48](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092495) of Schedule 1 of the Financial Markets Conduct Act 2013).
 
 (3) In subclause (2)(b), for the purpose of applying [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Financial Markets Conduct Act 2013, **relevant time** (as referred to in [clause 39](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092474) of that schedule) must be treated as the time immediately before the client agreement for the FMCA custodial service is entered into.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(2)(d): inserted, on 17 December 2015, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) of the Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015 (LI 2015/277).
+
+</details>
 
 ### Transitional matters
 
@@ -256,25 +302,6 @@ In [regulations 5 to 7](#DLM5946830), the information required by [regulation 5(
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5946844"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which (other than *regulation 11*) come into force on 1 April 2014, are made under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) (the **Act**). *[Regulation 11](#DLM5946839)* comes into force on 1 December 2014.
-
-These regulations apply to persons (**custodians**) who carry on a business of providing or offering to provide custodial services in respect of client money or client property that relate to FMCA financial products. An FMCA financial product means any equity security, debt security, managed investment product, or derivative as each of those terms is defined in the [Financial Markets Conduct Act 2013](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090503).
-
-These regulations, in broad terms,—
-
-- require custodians to regularly provide clients with specified information relating to client money and client property; and
-- allow for clients to receive that information electronically and to make written requests for that information; and
-- provide for the reconciliation of records of client money and client property held by the custodian; and
-- require custodians to obtain assurance engagements with qualified auditors and prescribe requirements that apply to an assurance engagement; and
-- require persons who, by virtue of [section 77U](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act, are treated as having broker obligations but do not themselves provide FMCA custodial services to ensure that persons that provide those services on their behalf comply with these regulations (for example, a provider of discretionary investment management services); and
-- provide for the application of [sections 77P to 77T](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Act and for transitional matters.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 February 2014.
@@ -294,5 +321,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/277-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) (LI 2015/277)
 
 [Financial Advisers (Custodians of FMCA Financial Products) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/329-financial-advisers-custodians-of-fmca-financial-products-amendment-regulations.md) (LI 2014/329)
