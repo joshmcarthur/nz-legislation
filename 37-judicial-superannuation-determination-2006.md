@@ -10,13 +10,13 @@ gazetted: "2006-03-02"
 
 # Judicial Superannuation Determination 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/37/en/2008-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/37-judicial-superannuation-determination-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/37/en/2015-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2008
+**Version as at:** 18 December 2015
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 Pursuant to [section 12B(2)](../../../act/public/1977/110-higher-salaries-commission-act-1977.md#DLM16119) of the Remuneration Authority Act 1977, the Remuneration Authority, after consultation with the Government Actuary, makes the following determination (to which is appended an explanatory memorandum).
 
@@ -46,7 +46,7 @@ This determination is deemed to have come into force on 1 January 2006.
 
 **New GSF Scheme** means the New Government Service Superannuation Scheme established under [Part 2A](../../../act/public/1956/47-superannuation-act-1956.md#DLM446842) of the Act
 
-**registered scheme** means any superannuation scheme that is registered under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md) other than the New GSF Scheme
+**registered scheme** means a retirement scheme other than the New GSF Scheme
 
 **year** means a period of 12 months ending on 31 December.
 
@@ -54,6 +54,12 @@ This determination is deemed to have come into force on 1 January 2006.
 
 - (a) a period of service that began or ended before 1 July in any year is treated as having begun or ended, as the case may be, at the beginning of that year:
 - (b) a period of service that began or ended on or after 1 July in any year is treated as having begun or ended, as the case may be, at the end of that year.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3 **registered scheme**: amended, on 18 December 2015, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/323-judicial-superannuation-determination-2006-amendment-determination-2015.md) of the Judicial Superannuation Determination 2006 Amendment Determination 2015 (LI 2015/323).
+
+</details>
 
 <a id="DLM369344"></a>
 
@@ -68,7 +74,7 @@ This determination applies to the following judicial officers:
 
 #### 5 Maximum subsidy on annual superannuation contribution
 
-(1) Inclusive of any income tax payable on it, the maximum subsidy on contributions paid, in any year, to a registered superannuation scheme by a judicial officer to whom this determination applies,—
+(1) Inclusive of any income tax payable on it, the maximum subsidy on contributions paid, in any year, to a retirement scheme by a judicial officer to whom this determination applies,—
 
 - (a) for judicial officers holding appointment under [sections 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [26C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) respectively of the Judicature Act 1908, is 37.5% of his or her salary:
 - (b) for other judicial officers to whom this determination applies, 33.75% of his or her salary.
@@ -77,6 +83,7 @@ This determination applies to the following judicial officers:
 
 <details><summary>Amendment history</summary>
 
+- Clause 5(1): amended, on 18 December 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/323-judicial-superannuation-determination-2006-amendment-determination-2015.md) of the Judicial Superannuation Determination 2006 Amendment Determination 2015 (LI 2015/323).
 - Clause 5(2): amended, on 1 January 2006, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/287-judicial-superannuation-amendment-determination-2006.md) of the Judicial Superannuation Amendment Determination 2006 (SR 2006/287).
 
 </details>
@@ -115,6 +122,11 @@ M Wintringham,<br>Member.
 
 ## Explanatory memorandum
 
+**Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Superannuation Determination 2006 Amendment Determination 2015**
+- **Judicial Superannuation Amendment Determination 2006**
+
 *This note is not part of the determination, but is intended to indicate its general effect.*
 
 This determination is deemed to have come into force on 1 January 2006. It provides for an increase in the percentage of salary contributions by judicial officers of the High Court which will qualify for a superannuation subsidy.
@@ -132,53 +144,31 @@ Accordingly, the Authority has decided to—
 - retain the current subsidy ratio at 7.5:1; and
 - increase the maximum annual contribution to a registered superannuation scheme that qualifies for a subsidy to 5% of annual salary for the High Court judicial officers and to 4.5% for other judicial officers.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+**Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
+
+- **Judicial Superannuation Determination 2006 Amendment Determination 2015**
+- **Judicial Superannuation Amendment Determination 2006**
+
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 March 2006.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Judicial Superannuation Determination 2006. The reprint incorporates all the amendments to the Judicial Superannuation Determination 2006 as at 1 July 2008, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Judicial Superannuation Determination 2006 that incorporates all the amendments to that determination as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
+[Judicial Superannuation Determination 2006 Amendment Determination 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/323-judicial-superannuation-determination-2006-amendment-determination-2015.md) (LI 2015/323)
 
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Judicial Superannuation Amendment Determination 2006 (SR 2006/287): [sections 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/287-judicial-superannuation-amendment-determination-2006.md)and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/287-judicial-superannuation-amendment-determination-2006.md)
+[Judicial Superannuation Amendment Determination 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/287-judicial-superannuation-amendment-determination-2006.md) (SR 2006/287)
