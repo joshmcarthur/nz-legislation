@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Fisheries (Amateur Fishing) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/482-fisheries-amateur-fishing-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/482/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 20 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry for Primary Industries.
 
-Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the Fisheries Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [section 297](../../../act/public/1996/88-fisheries-act-1996.md#DLM399599) of the [Fisheries Act 1996](../../../act/public/1996/88-fisheries-act-1996.md#DLM394191), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -2083,15 +2083,11 @@ SR 1986/223 [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) A person must not, on any day,—
 
-- (a) take more than 3 blue cod (the **daily limit for blue cod for the Challenger (East) area**) from the Challenger (East) area; or
+- (a) take more than 2 blue cod (the **daily limit for blue cod for the Challenger (East) area**) from the Challenger (East) area; or
 - (b) possess more than the daily limit for blue cod for the Challenger (East) area in that area; or
 - (c) possess more than the daily limit for blue cod for the Challenger (East) area taken from within that area.
 
-(4) A person must not, on any day,—
-
-- (a) take more than 2 blue cod (the **daily limit for blue cod for the Marlborough Sounds area**) from the Marlborough Sounds area; or
-- (b) possess more than the daily limit for blue cod for the Marlborough Sounds area in that area; or
-- (c) possess more than the daily limit for blue cod for the Marlborough Sounds area taken from within that area.
+(4) *\[Revoked\]*
 
 (5) A person contravenes this subclause if the person, on any day, takes or possesses more than the combined daily limit for fish, the daily limit for bluenose, or the daily limit for blue cod for the Challenger (East) area, but not more than 3 times that daily limit.
 
@@ -2104,14 +2100,23 @@ SR 1986/223 [r 5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 (7) A person who contravenes—
 
 - (a) subclause (5) commits an offence and is liable on conviction to a fine not exceeding $10,000:
-- (b) subclause (4) or (6) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+- (b) subclause (6) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
 
 (8) It is a defence to a charge of contravening subclause (3)(b) or (c) if the defendant satisfies the court that—
 
-- (a) the defendant possessed no more than 6 blue cod; and
+- (a) the defendant possessed no more than 4 blue cod; and
 - (b) the blue cod were not taken in breach of the regulations.
 
 SR 1986/224 [r 2B(1)–(3B), (8), (9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 92(3)(a): amended, on 20 December 2015, by [regulation 4(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 92(4): revoked, on 20 December 2015, by [regulation 4(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 92(7)(b): amended, on 20 December 2015, by [regulation 4(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 92(8)(a): amended, on 20 December 2015, by [regulation 4(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645848) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM5790022"></a>
 
@@ -2228,15 +2233,13 @@ SR 1986/224 [r 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 98 Minimum and maximum length for blue cod in Marlborough Sounds area
 
-(1) A person must not—
+<details><summary>Amendment history</summary>
 
-- (a) take any blue cod that is less than 30 cm, or more than 35 cm, in length from the Marlborough Sounds area; or
-- (b) possess any blue cod that is less than 30 cm, or more than 35 cm, in length in the Marlborough Sounds area; or
-- (c) possess any blue cod that is less than 30 cm, or more than 35 cm, in length taken from within the Marlborough Sounds area.
+- Regulation 98: revoked, on 20 December 2015, by [regulation 5](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645849) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
-(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+</details>
 
-SR 1986/224 [r 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+*\[Revoked\]*
 
 <a id="DLM3630328"></a>
 
@@ -2244,12 +2247,19 @@ SR 1986/224 [r 2C](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A person must not—
 
-- (a) take any blue cod that is less than 30 cm in length from the Challenger (East) area; or
-- (b) possess any blue cod that is less than 30 cm in length in the Challenger (East) area.
+- (a) take any blue cod that is less than 33 cm in length from the Challenger (East) area; or
+- (b) possess any blue cod that is less than 33 cm in length in the Challenger (East) area.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/224 [r 2D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 99(1)(a): amended, on 20 December 2015, by [regulation 6](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645850) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 99(1)(b): amended, on 20 December 2015, by [regulation 6](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645850) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM5790033"></a>
 
@@ -2329,7 +2339,7 @@ SR 1986/224 [r 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) possess any blue cod in the Marlborough Sounds area; or
 - (c) possess any blue cod taken from within the Marlborough Sounds area.
 
-(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 (3) It is a defence to a charge of contravening subclause (1)(b) if the defendant satisfies the court that the blue cod to which the charge relates were taken outside the Marlborough Sounds area.
 
@@ -2337,27 +2347,51 @@ SR 1986/224 [r 4D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 1986/224 [r 2F](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 105(2): amended, on 20 December 2015, by [regulation 7(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645851) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 105(2): amended, on 20 December 2015, by [regulation 7(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645851) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
+
 <a id="DLM5790041"></a>
 
 #### 106 Prohibition on taking finfish from Maud Island closed area
 
 (1) A person must not take any finfish from the Maud Island closed area.
 
-(2) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+(2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/224 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 106(2): amended, on 20 December 2015, by [regulation 8(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645852) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 106(2): amended, on 20 December 2015, by [regulation 8(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645852) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
+
 <a id="DLM5790042"></a>
 
-#### 107 Restriction on possessing blue cod in Marlborough Sounds area or Challenger (East) area
+#### 107 Restriction on possessing blue cod in Challenger (East) area
 
-(1) A person must not possess any blue cod in the Marlborough Sounds area or the Challenger (East) area unless it is in a whole or gutted state.
+(1) A person must not possess any blue cod in the Challenger (East) area unless it is in a whole or gutted state.
 
-(2) However, a person may possess blue cod in those areas in another state if the blue cod is to be immediately eaten on the fishing vessel from which it was taken.
+(2) However, a person may possess blue cod in that area in another state if the blue cod is to be immediately eaten on the fishing vessel from which it was taken.
 
-(3) A person who contravenes subclause (1) commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+(3) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1986/224 [r 2E](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 107 heading: amended, on 20 December 2015, by [regulation 9(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 107(1): amended, on 20 December 2015, by [regulation 9(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 107(2): amended, on 20 December 2015, by [regulation 9(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 107(3): amended, on 20 December 2015, by [regulation 9(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 107(3): amended, on 20 December 2015, by [regulation 9(5)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645853) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM5790043"></a>
 
@@ -3229,12 +3263,12 @@ SR 1991/57 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 (1) A person must not, on any day,—
 
-- (a) take more than the limit for a species of fish or shellfish specified in the table in [Schedule 12](#DLM5790149) (the **daily limit for a species of fish or shellfish**) from the Fiordland (Te Moana o Atawhenua) marine area; or
+- (a) take more than the limit for a species of fish or shellfish specified in the table in [Schedule 12](#DLM5790150) (the **daily limit for a species of fish or shellfish**) from the Fiordland (Te Moana o Atawhenua) marine area; or
 - (b) possess more than the daily limit for a species of fish or shellfish taken from within the Fiordland (Te Moana o Atawhenua) marine area.
 
 (2) The maximum daily limits specified in the table set out in [Schedule 12](#DLM5790150) are subject to the following conditions:
 
-- (a) the maximum daily limits specified in the second column of the table include any fish taken from the internal waters of Fiordland in accordance with [regulation 147](#DLM5790096):
+- (a) the maximum daily limits specified in the second column of the table include any fish taken from the internal waters of Fiordland in accordance with [regulations 147](#DLM5790096) and [147A](#DLM6702322):
 - (b) the maximum daily limit specified in the second column of the table in respect of blue cod is subject to the prohibition set out in [regulation 149](#DLM3630416).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
@@ -3248,6 +3282,12 @@ SR 1991/57 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 146(2)(a): amended, on 20 December 2015, by [regulation 10](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645854) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
+
 <a id="DLM5790096"></a>
 
 #### 147 Daily limits in internal waters of Fiordland
@@ -3259,7 +3299,7 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1A) The maximum daily limit for rock lobster specified in the second column of [Schedule 13](#DLM5790151) does not apply within the waters of Milford Sound (as described in the definition of the internal waters of Fiordland in [Schedule 18](#DLM5790250)), where the maximum daily limit of rock lobsters that may be taken or possessed is 3.
 
-(2) The maximum daily limit for blue cod specified in the second column of the table in [Schedule 13](#DLM5790151) is subject to the prohibition specified in [regulation 149](#DLM3630416).
+(2) The maximum daily limit for blue cod specified in the second column of the table in [Schedule 13](#DLM5790151) is subject to the limit specified in [regulation 147A](#DLM6702322) and the prohibition specified in [regulation 149](#DLM3630416).
 
 (3) A person contravenes this subclause if the person, on any day, takes or possesses more than the daily limit for a species of fish or shellfish, but not more than 3 times that daily limit.
 
@@ -3275,8 +3315,30 @@ SR 1991/57 [r 4AA](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 <details><summary>Amendment history</summary>
 
 - Regulation 147(1A): inserted, on 21 February 2014, by [regulation 9(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Regulation 147(2): amended, on 20 December 2015, by [regulation 11](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645855) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Regulation 147(5)(a): amended, on 21 February 2014, by [regulation 9(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
 - Regulation 147(5)(b): amended, on 21 February 2014, by [regulation 9(3)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907217) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+
+</details>
+
+<a id="DLM6702322"></a>
+
+#### 147A Daily limit for blue cod in Doubtful (Patea), Thompson, and Bradshaw Sounds
+
+(1) A person must not, on any day,—
+
+- (a) take more than 1 blue cod from the internal waters of the Sounds; or
+- (b) possess more than 1 blue cod taken from the internal waters of the Sounds.
+
+(2) A person who contravenes subclause (1) by taking or possessing, on any day, more than 1 but not more than 3 blue cod from the internal waters of the Sounds commits an offence and is liable on conviction to a fine not exceeding $10,000.
+
+(3) A person who contravenes subclause (1) by taking or possessing, on any day, more than 3 blue cod from the internal waters of the Sounds commits a serious non-commercial offence and is liable on conviction to a fine not exceeding $20,000.
+
+(4) In this regulation, **internal waters of the Sounds** means the combined internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound (as described in paragraphs (g) and (h) of the definition of the internal waters of Fiordland in [clause 1(1)](#DLM5790251) of Schedule 18).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 147A: inserted, on 20 December 2015, by [regulation 12](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645856) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
 </details>
 
@@ -3302,16 +3364,24 @@ SR 1991/57 [r 4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM3630416"></a>
 
-#### 149 Prohibition on taking or possessing blue cod from Fiordland blue cod closure area
+#### 149 Prohibition on taking or possessing blue cod from Milford Sound (Piopiotahi) blue cod closure area
 
 (1) A person must not—
 
-- (a) take any blue cod from the Fiordland blue cod closure area; or
-- (b) possess any blue cod taken from within the Fiordland blue cod closure area.
+- (a) take any blue cod from the Milford Sound (Piopiotahi) blue cod closure area; or
+- (b) possess any blue cod taken from within the Milford Sound (Piopiotahi) blue cod closure area.
 
 (2) A person who contravenes subclause (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 SR 1991/57 [r 3A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 149 heading: amended, on 20 December 2015, by [regulation 13](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645859) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 149(1)(a): amended, on 20 December 2015, by [regulation 13](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645859) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Regulation 149(1)(b): amended, on 20 December 2015, by [regulation 13](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645859) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM3630422"></a>
 
@@ -3346,7 +3416,7 @@ SR 1991/57 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) use or set a blue cod pot in the internal waters of Fiordland; or
 - (b) possess, use, or set more than 3 rock lobster pots capable of being used to take rock lobsters in the Fiordland (Te Moana o Atawhenua) marine area; or
 - (c) possess or use more than 1 rock lobster holding pot in the Fiordland (Te Moana o Atawhenua) marine area; or
-- (d) use or set a rock lobster pot or rock lobster holding pot in Pendulo Reach, Doubtful Sound.
+- (d) use or set a rock lobster pot or rock lobster holding pot in Pendulo Reach, Doubtful Sound (Patea).
 
 (3) A person contravenes this subclause if the person fails to comply with the limits or prohibitions specified in subclause (1) or (2).
 
@@ -3360,6 +3430,12 @@ SR 1991/57 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 (6) Subject to this regulation, a person may use or possess in the Fiordland (Te Moana o Atawhenua) marine area a rock lobster holding pot without the escape apertures required by [regulation 45(1)](#DLM3630169).
 
 SR 1991/57 [rr 4AAB](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md), [5D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1991/57-fisheries-southland-and-sub-antarctic-areas-amateur-fishing-regulations-1991.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 151(2)(d): amended, on 20 December 2015, by [regulation 14](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645860) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM3630421"></a>
 
@@ -3466,14 +3542,15 @@ The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a char
 
 <a id="DLM5790110"></a>
 
-#### 159 Limitation on defence in relation to possessing blue cod in Challenger FMA or Marlborough Sounds area
+#### 159 Limitation on defence in relation to possessing blue cod in Challenger (East) area
 
-The defence set out in [regulation 157(1)](#DLM5790107) does not apply to—
+The defence set out in [regulation 157(1)](#DLM5790107) does not apply to a charge of possessing more than 2 blue cod in the Challenger (East) area in contravention of [regulation 92(3)(b) or (c)](#DLM5790017).
 
-- (a) a charge of possessing more than 3 blue cod in the Challenger (East) area in contravention of [regulation 92(3)(b) or (c)](#DLM5790017); or
-- (b) a charge of possessing more than 2 blue cod in the Marlborough Sounds area in contravention of [regulation 92(4)(b) or (c)](#DLM5790017).
+<details><summary>Amendment history</summary>
 
-SR 1986/224 [r 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+- Regulation 159: replaced, on 20 December 2015, by [regulation 15](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645861) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM6241539"></a>
 
@@ -3834,7 +3911,7 @@ SR 1986/221 [r 25A(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 The following diagram depicts the tail-width measuring device for spiny rock lobster:
 
-![Image](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g1.jpg)
+![Tail-width measuring device for spiny rock lobster](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g1.jpg)
 
 <a id="DLM5790136"></a>
 
@@ -3842,7 +3919,7 @@ The following diagram depicts the tail-width measuring device for spiny rock lob
 
 The following diagram depicts the ventral view of a male spiny rock lobster:
 
-![Image](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g2.jpg)
+![Ventral view of male spiny rock lobster](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g2.jpg)
 
 <a id="DLM5790138"></a>
 
@@ -3850,7 +3927,7 @@ The following diagram depicts the ventral view of a male spiny rock lobster:
 
 The following diagram depicts the ventral view of a female spiny rock lobster:
 
-![Image](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g3.jpg)
+![Ventral view of female spiny rock lobster](482-fisheries-amateur-fishing-regulations-2013/fisheriessch6g3.jpg)
 
 SR 2001/253 [Schedule 1](../2001/253-fisheries-commercial-fishing-regulations-2001.md#DLM78080)
 
@@ -4678,17 +4755,15 @@ SR 1986/223 [rr 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 (1) In [Part 5](#DLM5790015), unless the context otherwise requires,—
 
-**Challenger (East) area**—
+**Challenger (East) area** means all those waters enclosed by a line—
 
-- (a) means all those waters enclosed by a line—
-  - (i) commencing at Farewell Spit lighthouse (at 40°32.70′S and 173°00.50′E); then
-  - (ii) proceeding due north to a point in the Challenger FMA at 39°38.00′S and 173°00.50′E; then
-  - (iii) proceeding in a south-easterly direction to a point at 40°32.00′S and 174°20.00′E; then
-  - (iv) proceeding in a southerly direction to the Brothers Island lighthouse (at 41°06.20′S and 174°26.50′E); then
-  - (v) proceeding in a southerly direction to a point at 42°10.00′S and 174°42.00′E; then
-  - (vi) proceeding due west to the mean high-water mark of the South Island near Clarence Point (at 42°10.00′S and 173°56.00′E); then
-  - (vii) proceeding by the mean high-water mark of the South Island in northerly, westerly, and south-westerly directions to the point of commencement; but
-- (b) does not include the Marlborough Sounds area
+- (a) commencing at Farewell Spit lighthouse (at 40°32.70′S and 173°00.50′E); then
+- (b) proceeding due north to a point in the Challenger FMA at 39°38.00′S and 173°00.50′E; then
+- (c) proceeding in a south-easterly direction to a point at 40°32.00′S and 174°20.00′E; then
+- (d) proceeding in a southerly direction to the Brothers Island lighthouse (at 41°06.20′S and 174°26.50′E); then
+- (e) proceeding in a southerly direction to a point at 42°10.00′S and 174°42.00′E; then
+- (f) proceeding due west to the mean high-water mark of the South Island near Clarence Point (at 42°10.00′S and 173°56.00′E); then
+- (g) proceeding by the mean high-water mark of the South Island in northerly, westerly, and south-westerly directions to the point of commencement
 
 **Clarence Point to Cape Jackson** means all those waters enclosed by a line—
 
@@ -4804,6 +4879,12 @@ SR 1986/223 [rr 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 (2) For the purposes of the definition of **Clarence Point to Cape Jackson** in subclause (1), a straight line joining the mean high-water mark at each side of a harbour entrance or, as the case may be, the natural entrance points of a river mouth must be treated as the inner boundary of that area if it extends seaward or as the outer boundary of that area if its extends landward, except in the case of any harbours or rivers for which specific co-ordinates are provided.
 
 SR 1986/224 [rr 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), [4AA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), [4A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), [4AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), [4AC(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md), [4E(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/224-fisheries-challenger-area-amateur-fishing-regulations-1986.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 16 clause 1(1) **Challenger (East) area**: replaced, on 20 December 2015, by [regulation 16](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645863) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM5790234"></a>
 
@@ -5032,19 +5113,6 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) In [Part 7](#DLM5790082), unless the context otherwise requires,—
 
-**Fiordland blue cod closure area** means—
-
-- (a) all those waters of Milford Sound (Piopiotahi) extending east of a straight line—
-  - (i) commencing at Dale Point (at 44°35.99′S and 167°49.12′E); then
-  - (ii) proceeding in a south-westerly direction to a point at 44°36.33′S and 167°48.71′E; and
-- (b) all those waters of Doubtful Sound (Patea) extending east and south of lines—
-  - (i) commencing at a point (at 45°17.56′S and 166°52.68′E); then
-  - (ii) proceeding to a point at Jamieson Head on Bauza Island (at 45°17.15′S and 166°53.01′E); and
-  - (iii) commencing at a point on Bauza Island (at 45°16.81′S and 166°54.61′E); then
-  - (iv) proceeding to a point on Secretary Island (at 45°16.59′S and 166°55.21′E); and
-  - (v) commencing at a point at Common Head on Secretary Island (at 45°17.87′S and 167°00.18′E); then
-  - (vi) proceeding to a point at Pack Point (at 45°18.21′S and 167°01.02′E)
-
 **Fiordland (Te Moana o Atawhenua) marine area** means the area established by [section 6(1)](../../../act/public/2005/36-fiordland-te-moana-o-atawhenua-marine-management-act-2005.md#DLM341252) of the Fiordland (Te Moana o Atawhenua) Marine Management Act 2005
 
 **Foveaux Strait restricted dredging area: north-east coast of Ruapuke Island** means all those waters of Foveaux Strait enclosed by a line—
@@ -5091,7 +5159,7 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (f) those waters of Dagg Sound lying to the east of a line—
   - (i) commencing at a point at 45°23.81′S and 166°48.44′E; then
   - (ii) proceeding in a northerly direction to a point at 45°23.44′S and 166°48.52′E; and
-- (g) those waters of Doubtful Sound lying to the east of a line—
+- (g) those waters of Doubtful Sound (Patea) lying to the east of a line—
   - (i) commencing at a point at 45°17.56′S and 166°52.68′E; then
   - (ii) proceeding in a north-easterly direction to a point at Jamieson Head on Bauza Island (at 45°17.15′S and 166°53.01′E); then
   - (iii) proceeding in a north-easterly direction by the mean high-water mark of the northern side of Bauza Island to a point on the north-eastern side of Bauza Island (at 45°16.81′S and 166°54.61′E); then
@@ -5121,12 +5189,17 @@ SR 1986/225 [r 6E](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
   - (i) commencing at Dale Point (at 44°35.99′S and 167°49.12′E); then
   - (ii) proceeding in a south-westerly direction to a point at 44°36.33′S and 167°48.71′E
 
+**Milford Sound (Piopiotahi) blue cod closure area** means all those waters of Milford Sound (Piopiotahi) extending east of a straight line—
+
+- (a) commencing at Dale Point (at 44°35.99′S and 167°49.12′E); then
+- (b) proceeding in a south-westerly direction to a point at 44°36.33′S and 167°48.71′E
+
 **Paterson Inlet (Whaka a Te Wera)** means all those waters enclosed by a straight line—
 
 - (a) commencing at Ackers Point on Stewart Island (Rakiura) (at 46°53.80′S and 168°09.80′E); then
 - (b) proceeding to a point at Bullers Point on The Neck on Stewart Island (Rakiura) (at 46°55.23′S and 168°11.65′E)
 
-**Pendulo Reach, Doubtful Sounds** means all those waters enclosed by a line—
+**Pendulo Reach, Doubtful Sound (Patea)** means all those waters enclosed by a line—
 
 - (a) commencing at Espinosa Point at 45°18.86′S and 167°00.45′E; then
 - (b) proceeding in a straight line in a north-westerly direction to Quintano Point on Secretary Island at 45°18.16′S and 166°58.57′E; then
@@ -5160,8 +5233,12 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
-- Schedule 18 clause 1(1) **Fiordland blue cod closure area** paragraph (a)(ii): replaced, on 21 February 2014, by [regulation 14(1)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907229) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 18 clause 1(1) **Fiordland blue cod closure area**: revoked, on 20 December 2015, by [regulation 17(1)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 18 clause 1(1) **internal waters of Fiordland** paragraph (g): amended, on 20 December 2015, by [regulation 17(2)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 - Schedule 18 clause 1(1) **internal waters of Fiordland** paragraph (o): replaced, on 21 February 2014, by [regulation 14(2)](../2014/16-fisheries-amateur-fishing-amendment-regulations-2014.md#DLM5907229) of the Fisheries (Amateur Fishing) Amendment Regulations 2014 (LI 2014/16).
+- Schedule 18 clause 1(1) **Milford Sound (Piopiotahi) blue cod closure area**: inserted, on 20 December 2015, by [regulation 17(3)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 18 clause 1(1) **Pendulo Reach, Doubtful Sound (Patea)**: inserted, on 20 December 2015, by [regulation 17(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+- Schedule 18 clause 1(1) **Pendulo Reach, Doubtful Sounds**: revoked, on 20 December 2015, by [regulation 17(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645867) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
 
 </details>
 
@@ -5306,7 +5383,7 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 ### Part 4 Challenger FMA
 
-| **Provision**<br>[r 92(4)](#DLM5790017) | **Description of offence**<br>Taking or possessing more than the daily limit for blue cod from or in the Marlborough Sounds area | **Fee ($)**<br>500 |
+| **Provision** | **Description of offence** | **Fee ($)** |
 | --- | --- | --- |
 | [r 92(5)](#DLM5790017) | Taking or possessing more than the combined daily limit for fish specified in Schedule 8 from or in Challenger FMA, but not more than 2 times that daily limit | 250 |
 | [r 92(5)](#DLM5790017) | Taking or possessing more than 2 times the daily limit for fish specified in Schedule 8 from or in Challenger FMA, but not more than 3 times that daily limit | 500 |
@@ -5324,14 +5401,13 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 96(2)](#DLM5790028) | Taking or possessing more than 2 times the daily limit for snapper in Marlborough Sounds area, but not more than 3 times that daily limit | 500 |
 | [r 97(2)](#DLM3630322) | Taking or possessing more than the daily limit for scallops, but not more than 2 times that daily limit | 250 |
 | [r 97(2)](#DLM3630322) | Taking or possessing more than 2 times the daily limit for scallops, but not more than 3 times that daily limit | 500 |
-| [r 98(1)](#DLM3630327) | Taking or possessing blue cod in or from Marlborough Sounds area in breach of size limits | 500 |
 | [r 99(1)](#DLM3630328) | Taking or possessing undersize blue cod in Challenger (East) area | 250 |
 | [r 100(1)](#DLM5790033) | Taking or possessing undersize sand flounder | 250 |
 | [r 101(1)](#DLM3630329) | Taking or possessing undersize scallops | 250 |
 | [r 102(1)](#DLM5790035) | Using or possessing a set net with undersized net mesh | 250 |
-| [r 105(1)](#DLM5790039) | Taking or possessing blue cod from or in Marlborough Sounds area during closed season | 500 |
-| [r 106(1)](#DLM5790041) | Taking finfish from Maud Island closed area | 500 |
-| [r 107(1)](#DLM5790042) | Possessing blue cod in Marlborough Sounds area or Challenger (East) area except in a whole or gutted state | 500 |
+| [r 105(1)](#DLM5790039) | Taking or possessing blue cod from or in Marlborough Sounds area during closed season | 250 |
+| [r 106(1)](#DLM5790041) | Taking finfish from Maud Island closed area | 250 |
+| [r 107(1)](#DLM5790042) | Possessing blue cod in Challenger (East) area except in a whole or gutted state | 250 |
 | [r 108(1)](#DLM5790043) | Taking finfish from Marlborough Sounds area using restricted fishing gear | 250 |
 | [r 109(1)](#DLM3630333) | Taking finfish from Double Cove | 250 |
 | [r 110(1)](#DLM3630335) | Using or possessing a line in Pelorus Sound contrary to the regulations | 250 |
@@ -5339,6 +5415,12 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 112(1)](#DLM5790045) | Using or possessing a set net in Kenepuru Sound during the closed season | 250 |
 | [r 115(1)](#DLM5790049) | Using a set net in waters of inner Queen Charlotte Sound contrary to the regulations | 500 |
 | [r 116(1)](#DLM4932900) | Using a set net in waters from Needles Point to Cape Jackson contrary to the regulations | 500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 4: amended, on 20 December 2015, by [regulation 18(1)-(4)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM5790277"></a>
 
@@ -5422,9 +5504,11 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 146(3)](#DLM3630410) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in Schedule 12 from Fiordland (Te Moana o Atawhenua) marine area, but not more than 3 times that daily limit | 500 |
 | [r 147(3)](#DLM5790096) | Taking or possessing more than the daily limit for species of fish or shellfish specified in Schedule 13 from internal waters of Fiordland, but not more than 2 times that daily limit | 250 |
 | [r 147(3)](#DLM5790096) | Taking or possessing more than 2 times the daily limit for species of fish or shellfish specified in Schedule 13 from internal waters of Fiordland, but not more than 3 times that daily limit | 500 |
+| [r 147A(2)](#DLM6702322) | Taking or possessing more than 1 but not more than 2 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 250 |
+| [r 147A(2)](#DLM6702322) | Taking or possessing more than 2 but not more than 3 blue cod from the internal waters of Doubtful Sound (Patea), Thompson Sound, and Bradshaw Sound | 500 |
 | [r 148(1)](#DLM5790099) | Using or possessing a set net with undersized net mesh | 250 |
-| [r 149(1)](#DLM3630416) | Taking or possessing blue cod from Fiordland blue cod closure area | 250 |
-| [r 151(2)(d)](#DLM3630420) | Using or setting rock lobster pot or rock lobster holding pot in Pendulo Reach, Doubtful Sounds | 250 |
+| [r 149(1)](#DLM3630416) | Taking or possessing blue cod from Milford Sound (Piopiotahi) blue cod closure area | 250 |
+| [r 151(2)(d)](#DLM3630420) | Using or setting rock lobster pot or rock lobster holding pot in Pendulo Reach, Doubtful Sound (Patea) | 250 |
 | [r 151(3)](#DLM3630420) | Using or possessing lines, pots, or nets in Fiordland (Te Moana o Atawhenua) marine area | 250 |
 | [r 151(4)](#DLM3630420) | Using, setting, or possessing rock lobster holding pot without required markings on board vessel or vehicle in Fiordland (Te Moana o Atawhenua) marine area | 250 |
 | [r 152](#DLM3630421) | Dredging in Foveaux Strait and Paterson Inlet (Whaka a Te Wera) contrary to the regulations | 250 |
@@ -5433,7 +5517,15 @@ SR 1991/57 [rr 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 | [r 155(3)(a)](#DLM5790103) | Using 3 rock lobster pots in Paterson Inlet (Whaka a Te Wera) | 250 |
 | [r 155(3)(b)](#DLM5790103) | Using 4 rock lobster pots in Paterson Inlet (Whaka a Te Wera) | 500 |
 
-SR 2001/316 [Schedule 1](../2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88657)
+|  |
+| --- |
+| Compare: SR 2001/316 [Schedule 1](../2001/316-fisheries-infringement-offences-regulations-2001.md#DLM88657) |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 19 Part 6: amended, on 20 December 2015, by [regulation 18(5)-(7)](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645873) of the Fisheries (Amateur Fishing) Amendment Regulations 2015 (LI 2015/269).
+
+</details>
 
 <a id="DLM5790281"></a>
 
@@ -5705,6 +5797,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Amateur Fishing) Amendment Regulations 2015](../2015/269-fisheries-amateur-fishing-amendment-regulations-2015.md#DLM6645840) (LI 2015/269)
 
 Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): [section 29](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5851252)
 
