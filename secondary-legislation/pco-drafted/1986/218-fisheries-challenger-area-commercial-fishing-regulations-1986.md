@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Challenger Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2015-07-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/218-fisheries-challenger-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/218/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 July 2015
+**Version as at:** 20 December 2015
 
 Paul Reeves, Governor-General
 
@@ -555,6 +555,27 @@ Notwithstanding anything in [regulation 66](../2001/253-fisheries-commercial-fis
 
 </details>
 
+<a id="DLM6701337"></a>
+
+#### 2DA Finfishing prohibited in Maud Island closed area
+
+(1) A commercial fisher must not take any finfish from the Maud Island closed area.
+
+(2) In this regulation, **Maud Island closed area** means all those waters enclosed by a line—
+
+- (a) commencing on the mean high-water mark (at 41°01.21′S and 173°51.75′E); then
+- (b) proceeding in a southerly direction to a point offshore (at 41°02.21′S and 173°52.08′E); then
+- (c) proceeding in an easterly direction to a point offshore (at 41°02.75′S and 173°54.75′E); then
+- (d) proceeding in a north-easterly direction to a point offshore (at 41°01.70′S and 173°55.34′E); then
+- (e) proceeding in a north-westerly direction to a point on the mean high-water mark (at 40°59.92′S and 173°54.14′E); then
+- (f) proceeding in a westerly direction by the mean high-water mark to the point of commencement.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2DA: inserted, on 20 December 2015, by [regulation 4](../2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md#DLM6645618) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2015 (LI 2015/272).
+
+</details>
+
 <a id="DLM108811"></a>
 
 #### 2E Certain fishing prohibited in Pelorus Sound
@@ -923,15 +944,37 @@ No commercial fisher shall use a trawl net, Danish seine net, or dredge in those
 
 <a id="DLM108857"></a>
 
-#### 11 Fishing in Tasman Bay and Golden Bay
+#### 11 Blue cod fishing prohibited in Marlborough Sounds area during closed season
+
+(1) A commercial fisher must not, during the closed season,—
+
+- (a) take any blue cod from the Marlborough Sounds area using a hand-held line or blue cod pot; or
+- (b) possess any blue cod taken in contravention of paragraph (a).
+
+(2) In this regulation,—
+
+**blue cod pot** means a pot or similar device, whether baited or not, that is capable of catching blue cod
+
+**closed season** means the period commencing on 1 September in each year and ending with the close of 19 December in that year
+
+**Marlborough Sounds area** means all those waters enclosed by a line—
+
+- (a) commencing at West Head of Tory Channel on the north coast of the South Island (at 41°12.79′S and 174°18.92′E); then
+- (b) proceeding in a straight line to East Head of Tory Channel (at 41°12.60′S and 174°19.40′E); then
+- (c) proceeding in a northerly direction by the mean high-water mark to Cape Koamaru (at 41°05.50′S and 174°23.00′E); then
+- (d) proceeding in a straight line to Cape Jackson lighthouse (at 40°59.70′S and 174°18.80′E); then
+- (e) proceeding in a straight line to the northernmost point of Stephens Island (at 40°39.90′S and 174°00.00′E); then
+- (f) proceeding in a south-westerly direction by the mean high-water mark to the southernmost point of Stephens Island (at 40°40.60′S and 173°59.40′E); then
+- (g) proceeding in a straight line to Cape Stephens (at 40°41.57′S and 173°57.21′E); then
+- (h) proceeding in a southerly direction by the mean high-water mark along the eastern side of D’Urville Island to Reef Point at French Pass (at 40°55.17′S and 173°50.01′E); then
+- (i) proceeding in a straight line to Channel Point lighthouse (at 40°55.50′S and 173°50.10′E); then
+- (j) proceeding in an easterly direction by the mean high-water mark of the South Island to the point of commencement.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 11: revoked, on 16 December 2010, by [regulation 4](../2010/403-fisheries-challenger-area-commercial-fishing-amendment-regulations-2010.md#DLM3346607) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2010 (SR 2010/403).
+- Regulation 11: replaced, on 20 December 2015, by [regulation 5](../2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md#DLM6645621) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2015 (LI 2015/272).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM108860"></a>
 
@@ -1278,7 +1321,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 
 (1) A person commits an offence and is liable on conviction to a fine not exceeding $20,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2BB](#DLM108802), [9A(2)](#DLM108852), [12(1)(a), (b), or (c)](#DLM108860), [12A(1) or (4)](#DLM108865), [12B](#DLM108871), [14](#DLM108886), [14E](#DLM109216), [14F](#DLM109219) or [14I](#DLM109232).
 
-(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 2BA](#DLM108689), [2BC](#DLM1651724), [2BD](#DLM1651725), [2C to 3A](#DLM108805), [4](#DLM1654704), [5 to 9](#DLM108828), [9A(1)](#DLM108852), [10](#DLM108855), [10A](#DLM6534012), [12(1)(d)](#DLM108860), [12A(2) or (3)](#DLM108865), [12C](#DLM108875), [14H](#DLM109229), or [14J](#DLM109235).
+(2) A person commits an offence and is liable on conviction to a fine not exceeding $100,000 if the person acts in contravention of, or fails to comply with, any of [regulations 2A to 2BA](#DLM108689), [2BC](#DLM1651724), [2BD](#DLM1651725), [2C to 3A](#DLM108805), [4](#DLM1654704), [5 to 9](#DLM108828), [9A(1)](#DLM108852), [10](#DLM108855), [10A](#DLM6534012), [11](#DLM108857), [12(1)(d)](#DLM108860), [12A(2) or (3)](#DLM108865), [12C](#DLM108875), [14H](#DLM109229), or [14J](#DLM109235).
 
 <details><summary>Amendment history</summary>
 
@@ -1288,6 +1331,7 @@ No commercial fisher shall take from the waters of quota management area 7 any p
 - Regulation 15(1): amended, on 21 October 2004, by [regulation 5](../2004/334-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2004.md#DLM290862) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/334).
 - Regulation 15(1): amended, on 1 October 2002, by [regulation 8(1)](../2002/276-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2002.md#DLM156377) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2002 (SR 2002/276).
 - Regulation 15(1): amended, on 11 July 2002, by [regulation 4](../2002/159-fisheries-challenger-area-commercial-fishing-amendment-regulations-2002.md#DLM130908) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2002 (SR 2002/159).
+- Regulation 15(2): amended, on 20 December 2015, by [regulation 6](../2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md#DLM6645629) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2015 (LI 2015/272).
 - Regulation 15(2): amended, on 9 July 2015, by [regulation 6](../2015/137-fisheries-challenger-area-commercial-fishing-amendment-regulations-2015.md#DLM6486083) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2015 (LI 2015/137).
 - Regulation 15(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Regulation 15(2): amended, on 20 November 2008, by [regulation 13](../2008/405-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2008.md#DLM1689416) of the Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2008 (SR 2008/405).
@@ -1337,6 +1381,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Challenger Area Commercial Fishing) Amendment Regulations (No 2) 2015](../2015/272-fisheries-challenger-area-commercial-fishing-amendment-regulations-no-2-2015.md#DLM6645610) (LI 2015/272)
 
 [Fisheries (Challenger Area Commercial Fishing) Amendment Regulations 2015](../2015/137-fisheries-challenger-area-commercial-fishing-amendment-regulations-2015.md#DLM6486064) (LI 2015/137)
 
