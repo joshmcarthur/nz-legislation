@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2014
+**Version as at:** 20 December 2015
 
 Silvia Cartwright, Governor-General
 
@@ -298,6 +298,8 @@ In these regulations, unless the context otherwise requires,—
 
 **shark finning** means the removal of the fin of any shark and the return of the body of that shark to the sea
 
+**shark line** means a line deployed directly off longline floats or directly off droplines
+
 **skipjack tuna** means a fish of the species *Katsuwonus pelamis*
 
 **soft shell stage** means the state of a rock lobster following moulting where the exoskeleton has not reached full hardness
@@ -351,6 +353,8 @@ In these regulations, unless the context otherwise requires,—
 
 **whitebait net** means a net, contrivance, instrument, or device used or capable of being used to take fish commonly known as whitebait
 
+**wire trace** means a line that is made from, or includes, 1 or more metal strands
+
 **yellow-eyed mullet** means a fish of the species *Aldrichetta forsteri* (also known as herring)
 
 **yellowfin tuna** means a fish of the species *Thunnus albacores*.
@@ -370,7 +374,9 @@ In these regulations, unless the context otherwise requires,—
 - Regulation 3 **seabird scaring device**: revoked, on 1 October 2009, by [regulation 4](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284017) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 3 **shark**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 3 **shark finning**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+- Regulation 3 **shark line**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 3 **wet**: inserted, on 1 October 2014, by [regulation 4](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240999) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
+- Regulation 3 **wire trace**: inserted, on 20 December 2015, by [regulation 4](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646028) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 
 </details>
 
@@ -799,7 +805,7 @@ SR 1986/215 r 20A
 
 <a id="DLM77062"></a>
 
-#### 31 Minimum finfish length, weight, and net mesh size
+#### 31 Minimum finfish length and net mesh size
 
 (1) Commercial fishers must not use or possess nets whose mesh size is smaller than that specified for each species in the table in subclause (6), measured in accordance with the requirements of [Part 2](#DLM78649) of Schedule 3.
 
@@ -807,9 +813,9 @@ SR 1986/215 r 20A
 
 (3) Despite subclause (1), commercial fishers may take koi or brown bullhead catfish with fyke nets, so long as the mesh of the nets is not less than 12 mm.
 
-(4) The minimum weight of any eel that commercial fishers may take or possess is 220 g.
+(4) *\[Revoked\]*
 
-(5) No person may sell, possess for sale, or process for sale finfish or eels less than the length or weight respectively specified for those species.
+(5) No person may sell, possess for sale, or process for sale finfish that are smaller than the length specified in the table in subclause (6) for those species.
 
 (6) Commercial fishers must not take or possess finfish that are smaller than the length specified in the following table for each species:
 
@@ -835,12 +841,17 @@ SR 1986/215 r 20A
 | Yellow-eyed mullet | 25 | - |
 | All others | 100 | - |
 
+(7) This regulation does not apply in relation to eels.
+
 SR 1986/215 r 21
 
 <details><summary>Amendment history</summary>
 
-- Regulation 31(4): amended, on 1 October 2004, by [regulation 4(1)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284689) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 31 heading: amended, on 20 December 2015, by [regulation 5(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 31(4): revoked, on 20 December 2015, by [regulation 5(2)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 31(5): amended, on 20 December 2015, by [regulation 5(3)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 31(6) table Eels: revoked, on 1 October 2004, by [regulation 4(2)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284689) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 31(7): inserted, on 20 December 2015, by [regulation 5(4)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646033) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 
 </details>
 
@@ -1155,15 +1166,17 @@ Injured or drowning marine turtles must be treated in accordance with standards 
 
 <a id="DLM77096"></a>
 
-#### 51 Fishing for eels prohibited except by certain methods
+#### 51 Minimum weight for eels taken from New Zealand fisheries waters
+
+(1) Commercial fishers must not take or possess any eel weighing less than 220 g.
+
+(2) No person may sell, possess for sale, or process for sale any eel weighing less than 220 g.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 51: revoked, on 1 October 2004, by [regulation 6](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284691) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 51: replaced, on 20 December 2015, by [regulation 6](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646035) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM77098"></a>
 
@@ -1851,6 +1864,28 @@ Commercial fishers must not use spears to take fish and must not possess fish th
 
 SR 1986/215 r 55
 
+### Wire traces and shark lines
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 20 December 2015, by [regulation 7](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646037) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+
+</details>
+
+<a id="DLM6700827"></a>
+
+#### 80A Use of wire traces and shark lines by commercial tuna and billfish fishers prohibited
+
+(1) Commercial fishers who fish for tuna or billfish must not fish using wire traces or have wire traces on board the fishing vessel.
+
+(2) Commercial fishers who fish for tuna or billfish must not fish using shark lines.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 80A: inserted, on 20 December 2015, by [regulation 7](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646037) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+
+</details>
+
 <a id="DLM78059"></a>
 
 ## Part 5 Authorised stocks
@@ -1903,12 +1938,13 @@ SR 1986/215 r 56A
 
 (1) A person commits an offence who contravenes or fails to comply with [regulation 6](#DLM77026).
 
-(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), or [80](#DLM78058).
+(2) A person commits an offence who contravenes or fails to comply with [regulations 5](#DLM77025), [7](#DLM77027), [8(1)](#DLM77028), [16(1) to (6)](#DLM77037), [17(4) to (6)](#DLM77040), [18](#DLM77041), [19(3), (7), (8) or (10)](#DLM77042), [20(1), (3), (5) or (7)](#DLM77043), [21(1)](#DLM77044), [22](#DLM77045), [25](#DLM77049), [42(1) or (2)](#DLM77081), [43(1), (2) or (4)](#DLM77083),   [52A](#DLM78001), [53 to 57](#DLM78005), [58B(2) or (3)](#DLM78015), [62](#DLM78023), [76](#DLM78047), [77](#DLM78051), [80](#DLM78058), or [80A](#DLM6700827).
 
-(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (2), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
+(3) A person commits an offence who contravenes or fails to comply with [regulations 9](#DLM77030), [10(2) or (3)](#DLM77031), [11 to 13](#DLM77032), [14](#DLM77035), [17(3) or (7) to (10)](#DLM77040), [19(2), (4) to (6) or (9)](#DLM77042), [23](#DLM77046), [24(2)](#DLM77048), [27 to 29](#DLM77053), [30(2) to (4)](#DLM77060), [31(1), (5) or (6)](#DLM77062), [32(1) to (3)](#DLM77067), [33(1) or (2)](#DLM77069), [34](#DLM77070), [35](#DLM77071), [36(1) or (2)](#DLM77072), [37(1) or (2)](#DLM77074), [41(2) or (3)](#DLM77080), [44(1) or (2)](#DLM77085), [45(1)](#DLM77087), [46 to 48](#DLM77088), [50(1) or (2)](#DLM77093), [51(1) or (2)](#DLM77096), [52B](#DLM6279825), [58](#DLM78012), [58B(1)](#DLM78015), [60](#DLM78021), [61](#DLM78022), [63](#DLM78024), [64](#DLM78026), [65(1), (3), (8) or (9)](#DLM78028), [66](#DLM78030), [67(1)](#DLM78032), [68](#DLM78033), [69(1)](#DLM78035), [70](#DLM78036), [71(1)](#DLM78038), [72](#DLM78040), [73](#DLM78041), [74](#DLM78043), [75](#DLM78045), [78](#DLM78053), [79(1) to (4)](#DLM78055), or [79A](#DLM2117328).
 
 <details><summary>Amendment history</summary>
 
+- Regulation 84(2): amended, on 20 December 2015, by [regulation 8(1)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(2): amended, on 1 October 2013, by [regulation 7](../2013/325-fisheries-commercial-fishing-amendment-regulations-2013.md#DLM5548031) of the Fisheries (Commercial Fishing) Amendment Regulations 2013 (SR 2013/325).
 - Regulation 84(2): amended, on 1 October 2009, by [regulation 7(1)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(2): amended, on 1 June 2009, by [regulation 11(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
@@ -1916,6 +1952,8 @@ SR 1986/215 r 56A
 - Regulation 84(2): amended, on 1 April 2007, by [regulation 7](../2007/32-fisheries-commercial-fishing-amendment-regulations-2007.md#DLM427101) of the Fisheries (Commercial Fishing) Amendment Regulations 2007 (SR 2007/32).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(a)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
 - Regulation 84(2): amended, on 1 October 2004, by [regulation 7(b)](../2004/284-fisheries-commercial-fishing-amendment-regulations-no-2-2004.md#DLM284692) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2004 (SR 2004/284).
+- Regulation 84(3): amended, on 20 December 2015, by [regulation 8(2)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
+- Regulation 84(3): amended, on 20 December 2015, by [regulation 8(3)](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646040) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 - Regulation 84(3): amended, on 1 October 2014, by [regulation 6](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6241116) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014 (LI 2014/279).
 - Regulation 84(3): amended, on 1 October 2009, by [regulation 7(2)](../2009/243-fisheries-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2284025) of the Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/243).
 - Regulation 84(3): amended, on 1 June 2009, by [regulation 11(2)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943317) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
@@ -1967,7 +2005,7 @@ The Fisheries (Commercial Fishing) Regulations 1986 (SR 1986/215) are revoked.
 
 - (1) Tailwidth measuring device
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g1.jpg)
+![Graphic of Tailwidth measuring device](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g1.jpg)
 
 - (2) Male and female spiny rock lobster
 
@@ -1975,13 +2013,13 @@ The Fisheries (Commercial Fishing) Regulations 1986 (SR 1986/215) are revoked.
 
 ##### Male (ventral view)
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g2.jpg)
+![Graphic of Male (ventral view) spiny rock lobster](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g2.jpg)
 
 <a id="DLM1810335"></a>
 
 ##### Female (ventral view)
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g3.jpg)
+![Graphic of Female (ventral view) spiny rock lobster](253-fisheries-commercial-fishing-regulations-2001/fisheriessch1g3.jpg)
 
 <a id="DLM78084"></a>
 
@@ -2176,15 +2214,13 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 
 #### 15 Supervision of dumping at sea
 
-|  | **$** |
-| --- | --- |
-| - (1) For each occasion on which fish are returned to, or abandoned in, the sea, the fee payable for supervision by an observer, as authorised under [section 72(5)](../../../act/public/1996/88-fisheries-act-1996.md#DLM396514) of the Act<br>- (2) A fee payable under this clause is payable by the holder of the fishing permit under which the fish were taken | 28 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 2 Part 4 clause 15(1): amended, on 1 June 2009, by [regulation 12(2)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Schedule 2 Part 4 clause 15: revoked, on 20 December 2015, by [regulation 9](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646018) of the Fisheries (Commercial Fishing) Amendment Regulations 2015 (LI 2015/268).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM78621"></a>
 
@@ -2319,13 +2355,13 @@ If the cost of processing an application or a matter (in respect of which a fee 
 
 ### Part 1 Diagrams of certified gauges
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g1.jpg)
+![Diagram of certified gauge](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g1.jpg)
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g2.jpg)
+![Diagram of certified gauge](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g2.jpg)
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g3.jpg)
+![Diagram of certified gauge](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g3.jpg)
 
-![Image](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g4.jpg)
+![Diagram of certified gauge](253-fisheries-commercial-fishing-regulations-2001/fisheriessch3pt1g4.jpg)
 
 <a id="DLM78649"></a>
 
@@ -2562,6 +2598,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2015](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646020) (LI 2015/268)
 
 [Fisheries (Commercial Fishing) Amendment Regulations (No 2) 2014](../2014/279-fisheries-commercial-fishing-amendment-regulations-no-2-2014.md#DLM6240991) (LI 2014/279)
 
