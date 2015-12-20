@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 20 December 2015
 
 **Assent:** 29 November 1988
 
@@ -707,7 +707,8 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - (a) the Thai FTA; or
 - (b) the China FTA; or
 - (c) the AANZFTA and AANZFTA side instruments that relate to safeguards; or
-- (d) the Malaysia FTA
+- (d) the Malaysia FTA; or
+- (e) the Republic of Korea FTA
 
 **industry**, in relation to any goods, means—
 
@@ -723,6 +724,8 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 
 **provisional transitional safeguard measure** means a provisional transitional safeguard measure applied under [section 15H](#DLM137528)
 
+**Republic of Korea FTA** means the Free Trade Agreement between New Zealand and the Republic of Korea done at Seoul on 23 March 2015
+
 **serious injury** means a significant overall impairment in the position of a domestic industry
 
 **Thai FTA** means the New Zealand–Thailand Closer Economic Partnership Agreement done at Bangkok on 19 April 2005
@@ -737,8 +740,10 @@ In this section and [sections 15B to 15H](#DLM137516), unless the context otherw
 - Section 15A **free trade agreement** paragraph (b): amended, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A **free trade agreement** paragraph (c): added, on 1 January 2010, by [section 8](../2009/20-tariff-aanzfta-amendment-act-2009.md#DLM2176075) of the Tariff (AANZFTA) Amendment Act 2009 (2009 No 20).
 - Section 15A **free trade agreement** paragraph (c): amended, on 1 August 2010, by [section 4(1)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
-- Section 15A **free trade agreement** paragraph (d): added, on 1 August 2010, by [section 4(1)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
+- Section 15A **free trade agreement** paragraph (d): replaced, on 20 December 2015, by [section 4(1)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
+- Section 15A **free trade agreement** paragraph (e): inserted, on 20 December 2015, by [section 4(1)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A **Malaysia FTA**: inserted, on 1 August 2010, by [section 4(2)](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728920) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
+- Section 15A **Republic of Korea FTA**: inserted, on 20 December 2015, by [section 4(2)](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485212) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15A **Thai FTA**: inserted, on 1 October 2008, by [section 7(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314226) of the Tariff Amendment Act 2008 (2008 No 49).
 
 </details>
@@ -889,7 +894,7 @@ The Minister may extend a transitional safeguard measure applied under [section 
   - (ii) are causing, or threatening to cause, serious injury to an industry producing a like or directly competitive good; and
 - (b) there exist,—
   - (i) in relation to a provisional transitional safeguard measure to be applied under the Thai FTA, highly unusual and critical circumstances; or
-  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, or the Malaysia FTA, critical circumstances; and
+  - (ii) in relation to a provisional transitional safeguard measure to be applied under the China FTA, the AANZFTA, the Malaysia FTA, or the Republic of Korea FTA, critical circumstances; and
 - (c) the delay in applying a transitional safeguard measure under [section 15F](#DLM137524) would cause serious injury to the industry which would be difficult to repair.
 
 (2) A provisional transitional safeguard measure applies on and from—
@@ -923,6 +928,7 @@ The Minister may extend a transitional safeguard measure applied under [section 
 - Section 15H: inserted, on 1 July 2005, by [section 7](../2005/78-tariff-new-zealandthailand-closer-economic-partnership-act-2005.md#DLM353729) of the Tariff (New Zealand–Thailand Closer Economic Partnership) Act 2005 (2005 No 78).
 - Section 15H(1)(a): amended, on 1 October 2008, by [section 11(1)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(1)(b): substituted, on 1 October 2008, by [section 11(2)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
+- Section 15H(1)(b)(ii): amended, on 20 December 2015, by [section 5](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485216) of the Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015 (2015 No 88).
 - Section 15H(1)(b)(ii): amended, on 1 August 2010, by [section 5](../2010/45-tariff-malaysia-free-trade-agreement-amendment-act-2010.md#DLM2728923) of the Tariff (Malaysia Free Trade Agreement) Amendment Act 2010 (2010 No 45).
 - Section 15H(4)(b): amended, on 1 October 2008, by [section 11(3)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
 - Section 15H(4)(c): amended, on 1 October 2008, by [section 11(4)](../2008/49-tariff-amendment-act-2008.md#DLM1314238) of the Tariff Amendment Act 2008 (2008 No 49).
@@ -1095,6 +1101,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485202) (2015 No 88)
 
 [Tariff Amendment Act 2015](../2015/36-tariff-amendment-act-2015.md#DLM6404914) (2015 No 36)
 
