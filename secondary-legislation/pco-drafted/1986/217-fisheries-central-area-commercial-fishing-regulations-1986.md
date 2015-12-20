@@ -10,9 +10,9 @@ gazetted: "1986-09-04"
 
 # Fisheries (Central Area Commercial Fishing) Regulations 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2013-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1986/217-fisheries-central-area-commercial-fishing-regulations-1986.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1986/217/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2013
+**Version as at:** 20 December 2015
 
 Paul Reeves, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 2nd day of September 1986
 
 Present:<br>The Right Hon G W R Palmer presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -651,7 +651,7 @@ No person shall take any finfish from all those waters of Hawke Bay enclosed by 
 
 (3) *Wanganui River mouth*: no commercial fisher shall take by any fishing method, or have in possession, any paua or mussels taken from those waters lying within 5 nautical miles due west of the mean high-water mark between Tirua Point (at 38°23.22′S and 174°38.06′E) and the Wanganui River mouth south mole (at 39°57.1′S and 174°59.9′E).
 
-(4) *Waikanae River mouth*: no commercial fisher shall take by any fishing method, or have in possession, any paua, mussels, cockles, or pipis taken from those waters lying within 5 nautical miles due west of the mean high-water mark between the Waikanae River mouth (at 40°52.4′S and 175°00.4′E) and Turakirae Head (at 41°25.93′S and 174°55.10′E); and including those waters lying within 2 nautical miles of Mana Island (at 41°05.3′S and 174°47′E) and Kapiti Island (at 40°51.5′S and 174°55′E).
+(4) *Waikanae River mouth*: no commercial fisher shall take by any fishing method, or have in possession, any paua, mussels, cockles, or pipis taken from those waters lying within 5 nautical miles of the south-west coast of the North Island that are south of a line that proceeds due west from a point on the mean high-water mark of the Waikanae River mouth (at 40°52.4′S and 175°00.4′E); and west of a line that proceeds due south from a point on the mean high-water mark of Turakirae Head (at 41°25.93′S and 174°55.10′E); and including those waters lying within 2 nautical miles of the mean high-water mark of Kapiti Island.
 
 <details><summary>Amendment history</summary>
 
@@ -663,7 +663,7 @@ No person shall take any finfish from all those waters of Hawke Bay enclosed by 
 - Regulation 12(2): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 - Regulation 12(3): amended, on 1 October 2009, by [regulation 18(3)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
 - Regulation 12(3): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
-- Regulation 12(4): amended, on 1 October 2009, by [regulation 18(4)](../2009/241-fisheries-central-area-commercial-fishing-amendment-regulations-no-2-2009.md#DLM2271663) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 2) 2009 (SR 2009/241).
+- Regulation 12(4): amended, on 20 December 2015, by [regulation 4](../2015/270-fisheries-central-area-commercial-fishing-amendment-regulations-2015.md#DLM6645914) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations 2015 (LI 2015/270).
 - Regulation 12(4): amended, on 1 October 2001, by [regulation 4](../2001/261-fisheries-central-area-commercial-fishing-amendment-regulations-no-3-2001.md#DLM82121) of the Fisheries (Central Area Commercial Fishing) Amendment Regulations (No 3) 2001 (SR 2001/261).
 
 </details>
@@ -1170,7 +1170,7 @@ The catchments containing the Pencarrow lakes comprise the Pencarrow lakes (Lake
 
 P G Millen,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 September 1986.
 
@@ -1182,13 +1182,15 @@ This is a reprint of the Fisheries (Central Area Commercial Fishing) Regulations
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Central Area Commercial Fishing) Amendment Regulations 2015](../2015/270-fisheries-central-area-commercial-fishing-amendment-regulations-2015.md#DLM6645906) (LI 2015/270)
 
 [Fisheries (Central Area Commercial Fishing) Amendment Regulations 2013](../2013/326-fisheries-central-area-commercial-fishing-amendment-regulations-2013.md#DLM5544900) (SR 2013/326)
 
