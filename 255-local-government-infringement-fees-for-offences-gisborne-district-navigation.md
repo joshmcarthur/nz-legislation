@@ -2,6 +2,7 @@
 title: "Local Government (Infringement Fees for Offences: Gisborne District Navigation and Safety Bylaw) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/255"
 number: "SR 2006/255"
+made: "2006-08-28"
 gazetted: "2006-08-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-08-31"
 
 # Local Government (Infringement Fees for Offences: Gisborne District Navigation and Safety Bylaw) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/255-local-government-infringement-fees-for-offences-gisborne-district-navigation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/255-local-government-infringement-fees-for-offences-gisborne-district-navigation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/255-local-government-infringement-fees-for-offences-gisborne-district-navigation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/255/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/255-local-government-infringement-fees-for-offences-gisborne-district-navigation.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/255-local-government-infringement-fees-for-offences-gisborne-district-navigation.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/255-local-government-infringement-fees-for-offences-gisborne-district-navigation.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/255/en/2015-12-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 December 2015
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These regulations are administered by the Department of Internal Affairs.
+
+<details><summary>Amendment history</summary>
+
+- Local Government (Infringement Fees for Offences: Gisborne District Navigation and Safety Bylaw) Amendment Regulations 2006: revoked, on 25 December 2015, pursuant to [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/288-maritime-transport-infringement-fees-for-offencesgisborne-district-navigation.md) of the Maritime Transport (Infringement Fees for Offences—Gisborne District Navigation and Safety Bylaw 2012) Regulations 2015 (LI 2015/288).
+
+</details>
 
 <a id="DLM406138"></a>
 
@@ -59,6 +70,20 @@ These regulations clarify address requirements in the infringement notice prescr
 
 These regulations come into force on 10 October 2006.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 August 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Local Government (Infringement Fees for Offences: Gisborne District Navigation and Safety Bylaw) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Maritime Transport (Infringement Fees for Offences—Gisborne District Navigation and Safety Bylaw 2012) Regulations 2015 (LI 2015/288): [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/288-maritime-transport-infringement-fees-for-offencesgisborne-district-navigation.md)
