@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Liquid Fossil Fuels) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2015-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/356-climate-change-liquid-fossil-fuels-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/356/en/2015-12-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2015
+**Version as at:** 29 December 2015
 
 Anand Satyanand, Governor-General
 
@@ -75,7 +75,7 @@ These regulations come into force on 1 January 2009.
 
 **removed for home consumption** has the same meaning as in [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996
 
-**Tariff**  has the same meaning as in [section 2(1)](../../../act/public/1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988
+**Tariff** has the same meaning as in [section 2(1)](../../../act/public/1988/155-tariff-act-1988.md#DLM136773) of the Tariff Act 1988
 
 **tCO****<sub>2</sub>e** means tonnes of carbon dioxide equivalent greenhouse gas
 
@@ -247,14 +247,15 @@ The threshold for the activity of purchasing obligation fuel, as described in [P
 
 #### 7 Collection of information by opt-in obligation fuel participants for purpose of calculating emissions
 
-An opt-in obligation fuel participant must record the volume of each class of obligation fuel purchased by that participant from each obligation fuel participant in a year where the sale is not zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel.
+An opt-in obligation fuel participant must record the following information in relation to each class of obligation fuel:
+
+- (a) the volume of the obligation fuel purchased by that participant from each obligation fuel participant in a year where the sale is not zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel:
+- (b) the volume of the obligation fuel on-sold by the participant or a third party for use on an international aviation or maritime trip (other than a fishing trip) where the sale is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel:
+- (c) the volume of the obligation fuel exported where the related sale is zero-rated under the [Goods and Services Tax Act 1985](../../../act/public/1985/141-goods-and-services-tax-act-1985.md#DLM81034) less the volume of biofuels in that fuel.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 7 heading: replaced, on 12 December 2013, by [regulation 8(1)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570546) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
-- Regulation 7: amended, on 12 December 2013, by [regulation 8(2)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570546) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
-- Regulation 7: amended, on 12 December 2013, by [regulation 8(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570546) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
-- Regulation 7: amended, on 1 January 2010, by [regulation 7](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378214) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
+- Regulation 7: replaced, on 29 December 2015 (applying for the year commencing on 1 January 2015 and for each subsequent year), by [regulation 5](../2015/216-climate-change-liquid-fossil-fuels-amendment-regulations-2015.md#DLM6586620) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2015 (LI 2015/216).
 
 </details>
 
@@ -270,9 +271,21 @@ where—
 
 *T* is the total emissions for the obligation fuel in tonnes
 
-*L* is the total net kilolitres of the obligation fuel recorded under [regulation 7](#DLM1635637)
+*L* is the total net kilolitres of the obligation fuel determined under subclause (1AA)
 
 *E* is,—<br>- (a) in relation to any class of obligation fuel for which no unique emissions factor is in force, the emissions factor for the obligation fuel specified in the table set out in the [Schedule](#DLM1635640); or<br>- (b) in relation to any class of obligation fuel for which a unique emissions factor is in force, the unique emissions factor.
+
+(1AA) For the purposes of subclause (1), L must be calculated as follows:
+
+L = A − (B + C)
+
+where—
+
+*A* is the net volume of the obligation fuel referred to in [regulation 7(a)](#DLM1635637) for the year
+
+*B* is the net volume of the obligation fuel referred to in [regulation 7(b)](#DLM1635637) for the year
+
+*C* is the net volume of the obligation fuel referred to in [regulation 7(c)](#DLM1635637) for the year.
 
 (1A) An annual emissions return submitted by an opt-in obligation fuel participant must record the participant's total emissions from an activity listed in [Part 3](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662874) of Schedule 4 of the Act in the relevant year, calculated by adding together the emissions for each class of obligation fuel calculated under subclause (1).
 
@@ -287,11 +300,11 @@ where—
 - Regulation 8(1): amended, on 12 December 2013, by [regulation 9(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
 - Regulation 8(1): amended, on 1 January 2010, by [regulation 8(1)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378215) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 8(1) formula item T: amended, on 12 December 2013, by [regulation 9(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
-- Regulation 8(1) formula item L: substituted, on 1 January 2010, by [regulation 8(2)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378215) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
-- Regulation 8(1) formula item L: amended, on 12 December 2013, by [regulation 9(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
+- Regulation 8(1) formula item L: replaced, on 29 December 2015 (applying for the year commencing on 1 January 2015 and for each subsequent year), by [regulation 6(1)](../2015/216-climate-change-liquid-fossil-fuels-amendment-regulations-2015.md#DLM6586622) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2015 (LI 2015/216).
 - Regulation 8(1) formula item E: substituted, on 1 January 2010, by [regulation 8(2)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378215) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 8(1) formula item E paragraph (a): amended, on 12 December 2013, by [regulation 9(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
 - Regulation 8(1) formula item E paragraph (b): amended, on 12 December 2013, by [regulation 9(3)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
+- Regulation 8(1AA): inserted, on 29 December 2015 (applying for the year commencing on 1 January 2015 and for each subsequent year), by [regulation 6(2)](../2015/216-climate-change-liquid-fossil-fuels-amendment-regulations-2015.md#DLM6586622) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2015 (LI 2015/216).
 - Regulation 8(1A): inserted, on 1 January 2010, by [regulation 8(3)](../2009/283-climate-change-liquid-fossil-fuels-amendment-regulations-2009.md#DLM2378215) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2009 (SR 2009/283).
 - Regulation 8(1A): amended, on 12 December 2013, by [regulation 9(4)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
 - Regulation 8(1A): amended, on 12 December 2013, by [regulation 9(5)](../2013/380-climate-change-liquid-fossil-fuels-amendment-regulations-2013.md#DLM5570547) of the Climate Change (Liquid Fossil Fuels) Amendment Regulations 2013 (SR 2013/380).
@@ -346,6 +359,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Liquid Fossil Fuels) Amendment Regulations 2015](../2015/216-climate-change-liquid-fossil-fuels-amendment-regulations-2015.md#DLM6586611) (LI 2015/216)
 
 [Climate Change (Liquid Fossil Fuels) Amendment Regulations 2014](../2014/366-climate-change-liquid-fossil-fuels-amendment-regulations-2014.md#DLM6313859) (LI 2014/366)
 
