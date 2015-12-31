@@ -10,9 +10,9 @@ gazetted: "2013-12-12"
 
 # Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/483/en/2013-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/483/en/2015-12-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 December 2013
+**Version as at:** 31 December 2015
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 9th day of December 2013
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -295,7 +295,7 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 6 Provisions affecting application of these regulations
 
-Schedule 1 contains application, transitional, and savings provisions that affect other provisions of these regulations as from time to time amended, revoked, or repealed and replaced (*see* [regulation 232](#DLM5796952)).
+[Schedule 1](#DLM5796970) contains application, transitional, and savings provisions that affect other provisions of these regulations as from time to time amended, revoked, or repealed and replaced (*see* [regulation 232](#DLM5796952)).
 
 <a id="DLM5796657"></a>
 
@@ -311,7 +311,7 @@ Schedule 1 contains application, transitional, and savings provisions that affec
 
 (1) The mine operator of a mining operation must appoint a site senior executive for that mining operation.
 
-(2) Subject to regulation 10, a mine operator that has more than 1 mining operation may appoint a person to be the site senior executive for more than 1 mining operation.
+(2) Subject to [regulation 10](#DLM5796662), a mine operator that has more than 1 mining operation may appoint a person to be the site senior executive for more than 1 mining operation.
 
 <a id="DLM5796660"></a>
 
@@ -642,7 +642,7 @@ WorkSafe may, after consultation with the Board, by notice in the *Gazette* pres
 
 #### 35 Certificates of competence
 
-The following kinds of certificate of competence may be issued under regulation 41:
+The following kinds of certificate of competence may be issued under [regulation 41](#DLM5796696):
 
 - (a) site senior executive:
 - (b) first-class mine manager:
@@ -673,7 +673,7 @@ An application for a certificate of competence must be made to the Board and be 
 
 #### 37 Application to contain evidence
 
-An application for a certificate of competence must contain evidence of the matters referred to in regulation 38.
+An application for a certificate of competence must contain evidence of the matters referred to in [regulation 38](#DLM5796693).
 
 <a id="DLM5796693"></a>
 
@@ -741,7 +741,7 @@ The holder of a certificate of competence must comply with the continuing educat
 
 - (a) be made to the Board not less than 2 months before the day on which the certificate expires; and
 - (b) be accompanied by—
-  - (i) evidence of the applicant's compliance with the requirements of regulation 43; and
+  - (i) evidence of the applicant's compliance with the requirements of [regulation 43](#DLM5796698); and
   - (ii) the fee, if any, prescribed in [Schedule 2](#DLM5796993).
 
 (2) If an application is made in accordance with this regulation, the Board must renew the certificate of competence to which the application relates if it is satisfied that the applicant has complied with the requirements of [regulation 43](#DLM5796698).
@@ -813,7 +813,7 @@ The holder of a certificate of competence must comply with the continuing educat
 
 (1) An appeal may be made to a District Court by—
 
-- (a) an applicant who is dissatisfied with a refusal to issue a certificate of competence under regulation 41:
+- (a) an applicant who is dissatisfied with a refusal to issue a certificate of competence under [regulation 41](#DLM5796696):
 - (b) a holder of a certificate of competence who is dissatisfied with a refusal to renew the certificate of competence under [regulation 44](#DLM5796699):
 - (c) a holder of a certificate of competence who is dissatisfied with the cancellation or suspension of the certificate of competence under [regulation 45](#DLM5796700):
 - (d) a holder of a certificate of competence who is dissatisfied with a refusal to issue a duplicate of that certificate under [regulation 46](#DLM5796701).
@@ -843,7 +843,7 @@ The holder of a certificate of competence must comply with the continuing educat
 
 #### 51 Competencies of persons appointed as health and safety inspectors who inspect mining operations
 
-(1) This regulation prescribes examinations for the purpose of [section 29(1)](#DLM5796683) of the Act and applies in respect of any person appointed as a health and safety inspector who is to inspect mining operations.
+(1) This regulation prescribes examinations for the purpose of [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act and applies in respect of any person appointed as a health and safety inspector who is to inspect mining operations.
 
 (2) Unless the person already has experience relevant to health and safety in mining operations, the person must have passed an examination or examinations in areas of knowledge WorkSafe is satisfied are specifically relevant to health and safety in mining operations.
 
@@ -1093,7 +1093,7 @@ Each principal hazard management plan must include the following:
 - (e) a description of how any specific requirements or duties in the regulations that apply to the principal hazard will be complied with:
 - (f) a description of the emergency preparedness for the principal hazard:
 - (g) a description of the roles and their corresponding responsibilities under the principal hazard management plan, including the competencies required to carry out the roles and the details of the responsibilities:
-- (h) a statement of the periodic review of the principal hazard management plan's continued suitability and effectiveness in managing the principal hazard and the risks related to the hazard at the mining operation, in accordance with regulation 69:
+- (h) a statement of the periodic review of the principal hazard management plan's continued suitability and effectiveness in managing the principal hazard and the risks related to the hazard at the mining operation, in accordance with [regulation 69](#DLM5796737):
 - (i) a description of the audit programme in accordance with [regulation 70](#DLM5796738):
 - (j) any other matter required by these regulations in relation to particular principal hazards.
 
@@ -2286,7 +2286,7 @@ If the mine operator considers that it is not possible to manage an inundation o
 - (a) suitable for the purpose; and
 - (b) ready for immediate use.
 
-(2) The mine operator must ensure that the requirements in Schedule 4 are complied with in respect of vertical shafts of a depth greater than 60 metres and slopes.
+(2) The mine operator must ensure that the requirements in [Schedule 4](#DLM5797007) are complied with in respect of vertical shafts of a depth greater than 60 metres and slopes.
 
 <a id="DLM5796843"></a>
 
@@ -2870,7 +2870,7 @@ The mine operator must ensure that—
 
 #### 186 Sealing not to be done unless notified
 
-(1) Except as provided in regulation 187, the mine operator must ensure that the whole of the underground parts of a mining operation is not sealed unless WorkSafe has been notified of the intention to seal the mining operation as required by [regulation 185](#DLM5796897).
+(1) Except as provided in [regulation 187](#DLM5796899), the mine operator must ensure that the whole of the underground parts of a mining operation is not sealed unless WorkSafe has been notified of the intention to seal the mining operation as required by [regulation 185](#DLM5796897).
 
 (2) The mine operator must ensure that the whole of the underground parts of the mining operation is sealed in the way that has been notified to WorkSafe.
 
@@ -3041,7 +3041,7 @@ The mine operator must ensure that—
 
 #### 201 Monitoring of other mobile plant powered by electricity through trailing or reeling cable
 
-(1) This regulation applies to any mobile plant of a kind other than that specified in regulation 200.
+(1) This regulation applies to any mobile plant of a kind other than that specified in [regulation 200](#DLM5796914).
 
 (2) The mine operator must ensure—
 
@@ -3428,7 +3428,7 @@ The prescribed form for the purposes of [section 19ZF](https://github.com/joshmc
 
 #### 227 Notification of accidents and serious harm
 
-(1) For the purpose of [section 25(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act, every accident specified in Schedule 8 is required to be notified to WorkSafe if the accident occurs at a mining operation.
+(1) For the purpose of [section 25(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act, every accident specified in [Schedule 8](#DLM5797063) is required to be notified to WorkSafe if the accident occurs at a mining operation.
 
 (2) For the purpose of [section 25(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act, the mine operator must notify the following to WorkSafe:
 
@@ -3548,19 +3548,13 @@ The following regulations are revoked:
 
 > **alluvial mining operation** has the meaning given to it in the Act
 
-.
-
 (3) In [regulation 2](../1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202261), replace the definition of **mine** with:
 
 > **mining operation** has the meaning given to it in the Act
 
-.
-
 (4) In [regulation 2](../1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202261), replace the definition of **quarry** with:
 
 > **quarrying operation** has the meaning given to it in the Act
-
-.
 
 (5) In [regulation 2](../1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202261), revoke the definition of **tunnel**.
 
@@ -3604,7 +3598,7 @@ refer (3) —This regulation 237 is revoked on 31 December 2013.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 237: revoked, on 31 December 2013, by [regulation 237](#DLM5796968).
+- Regulation 237: revoked, on 31 December 2013, by regulation 237(3).
 
 </details>
 
@@ -3719,16 +3713,30 @@ An exemption (or renewal of an exemption) granted under [clause 7](#DLM5796979) 
 
 - (a) if the person’s certificate of competence has an expiry date, whichever is the earlier of—
   - (i) the date that is 12 months after the expiry date; and
-  - (ii) 1 January 2016; or
-- (b) if the person’s certificate of competence does not have an expiry date, 1 January 2016.
+  - (ii) 1 January 2017; or
+- (b) if the person’s certificate of competence does not have an expiry date, 1 January 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 11(3)(a)(ii): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+- Schedule 1 clause 11(3)(b): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 <a id="DLM5796985"></a>
 
-#### 12 Appointment of electrical superintendent, mechanical superintendant, and ventilation officer
+#### 12 Appointment of electrical superintendent, mechanical superintendent, and ventilation officer
 
 (1) On or before 1 March 2015, the site senior executive of an existing mining operation must ensure that a person is appointed to each of the safety critical roles described in [regulations 26](#DLM5796680), [27](#DLM5796681), and [29](#DLM5796683) if required in relation to that mining operation in accordance with those regulations.
 
-(2) Until 1 January 2016, nothing in [regulation 26(2)](#DLM5796680), [27(2)](#DLM5796681), or [29(2)](#DLM5796683) requires a person appointed as an electrical superintendent, mechanical superintendent, or ventilation officer to hold any certificate of competence issued under these regulations.
+(2) Until 1 January 2017, nothing in [regulation 26(2)](#DLM5796680), [27(2)](#DLM5796681), or [29(2)](#DLM5796683) requires a person appointed as an electrical superintendent, mechanical superintendent, or ventilation officer to hold any certificate of competence issued under these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 12 heading: amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+- Schedule 1 clause 12(2): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 <a id="DLM5796986"></a>
 
@@ -3742,8 +3750,15 @@ An exemption (or renewal of an exemption) granted under [clause 7](#DLM5796979) 
 
 - (a) if the person’s certificate of competence has an expiry date, whichever is the earlier of—
   - (i) the date that is 12 months after the expiry date; and
-  - (ii) 1 January 2016; or
-- (b) if the person’s certificate of competence does not have an expiry date, 1 January 2016.
+  - (ii) 1 January 2017; or
+- (b) if the person’s certificate of competence does not have an expiry date, 1 January 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 13(3)(a)(ii): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+- Schedule 1 clause 13(3)(b): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 <a id="DLM5796987"></a>
 
@@ -3751,17 +3766,51 @@ An exemption (or renewal of an exemption) granted under [clause 7](#DLM5796979) 
 
 (1) Nothing in [regulation 7](#DLM5796659) applies in respect of an existing mining operation until 1 July 2014.
 
-(2) Until 1 January 2016, nothing in [regulation 8(1) to (3)](#DLM5796660) applies in respect of a site senior executive appointed in respect of any mining operation (whether or not an existing mining operation).
+(2) Until 1 January 2017, nothing in [regulation 8(1) to (3)](#DLM5796660) applies in respect of a site senior executive appointed in respect of any mining operation (whether or not an existing mining operation).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 14(2): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 <a id="DLM5796988"></a>
 
 #### 15 Appointment of safety-critical roles for new mining operations
 
-In respect of any mining operation, quarrying operation, or alluvial mining operation that is not an existing mining operation, existing quarrying operation, or existing alluvial mining operation,—
+(1) This clause applies in relation to a mining operation, quarrying operation, or alluvial mining operation that is not an existing mining operation, existing quarrying operation, or existing alluvial mining operation (a **new mining operation**).
 
-- (a) until 1 January 2016, nothing in [regulations 16 to 22](#DLM5796669) applies in respect of a person appointed as manager, provided that the person holds any necessary qualifications that would have been required in relation to that position under the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md):
-- (b) until 1 January 2016, nothing in [regulations 26(2)](#DLM5796680), [27(2)](#DLM5796681), or [29(2)](#DLM5796683) requires a person appointed as an electrical superintendent, mechanical superintendent, or ventilation officer to hold any certificate of competence issued under these regulations:
-- (c) until 1 January 2016, nothing in [regulations 28(2)](#DLM5796682), [30(2) and (3)](#DLM5796684), [31(2) to (5)](#DLM5796685), or [32](#DLM5796686) applies in respect of a person appointed as mine surveyor, underviewer, supervisor, coal mine deputy, or winding engine driver, provided that the person holds any necessary qualifications that would have been required in relation to that position under the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md).
+**Managers**
+
+(2) [Regulations 16 to 22](#DLM5796669) do not apply to a person appointed as manager of a new mining operation until 1 January 2017 but only if the person holds any necessary qualifications that would have been required in relation to that position under the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md).
+
+(3) For the purposes of subclause (2), if the person held a certificate of competence under those regulations immediately before 1 January 2015 but did not apply for a renewal or replacement of the certificate before that date, [regulations 16 to 22](#DLM5796669) do not apply to the person until,—
+
+- (a) if the person’s certificate of competence has an expiry date, the earlier of—
+  - (i) the date that is 12 months after the expiry date; and
+  - (ii) 1 January 2017:
+- (b) if the person’s certificate of competence does not have an expiry date, 1 January 2017.
+
+**Electrical superintendents, mechanical superintendents, and ventilation officers**
+
+(4) [Regulations 26(2)](#DLM5796680), [27(2)](#DLM5796681), and [29(2)](#DLM5796683) (which require a person to hold a certificate of competence) do not apply to a person appointed as an electrical superintendent, mechanical superintendent, or ventilation officer for a new mining operation until 1 January 2017.
+
+**Mine surveyors, underviewers, supervisors, coal mine deputies, and winding engine drivers**
+
+(5) [Regulations 28(2)](#DLM5796682), [30(2) and (3)](#DLM5796684), [31(2) to (5)](#DLM5796685), and [32](#DLM5796686) do not apply to a person appointed as mine surveyor, underviewer, supervisor, coal mine deputy, or winding engine driver for a new mining operation until 1 January 2017 but only if the person holds any necessary qualifications that would have been required for that position under the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md).
+
+(6) For the purposes of subclause (5), if the person held a certificate of competence under those regulations immediately before 1 January 2015 but did not apply for a renewal or replacement of that certificate before that date, [regulations 28(2)](#DLM5796682), [30(2) and (3)](#DLM5796684), [31(2) to (5)](#DLM5796685), and [32](#DLM5796686) do not apply to the person until,—
+
+- (a) if the person’s certificate of competence has an expiry date, the earlier of—
+  - (i) the date that is 12 months after the expiry date; and
+  - (ii) 1 January 2017:
+- (b) if the person’s certificate of competence does not have an expiry date, 1 January 2017.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15: replaced, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 ### Applications and other matters in relation to certificates of competence
 
@@ -3777,7 +3826,13 @@ In respect of any mining operation, quarrying operation, or alluvial mining oper
 
 (4) The cancellation or suspension of a certificate of competence issued under the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) must be dealt with under those regulations.
 
-(5) Any certificate granted or renewed in accordance with this clause expires on 31 December 2015 unless it has an earlier expiry date shown on its face.
+(5) Any certificate granted or renewed in accordance with this clause expires with the close of 31 December 2016 unless it has an earlier expiry date shown on its face.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 16(5): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 <a id="DLM5796991"></a>
 
@@ -3787,15 +3842,21 @@ In respect of any mining operation, quarrying operation, or alluvial mining oper
 
 (2) The application must be treated as if it was made to the Board of Examiners, and the Board must deal with it in accordance with the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md).
 
-(3) Any certificate granted or renewed in accordance with this clause expires on 31 December 2015 unless it has an earlier expiry date shown on its face.
+(3) Any certificate granted or renewed in accordance with this clause expires with the close of 31 December 2016 unless it has an earlier expiry date shown on its face.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 17(3): amended, on 31 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015 (LI 2015/292).
+
+</details>
 
 <a id="DLM5796992"></a>
 
 #### 18 Application of Health and Safety in Employment (Mining Administration) Regulations 1996
 
-For the purpose of clauses 10 to 17,—
+For the purpose of [clauses 10 to 17](#DLM5796662),—
 
-- (a) the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) (except [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md)) continue to have effect with any necessary modifications as if they had not been revoked by regulation 233; and
+- (a) the [Health and Safety in Employment (Mining Administration) Regulations 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) (except [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md)) continue to have effect with any necessary modifications as if they had not been revoked by [regulation 233](#DLM5796953); and
 - (b) the recognition of any organisation under [regulation 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/220-health-and-safety-in-employment-mining-administration-regulations-1996.md) of the Health and Safety in Employment (Mining Administration) Regulations 1996 that was in effect immediately before these regulations came into force continues to have effect.
 
 <a id="DLM5796993"></a>
@@ -4208,7 +4269,7 @@ Each winder rope used at the mining operation must be recapped at least once eve
 
 #### 38
 
-When recapping is done as required by clause 10, the capping location must be moved at least 150 millimetres along the rope towards the standing end of the rope.
+When recapping is done as required by [clause 10](#DLM5797018), the capping location must be moved at least 150 millimetres along the rope towards the standing end of the rope.
 
 <a id="DLM5797052"></a>
 
@@ -4643,7 +4704,7 @@ The total number of days (not including the accident day) on which mine workers 
 
 #### 11 Number of fatalities
 
-The total number of fatalities that occurred during the reporting period as a result of an accident referred to in clause 5.
+The total number of fatalities that occurred during the reporting period as a result of an accident referred to in [clause 5](#DLM5797079).
 
 <a id="DLM5797087"></a>
 
@@ -4668,7 +4729,7 @@ This is a reprint of the Health and Safety in Employment (Mining Operations and 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -4676,4 +4737,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 237](#DLM5796968)
+[Health and Safety in Employment (Mining Operations and Quarrying Operations) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/292-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) (LI 2015/292)
+
+Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 237(3)](#DLM5796968)
