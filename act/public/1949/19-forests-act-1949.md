@@ -2,16 +2,16 @@
 title: "Forests Act 1949"
 work: "act/public/1949/19"
 number: "1949 No 19"
-assent: "1949-10-11"
+assent: "1949-10-10"
 ---
 
 <a id="DLM255625"></a>
 
 # Forests Act 1949
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1949/19-forests-act-1949.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1949/19-forests-act-1949.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1949/19-forests-act-1949.md) · [Official version](https://www.legislation.govt.nz/act/public/1949/19/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 11 October 1949
 
@@ -1554,7 +1554,7 @@ Where any land is specified in a registered sustainable forest management plan o
 
 (1A) An application may be made by lodging the draft plan at a Ministry office.
 
-(2) As soon as practicable after lodgment of a draft plan and before making a decision in respect of the draft, the Secretary shall consult the Director-General of Conservation in every case, and shall also consult the chief executive of the Ministry of Maori Development if the area of indigenous forest land specified in the plan as the area of land to which the plan applies includes any Maori land.
+(2) As soon as practicable after lodgement of a draft plan and before making a decision in respect of the draft, the Secretary shall consult the Director-General of Conservation in every case, and shall also consult the chief executive of the Ministry of Maori Development if the area of indigenous forest land specified in the plan as the area of land to which the plan applies includes any Maori land.
 
 (3) The Secretary may require the owner to incorporate in the draft plan such amendments as the Secretary may specify in writing.
 
@@ -1885,7 +1885,7 @@ The representative area that may be set aside and accordingly be unavailable for
 
 (1) *\[Repealed\]*
 
-(2) If satisfied that any indigenous timber seized under this Part may perish, rot, or spoil, the Secretary may arrange for its sale (at a price that is reasonable in the circumstances) in any manner, the Secretary thinks fit.
+(2) If satisfied that any indigenous timber seized under this Part may perish, rot, or spoil, the Secretary may arrange for its sale (at a price that is reasonable in the circumstances) in any manner the Secretary thinks fit.
 
 (3) *\[Repealed\]*
 
@@ -2547,29 +2547,17 @@ The obligation of a person to pay any fee, levy, charge, or penalty under this s
 
 <a id="DLM257159"></a>
 
-#### 67ZT Levy orders to be confirmed
+#### 67ZT Levy orders are confirmable instruments
 
-(1) If a levy order imposing a levy has been made under this subpart on or after 1 January in any year and before 1 July in that year, and—
+The explanatory note of a levy order made under [section 67ZM](#DLM257145) must indicate that—
 
-- (a) have not been revoked with effect on or before 1 July in the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-they are to be treated as having been revoked with the close of 30 June in that next year unless confirmed by an Act of Parliament passed on or before that day.
-
-(2) If any levy order imposing a levy has been made under this subpart after 30 June in any year and on or before 31 December in that year, and—
-
-- (a) have not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-they are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made, unless confirmed by an Act of Parliament passed on or before that day.
-
-2003 No 114 [s 96](../2003/114-wine-act-2003.md#DLM223248)
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 67ZT: inserted, on 14 November 2006, by [section 31(4)](../2006/59-climate-change-response-amendment-act-2006.md#DLM390495) of the Climate Change Response Amendment Act 2006 (2006 No 59).
-- Section 67ZT(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 67ZT(2)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 67ZT: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -2836,7 +2824,7 @@ There shall be paid out of money appropriated by Parliament for the purpose to t
 
 <a id="DLM4096513"></a>
 
-#### Forests Amendment Act 1926 (1926 No 69) (Reprint of Statutes, Vol II, p 451)
+#### Forests Amendment Act 1926 (1926 No 69) (Reprint of Statutes, Vol III, p 451)
 
 *Amendment(s) incorporated in the Act(s)*.
 
@@ -3082,6 +3070,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Forests Amendment Act 2015](../2015/12-forests-amendment-act-2015.md#DLM6402600) (2015 No 12)
 
