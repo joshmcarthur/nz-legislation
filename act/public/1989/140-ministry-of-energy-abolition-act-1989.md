@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2015-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2015
+**Version as at:** 1 January 2016
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -587,10 +587,7 @@ under this section as witnesses have in courts of law.
 
 (3) Before recommending that regulations be made under this section, the Minister must consult persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
 
-(4) Regulations made under subsection (1),—
-
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year unless they are expressly confirmed by an Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year unless they are expressly confirmed by an Act of Parliament passed before the end of that following year.
+(4) *\[Repealed\]*
 
 2017-01-01
 
@@ -601,6 +598,23 @@ These regulations deemed revoked on close of 31 December 2016, unless confirmed 
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 24 February 2015, by [section 9](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720922) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
+- Section 33(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6708726"></a>
+
+#### 33A Levy regulations are confirmable instruments
+
+The explanatory note of regulations made under [section 33(1)](#DLM195049) must indicate that—
+
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 33A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -1793,6 +1807,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Energy (Fuels, Levies, and References) Amendment Act 2015](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720902) (2015 No 2)
 
