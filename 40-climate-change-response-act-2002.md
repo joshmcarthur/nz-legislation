@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 1 January 2016
 
 **Assent:** 18 November 2002
 
@@ -4543,8 +4543,6 @@ Despite [section 86(1)(a)](#DLM1662648), if an eligible industrial activity is p
 
 > - (d) a person, or an office holder in a department of the Public Service, approved by the entity's responsible Minister:
 
-.
-
 <details><summary>Amendment history</summary>
 
 - Section 87A: inserted, on 5 December 2011, by [section 13](../2011/15-climate-change-response-amendment-act-2011.md#DLM3718938) of the Climate Change Response Amendment Act 2011 (2011 No 15).
@@ -5097,7 +5095,7 @@ No enforcement officer or person called upon to assist an enforcement officer wh
 
 #### 108 Matters in relation to which EPA may decline to make emissions rulings
 
-(1) The EPA may not make an emissions ruling––
+(1) The EPA may not make an emissions ruling—
 
 - (a) with respect to a provision that authorises or requires the EPA to—
   - (i) impose or remit a penalty; or
@@ -7202,18 +7200,31 @@ where—
 - (b) the provision of a reasonable opportunity for interested persons to consider the recommendation and make submissions; and
 - (c) adequate and appropriate consideration of submissions.
 
-(4) An Order in Council made under subsection (1)—
+(4) An Order in Council made under subsection (1) takes effect for the removal activity or activities concerned on and from—
 
-- (a) takes effect for the removal activity or activities concerned on and from—
-  - (i) 1 January of the next year, if made on or before 30 June in any year; or
-  - (ii) 1 July of the next year, if made on or after 1 July in any year; and
-- (b) expires,—
-  - (i) if made on or before 30 June in any year, on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; or
-  - (ii) if made on or after 1 July in any year, on the close of 30 June in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the latter date.
+- (a) 1 January of the next year, if made on or before 30 June in any year; or
+- (b) 1 July of the next year, if made on or after 1 July in any year.
 
 <details><summary>Amendment history</summary>
 
 - Section 162: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 162(4): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6708300"></a>
+
+#### 162A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 162(1)](#DLM1662739) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 162A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -9169,18 +9180,31 @@ A participant in respect of an activity listed in [Part 2](#DLM1662844) of Sched
   - (ii) not inconsistent with New Zealand's international obligations; and
 - (c) recommending the order will not result in costs to the Crown that exceed the benefits that the Crown expects to receive after the order is made.
 
-(3) An Order in Council made under subsection (1)—
+(3) An Order in Council made under subsection (1) takes effect for the removal activity or activities concerned on and from—
 
-- (a) takes effect on and from—
-  - (i) 1 January of the next year, if made on or before 30 June in any year; or
-  - (ii) 1 July the next year, if made on or after 1 July in any year; and
-- (b) expires,—
-  - (i) if made on or before 30 June in any year, on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; or
-  - (ii) if made on or after 1 July in any year, on the close of 30 June in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the latter date.
+- (a) 1 January of the next year, if made on or before 30 June in any year; or
+- (b) 1 July of the next year, if made on or after 1 July in any year.
 
 <details><summary>Amendment history</summary>
 
 - Section 202: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 202(3): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6708313"></a>
+
+#### 202A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 202(1)](#DLM1662808) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 202A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -12328,6 +12352,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Climate Change Response (Unit Restriction) Amendment Act 2014](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111600) (2014 No 30)
 
