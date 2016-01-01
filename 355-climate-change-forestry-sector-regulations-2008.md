@@ -10,9 +10,9 @@ gazetted: "2008-10-02"
 
 # Climate Change (Forestry Sector) Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/355-climate-change-forestry-sector-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/355/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 1 January 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 29th day of September 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for Primary Industries.
 
@@ -322,7 +322,7 @@ If these regulations require an application, notice, or emissions return to be s
 - (a) is satisfied that any forest land is pre-1990 forest land; or
 - (b) records any post-1989 forest land as a carbon accounting area in respect of which there is a post-1989 forest land participant; or
 - (c) declares any pre-1990 forest land to be exempt land under [section 183](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662770) of the Act; or
-- (d) notes on a register under section 186D(3) of the Act that the offsetting forest land is pre-1990 offsetting forest land.
+- (d) notes on a register under [section 186D(3)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973193) of the Act that the offsetting forest land is pre-1990 offsetting forest land.
 
 (2) If this regulation applies, the EPA must,—
 
@@ -474,7 +474,7 @@ where—
 
 #### 15A Offsetting forest land applications
 
-(1) A person applying to the EPA for offsetting under section 186A of the Act must calculate carbon equivalence in accordance with [regulations 14](#DLM1633705), [15](#DLM1633726), and [16](#DLM1633719) and this regulation.
+(1) A person applying to the EPA for offsetting under [section 186A](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973184) of the Act must calculate carbon equivalence in accordance with [regulations 14](#DLM1633705), [15](#DLM1633726), and [16](#DLM1633719) and this regulation.
 
 (2) [Regulations 14](#DLM1633705), [15](#DLM1633726), and [16](#DLM1633719) apply in relation to the calculation of the carbon stock for each sub-area of a forest type intended to be deforested and offset with offsetting forest land as if the applicant had already deforested and was a pre-1990 forest land participant.
 
@@ -530,7 +530,7 @@ Ensure that the offsetting forest land is at least equivalent in size to the are
 
 #### 15B Usual rotation periods for forest species
 
-The usual rotation periods for the purposes of section 186F(a) of the Act are as specified in the following table:
+The usual rotation periods for the purposes of [section 186F(a)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM4973199) of the Act are as specified in the following table:
 
 | **Forest species** | **Description** | **Usual rotation period (years)** |
 | --- | --- | --- |
@@ -1913,16 +1913,16 @@ Signature:
 | 23 | 370 | 307 | 594 | 205 |
 | 24 | 394 | 321 | 610 | 214 |
 | 25 | 420 | 335 | 626 | 223 |
-| 26 | 446 | 349 |  | 232 |
-| 27 | 454 | 363 |  | 240 |
-| 28 | 475 | 377 |  | 248 |
-| 29 | 500 | 390 |  | 255 |
-| 30 | 524 | 403 |  | 262 |
-| 31 | 550 | 416 |  | 268 |
-| 32 | 576 | 429 |  | 274 |
-| 33 | 601 | 442 |  | 279 |
-| 34 | 629 | 454 |  | 284 |
-| 35 | 654 | 466 |  | 289 |
+| 26 | 446 | 349 | 641 | 232 |
+| 27 | 454 | 363 | 655 | 240 |
+| 28 | 475 | 377 | 668 | 248 |
+| 29 | 500 | 390 | 681 | 255 |
+| 30 | 524 | 403 | 693 | 262 |
+| 31 | 550 | 416 | 705 | 268 |
+| 32 | 576 | 429 | 716 | 274 |
+| 33 | 601 | 442 | 726 | 279 |
+| 34 | 629 | 454 | 735 | 284 |
+| 35 | 654 | 466 | 744 | 289 |
 | 36 | 682 | 478 |  | 293 |
 | 37 | 706 | 490 |  | 297 |
 | 38 | 732 | 502 |  | 300 |
@@ -1972,6 +1972,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 4 table 2: substituted, on 19 June 2011, by [regulation 13](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733358) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Schedule 4 table 2: amended, on 1 January 2016, by [regulation 5](../2015/217-climate-change-forestry-sector-amendment-regulations-2015.md#DLM6586519) of the Climate Change (Forestry Sector) Amendment Regulations 2015 (LI 2015/217).
 
 </details>
 
@@ -2136,16 +2137,16 @@ Signature:
 | 23 | 355 | 299 | 584 | 193.9 |
 | 24 | 382 | 315 | 601 | 204.7 |
 | 25 | 409 | 330 | 618 | 215.0 |
-| 26 | 436 | 344 |  | 224.6 |
-| 27 | 445 | 359 |  | 233.7 |
-| 28 | 468 | 373 |  | 242.2 |
-| 29 | 493 | 387 |  | 250.1 |
-| 30 | 518 | 400 |  | 257.5 |
-| 31 | 545 | 414 |  | 264.3 |
-| 32 | 572 | 427 |  | 270.6 |
-| 33 | 597 | 440 |  | 276.3 |
-| 34 | 625 | 452 |  | 281.6 |
-| 35 | 650 | 465 |  | 286.5 |
+| 26 | 436 | 344 | 633 | 224.6 |
+| 27 | 445 | 359 | 648 | 233.7 |
+| 28 | 468 | 373 | 661 | 242.2 |
+| 29 | 493 | 387 | 674 | 250.1 |
+| 30 | 518 | 400 | 685 | 257.5 |
+| 31 | 545 | 414 | 696 | 264.3 |
+| 32 | 572 | 427 | 706 | 270.6 |
+| 33 | 597 | 440 | 714 | 276.3 |
+| 34 | 625 | 452 | 722 | 281.6 |
+| 35 | 650 | 465 | 729 | 286.5 |
 | 36 | 679 | 477 |  | 290.9 |
 | 37 | 704 | 489 |  | 295.0 |
 | 38 | 730 | 501 |  | 298.7 |
@@ -2164,6 +2165,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule 6 table 2: amended, on 1 January 2016, by [regulation 6(1)](../2015/217-climate-change-forestry-sector-amendment-regulations-2015.md#DLM6586521) of the Climate Change (Forestry Sector) Amendment Regulations 2015 (LI 2015/217).
 - Schedule 6 table 2: amended, on 19 June 2011, by [regulation 14(1)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733360) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
 - Schedule 6 table 2: amended, on 1 October 2010, by [regulation 11](../2010/183-climate-change-forestry-sector-amendment-regulations-2010.md#DLM3048731) of the Climate Change (Forestry Sector) Amendment Regulations 2010 (SR 2010/183).
 
@@ -2295,16 +2297,16 @@ Signature:
 | 23 | 183 | 146 | 262 | 100 |
 | 24 | 192 | 152 | 268 | 103 |
 | 25 | 202 | 157 | 274 | 106 |
-| 26 | 211 | 163 |  | 109 |
-| 27 | 223 | 168 |  | 117 |
-| 28 | 229 | 174 |  | 119 |
-| 29 | 238 | 179 |  | 121 |
-| 30 | 247 | 184 |  | 123 |
-| 31 | 257 | 190 |  | 124 |
-| 32 | 267 | 196 |  | 126 |
-| 33 | 276 | 202 |  | 128 |
-| 34 | 287 | 208 |  | 129 |
-| 35 | 297 | 213 |  | 131 |
+| 26 | 211 | 163 | 280 | 109 |
+| 27 | 223 | 168 | 285 | 117 |
+| 28 | 229 | 174 | 290 | 119 |
+| 29 | 238 | 179 | 295 | 121 |
+| 30 | 247 | 184 | 299 | 123 |
+| 31 | 257 | 190 | 303 | 124 |
+| 32 | 267 | 196 | 307 | 126 |
+| 33 | 276 | 202 | 311 | 128 |
+| 34 | 287 | 208 | 314 | 129 |
+| 35 | 297 | 213 | 317 | 131 |
 | 36 | 309 | 219 |  | 132 |
 | 37 | 318 | 224 |  | 133 |
 | 38 | 329 | 230 |  | 135 |
@@ -2324,6 +2326,7 @@ Signature:
 <details><summary>Amendment history</summary>
 
 - Schedule 6 table 4: substituted, on 19 June 2011, by [regulation 14(2)](../2011/138-climate-change-forestry-sector-amendment-regulations-2011.md#DLM3733360) of the Climate Change (Forestry Sector) Amendment Regulations 2011 (SR 2011/138).
+- Schedule 6 table 4: amended, on 1 January 2016, by [regulation 6(2)](../2015/217-climate-change-forestry-sector-amendment-regulations-2015.md#DLM6586521) of the Climate Change (Forestry Sector) Amendment Regulations 2015 (LI 2015/217).
 - Schedule 6 table 4: amended, on 1 January 2013, by [regulation 13(2)](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918723) of the Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012 (SR 2012/398).
 
 </details>
@@ -2403,54 +2406,27 @@ Willow species (*Salix* spp):
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 2 October 2008.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Climate Change (Forestry Sector) Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Climate Change (Forestry Sector) Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/ or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Climate Change (Forestry Sector) Amendment Regulations 2015](../2015/217-climate-change-forestry-sector-amendment-regulations-2015.md#DLM6586510) (LI 2015/217)
 
 [Climate Change (Forestry Sector) Amendment Regulations (No 2) 2012](../2012/398-climate-change-forestry-sector-amendment-regulations-no-2-2012.md#DLM4918700) (SR 2012/398)
 
