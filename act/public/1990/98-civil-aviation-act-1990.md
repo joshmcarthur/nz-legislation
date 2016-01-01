@@ -9,9 +9,9 @@ assent: "1990-08-08"
 
 # Civil Aviation Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/98-civil-aviation-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/98-civil-aviation-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/98/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 January 2016
 
 **Assent:** 8 August 1990
 
@@ -2706,28 +2706,34 @@ and that the risk to safety will not be significantly increased by the granting 
 
 <a id="DLM216397"></a>
 
-#### 42C Levy orders to be confirmed
+#### 42C Levy orders are confirmable instruments
 
 (1) Every Order in Council made under [section 42A](#DLM216393) shall be laid before the House of Representatives not later than the 16th sitting day of the House of Representatives after the day on which it is made.
 
-(2) Every such Order in Council shall—
+(2) The explanatory note of every such Order in Council must indicate that—
 
-- (a) where the order is made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly validated or confirmed by Act of Parliament passed during that year; and
-- (b) where the order is made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly validated or confirmed by Act of Parliament passed before the end of that following year.
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(3) Where an Order in Council made under [section 42A](#DLM216393) expires by virtue of subsection (2), the following provisions shall apply:
+(3) Where an Order in Council made under [section 42A](#DLM216393) is revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, the following provisions shall apply:
 
 - (a) every levy imposed or increased or decreased by the order shall thereupon cease to be payable:
-- (b) the expiry of the order does not affect the liability of any person to pay any amount under the order, so long as the liability was incurred while the order was in force:
+- (b) the revocation of the order does not affect the liability of any person to pay any amount under the order, so long as the liability was incurred while the order was in force:
 - (c) where a payment of a levy under the order has been made in error or in excess of the amount payable, then, except so far as any other provision is made by any other Act in respect thereof, the person in respect of whom the payment was made shall, upon application made to the Authority, be entitled to a refund of the amount paid in error or in excess of the amount payable.
 
 (4) Every application under subsection (3)(c) shall be in a form provided for the purpose by the Authority and shall contain such information as the Authority considers necessary to enable the refund to be made in accordance with this section.
 
-(5) The repeal of any Act passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (2) shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those orders.
+(5) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 42C: inserted, on 10 August 1992, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/75-civil-aviation-amendment-act-1992.md) of the Civil Aviation Amendment Act 1992 (1992 No 75).
+- Section 42C heading: amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 42C(2): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 42C(3): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 42C(3)(b): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 42C(5): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -12726,6 +12732,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Airports (Cost Recovery for Processing of International Travellers) Act 2014 (2014 No 3): [section 21(1)](../2014/3-airports-cost-recovery-for-processing-of-international-travellers-act-2014.md#DLM3186564)
 
