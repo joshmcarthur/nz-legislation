@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2015-11-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 November 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 20 December 1994
 
@@ -750,7 +750,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 - (a) means a form or document that a taxpayer is required to complete and return to the Commissioner, whether in electronic or written form and whether provided in relation to a period or not; and
 - (b) includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
-- (c) does not include the prescribed form or electronic format under section 185K
+- (c) does not include the prescribed form or electronic format under [section 185K](#DLM6191607)
 
 **tax shortfall**, for a return period, means the difference between the tax effect of—
 
@@ -11327,7 +11327,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (1) The Commissioner may determine the extent to which, on average, an amount that an employer pays in connection with an employee's employment or service as described in [section CW 17(2C) and (3)](../2007/97-income-tax-act-2007.md#DLM1513183) of the Income Tax Act 2007 is exempt income of a member of the relevant group or class of employees to which the employee belongs.
 
-(2) For the purposes of subsection (1), the Commissioner may set a percentage that represents the extent to which the payment for a particular type of expense is taxable, and may do so by making a reasonable estimate of the amount that is taxable. This subsection does not apply to expenditure incurred under sections CW 16B to CW 16F, [CW 17B](../2007/97-income-tax-act-2007.md#DLM2539604), [CW 17C](../2007/97-income-tax-act-2007.md#DLM2539606), CW 17CB, [CW 17CC](../2007/97-income-tax-act-2007.md#DLM6191734), and [CW 18](../2007/97-income-tax-act-2007.md#DLM1513185) of that Act.
+(2) For the purposes of subsection (1), the Commissioner may set a percentage that represents the extent to which the payment for a particular type of expense is taxable, and may do so by making a reasonable estimate of the amount that is taxable. This subsection does not apply to expenditure incurred under [sections CW 16B to CW 16F](../2007/97-income-tax-act-2007.md#DLM6439779), [CW 17B](../2007/97-income-tax-act-2007.md#DLM2539604), [CW 17C](../2007/97-income-tax-act-2007.md#DLM2539606), [CW 17CB](../2007/97-income-tax-act-2007.md#DLM6440600), [CW 17CC](../2007/97-income-tax-act-2007.md#DLM6191734), and [CW 18](../2007/97-income-tax-act-2007.md#DLM1513185) of that Act.
 
 (3) The determination may set out the income year or income years for which it is to apply, but may not apply for income years before the 2014–15 income year.
 
@@ -20793,13 +20793,30 @@ If a person enters into an arrangement, and a main purpose of the person in ente
 - (c) omitting a country or territory outside New Zealand:
 - (d) omitting types of income for a country or territory outside New Zealand.
 
-(2) An amendment by Order in Council under subsection (1)(a) or (b) is repealed on 31 December in the tax year following the tax year in which the Order in Council is made, unless Parliament otherwise enacts.
+(2) *\[Repealed\]*
 
 2004 No 35 [s LC 1A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 225B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 225B(2): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6710922"></a>
+
+#### 225BA Order under section 225B is confirmable instrument
+
+The explanatory note of an Order in Council made under [section 225B(1)(a) or (b)](#DLM1265215) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 225BA: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -20822,7 +20839,7 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 #### 225D Regulations: community housing trusts and companies
 
-(1) The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, specifying persons or classes of person, using all, some, or a combination of all or some, of the factors listed in subsection (2), that are counted as beneficiaries or clients, as the case may be, of entities for the purposes of section CW 42B(3)(a) of the Income Tax Act 2007.
+(1) The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, specifying persons or classes of person, using all, some, or a combination of all or some, of the factors listed in subsection (2), that are counted as beneficiaries or clients, as the case may be, of entities for the purposes of [section CW 42B(3)(a)](../2007/97-income-tax-act-2007.md#DLM6191758) of the Income Tax Act 2007.
 
 (2) The factors that may be used to specify persons or classes of persons for the purposes of subsection (1) are—
 
@@ -21895,6 +21912,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 2](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567268)
 
