@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 17 October 2011
 
@@ -6561,12 +6561,9 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 - (a) prescribe different fees in respect of different classes of prosecutor or defendant or categories of offence, or on any other differential basis:
 - (b) prescribe different fees in respect of a matter depending on whether electronic or other means are used in a particular circumstance.
 
-(3) Regulations made under subsection (1)(i) or (j),—
+(3) *\[Repealed\]*
 
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year unless they are expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year unless they are expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(4) The expiry of regulations made under subsection (1)(i) or (j) does not affect the validity of any act done pursuant to, or in accordance with, the regulations before the regulations expire.
+(4) *\[Repealed\]*
 
 (5) Regulations made under subsection (1)(k) must not be made without the concurrence of the Chief Justice and the Chief District Court Judge.
 
@@ -6576,6 +6573,24 @@ A Judge or Registrar may, subject to any terms or conditions that the Judge or R
 
 - Section 387(1)(d): amended, on 1 July 2013, by [section 24](../2013/25-criminal-procedure-amendment-act-2013.md#DLM4785537) of the Criminal Procedure Amendment Act 2013 (2013 No 25).
 - Section 387(1)(h): amended, on 30 December 2014, by [section 29(2)](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230712) of the Victims' Orders Against Violent Offenders Act 2014 (2014 No 45).
+- Section 387(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 387(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6708403"></a>
+
+#### 387A Regulations under section 387(1)(i) or (j) are confirmable instruments
+
+The explanatory note of regulations made under [section 387(1)(i) or (j)](#DLM3360606) must indicate that—
+
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 387A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -16336,6 +16351,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Victims' Orders Against Violent Offenders Act 2014 (2014 No 45): [section 29](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5230712)
 
