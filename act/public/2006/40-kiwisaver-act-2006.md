@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2015-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 6 September 2006
 
@@ -273,7 +273,7 @@ This Act is the KiwiSaver Act 2006.
   - (i) salary or wages described in [section RD 5(4), (6)(b) to (bc), (6)(c), and (8)](../2007/97-income-tax-act-2007.md#DLM1519947) and [RD 68](../2007/97-income-tax-act-2007.md#DLM1520170) of the Income Tax Act 2007; and
   - (ia) a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
   - (ib) *\[Repealed\]*
-  - (ii) payments that are income under [section CF (1)(b) to (e), (g), or (h)](../2007/97-income-tax-act-2007.md#DLM1512819) of that Act; and
+  - (ii) payments that are income under [section CF1 (1)(b) to (e), (g), or (h)](../2007/97-income-tax-act-2007.md#DLM1512819) of that Act; and
   - (iii) expenditure on account of an employee and allowances calculated by reference to reasonable actual costs, if the expenditure or allowances are for accommodation overseas or other costs of living overseas; and
   - (iv) for the purposes of contributions to complying superannuation funds, bonuses, commissions, and other amounts not included in an employee’s gross base salary or wages by the relevant complying superannuation fund; and
   - (v) for the purposes of [subpart 3A](#DLM1233468) of Part 3 of this Act,—
@@ -959,24 +959,24 @@ A person may opt in at any time provided—
 
 (1) A person who is less than 18 years may only opt in in accordance with this section.
 
-(2) A person who is less than 16 years may opt in if all their guardians contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
+(2) A person who is less than 16 years may opt in if all their guardians contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
-(3) A person who is 16 or 17 years old with a guardian or a CYPFA guardian may opt in if the person and 1 of their guardians or CYPFA guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
+(3) A person who is 16 or 17 years old with a guardian or a CYPFA guardian may opt in if the person and 1 of their guardians or CYPFA guardians jointly contract directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
 - (c) opting in under [section 34(1)(a)](#DLM378873).
 
-(4) A person who is 16 or 17 years old with no guardian may opt in if the person contracts directly with a provider. If the provider accepts the person, then the person is treated as––
+(4) A person who is 16 or 17 years old with no guardian may opt in if the person contracts directly with a provider. If the provider accepts the person, then the person is treated as—
 
 - (a) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md):
 - (b) opting in under [section 34(1)(a)](#DLM378873).
 
-(5) A person who is less than 16 years with a CYPFA guardian may opt in if the CYPFA guardian (independently from the person, and from all other, if any, CYPFA guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as––
+(5) A person who is less than 16 years with a CYPFA guardian may opt in if the CYPFA guardian (independently from the person, and from all other, if any, CYPFA guardians, guardians, or both, of the person) contracts directly with a provider, in the name of the person. If the provider accepts the person, then the person is treated as—
 
 - (a) contracting directly with the provider; and
 - (b) 18 years for the purposes of the [Minors' Contracts Act 1969](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md); and
@@ -1244,7 +1244,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 <a id="DLM378896"></a>
 
-#### 49 Effect on existing members of change, etc, in employer chosen scheme
+#### 49 Effect on existing members of change, etc, in employer’s chosen KiwiSaver scheme
 
 (1) A notice under [section 47(2)(b)](#DLM378894) does not affect any person who became a member of a KiwiSaver scheme while the scheme was the employer’s chosen KiwiSaver scheme.
 
@@ -1316,7 +1316,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
 
 (3) The Commissioner must give notice to the provider of the default KiwiSaver scheme that A has been allocated to the scheme, and A’s name, address, date of birth (if known to the Commissioner), tax file number, and any other personal information that the Commissioner considers relevant.
 
-(4) The final allocation date is—
+(4) The final allocation date is,—
 
 - (a) in the case of a person referred to in [section 50(1)(a) or (b)](#DLM378898), as soon as practicable after 3 months after the Commissioner receives the first contribution in respect of A:
 - (b) in the case of a person referred to in [section 50(4)(a), (c), or (d)](#DLM378898), 3 months after the date on which the Commissioner receives that notice.
@@ -1435,7 +1435,7 @@ A person may, at any time, choose the KiwiSaver scheme of which he or she will b
   - (i) of the date on which the member first became a member of a KiwiSaver scheme, if the old scheme is a KiwiSaver scheme; and
   - (ii) as to whether the member has made a withdrawal for the purpose of the purchase of a first home under [clause 8](#DLM379497) of the KiwiSaver scheme rules; and
   - (iii) of any contribution holidays in force; and
-  - (iv) as to whether the Crown contribution under [section 226](#DLM379476) is included in the member’s accumulation transferred to the new scheme.
+  - (iv) as to whether the Crown contribution under [section 226](#DLM379476) is included in the member’s accumulation transferred to the new scheme; and
   - (v) *\[Repealed\]*
   - (vi) of any information held by a provider of the old scheme that would be relevant to a provider of the new scheme making a claim under [section 68C](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994, including information as to the periods for which claims have already been made.
 
@@ -1600,12 +1600,12 @@ This subpart applies when, because of a mistake,—
 
 (2) The relevant provider must immediately—
 
-- (a) provide the Commissioner with a notice stating, for the relevant person:
+- (a) provide the Commissioner with a notice stating, for the relevant person,—
   - (i) the amount of contributions received directly by the provider (not via the Commissioner), when they were received, and (if available) who they were paid by; and
   - (ii) the amounts paid out by the provider under a mortgage diversion facility, and when they were paid out; and
   - (iii) the amounts paid out by the provider to the person as permitted withdrawals, when they were paid out, the types of permitted withdrawals, and the amount of Crown contributions included in the permitted withdrawals; and
 - (b) pay the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme, for the person to the Commissioner, if the provider has not already done so; and
-- (c) pay the amount that was transferred from an Australian complying superannuation scheme (the **transferor scheme**) or the amount of the member's accumulation (whichever amount is smaller), for the person to––
+- (c) pay the amount that was transferred from an Australian complying superannuation scheme (the **transferor scheme**) or the amount of the member's accumulation (whichever amount is smaller), for the person to—
   - (i) the transferor scheme; or
   - (ii) an Australian complying superannuation scheme chosen by the person; or
   - (iii) an Australian complying superannuation scheme chosen by the Commissioner, if the person does not choose one and it is not appropriate to pay to the transferor scheme.
@@ -1722,7 +1722,7 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (1) The **contribution rate**, in relation to an employee and to an employer and to each payment of salary or wages, is—
 
-- (a) 3% of the employee's gross salary or wages, if––
+- (a) 3% of the employee's gross salary or wages, if—
   - (i) [section 60(1)(a)](#DLM379032), (b) or (c) first applied in respect of the employee on or after 1 April 2009 and the employee has not given his or her employer a notice under subsection (2); or
   - (ii) [section 66A](#DLM1233453) applied in respect of the employee immediately before 1 April 2009; or
   - (iii) the employee is on a 2% contribution rate immediately before the first pay period that starts on or after 1 April 2013 because they chose 2% under subsection (2); or
@@ -1759,17 +1759,34 @@ For the purposes of this subpart, a private domestic worker who is an employer u
 
 (3) The Order in Council must state how it will apply (for example, whether it applies to the persons to whom this subpart already applies).
 
-(4) Every Order in Council made under this section and presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 expires with the close of the 12-month period commencing on the date on which it was so laid, except in so far as it is expressly validated and confirmed by an Act of Parliament passed before that expiry date.
+(4) *\[Repealed\]*
 
 (5) Every Order in Council made under this section has the force of law as if it were enacted by this Act.
 
-(6) The validity of any Order in Council made under this section is not affected by reason only of the repeal of an Act of Parliament validating and confirming it.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 65(1)(a): amended, on 1 April 2009, by [section 44](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764995) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 65(2): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 65(4): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 65(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 65(6): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6710033"></a>
+
+#### 65A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 65](#DLM379039)must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 65A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -2463,7 +2480,7 @@ If an employee opts out after an employer contribution is paid to the Commission
 
 (5) For the avoidance of doubt,—
 
-- (a) the duty of good faith described in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 always applies when parties to an employment relationship bargain for terms and conditions relating to compulsory contributions and associated matters; and
+- (a) the duty of good faith described in [section 4](../2000/24-employment-relations-act-2000.md#DLM58328) of the Employment Relations Act 2000 always applies when parties to an employment relationship bargain for terms and conditions relating to compulsory contributions and associated matters.
 - (b) *\[Repealed\]*
 
 (6) In this section, **compulsory contributions** means an amount of employer contributions equal to the amount of compulsory employer contributions that would be required by this subpart in the absence of [section 101D(5)(a)](#DLM1233474).
@@ -5452,7 +5469,7 @@ Despite anything in any other Act, nothing prevents the Commissioner or any offi
 
 (1B) Unless subsection (1C) applies, the date for the purposes of subsection (1A) is the last day of the 3-month period that starts on either the date under paragraph (a) or the date under paragraph (b)—
 
-- (a) the date under this paragraph is the earlier of––
+- (a) the date under this paragraph is the earlier of—
   - (i) the date, decided by the Commissioner, when the Commissioner receives the first contribution in respect of A, if A is a person to whom [subpart 1](#DLM379030) of Part 3 applies:
   - (ii) the date that the Commissioner is given notice or otherwise knows that A is a member of the KiwiSaver scheme:
 - (b) the date under this paragraph is the date, decided by the Commissioner, when A is first a member or must first become a member as provided by [section 15(1)(b)](#DLM378846) or [36(1)(b)](#DLM378875).
@@ -5772,7 +5789,7 @@ Non-compliance with an enactment related to securities is ignored if the non-com
 
 #### 240 Protection from non-compliance: KiwiSaver Budget Measures Act 2015
 
-Non-compliance with either **financial markets legislation**, as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013, or the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) is ignored if the non-compliance results from the enactment of the [KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402) and either the non-compliance does not continue on or after 22 July 2015 or the non-compliance––
+Non-compliance with either **financial markets legislation**, as defined in [section 6(1)](../2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013, or the [Fair Trading Act 1986](../1986/121-fair-trading-act-1986.md#DLM96438) is ignored if the non-compliance results from the enactment of the [KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402) and either the non-compliance does not continue on or after 22 July 2015 or the non-compliance—
 
 - (a) relates to a prospectus that is registered under the [Securities Act 1978](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and,—
   - (i) the prospectus is registered on or before 21 May 2015; and
@@ -5963,7 +5980,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 (2) For the purposes of subclause (1), the KiwiSaver end payment date is the later of—
 
 - (a) the date on which the member reaches the New Zealand superannuation qualification age; or
-- (b) the 5 year qualification date; or
+- (b) the 5 year qualification date.
 - (c) *\[Repealed\]*
 
 (3) A member is entitled to withdraw an amount not more than the member’s accumulation on the later date referred to in subclause (2).
@@ -5975,7 +5992,7 @@ The KiwiSaver scheme rules apply to all KiwiSaver schemes.
 - (a) the balance in all of the member’s accounts reaches zero; and
 - (b) the provider gives notice to the member that the person’s membership is terminated.
 
-(6) For the purposes of these rules, **5 year qualification date** means the earliest of––
+(6) For the purposes of these rules, **5 year qualification date** means the earliest of—
 
 - (a) the date that is 5 years after the day on which the member first became a member of a KiwiSaver scheme; or
 - (b) the date that is 5 years after the day, under [section 85](#DLM379064), on which the Commissioner first received a contribution for a KiwiSaver scheme in relation to the member; or
@@ -6079,7 +6096,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 #### 8 Withdrawal for purpose of purchase of first home
 
-(1) This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,––
+(1) This clause applies to a member if the member has not made a withdrawal under this clause before (whether or not from the member's current KiwiSaver scheme or from a KiwiSaver scheme to which the person previously belonged) and,—
 
 - (a) at least 3 years have expired after the Commissioner received the first contribution in respect of the person (whether or not a contribution in relation to the scheme of which the member is currently a member); or
 - (ab) *\[Repealed\]*
@@ -6121,7 +6138,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
   - (i) is a discretionary, contingent, or vested beneficiary under the relevant trust; but
   - (ii) has no reasonable expectation of being entitled to occupy the land as the principal place of residence for the person or the person’s family until the death of the person who currently occupies the land (the **occupier**) or the death of the occupier’s survivor.
 
-(6) In this clause,––
+(6) In this clause,—
 
 **dwellinghouse** means a building that is intended to have as its principal use occupation as a private residence
 
@@ -6173,7 +6190,7 @@ A manager may reasonably require a member who applies to make a permitted withdr
 
 #### 9 Withdrawal on death
 
-If a member dies, the manager must,––
+If a member dies, the manager must,—
 
 - (a) on application by the member's personal representative, pay to that person an amount that is equal to the value of the member's accumulation at the date on which the application is accepted as part of the member's estate; or
 - (b) if the requirements of [section 65](../1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
@@ -6315,10 +6332,10 @@ If a member dies, the manager must,––
 
 (3) As soon as practicable after receiving a satisfactory application, the manager must transfer the whole of the member's accumulation to the relevant Australian complying superannuation scheme and provide that scheme with any necessary information it reasonably requires.
 
-(4) An application under subclause (2) must be in the form required by the manager and must include––
+(4) An application under subclause (2) must be in the form required by the manager and must include—
 
 - (a) a completed statutory declaration in respect of the member to the effect that the member has permanently emigrated to Australia; and
-- (b) proof to the satisfaction of the manager––
+- (b) proof to the satisfaction of the manager—
   - (i) of the member's departure from New Zealand (*see*, for examples of proof: [clause 14(3)(b)(i)](#DLM379709)); and
   - (ii) that the member has resided at an Australian address at some time following the member's departure from New Zealand.
 
@@ -6376,7 +6393,7 @@ If a member dies, the manager must,––
 
 #### 15 Contributions holiday
 
-A employee member may, at any time, take a contributions holiday in accordance with [subpart 4](#DLM379102) of Part 3.
+An employee member may, at any time, take a contributions holiday in accordance with [subpart 4](#DLM379102) of Part 3.
 
 <a id="DLM379712"></a>
 
@@ -6624,6 +6641,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
+
 [KiwiSaver Budget Measures Act 2015](../2015/55-kiwisaver-budget-measures-act-2015.md#DLM6481402) (2015 No 55)
 
 [KiwiSaver (HomeStart) Amendment Act 2015](../2015/53-kiwisaver-homestart-amendment-act-2015.md#DLM6485530) (2015 No 53)
@@ -6637,8 +6656,6 @@ Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [sections 74–109](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561330)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [section 147](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166149)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88): [sections 228–238](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505232)
 
