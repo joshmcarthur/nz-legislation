@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 26 August 1993
 
@@ -5657,33 +5657,17 @@ A management agency must not spend funds to meet the costs of implementing a pla
 
 <a id="DLM4758121"></a>
 
-#### 100S Orders to be confirmed
+#### 100S Orders are confirmable instruments
 
-(1) Subsection (2) applies to a levy order that—
+The explanatory note of a levy order made under [section 100L](#DLM4758114) must indicate that—
 
-- (a) is made on or after 1 January and before 1 July in the same year; and
-- (b) is not revoked with effect before or on 1 July in the next year; and
-- (c) is not stopped from having effect before or on 1 July in the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (d) will not be stopped from having effect before or on 1 July in the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(2) The order is deemed to have been revoked at the close of 30 June in the next year unless it has been confirmed by an Act of Parliament passed before or on that day.
-
-(3) Subsection (4) applies to a levy order that—
-
-- (a) is made on or after 1 July and before or on 31 December in the same year; and
-- (b) is not revoked with effect before or on 1 January in the year after the next year; and
-- (c) is not stopped from having effect before or on 1 January in the year after the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(4) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 100S: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100S(1)(c): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 100S(1)(d): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 100S(3)(c): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 100S(3)(d): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 100S: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -6212,33 +6196,17 @@ The purpose of this Part is to provide a framework that enables the government a
 
 <a id="DLM4758154"></a>
 
-#### 100ZH Orders to be confirmed
+#### 100ZH Orders are confirmable instruments
 
-(1) Subsection (2) applies to a readiness or response levy order that—
+The explanatory note of a readiness or response levy order made under [section 100ZB](#DLM4758148) must indicate that—
 
-- (a) is made on or after 1 January and before 1 July in the same year; and
-- (b) is not revoked with effect before or on 1 July in the next year; and
-- (c) is not stopped from having effect before or on 1 July in the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (d) will not be stopped from having effect before or on 1 July in the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(2) The order is deemed to have been revoked at the close of 30 June in the next year unless it has been confirmed by an Act of Parliament passed before or on that day.
-
-(3) Subsection (4) applies to a readiness or response levy order that—
-
-- (a) is made on or after 1 July and before or on 31 December in the same year; and
-- (b) is not revoked with effect before or on 1 January in the year after the next year; and
-- (c) is not stopped from having effect before or on 1 January in the year after the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
-- (d) will not be stopped from having effect before or on 1 January in the year after the next year by the application of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(4) The order is deemed to have been revoked at the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed before or on that day.
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 100ZH: inserted, on 18 September 2012, by [section 39](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388250) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Section 100ZH(1)(c): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 100ZH(1)(d): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 100ZH(3)(c): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 100ZH(3)(d): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 100ZH: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -7619,26 +7587,17 @@ A declaration of a restricted place or a controlled area shall remain in force u
 
 <a id="DLM316375"></a>
 
-#### 138 Orders to be confirmed
+#### 138 Orders are confirmable instruments
 
-(1) Where in any year an order under [section 137](#DLM316373) has been made on or after 1 January and before 1 July, and—
+The explanatory note of a levy order made under [section 137](#DLM316373) must indicate that—
 
-- (a) has not been revoked with effect on or before 1 July in the next year; and
-- (b) has not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-it shall be deemed to have been revoked with the close of 30 June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
-
-(2) Where in any year an order under [section 137](#DLM316373) has been made after 30 June and on or before 31 December, and—
-
-- (a) has not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) has not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 138(1)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 138(2)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 138: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -8770,26 +8729,17 @@ The purpose of this Part is to provide for the effective prevention, eradication
 
 <a id="DLM316707"></a>
 
-#### 151 Emergency regulations to be confirmed
+#### 151 Emergency regulations are confirmable instruments
 
-(1) Where in any year regulations under [section 150](#DLM316704) have been made on or after 1 January and before 1 July, and—
+The explanatory note of regulations made under [section 150](#DLM316704) must indicate that—
 
-- (a) have not been revoked with effect on or before 1 July in the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-they shall be deemed to have been revoked with the close of 30 June in that next year unless they have been confirmed by an Act of Parliament passed on or before that day.
-
-(2) Where in any year regulations under [section 150](#DLM316704) have been made after 30 June and on or before 31 December, and—
-
-- (a) have not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-they shall be deemed to have been revoked with the close of 31 December in the year after the year in which they were made, unless they have been confirmed by an Act of Parliament passed on or before that day.
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 151(1)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 151(2)(b): amended, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 151: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -11697,6 +11647,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Biosecurity Amendment Act (No 2) 2015](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477601) (2015 No 56)
 
