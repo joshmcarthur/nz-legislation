@@ -9,15 +9,15 @@ assent: "2004-04-05"
 
 # Maritime Security Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2013-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/16-maritime-security-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/16-maritime-security-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/16-maritime-security-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/16/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2013
+**Version as at:** 1 January 2016
 
 **Assent:** 5 April 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -119,9 +119,9 @@ In this Act, unless the context otherwise requires,—
 
 **high-speed craft** means a craft capable of a maximum speed in metres per second equal to or exceeding—
 
-3.7![Image](16-maritime-security-act-2004/maritimept1s5high_speedcraft.jpg)<sup>0.1667</sup>
+3.7![Nabla symbol](16-maritime-security-act-2004/maritimept1s5high_speedcraft.jpg)<sup>0.1667</sup>
 
-where ![Image](16-maritime-security-act-2004/maritimept1s5high_speedcraft.jpg) is the displacement corresponding to the design waterline (m<sup>3</sup>)
+where ![Nabla symbol](16-maritime-security-act-2004/maritimept1s5high_speedcraft.jpg) is the displacement corresponding to the design waterline (m<sup>3</sup>)
 
 **in writing** means printed, typewritten, or otherwise visibly represented, copied, or reproduced, including by fax or email or other electronic means
 
@@ -1731,10 +1731,7 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 - (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act; and
 - (b) expires 90 days after the day on which it is published in the *Gazette*.
 
-(8) An Order in Council made under subsection (4)(b),—
-
-- (a) if made on or before 30 June in any year, expires on the close of 31 December of that year, except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expires on the close of 31 December in the following year, except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+(8) *\[Repealed\]*
 
 (9) A *Gazette* notice issued under subsection (4)(a) may be replaced by an Order in Council made under subsection (4)(b).
 
@@ -1756,6 +1753,23 @@ Every person who intentionally contravenes [section 61](#DLM241857) by entering 
 <details><summary>Amendment history</summary>
 
 - Section 78(7)(a): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 78(8): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6710402"></a>
+
+#### 78A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 78(4)(b)](#DLM241880) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -1803,7 +1817,7 @@ For the purposes of any inspection or audit carried out in respect of any person
 
 (1)–(8) *Amendment(s) incorporated in the [Act(s)](../1994/104-maritime-transport-act-1994.md#DLM338804).*
 
-(9) The [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (1998/444) are amended in the manner set out in [Part 1](#DLM241892) of the Schedule.
+(9) The [Maritime (Offences) Regulations 1998](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269594) (SR 1998/444) are amended in the manner set out in [Part 1](#DLM241892) of the Schedule.
 
 (10) The Maritime Rules are amended in the manner set out in [Part 2](#DLM241895) of the Schedule.
 
@@ -1819,7 +1833,7 @@ For the purposes of any inspection or audit carried out in respect of any person
 
 <a id="DLM1801601"></a>
 
-#### Maritime (Offences) Regulations 1998
+#### Maritime (Offences) Regulations 1998 (SR 1998/444)
 
 *Amendment(s) incorporated in the [regulations](../../../secondary-legislation/pco-drafted/1998/444-maritime-offences-regulations-1998.md#DLM269913).*
 
@@ -1861,13 +1875,15 @@ This is a reprint of the Maritime Security Act 2004 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 4 Amendments incorporated in this reprint (most recent first)
+### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Maritime Transport Amendment Act 2013 (2013 No 84): [section 90](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698973)
 
