@@ -9,9 +9,9 @@ assent: "1990-09-07"
 
 # Commodity Levies Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/127-commodity-levies-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/127-commodity-levies-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/127-commodity-levies-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/127/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 7 September 1990
 
@@ -398,21 +398,15 @@ Every levy order shall provide for—
 
 <a id="DLM227337"></a>
 
-#### 12 Orders to be confirmed
+#### 12 Orders are confirmable instruments
 
-(1) Where in any year a levy order has been made on or after 1 January and before 1 July, and—
+(1) The explanatory note of a levy order made under [section 4](#DLM227326) must indicate that—
 
-- (a) has not been revoked with effect on or before 1 July in the next year; and
-- (b) has not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-it shall be deemed to have been revoked with the close of 30 June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
-
-(2) Where in any year a levy order has been made after 30 June and on or before 31 December, and—
-
-- (a) has not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) has not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-it shall be deemed to have been revoked with the close of 31 December in the year after the year in which it was made, unless it has been confirmed by an Act of Parliament passed on or before that day.
+(2) *\[Repealed\]*
 
 (3) Unless a levy order has already been—
 
@@ -420,7 +414,7 @@ it shall be deemed to have been revoked with the close of 31 December in the yea
 - (b) disallowed under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; or
 - (c) confirmed by an Act of Parliament,—
 
-the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the day with the close of which the order may (under subsection (1) or subsection (2)) be deemed to have been revoked, indicate the Minister's intentions with regard to its continuing in force.
+the Minister on whose recommendation it was made shall, by notice published in the *Gazette* at least 6 months before the time at which the order may be revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, indicate the Minister's intentions with regard to its continuing in force.
 
 2017-01-01
 
@@ -434,10 +428,30 @@ This order deemed to be revoked with the close of 31 December 2016, unless it ha
 
 This order deemed revoked on close of 31 December 2016, unless confirmed prior to that date.
 
+2017-07-01
+
+[Commodity Levies (Winegrapes) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/114-commodity-levies-winegrapes-order-2016.md)
+
+This order deemed revoked on close of 30 June 2017, unless confirmed prior to that date.
+
+2017-07-01
+
+[Wine (Grape Wine Levy) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/113-wine-grape-wine-levy-order-2016.md)
+
+This order deemed revoked on close of 30 June 2017, unless confirmed prior to that date.
+
+2018-01-01
+
+[Commodity Levies (Eggs) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/210-commodity-levies-eggs-order-2016.md)
+
+This order deemed revoked on close of 31 December 2017, unless confirmed prior to that date.
+
 <details><summary>Amendment history</summary>
 
-- Section 12(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 12(2)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 12 heading: amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 12(1): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 12(2): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 12(3): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 12(3)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -510,6 +524,24 @@ If confirmed, it will be deemed to be revoked on the close of 8 November 2021 un
 [Commodity Levies (Meat) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/307-commodity-levies-meat-order-2015.md)
 
 If confirmed, it will be deemed to be revoked at the end of 6 December 2021 unless revoked or extended before then. (Made date=7 Dec 2015)
+
+2022-05-30
+
+[Commodity Levies (Winegrapes) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/114-commodity-levies-winegrapes-order-2016.md)
+
+If confirmed, it will be deemed to be revoked at the end of 29 May 2022 unless revoked or extended before then. (Made date=30 May 2016)
+
+2022-05-30
+
+[Wine (Grape Wine Levy) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/113-wine-grape-wine-levy-order-2016.md)
+
+If confirmed, it will be deemed to be revoked at the end of 29 May 2022 unless revoked or extended before then. (Made date=30 May 2016)
+
+2022-09-19
+
+[Commodity Levies (Eggs) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/210-commodity-levies-eggs-order-2016.md)
+
+If confirmed, it will be deemed to be revoked with the close of the sixth anniversary of the day before the day on which it was made. (Made date=19 September 2016)
 
 <details><summary>Amendment history</summary>
 
@@ -812,6 +844,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Commodity Levies Amendment Act 2015](../2015/10-commodity-levies-amendment-act-2015.md#DLM6403602) (2015 No 10)
 
