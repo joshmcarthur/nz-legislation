@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Stationary Energy and Industrial Processes) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2015-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/285-climate-change-stationary-energy-and-industrial-processes-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/285/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2015
+**Version as at:** 1 January 2016
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -378,7 +378,7 @@ where—
 - (b) the calorific value of the coal referred to in paragraph (a); and
 - (ba) the total number of tonnes of mined coal of the class sold by the person in the year to each opt-in coal participant, as recorded at the point of sale; and
 - (bb) the calorific value of the coal referred to in paragraph (ba); and
-- (c) the total number of tonnes of mined coal of the class exported in the year, as recorded at the customs point; and
+- (c) the total number of tonnes of mined coal of the class exported in the year (and mined coal sold in the year for the purposes of export in the following year may be treated as exported in the year), as recorded at the customs point; and
 - (d) the calorific value of the coal referred to in paragraph (c); and
 - (e) the total number of tonnes of mined coal of the class combusted by the person in the year; and
 - (f) the calorific value of the coal referred to in paragraph (e); and
@@ -404,7 +404,7 @@ where—
 - Regulation 10(1)(a): amended, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 10(1)(ba): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 - Regulation 10(1)(bb): inserted, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
-- Regulation 10(1)(c): amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 7](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256681) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 10(1)(c): replaced, on 1 January 2016, by [regulation 5](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586427) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 10(3): replaced, on 8 December 2009, by [section 88(2)](../../../act/public/2009/57-climate-change-response-moderated-emissions-trading-amendment-act-2009.md#DLM2595617) of the Climate Change Response (Moderated Emissions Trading) Amendment Act 2009 (2009 No 57).
 
 </details>
@@ -1955,7 +1955,7 @@ where—
 
 #### 50 Method of calculating emissions in relation to purchasing natural gas
 
-(1) Emissions for the year in relation to each of the following quantities of opt-in natural gas must be calculated in accordance with either the standard formula in subclause (3) or the field specific formula in subclause (4):
+(1) Emissions for the year in relation to each of the following quantities of opt-in natural gas must be calculated in accordance with the standard formula in subclause (3), the field specific formula in subclause (4), or the unique emissions factor formula in subclause (4A):
 
 - (a) each class of natural gas (other than LPG, propane, or butane) purchased by the person in the year; and
 - (b) each class of natural gas (other than LPG, propane, or butane) exported by the person in the year.
@@ -1991,7 +1991,21 @@ where—
 
 *D* is the total terajoules of the quantity of natural gas, as recorded under [regulation 49(1)(c)(i)](#DLM2390337)
 
+*E* is the emissions from the quantity of natural gas
+
 *EF<sub>fieldn</sub>* is the emissions factor for the relevant natural gas field from [table 10](#DLM2390353) in Schedule 2.
+
+(4A) A person may calculate emissions for a class of opt-in natural gas under the following unique emissions factor formula, if the EPA has approved the use by that person of a unique emissions factor for calculating emissions in relation to that class of opt-in natural gas:
+
+E = EF<sub>UEF</sub> × D
+
+where—
+
+*D* is the total terajoules of the quantity of natural gas, as recorded under [regulation 49(1)(c)(i)](#DLM2390337)
+
+*E* is the emissions from the quantity of natural gas
+
+*EF<sub>UEF</sub>* is the unique emissions factor that the EPA has approved the person to use when calculating emissions in relation to that class of opt-in natural gas.
 
 (5) Emissions for LPG, propane, or butane must be calculated in accordance with the following formula:
 
@@ -2025,11 +2039,11 @@ TE = Σ(EP) − Σ(EE) − S × EF<sub>avge</sub>
 
 where—
 
-*EE* is the emissions from each class of opt-in natural gas exported by the person in the year, as calculated under subclause (3), (4), or (5)
+*EE* is the emissions from each class of opt-in natural gas exported by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
 *EF<sub>avge</sub>* is the national average emissions factor for natural gas from [table 10](#DLM2390353) of Schedule 2
 
-*EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), or (5)
+*EP* is the emissions from each class of opt-in natural gas purchased by the person in the year, as calculated under subclause (3), (4), (4A), or (5)
 
 *S* is the figure calculated in accordance with [Schedule 3](#DLM3265735)
 
@@ -2039,8 +2053,13 @@ where—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 50(1): amended, on 1 January 2016, by [regulation 6(1)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
+- Regulation 50(4) formula item E: inserted, on 1 January 2016, by [regulation 6(2)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
+- Regulation 50(4A): inserted, on 1 January 2016, by [regulation 6(3)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(1)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item EE: amended, on 1 January 2016, by [regulation 6(4)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula item EF<sub>avge</sub>: inserted (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
+- Regulation 50(7) formula item EP: amended, on 1 January 2016, by [regulation 6(5)](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586428) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 - Regulation 50(7) formula item S: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 14(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256828) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 
 </details>
@@ -2628,23 +2647,22 @@ In this schedule—
 
 ### Table 10 Mining or purchasing natural gas
 
-| **Class** | **Emissions factor** | **Unit** |
+|  |  |  |
 | --- | --- | --- |
-| Kaimiro | 54.60 | tCO<sub>2</sub>e/TJ |
-| Kapuni | 53.89 | tCO<sub>2</sub>e/TJ |
+| **Class** | **Emissions factor** | **Unit** |
+| Kapuni | 53.40 | tCO<sub>2</sub>e/TJ |
 | Kapuni LTS | 85.90 | tCO<sub>2</sub>e/TJ |
-| Kowhai | 53.34 | tCO<sub>2</sub>e/TJ |
-| Kupe | 54.13 | tCO<sub>2</sub>e/TJ |
-| Maari | 51.63 | tCO<sub>2</sub>e/TJ |
-| Mangahewa | 53.31 | tCO<sub>2</sub>e/TJ |
-| Maui | 52.37 | tCO<sub>2</sub>e/TJ |
-| McKee | 53.59 | tCO<sub>2</sub>e/TJ |
-| Ngatoro | 54.60 | tCO<sub>2</sub>e/TJ |
-| Pohokura | 53.77 | tCO<sub>2</sub>e/TJ |
-| Rimū/Kauri | 52.10 | tCO<sub>2</sub>e/TJ |
-| TWN | 52.78 | tCO<sub>2</sub>e/TJ |
-| Turangi | 55.03 | tCO<sub>2</sub>e/TJ |
-| National average (2012 year) | 53.53 | tCO<sub>2</sub>e/TJ |
+| Kowhai | 53.55 | tCO<sub>2</sub>e/TJ |
+| Kupe | 54.82 | tCO<sub>2</sub>e/TJ |
+| McKee | 53.41 | tCO<sub>2</sub>e/TJ |
+| Maari | 53.48 | tCO<sub>2</sub>e/TJ |
+| Mangahewa | 53.37 | tCO<sub>2</sub>e/TJ |
+| Maui | 52.32 | tCO<sub>2</sub>e/TJ |
+| Ngatoro–Kaimiro | 54.59 | tCO<sub>2</sub>e/TJ |
+| Pohokura | 54.37 | tCO<sub>2</sub>e/TJ |
+| Rimū/Kauri | 52.00 | tCO<sub>2</sub>e/TJ |
+| Turangi | 55.02 | tCO<sub>2</sub>e/TJ |
+| National average (2013 calendar year) | 53.69 | tCO<sub>2</sub>e/TJ |
 
 <details><summary>Amendment history</summary>
 
@@ -2664,7 +2682,7 @@ In this schedule—
 - Schedule 2 table 6 Part A: amended (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(2)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 7: replaced (with effect on 1 January 2010), on 25 September 2010, by [regulation 16(3)](../2010/340-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM3256642) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2010 (SR 2010/340).
 - Schedule 2 table 8A: inserted, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 11(7)](../2013/381-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM5578719) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2013 (SR 2013/381).
-- Schedule 2 table 10: replaced, on 4 March 2015 (applying from 31 December 2014), by [regulation 6(7)](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313810) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014 (LI 2014/365).
+- Schedule 2 table 10: replaced, on 1 January 2016, by [regulation 7](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586413) of the Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015 (LI 2015/218).
 
 </details>
 
@@ -2844,6 +2862,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2015](../2015/218-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6586418) (LI 2015/218)
 
 [Climate Change (Stationary Energy and Industrial Processes) Amendment Regulations 2014](../2014/365-climate-change-stationary-energy-and-industrial-processes-amendment-regulations.md#DLM6313833) (LI 2014/365)
 
