@@ -10,9 +10,9 @@ gazetted: "2010-09-24"
 
 # Climate Change (Waste) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/338/en/2013-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/338-climate-change-waste-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/338/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2013
+**Version as at:** 1 January 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 23rd day of September 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry for the Environment.
 
-Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and 164 of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the recommendation of the Minister for the Environment (having had regard to the matter specified in section 163(5) of the Climate Change Response Act 2002) and on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 163](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662740) and [164](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662741) of the Climate Change Response Act 2002, His Excellency the Governor-General, acting on the recommendation of the Minister for the Environment (having had regard to the matter specified in section 163(5) of the Climate Change Response Act 2002) and on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -67,7 +67,7 @@ In these regulations, unless the context otherwise requires,—
 
 #### 4 Information required to calculate emissions from operating disposal facilities
 
-(1) A waste participant must measure and record the gross tonnage and diverted tonnage of each class of waste disposed of at each disposal facility operated by the waste participant in the year in accordance with [regulations 11](../2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md#DLM2055631) to 14 of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009, which apply—
+(1) A waste participant must measure and record the gross tonnage and diverted tonnage of each class of waste disposed of at each disposal facility operated by the waste participant in the year in accordance with [regulations 11 to 14](../2009/144-waste-minimisation-calculation-and-payment-of-waste-disposal-levy-regulations.md#DLM2055631) of the Waste Minimisation (Calculation and Payment of Waste Disposal Levy) Regulations 2009, which apply—
 
 - (a) as if the definition of—
   - (i) disposal in those regulations were the definition of dispose in [section 4(1)](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM158592) of the Act; and
@@ -82,7 +82,7 @@ In these regulations, unless the context otherwise requires,—
 
 (1) A waste participant must use the following formula to calculate emissions for each class of waste disposed of at each disposal facility operated by the waste participant in the year:
 
-E = (A – B) × C
+E = (A − B) × C
 
 where—
 
@@ -92,7 +92,7 @@ where—
 
 *B* is the diverted tonnage of the class of waste
 
-*C* is,—<br>- (a) in relation to a class of waste for which no unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the default emissions factor of 1.31; and<br>- (b) in relation to a class of waste for which a unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the unique emissions factor that the EPA has approved for that class of waste.
+*C* is,—<br>- (a) in relation to a class of waste for which no unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the default emissions factor of 1.19; and<br>- (b) in relation to a class of waste for which a unique emissions factor is approved by the EPA under [section 91](../../../act/public/2002/40-climate-change-response-act-2002.md#DLM1662656) of the Act, the unique emissions factor that the EPA has approved for that class of waste.
 
 (2) An annual emissions return submitted by a waste participant must record the waste participant's total emissions from the activity, calculated by adding together the emissions for each class of waste disposed of at each facility that the waste participant operates.
 
@@ -100,7 +100,7 @@ where—
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(1) formula item C paragraph (a): amended, on 12 December 2013 (applying on and from 1 January 2013), by [regulation 5](../2013/384-climate-change-waste-amendment-regulations-2013.md#DLM5579208) of the Climate Change (Waste) Amendment Regulations 2013 (SR 2013/384).
+- Regulation 5(1) formula item C paragraph (a): amended, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5](../2015/220-climate-change-waste-amendment-regulations-2015.md#DLM6586016) of the Climate Change (Waste) Amendment Regulations 2015 (LI 2015/220).
 - Regulation 5(1) formula item C paragraph (a): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 5(1) formula item C paragraph (b): amended, on 5 December 2011, by [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
@@ -120,7 +120,7 @@ This is a reprint of the Climate Change (Waste) Regulations 2010 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -128,6 +128,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Climate Change (Waste) Amendment Regulations 2013](../2013/384-climate-change-waste-amendment-regulations-2013.md#DLM5579200) (SR 2013/384)
+[Climate Change (Waste) Amendment Regulations 2015](../2015/220-climate-change-waste-amendment-regulations-2015.md#DLM6586007) (LI 2015/220)
 
 Environmental Protection Authority Act 2011 (2011 No 14): [section 53(2)](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3366997)
