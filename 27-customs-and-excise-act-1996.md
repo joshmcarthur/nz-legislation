@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 4 June 1996
 
@@ -210,7 +210,7 @@ are within that Customs controlled area or are being carried on such a craft fro
 - (a) excise duty and excise-equivalent duty imposed under [Part 7](#DLM378607):
 - (b) a duty imposed under the [Tariff Act 1988](../1988/155-tariff-act-1988.md#DLM136767):
 - (ba) provisional safeguard duty, safeguard duty, and extended safeguard duty imposed under the [Trade (Safeguard Measures) Act 2014](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587400):
-- (c) a duty imposed pursuant to [sections 14](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138348), [16](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138364), [17](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138371), [17A](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138384), or [17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138386) of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of [section 18](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138388) or [section 19](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138392) of that Act; and
+- (c) a duty imposed pursuant to [sections 14](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138348), [16](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138364), [17](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138371), [17A](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138384), or [17B](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138386) of the Dumping and Countervailing Duties Act 1988, including a duty resulting from the application of [section 18](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138388) or [section 19](../1988/158-dumping-and-countervailing-duties-act-1988.md#DLM138392) of that Act:
 - (d) a duty or tax imposed by [section 12](../1985/141-goods-and-services-tax-act-1985.md#DLM83048) of the Goods and Services Tax Act 1985:
 - (e) levies imposed by [section 213(2)(c)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817) of the Accident Compensation Act 2001:
 - (f) levies imposed by the [Energy (Fuels, Levies, and References) Act 1989](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194753)
@@ -552,7 +552,7 @@ The Customs flag shall be the New Zealand Ensign with the addition in the fly of
 
 <a id="DLM378154"></a>
 
-## Part 2 Customs places Customs controlled areas, and Customs-approved areas for storing exports
+## Part 2 Customs places, Customs controlled areas, and Customs-approved areas for storing exports
 
 <details><summary>Amendment history</summary>
 
@@ -2614,12 +2614,9 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 - (a) under the authority of a licence or a permit (whether granted before or after the importation of the goods), or a consent, to be granted by the chief executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the chief executive or other person granting the licence, permit, or consent; or
 - (b) on or subject to any other prescribed conditions.
 
-(5) An Order in Council made under subsection (2) shall,—
+(5) *\[Repealed\]*
 
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(6) The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+(6) *\[Repealed\]*
 
 (7) No goods otherwise dutiable are exempt from duty because their importation is unlawful.
 
@@ -2641,7 +2638,25 @@ This order expires on the close of 31 December 2016 except so far as it is expre
 - Section 54(1)(ab): inserted, on 7 November 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 54(1)(ac): inserted, on 7 November 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
 - Section 54(1A): inserted, on 9 October 2002, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/31-customs-and-excise-amendment-act-no-2-2002.md) of the Customs and Excise Amendment Act (No 2) 2002 (2002 No 31).
+- Section 54(5): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 54(6): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 54(9): inserted, on 7 November 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) of the Customs and Excise Amendment Act (No 2) 2015 (2015 No 100).
+
+</details>
+
+<a id="DLM6707602"></a>
+
+#### 54A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 54(2)](#DLM378460) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 54A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -2740,12 +2755,9 @@ This order expires on the close of 31 December 2016 except so far as it is expre
 - (a) under the authority of a licence, permit, or consent, to be granted by the chief executive or by any other person named in the Order in Council, on or subject to such terms or conditions (if any) not inconsistent with the provisions of the prohibition, as may be imposed by the chief executive or other person granting the licence, permit, or consent; or
 - (b) on or subject to any other prescribed conditions.
 
-(5) An Order in Council made under subsection (2) shall,—
+(5) *\[Repealed\]*
 
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(6) The expiry of an Order in Council under subsection (5) shall not affect the validity of any act done pursuant to or in accordance with the provisions of that Order in Council before the date on which the Order in Council expires in accordance with that subsection.
+(6) *\[Repealed\]*
 
 (7) No prohibition under this section applies to goods that are already loaded into the exporting craft at the time when the prohibition comes into force.
 
@@ -2775,6 +2787,24 @@ This order expires on the close of 31 December 2016 except so far as it is expre
 - Section 56(2I): inserted, on 6 March 2007, by [section 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(3)(b): amended, on 6 March 2007, by [section 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 56(4): amended, on 6 March 2007, by [section 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
+- Section 56(5): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 56(6): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6707611"></a>
+
+#### 56A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 56(2)](#DLM378465) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 56A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -3541,10 +3571,7 @@ where—
 
 *c* is the existing rate of duty in respect of the goods to which the order relates.
 
-(3A) If an Order in Council is made under subsection (1), changes the rates of excise duty and excise-equivalent duty for tobacco products, and comes into force on 1 January in 2013, 2014, 2015, or 2016, then despite subsections (1) to (3),—
-
-- (a) every new rate of excise duty or excise-equivalent duty that the Order in Council imposes on a tobacco product is calculated by adding 10% of the existing rate of duty on the product to the result achieved by applying the formula in subsection (3); and
-- (b) the Order in Council must be called (as the case requires) an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2012, 2013, 2014, or 2015.
+(3A) *\[Repealed\]*
 
 (4) In this section,—
 
@@ -3564,7 +3591,7 @@ where—
 - Section 79(2)(b): amended, on 6 March 2007, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(2)(c): amended, on 6 March 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3): amended, on 6 March 2007, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
-- Section 79(3A): inserted, on 24 October 2012, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
+- Section 79(3A): repealed, on 1 January 2016, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
 - Section 79(4): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -3585,21 +3612,13 @@ where—
 
 #### 79AB Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2013 to 2016
 
-(1) This section, in accordance with [section 76G(1)](#DLM2676028), amends the Excise and Excise-equivalent Duties Table.
-
-(2) A rate in that Table is amended by this section only if the rate is one that is—
-
-- (a) a rate of excise duty or excise-equivalent duty on a tobacco product (as defined in [section 79(4)](#DLM378630)); and
-- (b) in force immediately before 1 January in 2013, 2014, 2015, or 2016; and
-- (c) not changed on that date by an Order in Council made under [section 79(1) and (3A)](#DLM378630).
-
-(3) The rate is on that date replaced with a new rate calculated by adding to the rate an amount equal to 10% of the rate.
-
 <details><summary>Amendment history</summary>
 
-- Section 79AB: inserted, on 24 October 2012, by [section 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
+- Section 79AB: repealed, on 1 January 2016, by [section 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM5369556"></a>
 
@@ -3642,34 +3661,44 @@ where—
 
 <a id="DLM378651"></a>
 
-#### 80 Certain Orders in Council subject to confirmation
+#### 80 Orders are confirmable instruments
 
-(1) This section applies to the following Orders in Council:
+(1) This section applies to—
 
 - (a) an Order in Council made under [section 77(1)](#DLM378628); and
 - (b) an Order in Council made under [section 79(1)](#DLM378630); and
-- (ba) *\[Repealed\]*
 - (c) an Order in Council made under [section 79A(1)](#DLM378643) that has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)).
 
-(1A) An Order in Council to which this section applies must,—
+(2) The explanatory note of an Order in Council to which this section applies must indicate that—
 
-- (a) if made on or before 30 June in any year, expire on the close of 31 December of that year except so far as it is expressly confirmed by Act of Parliament passed during that year; and
-- (b) if made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
-
-(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1A), any duty collected under that Order in Council or provision shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
-
-(3) If the House of Representatives resolves that any Order in Council to which this section applies should be revoked or varied, it shall thereupon be revoked or varied in accordance with the terms of the resolution, and any duty collected thereunder in excess of the duty otherwise payable shall, so far as such resolution provides, be refunded.
-
-(4) The repeal of any Act of Parliament that expressly confirms pursuant to subsection (1A) any Orders in Council does not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 80(1): substituted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(1)(ba): repealed, on 1 January 2014, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/23-excise-and-excise-equivalent-duties-table-tobacco-products-amendment-act-2010.md) of the Excise and Excise-equivalent Duties Table (Tobacco Products) Amendment Act 2010 (2010 No 23).
-- Section 80(1A): inserted, on 1 August 2008, by [section 49(3)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(2): amended, on 1 August 2008, by [section 49(4)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(3): amended, on 1 August 2008, by [section 49(5)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313616) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 80(4): substituted, on 8 December 2009, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 80: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6707622"></a>
+
+#### 80A Orders may be revoked or varied by resolution of House of Representatives
+
+(1) This section applies to—
+
+- (a) an Order in Council made under [section 77(1)](#DLM378628); and
+- (b) an Order in Council made under [section 79(1)](#DLM378630); and
+- (c) an Order in Council made under [section 79A(1)](#DLM378643) that has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)).
+
+(2) If the House of Representatives resolves that an order to which this section applies should be revoked or varied,—
+
+- (a) the order must be treated as having been revoked or varied in accordance with the terms of the resolution; and
+- (b) any duty collected under the order in excess of the duty otherwise payable must, so far as that resolution provides, be refunded.
+
+<details><summary>Amendment history</summary>
+
+- Section 80A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -8157,7 +8186,7 @@ This Part shall apply to all forfeitures that arise under this Act.
   - (vi) [section 210](#DLM379588) (which relates to offences in relation to exportation of goods):
   - (vii) [section 211](#DLM379591) (which relates to defrauding the revenue of Customs):
   - (viii) [section 212](#DLM379592) (which relates to possession or custody of uncustomed goods or prohibited imports):
-  - (ix) [section 213](#DLM379593) (which relates to purchase, sale, exchange, etc of uncustomed goods or prohibited imports):
+  - (ix) [section 213](#DLM379593) (which relates to purchase, sale, exchange, etc, of uncustomed goods or prohibited imports):
   - (x) [section 214](#DLM379594) (which relates to possession or control of concealed goods):
 - (b) goods dealt with in contravention of [section 41](#DLM378413), [43](#DLM378416), [46](#DLM378421), or [47](#DLM378422):
 - (c) dutiable or prohibited goods found in the possession of any person who, when questioned under [section 145](#DLM378960) or [section 146](#DLM378965), denied or failed to disclose the possession of those goods:
@@ -10340,18 +10369,17 @@ Without limiting any other obligation imposed on the chief executive to give not
 
 <a id="DLM4421697"></a>
 
-#### 286B Regulations made under section 286A to be confirmed
+#### 286B Regulations are confirmable instruments
 
-(1) Any regulations made under [section 286A](#DLM4421696) and laid before the House of Representatives in accordance with the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) expire on the close of 31 December in the calendar year following the calendar year during which they were laid, except to the extent that they are expressly confirmed by an Act of Parliament passed before that date.
+The explanatory note of regulations made under [section 286A](#DLM4421696) must indicate that—
 
-(2) The validity of any regulations made under [section 286A](#DLM4421696) is not affected merely because of the repeal of an Act of Parliament confirming them.
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 286B: inserted, on 6 April 2012, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 286B(1): amended, on 24 June 2014, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
-- Section 286B(1): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 286B(2): amended, on 24 June 2014, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 286B: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -11566,7 +11594,7 @@ Where the value of the goods cannot be determined under [clause 1](#DLM380298) f
 
 #### 4 Fair market value
 
-(1) For the purposes of this section,—
+(1) For the purposes of this clause,—
 
 - (a) the expression **identical goods** means goods that are the same in all respects, including physical characteristics, quality, and reputation, as the goods being valued, except for minor differences (if any) in appearance that do not affect the value of the goods:
 - (b) the expression **similar goods** means goods that closely resemble the goods being valued in respect of component materials and parts and characteristics and are functionally and commercially interchangeable with the goods being valued, having regard to the quality and reputation of the goods being valued:
@@ -12792,6 +12820,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Customs and Excise Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) (2015 No 100)
 
