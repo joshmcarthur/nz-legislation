@@ -9,11 +9,19 @@ assent: "2014-06-06"
 
 # Food Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2014-06-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/32-food-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/32-food-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/32-food-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/32/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 January 2016
 
 **Assent:** 6 June 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for Primary Industries.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3803,21 +3811,19 @@ A dispute between a person and the chief executive about the person’s liabilit
 
 <a id="DLM2996324"></a>
 
-#### 214 Levy regulations to be confirmed
+#### 214 Levy regulations are confirmable instruments
 
-(1) Subsection (2) applies if, in any year, regulations imposing a levy have been made under this subpart on or after 1 January in any year and before 1 July in that year, and—
+The explanatory note of regulations made under [section 207](#DLM2996324) must indicate that—
 
-- (a) have not been revoked with effect on or before 1 July in the following year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 July in the following year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(2) Regulations described in subsection (1) are to be treated as having been revoked with the close of 30 June in the year after the year in which they were made unless confirmed by an Act of Parliament passed on or before that day.
+<details><summary>Amendment history</summary>
 
-(3) Subsection (4) applies if, in any year, regulations imposing a levy have been made under this subpart after 30 June in any year and on or before 31 December in that year, and—
+- Section 214: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
-- (a) have not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
-
-(4) Regulations described in subsection (3) are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made unless confirmed by an Act of Parliament passed on or before that day.
+</details>
 
 <a id="DLM2996325"></a>
 
@@ -10595,7 +10601,7 @@ In this schedule,—
 
 [Section 4A(5)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1100224): omit “Food Act 1981” and substitute “Food Act 2014” in each place.
 
-Section 4B(4) (as enacted by [section 16](11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014): omit and substitute:
+[Section 4B(4)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM6167400) (as enacted by [section 16](11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014): omit and substitute:
 
 > (4) In this section,—
 >
@@ -10638,13 +10644,9 @@ Section 4C(3) (as enacted by [section 18(1)](11-biosecurity-border-processingtra
 
 > **food control plan** has the meaning given to it in the Food Act 2014
 
-.
-
 Definition of **Food Act regime** in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515): repeal and substitute:
 
 > **Food Act regime** means the regime under the Food Act 2014
-
-.
 
 Definition of **food safety programme** in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515): repeal.
 
@@ -10652,13 +10654,9 @@ Definition of **Food Standards Code** in [section 4(1)](../1999/93-animal-produc
 
 > **Food Standards Code** has the same meaning as adopted joint food standard under the Food Act 2014
 
-.
-
 [Section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515): insert in its appropriate alphabetical order:
 
 > **national programme** has the meaning given to it in the Food Act 2014
-
-.
 
 Definition of **regulated animal product** in [section 4(1)](../1999/93-animal-products-act-1999.md#DLM33515): omit “Food Act 1981” and substitute “Food Act 2014”.
 
@@ -10666,9 +10664,7 @@ Definition of **regulated animal product** in [section 4(1)](../1999/93-animal-p
 
 > **risk-based measure** has the meaning given to it in the Food Act 2014
 
-.
-
-Section 6A(4) (as enacted by [section 16](11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014): omit and substitute:
+[Section 6A(4)](../1999/93-animal-products-act-1999.md#DLM6167700) (as enacted by [section 16](11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014): omit and substitute:
 
 > (4) In this section,—
 >
@@ -10811,8 +10807,6 @@ Section 6B(3) (as enacted by [section 18(2)](11-biosecurity-border-processingtra
 > - (xid) the Wine Act 2003:
 > - (xie) the Food Act 2014:
 
-.
-
 [Section 161(5)(e)](../1999/93-animal-products-act-1999.md#DLM36101): omit “safety programmes” and substitute “control plans”.
 
 [Section 161(5)](../1999/93-animal-products-act-1999.md#DLM36101): add:
@@ -10835,8 +10829,6 @@ Paragraph (g) of the definition of **other investigating authority** in [section
 
 > - (g) a food safety officer as defined in section 8(1) of the Food Act 2014:
 
-.
-
 <a id="DLM5434042"></a>
 
 #### [Crown Proceedings Act 1950](../1950/54-crown-proceedings-act-1950.md#DLM261466) (1950 No 54)
@@ -10856,7 +10848,7 @@ After subsection (4A), insert:
 
 #### [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (1996 No 27)
 
-Section 132B(1)(d) (as enacted by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014): omit “Food Act 1981” and substitute “Food Act 2014”.
+[Section 132B(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (as enacted by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014): omit “Food Act 1981” and substitute “Food Act 2014”.
 
 Paragraph (c)(i) of the definition of **Ministry-related border management function** in [section 282D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) (as enacted by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014): omit “Food Act 1981” and substitute “Food Act 2014”.
 
@@ -10930,8 +10922,6 @@ New section 152A: insert after [section 152](../2002/84-local-government-act-200
 
 > - (f) anything that is ordinarily used or represented for use as food or drink for human beings:
 
-.
-
 <a id="DLM6087123"></a>
 
 #### [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302) (2012 No 120)
@@ -10986,21 +10976,15 @@ New section 152A: insert after [section 152](../2002/84-local-government-act-200
 > - (d) it is produced from wine or partially fermented commodities; and
 > - (e) it has been processed in such a way that it is not wine or a wine product
 
-.
-
 [Section 4(1)](../2003/114-wine-act-2003.md#DLM222454): insert in their appropriate alphabetical order:
 
 > **food control plan** has the meaning given to it in the Food Act 2014
 >
 > **national programme** has the meaning given to it in the Food Act 2014
 
-.
-
 Definition of **Food Act regime** in [section 4(1)](../2003/114-wine-act-2003.md#DLM222454): repeal and substitute:
 
 > **Food Act regime** means the regime under the Food Act 2014
-
-.
 
 Definition of **food safety programme** in [section 4(1)](../2003/114-wine-act-2003.md#DLM222454): repeal.
 
@@ -11014,8 +10998,6 @@ Definition of **New Zealand food standard** in [section 4(1)](../2003/114-wine-a
 > - (b) it results from the processing of commodities without their undergoing fermentation; and
 > - (c) it is made by a winemaker; and
 > - (d) it is made at the place or area covered by the winemaker’s wine standards management plan or subject to an exemption under section 6 or 11 from the requirement to have such a plan
-
-.
 
 Definition of **wine product** in [section 4(1)](../2003/114-wine-act-2003.md#DLM222454): omit “Food Act 1981” and substitute “Food Act 2014”.
 
@@ -11095,8 +11077,6 @@ New heading and sections 15A to 15C: insert after [section 15](../2003/114-wine-
 >
 > 1999 No 93 s 34(3)
 
-.
-
 [Section 24](../2003/114-wine-act-2003.md#DLM222961): insert after subsection (4):
 
 > (4A) The operator of a registered wine standards management plan may suspend all or any operations under the plan for a minimum of 3 months and a maximum of 12 months.
@@ -11150,8 +11130,6 @@ Section 113B(3) (as enacted by [section 18(5)](11-biosecurity-border-processingt
 > - (ba) for the purposes of section 15B, specifying criteria for determining whether all or any class or classes of registered food control plans are to be subject to the verification regime of this Act or the Food Act 2014:
 > - (bb) for the purposes of section 15B, if it is appropriate to allow exemptions in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under this Act and the Food Act 2014, exempting persons from compliance with specified requirements imposed under either Act, or providing for their exemption, whether wholly, partly, or conditionally:
 > - (bc) for the purposes of section 15B, prescribing any other matters relating to the registration of food control plans as wine standards management plans:
-
-.
 
 <a id="DLM2996934"></a>
 
@@ -11231,24 +11209,20 @@ Definition of **food additive** in [regulation 6(2)](https://github.com/joshmcar
 
 Definition of **spirit dispenser** in [regulation 2](../../../secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md#DLM301532): omit “regulations 233 to 233H of the Food Regulations 1984” and substitute “an adopted joint food standard as defined in the Food Act 2014”.
 
-**Legislative history**
+**Reprints notes**
 
-2010-05-26 Introduction (Bill 160–1)
+### 1 General
 
-2010-07-22 First reading and referral to Primary Production Committee
+This is a reprint of the Food Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2010-12-16 Reported from Primary Production Committee (Bill 160–2)
+### 2 Legal status
 
-2013-07-02 Discharge of order of the day for second reading and referral to Primary Production Committee
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-05-02 Reported from Primary Production Committee (Bill 160–3)
+### 3 Editorial and format changes
 
-2014-05-13 Second reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-05-14 Committee of the whole House
+### 4 Amendments incorporated in this reprint
 
-2014-05-27 Third reading
-
-2014-06-06 Royal assent
-
-This Act is administered by the Ministry for Primary Industries.
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
