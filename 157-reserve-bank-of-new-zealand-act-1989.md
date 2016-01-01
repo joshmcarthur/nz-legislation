@@ -9,9 +9,9 @@ assent: "1989-12-20"
 
 # Reserve Bank of New Zealand Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/157/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 January 2016
 
 **Assent:** 20 December 1989
 
@@ -1281,8 +1281,8 @@ No person shall be appointed, or reappointed, to the office of non-executive dir
 (2) A chairperson holds that office for a term of 12 months unless he or she—
 
 - (a) resigns from that office; or
-  - (b) is removed from that office, at any time, by a majority vote of the non-executive directors; or
-  - (c) ceases to be a non-executive director.
+- (b) is removed from that office, at any time, by a majority vote of the non-executive directors; or
+- (c) ceases to be a non-executive director.
 
 (3) A chairperson whose term of office has expired—
 
@@ -2400,7 +2400,7 @@ the Bank shall confine its consideration to the following matters:
 
 <a id="DLM200390"></a>
 
-#### 81AA Further matters that maybe prescribed
+#### 81AA Further matters that may be prescribed
 
 (1) An Order in Council made under [section 81](#DLM200387) may, in addition to the matters referred to in section 81(3), require a registered bank to disclose information or data—
 
@@ -4776,16 +4776,36 @@ Except as otherwise provided in this Part, no registered bank, associated person
 
 (2) The regulations shall be laid before the House of Representatives within 12 sitting days after the date on which they are made if the House of Representatives is then in session, and, if not, shall be laid before the House of Representatives within 12 days after the commencement of the next ensuing session.
 
-(3) Regulations laid before the House of Representatives in any session pursuant to subsection (2) shall expire on the close of the earlier of—
+(3) *\[Repealed\]*
 
-- (a) the end of the session in which the regulations are made:
-- (b) the end of the calendar year following the year in which the regulations were made—
-
-unless the regulations are expressly validated or confirmed by an Act of Parliament passed before they expire.
-
-(4) Unless otherwise provided, the repeal of any Act passed pursuant to subsection (3) shall not, of itself, affect the validity of any regulations validated or confirmed by the Act repealed.
+(4) *\[Repealed\]*
 
 1964 No 134 s 38AM; 1986 No 131 s 10
+
+<details><summary>Amendment history</summary>
+
+- Section 152(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 152(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6711203"></a>
+
+#### 152A Regulations are confirmable instruments
+
+(1) This section applies to regulations made under both of [sections 152](#DLM201544) and [173](#DLM202409), but only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](#DLM200324).
+
+(2) The explanatory note of the regulations must indicate that—
+
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 152A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 <a id="DLM201545"></a>
 
@@ -7947,11 +7967,15 @@ The provisions of sections 40 to 45 and section 46 of the Reserve Bank of New Ze
 
 see section 1(2)
 
+<a id="LMS40437"></a>
+
 #### 1 Short Title and commencement
 
 (1) This Act may be cited as the [Reserve Bank of New Zealand Amendment Act 1993](../1993/118-reserve-bank-of-new-zealand-amendment-act-1993.md#DLM327468), and shall be read together with and deemed part of the Reserve Bank of New Zealand Act 1989 (hereinafter referred to as “the principal Act”).
 
 (2) This Act shall come into force on 1 July 1994.
+
+<a id="LMS40438"></a>
 
 #### 5 Transitional provisions
 
@@ -7972,23 +7996,33 @@ and, in any such case, sections 308 (except subsection (1)(d)), 309 to 311C, and
 
 see section 2
 
+<a id="LMS40439"></a>
+
 #### 1 Title
 
 (1) This Act is the [Reserve Bank of New Zealand Amendment Act 2003](../2003/46-reserve-bank-of-new-zealand-amendment-act-2003.md#DLM201751).
 
 (2) In this Act, the Reserve Bank of New Zealand Act 1989 is called “the principal Act”.
 
+<a id="LMS40440"></a>
+
 #### 2 Commencement
 
 This Act comes into force on the day after the date on which it receives the Royal assent.
+
+<a id="LMS40445"></a>
 
 ## Part 3 Miscellaneous
 
 ### Transitional provisions
 
+<a id="LMS40442"></a>
+
 #### 50 Savings relating to authorisations or consents under Part 4 of principal Act
 
 Any authorisations or consents relating to the use of a restricted word that were granted under section 65 of the principal Act before the commencement of this Act remain in force.
+
+<a id="LMS40443"></a>
 
 #### 51 Temporary exemption from Part 4 of principal Act
 
@@ -7998,6 +8032,8 @@ Any authorisations or consents relating to the use of a restricted word that wer
 - (b) after the commencement of this Act, can no longer lawfully use that name or title.
 
 (2) A person to whom this section applies may, despite anything in Part 4 of the principal Act, continue to use that name or title for a period of 6 months commencing on the date of commencement of this Act.
+
+<a id="LMS40444"></a>
 
 #### 52 Existing applications
 
@@ -8009,19 +8045,29 @@ An application for registration as a registered bank under the principal Act tha
 
 see section 2
 
+<a id="LMS40446"></a>
+
 #### 1 Title
 
 This Act is the [Reserve Bank of New Zealand (Covered Bonds) Amendment Act 2013](../2013/103-reserve-bank-of-new-zealand-covered-bonds-amendment-act-2013.md#DLM4456802).
+
+<a id="LMS40447"></a>
 
 #### 2 Commencement
 
 This Act comes into force on the 7th day after the date on which it receives the Royal assent.
 
+<a id="LMS40448"></a>
+
 #### 3 Principal Act
 
 This Act amends the Reserve Bank of New Zealand Act 1989 (the **principal Act**).
 
+<a id="LMS40451"></a>
+
 ## Part 2 Transitional provisions and amendments to other Acts
+
+<a id="LMS40450"></a>
 
 #### 11 Transitional provisions
 
@@ -8054,6 +8100,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
