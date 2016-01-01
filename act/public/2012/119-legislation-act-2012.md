@@ -9,9 +9,9 @@ assent: "2012-12-11"
 
 # Legislation Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2014-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/119-legislation-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/119-legislation-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/119/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2014
+**Version as at:** 1 January 2016
 
 **Assent:** 11 December 2012
 
@@ -46,8 +46,8 @@ This Act is the Legislation Act 2012.
 
 <details><summary>Amendment history</summary>
 
-- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and the Schedule (except the item relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the [Legislation Act Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) (SR 2013/242).
-- Section 2(2)(a): the item relating to the Biosecurity Act 1993 in the Schedule brought into force, on 1 February 2014, by the [Legislation Act Commencement Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) (SR 2013/479).
+- Section 2(2)(a): subparts 1 and 2 of Part 2, Part 3, section 77(2), (3), (4), (6), and (7), and Schedule 1 (except the item relating to the Biosecurity Act 1993) brought into force, on 5 August 2013, by the [Legislation Act Commencement Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/242-legislation-act-commencement-order-2013.md) (SR 2013/242).
+- Section 2(2)(a): the item relating to the Biosecurity Act 1993 in Schedule 1 brought into force, on 1 February 2014, by the [Legislation Act Commencement Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) (SR 2013/479).
 
 </details>
 
@@ -61,7 +61,7 @@ This Act is the Legislation Act 2012.
 
 The purposes of this Act are—
 
-- (a) to bring together in this Act the main provisions of New Zealand legislation that relate to the drafting, publication, and reprinting of legislation, and the disallowing of instruments:
+- (a) to bring together in this Act the main provisions of New Zealand legislation that relate to the drafting, publication, and reprinting of legislation, and the disallowing and confirming of instruments:
 - (b) to provide for electronic and printed copies of Acts and legislative instruments to be published:
 - (c) to provide for official versions of Acts and legislative instruments to be published in electronic form:
 - (d) to facilitate the production of up-to-date reprints that are modernised and made consistent with current drafting practice concerning their mode of expression, style, and format:
@@ -73,6 +73,12 @@ The purposes of this Act are—
 - (f) to enable certain kinds of subordinate legislation to incorporate material by reference in reliance on this Act, subject to compliance with consultation and other requirements:
 - (g) to replace the [Statutes Drafting and Compilation Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) with modern legislation that continues the Parliamentary Counsel Office as a separate statutory office and facilitates the drafting and publishing of high-quality legislation.
 
+<details><summary>Amendment history</summary>
+
+- Section 3(a): amended, on 1 January 2016, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
 <a id="DLM2997673"></a>
 
 #### 4 Interpretation
@@ -80,6 +86,10 @@ The purposes of this Act are—
 In this Act, unless the context otherwise requires,—
 
 **Chief Parliamentary Counsel** means the person who for the time being holds that office under [section 66](#DLM2998622)
+
+**confirmable instrument** has the meaning given to it by [section 47B](#DLM6705124)
+
+**deadline**, for a confirmable instrument, means the time when (if no exception in [section 47C(2)](#DLM6705127) applies) the instrument is revoked by section 47C(1)(a) or (b)
 
 **disallowable instrument** has the meaning given to it by [section 38](#DLM2998567)
 
@@ -111,6 +121,25 @@ In this Act, unless the context otherwise requires,—
 - (b) is published under this Act.
 
 1989 No 142 [ss 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md), [16B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **confirmable instrument**: inserted, on 1 January 2016, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 4 **deadline**: inserted, on 1 January 2016, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705112"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6706147) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 1 January 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 <a id="DLM2997692"></a>
 
@@ -691,7 +720,13 @@ In this subpart, unless the context otherwise requires,—
 
 <a id="DLM2998557"></a>
 
-## Part 3 Subordinate legislation: Disallowable instruments and incorporation of material by reference
+## Part 3 Subordinate legislation: Disallowable instruments, confirmable instruments, and incorporation of material by reference
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: amended, on 1 January 2016, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 <a id="DLM2998558"></a>
 
@@ -705,8 +740,6 @@ In this subpart, unless the context otherwise requires,—
 
 In this subpart, unless the context otherwise requires,—
 
-**confirmation provision**, in relation to an instrument made under an enactment, means an enactment that provides that the instrument lapses, expires, or is revoked at a stated time unless the instrument is confirmed, confirmed and validated, or validated by an Act passed or enacted before that time
-
 **obligations** includes—
 
 - (a) duties or liabilities:
@@ -717,6 +750,12 @@ In this subpart, unless the context otherwise requires,—
 
 - (a) benefits, entitlements, interests, powers, or privileges:
 - (b) eligibility for rights, benefits, entitlements, interests, powers, or privileges.
+
+<details><summary>Amendment history</summary>
+
+- Section 37 **confirmation provision**: repealed, on 1 January 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 <a id="DLM2998567"></a>
 
@@ -755,7 +794,7 @@ In this subpart, unless the context otherwise requires,—
 (3) In applying subsection (1), the following must be disregarded:
 
 - (a) the description, form, and maker of the instrument:
-- (b) whether a confirmation provision applies to 1 or more of its provisions:
+- (b) whether all or a portion of the instrument makes it a confirmable instrument:
 - (c) whether it also contains provisions that are administrative.
 
 (4) An instrument does not have a significant legislative effect if it explains or interprets rights or obligations in a non-binding way, as long as the instrument does not do anything else that would bring it within subsection (1).
@@ -763,6 +802,12 @@ In this subpart, unless the context otherwise requires,—
 (5) An instrument that is made in the exercise of a statutory power and imposes obligations in an individual case does not determine or alter the content of the law just because the statutory power applies generally or to a class of persons.
 
 Legislative Instruments Act 2003 ss 4–11 (Aust)
+
+<details><summary>Amendment history</summary>
+
+- Section 39(3)(b): replaced, on 1 January 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 <a id="DLM2998571"></a>
 
@@ -846,13 +891,25 @@ An instrument that determines or alters the temporal application of rights or ob
 
 #### 45 Effect of disallowance on enactment amended, repealed, or revoked by disallowed instrument
 
-(1) This section applies if the disallowed instrument or provisions amended any Act or instrument or repealed any Act or revoked any instrument.
+(1) This section applies if some or all provisions of a disallowable instrument—
 
-(2) When this section applies, the disallowance of the instrument or provisions has the effect of restoring or reviving the Act or instrument, as it was immediately before it was amended, repealed, or revoked, as if the disallowed instrument or provisions had not been made.
+- (a) amend an Act or instrument, repeal an Act, or revoke an instrument; and
+- (b) are provisions that are later disallowed under [section 42](#DLM2998575) or [43](#DLM2998576).
 
-(3) The restoration or revival of an Act or instrument under subsection (2) takes effect on the day on which the instrument or provisions by which it was amended, repealed, or revoked ceased to have effect.
+(2) The Act or instrument is restored or revived—
+
+- (a) as it was immediately before it was amended, repealed, or revoked by the disallowed provisions; and
+- (b) with effect from when the disallowed provisions cease to have effect.
+
+(3) This section alters an outcome under [section 17(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (*see* [section 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of that Act).
 
 1989 No 143 [s 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 45: replaced, on 1 January 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 ### Amendment or substitution of instrument by House of Representatives
 
@@ -899,6 +956,223 @@ An instrument that determines or alters the temporal application of rights or ob
 (5) The Chief Parliamentary Counsel must arrange for every notice forwarded under subsection (2) to be published under [section 6](#DLM2997696) as if it were a legislative instrument.
 
 1989 No 143 [s 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md)
+
+<a id="DLM6705122"></a>
+
+### Subpart 1A Confirmable instruments
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1A: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705123"></a>
+
+#### 47A Overview
+
+(1) This subpart ensures some instruments are revoked by this Act at a deadline unless earlier confirmed by an Act of Parliament.
+
+(2) The instruments are made under the section or sections listed in [Schedule 2](#DLM6706164) (*see* [section 47B](#DLM6705124)).
+
+(3) The deadline differs depending on whether the instrument is made in the first or second half of a year (*see* [section 47C](#DLM6705127)).
+
+(4) If the instrument is one of a subset of confirmable instruments called annual confirmable instruments, and has been revoked before the deadline, then it is invalid for its past operation unless confirmed by an Act (*see* [sections 47B](#DLM6705124) and [47D](#DLM6705132)).
+
+(5) Revocation by this Act of the instrument generally does not affect the validity of acts done under it before it is revoked (*see* [section 47F](#DLM6705134)).
+
+(6) Amendments, revocations, or repeals effected by the instrument are undone with effect from when the instrument is revoked by this Act (*see* [section 47G](#DLM6705135)).
+
+(7) Any duties, levies, or road user charges collected under the instrument must, with some exceptions, be refunded if the instrument is later revoked by this Act (*see* [sections 47H](#DLM6705136) and [47I](#DLM6705137)).
+
+(8) This section is only a general guide to this subpart, which replaces and standardises former inconsistent confirmation provisions in the Acts listed in [Schedule 2](#DLM6706164).
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705124"></a>
+
+#### 47B Confirmable instruments, etc, defined
+
+(1) An instrument made under an enactment is a **confirmable instrument** for the purposes of this Act if all or a portion of the instrument—
+
+- (a) is made under the empowering section or sections in a row of the table in [Schedule 2](#DLM6706164); and
+- (b) complies with any restriction in that row.
+
+(2) A confirmable instrument is an **annual confirmable instrument** for the purposes of this Act if all or a portion of the instrument is made under all or any of the following sections:
+
+- (a) [section 15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) of the New Zealand Superannuation and Retirement Income Act 2001:
+- (b) [section 30(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268) of the New Zealand Superannuation and Retirement Income Act 2001:
+- (c) [section 61H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) of the Social Security Act 1964:
+- (d) [section 61HA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) of the Social Security Act 1964:
+- (e) [section 61I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964:
+- (f) [section 190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) of the Veterans’ Support Act 2014.
+
+<details><summary>Amendment history</summary>
+
+- Section 47B: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705127"></a>
+
+#### 47C Instruments revoked unless confirmed
+
+(1) A confirmable instrument is revoked at the following applicable deadline:
+
+- (a) if it is made during the first half of a year, it is revoked at the middle of the next year:
+- (b) if it is made during the second half of a year, it is revoked at the end of the next year.
+
+(2) However, a confirmable instrument is not revoked by subsection (1)(a) or (b) so far as it—
+
+- (a) has been revoked, or expires, with effect before or on the deadline; or
+- (b) has ceased, or will cease, to have effect before or on the deadline by virtue of [subpart 1](#DLM2998558) of Part 3 (disallowable instruments); or
+- (c) has before or on the deadline been confirmed by an Act of Parliament.
+
+(3) In this section,—
+
+- (a) the **first half of a year** means the period that starts on 1 January and ends with the close of 30 June in the year; and
+- (b) the **second half of a year** means the period that starts on 1 July and ends with the close of 31 December in the year; and
+- (c) the **middle of the next year** means the close of 30 June in the next year; and
+- (d) the **end of the next year** means the close of 31 December in the next year.
+
+1990 No 127 [s 12](../1990/127-commodity-levies-act-1990.md#DLM227337); 1993 No 95 [ss 100S](../1993/95-biosecurity-act-1993.md#DLM4758121), [100ZH](../1993/95-biosecurity-act-1993.md#DLM4758154), [138](../1993/95-biosecurity-act-1993.md#DLM316375), [151](../1993/95-biosecurity-act-1993.md#DLM316707); 2011 No 81 [s 387(3)](../2011/81-criminal-procedure-act-2011.md#DLM3360606); 2012 No 1 [s 85(4)](1-road-user-charges-act-2012.md#DLM3395071); 2014 No 32 [s 214](../2014/32-food-act-2014.md#DLM2996324)
+
+<details><summary>Amendment history</summary>
+
+- Section 47C: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705132"></a>
+
+#### 47D Operation of annual instruments invalid if revoked before, and not confirmed by, deadline
+
+(1) This section applies to an annual confirmable instrument so far as it—
+
+- (a) has been revoked with effect before or on the deadline; and
+- (b) is therefore under [section 47C(2)(a)](#DLM6705127) not revoked by section 47C(1)(a) or (b).
+
+(2) The instrument is, after the deadline, taken to have been invalid in respect of the period for which it purported to have effect.
+
+(3) Subsection (2) does not apply so far as the instrument has before or on the deadline been confirmed by an Act of Parliament.
+
+1964 No 136 [ss 61H(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61HA(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), [61I(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 2001 No 84 [ss 15(5)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207), [30(5)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268); 2014 No 56 [s 190(5)](../2014/56-veterans-support-act-2014.md#DLM5538047)
+
+<details><summary>Amendment history</summary>
+
+- Section 47D: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705133"></a>
+
+#### 47E How instrument is confirmed by Act
+
+(1) A confirmable instrument is for the purposes of this subpart confirmed by an Act of Parliament—
+
+- (a) only if the Act contains a provision to the effect that the instrument is confirmed; and
+- (b) only on and after that provision’s commencement.
+
+(2) The later repeal of the Act or provision does not affect the confirmation of the instrument (in line with [section 17(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999).
+
+1964 No 136 [s 61H(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md); 1996 No 27 [s 286B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); 2012 No 1 [s 85(6)](1-road-user-charges-act-2012.md#DLM3395071)
+
+<details><summary>Amendment history</summary>
+
+- Section 47E: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705134"></a>
+
+#### 47F Effect of revocation: general
+
+(1) This section applies to the revocation by [section 47C(1)(a) or (b)](#DLM6705127) of an instrument.
+
+(2) That revocation does not affect the previous operation of the instrument or anything done or suffered under it (in line with [section 17(1)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999).
+
+(3) This section is subject to [section 47H](#DLM6705136).
+
+<details><summary>Amendment history</summary>
+
+- Section 47F: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705135"></a>
+
+#### 47G Effect of revocation: amendments, etc
+
+(1) This section applies if a confirmable instrument—
+
+- (a) amends an Act or instrument, repeals an Act, or revokes an instrument; and
+- (b) is later revoked by [section 47C(1)(a) or (b)](#DLM6705127).
+
+(2) The Act or instrument is restored or revived—
+
+- (a) as it was immediately before it was amended, repealed, or revoked by the confirmable instrument; and
+- (b) with effect from when the confirmable instrument is later revoked by [section 47C(1)(a) or (b)](#DLM6705127).
+
+(3) This section alters an outcome under [section 17(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 (*see* [section 4(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of that Act).
+
+<details><summary>Amendment history</summary>
+
+- Section 47G: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705136"></a>
+
+#### 47H Effect of revocation: duties, levies, or charges
+
+(1) This section applies if the effect of the instrument revoked by [section 47C(1)(a) or (b)](#DLM6705127) is to impose, or vary, any duties, levies, or road user charges.
+
+(2) Any duties, levies, or road user charges collected under the instrument (or, if the effect of the instrument is to vary any duties, levies, or road user charges, any duties, levies, or road user charges collected after the variation takes effect) must, unless an Act of Parliament provides otherwise, be refunded.
+
+(3) This section is subject to [section 47I](#DLM6705137).
+
+1988 No 155 [s 11(2)](../1988/155-tariff-act-1988.md#DLM137092); 1996 No 27 [s 80(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md); 2012 No 1 [s 85(5)](1-road-user-charges-act-2012.md#DLM3395071)
+
+<details><summary>Amendment history</summary>
+
+- Section 47H: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6705137"></a>
+
+#### 47I Effect of revocation: exceptions to section 47H
+
+(1) [Section 47H(2)](#DLM6705136) does not limit or affect [section 42C(3) and (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990 (which indicates how levies imposed or increased or decreased by civil aviation safety levy orders are affected by those orders being revoked by [section 47C(1)(a) or (b)](#DLM6705127) of this Act).
+
+(2) [Section 47H(2)](#DLM6705136) does not apply to energy resources levy rate orders revoked, and the levy rate specified in those orders remains valid in respect of the period before their revocation, by [section 47C(1)(a) or (b)](#DLM6705127).
+
+(3) [Section 47H(2)](#DLM6705136) does not limit or affect [section 270(4) to (6)](../1998/110-land-transport-act-1998.md#DLM2214276) of the Land Transport Act 1998 (which indicates how fees or charges prescribed by land transport fees or charges regulations are affected by those regulations being revoked by [section 47C(1)(a) or (b)](#DLM6705127) of this Act).
+
+(4) [Section 47H(2)](#DLM6705136) does not apply to waste minimisation levy rate regulations revoked, and the levy rate specified in those regulations remains valid in respect of the period before their revocation, by [section 47C(1)(a) or (b)](#DLM6705127).
+
+(5) In this section,—
+
+**civil aviation safety levy orders** means orders under [section 42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990
+
+**energy resources levy rate orders** means orders under [section 5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) of the Energy Resources Levy Act 1976
+
+**land transport fees or charges regulations** means regulations—
+
+- (a) made under [section 269](../1998/110-land-transport-act-1998.md#DLM2214275) or [269A](../1998/110-land-transport-act-1998.md#DLM6087601) of the Land Transport Act 1998; and
+- (b) prescribing fees or charges
+
+**waste minimisation levy rate regulations** means regulations made under [section 41(1)(e)](../2008/89-waste-minimisation-act-2008.md#DLM1154618) of the Waste Minimisation Act 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 47I: inserted, on 1 January 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
 
 <a id="DLM2998584"></a>
 
@@ -1350,8 +1624,6 @@ The Chief Parliamentary Counsel must put in place a procedure that provides for�
 
 > - (e) an instrument that is a legislative instrument or a disallowable instrument for the purposes of the Legislation Act 2012:
 
-.
-
 (5) The repeal of the [Statutes Drafting and Compilation Act 1920](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1920/46-statutes-drafting-and-compilation-act-1920.md) by subsection (1) does not affect the application of [section 59](../1994/143-copyright-act-1994.md#DLM345993) of the Copyright Act 1994 to the PCO.
 
 (6) Despite the repeal of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) by subsection (2),—
@@ -1433,9 +1705,47 @@ refer to section 77(4). Replace date above if this comes into force earlier by O
 
 (4) It is sufficient compliance with [section 12(2)(d)](#DLM2998505) if a notice published under that section gives an instrument’s number in the annual regulations series continued under subsection (2).
 
+<a id="DLM6706147"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#DLM6705112)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 January 2016, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6706148"></a>
+
+#### 1 Confirmable instruments made or presented 1 July 2015 to 31 December 2015
+
+(1) [Sections 47C](#DLM6705127) and [47D](#DLM6705132) apply to a confirmable instrument (as defined in [section 47B](#DLM6705124)) that—
+
+- (a) is made, or presented to the House of Representatives, after 30 June 2015 and before 1 January 2016; and
+- (b) is an instrument of a kind covered by a former confirmation provision; and
+- (c) would if that provision were not repealed on 1 January 2016 have under that provision lapsed at a time (being a time after 31 December 2015 and stated in that provision) if not earlier confirmed by an Act of Parliament.
+
+(2) In this clause,—
+
+**confirmation provision**, in relation to an instrument made under an enactment, means an enactment that provides that the instrument lapses, expires, is revoked, or is deemed to have been revoked at a stated time unless the instrument is confirmed by an Act passed or enacted before that time
+
+**confirmed** includes—
+
+- (a) confirmed and validated; or
+- (b) validated
+
+**former confirmation provision** means a confirmation provision that is repealed or replaced—
+
+- (a) on 1 January 2016; and
+- (b) by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) and [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015
+
+**lapsed** means lapsed, expired, been revoked, or been deemed to have been revoked.
+
 <a id="DLM2998636"></a>
 
-## Schedule Consequential amendments to Acts
+## Schedule 1 Consequential amendments to Acts
 
 [s 77(3)](#DLM2998633)
 
@@ -1958,15 +2268,11 @@ Definition of **government department** in [section 2(1)](../1994/143-copyright-
 
 > - (e) the Parliamentary Counsel Office
 
-.
-
 Paragraph (d) of the definition of **Office of Parliament** in [section 2(1)](../1994/143-copyright-act-1994.md#DLM345639): repeal.
 
 Definition of **regulations** in [section 2(1)](../1994/143-copyright-act-1994.md#DLM345639): repeal and substitute:
 
 > **regulations** includes instruments published under Part 2 of the Legislation Act 2012 or under any corresponding former enactment
-
-.
 
 <a id="DLM2998682"></a>
 
@@ -2769,8 +3075,6 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 > - (ii) any legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council; and
 
-.
-
 [Section 56(2](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123613)): repeal and substitute:
 
 > (2) An Order in Council made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
@@ -2794,7 +3098,7 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 
 #### [Maori Land Amendment and Maori Land Claims Adjustment Act 1926](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202921) (1926 No 64)
 
-[Section 14(12](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952)): repeal and substitute:
+[Section 14(12)](../1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702): repeal and substitute:
 
 > (12) A notice made under subsection (11) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
 
@@ -2817,8 +3121,6 @@ Paragraph (a)(ii) of the definition of **enactment** in [section 2](../1987/174-
 [Section 78(7)(a)](../2004/16-maritime-security-act-2004.md#DLM241880): repeal and substitute:
 
 > - (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act; and
-
-.
 
 <a id="DLM2998757"></a>
 
@@ -3048,8 +3350,6 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 
 > - (b) any legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council
 
-.
-
 [Section 49(2)](../1982/156-official-information-act-1982.md#DLM65914): repeal and substitute:
 
 > (2) An order made under subsection (1) is a legislative instrument and a disallowable instrument for the purposes of the Legislation Act 2012 and must be presented to the House of Representatives under section 41 of that Act.
@@ -3135,8 +3435,6 @@ Paragraph (b) of the definition of **enactment** in [section 2(1)](../1982/156-o
 Paragraph (b) of the definition of **enactment** in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): repeal and substitute:
 
 > - (b) any legislative instrument within the meaning of the Legislation Act 2012 made by Order in Council
-
-.
 
 [Section 7(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): omit “regulations within the meaning of the Regulations (Disallowance) Act 1989” and substitute “legislative instrument within the meaning of the Legislation Act 2012”.
 
@@ -3280,8 +3578,6 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 > - (a) rules are neither legislative instruments nor disallowable instruments for the purposes of the Legislation Act 2012 (and do not have to be presented to the House of Representatives under section 41 of that Act); and
 
-.
-
 [Section 157G(1](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351)): omit “, by notice in the *Gazette*,”.
 
 [Section 157G(5) to (7)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM1607351): repeal and substitute:
@@ -3389,14 +3685,10 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 > - (c) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012; and
 > - (ca) must be presented to the House of Representatives under section 41 of that Act; and
 
-.
-
 [Section 36K(4)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): repeal and substitute:
 
 > - (b) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012; and
 > - (ba) must be presented to the House of Representatives under section 41 of that Act; and
-
-.
 
 [Section 36O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/234-securities-amendment-act-1988.md): repeal and substitute:
 
@@ -3438,8 +3730,6 @@ Paragraph (b) of the definition of **enactment** in [section 2](https://github.c
 
 > - (a) is a disallowable instrument, but not a legislative instrument, for the purposes of the Legislation Act 2012; and
 > - (b) must be presented to the House of Representatives under section 41 of that Act; and
-
-.
 
 <a id="DLM4803733"></a>
 
@@ -3736,11 +4026,82 @@ New section 45A: insert after [section 45](../1993/107-takeovers-act-1993.md#DLM
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 5 December 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) of the Legislation Amendment Act 2013 (2013 No 122).
-- Schedule: amended, on 5 December 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) of the Legislation Amendment Act 2013 (2013 No 122).
-- Schedule: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Schedule 1: amended, on 5 December 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) of the Legislation Amendment Act 2013 (2013 No 122).
+- Schedule 1: amended, on 5 December 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/122-legislation-amendment-act-2013.md) of the Legislation Amendment Act 2013 (2013 No 122).
+- Schedule 1: amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
 </details>
+
+<a id="DLM6706164"></a>
+
+## Schedule 2 Confirmable instruments
+
+[ss 4](#DLM2997673), [47A](#DLM6705123), [47B](#DLM6705124)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2: inserted, on 1 January 2016, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+| **Act** | **Empowering section(s) and**<br> **restriction (if any)** |
+| --- | --- |
+| Agricultural Compounds and Veterinary Medicines Act 1997 | [81E](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM1103801) |
+| Animal Products Act 1999 | [118](../1999/93-animal-products-act-1999.md#DLM35725) |
+| Antarctica (Environmental Protection) Act 1994 | [55(2)](../1994/119-antarctica-environmental-protection-act-1994.md#DLM343622) |
+| Arms Act 1983 | [74A(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Arms Act 1983 | [74A(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Arms Act 1983 | [74A(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/44-arms-act-1983.md) |
+| Biosecurity Act 1993 | [100L](../1993/95-biosecurity-act-1993.md#DLM4758114) |
+| Biosecurity Act 1993 | [100ZB](../1993/95-biosecurity-act-1993.md#DLM4758148) |
+| Biosecurity Act 1993 | [137](../1993/95-biosecurity-act-1993.md#DLM316373) |
+| Biosecurity Act 1993 | [150](../1993/95-biosecurity-act-1993.md#DLM316704) |
+| Civil Aviation Act 1990 | [42A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) |
+| Climate Change Response Act 2002 | [162(1)](../2002/40-climate-change-response-act-2002.md#DLM1662739) |
+| Climate Change Response Act 2002 | [202(1)](../2002/40-climate-change-response-act-2002.md#DLM1662808) |
+| Commodity Levies Act 1990 | [4](../1990/127-commodity-levies-act-1990.md#DLM227326) (apart from, or with, [section 305](../1996/88-fisheries-act-1996.md#DLM399938) of the Fisheries Act 1996, or section [111](../2003/114-wine-act-2003.md#DLM223266) of the Wine Act 2003) |
+| Criminal Procedure Act 2011 | [387(1)(i)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |
+| Criminal Procedure Act 2011 | [387(1)(j)](../2011/81-criminal-procedure-act-2011.md#DLM3360606) |
+| Customs and Excise Act 1996 | [54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Customs and Excise Act 1996 | [56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Customs and Excise Act 1996 | [77(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Customs and Excise Act 1996 | [79(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Customs and Excise Act 1996 | [79A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md)—restriction: only if the order has the effect of increasing the rates of excise duty or excise-equivalent duty on motor spirits (as defined in section 79A(2)) |
+| Customs and Excise Act 1996 | [286A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) |
+| Education Act 1989 | [2(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
+| Education Act 1989 | [159(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) |
+| Electronic Transactions Act 2002 | [14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md)—restriction: only if the order makes an addition to the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) |
+| Energy (Fuels, Levies, and References) Act 1989 | [33(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM195049) |
+| Energy Resources Levy Act 1976 | [5(1)](../1976/71-energy-resources-levy-act-1976.md#DLM439852) |
+| Fisheries Act 1996 | [74(7)](../1996/88-fisheries-act-1996.md#DLM396517) |
+| Food Act 2014 | [207](../2014/32-food-act-2014.md#DLM2996317) |
+| Forests Act 1949 | [67ZM](../1949/19-forests-act-1949.md#DLM257145) |
+| Gambling Act 2003 | [319(1)](../2003/51-gambling-act-2003.md#DLM210257) |
+| Industry Training and Apprenticeships Act 1992 | [26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) |
+| KiwiSaver Act 2006 | [65(1)](../2006/40-kiwisaver-act-2006.md#DLM379039) |
+| Land Transport Act 1998 | [269](../1998/110-land-transport-act-1998.md#DLM2214275) and [270](../1998/110-land-transport-act-1998.md#DLM2214276)—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Land Transport Act 1998 | [269A](../1998/110-land-transport-act-1998.md#DLM6087601) and [270](../1998/110-land-transport-act-1998.md#DLM2214276)—restriction: only if the regulations prescribe fees or charges that are identified or to be treated as land transport revenue for the purposes of the [Land Transport Management Act 2003](../2003/118-land-transport-management-act-2003.md#DLM226229) |
+| Maritime Security Act 2004 | [78(4)(b)](../2004/16-maritime-security-act-2004.md#DLM241880) |
+| National Animal Identification and Tracing Act 2012 | [62](2-national-animal-identification-and-tracing-act-2012.md#DLM3331503) |
+| National Animal Identification and Tracing Act 2012 | [67(2)](2-national-animal-identification-and-tracing-act-2012.md#DLM3430562) |
+| New Zealand Superannuation and Retirement Income Act 2001 | [15(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114207) |
+| New Zealand Superannuation and Retirement Income Act 2001 | [30(2)](../2001/84-new-zealand-superannuation-act-2001.md#DLM114268) |
+| Parental Leave and Employment Protection Act 1987 | [71O](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121728) and [73(1)(ad)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) |
+| Parental Leave and Employment Protection Act 1987 | [73(1)(ae)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) |
+| Petroleum Demand Restraint Act 1981 | [4(1)](../1981/12-petroleum-demand-restraint-act-1981.md#DLM44028) |
+| Policing Act 2008 | [27(1)](../2008/72-policing-act-2008.md#DLM1102211) |
+| Primary Products Marketing Act 1953 | [3(1)](../1953/10-primary-products-marketing-act-1953.md#DLM276340) |
+| Reserve Bank of New Zealand Act 1989 | [152](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM201544) and [173](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202409)—restriction: only if the regulations confer on the Bank, or a statutory manager of a registered bank, ancillary or additional powers necessary or desirable for the purposes of [Part 5](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM200324) |
+| Road User Charges Act 2012 | [85(1)](1-road-user-charges-act-2012.md#DLM3395071) |
+| Social Security Act 1964 | [61H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) |
+| Social Security Act 1964 | [61HA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) (apart from, or with, [cl 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of Schedule 32) |
+| Social Security Act 1964 | [61I(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) |
+| Tariff Act 1988 | [9](../1988/155-tariff-act-1988.md#DLM137087) |
+| Tax Administration Act 1994 | [225B(1)(a)](../1994/166-tax-administration-act-1994.md#DLM1265215) |
+| Tax Administration Act 1994 | [225B(1)(b)](../1994/166-tax-administration-act-1994.md#DLM1265215) |
+| Veterans' Support Act 2014 | [190(2)](../2014/56-veterans-support-act-2014.md#DLM5538047) |
+| Waste Minimisation Act 2008 | [41(1)(e)](../2008/89-waste-minimisation-act-2008.md#DLM1154618) |
+| Wine Act 2003 | [89](../2003/114-wine-act-2003.md#DLM223241) |
 
 **Reprints notes**
 
@@ -3757,6 +4118,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](#DLM2998532) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Legislation (Confirmable Instruments) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) (2015 No 120)
 
 [Legislation Act Commencement Order (No 2) 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/479-legislation-act-commencement-order-no-2-2013.md) (SR 2013/479)
 
