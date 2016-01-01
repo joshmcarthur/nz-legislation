@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2014-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2014
+**Version as at:** 1 January 2016
 
 **Assent:** 13 August 1996
 
@@ -1434,7 +1434,7 @@ where—
 
 (1) If the total allowable commercial catch for any stock has been increased under [section 20](#DLM395549) and any person (in this section called an **eligible person**) holds preferential allocation rights for that stock, the chief executive shall deduct from every person owning quota for that stock as at the date the increase takes effect the number of quota shares calculated in accordance with the following formula:
 
-![Image](88-fisheries-act-1996/act_nzl_pub.1996_088_bdy_pt.iv_sg.213_s.23_ss.1_eqn.223_gph.224_v1.jpg)
+![Mathematical formula](88-fisheries-act-1996/act_nzl_pub.1996_088_bdy_pt.iv_sg.213_s.23_ss.1_eqn.223_gph.224_v1.jpg)
 
 where—
 
@@ -1469,7 +1469,7 @@ where—
 
 (4) The amount of an eligible person's preferential allocation right must be reduced in accordance with the following formula:
 
-![Image](88-fisheries-act-1996/fisheriess23g2.jpg)
+![Mathematical formula](88-fisheries-act-1996/fisheriess23g2.jpg)
 
 where—
 
@@ -3481,10 +3481,7 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 - (a) specify the concerns (if any) of the quota owners who do not support the proposal; and
 - (b) specify what arrangements are in place to address those concerns.
 
-(10) Every such order shall,—
-
-- (a) if it is made on or before 30 June in any year, expire with the close of 31 December in that year except so far as it is expressly confirmed by Act of Parliament passed during that year:
-- (b) if it is made on or after 1 July in any year, expire on the close of 31 December in the following year except so far as it is expressly confirmed by Act of Parliament passed before the end of that following year.
+(10) *\[Repealed\]*
 
 (11) *\[Repealed\]*
 
@@ -3507,8 +3504,25 @@ then the requirements of subsection (1) shall apply as if the minimum amount of 
 - Section 74(9): substituted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(9A): inserted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(9B): inserted, on 1 October 2001, by [section 25(4)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 74(10): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 74(11): repealed (without coming into force), on 1 October 2001, by [section 25(3)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
 - Section 74(12): substituted, on 1 October 2001, by [section 25(5)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39933) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+
+</details>
+
+<a id="DLM6709202"></a>
+
+#### 74A Orders under section 74(7) are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 74(7)](#DLM396517) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 74A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -18808,6 +18822,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Fisheries (Schedule 6) Order 2014](../../../secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md#DLM6240900) (LI 2014/281)
 
