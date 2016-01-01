@@ -9,9 +9,9 @@ assent: "2003-11-12"
 
 # Land Transport Management Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2015-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/118-land-transport-management-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/118-land-transport-management-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/118-land-transport-management-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/118/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 12 November 2003
 
@@ -5196,34 +5196,17 @@ A public transport service provided under contract to the regional council befor
 
 #### 159 Transitional regulations
 
-(1) For the purposes of [Part 5](#DLM5285410), the Governor-General may, by Order in Council on the recommendation of the Minister, make regulations for transitional or savings purposes that—
-
-- (a) prescribe transitional and savings provisions concerning the coming into force of this Act that may be in addition to, or in place of, the transitional and savings provisions in this Act:
-- (b) provide that, during a specified transitional period and subject to any specified conditions,—
-  - (i) specified provisions of this Act (including definitions) do not apply:
-  - (ii) specified terms of this Act have the meaning given to them by regulations made under this Act:
-  - (iii) specified provisions repealed or amended or revoked by this Act are to continue to apply.
-
-(2) The Minister must, before making any recommendation,—
-
-- (a) have regard to the principles specified in [section 115](#DLM5285412); and
-- (b) be satisfied that the proposed regulations are necessary or desirable to facilitate an orderly transition from the provisions of the [Public Transport Management Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/87-public-transport-management-act-2008.md) to [Part 5](#DLM5285410).
-
-(3) Any regulations made under this section may, for the transitional or savings purposes specified in subsection (1) (and without limiting that subsection), apply only to, or in respect of, 1 or more specified regions, services, or both.
-
-(4) Any regulations made under this section are revoked on the close of 31 December 2015.
-
-(5) This section is repealed on 1 January 2016.
-
 2016-01-01
 
 [Land Transport Management Act 2003](#DLM226229)
 
 <details><summary>Amendment history</summary>
 
-- Section 159: inserted, on 13 June 2013, by [section 70](../2013/35-land-transport-management-amendment-act-2013.md#DLM4663344) of the Land Transport Management Amendment Act 2013 (2013 No 35).
+- Section 159: repealed, on 1 January 2016, by [section 159(5)](#DLM5285470).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM228068"></a>
 
@@ -5624,3 +5607,5 @@ Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-
 [Land Transport Management Act Commencement Order 2004](../../../secondary-legislation/pco-drafted/2004/237-land-transport-management-act-commencement-order-2004.md#DLM276763) (SR 2004/237)
 
 Local Government (Auckland) Amendment Act 2004 (2004 No 57): [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/57-local-government-auckland-amendment-act-2004.md)
+
+Land Transport Management Act 2003 (2003 No 118): [section 159(5)](#DLM5285470)
