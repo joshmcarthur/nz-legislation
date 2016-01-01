@@ -9,9 +9,9 @@ assent: "1992-06-19"
 
 # Industry Training and Apprenticeships Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/55-industry-training-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/55-industry-training-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/55/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 1 January 2016
 
 **Former title:** Industry Training Act 1992
 
@@ -1516,23 +1516,21 @@ Every person who receives commercially sensitive information for the purposes of
 
 <a id="DLM266984"></a>
 
-#### 51 Orders must be confirmed
+#### 51 Orders are confirmable instruments
 
-(1) Subsection (2) applies to a levy order that is made on or after 1 January and before 1 July in any year, and that—
+(1) The explanatory note of a levy order made under [section 26(1)](#DLM266925) must indicate that—
 
-- (a) has not been revoked with effect on or before 1 July in the next year; and
-- (b) has not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
-(2) If subsection (1) applies to a levy order, the order is deemed to be revoked with the close of 30 June in that next year unless it has been confirmed by an Act of Parliament passed on or before that day.
+(2) *\[Repealed\]*
 
-(3) Subsection (4) applies to a levy order that is made after 30 June and on or before 31 December in any year, and that—
+(3) *\[Repealed\]*
 
-- (a) has not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) has not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+(4) *\[Repealed\]*
 
-(4) If subsection (3) applies to a levy order, the order is deemed to be revoked with the close of 31 December in the year after the year in which it was made unless it has been confirmed by an Act of Parliament passed on or before that day.
-
-(5) The Minister on whose recommendation a levy order was made must, by notice published in the *Gazette* at least 6 months before the day with the close of which the order may (under subsection (2) or subsection (4)) be deemed to have been revoked, indicate the Minister’s intentions with regard to its continuing in force unless the levy order has already been—
+(5) The Minister on whose recommendation a levy order was made must, by notice published in the *Gazette* at least 6 months before the time at which the order may be revoked by [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, indicate the Minister’s intentions with regard to its continuing in force unless the levy order has already been—
 
 - (a) revoked; or
 - (b) disallowed under [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; or
@@ -1541,8 +1539,12 @@ Every person who receives commercially sensitive information for the purposes of
 <details><summary>Amendment history</summary>
 
 - Section 51: added, on 1 January 2003, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/51-industry-training-amendment-act-2002.md) of the Industry Training Amendment Act 2002 (2002 No 51).
-- Section 51(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 51(3)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 51 heading: amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 51(1): replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 51(2): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 51(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 51(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 51(5): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 51(5)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 
 </details>
@@ -1874,6 +1876,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Industry Training and Apprenticeships Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) (2014 No 16)
 
