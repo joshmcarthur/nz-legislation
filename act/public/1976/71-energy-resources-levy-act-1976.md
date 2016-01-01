@@ -9,15 +9,15 @@ assent: "1976-12-07"
 
 # Energy Resources Levy Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/71-energy-resources-levy-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/71-energy-resources-levy-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/71/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 January 2016
 
 **Assent:** 7 December 1976
 
 **Commencement:** 7 December 1976
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -129,16 +129,30 @@ This Act shall bind the Crown.
 
 provided that no such rate may be increased under this subsection to such an extent that it would exceed the rate specified in that subsection (2).
 
-(2) An Order in Council made under this section and presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 in any session expires as follows:
+(2) *\[Repealed\]*
 
-- (a) if the Order in Council is made on or before 30 June in any calendar year, it expires on the close of the last day of that session except so far as it is expressly validated or confirmed by an Act passed during that session:
-- (b) if the Order in Council is made on or after 1 July in any calendar year, it expires on the close of the last day of the session of Parliament in the following calendar year except so far as it is expressly validated or confirmed by an Act passed during that session or the preceding session.
-
-(3) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (2), the rate or rates of levy altered by that Order in Council or provision shall, from the expiry of that Order in Council or provision and until it is or they are again altered, be the same as it was or they were immediately before that Order in Council or provision came into force.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 5(2): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 5(2): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 5(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6708736"></a>
+
+#### 5A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 5(1](#DLM439852)) must indicate that—
+
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -302,7 +316,7 @@ after the expiration of 4 years from the day on which the return was made.
 
 #### 14 Appeal from assessment to High Court
 
-(1) Where any person is dissatisfied with any assessment or amended assessment made by the Commissioner under this Act, the person may appeal to the High Court against that assessment or amended assessment:
+(1) Where any person is dissatisfied with any assessment or amended assessment made by the Secretary under this Act, the person may appeal to the High Court against that assessment or amended assessment:
 
 provided that, except as otherwise expressly provided in this Act, there shall be no right of appeal with respect to any matter which by any provision of this Act is left to the discretion, judgment, opinion, approval, consent, decision, or determination of the Governor-General, the Minister of Finance, or the Chief Inspector of Coal Mines.
 
@@ -438,7 +452,7 @@ Any refund of a levy or an additional levy under this Act may be paid from publi
 - (b) wilfully or negligently makes any false return, or gives any false information, or misleads or attempts to mislead the Secretary or any other officer or employee of the responsible department of State in relation to any matter or thing affecting his own or any other person's liability to a levy; or
 - (c) resists, obstructs, deceives, or attempts to deceive any person acting in the discharge of his duties or functions or in the exercise of his powers under this Act; or
 - (d) acts in contravention of or, without lawful justification or excuse, fails to comply in any respect with any provision of this Act or of any regulations made thereunder or any requirement imposed under this Act or the regulations; or
-- (e) aids, abets, or incites any other person to commit any offence against this Act or against any regulations made thereunder; or
+- (e) aids, abets, or incites any other person to commit any offence against this Act or against any regulations made thereunder.
 - (f) *\[Repealed\]*
 
 (2) Every person who commits an offence against this Act for which no other penalty is prescribed shall be liable on conviction to a fine not exceeding $1,000.
@@ -495,7 +509,7 @@ For the purposes of this Part—
 
 - (a) any person (other than a company) who is for the time being out of New Zealand:
 - (b) any overseas company, unless it has a fixed and permanent place of business in New Zealand at which it carries on business in its own name:
-- (c) any overseas company, which is declared by the Commissioner to be an absentee for the purposes of this Act by notice given to that company or to its agent or attorney in New Zealand, so long as that declaration remains unrevoked
+- (c) any overseas company, which is declared by the Secretary to be an absentee for the purposes of this Act by notice given to that company or to its agent or attorney in New Zealand, so long as that declaration remains unrevoked
 
 **overseas company** means any company other than one incorporated in New Zealand.
 
@@ -739,7 +753,7 @@ This is a reprint of the Energy Resources Levy Act 1976 that incorporates all th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -747,7 +761,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
