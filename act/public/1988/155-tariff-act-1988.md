@@ -9,9 +9,9 @@ assent: "1988-11-29"
 
 # Tariff Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/155-tariff-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/155-tariff-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/155-tariff-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/155/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 29 November 1988
 
@@ -233,10 +233,10 @@ Subject to this Act, the duty (if any) payable under the Normal Tariff shall be 
 
 #### 7 Application of Tariff
 
-(1) The Tariff applies to goods in a Tariff item that are the product or manufacture of a preferential country at the rate—
+(1) The Tariff applies to goods in a Tariff item that are the produce or manufacture of a preferential country at the rate—
 
 - (a) specified after the preferential abbreviation (if any) in the column of the Tariff headed Preferential Tariff; or
-- (b) specified in some other way (for example, in a footnote or other indicator) in the Tariff by reference to the preferential country or the preferential abbreviation.
+- (b) specified in some other way (for example, in a footnote or other indicator) in the Tariff by reference to the preferential country or the preferential abbreviation; or
 - (c) specified in an agreement or document incorporated into an Order in Council in reliance on [section 7C](#DLM2680789) by reference to the preferential abbreviation or to the preferential country.
 
 (2) The liability to duty of any goods that are the produce or manufacture of a country must, for the purposes of this section, be determined according to the status of that country at the time when the goods are imported into New Zealand.
@@ -612,24 +612,32 @@ Every reference in the following to the Tariff or to [Schedule 1](#DLM137538) of
 
 <a id="DLM137092"></a>
 
-#### 11 Orders in Council relating to Tariff
+#### 11 Orders in Council relating to Tariff are confirmable instruments
 
-(1) Every Order in Council made under [section 9](#DLM137087) and presented to the House of Representatives under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) expires on the close of 31 December in the calendar year following the calendar year during which it was presented to the House, except so far as it is expressly validated and confirmed by an Act of Parliament passed before that date.
+The explanatory note of an Order in Council made under [section 9](#DLM137087) must indicate that—
 
-(2) If any Order in Council or any provision of any Order in Council expires by virtue of subsection (1), any duty collected under that Order in Council shall, except in so far as any other provision is made by an Act of Parliament in respect thereof, be refunded.
-
-(3) If the House of Representatives resolves that any Order in Council made under this Act (other than an Order in Council made under [section 9](#DLM137087)) presented to it under the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) should be revoked or varied, it must be treated as having been revoked or varied in accordance with the terms of the resolution, and any duty payable must, so far as that resolution provides, be refunded.
-
-(4) The repeal of any Act of Parliament passed for the purpose of expressly validating or confirming any Orders in Council pursuant to subsection (1) shall not, unless there is any express provision to the contrary, affect the validity or confirmation of those Orders in Council.
-
-(5) Any Order in Council made under section 124 of the Customs Act 1966 may be validated and confirmed, as if that Order in Council had been made under [section 9](#DLM137087).
-
-1966 No 19 s 131
+- (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 11(1): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 11(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 11: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6711401"></a>
+
+#### 11A Orders in Council may be revoked or varied by resolution of House of Representatives
+
+If the House of Representatives resolves that any Order in Council made under this Act (other than an Order in Council made under [section 9](#DLM137087)) should be revoked or varied,—
+
+- (a) the order must be treated as having been revoked or varied in accordance with the terms of the resolution; and
+- (b) any duty payable must, so far as that resolution provides, be refunded.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -1101,6 +1109,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Tariff (Free Trade Agreement between New Zealand and the Republic of Korea) Amendment Act 2015](../2015/88-tariff-free-trade-agreement-between-new-zealand-and-the-republic-of-korea.md#DLM6485202) (2015 No 88)
 
