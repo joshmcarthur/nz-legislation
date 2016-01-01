@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2015-04-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 April 2015
+**Version as at:** 1 January 2016
 
 Anand Satyanand, Governor-General
 
@@ -740,14 +740,25 @@ SR 1995/136 [cl 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (1) A trade plate must be made with a yellow retro-reflective background, bearing, embossed in black,—
 
-- (a) the letter “X” preceded or followed by no more than 5 numbers; and
-- (b) the last 2 digits of the calendar year for which it is issued, arranged vertically to the right of the letter and numbers.
+- (a) in the case of a heavy RUC vehicle (within the meaning of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800)),—
+  - (i) not more than 4 numbers preceded or followed by the letter “X”; and
+  - (ii) the letters “HV” above the last 2 digits of the calendar year for which it is issued, arranged vertically to the right of the numbers and the letter:
+- (b) in the case of other vehicles,—
+  - (i) not more than 5 numbers preceded or followed by the letter “X”; and
+  - (ii) the last 2 digits of the calendar year for which it is issued, arranged vertically to the right of the letter and numbers.
 
-(2) A trade plate is to be in the form of diagram 2 in [Schedule 3](#DLM2938467), subject to any notes in that schedule.
+(2) A trade plate is to be in the form of—
+
+- (a) diagram 1 in [Schedule 3](#DLM2938467), in the case of heavy RUC vehicles:
+- (b) diagram 2 in [Schedule 3](#DLM2938467), in the case of other vehicles.
 
 (3) The base material of a trade plate must be aluminium or any other material that may be determined by the Registrar.
 
-SR 1995/136 [cl 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/136-transport-vehicle-registration-and-licensing-notice-1995.md)
+<details><summary>Amendment history</summary>
+
+- Regulation 36: replaced, on 1 January 2016, by [regulation 4](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323102) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+
+</details>
 
 <a id="DLM2938366"></a>
 
@@ -1210,15 +1221,13 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 #### 64A Additional fee for certain RUC vehicles
 
-(1) The additional fee payable under [section 269A](../../../act/public/1998/110-land-transport-act-1998.md#DLM6087601) of the Act in respect of certain classes of RUC vehicles is specified in [Part 2AB](#DLM6440749) of Schedule 5.
-
-(2) The additional fee is payable at the same time as the fee payable in respect of an application for a licence for a motor vehicle or for the issue of trade plates (as the case may be).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 64A: inserted, on 1 April 2015, by [regulation 5](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323104) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+- Regulation 64A: expired, on the close of 31 December 2015, pursuant to [section 270(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214276) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
+
+*\[Expired\]*
 
 <a id="DLM2938414"></a>
 
@@ -1464,6 +1473,22 @@ For the purposes of any application or notification under [Part 17](../../../act
 - Regulation 77(3A): inserted, on 19 January 2015, by [regulation 6(2)](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323145) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
 - Regulation 77(4)(a): replaced, on 1 October 2012, by [regulation 14](../2012/227-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM4687649) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2012 (SR 2012/227).
 - Regulation 77(4)(a): amended, on 19 January 2015, by [regulation 6(3)](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323145) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+
+</details>
+
+<a id="DLM6706013"></a>
+
+#### 77A Incorrect use of heavy RUC vehicle trade plate
+
+In proceedings for an offence relating to displaying a heavy RUC vehicle trade plate for a motor vehicle that is not a heavy RUC vehicle (within the meaning of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800)), it is a defence if the defendant proves that—
+
+- (a) the requirements of these regulations relating to a trade plate for a heavy RUC vehicle have been complied with; and
+- (b) the correct accident insurance levy has been paid; and
+- (c) any conditions specified by the Registrar under [regulation 26(2)(b)(ii)](#DLM2938352) about using a heavy RUC vehicle trade plate for a vehicle that is not a heavy RUC vehicle have been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 77A: inserted, on 1 January 2016, by [regulation 7](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323106) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
 
 </details>
 
@@ -1827,9 +1852,21 @@ The regulations set out in [Schedule 8](#DLM2938494) are amended in the manner s
 
 |  |
 | --- |
+| *Diagram 1* |
+
+![Form of trade plate](79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011/landschg1v1.jpg)
+
+|  |
+| --- |
 | *Diagram 2* |
 
 ![Diagram of a trade plate](79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011/landsch3diagram3v1.jpg)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 diagram 1: inserted, on 1 January 2016, by [regulation 8](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323111) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+
+</details>
 
 <a id="DLM2938469"></a>
 
@@ -1942,13 +1979,9 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 ### Part 2AB Additional fee payable in respect of certain classes of RUC vehicles
 
-|  | **Vehicle type** | **Fee ($)** |
-| --- | --- | --- |
-| 1 | Additional fee payable in respect of a tractor operated at a speed that exceeds 40 km per hour | 367.00 |
-
 <details><summary>Amendment history</summary>
 
-- Schedule 5 Part 2AB item 1: inserted, on 1 April 2015, by [regulation 9](../2014/378-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6323113) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2014 (LI 2014/378).
+- Schedule 5 Part 2AB: expired, on the close of 31 December 2015, pursuant to [section 270(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214276) of the Land Transport Act 1998 (1998 No 110).
 
 </details>
 
@@ -2257,3 +2290,5 @@ Subordinate Legislation (Confirmation and Validation) Act 2011 (2011 No 96): [se
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011 (SR 2011/79): [regulation 99](#DLM3612738)
+
+Land Transport Act 1998 (1998 No 110): [section 270(3)](../../../act/public/1998/110-land-transport-act-1998.md#DLM2214276)
