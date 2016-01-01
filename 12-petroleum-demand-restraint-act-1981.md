@@ -9,9 +9,9 @@ assent: "1981-07-23"
 
 # Petroleum Demand Restraint Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/12-petroleum-demand-restraint-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/12/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 1 January 2016
 
 **Assent:** 23 July 1981
 
@@ -168,17 +168,35 @@ This Act shall bind the Crown.
 
 <a id="DLM44034"></a>
 
-#### 6 Regulations to expire unless confirmed by Act
+#### 6 Regulations to have force of law
 
-(1) All regulations laid before the House of Representatives in any session pursuant to [section 4(5)](#DLM44028)  shall expire on the close of the last day of that session except so far as they are expressly validated or confirmed by an Act of Parliament passed during that session.
+(1) *\[Repealed\]*
 
 (2) Subject to [sections 9](#DLM44042) and [10](#DLM44043), all petroleum demand restraint regulations shall, while they continue in force, have the force of law.
 
-(3) Unless otherwise provided, the repeal of any Act passed pursuant to subsection (1) shall not, of itself, affect the validity of any regulation validated or confirmed by the Act repealed.
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 6(1): amended, on 1 January 1987, by [section 27](../1986/114-constitution-act-1986.md#DLM94261) of the Constitution Act 1986 (1986 No 114).
+- Section 6 heading: amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 6(1): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 6(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6710711"></a>
+
+#### 6A Regulations are confirmable instruments
+
+The explanatory note of regulations made under [section 4(1)](#DLM44028) must indicate that—
+
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -602,6 +620,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Members of Parliament (Remuneration and Services) Act 2013 (2013 No 93): [section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md)
 
