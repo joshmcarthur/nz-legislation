@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 8 September 1999
 
@@ -4206,21 +4206,13 @@ The obligation of a person to pay any fee, levy, or charge under this Act (inclu
 
 <a id="DLM35732"></a>
 
-#### 125 Levy regulations to be confirmed
+#### 125 Levy regulations are confirmable instruments
 
-(1) Where in any year any regulations imposing a levy have been made under this Part on or after 1 January in any year and before 1 July in that year, and—
+The explanatory note of regulations made under [section 118](#DLM35725) must indicate that—
 
-- (a) have not been revoked with effect on or before 1 July in the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 July in the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-they are to be treated as having been revoked with the close of 30 June in that next year unless confirmed by an Act of Parliament passed on or before that day.
-
-(2) Where in any year any regulations imposing a levy have been made under this Part after 30 June in any year and on or before 31 December in that year, and—
-
-- (a) have not been revoked with effect on or before 1 January in the year after the next year; and
-- (b) have not ceased, and will not cease, to have effect on or before 1 January in the year after the next year by virtue of [Part 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012,—
-
-they are to be treated as having been revoked with the close of 31 December in the year after the year in which they were made, unless confirmed by an Act of Parliament passed on or before that day.
+- (a) they are a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) they are revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 2015-07-01
 
@@ -4230,8 +4222,7 @@ These regulations deemed revoked on close of 30 June 2015 unless confirmed prior
 
 <details><summary>Amendment history</summary>
 
-- Section 125(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 125(2)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 125: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -5378,6 +5369,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
