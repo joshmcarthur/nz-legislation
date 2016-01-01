@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2015-10-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 October 2015
+**Version as at:** 1 January 2016
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -396,7 +396,7 @@ No person is entitled to New Zealand superannuation unless the person—
 
 (4) An adjustment under this section must not reduce the weekly amounts payable under this section.
 
-(5) Subsections (3) to (6) of [section 61H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 apply to every Order in Council made under subsection (2) as if that Order in Council were made under that section.
+(5) [Section 61H(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to every Order in Council made under subsection (2) as if that Order in Council were made under that section.
 
 (6) Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to New Zealand superannuation payable on and after that date.
 
@@ -409,6 +409,23 @@ No person is entitled to New Zealand superannuation unless the person—
 - Section 15(1) **standard tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 15(2A): inserted (with effect on 20 May 2010), on 28 May 2010, by [section 3(2)](../2010/32-new-zealand-superannuation-and-retirement-income-amendment-act-2010.md#DLM2988606) of the New Zealand Superannuation and Retirement Income Amendment Act 2010 (2010 No 32).
 - Section 15(2A): amended, on 24 October 2012, by [section 3](../2012/81-new-zealand-superannuation-and-retirement-income-indexationbudget-measures.md#DLM4767507) of the New Zealand Superannuation and Retirement Income (Indexation—Budget Measures) Amendment Act 2012 (2012 No 81).
+- Section 15(5): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6710504"></a>
+
+#### 15A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 15(2)](#DLM114207) must indicate that—
+
+- (a) it is a confirmable instrument, and an annual confirmable instrument, under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked, or taken to have been invalid for past operation, at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 15A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -824,13 +841,30 @@ A person is not entitled to be paid New Zealand superannuation under section 26 
 
 (4) The Order in Council applies to payments of New Zealand superannuation under [section 31](#DLM114270) payable on or after the date on which the order takes effect.
 
-(5) [Section 61H(3) to (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
+(5) [Section 61H(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to every Order in Council made under subsection (2)(a) as if it had been made under that section.
 
 1990 No 26 [s 17B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 30(1)(b): amended, on 5 December 2013, by [section 13(2)(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 30(5): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+
+</details>
+
+<a id="DLM6710511"></a>
+
+#### 30A Orders are confirmable instruments
+
+The explanatory note of an Order in Council made under [section 30(2)](#DLM114268) must indicate that—
+
+- (a) it is a confirmable instrument, and an annual confirmable instrument, under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked, or taken to have been invalid for past operation, at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 30A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -1039,7 +1073,7 @@ This section establishes the New Zealand Superannuation Fund (the **Fund**).
 
 (3) The Guardians must ensure that the accounts are not overdrawn at any time.
 
-(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), [65ZH(1)(g) and (h)](../1989/44-public-finance-act-1989.md#DLM6185120), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
+(4) The [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808) (except [sections 65I](../1989/44-public-finance-act-1989.md#DLM162921), 65ZH(1)(g) and (h), [79](../1989/44-public-finance-act-1989.md#DLM163149), and [80](../1989/44-public-finance-act-1989.md#DLM163151)) applies to the accounts with necessary modifications.
 
 (5) Money in the accounts is public money for the purpose of the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808). Other Fund money is not public money for that purpose.
 
@@ -3081,6 +3115,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2015](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708801) (2015 No 93)
 
