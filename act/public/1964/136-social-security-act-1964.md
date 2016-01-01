@@ -9,9 +9,9 @@ assent: "1964-12-04"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2015-11-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 November 2015
+**Version as at:** 1 January 2016
 
 **Assent:** 4 December 1964
 
@@ -5873,13 +5873,13 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (2) Every Order in Council made under subsection (1) shall state the date from which it is to have effect (which may be a date before the date on which it was made) and shall apply to benefits, allowances, lump sum payments, subsidy rates, maximum amounts of supplements, asset limits, income exemptions, advances, cash assets tests, benefit stand down income test, and annual and weekly income tests payable or applicable in respect of the period commencing on the date from which it is to have effect and ending with the day before the date of its revocation by a subsequent Order in Council. In respect of lump sum payments on death, the Order in Council shall state that it applies in respect of persons who die on or after such date as may be specified in the Order in Council. Nothing in this subsection shall authorise any payment to be made before the order is made.
 
-(3) An Order in Council made under this section and presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 expires on the close of the period of 12 months commencing with the date on which it was presented, except so far as it is expressly validated and confirmed by an Act of Parliament passed before that date.
+(3) *\[Repealed\]*
 
-(4) An Order in Council made under this section that is presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012, and that has been revoked by a subsequent Order in Council before the close of 31 December in the calendar year following the calendar year during which it was presented to the House, must be treated as being invalid in respect of the period for which it purported to have effect except so far as it is expressly validated and confirmed in respect of that period by an Act passed before that date.
+(4) *\[Repealed\]*
 
 (5) Every Order in Council made under this section shall have the force of law as if it was enacted by this Act.
 
-(6) The validity of any Order in Council made under this section shall not be affected by reason only of the repeal of an Act of Parliament validating and confirming it.
+(6) *\[Repealed\]*
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
 
@@ -5905,8 +5905,9 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 - Section 61H(2): amended, on 1 July 1997, by [section 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
 - Section 61H(2): amended, on 1 April 1997, by section 30(2) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 61H(2): amended, on 1 July 1993, by [section 12(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/57-social-security-amendment-act-no-3-1993.md) of the Social Security Amendment Act (No 3) 1993 (1993 No 57).
-- Section 61H(3): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
-- Section 61H(4): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 61H(3): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 61H(4): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
+- Section 61H(6): repealed, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 61H(7): inserted, on 1 July 1997, by [section 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/21-social-security-amendment-act-1997.md) of the Social Security Amendment Act 1997 (1997 No 21).
 
 </details>
@@ -5928,7 +5929,7 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (5) Every Order in Council made under subsection (2) comes into force or is considered to come into force on 1 April of the calendar year in which it is made, and applies to benefits payable on and after that date.
 
-(6) [Section 61H(3) to (6)](#DLM362960) apply to every Order in Council made under subsection (2) as if that order were made under that section.
+(6) [Section 61H(2) and (5)](#DLM362960) applies to every Order in Council made under subsection (2) as if that order were made under that section.
 
 <details><summary>Amendment history</summary>
 
@@ -5937,6 +5938,7 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 - Section 61HA(2): amended, on 15 July 2013, by [section 95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 61HA(3): amended, on 24 October 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/82-social-security-indexationbudget-measures-amendment-act-2012.md) of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 82).
+- Section 61HA(6): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -5951,7 +5953,7 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 - (c) by omitting any urban area, urban zone, or area unit of New Zealand from the definition of Area 3 and adding it to the definition of Area 2; or
 - (d) by making any adjustments that are required to maintain a part of New Zealand within the same accommodation supplement area as a result of any new or altered definition of any urban area, urban zone, or area unit of New Zealand adopted by the Government Statistician.
 
-(2) The provisions of [section 61H(2) to (6)](#DLM362960) shall apply, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
+(2) [Section 61H(2) and (5)](#DLM362960) applies, with any necessary modifications, to any Order in Council made under subsection (1) as if that order had been made under section 61H(1).
 
 (3) In this section **Area 1**, **Area 2**, **Area 3**, and **Area 4** refer to the terms defined in [clause 1](#DLM4705465) of Part 1 of Schedule 18.
 
@@ -5959,7 +5961,26 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 - Section 61I: inserted, on 1 October 1996, by section 2 of the Social Security Amendment Act (No 5) 1996 (1996 No 155).
 - Section 61I(1): replaced, on 1 April 2005, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+- Section 61I(2): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 - Section 61I(3): inserted, on 1 April 2005, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
+
+</details>
+
+<a id="DLM6711321"></a>
+
+#### 61IA Orders are confirmable instruments
+
+(1) This section applies to an Order in Council made under [section 61H](#DLM362960), [61HA(2)](#DLM3267056), or [61I(1)](#DLM362991) (including section 61H or 61HA(2) apart from, or with, [clause 3(6)](#DLM5502384) of Schedule 32).
+
+(2) The explanatory note of the Order in Council must indicate that—
+
+- (a) it is a confirmable instrument, and an annual confirmable instrument, under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
+- (b) it is revoked, or taken to have been invalid for past operation, at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
+- (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 61IA: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
 
 </details>
 
@@ -17040,6 +17061,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
+
 [Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/291-social-security-long-term-residential-care-amendment-regulations-no-3-2015.md) (LI 2015/291)
 
 [Social Security (Commencement of Benefits) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) (2015 No 113)
@@ -17073,8 +17096,6 @@ Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (20
 [Social Security (Benefit Categories and Work Focus) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) (2013 No 13)
 
 Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11): [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250)
-
-Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
 [Social Security Amendment Act (No 2) 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/114-social-security-amendment-act-no-2-2012.md) (2012 No 114)
 
