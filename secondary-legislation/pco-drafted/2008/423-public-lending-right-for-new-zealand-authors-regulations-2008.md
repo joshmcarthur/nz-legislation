@@ -10,9 +10,9 @@ gazetted: "2008-11-06"
 
 # Public Lending Right for New Zealand Authors Regulations 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2013-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/423-public-lending-right-for-new-zealand-authors-regulations-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/423/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2013
+**Version as at:** 1 January 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 4th day of November 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the National Library.
+These regulations are administered by the Department of Internal Affairs.
 
 Pursuant to [section 16](../../../act/public/2008/104-public-lending-right-for-new-zealand-authors-act-2008.md#DLM1376069) of the Public Lending Right for New Zealand Authors Act 2008, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -137,11 +137,20 @@ The chief executive must make payments under the scheme to the authors who are e
 - (j) any other information or statement necessary for the administration of the scheme:
 - (k) a declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) about any information or statement provided by the author in the form.
 
-(4) An author who wants to receive a payment under the scheme in a year must submit a completed registration form to the chief executive between 1 January and 30 April in that year.
+(4) An author who wants to receive a payment under the scheme in a year must submit a completed registration form to the chief executive between 1 January and 1 March in that year.
 
 (5) The author must submit the registration form in writing or electronically.
 
+(5A) The chief executive must notify the author when the chief executive accepts, or does not accept, the registration form.
+
 (6) The author has entered his or her name in the register when the chief executive accepts the author's registration form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7(4): amended, on 1 January 2016, by [regulation 4(1)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616442) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
+- Regulation 7(5A): inserted, on 1 January 2016, by [regulation 4(2)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616442) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
+
+</details>
 
 <a id="DLM1702425"></a>
 
@@ -154,10 +163,10 @@ The chief executive must make payments under the scheme to the authors who are e
 
 (2) The author's book must satisfy the following criteria:
 
-- (a) the number of copies of the book in New Zealand libraries must be at least 50 as determined by a survey under [regulation 9](#DLM1702426):
+- (a) the number of copies of the book in New Zealand libraries must be at least 50 as determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required):
 - (b) the book must have no more than 3 authors:
 - (c) the book must be published:
-- (d) the book must have been published before 31 March in the year in which its author enters his or her name in the register.
+- (d) the book must have been published before 1 January in the year in which its author enters his or her name in the register.
 
 (3) The author—
 
@@ -181,7 +190,9 @@ The chief executive must make payments under the scheme to the authors who are e
 <details><summary>Amendment history</summary>
 
 - Regulation 8(1)(b): amended, on 1 January 2013, by [regulation 7(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 8(2)(a): amended, on 1 January 2016, by [regulation 5(1)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616443) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 - Regulation 8(2)(a): amended, on 1 January 2013, by [regulation 7(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 8(2)(d): amended, on 1 January 2016, by [regulation 5(2)](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616443) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 - Regulation 8(4): replaced, on 1 January 2013, by [regulation 7(3)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 - Regulation 8(5): inserted, on 1 January 2013, by [regulation 7(3)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481035) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 
@@ -209,11 +220,12 @@ The chief executive must make payments under the scheme to the authors who are e
 
 (6) Subclause (7) applies to a book that has been included in 3 consecutive surveys and has not shown in any of the surveys as being held in 1 or more New Zealand libraries in at least 50 copies.
 
-(7) The book may be included in a survey again only if an investigation under [regulation 12(3)](#DLM1702436) establishes that there is a good reason for including the book in a survey again.
+(7) The book may be included in a survey again only if an investigation under [regulation 12](#DLM1702436) establishes that there is a good reason for including the book in a survey again.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 9: replaced, on 1 January 2013, by [regulation 8](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481036) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 9(7): amended, on 1 January 2016, by [regulation 6](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616444) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 
 </details>
 
@@ -221,13 +233,24 @@ The chief executive must make payments under the scheme to the authors who are e
 
 #### 10 Number of copies
 
+(1) Before 1 November in a year, the chief executive must notify each author who has entered his or her name in the register for the year of the number of copies of the author’s book that has been determined by a survey under [regulation 9](#DLM1702426) to be held in New Zealand libraries for the year.
+
+(2) A New Zealand author who believes that an error has been made in determining the number of copies of his or her book may have the apparent error investigated.
+
+(3) The author—
+
+- (a) must contact the chief executive, in writing or electronically, by 30 November in that year; and
+- (b) must state his or her reasons for believing that there has been an error.
+
+(4) The chief executive must investigate the apparent error before calculating the amount payable to authors for that year under [regulation 11](#DLM1702428).
+
+(5) If satisfied that an error has been made, the chief executive must adjust the number of copies of the author’s book accordingly.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 10: revoked, on 1 January 2013, by [regulation 9](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481038) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 10: replaced, on 1 January 2016, by [regulation 7](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616445) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 
 </details>
-
-*\[Revoked\]*
 
 <a id="DLM1702428"></a>
 
@@ -239,18 +262,15 @@ number of copies × book rate.
 
 (2) In the formula in subclause (1),—
 
-- (a) **number of copies** means the number of copies of a book by a New Zealand author for the year as determined by a survey under [regulation 9](#DLM1702426):
-- (b) **book rate**  means the rate determined for the year by applying the following formula:
+- (a) **number of copies** means the number of copies of a book by a New Zealand author for the year as determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required):
+- (b) **book rate** means the rate determined for the year by applying the following formula:
 
-  |  |
-  | --- |
-  | funding available |
-  | total number of copies. |
+  funding available ÷ total number of copies
 
 (3) In the formula in subclause (2)(b),—
 
 - (a) **funding available** means the funding available for payments to New Zealand authors under the scheme in the year:
-- (b) **total number of copies** means the total number of copies of books for which New Zealand authors are entitled to payments in the year, determined by a survey under [regulation 9](#DLM1702426).
+- (b) **total number of copies** means the total number of copies of books for which New Zealand authors are entitled to payments in the year, determined by a survey under [regulation 9](#DLM1702426) (as adjusted under [regulation 10(5)](#DLM1702427) if required).
 
 (4) If a book has 2 or 3 authors,—
 
@@ -259,8 +279,10 @@ number of copies × book rate.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(2)(a): amended, on 1 January 2016, by [regulation 8](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616447) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 - Regulation 11(2)(a): amended, on 1 January 2013, by [regulation 10(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481039) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
 - Regulation 11(3)(b): replaced, on 1 January 2013, by [regulation 10(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481039) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 11(3)(b): amended, on 1 January 2016, by [regulation 8](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616447) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 
 </details>
 
@@ -268,70 +290,57 @@ number of copies × book rate.
 
 #### 12 Challenges to decisions
 
-(1) *\[Revoked\]*
+(1) A New Zealand author who believes that a decision affecting him or her made in the course of the scheme's administration in a year should be investigated may have the decision investigated.
 
-(2) A New Zealand author who believes that an error has been made in his or her payment may have the apparent error investigated. The author must contact the chief executive by 15 April in the year following the payment and must state his or her reasons for believing that there has been an error.
+(2) This regulation does not apply to a decision in relation to the number of copies of the author's book held in New Zealand libraries for the year.
 
-(3) A New Zealand author who believes that any other decision affecting him or her made in the course of the scheme's administration should be investigated may have the decision investigated. The author must contact the chief executive by 15 April in the year following the decision and must state his or her reasons for believing that the decision should be investigated.
+(3) The author—
 
-(4) A contact with the chief executive must be made in writing or electronically.
+- (a) must contact the chief executive, in writing or electronically, by 30 November in that year; and
+- (b) must state his or her reasons for believing that the decision should be investigated.
+
+(4) The chief executive must investigate the decision before 31 December in that year.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 12(1): revoked, on 1 January 2013, by [regulation 11(1)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481041) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
-- Regulation 12(3): amended, on 1 January 2013, by [regulation 11(2)](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481041) of the Public Lending Right for New Zealand Authors Amendment Regulations 2012 (SR 2012/100).
+- Regulation 12: replaced, on 1 January 2016, by [regulation 9](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616448) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
+
+</details>
+
+<a id="DLM6707218"></a>
+
+#### 13 Transitional provision for Public Lending Right for New Zealand Authors Amendment Regulations 2015
+
+These regulations, as in force immediately before 1 January 2016, continue to apply in relation to payments for the 2015 year (including in relation to challenges to decisions made in relation to those payments).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: inserted, on 1 January 2016, by [regulation 10](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616450) of the Public Lending Right for New Zealand Authors Amendment Regulations 2015 (LI 2015/263).
 
 </details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 November 2008.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Public Lending Right for New Zealand Authors Regulations 2008. The reprint incorporates all the amendments to the regulations as at 1 January 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Public Lending Right for New Zealand Authors Regulations 2008 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Public Lending Right for New Zealand Authors Amendment Regulations 2015](../2015/263-public-lending-right-for-new-zealand-authors-amendment-regulations-2015.md#DLM6616434) (LI 2015/263)
 
 [Public Lending Right for New Zealand Authors Amendment Regulations 2012](../2012/100-public-lending-right-for-new-zealand-authors-amendment-regulations-2012.md#DLM4481016) (SR 2012/100)
