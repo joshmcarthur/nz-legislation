@@ -10,9 +10,9 @@ gazetted: "2009-10-01"
 
 # Climate Change (Unique Emissions Factors) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/286-climate-change-unique-emissions-factors-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/286/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 January 2016
 
 Rt Hon Sir Peter Blanchard, Administrator of the Government
 
@@ -377,10 +377,7 @@ A coal participant using the standard testing option to calculate a unique emiss
   - (iv) ISO 1928:1995 (gross calorific value); and
 - (c) calculate the emissions factor for carbon dioxide for the class of coal in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | EF<sub>CO2</sub> = m<sub>C</sub> × |  | EF<sub>C</sub> |
-  |  | CV |  |
+  EF<sub>CO2</sub> = m<sub>C</sub> × EF<sub>C</sub> ÷ CV
 
   where—
 
@@ -480,10 +477,7 @@ where—
   - (iii) the concentration of CH<sub>4</sub> in the sampled exhaust air by volume; and
 - (e) using the data collected under paragraphs (b) to (d), calculate the representative rate of emissions of CH<sub>4</sub> in the ventilation shaft or shafts in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | mr<sub>CH4</sub> = |  | 0.016 × P × F × C |
-  |  | R × T |  |
+  mr<sub>CH4</sub> = (0.016 × P × F × C) ÷ R × T
 
   where—
 
@@ -503,10 +497,7 @@ where—
 
 - (f) calculate the unique emissions factor for the category of coal in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | UEF = EF<sub>P</sub> + |  | (25× mr<sub>CH4</sub> × t) |
-  |  | A |  |
+  UEF = EF<sub>P</sub> + (25 × mr<sub>CH4</sub> × t ÷ A)
 
   where—
 
@@ -630,10 +621,7 @@ A geothermal participant who wishes to apply for approval to use a unique emissi
 
 - (e) calculate the unique emissions factor for the class of geothermal fluid in accordance with the following formula:
 
-  |  |  |  |  |
-  | --- | --- | --- | --- |
-  | UEF = |  | ∑(EF<sub>S</sub> × A) | − EF<sub>R</sub> |
-  |  | ∑(A) |  |  |
+  UEF = \[∑(EF<sub>S</sub> × A) ÷ ∑A\] − EF<sub>R</sub>
 
   where—
 
@@ -795,10 +783,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
     - (B) ASTM D240–02 2007 (gross calorific value); and
 - (c) calculate the emissions factor for carbon dioxide for the fuel in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | EF<sub>CO2</sub> = |  | m<sub>C</sub> × EF<sub>C</sub> × m<sub>NB</sub> |
-  |  | CV |  |
+  EF<sub>CO2</sub> = m<sub>C</sub> × EF<sub>C</sub> × m<sub>NB</sub> ÷ CV
 
   where—
 
@@ -908,10 +893,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
 - (a) using each set of data collected under regulation 22(3), calculate the rate of emissions of CH<sub>4</sub> and N<sub>2</sub>O (and if relevant for a waste combustion participant, of CO<sub>2</sub>) from the stacks in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | mr<sub>gas type</sub> = |  | mw<sub>gas type</sub> × P × F × C |
-  |  | R × T |  |
+  mr<sub>gas type</sub> = (mw<sub>gas type</sub> × P × F × C) ÷ (R × T)
 
   where—
 
@@ -932,10 +914,7 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 - (b) using the results of the calculations referred to in paragraph (a), estimate representative values of mr<sub>N2O</sub> and mr<sub>CH4</sub> (and if relevant, mr<sub>CO2</sub>) for the measurement period; and
 - (c) calculate the unique emissions factor for the class of fuel, in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | UEF = |  | (mr<sub>CO2</sub> × m<sub>NB</sub> × t) + (mr<sub>CH4</sub> × 25 × t) + (mr<sub>N2O</sub> × 298 × t) |
-  |  | H |  |
+  UEF = \[(mr<sub>CO2</sub> × m<sub>NB</sub> × t) + (mr<sub>CH4</sub> × 25 × t) + (mr<sub>N2O</sub> × 298 × t)\] ÷ H
 
   where—
 
@@ -955,13 +934,12 @@ A waste combustion participant who wishes to apply for approval to use a unique 
 
 (2) For the purposes of subclause (1)(c), H must be calculated in accordance with either of the following formulae, as relevant:
 
-|  |  |  |  |  |  |
-| --- | --- | --- | --- | --- | --- |
-| (a) | H = A × CV |  |  |  |  |
-|  | where—<br>- (A) is the total tonnes of the class of fuel combusted by the particular equipment during the measurement period as recorded under [regulation 22(1)(a)](#DLM2378500) or 22(2)(a)(i)<br>- (CV) is the mean gross calorific value of the fuel samples as recorded under regulation 22(1)(b) or as determined by reference to the results of the tests referred to in regulation 22(2)(a)(iii)(A) or (B); or |  |  |  |  |
-| (b) |  | H = |  | D | − B × CV |
-|  |  |  | U |  |  |
-|  | where—<br>- (B) is,—<br>- (a) if the class relates to used or waste oil, the total number of tonnes of obligation fuel component of the used or waste oil combusted in the particular equipment during the measurement period, as recorded under [regulation 22(2)(b)(iii)(A)](#DLM2378500); and<br>- (b) in any other case, zero<br>- (CV) is,—<br>- (a) if the class relates to used or waste oil, the weighted average calorific value of the used or waste oil as calculated by reference to the information recorded under regulation 22(2)(b)(iii)(B); and<br>- (b) in any other case, zero<br>- (D) is the energy output in terajoules produced by the particular equipment through its combustion of the class of fuel during the measurement period as recorded in regulation 22(2)(b)(i)<br>- (U) is the gross efficiency of the particular equipment during the measurement period as estimated under regulation 22(2)(b)(ii). |  |  |  |  |
+|  |  |
+| --- | --- |
+| (a) | H = A × CV |
+|  | where—<br>- (A) is the total tonnes of the class of fuel combusted by the particular equipment during the measurement period as recorded under [regulation 22(1)(a)](#DLM2378500) or 22(2)(a)(i)<br>- (CV) is the mean gross calorific value of the fuel samples as recorded under [regulation 22(1)(b)](#DLM2378500) or as determined by reference to the results of the tests referred to in regulation 22(2)(a)(iii)(A) or (B); or |
+| (b) | H = (D ÷ U) − (B × CV) |
+|  | where—<br>- (B) is,—<br>- (a) if the class relates to used or waste oil, the total number of tonnes of obligation fuel component of the used or waste oil combusted in the particular equipment during the measurement period, as recorded under [regulation 22(2)(b)(iii)(A)](#DLM2378500); and<br>- (b) in any other case, zero<br>- (CV) is,—<br>- (a) if the class relates to used or waste oil, the weighted average calorific value of the used or waste oil as calculated by reference to the information recorded under [regulation 22(2)(b)(iii)(B)](#DLM2378500); and<br>- (b) in any other case, zero<br>- (D) is the energy output in terajoules produced by the particular equipment through its combustion of the class of fuel during the measurement period as recorded in [regulation 22(2)(b)(i)](#DLM2378500)<br>- (U) is the gross efficiency of the particular equipment during the measurement period as estimated under [regulation 22(2)(b)(ii)](#DLM2378500). |
 
 <details><summary>Amendment history</summary>
 
@@ -1076,10 +1054,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 - (e) estimate the gross amount of CH<sub>4</sub> in tonnes that the disposal facility is expected to generate in the year in accordance with subclause (2); and
 - (f) calculate the estimated efficiency of the LFG collection and destruction system over the year in accordance with the following formula:
 
-  |  |  |  |
-  | --- | --- | --- |
-  | C = D × |  | Q |
-  |  | G |  |
+  C = D × Q ÷ G
 
   where—
 
@@ -1093,7 +1068,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 
 - (g) calculate a unique emissions factor for the facility in accordance with the following formula:
 
-  UEF = 1.31 × (1 − C)
+  UEF = 1.19 × (1 − C)
 
   where—
 
@@ -1116,7 +1091,7 @@ A waste participant who wishes to calculate a unique emissions factor that relat
     - (C) the data was collected in accordance with, or substantially in accordance with, the same method as data is collected for the year in respect of which the estimated gross methane generation is being calculated:
   - (ii) does not have historical data available that meets the criteria in subparagraph (i), the participant must—
     - (A) use the default figures for waste composition from the second column in [Schedule 3](#DLM3515161) for the year; and
-    - (B) base tonnage for the year on the average filling rate over the life of the disposal facility up to the first year in which weighbridge data is available; and
+    - (B) base tonnage for the year either on the average filling rate over the life of the disposal facility up to the first year in which the weighbridge data is available or on other data for the year that the EPA is satisfied enables a reasonably reliable estimate of tonnage; and
 - (c) a split of 50:50 by weight between garden and other putrescible waste must be assumed when inputting historical or interpolated data; and
 - (d) the estimated time for anaerobic generation to commence at the disposal facility is 6 months; and
 - (e) the following inputs must be used to the extent relevant when applying the model:
@@ -1136,7 +1111,8 @@ A waste participant who wishes to calculate a unique emissions factor that relat
 <details><summary>Amendment history</summary>
 
 - Regulation 23C: inserted, on 1 January 2011, by [regulation 8](../2010/337-climate-change-unique-emissions-factors-amendment-regulations-2010.md#DLM3252822) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2010 (SR 2010/337).
-- Regulation 23C(1)(g) formula: amended, on 1 January 2014, by [regulation 10](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575316) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2013 (SR 2013/383).
+- Regulation 23C(1)(g) formula: replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(1)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+- Regulation 23C(2)(b)(ii)(B): replaced, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 5(2)](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586128) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
 
 </details>
 
@@ -1544,14 +1520,20 @@ The EPA may, if he or she thinks fit, cancel a notice of recognition, and issue 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
 | **Waste stream component** | **Default waste composition data (SWAP)** | **IPCC DOC** | **Equivalent methane generation potential**<br>**Lo (m<sup>3</sup> CH<sub>4</sub>/tonne)** | **Decay rate constant**<br>**k** |
-| Food | 0.0% | 0.15 | 75 | 0.185 |
-| Garden | 23.3% | 0.20 | 100 | 0.100 |
-| Paper | 14.9% | 0.40 | 200 | 0.060 |
-| Wood | 13.9% | 0.43 | 215 | 0.030 |
-| Textile | 3.9% | 0.24 | 120 | 0.060 |
-| Nappies | 2.7% | 0.24 | 120 | 0.100 |
-| Sewage sludge | 0.0% | 0.05 | 25 | 0.185 |
-| Other | 41.3% | 0.00 | 0 | 0.000 |
+| Food | 16.8% | 0.15 | 75 | 0.185 |
+| Garden | 8.3% | 0.20 | 100 | 0.100 |
+| Paper | 10.7% | 0.40 | 200 | 0.060 |
+| Wood | 11.9% | 0.43 | 215 | 0.030 |
+| Textile | 5.6% | 0.24 | 120 | 0.060 |
+| Nappies | 3.0% | 0.24 | 120 | 0.100 |
+| Sewage sludge | 3.9% | 0.05 | 25 | 0.185 |
+| Other | 39.8% | 0.00 | 0 | 0.000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 January 2016 (applying for the year commencing on that date and for each subsequent year), by [regulation 6](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586108) of the Climate Change (Unique Emissions Factors) Amendment Regulations 2015 (LI 2015/219).
+
+</details>
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
@@ -1563,7 +1545,7 @@ Date of notification in *Gazette*: 1 October 2009.
 
 ### 1 General
 
-This is a reprint of the Climate Change (Unique Emissions Factors) Regulations 2009 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Climate Change (Unique Emissions Factors) Regulations 2009 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
@@ -1574,6 +1556,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Unique Emissions Factors) Amendment Regulations 2015](../2015/219-climate-change-unique-emissions-factors-amendment-regulations-2015.md#DLM6586119) (LI 2015/219)
 
 [Climate Change (Unique Emissions Factors) Amendment Regulations 2013](../2013/383-climate-change-unique-emissions-factors-amendment-regulations-2013.md#DLM5575300) (SR 2013/383)
 
