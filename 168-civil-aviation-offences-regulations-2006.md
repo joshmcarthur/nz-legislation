@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2015-12-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2016-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 December 2015
+**Version as at:** 1 February 2016
 
 Dame Sian Elias, Administrator of the Government
 
@@ -1667,6 +1667,20 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 146.105(f) | Holder of design organisation certificate must comply with conditions prescribed for changes. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 146.105(g) | Holder of design organisation certificate must forward certificate to Director for amendment where required. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 146.105(h) | Holder of design organisation certificate must amend exposition as Director considers necessary in interests of safety. | 5,000 | 30,000 | 2,000 | 12,000 |
+| **Part 147** | **Maintenance training organisations—certification** |  |  |  |  |
+| Rule 147.3(b) | Organisation must not conduct any activity specified in rule 147.3(a) without certificate granted or renewed under rule 147.35. | 5,000 | 30,000 | 500 | 3,000 |
+| Rule 147.25(a)(1) | Organisation must ensure exposition is amended to remain current. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 147.25(a)(2) | Organisation must ensure amendments made to exposition comply with— |  |  |  |  |
+|  | - (a) Civil Aviation Rules: | 2,500 | 15,000 | 1,000 | 6,000 |
+|  | - (b) amendment procedure contained in exposition. | 625 | 3,750 | 250 | 1,500 |
+| Rule 147.25(a)(3) | Organisation must provide Director with copy of each amendment to exposition as soon as practicable after amendment is made. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 147.25(a)(4) | Organisation must amend exposition as Director considers necessary in interests of aviation safety. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 147.25(b) | Organisation must obtain Director’s approval to make specified change. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 147.27(1) | Organisation must hold at least 1 copy of exposition at each major location specified in exposition. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 147.27(2) | Organisation must make each applicable part of exposition available to personnel who require those parts to carry out their duties. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 147.29 | Organisation must comply with all procedures included in exposition. | 5,000 | 30,000 | – | – |
+| Rule 147.57(a) | Organisation must identify, collect, index, store, and maintain records for training courses. | 2,500 | 15,000 | 1,000 | 6,000 |
+| Rule 147.57(b) | Organisation must keep and maintain specified records in accordance with rule 147.57(c). | 625 | 3,750 | 250 | 1,500 |
 | **Part 148** | **Aircraft manufacturing organisations— certification** |  |  |  |  |
 | Rule 148.5 | No person may exercise prescribed privileges except as authorised by manufacturing organisation certificate. | 5,000 | 30,000 |  |  |
 | Rule 148.13(c) | Holder of expired or revoked manufacturing organisation certificate must surrender certificate to Director. | 1,250 | 7,500 | 500 | 3,000 |
@@ -1831,6 +1845,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 February 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/308-civil-aviation-offences-amendment-regulations-no-2-2015.md) of the Civil Aviation (Offences) Amendment Regulations (No 2) 2015 (LI 2015/308).
 - Schedule 1: amended, on 10 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/258-civil-aviation-offences-amendment-regulations-2015.md) of the Civil Aviation (Offences) Amendment Regulations 2015 (LI 2015/258).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Schedule 1: amended, on 13 June 2013, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/132-civil-aviation-offences-amendment-regulations-2013.md) of the Civil Aviation (Offences) Amendment Regulations 2013 (SR 2013/132).
@@ -2125,6 +2140,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Civil Aviation (Offences) Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/308-civil-aviation-offences-amendment-regulations-no-2-2015.md) (LI 2015/308)
 
 [Civil Aviation (Offences) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/258-civil-aviation-offences-amendment-regulations-2015.md) (LI 2015/258)
 
