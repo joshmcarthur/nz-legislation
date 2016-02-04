@@ -9,9 +9,9 @@ assent: "1992-09-25"
 
 # Mutual Assistance in Criminal Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/86-mutual-assistance-in-criminal-matters-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/86/en/2016-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 4 February 2016
 
 **Assent:** 25 September 1992
 
@@ -791,7 +791,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 11(2) (Aust)
 - (e) the request relates to the prosecution or punishment of a person in respect of an act or omission that, if it had occurred in New Zealand, would have constituted an offence under the military law of New Zealand but not also under the ordinary criminal law of New Zealand; or
 - (f) the granting of the request would prejudice the sovereignty, security, or national interests of New Zealand; or
 - (g) in the case of a request made pursuant to [section 37](#DLM274424) or [section 38](#DLM274427) for the attendance of any person in that foreign country, the person to whom the request relates is not prepared to give his or her consent to the transfer; or
-- (h) the request is for assistance of a kind that cannot be given under this Act, or would require steps to be taken for its implementation that could not be lawfully taken; or
+- (h) the request is for assistance of a kind that cannot be given under this Act, or would require steps to be taken for its implementation that could not be lawfully taken.
 - (i) *\[Repealed\]*
 
 (2) Subject to subsections (3) and (4), a request by a foreign country for assistance under this Part may be refused if, in the opinion of the Attorney-General,—
@@ -893,27 +893,28 @@ the Attorney-General may authorise, in writing, assistance in accordance with th
 (1) A foreign country may request the Attorney-General to assist in arranging—
 
 - (a) the taking of evidence in New Zealand; or
-- (b) the production of documents or other articles in New Zealand.
+- (b) the production of documents or other articles in New Zealand; or
+- (c) the undertaking of a forensic comparison under the [Criminal Investigations (Bodily Samples) Act 1995](../1995/55-criminal-investigations-blood-samples-act-1995.md#DLM368903) and the production of a document specifying the result of that comparison.
 
-(2) Where, on receipt of a request made under subsection (1) by a foreign country, the Attorney-General is satisfied—
+(2) The Attorney-General may, in writing, authorise the requested assistance if,—
 
-- (a) that the request relates to criminal proceedings in the foreign country; and
-- (b) that there are reasonable grounds for believing that the evidence can be taken or, as the case may be, the documents or other articles can be produced in New Zealand,—
+- (a) in the case of receipt of a request made under subsection (1)(a) or (b) by a foreign country, the Attorney-General is satisfied that—
+  - (i) the request relates to criminal proceedings in the foreign country; and
+  - (ii) there are reasonable grounds for believing that the evidence can be taken or the documents or other articles can be produced in New Zealand:
+- (b) in the case of receipt of a request made under subsection (1)(c) by a foreign country, the Attorney-General is satisfied that—
+  - (i) the request relates to a criminal matter in the foreign country; and
+  - (ii) the request is in respect of an offence that corresponds to an offence in New Zealand that is punishable by a term of imprisonment of more than 1 year.
 
-the Attorney-General may authorise, in writing, assistance in accordance with this section.
+(3) If, under subsection (2), the Attorney-General authorises—
 
-(3) Where, under subsection (2), the Attorney-General authorises the taking of evidence, a Judge may, subject to [sections 32](#DLM274417) and [33](#DLM274418) and to any regulations made under this Act, take the evidence on oath of each witness appearing before the Judge, and shall—
-
-- (a) cause the evidence to be put in writing and certify, in the prescribed form, that the evidence was taken by the Judge; and
-- (b) cause the writing to be sent to the Attorney-General.
-
-(4) Where, under subsection (2), the Attorney-General authorises the production of documents or other articles, a Judge may, subject to [sections 32](#DLM274417) and [33](#DLM274418) and to any regulations made under this Act, require the production of the documents or other articles, and, unless the Judge otherwise orders, shall cause the documents, or copies of the documents certified by the Judge to be true copies, or the other articles, to be sent to the Attorney-General.
-
-Mutual Assistance in Criminal Matters Act 1987 s 13(1), (2) (Aust)
+- (a) the taking of evidence, a Judge may, subject to [sections 32](#DLM274417) and [33](#DLM274418) and to any regulations made under this Act, take the evidence on oath of each witness appearing before the Judge and must, in this case,—
+  - (i) cause the evidence to be put in writing and certify, in the prescribed form, that the evidence was taken by the Judge; and
+  - (ii) cause the writing to be sent to the Attorney-General:
+- (b) the production of documents or other articles, a Judge may, subject to [sections 32](#DLM274417) and [33](#DLM274418) and to any regulations made under this Act, require the production of the documents or other articles, and, unless the Judge otherwise orders, must cause the documents, or copies of the documents certified by the Judge to be true copies, or the other articles, to be sent to the Attorney-General.
 
 <details><summary>Amendment history</summary>
 
-- Section 31(1): amended, on 1 March 1999, by [section 9](../1998/15-mutual-assistance-in-criminal-matters-amendment-act-1998.md#DLM425348) of the Mutual Assistance in Criminal Matters Amendment Act 1998 (1998 No 15).
+- Section 31: replaced, on 4 February 2016, by [section 4](../2015/107-mutual-assistance-in-criminal-matters-amendment-act-2015.md#DLM6603908) of the Mutual Assistance in Criminal Matters Amendment Act 2015 (2015 No 107).
 
 </details>
 
@@ -1037,7 +1038,7 @@ Mutual Assistance in Criminal Matters Act 1987 ss 26, 27 (Aust)
 - (a) in the case of a person who is a prisoner, direct that the prisoner be released from the prison in which that person is detained for the purpose of travelling to the foreign country to give evidence at the hearing, and may make arrangements for the prisoner to travel to the foreign country in the custody of a constable or a prison officer:
 - (b) in the case of any other person, approve and arrange the travel of the person to the foreign country to give evidence at the hearing, and may obtain such approvals, authorities, and permissions as are required for the purpose, including the variation, discharge, or suspension of the conditions of the person’s release, or the variation, cancellation, or suspension of the person’s sentence, or of the conditions of the person’s sentence.
 
-(4) A direction given, pursuant to subsection (3)(a), by the Attorney-General in respect of a prisoner shall be sufficient authority for the release of the prisoner from the penal institution in which he or she is detained for the purposes of the direction.
+(4) A direction given, pursuant to subsection (3)(a), by the Attorney-General in respect of a prisoner shall be sufficient authority for the release of the prisoner from the prison in which he or she is detained for the purposes of the direction.
 
 (5) Every person released under a direction given pursuant to subsection (3)(a) shall, while that person is in New Zealand during the period of that release, be deemed, for the purposes of [section 120](../1961/43-crimes-act-1961.md#DLM329014) of the Crimes Act 1961 (which relates to escaping from lawful custody) and for that purpose only, to continue to be in the legal custody of the person in whose custody he or she was when in the prison from which he or she is so released.
 
@@ -1744,7 +1745,7 @@ Mutual Assistance in Criminal Matters Act 1987 s 44 (Aust)
 |  |  | [9](../1975/116-misuse-of-drugs-act-1975.md#DLM436264) |  | cultivation of prohibited plants |
 |  |  | [10](../1975/116-misuse-of-drugs-act-1975.md#DLM436266) |  | aiding offences against corresponding law of another country |
 |  |  | [12A](../1975/116-misuse-of-drugs-act-1975.md#DLM436279) |  | equipment, material, and substances used in production or cultivation of controlled drugs |
-|  | [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) |  | Offence to knowingly import or export precursor substances for unlawful use |  |
+|  | [12AB](../1975/116-misuse-of-drugs-act-1975.md#DLM436281) |  | knowingly import or export precursor substances for unlawful use |  |
 |  |  | [12B](../1975/116-misuse-of-drugs-act-1975.md#DLM436285) |  | laundering proceeds of drug offences |
 |  |  | [12C](../1975/116-misuse-of-drugs-act-1975.md#DLM436404) |  | commission of offences outside New Zealand |
 | - (5) The Single Convention on Narcotic Drugs, done at New York on 30 March 1961<br>*or*<br>- (6) The Protocol to the Single Convention on Narcotic Drugs, done at Geneva on 25 March 1972<br>*or*<br>- (7) The Convention on Psychotropic Substances, done at Vienna on 21 February 1971 |  | An offence against any of the following sections of the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100): |  |  |
