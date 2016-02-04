@@ -9,9 +9,9 @@ assent: "1995-10-24"
 
 # Criminal Investigations (Bodily Samples) Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/55-criminal-investigations-blood-samples-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/55/en/2016-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 4 February 2016
 
 **Former title:** Criminal Investigations (Blood Samples) Act 1995
 
@@ -19,7 +19,7 @@ assent: "1995-10-24"
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -313,8 +313,8 @@ This Act binds the Crown.
 - (a) in a prison; or
 - (b) in a residence administered by the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
 - (c) in, or on leave from, a hospital—
-  - (i) under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1993; or
-  - (ii) following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1993; or
+  - (i) under [section 46](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263406) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
+  - (ii) following an application under [section 45(2)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263090) of the Mental Health (Compulsory Assessment and Treatment) Act 1992; or
   - (iii) under an order under [section 34(1)(a)(i)](../2003/115-criminal-procedure-mentally-impaired-persons-act-2003.md#DLM224504) of the Criminal Procedure (Mentally Impaired Persons) Act 2003; or
 - (d) in, or on leave from, a secure facility—
   - (i) following an application under [section 29(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225412) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003; or
@@ -330,7 +330,7 @@ This Act binds the Crown.
 (3) To avoid doubt, a person is not detained under a sentence of imprisonment under subsection (1) if he or she has been convicted of an imprisonable offence or offence against any of the provisions listed in [Part 3](#DLM3222222) of the Schedule and in relation to that offence he or she is—
 
 - (a) serving a sentence of imprisonment by way of home detention; or
-- (ab) subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002
+- (ab) subject to residential restrictions imposed under [section 15](../2002/10-parole-act-2002.md#DLM138471) of the Parole Act 2002; or
 - (b) detained in a prison subject to an interim recall order.
 
 <details><summary>Amendment history</summary>
@@ -1617,7 +1617,10 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 - (a) for the purpose of forensic comparison in the course of a criminal investigation by the Police:
 - (b) for the purpose of making the information available, in accordance with the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), to the person to whom the information relates:
-- (c) for the purpose of administering the DNA profile databank.
+- (c) for the purpose of administering the DNA profile databank:
+- (d) for the purpose of responding to a request under the [Mutual Assistance in Criminal Matters Act 1992](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM273056) if—
+  - (i) access to the information requested is authorised by the Attorney-General; and
+  - (ii) the request relates to an offence that corresponds to an offence in New Zealand that is punishable by a term of imprisonment of more than 1 year.
 
 (2) Nothing in this section applies in relation to information that does not identify any person.
 
@@ -1631,6 +1634,7 @@ Subject to [sections 60](#DLM369599), [60A](#DLM3220357), and [62](#DLM369806), 
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1)(d): inserted, on 4 February 2016, by [section 4](../2015/98-criminal-investigations-bodily-samples-amendment-act-2015.md#DLM6602708) of the Criminal Investigations (Bodily Samples) Amendment Act 2015 (2015 No 98).
 - Section 27(4)(ab): inserted, on 15 April 2004, by [section 20](../2003/113-criminal-investigations-bodily-samples-amendment-act-2003.md#DLM222110) of the Criminal Investigations (Bodily Samples) Amendment Act 2003 (2003 No 113).
 
 </details>
@@ -2596,7 +2600,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 - (a) in the custody of the Police; or
 - (b) in the custody of the chief executive of the department for the time being responsible for the administration of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087); or
-- (c) in custody any prison; or
+- (c) in custody in any prison; or
 - (d) in a hospital under the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175); or
 - (e) in a facility under the [Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224577).
 
@@ -2672,7 +2676,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 (5) A Judge may, if he or she considers it appropriate, on an application under this section, vary a compulsion order or databank compulsion notice in any manner he or she thinks fit, including (without limitation) variation of—
 
 - (a) the application of a condition included in an order under [section 24A(2), (3), or (5)](#DLM369221); or
-- (b) the particulars included in a notice under [section 39A(2)(c), or (4)](#DLM369288).
+- (b) the particulars included in a notice under [section 39A(2)(c) or (4)](#DLM369288).
 
 (6) To avoid doubt, an application must not be made under subsection (1) to vary a date or place, or date and place, agreed to by the person to whom the compulsion order or databank compulsion notice relates and a constable under [section 24A(2)](#DLM369221) or [section 39A(2)(c)](#DLM369288), or to vary a date agreed to by those persons under section 24A(4)(b) or section 39A(3)(b)(ii), but that date or place, or date and place, may be varied by a further agreement between the parties.
 
@@ -2722,7 +2726,7 @@ Where subsection (4)(c) or subsection (6)(b) of [section 37](#DLM369280) applies
 
 (6) A constable may indicate to a person making an election under subsection (3) or (4)(a) that the Police prefer a particular method for taking the sample be used.
 
-(7) If a person has been given a reasonable opportunity under subsection (3) or (4)(a) to chose the method by which the sample is to be taken and has indicated that he or she has no preference as to the method by which the sample is taken, a constable must choose which of the 3 methods is to be used to take the sample.
+(7) If a person has been given a reasonable opportunity under subsection (3) or (4)(a) to choose the method by which the sample is to be taken and has indicated that he or she has no preference as to the method by which the sample is taken, a constable must choose which of the 3 methods is to be used to take the sample.
 
 (8) [Section 54(2)](#DLM369578) and, if applicable, section 54(3) apply if a person refuses to allow a bodily sample to be taken after a decision has been made by a constable under subsection (7).
 
@@ -4000,7 +4004,7 @@ The amendments made to this Act by the [Criminal Investigations (Bodily Samples)
 | Robbery | [section 234](../1961/43-crimes-act-1961.md#DLM330250) |
 | Aggravated robbery | [section 235](../1961/43-crimes-act-1961.md#DLM330254) |
 | Assault with intent to rob | [section 237](../1961/43-crimes-act-1961.md#DLM330263) |
-| Aggravated burglary | [section 240A](../1961/43-crimes-act-1961.md#DLM330278) |
+| Aggravated burglary | [section 240A](../1961/43-crimes-act-1961.md#DLM6367801) |
 | Burglary | [section 241](../1961/43-crimes-act-1961.md#DLM330283) |
 | Entering with intent | [section 242](../1961/43-crimes-act-1961.md#DLM330285) |
 |  | *Crimes Act 1961 (before commencement of Crimes Amendment Act 2005)* |
@@ -4168,13 +4172,15 @@ This is a reprint of the Criminal Investigations (Bodily Samples) Act 1995 that 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Criminal Investigations (Bodily Samples) Amendment Act 2015](../2015/98-criminal-investigations-bodily-samples-amendment-act-2015.md#DLM6602702) (2015 No 98)
 
 [Criminal Investigations (Bodily Samples) Amendment Act 2013](../2013/112-criminal-investigations-bodily-samples-amendment-act-2013.md#DLM5621200) (2013 No 112)
 
