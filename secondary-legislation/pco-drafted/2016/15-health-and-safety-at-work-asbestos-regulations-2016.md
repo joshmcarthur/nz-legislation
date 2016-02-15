@@ -10,7 +10,7 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Asbestos) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/15-health-and-safety-at-work-asbestos-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -1162,7 +1162,7 @@ Model Work Health and Safety Regulations 2011 (Aust) r 475
 - (b) implement controls to prevent exposure of anyone else to asbestos; and
 - (c) prevent the further release of respirable asbestos fibres.
 
-(2) A person who contravenes subclause (2) commits an offence and is liable on conviction,—
+(3) A person who contravenes subclause (2) commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $10,000:
 - (b) for any other person, to a fine not exceeding $50,000.
