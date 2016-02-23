@@ -9,9 +9,9 @@ assent: "1989-12-19"
 
 # Energy (Fuels, Levies, and References) Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/140-ministry-of-energy-abolition-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/140/en/2016-02-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 23 February 2016
 
 **Former title:** Ministry of Energy (Abolition) Act 1989
 
@@ -404,32 +404,20 @@ shall supply the Secretary with true and accurate returns of the energy content 
 
 #### 24 Petroleum or engine fuel monitoring levy
 
-(1) A levy of 0.045 cents, or such lesser amount as may be prescribed, is payable for each complete litre of petroleum or engine fuel that is,—
-
-- (a) if no Order in Council is in force under paragraph (b), specified in the Excise and Excise-equivalent Duties Table (as defined in [section 76A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) as a type of—
-  - (i) motor spirit; or
-  - (ii) diesel; or
-  - (iii) biodiesel; or
-  - (iv) ethyl alcohol specified under the heading **Fuels** in Part A or B of the Excise and Excise-equivalent Duties Table (as so defined); or
-- (b) specified in the Excise and Excise-equivalent Duties Table (as so defined) and prescribed by an Order in Council made on the recommendation of the Minister.
+(1) A levy is payable at the rate prescribed under [section 33](#DLM195049) for each complete litre of petroleum or engine fuel of a type specified in regulations made under [section 35(1)(fa)](#DLM195052).
 
 (2) The levy must be paid to the New Zealand Customs Service—
 
-- (a) by the person who would be liable to pay excise duty or excise-equivalent duty under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) if any were payable; and
+- (a) by the person who would be liable to pay any excise duty or excise-equivalent duty on the petroleum or engine fuel under the [Customs and Excise Act 1996](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) if any were payable; and
 - (b) when any excise duty or excise-equivalent duty would be paid if any were payable.
 
-(3) The New Zealand Customs Service must collect the levy on behalf of the Secretary and must pay the amount collected to the Secretary.
+(3) The New Zealand Customs Service must collect the levy on behalf of the Crown.
 
-(4) In respect of the levy,—
-
-- (a) [sections 14](#DLM194794), [26](#DLM195040), and [29 to 34](#DLM195044) apply:
-- (b) [sections 27](#DLM195041) and [28](#DLM195043) do not apply.
+(4) [Section 28](#DLM195043) (which provides a penalty for late payment of a levy) does not apply in respect of the levy.
 
 <details><summary>Amendment history</summary>
 
-- Section 24: substituted, on 1 October 2008, by [section 7](../2008/60-energy-fuels-levies-and-references-amendment-act-2008.md#DLM1382728) of the Energy (Fuels, Levies, and References) Amendment Act 2008 (2008 No 60).
-- Section 24(1)(a): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
-- Section 24(1)(b): substituted, on 1 January 2010, by [section 11(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
+- Section 24: replaced, on 23 February 2016, by [section 5](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM5720916) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 
 </details>
 
@@ -508,15 +496,13 @@ All money payable to the Secretary or the New Zealand Customs Service under this
 
 <a id="DLM195045"></a>
 
-#### 30 Payment of levy into account
+#### 30 Payment of levy into Crown Bank Account
 
-(1) All money received by the Secretary under [section 22](#DLM195024) or [23](#DLM195026) must be paid into a Crown Bank Account.
-
-(2) All money received by the Secretary under [section 24](#DLM195028) must be paid into the Departmental Bank Account of the responsible department of State.
+All money received by the Secretary or the New Zealand Customs Service under this Part must be paid into a Crown Bank Account.
 
 <details><summary>Amendment history</summary>
 
-- Section 30: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 30: replaced, on 23 February 2016, by [section 8](../2015/2-energy-fuels-levies-and-references-amendment-act-2015.md#DLM6171201) of the Energy (Fuels, Levies, and References) Amendment Act 2015 (2015 No 2).
 
 </details>
 
@@ -588,12 +574,6 @@ under this section as witnesses have in courts of law.
 (3) Before recommending that regulations be made under this section, the Minister must consult persons or organisations considered by the Minister to represent the persons affected by the levy concerned.
 
 (4) *\[Repealed\]*
-
-2017-01-01
-
-[Energy (Petroleum or Engine Fuel Monitoring Levy) Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/304-energy-petroleum-or-engine-fuel-monitoring-levy-regulations-2015.md)
-
-These regulations deemed revoked on close of 31 December 2016, unless confirmed prior to that date.
 
 <details><summary>Amendment history</summary>
 
@@ -1175,7 +1155,7 @@ Every person commits an offence who,—
 
 #### 36 Power of Minister to require information
 
-(1) The Minister may, by notice in writing to a person described in subsection (1A), require that person to supply to the Minister, by a date specified in the notice, any information specified in the notice in relation to the following:
+(1) The Minister may, by notice in writing to a person described in subsection (1B), require that person to supply to the Minister, by a date specified in the notice, any information specified in the notice in relation to the following:
 
 - (a) the price, suitability, quantity, or nature of petroleum, refined petroleum products, or engine fuel, or goods capable of being used to make engine fuel either in New Zealand or elsewhere:
 - (b) *\[Repealed\]*
