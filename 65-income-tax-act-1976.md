@@ -9,15 +9,13 @@ assent: "1976-12-09"
 
 # Income Tax Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/65-income-tax-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/65-income-tax-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/65/en/2010-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/65-income-tax-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/65-income-tax-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/65-income-tax-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/65/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 August 2010
+**Version as at:** 24 February 2016
 
 **Assent:** 9 December 1976
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this eprint.
-
-A general outline of these changes is set out in the notes at the end of this eprint, together with other explanatory material about this eprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This Act is administered by the Inland Revenue Department.
 
@@ -29,11 +27,15 @@ This Act is administered by the Inland Revenue Department.
 
 |  |
 | --- |
-| *The Income Tax Act 1976 is not available on this website. For more information, see http://www.legislation.govt.nz/about.aspx#whatisprovided* |
+| *The Income Tax Act 1976 is not available on this website. For more information, see http://www.legislation.govt.nz/howitworks.aspx#whatonsite* |
 
 <details><summary>Amendment history</summary>
 
 - Section 108I(1)(b): substituted (with effect on 1 April 1993), on 6 October 2009, by [section 855(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401896) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 226(1) **qualifying trust**: replaced (with effect on 1 April 1988 and applying for the income year commencing 1 April 1988 and later income years), on 24 February 2016, by [section 295(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 226(1) **qualifying trust** paragraph (c): inserted (with effect on 1 April 1988 and applying for the income year commencing 1 April 1990 and later income years), on 24 February 2016, by [section 295(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 228(8): inserted (with effect on 1 April 1988 and applying for the income year commencing 1 April 1988 and later income years), on 24 February 2016, by [section 296(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569789) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 228(9): inserted (with effect on 1 April 1988 and applying for the income year commencing 1 April 1988 and later income years), on 24 February 2016, by [section 296(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569789) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 374A **dependent child** paragraph (da): inserted, on 24 August 2010 (applying for the 1991–92 and subsequent income years and only for the purpose of validating payments of family support credits of tax made under Part 11A of the Income Tax Act 1976 in relation to any of those income years), by [section 4(1)](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170211) of the Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104).
 - Schedule 21 item 17: added (with effect on 1 October 2001), on 6 October 2009, by [section 856(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401897) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -142,19 +144,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 1993–94 and later income years.
 
-**Notes**
+**Eprint notes**
 
 ### 1 General
 
-This is an eprint of the Income Tax Act 1976. It incorporates all the amendments to the order as at 24 August 2010. The list of amendments at the end of these notes specifies all the amendments incorporated into this eprint since 5 October 2009.
-
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+This is an eprint of the Income Tax Act 1976 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 About this eprint
 
-This eprint has not been officialised. For more information about officialisation, please *see* “Making online legislation official” under “Status of legislation on this site” in the About section of this website.
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
-### 3 List of amendments incorporated in this eprint (most recent first)
+### 3 Amendments incorporated in this eprint
+
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 295](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569784), [296](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569789)
 
 Taxation (Definitions of Dependent Child) Act 2010 (2010 No 104): [section 4](../2010/104-taxation-definitions-of-dependent-child-act-2010.md#DLM3170211)
 
