@@ -9,9 +9,9 @@ assent: "2013-04-16"
 
 # Child Support Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 24 February 2016
 
 **Assent:** 16 April 2013
 
@@ -41,13 +41,16 @@ This Act is the Child Support Amendment Act 2013.
 
 (3) Sections in [Part 1](#DLM4071717) not referred to in subsection (1) or (2) come into force on 1 April 2015.
 
-(4) [Part 2](#DLM4071852) comes into force on 1 April 2016.
+(4) [Sections 40(1)](#DLM4071872), [41](#DLM4071880), [42](#DLM4071884), [44](#DLM4071891), and [45](#DLM4071892) come into force on the day after the date on which the [Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391502) receives the Royal assent.
+
+(5) The rest of [Part 2](#DLM4071852) comes into force on 1 April 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 2(2): replaced, on 27 February 2014, by [section 151](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 2(3): replaced, on 27 February 2014, by [section 151](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 2(4): inserted, on 27 February 2014, by [section 151](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933115) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 2(4): replaced, on 24 February 2016, by [section 57](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391595) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 2(5): inserted, on 24 February 2016, by [section 57](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391595) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -75,11 +78,17 @@ Sections 18, 19 & 19A
 
 Part 1 (except sections 6, 18, 19, 19A, 31, 32)
 
+2016-02-25
+
+[Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
+
+Sections 40(1), 41, 42, 44, and 45 come into force on the day after the date on which the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 receives the Royal assent
+
 2016-04-01
 
 [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)
 
-Part 2
+rest of Part 2
 
 <a id="DLM4071717"></a>
 
@@ -147,8 +156,6 @@ The Long Title is repealed.
 >
 > **taxable income** has the meaning in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-.
-
 <details><summary>Amendment history</summary>
 
 - Section 5(1): amended, on 17 July 2013, by [section 166(1)](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -179,8 +186,6 @@ The following section is inserted after [section 3](../1991/142-child-support-ac
 (3) [Section 4](../1991/142-child-support-act-1991.md#DLM253511) is amended by inserting the following paragraph after paragraph (f):
 
 > - (fa) to affirm the right of carers who provide significant care to children to receive financial support in respect of those children from a parent or parents of the children:
-
-.
 
 (4) [Section 4(g)](../1991/142-child-support-act-1991.md#DLM253511) is amended by omitting “caregivers” and substituting “carers”.
 
@@ -224,8 +229,6 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 (1) [Section 5](../1991/142-child-support-act-1991.md#DLM253515) is amended by repealing paragraph (a) and substituting the following paragraph:
 
 > - (a) is under the age of 18, or is aged 18 and enrolled at and attending a school; and
-
-.
 
 (2) [Section 5](../1991/142-child-support-act-1991.md#DLM253515) is amended by adding the following subsections as subsections (2), (3), and (4):
 
@@ -902,8 +905,6 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >   - (i) for the child support year commencing on 1 April 2013, $871:
 >   - (ii) for each later child support year, the minimum annual rate of child support under this paragraph for the immediately preceding child support year, adjusted by the applicable inflation percentage:
 
-.
-
 (2) [Section 72(1)(b)](../1991/142-child-support-act-1991.md#DLM254334) is amended by omitting “qualifying custodian” and substituting “receiving carer”.
 
 <a id="DLM4071827"></a>
@@ -945,8 +946,6 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 
 > - (a) that the liability of a liable parent to pay child support to a carer in respect of the child has ceased in accordance with section 25 or 62; or
 > - (b) that an event or change of circumstances has occurred that alters the respective liability or entitlement of any parent or carer of the qualifying child,—
-
-.
 
 <a id="DLM4071829"></a>
 
@@ -1089,19 +1088,13 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (b) a decision under section 14 establishing the proportion of ongoing daily care that a carer provides to a qualifying child:
 > - (ba) a decision as to whether a particular child is or is not a dependent child of a person:
 
-.
-
 (2) [Section 90(1)](../1991/142-child-support-act-1991.md#DLM255121) is amended by repealing paragraph (d) and substituting the following paragraph:
 
 > - (d) a decision that a penalty has been imposed by operation of section 45 or 134:
 
-.
-
 (3) [Section 90(1)](../1991/142-child-support-act-1991.md#DLM255121) is amended by inserting the following paragraph after paragraph (h):
 
 > - (ha) a decision made under section 82(4) determining the date on which a change in living circumstances occurred:
-
-.
 
 <a id="DLM4071836"></a>
 
@@ -1180,8 +1173,6 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 
 > - (i) of high costs incurred by a parent or a receiving carer in enabling a parent or receiving carer to have contact with the child; or
 
-.
-
 (2) [Section 105](../1991/142-child-support-act-1991.md#DLM255350) is amended by repealing subsection (3) and substituting the following subsection:
 
 > (3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
@@ -1218,8 +1209,6 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 > - (a) the payee has—
 >   - (i) waived under section 179A the right to the payment to which the penalty relates; or
 >   - (ii) uplifted under section 180 the debt to which the penalty relates; and
-
-.
 
 ### Amendment to Part 9 (payment)
 
@@ -1584,8 +1573,6 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 > - (a) before 1 April 2016 under section 134(1)(a) (as repealed by the Child Support Amendment Act 2013); or
 > - (b) on or after 1 April 2016 under section 134(2) or (3) (as substituted by the Child Support Amendment Act 2013)
 
-.
-
 <details><summary>Amendment history</summary>
 
 - Section 40(2): amended, on 27 February 2014, by [section 157](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933122) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -1665,7 +1652,13 @@ The following section is inserted after [section 135F](../1991/142-child-support
 
 (2) [Section 135G(1)(a)](../1991/142-child-support-act-1991.md#DLM256049) is amended by inserting “some or” before “all of the financial support debt and initial late payment penalties to which the incremental penalties relate”.
 
-(3) [Section 135G(3)](../1991/142-child-support-act-1991.md#DLM256049) is amended by inserting “and sections 135GA(2)(b)(i) and 180A(1)(b)(i)” after “In this section”.
+(3) [Section 135G(3)](../1991/142-child-support-act-1991.md#DLM256049) is amended by inserting “and sections 135GA and 180A(1)(b)(i)” after “In this section”.
+
+<details><summary>Amendment history</summary>
+
+- Section 44(3): amended, on 24 February 2016, by [section 61](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391599) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM4071892"></a>
 
@@ -1678,16 +1671,26 @@ The following section is inserted after [section 135G](../1991/142-child-support
 > (1) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by section 135A if—
 >
 > - (a) the liable person has paid, or had written off in accordance with this Act, all of the liable person's financial support debt; and
-> - (b) the Commissioner is satisfied that recovery of those penalties would involve an inefficient use of the Commissioner's resources.
+> - (b) the Commissioner is satisfied that recovery of those penalties would do either or both of the following:
+>   - (i) place the liable person in serious hardship (as defined in section 135G(3)):
+>   - (ii) involve an inefficient use of the Commissioner’s resources.
 >
 > (2) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by section 135A if—
 >
-> - (a) the Commissioner has under section 180A written off all of the benefit component of an amount of child support (as defined in section 180A(2)) that is payable by the liable person to the Crown under this Act; and
-> - (b) the Commissioner is satisfied that those penalties relate to, or arise from, all of that written-off benefit component, and that recovery of those penalties would do either or both of the following:
->   - (i) place the liable parent in serious hardship (as defined in section 135G(3)):
+> - (a) the Commissioner has under section 180A written off some or all of the benefit component of an amount of child support (as defined in section 180A(2)) that is payable by the liable person to the Crown under this Act; and
+> - (b) the Commissioner is satisfied that those penalties relate to, or arise from, some or all of that written-off benefit component, and that recovery of those penalties would do either or both of the following:
+>   - (i) place the liable person in serious hardship (as defined in section 135G(3)):
 >   - (ii) involve an inefficient use of the Commissioner's resources.
 >
 > (3) Before making a decision under subsection (1)(b) or (2)(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 45: amended, on 24 February 2016, by [section 62(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391600) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 45: amended, on 24 February 2016, by [section 62(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391600) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 45: amended, on 24 February 2016, by [section 62(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391600) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 ### Amendment to Part 8 (mandatory relief from initial late payment penalties)
 
@@ -2015,8 +2018,6 @@ Section 276 (as added by [section 31](#DLM4837653) of this Act and amended by th
 
 > ## Part 1 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2015
 
-.
-
 (2) [Schedule 1](#DLM4837678) (as inserted by [section 32](#DLM4837655) of this Act) is amended by adding the following Part:
 
 > ## Part 2 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2016
@@ -2213,8 +2214,6 @@ Definition of **inflation percentage**: omit and substitute:
 
 > **inflation percentage** means, in relation to a child support year, the movement in the all groups index number of the New Zealand Consumers Price Index during the 12-month period that ends with 31 December before the start of the child-support year
 
-.
-
 Definition of **living allowance**: omit “section 30” and substitute “section 35A”.
 
 Definition of **payee**: omit “the person who is the qualifying custodian” and substitute “a person who is a receiving carer”.
@@ -2222,8 +2221,6 @@ Definition of **payee**: omit “the person who is the qualifying custodian” a
 Definition of **properly made**: omit and substitute:
 
 > **properly made**, in relation to an application for acceptance of a voluntary agreement, means made in accordance with section 55
-
-.
 
 <a id="DLM4071932"></a>
 
@@ -2684,8 +2681,6 @@ Repeal and substitute:
 
 > - (a) who is a parent or carer of a qualifying child; and
 
-.
-
 <a id="DLM4071994"></a>
 
 #### Section 125(2)
@@ -2770,6 +2765,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 57](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391595), [61–62](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391599)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
