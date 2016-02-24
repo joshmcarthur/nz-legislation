@@ -9,9 +9,9 @@ assent: "2004-05-07"
 
 # Income Tax Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/35-income-tax-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/35-income-tax-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/35/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2014
+**Version as at:** 24 February 2016
 
 **Assent:** 7 May 2004
 
@@ -106,7 +106,7 @@ net income , tax
 
 ## Part B Core Provisions
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_gph.89_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_gph.89_v2.jpg)
 
 <a id="DLM245356"></a>
 
@@ -199,9 +199,9 @@ Commissioner , double tax agreement , income tax , tax , tax avoidance arrangeme
 
 ### Subpart BC Calculating and satisfying income tax liabilities
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_gph.90_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_gph.90_v3.jpg)
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_gph.91_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_gph.91_v2.jpg)
 
 <a id="DLM245370"></a>
 
@@ -284,7 +284,7 @@ available net loss , net income , taxable income , tax year
 
 #### BC 6 Income tax liability of filing taxpayer
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_s.bc_6_gph.92_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_s.bc_6_gph.92_v2.jpg)
 
 **Calculation rules**
 
@@ -356,7 +356,7 @@ adjusted income tax liability , amount , Commissioner , refundable rebate , tax 
 
 #### BC 9 Satisfaction of income tax liability
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_s.bc_9_gph.93_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.b_spt.bc_s.bc_9_gph.93_v2.jpg)
 
 **Use of tax credits**
 
@@ -1441,13 +1441,13 @@ adverse event income equalisation scheme , income , main income equalisation sch
 
 (1) A person who receives a refund for a tax year under section [EK 12](#DLM257668) (Refund on request) derives for the person's corresponding income year an amount of income calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.5_gph.9_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.5_gph.9_v1.jpg)
 
 **Income from transfer from environmental restoration account**
 
 (2) If there is a transfer from a person's environmental restoration account under section [EK 15](#DLM257682) (Transfer on request), [EK 16](#DLM257685) (Transfer on death, bankruptcy, or liquidation), or [EK 19](#DLM257696) (Environmental restoration account of amalgamating company), the person derives for the corresponding income year an amount of income calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.5_gph.10_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.5_gph.10_v1.jpg)
 
 **Definitions of items in formulas**
 
@@ -2545,7 +2545,7 @@ amount , associated person , available subscribed capital , cancellation , Commi
 
 (1) Under the **ordering rule**, the available subscribed capital per share is calculated for a share using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.199_s.cd_15_ssg.218_ss.1_eqn.219_gph.220_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.199_s.cd_15_ssg.218_ss.1_eqn.219_gph.220_v2.jpg)
 
 **Definition of items in formula**
 
@@ -2558,7 +2558,7 @@ amount , associated person , available subscribed capital , cancellation , Commi
 
 (3) Under the **slice rule**, the available subscribed capital per share is calculated for a share using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.199_s.cd_15_ssg.222_ss.3_eqn.223_gph.224_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.199_s.cd_15_ssg.222_ss.3_eqn.223_gph.224_v2.jpg)
 
 **Definition of items in formula**
 
@@ -3292,7 +3292,7 @@ amount , company , dividend , pay
 
 (3) The 1 July 1994 balance is calculated using the formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.264_s.cd_32_ssg.308_ss.3_eqn.309_gph.310_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.264_s.cd_32_ssg.308_ss.3_eqn.309_gph.310_v3.jpg)
 
 **Definition of items in formula**
 
@@ -3437,7 +3437,7 @@ cancelled shares x asc per share.
 
 (25) In this section, the part of a dividend that is **fully credited** is the part that is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.264_s.cd_32_ssg.333_ss.25_eqn.334_gph.335_v5.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.264_s.cd_32_ssg.333_ss.25_eqn.334_gph.335_v5.jpg)
 
 **Definition of items in formula**
 
@@ -3478,7 +3478,7 @@ amalgamated company , amalgamating company , amalgamation , amount , associated 
 
 (1) For a share (**the share**) on the liquidation of the company, the **available capital distribution amount** is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.264_s.cd_33_ssg.339_ss.1_eqn.340_gph.341_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.264_s.cd_33_ssg.339_ss.1_eqn.340_gph.341_v6.jpg)
 
 **Definition of items in formula**
 
@@ -3644,7 +3644,7 @@ amalgamated company , amalgamating company , amalgamation , amount , available c
 
 (2) The amount of the person's attributed repatriation for the accounting period is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.13_ss.2_gph.18_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.13_ss.2_gph.18_v1.jpg)
 
 **Definition of items in formula**
 
@@ -3995,7 +3995,7 @@ accounting period , assessment , available subscribed capital , bonus issue , CF
 
 (4) For the purposes of subsection [(3)(b)](#DLM247426), the extent to which a person is required to deduct a dividend withholding payment is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.410_s.cd_42_ssg.414_ss.4_eqn.415_gph.416_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cd_sg.410_s.cd_42_ssg.414_ss.4_eqn.415_gph.416_v3.jpg)
 
 **Definition of items in formula**
 
@@ -4131,7 +4131,7 @@ accommodation , amount , expenditure on account of an employee , extra pay , inc
 - (a) if, when the employee acquires the shares under the share purchase agreement or disposes of the rights under the share purchase agreement, the employee is a transitional resident; and
 - (b) by an amount given by the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.15_ss.2_gph.20_v2.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.15_ss.2_gph.20_v2.jpg)
 
 amount , associated person , employee , employer , non-resident , share , share purchase agreement , share purchase scheme , tax year , transitional resident
 
@@ -4547,6 +4547,32 @@ amount , assessable income , income , income year , return of income , superannu
 <details><summary>Amendment history</summary>
 
 - Section CF 3: inserted, on 1 April 2014, by [section 141](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198442) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6756800"></a>
+
+#### CF 4 Person deriving pension from foreign superannuation scheme and returning as income before 1 April 2014
+
+**When this section applies**
+
+(1) This section applies when a person has, before 1 April 2014, an interest in a foreign superannuation scheme and—
+
+- (a) the interest would, in the absence of this provision, be an attributing interest; and
+- (b) on and after 1 April 2014 the interest is not an attributing interest; and
+- (c) the person—
+  - (i) does not derive from the foreign superannuation scheme, in the period beginning with 1 January 2000 and ending before 1 April 2014, a payment that is a withdrawal:
+  - (ii) derives payments, each of which is a pension, from the foreign superannuation scheme in the period beginning with 1 January 2000 and ending before 1 April 2014 and includes each payment in a return of income, for the income year of the payment, that is received by the Commissioner by the due date for the return of income.
+
+**No FIF income or FIF loss from interest**
+
+(2) The person is treated as having no FIF income or FIF loss from the interest for the period beginning with the start of the 2005–06 income year and ending with the finish of the 2007–08 income year.
+
+attributing interest , Commissioner , FIF income , FIF loss , foreign superannuation scheme , income year , pension , return of income
+
+<details><summary>Amendment history</summary>
+
+- Section CF 4: inserted (with effect on 31 March 2008), on 24 February 2016, by [section 284](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392018) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -5166,7 +5192,7 @@ amount , general insurance contract , IFRS 4 , income , income year , insurer , 
 
 (2) The superannuation fund derives from the withdrawal an amount of assessable income that is given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.172_ss.1_gph.17_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.172_ss.1_gph.17_v2.jpg)
 
 **Definition of items in formula**
 
@@ -6336,7 +6362,7 @@ amount , company , income , income year , mining purposes , prescribed period , 
 
 (3) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cu_sg.634_s.cu_16_ssg.699_ss.3_eqn.700_gph.701_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.c_spt.cu_sg.634_s.cu_16_ssg.699_ss.3_eqn.700_gph.701_v4.jpg)
 
 **Definition of items in formula**
 
@@ -6941,7 +6967,7 @@ amount , exempt income , forestry company , holding company , Maori incorporatio
 
 **When this section applies**
 
-(1) This section applies when a person's right to take timber (the **old right**) is extinguished, and new rights (the **new rights**) to take timber are granted to the person in place of the old right, if––
+(1) This section applies when a person's right to take timber (the **old right**) is extinguished, and new rights (the **new rights**) to take timber are granted to the person in place of the old right, if—
 
 - (a) the sole reason for the new rights replacing the old right is to facilitate a Treaty of Waitangi claim settlement process; and
 - (b) the rights and obligations of the new rights are equivalent to the old right, ignoring differences that are solely for the reason in paragraph (a).
@@ -7971,10 +7997,10 @@ exempt income , New Zealand tax
 
 An amount is exempt income of a person to the extent to which it is income of the person and is not exempt income under another provision of [subpart CW](#DLM248520), if the amount is travel, accommodation, attendance, and communication services, as defined in [section 20A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of the Civil List Act 1979, and,—
 
-- (a) the amount is––
+- (a) the amount is—
   - (i) referred to in [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act:
   - (ii) paid under [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act; and
-- (b) the amount is––
+- (b) the amount is—
   - (i) provided to a person to whom any of [section 25(1)(b) to (e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md) of that Act applies:
   - (ii) provided to a member of the family of a person described in subparagraph (i).
 
@@ -11861,11 +11887,17 @@ amount , capital limitation , deduction , dispose , general limitation , general
 - (b) for subsections [(2) to (5)](#DLM250498),—
   - (i) they supplement the general permission, to the extent to which they allow a deduction that is denied under the general permission; and
   - (ii) they override the general permission, to the extent to which they deny a deduction that is allowed under the general permission; and
-  - (iii) the other general limitations still apply.
+  - (iii) the general limitations still apply, except that subsection (3) overrides the capital limitation for a financial arrangement held as part of a business that includes dealing in or holding financial arrangements.
 
 agreement for the sale and purchase of property or services , amount , assessable income , associated person , business , company , deduction , financial arrangement , financial arrangements rules , general limitation , general permission , group of companies , income year , net loss , supplement , tax year
 
 1994 No 164 ss DJ 1(a)(i), (iii), (iv), EH 54
+
+<details><summary>Amendment history</summary>
+
+- Section DB 23(6)(b)(iii): replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by [section 285](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392021) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM250800"></a>
 
@@ -12150,7 +12182,7 @@ amount , capital limitation , deduction , general limitation , general permissio
 
 (3) The amount is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.d_bdy_pt.d_spt.db_sg.148_s.db_30_ssg.181_ss.3_eqn.915_gph.182_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.d_bdy_pt.d_spt.db_sg.148_s.db_30_ssg.181_ss.3_eqn.915_gph.182_v4.jpg)
 
 **Link with subpart [DA](#DLM250402)**
 
@@ -12500,7 +12532,7 @@ amount , benefit , bribe , business , deduction , foreign country , foreign publ
 
 (7) The formula for the straight-line rate for a type of expenditure to which subsection [(4)(b)](#DLM250872) applies is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.19_ss.1_gph.11_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.19_ss.1_gph.11_v1.jpg)
 
 **Definition of item in formula**
 
@@ -13872,7 +13904,7 @@ standard calculation x business proportion
 
 (7) The formula referred to in subsection [(4)(b)](#DLM251826) is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.d_bdy_pt.d_spt.de_sg.379_s.de_2_ssg.391_ss.7_eqn.916_gph.392_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.d_bdy_pt.d_spt.de_sg.379_s.de_2_ssg.391_ss.7_eqn.916_gph.392_v4.jpg)
 
 **Definition of items in formula**
 
@@ -14783,7 +14815,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (3) If the person has had no deduction under this section for 1 or both of the 2 income years preceding the current income year, the amount of the deduction under subsection [(2)](#DLM252258) is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v1.jpg)
 
 **Definition of items in formula**
 
@@ -14803,7 +14835,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (6) The first amount is calculated using the formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.18_v1.jpg)
 
 **Definition of items in formula**
 
@@ -14816,7 +14848,7 @@ assessable income , business , capital limitation , deduction , diminished value
 
 (8) The second amount is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.19_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.19_v1.jpg)
 
 **Definition of items in formula**
 
@@ -14883,7 +14915,7 @@ In this section and sections [DO 4B to DO 4D](#DLM252252)—
 
 **replaced area fraction** for a planting and an income year means the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.20_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.183_gph.20_v1.jpg)
 
 where—
 
@@ -18053,7 +18085,7 @@ capital limitation , deduction , general limitation , general permission , incom
 
 (2) The person is allowed, in the income year in which the patent is granted, a deduction for expenditure on the patent application in any income year, calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.27_ss.1_gph.259_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.27_ss.1_gph.259_v1.jpg)
 
 **Definition of items in formula**
 
@@ -19535,7 +19567,7 @@ herd livestock , herd scheme , herd value , herd value ratio , income year
 
 (6) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ec_sg.2024_s.ec_17_ssg.2041_ss.6_eqn.347_gph.348_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ec_sg.2024_s.ec_17_ssg.2041_ss.6_eqn.347_gph.348_v3.jpg)
 
 **Definition of items in formula**
 
@@ -20118,7 +20150,7 @@ bloodstock , cost price , income year
 
 (6) For the purposes of sections [EC 39](#DLM254287) and [EC 40](#DLM254290), the reduction applying to the value of a broodmare to which section [EC 39(2)](#DLM254287) applies is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ec_sg.2112_s.ec_41_ssg.2129_ss.6_eqn.521_gph.522_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ec_sg.2112_s.ec_41_ssg.2129_ss.6_eqn.521_gph.522_v4.jpg)
 
 **Definition of item in formula**
 
@@ -20165,7 +20197,7 @@ bloodstock , broodmare , Commissioner , company , cost price , income year , mat
 
 (4) For the purposes of sections [EC 39](#DLM254287) and [EC 40](#DLM254290), the reduction applying to the value of a broodmare to which section [EC 39(2)](#DLM254287) applies and section [EC 41](#DLM254293) does not apply is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ec_sg.2112_s.ec_42_ssg.2135_ss.4_eqn.534_gph.535_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ec_sg.2112_s.ec_42_ssg.2135_ss.4_eqn.534_gph.535_v4.jpg)
 
 **Definition of item in formula**
 
@@ -20956,7 +20988,7 @@ adjusted tax value , amount , deduction , depreciation loss , income year
 
 (1) For the purposes of the comparison of amounts required by section [EE 14(1)](#DLM254905), the amount dealt with in this section is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2231_s.ee_16_ssg.2237_ss.1_eqn.745_gph.746_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2231_s.ee_16_ssg.2237_ss.1_eqn.745_gph.746_v2.jpg)
 
 **Definition of items in formula**
 
@@ -21012,7 +21044,7 @@ adjusted tax value , amount , annual rate , deduction , depreciable property , d
 
 (1) For the purposes of the comparison of amounts required by section [EE 14(2)](#DLM254905), the amount dealt with in this section is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2231_s.ee_17_ssg.2244_ss.1_eqn.762_gph.763_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2231_s.ee_17_ssg.2244_ss.1_eqn.762_gph.763_v2.jpg)
 
 **Definition of items in formula**
 
@@ -21110,7 +21142,7 @@ amount , depreciation loss , pool method
 
 (2) The amount of depreciation loss is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2256_s.ee_21_ssg.2259_ss.2_eqn.796_gph.797_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2256_s.ee_21_ssg.2259_ss.2_eqn.796_gph.797_v3.jpg)
 
 **Definition of items in formula**
 
@@ -21257,7 +21289,7 @@ acquire , dispose , pool property
 
 (2) A person is allowed a deduction for the income year in which the plant variety rights are granted, for expenditure on the plant variety rights application, calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.33_gph.260_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.33_gph.260_v1.jpg)
 
 **Definition of items in formula**
 
@@ -21351,7 +21383,7 @@ depreciable property , economic rate , estimated residual market value , exclude
 
 (5) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.70_ss.1_gph.21_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.70_ss.1_gph.21_v2.jpg)
 
 **Definition of item in formula**
 
@@ -21394,7 +21426,7 @@ Commissioner , depreciable property , diminishing value rate , economic rate , e
 
 (4) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.70_ss.1_gph.22_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.70_ss.1_gph.22_v2.jpg)
 
 **Definition of item in formula**
 
@@ -21484,7 +21516,7 @@ diminishing value rate , economic rate , international aircraft , minibus , stra
 
 (4) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.70_ss.1_gph.23_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.70_ss.1_gph.23_v1.jpg)
 
 **Definition of item in formula**
 
@@ -21583,7 +21615,7 @@ depreciable property , depreciation loss economic depreciation rate income year 
 
 (2) The rate is the rate calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2278_s.ee_27_ssg.2289_ss.2_eqn.871_gph.872_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2278_s.ee_27_ssg.2289_ss.2_eqn.871_gph.872_v2.jpg)
 
 **Definition of item in formula**
 
@@ -21621,7 +21653,7 @@ acquire , annual rate , excluded depreciable property , fixed life intangible pr
 
 (2) The rate is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.38_gph.261_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.38_gph.261_v1.jpg)
 
 **Definition of item in formula**
 
@@ -22365,7 +22397,7 @@ acquire , adjusted tax value , amount , consideration , deduction , depreciation
 
 (3) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2339_s.ee_42_ssg.2371_ss.3_eqn.1050_gph.1051_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ee_sg.2339_s.ee_42_ssg.2371_ss.3_eqn.1050_gph.1051_v2.jpg)
 
 **Definition of items in formula**
 
@@ -24789,7 +24821,7 @@ adverse event income equalisation account , amount , deduction , deposit , inter
 
 (5) This subsection applies when subsection [(4)](#DLM256938) does not. Under this subsection, the cost of livestock sold is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.eh_sg.2608_sg.2692_s.eh_62_ssg.2697_ss.5_eqn.1733_gph.1734_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.eh_sg.2608_sg.2692_s.eh_62_ssg.2697_ss.5_eqn.1733_gph.1734_v2.jpg)
 
 **Definition of items in formula**
 
@@ -25753,7 +25785,7 @@ business , Commissioner , deduction , income year , New Zealand , notice , retur
 
 (3) The apportioned amount is calculated for the income year using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ej_sg.3045_s.ej_4_ssg.3048_ss.3_eqn.3049_gph.4039_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ej_sg.3045_s.ej_4_ssg.3048_ss.3_eqn.3049_gph.4039_v3.jpg)
 
 **Definition of items in formula**
 
@@ -25965,7 +25997,7 @@ amount , completed , deduction , film film income film production expenditure , 
 
 (3) The expenditure that the lessee incurs is allocated to income years using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ej_sg.3077_s.ej_9_ssg.3080_ss.3_eqn.3081_gph.4040_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ej_sg.3077_s.ej_9_ssg.3080_ss.3_eqn.3081_gph.4040_v2.jpg)
 
 **Definition of items in formula**
 
@@ -26042,7 +26074,7 @@ amount , deduction , income year , permit , petroleum development expenditure , 
 
 **When this section applies**
 
-(1) This section applies when a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, if the expenditure is incurred––
+(1) This section applies when a petroleum miner's petroleum development expenditure that relates to petroleum mining developments in a permit area, if the expenditure is incurred—
 
 - (a) on or after 1 April 2008; and
 - (b) an election to apply this section, described in subsection (2), is made for the permit area.
@@ -26630,7 +26662,7 @@ Commissioner , environmental restoration account , interest , year
 
 (2) The amount of the deduction is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.42_ss.1_gph.18_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.42_ss.1_gph.18_v1.jpg)
 
 **Definitions of items in formula**
 
@@ -26674,7 +26706,7 @@ Commissioner , deduction , environmental restoration account , income tax , inco
 
 (2) The amount of the deduction is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.42_ss.1_gph.19_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.42_ss.1_gph.19_v1.jpg)
 
 **Definitions of items in formula**
 
@@ -26800,7 +26832,7 @@ Commissioner , environmental restoration account , income year
 
 (3) The amount of expenditure incurred that corresponds to the amount of a refund is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.42_ss.1_gph.20_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.42_ss.1_gph.20_v1.jpg)
 
 **Definitions of items in formula**
 
@@ -27876,7 +27908,7 @@ amount , Commissioner , derivative instrument , fair value method , financial ar
 - (a) [section EW 15B(6)](#DLM1278168) applies; and
 - (b) the person chooses in a return of income to use a determination alternative to IFRS for the financial arrangement; and
 - (c) the terms of the relevant method, as modified by subsection (3), allow the person to use it for the financial arrangement; and
-- (d) the financial arrangement––
+- (d) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
   - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement.
@@ -27927,13 +27959,13 @@ amount , Commissioner , fair value method , financial arrangement , financial ar
 
 - (a) [section EW 15B(6)](#DLM1278168) applies; and
 - (b) the financial arrangement is denominated in a currency other than New Zealand dollars or is a derivative instrument; and
-- (c) the financial arrangement––
+- (c) the financial arrangement—
   - (i) is not treated under IFRSs by the person as a hedge; or
   - (ii) is treated under IFRSs by the person as a hedge of other financial arrangements, for each of which the person does not use the fair value method; or
   - (iii) is treated under IFRSs by the person as a hedge of something that is not a financial arrangement; and
 - (d) the person is not in the business of dealing in the financial arrangement; and
 - (e) the person has entered into the financial arrangement in the ordinary course of their business; and
-- (f) the person and all companies in a group of companies to which the person belongs have chosen to use the modified fair value method described in subsection (2) or the equity-free fair value method described in subsection (3), and have notified the Commissioner at the time of filing a return of income. This paragraph may be ignored in whole or in part if the person carries on a business that is not of a substantially similar nature to other companies in the group, and––
+- (f) the person and all companies in a group of companies to which the person belongs have chosen to use the modified fair value method described in subsection (2) or the equity-free fair value method described in subsection (3), and have notified the Commissioner at the time of filing a return of income. This paragraph may be ignored in whole or in part if the person carries on a business that is not of a substantially similar nature to other companies in the group, and—
   - (i) the person and the other parties to the financial arrangement are not associated; or
   - (ii) the person and the other parties to the financial arrangement are associated and use the same method for the arrangement.
 
@@ -28138,10 +28170,10 @@ amount , Commissioner , financial arrangement , IFRS taxpayer method
 
 #### EW 21 Financial reporting method
 
-A person who is a party to a financial arrangement may use a financial reporting method if––
+A person who is a party to a financial arrangement may use a financial reporting method if—
 
 - (a) the person cannot use the yield to maturity method or an alternative; and
-- (b) the person––
+- (b) the person—
   - (i) may not use the straight-line method or a market valuation method; or
   - (ii) may use the straight-line method or a market valuation method but chooses not to do so; and
 - (c) the person is not required to use the IFRS taxpayer method by [section EW 15B](#DLM1278168); and
@@ -30221,7 +30253,7 @@ accounting period , associated person , CFC , income , income interest , indirec
 
 (2) Each person's income interest for the period is reduced to the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3663_sg.3701_s.ex_12_ssg.3721_ss.2_eqn.3722_gph.4041_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3663_sg.3701_s.ex_12_ssg.3721_ss.2_eqn.3722_gph.4041_v2.jpg)
 
 accounting period , amount , CFC , income interest , shareholder
 
@@ -30331,7 +30363,7 @@ accounting period , attributed CFC income , attributed repatriation , CFC , divi
 
 (3) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.88_ss.1_gph.24_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.88_ss.1_gph.24_v1.jpg)
 
 **Definition of items in formula**
 
@@ -30772,7 +30804,7 @@ CFC , grey list , income tax
 
 (4) The formula for calculating branch equivalent income or loss under subsection [(3)(b)](#DLM258814) is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3663_sg.3801_s.ex_25_ssg.3808_ss.4_eqn.3809_gph.4043_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3663_sg.3801_s.ex_25_ssg.3808_ss.4_eqn.3809_gph.4043_v2.jpg)
 
 accounting period , attributed CFC income , branch equivalent income , CFC , company , foreign company , loss , New Zealand
 
@@ -32144,7 +32176,7 @@ amount , attributing interest , company , fair dividend rate method , FIF, FIF i
 
 (2) The formula for the entity is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.70_ss.1_gph.262_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.70_ss.1_gph.262_v1.jpg)
 
 **Definition of items in formula**
 
@@ -32363,7 +32395,7 @@ opening book value x deemed rate.
 
 (5) The part-year formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3869_s.ex_45_ssg.3926_ss.5_eqn.3927_gph.4045_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3869_s.ex_45_ssg.3926_ss.5_eqn.3927_gph.4045_v2.jpg)
 
 **Definition of items in part-year formula**
 
@@ -32527,7 +32559,7 @@ amount , attributing interest , calculation method , close of trading spot excha
 
 - (c) the third formula is—
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.72_ss.1_gph.263_v1.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.72_ss.1_gph.263_v1.jpg)
 
 **Definition of items in formulas**
 
@@ -33042,7 +33074,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or the branch equivalent method to calculate FIF income or loss from the rights for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
 
 **Definition of items in formula**
 
@@ -33073,7 +33105,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 
 (7) If the change occurs during an accounting period of the FIF and the person uses the accounting profits methods or the branch equivalent method to calculate FIF income or loss from the interest for that period, the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
 
 **Definition of items in formula**
 
@@ -33124,7 +33156,7 @@ accounting period , accounting profits method , amount , attributing interest , 
 
 (3) If the change occurs during an accounting period of the FIF and the person uses the accounting profits method or branch equivalent method to calculate FIF income or loss from the rights for that period, section [EX 25](#DLM258814) does not apply and the FIF income or loss is reduced by subtracting the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ex_sg.3827_sg.3982_s.ex_53_ssg.3992_ss.3_eqn.3993_gph.4046_v3.jpg)
 
 **Definition of items in formula**
 
@@ -34820,7 +34852,7 @@ agent , amount , Commissioner , company , income year , life insurer , New Zeala
 
 (2) The amount of the deduction is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ez_sg.2774_s.ez_1_ssg.2776_ss.2_eqn.2777_gph.4050_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.e_spt.ez_sg.2774_s.ez_1_ssg.2776_ss.2_eqn.2777_gph.4050_v2.jpg)
 
 **Definition of items in formula**
 
@@ -34983,7 +35015,7 @@ class , income year , lease , national average market value , rolling average va
 
 (4) For the purposes of sections [EC 39](#DLM254287) and [EC 40](#DLM254290), the reduction applying to the value of a broodmare is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.25_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.25_v2.jpg)
 
 **Definition of item in formula**
 
@@ -34996,7 +35028,7 @@ class , income year , lease , national average market value , rolling average va
 
 (6) For the purposes of sections [EC 39](#DLM254287) and [EC 40](#DLM254290), the reduction applying to the value of a broodmare to which section [EC 39(2)](#DLM254287) applies is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.26_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.26_v2.jpg)
 
 **Definition of item in formula**
 
@@ -35028,7 +35060,7 @@ bloodstock , broodmare , Commissioner , company , cost price , income year , mat
 
 (2) For the purposes of sections [EC 39](#DLM254287) and [EC 40](#DLM254290), the reduction applying to the value of a broodmare to which section [EC 39(1)](#DLM254287) applies and sections [EC 41](#DLM254293) and [EZ 4B](#DLM260460) do not apply is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.27_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.27_v1.jpg)
 
 **Definition of item in formula**
 
@@ -35041,7 +35073,7 @@ bloodstock , broodmare , Commissioner , company , cost price , income year , mat
 
 (4) For the purposes of sections [EC 39](#DLM254287) and [EC 40](#DLM254290), the reduction applying to the value of a broodmare to which section [EC 39(2)](#DLM254287) applies and sections [EC 41](#DLM254293) and [EZ 4B](#DLM260460) do not apply is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.28_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.101_gph.28_v1.jpg)
 
 **Definition of item in formula**
 
@@ -35594,7 +35626,7 @@ amount , income year
 
 (4) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.102_ss.1_gph.29_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.102_ss.1_gph.29_v1.jpg)
 
 **Definition of item in formula**
 
@@ -36843,7 +36875,7 @@ financial arrangement , IFRS , IFRS taxpayer method , income year
 
 #### EZ 51 Transitional rule for financial reporting method
 
-(1) This section applies for a financial arrangement when––
+(1) This section applies for a financial arrangement when—
 
 - (a) the first income year for which a person adopts IFRSs for the purposes of financial reporting is before the 2007–08 income year and the person has not chosen to apply the IFRS taxpayer method in a return of income for any year before the 2008–09 income year; and
 - (b) the income year is that first income year or any subsequent income year that is before the 2008–09 income year.
@@ -36862,7 +36894,7 @@ financial arrangement , IFRS , IFRS taxpayer method , income year , return of in
 
 #### EZ 52 Transitional rule for changes from the fair value method
 
-(1) This section applies for a financial arrangement when––
+(1) This section applies for a financial arrangement when—
 
 - (a) the person chooses to apply the IFRS taxpayer method in a return of income for the 2005–06 income year; and
 - (b) the person uses the fair value method under the IFRS method described in [section EW 15C](#DLM1278171) in the 2005–06 income year.
@@ -36992,7 +37024,7 @@ If a person derives income under sections [CB 5 to CB 21](#DLM245939) from the d
 
 (2) The deduction the person is allowed for the amount of depreciation loss must not be more than the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fb_s.fb_7_ss.2_eqn.1_gph.2_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fb_s.fb_7_ss.2_eqn.1_gph.2_v4.jpg)
 
 (3) In the formula,—
 
@@ -37012,7 +37044,7 @@ If a person derives income under sections [CB 5 to CB 21](#DLM245939) from the d
 
 (6) The deduction the person has for the amount of depreciation loss is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fb_s.fb_7_ss.6_eqn.3_gph.4_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fb_s.fb_7_ss.6_eqn.3_gph.4_v3.jpg)
 
 (7) In the formula,—
 
@@ -37032,7 +37064,7 @@ If a person derives income under sections [CB 5 to CB 21](#DLM245939) from the d
 
 (9) The deduction the person has for the amount of depreciation loss is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.84_ss.1_gph.265_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_081_bdy_pt.1_s.84_ss.1_gph.265_v1.jpg)
 
 (10) In the formula,—
 
@@ -37199,7 +37231,7 @@ then, for the purposes of this Act,—
 
   section [GD 1](#DLM263546) does not apply but an amount (being not less than nil) calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fc_sg.8_s.fc_4_p.f_eqn.10_gph.11_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fc_sg.8_s.fc_4_p.f_eqn.10_gph.11_v3.jpg)
 
   where—
 
@@ -39510,7 +39542,7 @@ The taxpayer may elect, when calculating the taxpayer's New Zealand or worldwide
 
 (1) Notwithstanding anything in section [DB 6](#DLM250438) or [DB 7](#DLM250440) or [DB 8](#DLM250442), if a taxpayer is not in a New Zealand banking group and the taxpayer's New Zealand group debt percentage for an income year fails the test in section [FG 3](#DLM262097), the amount for which the taxpayer would, in the absence of this section, be allowed a deduction for the income year under section [DB 6](#DLM250438) or [DB 7](#DLM250440) or [DB 8](#DLM250442) is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fg_s.fg_8_ss.1_eqn.28_gph.29_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fg_s.fg_8_ss.1_eqn.28_gph.29_v4.jpg)
 
 where—
 
@@ -39561,7 +39593,7 @@ the reduction is made to the amount for which the other group member would other
 
 (3) The group funding debt for a tax year for the New Zealand banking group of a reporting bank means the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.58_gph.21_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.58_gph.21_v1.jpg)
 
 where—
 
@@ -39576,7 +39608,7 @@ where—
 
 (4) For a measurement day in an income year of a reporting bank, the adjustment amount for a reporting bank is the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.58_gph.22_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.58_gph.22_v1.jpg)
 
 where—
 
@@ -39833,7 +39865,7 @@ where—
 
 (4) The **notional offshore investment amount** for a New Zealand banking group for an income year of the reporting bank for the New Zealand banking group is the greater of zero and the amount given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.58_gph.23_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.58_gph.23_v1.jpg)
 
 where—
 
@@ -40071,7 +40103,7 @@ where—
 
 The group excess interest allocation amount for a company for a tax year is calculated under the following formula (but cannot be less than nil):
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_5_eqn.31_gph.32_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_5_eqn.31_gph.32_v3.jpg)
 
 where—
 
@@ -40094,7 +40126,7 @@ where—
 
 If a company has a group excess interest allocation amount for a tax year, the company's excess interest allocation percentage is the lesser of 1 and the amount calculated as follows:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_6_eqn.33_gph.34_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_6_eqn.33_gph.34_v3.jpg)
 
 where—
 
@@ -40112,7 +40144,7 @@ where—
 
 The individual excess interest allocation for the company for the tax year to be included in the formula in section [KH 1(2)](#DLM266055) is calculated as follows:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_7_eqn.35_gph.36_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_7_eqn.35_gph.36_v3.jpg)
 
 where—
 
@@ -40134,7 +40166,7 @@ where—
 
 (2) The company's surplus group excess interest allocation percentage for the tax year is the lesser of 1 and the percentage calculated as follows:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_8_ss.2_eqn.37_gph.38_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_8_ss.2_eqn.37_gph.38_v4.jpg)
 
 where—
 
@@ -40146,7 +40178,7 @@ where—
 
 (4) The company's foreign dividend adjustment amount is calculated as follows:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_8_ss.4_eqn.39_gph.40_v5.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.f_spt.fh_s.fh_8_ss.4_eqn.39_gph.40_v5.jpg)
 
 where—
 
@@ -41366,7 +41398,7 @@ If the Commissioner is satisfied that arrangements have been made between a pers
 
 (2) If this section applies to a participant for an income year and an arrangement, the participant is treated as deriving in the income year an amount of assessable income that is given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.g_spt.gc_sg.6_sg.13_s.gc_31_ss.2_eqn.14_gph.15_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.g_spt.gc_sg.6_sg.13_s.gc_31_ss.2_eqn.14_gph.15_v4.jpg)
 
 where—
 
@@ -42443,7 +42475,7 @@ Notwithstanding any other provision of this Act,—
 
 (2) The amount of qualifying company election tax payable by any company is an amount (not being less than nil) calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_11_ss.2_eqn.16_gph.17_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_11_ss.2_eqn.16_gph.17_v3.jpg)
 
 where—
 
@@ -42511,7 +42543,7 @@ where—
 - (a) that dividend is exempt income of the shareholder to the extent to which the dividend exceeds the aggregate of—
   - (i) the amount calculated in accordance with the following formula:
 
-    ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
+    ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
 
     where—
 
@@ -42542,7 +42574,7 @@ where—
 - (a) the maximum imputation credit which may be attached to that dividend by virtue of [section ME 8(1)](#DLM267598); and
 - (b) an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
 
   where—
 
@@ -42555,7 +42587,7 @@ where—
 - (a) the maximum dividend withholding payment credit which may be attached to that dividend by virtue of sections [MG 8(1)](#DLM268875) and [MG 10(1)](#DLM269105) (after taking into account for the purposes of section [MG 10(1)](#DLM269105) any imputation credit attached to that dividend under subsection (3)); and
 - (b) an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.4_p.b_eqn.22_gph.23_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.4_p.b_eqn.22_gph.23_v3.jpg)
 
   where—
 
@@ -42800,7 +42832,7 @@ For the purposes of this subpart, if a settlement is made on a trust and further
 
 - (a) the amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hh_s.hh_2_ss.4_p.a_eqn.25_gph.26_v2.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hh_s.hh_2_ss.4_p.a_eqn.25_gph.26_v2.jpg)
 
   where—
 
@@ -42834,7 +42866,7 @@ provided that this subsection does not apply to beneficiary income or taxable di
 
 provided that where in that tax year the person has any net loss or net loss carried forward to which relief would be given under section [IE 1](#DLM264645) or [IF 1](#DLM264664), that person is entitled to subtract from that taxable distribution an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.h_spt.hg_s.hg_13_ss.1_p.a_p.i_eqn.18_gph.19_v3.jpg)
 
 where—
 
@@ -43045,6 +43077,14 @@ provided also that for the purpose of determining whether a trust is or remains 
 
 (7) In relation to any trust and any tax year, any trustee, settlor, or beneficiary of a trust may furnish to the Commissioner within the prescribed period for furnishing an annual return of income for that tax year, or within such other period as may be specified in section [HH 2](#DLM263988), an election to satisfy the income tax liability of the trustee for that tax year or from the date of the election and, if an election is so made, the trustee, settlor, or beneficiary is liable for any income tax payable by the trustee (other than income tax payable in the trustee's capacity as agent) and that election applies in respect of that tax year or from the date of the election, and in respect of all succeeding tax years.
 
+(7B) In relation to any trust and a distribution, a trustee is treated as electing to satisfy the income tax liability (other than income tax payable in the capacity of agent) of the trustee, determined as if the trustee were a New Zealand resident and the trust had a settlor who is a New Zealand resident, if—
+
+- (a) the trust is a qualifying trust for the period beginning at the start of the income year in which a settlement is first made to, for the benefit of, or on the terms of, the trust and ending before the date on which the trust ceases to be a qualifying trust as described in paragraph (b); and
+- (b) the trust ceases to be a qualifying trust because the trust does not meet the requirements in paragraph (a)(i) and (ii) of the definition of **qualifying trust**; and
+- (c) the trustee indicates that the trust is a qualifying trust in the return of income for each income year ending after the trust ceases to be a complying trust, as described in paragraph (b), and before the distribution.
+
+(7C) A trustee who is treated under subsection (7B) as choosing to satisfy an income tax liability has the income tax liability referred to in that subsection for the income years in the period beginning at the start of the income year in which the trust ceases to be a complying trust, as described in subsection (7B)(b), and ending on the date of the distribution.
+
 (8) This section does not apply to a Maori authority.
 
 1994 No 164 s HH 4
@@ -43054,6 +43094,8 @@ provided also that for the purpose of determining whether a trust is or remains 
 - Subsection (3)(a) was substituted, as from 1 October 2005, by section [117(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) with application as from the income year corresponding to the 2005–06 tax year.
 - Subsection (3B) was amended, as from 1 October 2005, by section [117(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting “at any time in the tax year a New Zealand resident who is not a transitional resident” for “resident in New Zealand at any time during the tax year” with application as from the income year corresponding to the 2005–06 tax year.
 - Subsections (3BB) and (3BC) were inserted, as from 1 October 2006, by section [117(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM369486) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section HH 4(7B): inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by [section 286](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569768) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HH 4(7C): inserted (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by [section 286](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569768) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -45325,7 +45367,7 @@ amount, deduction, income year, investor, portfolio allocation period, portfolio
 
 (4) The formula is—
 
-![Section HL 27 formula](35-income-tax-act-2004/incomeshl27%284%29v1.jpg) credit class fraction investor fraction days in period
+![Graphic](35-income-tax-act-2004/incomeshl27%284%29v1.jpg) credit class fraction investor fraction days in period
 
 **Definition of items in formula**
 
@@ -45472,7 +45514,7 @@ amount, income tax, investor, net income, portfolio allocation period, portfolio
 
 (4) The maximum amount of portfolio entity formation loss under subsection (3)(b) that a portfolio tax rate entity may allocate to a relevant period is calculated using the formula—
 
-![Section HL 28 formula](35-income-tax-act-2004/incomeshl28%284%29v1.jpg) initial loss days 1095 loss used
+![Graphic](35-income-tax-act-2004/incomeshl28%284%29v1.jpg) initial loss days 1095 loss used
 
 **Definition of items in formula**
 
@@ -45491,7 +45533,7 @@ amount, income tax, investor, net income, portfolio allocation period, portfolio
 - (a) the maximum amount of portfolio entity formation loss given for the relevant period by subsection (3):
 - (b) the amount calculated using the formula—
 
-  ![Section HL 28 formula](35-income-tax-act-2004/incomeshl28%286%29v1.jpg) class net income credits rate
+  ![Graphic](35-income-tax-act-2004/incomeshl28%286%29v1.jpg) class net income credits rate
 
 **Definition of items in formula**
 
@@ -46007,7 +46049,7 @@ the amalgamated company is entitled to carry forward the net loss, the attribute
 
 (1) If a taxpayer is a section [LE 3](#DLM266384) holding company and derives a supplementary dividend in a tax year, the maximum aggregate amount that the taxpayer may offset under section [IE 1](#DLM264645), [IG 2](#DLM264690), or [IH 4](#DLM265058) against its net income for that tax year is the amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.i_spt.if_s.if_7_ss.1_eqn.6_gph.7_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.i_spt.if_s.if_7_ss.1_eqn.6_gph.7_v4.jpg)
 
 where—
 
@@ -46569,7 +46611,7 @@ the deductions of the petroleum miner for that income year are reduced by the am
   - (b) is 150% of so much of the amount of that mining outgoing excess as is deducted, in accordance with section [DU 7](#DLM253044), in calculating the net income of that company for the year of loss:
 - (b) the maximum amount of net mining losses that a mining company may offset against its net income for an income year is an amount equal to the lesser of the company's net income for the income year and the amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.i_spt.ih_s.ih_4_ss.1_p.b_eqn.10_gph.11_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.i_spt.ih_s.ih_4_ss.1_p.b_eqn.10_gph.11_v3.jpg)
 
   where—
 
@@ -46577,7 +46619,7 @@ the deductions of the petroleum miner for that income year are reduced by the am
   - (d) is the amount that would be the company's net income for the year if its only source of assessable income for the income year were from mining:
 - (c) if the mining company offsets net mining losses against its net income for an income year, the amount of net mining losses that the company may otherwise carry forward to the subsequent income year under sections [IE 1](#DLM264645) and [IF 1](#DLM264664) must be reduced by an amount equal to the larger of zero and the amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.i_spt.ih_s.ih_4_ss.1_p.c_eqn.12_gph.13_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.i_spt.ih_s.ih_4_ss.1_p.c_eqn.12_gph.13_v3.jpg)
 
   where—
 
@@ -46855,7 +46897,7 @@ is allowed a rebate of income tax for that tax year of the lesser of—
 
 - (d) an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kc_s.kc_2_p.d_eqn.3_gph.4_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kc_s.kc_2_p.d_eqn.3_gph.4_v3.jpg)
 
   where—
 
@@ -46879,7 +46921,7 @@ provided that in no case is a taxpayer allowed a rebate under this section in re
 
 (1) A taxpayer who in any tax year is a qualifying person is allowed as a rebate of income tax an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kc_s.kc_3_ss.1_eqn.5_gph.6_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kc_s.kc_3_ss.1_eqn.5_gph.6_v3.jpg)
 
 where—
 
@@ -47191,7 +47233,7 @@ Despite section [92](../1994/166-tax-administration-act-1994.md#DLM354189) of th
   - (i) for the purposes of this Act, other than the definition of **net specified income**, an amount equal to the amount (if any) by which the amount of any dividend, or the aggregate of the amounts of all dividends, paid by the company to the person in the tax year is less than an amount equal to so much of the net income of the company for the tax year to which, under and for the purposes of this Act, the accounting year of the company corresponds, as bears to that amount the same proportion as the total of the issued shares of the company (other than shares which bear a fixed rate of dividend only) so held by the person bears to the total of the issued shares of the company (other than shares which bear a fixed rate of dividend only) on the last day of that accounting year of the company:
   - (ii) for the purposes of the definition of **net specified income**, an amount equal to the amount (if any) by which the amount of any dividend, or the aggregate of the amounts of all dividends, paid by the company to the person in the tax year is less than the amount calculated in accordance with the following formula:
 
-    ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_1_ss.1_p.g_p.ii_eqn.17_gph.18_v4.jpg)
+    ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_1_ss.1_p.g_p.ii_eqn.17_gph.18_v4.jpg)
 
     where—
 
@@ -47220,7 +47262,7 @@ Despite section [92](../1994/166-tax-administration-act-1994.md#DLM354189) of th
 
 (4) For the purposes of this subpart, the specified income in relation to a person and to any specified period is an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_1_ss.4_eqn.19_gph.20_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_1_ss.4_eqn.19_gph.20_v4.jpg)
 
 where—
 
@@ -47290,7 +47332,7 @@ where—
 
 (3) The amount of the family tax credit for an eligible period is given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_052_bdy_sg.1_s.4_ss.1_gph.8_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_052_bdy_sg.1_s.4_ss.1_gph.8_v1.jpg)
 
 where
 
@@ -47311,7 +47353,7 @@ where
 
 (4) The amount of the child tax credit for an eligible period is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_2_ss.4_eqn.24_gph.25_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_2_ss.4_eqn.24_gph.25_v4.jpg)
 
 where—
 
@@ -47320,7 +47362,7 @@ where—
 
 (5) For each dependent child born on or after 1 October 1999, the amount of the parental tax credit for an eligible period is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_2_ss.5_eqn.26_gph.139_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_2_ss.5_eqn.26_gph.139_v1.jpg)
 
 where—
 
@@ -47430,7 +47472,7 @@ where—
 
 (2) The amount of the in-work tax credit for a principal caregiver for an eligible period is calculated using the formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_052_bdy_sg.2_s.14_ss.1_gph.10_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_052_bdy_sg.2_s.14_ss.1_gph.10_v2.jpg)
 
 where—
 
@@ -47681,7 +47723,7 @@ but does not include a person who, during the specified period, receives an inco
 
 (3) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v3.jpg)
 
 where—
 
@@ -47693,7 +47735,7 @@ where—
 
 (5) The formula is—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_3_ss.3_eqn.32_gph.33_v3.jpg)
 
 where—
 
@@ -47898,7 +47940,7 @@ and,—
 
 - (a) calculate an amount (referred to in paragraph [(b)](#DLM265796) and in schedule [12](#DLM277661) as the **annual amount**) in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_5_ss.6_p.a_eqn.37_gph.38_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_5_ss.6_p.a_eqn.37_gph.38_v3.jpg)
 
   where—
 
@@ -48161,7 +48203,7 @@ and every credit of tax by interim instalment must be paid by the Commissioner i
 
 (2) For the purposes of section [KD 4(2)(c)](#DLM265792), a person who has received payments under section [KD 7](#DLM266027) for the whole of a tax year is entitled to a credit of tax for the tax year of the amount given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_7a_ss.2_eqn.53_gph.54_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_7a_ss.2_eqn.53_gph.54_v3.jpg)
 
 where—
 
@@ -48173,7 +48215,7 @@ where—
 
 (3) For the purposes of section [KD 4(2)(c)](#DLM265792), a person who has received payments under section [KD 6](#DLM266024) for the whole of a tax year and no payment under section [KD 7](#DLM266027) for the tax year is entitled to a credit of tax for the tax year of the amount given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_7a_ss.3_eqn.55_gph.56_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.kd_s.kd_7a_ss.3_eqn.55_gph.56_v3.jpg)
 
 where—
 
@@ -48222,7 +48264,7 @@ provided that the rebate under this section in any tax year must not exceed $500
 
 provided also that where in any tax year there are 2 or more taxpayers who have provided the loan secured by any home vendor mortgage, the rebate allowed to each such taxpayer must not exceed an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.ke_s.ke_1_ss.1_proviso.58_eqn.59_gph.60_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.k_spt.ke_s.ke_1_ss.1_proviso.58_eqn.59_gph.60_v3.jpg)
 
 where—
 
@@ -48892,7 +48934,7 @@ the amount that would be the income tax liability of the company if the only ass
 
 (3) The amount of an imputation credit, dividend withholding payment credit, or Maori authority credit, in relation to a beneficiary of a trust who, during an income year, derives dividends with an imputation credit or a dividend withholding payment credit attached, or distributions with a Maori authority credit attached, by reason of being a beneficiary of the trust is, for the purposes of subsection [(1)(a)](#DLM266089), an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
 
 where—
 
@@ -48907,7 +48949,7 @@ where—
 
 (4) The amount of an imputation credit or dividend withholding payment credit, in relation to a partner of a partnership that, during an income year, derives dividends with an imputation credit or dividend withholding payment credit attached by reason of being a partner of the partnership is, for the purposes of subsection [(1)(b)](#DLM266089), an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
 
 where—
 
@@ -48975,7 +49017,7 @@ For the purposes of section [LB 2](#DLM266096), an imputation credit calculated 
 
 (3) For a taxpayer referred to in subsection [(2B)](#DLM266096), no refund of a credit of tax under this section is available but, where the whole of the credit of the tax is not credited against the income tax liability of the taxpayer for the income year, the taxpayer is, in respect of any amount of the credit that is not so credited, deemed to have a net loss for the income year calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -49072,7 +49114,7 @@ where—
 - (a) no credit is allowed in respect of any tax paid on the taxable distribution unless the tax is substantially of the same nature as non-resident withholding tax imposed under the NRWT rules; and
 - (b) the amount of the credit is calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lc_s.lc_1_ss.2_p.b_eqn.29_gph.30_v5.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lc_s.lc_1_ss.2_p.b_eqn.29_gph.30_v5.jpg)
 
   where—
 
@@ -49191,7 +49233,7 @@ Where, under a double tax agreement, a credit for foreign tax is allowed, the am
 - (a) no credit is allowed in respect of any tax paid in respect of that attributed CFC income unless the tax is substantially of the same nature as non-resident withholding tax imposed under the NRWT rules; and
 - (b) the amount of the tax for which a credit is allowed must not exceed an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_1_ss.3_eqn.23_gph.24_v3.jpg)
 
   where—
 
@@ -49326,7 +49368,7 @@ Where a company (referred to in this section as the **credit company**) has a co
 
 (1) Subject to subsections [(2)](#DLM266329) and [(3)](#DLM266329), the part of a taxpayer's income tax liability for a tax year that is treated as being in respect of assessable income of the taxpayer from a particular source or of a particular nature that is allocated to the tax year is an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lc_sg.9_s.lc_14_ss.1_eqn.33_gph.34_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lc_sg.9_s.lc_14_ss.1_eqn.33_gph.34_v3.jpg)
 
 where—
 
@@ -49337,7 +49379,7 @@ where—
 
 (2) If, for a tax year, the amount or the total of the amounts determined under subsection [(1)](#DLM266329) exceeds the taxpayer's notional income tax liability for the tax year, the amount that is treated as being part of the taxpayer's income tax liability that is in respect of assessable income from a particular source or of a particular nature is the amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lc_sg.9_s.lc_14_ss.2_eqn.35_gph.36_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lc_sg.9_s.lc_14_ss.2_eqn.35_gph.36_v3.jpg)
 
 where—
 
@@ -49857,7 +49899,7 @@ derived by a person not resident in New Zealand.
 
 (2) The company is entitled to a credit against its income tax liability calculated under the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.le_s.le_2_ss.2_eqn.37_gph.38_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.le_s.le_2_ss.2_eqn.37_gph.38_v3.jpg)
 
 where—
 
@@ -49950,7 +49992,7 @@ the provisions of section [LE 2](#DLM266378) allowing the company a tax credit a
 
 (6) Where section [CW 10](#DLM248543) would otherwise apply to the dividend, the dividend is exempt income under that section only to the extent to which it exceeds the amount calculated under the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.le_s.le_3_ss.6_eqn.39_gph.40_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.le_s.le_3_ss.6_eqn.39_gph.40_v4.jpg)
 
 where—
 
@@ -49991,7 +50033,7 @@ and the imputation credit is deemed, for the purposes of section [LB 2](#DLM2660
 
 (2) The maximum total amount of deductions of the person that may be allocated to the income year is the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.le_s.le_4_ss.2_eqn.41_gph.42_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.le_s.le_4_ss.2_eqn.41_gph.42_v3.jpg)
 
 (3) In the formula,—
 
@@ -50120,7 +50162,7 @@ the payment of dividends in respect of the share is equivalent to the payment of
 
 (1) The amount of underlying foreign tax credit arising with respect to a foreign withholding payment dividend derived by a taxpayer from a company during an accounting year is the greater of nil and the amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lf_s.lf_3_ss.1_eqn.43_gph.44_v4.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lf_s.lf_3_ss.1_eqn.43_gph.44_v4.jpg)
 
 where—
 
@@ -50217,7 +50259,7 @@ where—
 
 the amount of the underlying tax credit arising with respect to the dividend is equal to the amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lf_s.lf_5_ss.1_eqn.45_gph.46_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lf_s.lf_5_ss.1_eqn.45_gph.46_v3.jpg)
 
 where—
 
@@ -50226,7 +50268,7 @@ where—
 
 (2) Subsection [(1)](#DLM266808) applies to a dividend paid by a company to the taxpayer in an accounting year only to the extent to which it exceeds the amount calculated by multiplying the dividend by the lesser of 1 and the following fraction:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -50967,7 +51009,7 @@ Table MB 8
 
 (2) The amount of an instalment of provisional tax for a tax year is calculated using the formula—
 
-![Provisional tax instalment formula](35-income-tax-act-2004/incomesmb9%282%29v1.jpg) residual tax instalment number total instalments provisional tax
+![Graphic](35-income-tax-act-2004/incomesmb9%282%29v1.jpg) residual tax instalment number total instalments provisional tax
 
 **Definition of items in formula**
 
@@ -51115,7 +51157,7 @@ amount, income tax liability, pay, provisional tax, provisional taxpayer, tax ye
 
 **Example**
 
-![Image](35-income-tax-act-2004/incomesmb13examplev2.jpg) Example: Section MB 13 Mr Red, who is not registered for GST, starts business on 20 August and has a March balance date. The first business day falls in the period that starts on 29 July (30 days before instalment B) and ends on 21 December (30 days before instalment D). Mr Red has 2 payments of provisional tax for the year, due on 15 January and 7 May second payment
+![Graphic](35-income-tax-act-2004/incomesmb13examplev2.jpg) Example: Section MB 13 Mr Red, who is not registered for GST, starts business on 20 August and has a March balance date. The first business day falls in the period that starts on 29 July (30 days before instalment B) and ends on 21 December (30 days before instalment D). Mr Red has 2 payments of provisional tax for the year, due on 15 January and 7 May second payment
 
 amount, corresponding income year, first business day, new provisional taxpayer, pay, residual income tax, return of income, tax year, taxpayer
 
@@ -51399,7 +51441,7 @@ amount, base amount, business, Commissioner, GST ratio, income year, instalment 
 
 (3) The amount is calculated using the formula—
 
-![Residual income tax formula](35-income-tax-act-2004/incomesmb19%283%29v1.jpg) residual income tax days in current year days in transitional year
+![Graphic](35-income-tax-act-2004/incomesmb19%283%29v1.jpg) residual income tax days in current year days in transitional year
 
 amount, first business day, new provisional taxpayer, residual income tax, tax year, taxpayer, transitional year
 
@@ -51478,7 +51520,7 @@ amount, final instalment, first business day, new provisional taxpayer, pay, pro
 
 (2) The amount payable on an instalment date other than the final instalment date is calculated using the formula—
 
-![Instalment payments formula](35-income-tax-act-2004/incomesmb21%282%29v1.jpg) provisional tax instalments due total instalments tax previously due
+![Graphic](35-income-tax-act-2004/incomesmb21%282%29v1.jpg) provisional tax instalments due total instalments tax previously due
 
 **Definition of items in formula in subsection (2)**
 
@@ -51495,7 +51537,7 @@ amount, final instalment, first business day, new provisional taxpayer, pay, pro
 
 (4) The amount payable on a final instalment date is calculated using the formula—
 
-![Final instalment formula](35-income-tax-act-2004/incomesmb21%284%29v1.jpg) provisional tax transitional year days preceding year days tax previously due
+![Graphic](35-income-tax-act-2004/incomesmb21%284%29v1.jpg) provisional tax transitional year days preceding year days tax previously due
 
 **Definition of items in formula in subsection (4)**
 
@@ -51526,7 +51568,7 @@ amount, instalment date, final instalment date, pay, provisional tax, provisiona
 
 (2) The amount payable on an instalment date other than the final instalment date is calculated using the formula—
 
-![Instalment payable formula](35-income-tax-act-2004/incomesmb22%282%29v1.jpg) tax estimate instalments due transitional months tax previously due
+![Graphic](35-income-tax-act-2004/incomesmb22%282%29v1.jpg) tax estimate instalments due transitional months tax previously due
 
 **Definition of items in formula in subsection (2)**
 
@@ -52954,7 +52996,7 @@ For the purposes of the imputation rules, the balance of an imputation credit ac
 - (b) in the case of a company carrying on a business of providing life insurance to which the life insurance rules apply, the amount of any credit balance of the company's imputation credit account which the company elects in accordance with section [ME 7](#DLM267597) is a credit to the company's policyholder credit account:
 - (c) in the case of any on-market cancellation by the company of a share in the company, the amount (not being less than nil) calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_5_ss.1_p.c_eqn.76_gph.77_v2.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_5_ss.1_p.c_eqn.76_gph.77_v2.jpg)
 
   where—
 
@@ -52967,7 +53009,7 @@ For the purposes of the imputation rules, the balance of an imputation credit ac
     - (A) during which the company was not an imputation credit account company; or
     - (B) during only part of which the company was an imputation credit account company, in which case the debit to the company's imputation credit account is the amount calculated in accordance with the following formula:
 
-      ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_5_ss.1_p.e_p.ii_p.b_eqn.78_gph.79_v2.jpg)
+      ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_5_ss.1_p.e_p.ii_p.b_eqn.78_gph.79_v2.jpg)
 
       where—
 
@@ -53216,7 +53258,7 @@ the company is deemed to have so elected on the last day of that imputation year
 
 (1) A company must not attach to a dividend an imputation credit of such an amount that the imputation ratio of the dividend would exceed the ratio calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v3.jpg)
 
 where—
 
@@ -53288,7 +53330,7 @@ where—
 
 (5B) If an Australian imputation credit account company pays in an income year further income tax to which it is liable under this section and, at the time of the payment, there is no possibility that the company will have in the future an income tax liability against which the payment may be credited, the company may elect that the payment be treated for the income year, and for a company in the same wholly-owned group, as being an available net loss of an amount given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -54206,7 +54248,7 @@ elect, on or before the day it makes the distribution, not to claim the amount o
 
 (1) Where a statutory producer board determines under section [ME 30(1)(a)](#DLM268176) to attach an imputation credit to a cash distribution, the aggregate of all imputation credits to be attached in respect of the distribution is an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v2.jpg)
 
 where—
 
@@ -54215,7 +54257,7 @@ where—
 
 (2) Where a statutory producer board determines under section [ME 30(1)(a)](#DLM268176) to attach an imputation credit to a cash distribution, the amount of the imputation credit attached is, in relation to each person who was a member of the producer board during the year of determination, an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.2_eqn.86_gph.87_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.2_eqn.86_gph.87_v1.jpg)
 
 where—
 
@@ -54247,7 +54289,7 @@ where—
 
 (2) The producer board may calculate the amount of the imputation credit attached to a notional distribution, in relation to each person who was a member of the producer board during the year of determination, in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v2.jpg)
 
 where—
 
@@ -54257,7 +54299,7 @@ where—
 
 (3) The producer board may calculate the amount of the imputation credit attached to a notional distribution, in relation to each member, in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.3_eqn.90_gph.91_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.3_eqn.90_gph.91_v2.jpg)
 
 where—
 
@@ -54282,7 +54324,7 @@ that a calculation made by a producer board under this section does not result i
 
 (1) Where a statutory producer board has determined under section [ME 30(1)(b)](#DLM268176) to attach an imputation credit in respect of a notional distribution to persons who were members of the producer board during a year of determination, the producer board is, for the purposes of this Act, deemed to have paid a dividend to each such member of an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_33_ss.1_eqn.92_gph.93_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_33_ss.1_eqn.92_gph.93_v2.jpg)
 
 where—
 
@@ -54345,7 +54387,7 @@ elect, on or before the day it makes the distribution, by notice to the Commissi
 
 (1) Where a co-operative company determines under section [ME 35(1)(a)](#DLM268192) to attach an imputation credit to a cash distribution, the aggregate of all imputation credits to be attached in respect of the distribution is an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_31_ss.1_eqn.84_gph.85_v2.jpg)
 
 where—
 
@@ -54356,7 +54398,7 @@ where—
 
 (2) Where a co-operative company determines under section [ME 35(1)(a)](#DLM268192) to attach an imputation credit to a cash distribution, the amount of the imputation credit attached is, in relation to each person who was a shareholder of the co-operative company during the year of determination, an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.26_s.me_36_ss.2_eqn.96_gph.97_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.26_s.me_36_ss.2_eqn.96_gph.97_v2.jpg)
 
 where—
 
@@ -54381,7 +54423,7 @@ where—
 
 Where a co-operative company determines under section [ME 35(1)(b)](#DLM268192) to make a notional distribution with an imputation credit attached, the amount of the imputation credit is, in relation to each person who was a shareholder of the cooperative company during the year of determination, an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.20_s.me_32_ss.2_eqn.88_gph.89_v2.jpg)
 
 where—
 
@@ -54397,7 +54439,7 @@ where—
 
 (1) Where a co-operative company has determined under section [ME 35(1)(b)](#DLM268192) to attach an imputation credit in respect of a notional distribution to persons who were shareholders of the company during a year of determination, the co-operative company is, for the purposes of this Act, deemed to have paid a dividend or taxable Maori authority distribution to each such shareholder of an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.26_s.me_38_ss.1_eqn.100_gph.101_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.26_s.me_38_ss.1_eqn.100_gph.101_v2.jpg)
 
 where—
 
@@ -54490,7 +54532,7 @@ where—
 - (a) the aggregate of the amounts of imputation credits and dividend withholding payment credits attached to the dividends, excluding imputation credits that have been included in a debit to the company's or consolidated group's imputation credit account arising under section [ME 5(1)(i)](#DLM267574) in the income year, being imputation credits attached to dividends derived by the company or group company in the circumstances described in subsection [(1)](#DLM268808); and
 - (b) the amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.32_s.me_41_ss.2_p.b_eqn.102_gph.103_v2.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.32_s.me_41_ss.2_p.b_eqn.102_gph.103_v2.jpg)
 
   where—
 
@@ -54685,7 +54727,7 @@ For the purposes of this subpart and sections [77](../1994/166-tax-administratio
 
 (8) The amount of the net loss under subsection [(7)](#DLM268822) is given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.150_ss.1_gph.39_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.150_ss.1_gph.39_v1.jpg)
 
 where—
 
@@ -54888,7 +54930,7 @@ may elect (by crediting the account) that all or any part of the debit balance i
 
 (6) If an election under subsection [(3)](#DLM268840) or [(4)](#DLM268840) relates to an amount that exceeds the income tax liability, for the income year, of the company or group that receives the offset under subsection [(5)](#DLM268840), the excess amount is treated as giving rise to a net loss of the company or group for the purpose of subparts [IF](#DLM264663) and [IG](#DLM264685) of an amount given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.1_s.59_ss.2_gph.13_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.1_s.59_ss.2_gph.13_v1.jpg)
 
 where—
 
@@ -54963,7 +55005,7 @@ where—
 
 (1) There arise from time to time, as credits to be recorded in the branch equivalent tax account of a branch equivalent tax account person, amounts calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mf_sg.38_s.mf_13_ss.1_eqn.104_gph.105_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mf_sg.38_s.mf_13_ss.1_eqn.104_gph.105_v3.jpg)
 
 where—
 
@@ -55261,7 +55303,7 @@ For the purposes of the dividend withholding payment rules, the balance of a div
 
 (1) A company must not attach to a dividend a dividend withholding payment credit of such an amount that the dividend withholding payment ratio of the dividend would exceed the ratio calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v2.jpg)
 
 where—
 
@@ -55349,7 +55391,7 @@ where—
 
 **policyholder DWP ratio** means the quantity that is given by the following formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.242_gph.21_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.242_gph.21_v1.jpg)
 
 where—
 
@@ -55367,7 +55409,7 @@ where—
 
 **reduced deficit debit** means the quantity that is given by the following formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.242_gph.22_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.4_s.242_gph.22_v1.jpg)
 
 where—
 
@@ -55388,7 +55430,7 @@ where—
 
 **shareholder DWP ratio** means the quantity given by the following formula
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.1_s.64_gph.16_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_111_bdy_pt.1_s.64_gph.16_v1.jpg)
 
 where—
 
@@ -55451,7 +55493,7 @@ where—
 
 (1) Where a company pays a dividend with both an imputation credit and a dividend withholding payment credit attached, the company must ensure that the combined imputation and dividend withholding payment ratio of the dividend does not exceed the ratio calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.me_sg.7_s.me_8_ss.1_eqn.80_gph.81_v2.jpg)
 
 where—
 
@@ -55873,7 +55915,7 @@ All money payable as income tax or any other tax or amount under this Act by any
 - (a) in the case of an income tax rebate credit,—
   - (i) on the last day of the imputation year that corresponds to the tax year, to the extent of the amount calculated under the following formula:
 
-    ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mi_s.mi_4_ss.2_p.a_p.i_eqn.114_gph.115_v2.jpg)
+    ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mi_s.mi_4_ss.2_p.a_p.i_eqn.114_gph.115_v2.jpg)
 
     where—
 
@@ -56134,7 +56176,7 @@ A company is a conduit tax relief company, whether or not it has so elected unde
 - (a) in the case of an income tax rebate credit,—
   - (i) on the last day of the imputation year that corresponds to the tax year, to the extent of the amount calculated using the formula—
 
-    ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mi_sg.52_s.mi_17_ss.2_p.a_p.i_eqn.116_gph.117_v2.jpg)
+    ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mi_sg.52_s.mi_17_ss.2_p.a_p.i_eqn.116_gph.117_v2.jpg)
 
     where—
 
@@ -56360,7 +56402,7 @@ A company is a conduit tax relief company, whether or not it has so elected unde
 - (a) an actual calculation of the total excess for any redemptions, being, for each redemption, the amount by which the available subscribed capital, as calculated under section [CD 14(4)](#DLM246525), was more than the proceeds, calculated under sections [CD 3 to CD 5](#DLM246174) from the redemption, if the redemption occurred during the period beginning on the date on which the qualifying unit trust or group investment fund became an imputation credit account company and ending on the day before the start date; or
 - (b) a notional calculation according to the formula—
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mj_s.mj_4_ss.2_p.b_eqn.118_gph.119_v2.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mj_s.mj_4_ss.2_p.b_eqn.118_gph.119_v2.jpg)
 
   where—
 
@@ -56541,7 +56583,7 @@ A company is a conduit tax relief company, whether or not it has so elected unde
     - (A) during which the Maori authority did not maintain a Maori authority credit account; or
     - (B) during only part of which the Maori authority maintained a Maori authority credit account, in which case the debit to the account is the amount calculated according to the formula—
 
-      ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mk_s.mk_5_ss.1_p.c_p.ii_p.b_eqn.120_gph.121_v2.jpg)
+      ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mk_s.mk_5_ss.1_p.c_p.ii_p.b_eqn.120_gph.121_v2.jpg)
 
       where—
 
@@ -56617,7 +56659,7 @@ A company is a conduit tax relief company, whether or not it has so elected unde
 
 (1) A Maori authority may not attach a Maori authority credit to a taxable Maori authority distribution to the extent that the distribution's base ratio is more than the following ratio:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mk_s.mk_7_ss.1_eqn.122_gph.123_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.m_spt.mk_s.mk_7_ss.1_eqn.122_gph.123_v2.jpg)
 
 where—
 
@@ -56956,7 +56998,7 @@ The purpose of this subpart is to—
 - (a) allow an employer to enter into an arrangement with a person to transfer their PAYE and SSCWT obligations to the person; and
 - (b) allow persons, accredited by the Commissioner, to make payments and tax deductions in accordance with the PAYE rules and SSCWT rules on behalf of an employer, and to file returns relating to those payments and tax deductions on behalf of the employer.
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nba_s.nba_1_gph.67_v2.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nba_s.nba_1_gph.67_v2.jpg)
 
 1994 No 164 s NBB 1
 
@@ -57876,13 +57918,13 @@ Without limiting the general power to make regulations under the [Tax Administra
 
 (2) If fringe benefit tax is paid quarterly, the value of the benefit is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nd_sg.9_s.nd_1a_ss.2_eqn.68_gph.69_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nd_sg.9_s.nd_1a_ss.2_eqn.68_gph.69_v3.jpg)
 
 (3) If fringe benefit tax is paid annually, the value of the benefit is the total of the amounts calculated under subsection [(2)](#DLM1306686) for the 4 quarters in the applicable tax year.
 
 (4) If fringe benefit tax is paid on an income year basis, the value of the benefit is calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nd_sg.9_s.nd_1a_ss.4_eqn.70_gph.71_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nd_sg.9_s.nd_1a_ss.4_eqn.70_gph.71_v3.jpg)
 
 (5) In the formula,—
 
@@ -58296,19 +58338,19 @@ In the fringe benefit tax rules, identical goods, for any goods, means other goo
 
 (2) If the amalgamating company pays fringe benefit tax quarterly, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $15,000 referred to in section [ND 1Q(2)(b)](#DLM1306737) by an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.1_p.b_gph.40_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.1_p.b_gph.40_v1.jpg)
 
 (3) If an amalgamated company pays fringe benefit tax quarterly, and the amalgamated company is a new company established on amalgamation, an adjustment must be made in the quarter in which the amalgamation occurs reducing the figure of $15,000 referred to in section [ND 1Q(2)(b)](#DLM1306737) by an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.2_p.b_gph.41_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.2_p.b_gph.41_v1.jpg)
 
 (4) If the amalgamating company pays fringe benefit tax annually, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $15,000 referred to in section [ND 1Q(3)(b)](#DLM1306737) by an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.3_gph.42_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.3_gph.42_v1.jpg)
 
 (5) If the amalgamated company pays fringe benefit tax annually, and the amalgamated company is a new company established on amalgamation, an adjustment must be made for the year in which the amalgamation occurs reducing the figure of $15,000 referred to in section [ND 1Q(3)(b)](#DLM1306737) by an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.3_gph.43_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.173_ss.3_gph.43_v1.jpg)
 
 1994 No 164 s CI 7
 
@@ -58364,7 +58406,7 @@ When a fringe benefit is provided by way of a motor vehicle being made available
 
 (3) In subsection [(2)(c)](#DLM1306763) and section [ND 1V(2)(c)](#DLM1306770) and [(3)](#DLM1306770), if the period for which the employer accounts for fringe benefit tax differs from a normal income year for the reasons described in subsection [(4)](#DLM1306763), the amount by which the taxable value of the fringe benefit is reduced is a percentage of the cost price (determined including GST under schedule 2, part A, [clause 4](#DLM277603)) of the motor vehicle to the employer or the associated person equal to the amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nd_sg.21_s.nd_1u_ss.3_eqn.76_gph.77_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nd_sg.21_s.nd_1u_ss.3_eqn.76_gph.77_v3.jpg)
 
 (4) The period for which the employer has accounted may be longer or shorter than the normal income year because the employer has either—
 
@@ -59095,7 +59137,7 @@ Where an employer or PAYE intermediary fails to make any deduction of specified 
 
 - (a) the amount in respect of which default has been made is, notwithstanding any other provision of this Act, deemed for the purposes of this Act to be an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ne_s.ne_5_p.a_eqn.78_gph.79_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ne_s.ne_5_p.a_eqn.78_gph.79_v3.jpg)
 
   where—
 
@@ -59486,7 +59528,7 @@ provided that, for the purposes of each of the subparagraphs of paragraphs [(a) 
     - (iii) if the dividend is paid in relation to shares issued by a company resident in New Zealand, the amount of any dividend withholding payment credit attached to the dividend; and
 - (c) to the extent to which the payment consists of non-cash dividends other than a bonus issue in lieu, of an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nf_sg.35_s.nf_2_ss.1_p.c_eqn.80_gph.81_v4.2.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nf_sg.35_s.nf_2_ss.1_p.c_eqn.80_gph.81_v4.2.jpg)
 
   where—
 
@@ -59519,7 +59561,7 @@ provided that, for the purposes of each of the subparagraphs of paragraphs [(a) 
   - (c) is the amount of the Maori authority credit attached to the distribution; and
 - (f) to the extent that the payment is a taxable Maori authority distribution to which paragraph [(e)](#DLM1307567) does not apply, of an amount calculated according to the formula—
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nf_sg.35_s.nf_2_ss.1_p.c_eqn.80_gph.81_v4.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.nf_sg.35_s.nf_2_ss.1_p.c_eqn.80_gph.81_v4.jpg)
 
   where—
 
@@ -59528,7 +59570,7 @@ provided that, for the purposes of each of the subparagraphs of paragraphs [(a) 
   - (c) c is the amount of the Maori authority credit attached to the distribution: provided that in no case may the amount of resident withholding tax to be deducted be less than zero; and
 - (g) to the extent that the payment is a replacement payment paid to a person under a share-lending arrangement, of an amount calculated according to the formula—
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.180_ss.4_gph.44_v1.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2006_003_bdy_pt.1_s.180_ss.4_gph.44_v1.jpg)
 
   where
 
@@ -59540,7 +59582,7 @@ provided that, for the purposes of each of the subparagraphs of paragraphs [(a) 
 
 (1B) A person who is an RWT proxy for a payer of resident withholding income and a payment of resident withholding income in the form of a dividend must pay to the Commissioner the amount of resident withholding tax given by the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.81_ss.5_gph.25_v1.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2005_079_bdy_pt.1_s.81_ss.5_gph.25_v1.jpg)
 
 where—
 
@@ -60234,7 +60276,7 @@ not being income that is—
 (4) In the case of interest payable by the Commissioner under Part [7](../1994/166-tax-administration-act-1994.md#DLM354985) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342),—
 
 - (a) all non-resident withholding tax deductions made by the Commissioner from that interest are deemed to have been paid to the Commissioner on the date on which they are made; and
-- (b) the provisions of sections [50](../1994/166-tax-administration-act-1994.md#DLM351552), [55](../1994/166-tax-administration-act-1994.md#DLM351587), and [100](../1994/166-tax-administration-act-1994.md#DLM354615), and Part [9](../1994/166-tax-administration-act-1994.md#DLM356110) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) do not apply in relation to the Commissioner and any such interest; and
+- (b) the provisions of [section 100](../1994/166-tax-administration-act-1994.md#DLM354615) and [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) do not apply in relation to the Commissioner and any such interest; and
 - (c) the other provisions of the non-resident withholding tax rules apply in respect of the Commissioner and any such interest so far as applicable and with all necessary modifications.
 
 1994 No 164 s NG 1
@@ -60248,6 +60290,7 @@ not being income that is—
 - Subsection (2)(d) was amended, as from 1 April 2005, by section [152(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “applies; or” for “applies.” with application as from the 2005–06 income year.
 - Subsection (2)(e) and (f) was inserted, as from 1 April 2005, by section [152(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) with application as from the 2005–06 income year.
 - Section NG 1(2)(f): amended, on 1 October 2007, by [section 48(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408181) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
+- Section NG 1(4)(b): amended (with effect on 1 April 2005), on 24 February 2016, by [section 287](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392022) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -60276,7 +60319,7 @@ not being income that is—
 
 (3) For the purposes of this section, the extent to which any dividends are fully imputed must be calculated under the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ng_sg.50_s.ng_2_ss.3_eqn.86_gph.87_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ng_sg.50_s.ng_2_ss.3_eqn.86_gph.87_v3.jpg)
 
 where—
 
@@ -60286,7 +60329,7 @@ where—
 
 (4) For the purposes of this section, the extent to which any dividends are fully dividend withholding payment credited must be calculated under the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ng_sg.50_s.ng_2_ss.4_eqn.84_gph.85_v3.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ng_sg.50_s.ng_2_ss.4_eqn.84_gph.85_v3.jpg)
 
 where—
 
@@ -60399,7 +60442,7 @@ that first-mentioned person must, at the time of making the payment, give notice
 
 - (a) to the extent to which the payment consists of dividends not being a taxable bonus issue, to an amount calculated in accordance with the following formula:
 
-  ![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ng_sg.53_s.ng_9_ss.1_p.a_eqn.88_gph.89_v3.jpg)
+  ![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.n_spt.ng_sg.53_s.ng_9_ss.1_p.a_eqn.88_gph.89_v3.jpg)
 
   where—
 
@@ -60739,7 +60782,7 @@ the amount to be deducted by the company under subsection [(1)](#DLM1308170) is 
 
 the company may by notice to the Commissioner elect, within the period for payment specified in subsection [(1)](#DLM1308172) (or by such later date as the Commissioner may allow), that payment of all or part of the dividend withholding payment is satisfied by reducing any such net loss, in so far as the balance of the net loss extends, by an amount not exceeding an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -60823,7 +60866,7 @@ and to a refund of any late payment penalty imposed under section [139B](../1994
 
 (6) Where a company is paid a refund under subsection [(5)](#DLM1308178), the amount of the net loss referred to in that subsection is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -60871,7 +60914,7 @@ section [NH 3(2)](#DLM1308172) does not apply, but where—
 
 the nominated company may by notice to the Commissioner elect, within the period for payment specified in section [NH 3(1)](#DLM1308172), that payment of all or part of the dividend withholding payment is satisfied by reducing any such net loss, so far as the balance of the net loss extends, by an amount not exceeding an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -60912,7 +60955,7 @@ the company is, upon application in writing to the Commissioner, entitled to a r
 
 and the amount of the loss is reduced by an amount calculated in accordance with the following formula:
 
-![Image](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
+![Graphic](35-income-tax-act-2004/act_nzl_pub.2004_035_bdy_pt.l_spt.lb_s.lb_2_ss.3_eqn.27_gph.28_v6.jpg)
 
 where—
 
@@ -61281,7 +61324,7 @@ annual imputation return means the return to be filed with the Commissioner by a
 - (a) for a person other than a person to whom section [39](../1994/166-tax-administration-act-1994.md#DLM351177) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) applies and for a tax year, the basic rate of income tax under schedule [1](#DLM277158) (Basic rates of income tax and specified superannuation contribution withholding tax) that is applicable to the person's taxable income for the tax year; or
 - (b) for a person and for a tax year for which the person is filing a return under section [39](../1994/166-tax-administration-act-1994.md#DLM351177) of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) for a period that is less than or greater than 12 months, the basic rate of income tax under schedule [1](#DLM277158) that would apply if the person's taxable income for the tax year were an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10549918.jpg)
+![Graphic](35-income-tax-act-2004/10549918.jpg)
 
 where—
 
@@ -61401,7 +61444,7 @@ where—
 
 **base ratio**, for a taxable Maori authority distribution, means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10449917.jpg)
+![Graphic](35-income-tax-act-2004/10449917.jpg)
 
 where—
 
@@ -61542,7 +61585,7 @@ where—
 
 **category A income**, for a group investment fund that is not a designated group investment fund, means so much of the income derived from the investments and funds of the group investment fund in a tax year as is calculated using the formula—
 
-![Image](35-income-tax-act-2004/10349916.jpg)
+![Graphic](35-income-tax-act-2004/10349916.jpg)
 
 where—
 
@@ -61637,7 +61680,7 @@ where—
 
 **combined imputation and dividend withholding payment ratio**, for a dividend with both an imputation credit and a dividend withholding payment credit attached, means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10649919.jpg)
+![Graphic](35-income-tax-act-2004/10649919.jpg)
 
 where—
 
@@ -62345,7 +62388,7 @@ where—
 
 **dividend withholding payment ratio** means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10649919.jpg)
+![Graphic](35-income-tax-act-2004/10649919.jpg)
 
 where—
 
@@ -63157,7 +63200,7 @@ where—
 
 **fully conduit tax relief credited** means the part of a dividend calculated using the formula—
 
-![Image](35-income-tax-act-2004/10149914.jpg)
+![Graphic](35-income-tax-act-2004/10149914.jpg)
 
 where—
 
@@ -63480,7 +63523,7 @@ where—
 
 **imputation ratio** means an amount calculated using the formula—
 
-![Image](35-income-tax-act-2004/10649919.jpg)
+![Graphic](35-income-tax-act-2004/10649919.jpg)
 
 where—
 
@@ -64438,7 +64481,7 @@ where—
 
 - (a) an amount calculated using the formula—
 
-  ![Image](35-income-tax-act-2004/10049913.jpg)
+  ![Graphic](35-income-tax-act-2004/10049913.jpg)
 
   where—
 
@@ -65544,18 +65587,15 @@ where—
 
 **qualifying superannuation scheme** is defined in section [GD 8(4)](#DLM263567) (Superannuation schemes) for the purposes of that section
 
-**qualifying trust**—
+**qualifying trust**, for a distribution and a time, means a trust—
 
-- (a) for a trust that is not a superannuation fund, and for a distribution that is made by the trustee of the trust, and for a time, means a trust if, in the tax years in the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made, all the trustee's obligations for the trustee's income tax liability for the tax years have been satisfied at the time and—
-  - (i) no amount of trustee income was only non-resident withholding income; or
-  - (ii) neither section [BD 1(4)](#DLM245393) (Income, exempt income, excluded income, non-residents' foreign-sourced income, and assessable income) nor [HH 4(3B)](#DLM264317) (Trustee income) has applied to the trustee of the trust to exclude from income an amount derived from outside New Zealand; and
-- (b) includes a superannuation fund
-
-<details><summary>Amendment history</summary>
-
-- qualifying trust: paragraph (a)(ii) of this definition was amended, as from 1 April 2005, by section [191(49)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3) by substituting the expression “section BD 1(4)” for the expression “section BD 1(2)” with application as from the income year corresponding to the 2005–06 tax year.
-
-</details>
+- (a) that is not a superannuation fund and, for the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made,—
+  - (i) the tax obligations at the time, relating to the trustee’s income tax liability for each tax year, have been satisfied at the time; and
+  - (ii) no trustee income derived before or at the time includes an amount of non-resident withholding income, or non-residents’ foreign-sourced income, or exempt income under [section HH 4(3B)](#DLM264317) (Trustee income):
+- (b) that is not a superannuation fund and, for the period starting with the tax year in which a settlement was first made to, for the benefit of, or on the terms of, the trust and ending with the tax year in which the distribution is made, at the time—
+  - (i) for each tax year, the trust has met the requirements of paragraph (a) or a person has made an election under [section HH 4(7B)](#DLM264317); and
+  - (ii) the tax obligations at the time, relating to the trustee’s income tax liability for each tax year, have been satisfied:
+- (c) that is a superannuation fund
 
 **qualifying unit trust** means—
 
@@ -66242,10 +66282,10 @@ where—
 - (c) is further defined in section [FC 2(5)](#DLM261393) (Interest on debentures issued in substitution for shares) for the purposes of that section:
 - (d) in subparts [HG](#DLM263944) (Qualifying companies) and [MF](#DLM268812) (Branch equivalent tax accounts) and sections [ME 15 to ME 24](#DLM268142) (which relate to policyholder credit accounts), in the dividend withholding payment rules and the imputation rules, and in the definition of **shareholder dividend statement**, includes a sharemilker (as defined in section [2](../1937/37-share-milking-agreements-act-1937.md#DLM222504) of the [Sharemilking Agreements Act 1937](../1937/37-share-milking-agreements-act-1937.md#DLM222098)), in so far as the sharemilker derives payment for produce transactions directly from a co-operative dairy or milk company
 
-**shareholder agreement**, for a company,––
+**shareholder agreement**, for a company,—
 
 - (a) includes an arrangement to which the shareholders of the company are parties, in their capacity of shareholders; but
-- (b) does not include an arrangement that is––
+- (b) does not include an arrangement that is—
   - (i) the company's constitution:
   - (ii) the terms of a debt security:
   - (iii) the terms of the company's shares
@@ -66959,7 +66999,7 @@ short-term agreement for the sale and purchase of property or services means an 
 
 - (a) the amount calculated using the formula—
 
-  ![Image](35-income-tax-act-2004/10749920.jpg)
+  ![Graphic](35-income-tax-act-2004/10749920.jpg)
 
   where—
 
@@ -67442,6 +67482,7 @@ short-term agreement for the sale and purchase of property or services means an 
 - Section OB 1 **qualifying person** paragraph (a)(iii): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(43)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section OB 1 **qualifying person** paragraph (c): amended (with effect from 1 April 2007), on 19 December 2007, by [section 182(43)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - qualifying person: paragraph (c) of this definition was amended, as from 18 December 2006, by section [155(40)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “that section and section KD 3A (Rules for family tax credit)” for “that section”.
+- Section OB 1 **qualifying trust**: replaced (with effect on 1 April 2005 and applying for the 2005–06 and later income years), on 24 February 2016, by [section 288](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569770) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section OB 1 **ratio instalment date**: inserted, on 1 October 2007, by [section 191(50)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370118) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section OB 1 **redundancy payment**: inserted (with effect from 1 December 2006), on 19 December 2007, by [section 182(44)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172067) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - refundable credit: paragraph (c) of this definition was amended, as from 18 December 2006, by section [155(41)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257) Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81) by substituting “credit; or” for “credit”.
@@ -73540,11 +73581,6 @@ In section [33A(5)](../1994/166-tax-administration-act-1994.md#DLM351039), repla
 <details><summary>Amendment history</summary>
 
 - The amendment to section 33A(5) was amended, as from 1 April 2005, by section [267(7)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327243) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by substituting the expression “(2B)” for the expression “(2A)”.
-
-</details>
-
-<details><summary>Amendment history</summary>
-
 - Amendments to section 33B were omitted, as from 1 April 2005, by section [267(8)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327243) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
 </details>
@@ -73709,12 +73745,12 @@ After section [44B](../1994/166-tax-administration-act-1994.md#DLM351387), inser
 > - (c) any other person suitably qualified to give a certificate.
 >
 > 1994 No 164 ss CJ 1(3), DO 4(5)
-
-<details><summary>Amendment history</summary>
-
-- Subsection (3) of the inserted section 44C was amended, as from 1 April 2005, by section [267(9)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327243) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words “the definitions of **listed horticultural plant** and **non-listed horticultural plant** in section OB 1 of the Income Tax Act 2004 and under” after the words “arises under”.
-
-</details>
+>
+> <details><summary>Amendment history</summary>
+>
+> - Subsection (3) of the inserted section 44C was amended, as from 1 April 2005, by section [267(9)](111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM327243) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111) by inserting the words “the definitions of **listed horticultural plant** and **non-listed horticultural plant** in section OB 1 of the Income Tax Act 2004 and under” after the words “arises under”.
+>
+> </details>
 
 In section [46(5)(f)](../1994/166-tax-administration-act-1994.md#DLM351398), replace “Part KD of the Income Tax Act 1994” by “subpart KD of the Income Tax Act 2004”.
 
@@ -80139,19 +80175,19 @@ This Act is the Taxation (Savings Investment and Miscellaneous Provisions) Act 2
 
 (15) Sections [34](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399462), [35](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [36](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399464), [135](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401222), [136](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401223), [149](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401251), [153](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401255), 155(32), [157](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401564), [177](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401595), [186](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401606), [187](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401607), and [208](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401643) are treated as coming into force on 3 April 2006.
 
-(16) Sections [29](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [39](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [44](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), [45](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [46](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [92(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), and 131(1) are treated as coming into force on 17 May 2006.
+(16) Sections [29](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [39](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [44](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), [45](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399483), [46](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [92(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400143), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), and [131(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388870) are treated as coming into force on 17 May 2006.
 
-(17) Sections [117](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400993), [132](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401219), [151](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401253), 155(24), and [178](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401596) are treated as coming into force on 1 July 2006.
+(17) Sections [117](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400993), [132](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401219), [151](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401253), [155(24)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389007), and [178](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401596) are treated as coming into force on 1 July 2006.
 
 (18) Section [11](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398989) comes into force 3 months after the date on which this Act receives the Royal assent.
 
 (19) Sections [191](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401612) and [216](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401655) come into force on 31 March 2007.
 
-(20) Sections [5(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980) and (2), [8(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [24(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399428), [25(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), and [(9)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398987), [26(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399430), [61(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399810), [64(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399830), [65(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399831), [66(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399833), [67(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399836) and (2), [68(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399837), [69(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838), [70(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399839), [71(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399884), [72(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399885), [73(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400105), [74(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106), [75(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400107), [76(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400108), [77(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), (2), and [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [78(1)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), (2), [(4)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [79(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400111), [80(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and [(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [81(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400121) and (2), [83(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400123), [89(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400139), [93(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400145) and (2), [99(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400968), [101(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) and (2), [142](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401229), [143](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401230), [144](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401231), [145(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), 155(5), [(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [(13)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [(15)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [(16)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [(18)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [(19)(b)](#DLM250834), [(29)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [(42)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399480), [(44)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), and [(46)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [160](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401567), [162](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401574), [181](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401600), [189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610), and [193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) come into force on 1 April 2007.
+(20) Sections [5(1) and (2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [8(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [24(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399428), [25(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), and [(9)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398987), [26(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399430), [61(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399810), [64(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399830), [65(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399831), [66(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399833), [67(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399836) and (2), [68(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399837), [69(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399838), [70(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399839), [71(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399884), [72(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399885), [73(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400105), [74(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400106), [75(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400107), [76(1) to (3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400108), [77(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400109), (2), and [(6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398981), [78(1)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), (2), [(4)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400110), [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), and [(8)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398986), [79(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400111), [80(1)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117) and [(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400117), [(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398976), [(4)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), and [(5)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398980), [81(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400121) and (2), [83(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400123), [89(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400139), [93(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400145) and (2), [99(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400968), [101(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400970) and (2), [142](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401229), [143](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401230), [144](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401231), [145(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [155(5), (7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [(13)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399400), [(15)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [(16)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399408), [(18)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [(19)(b)](#DLM250834), [(29)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399450), [(42)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399480), [(44)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399482), and [(46)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399484), [160](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401567), [162](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401574), [181](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401600), [189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610), and [193](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401614) come into force on 1 April 2007.
 
-(21) Sections [145(2) to (6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [146](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401236), 155(26) and [(27)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), and [220 to 227](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401662) come into force on 1 July 2007.
+(21) Sections [145(2) to (6)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401233), [146](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401236),[155(26) and (27)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399431), and [220 to 227](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401662) come into force on 1 July 2007.
 
-(22) Sections [4](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [7](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [10](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [15](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [18](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [21](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449), [51](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399494), [97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149), [98](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400967), [100](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400969), [103(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400972), [112](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400985), [113](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400989), [114](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400990), [115](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400991), [116](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400992), [118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994), 120, 121, 122, 123, 124, 125, 126, 127, 128, 131(2), [133](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401220), [134](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401221), 147(3), [150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252), 152(2), [154](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401256), 155(20), [(25)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399451), [(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [(37)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [(39)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [(43)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), and [(47)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399487), [158(2)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), 165, [176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624), [214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654), [219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660), [229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689), [240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911), [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914), [246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), and [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) come into force on 1 October 2007.
+(22) Sections [4](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398977), [7](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398982), [10](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM398988), [15](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399402), [18](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399412), [21](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399417), [28](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399449), [51](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399494), [97](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400149), [98](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400967), [100](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400969), [103(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400972), [112](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400985), [113](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400989), [114](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400990), [115](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400991), [116](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400992), [118](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400994), [120](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400998), [121](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM400999), [122](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401201), [123](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401203), [124](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401204), [125](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401205), [126](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401206), [127](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401208), [128](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401210), [131(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401218), [133](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401220), [134](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401221), [147(3)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401245), [150](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401252), [152(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401254), [154](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401256), [155(20)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401257), [(25)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399429), [(30)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399451), [(35)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399463), [(37)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399465), [(39)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399471), [(43)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399481), and [(47)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM399487), [158(2)(b)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401565), [165](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401577), [176](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401593), [180](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401598), [182](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401601), [184](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401603), [185](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401605), [188](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401608), [196](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401619), [197](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401621), [198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623), [199](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401624), [214](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401653), [215](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401654), [219](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401660), [229](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401677), [230](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401680), [232](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401684), [233](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401689), [240](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [241](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401906), [243](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401911), [244](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401914), [246](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401918), and [247](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401921) come into force on 1 October 2007.
 
 ## Part 1 Amendments to Income Tax Act 2004
 
@@ -80249,7 +80285,7 @@ Despite [section 2(22)](../2006/81-taxation-savings-investment-and-miscellaneous
 
 #### 155 Definitions
 
-(1) This section amends [section OB 1](#DLM271382).
+(1) This section amends [section OB 1](#DLM1278801).
 
 (2) *Amendment incorporated in the principal Act.*
 
@@ -80376,9 +80412,9 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 (2) Section [72](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408537) is treated as coming into force on 1 April 2007.
 
-(3) Sections [6](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407689), [39](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408153), [49(2)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408182), [(3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407684), [(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407686), [(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407689), [(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407693), [(9)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407695), and [(11)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407699), [56](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408508), [58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512), [63 to 69](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522), and [73](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408540) come into force on 1 July 2007.
+(3) Sections [6](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407689), [39](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408153), [49(2), (3)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407684), [(5)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407686), [(6)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407689), [(7)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407693), [(9)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407695), and [(11)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407699), [56](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408508), [58](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408512), [63 to 69](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408522), and [73](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408540) come into force on 1 July 2007.
 
-(4) Sections [4](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407685), [5](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407686), [7 to 26](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407693), [27](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408121), [28 to 38](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408126), [40 to 48](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408169), [49(8)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408182), [(10)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407698), [(12)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408102), [(13)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408105), [(14)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408106), [(15)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408107), [(16)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408108), and [(17)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408109), [50(1)(d)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408199), [52 to 55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504), and [70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533) come into force on 1 October 2007.
+(4) Sections [4](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407685), [5](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407686), [7 to 26](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407693), 27, [28 to 38](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408126), [40 to 48](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408169), [49(8), (10)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM407698), [(12)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408102), [(13)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408105), [(14)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408106), [(15)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408107), [(16)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408108), and [(17)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408109), [50(1)(d)](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408199), [52 to 55](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408504), and [70](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408533) come into force on 1 October 2007.
 
 ## Part 1 Amendments to Income Tax Act 2004
 
@@ -80408,7 +80444,7 @@ This Act is the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007.
 
 #### 49 Definitions
 
-(1) This section amends [section OB 1](#DLM271382).
+(1) This section amends [section OB 1](#DLM1278801).
 
 (2) *Amendment incorporated in the principal Act.*
 
@@ -81368,7 +81404,7 @@ This Act is the Taxation (Business Taxation and Remedial Matters) Act 2007.
 
 #### 182 Definitions
 
-(1) This section amends [section OB 1](#DLM271382).
+(1) This section amends [section OB 1](#DLM1278801).
 
 (2) *Amendment incorporated in the principal Act.*
 
@@ -81838,7 +81874,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) *Amendment(s) incorporated in the Act(s).*
 
-(5) Subsections (1) to (3) apply for––
+(5) Subsections (1) to (3) apply for—
 
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
@@ -81947,7 +81983,7 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) *Amendment(s) incorporated in the Act(s).*
 
-(3) Subsection (1) applies for––
+(3) Subsection (1) applies for—
 
 - (a) the 2007–08 and later income years, unless paragraph (b) or (c) applies; or
 - (b) the first income year for which a person adopts IFRSs for the purposes of financial reporting and later income years, if that first income year is before the 2007–08 income year and the person chooses to apply the IFRS taxpayer method in a return of income for that first year; or
@@ -82414,6 +82450,8 @@ This is an eprint of the Income Tax Act 2004 that incorporates all the amendment
 This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
 
 ### 3 Amendments incorporated in this eprint
+
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 284–288](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392018)
 
 Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39): [sections 197–204](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736315)
 
