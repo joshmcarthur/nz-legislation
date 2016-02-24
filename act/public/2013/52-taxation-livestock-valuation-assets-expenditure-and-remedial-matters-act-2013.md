@@ -9,11 +9,19 @@ assent: "2013-07-17"
 
 # Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/52/en/2013-07-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/52/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 February 2016
 
 **Assent:** 17 July 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -158,8 +166,6 @@ In [section CB 36(4)](../2007/97-income-tax-act-2007.md#DLM1793101), delete “f
 >
 > amount, general permission, income, land, leasehold estate, pay
 
-.
-
 (2) After section CC 1B, insert:
 
 > #### CC 1C Consideration for agreement to surrender leasehold estate or terminate licence
@@ -180,8 +186,6 @@ In [section CB 36(4)](../2007/97-income-tax-act-2007.md#DLM1793101), delete “f
 > (3) The amount is not income if the payee is a natural person and derives the amount as a tenant or licensee of residential premises whose expenditure on the residential premises does not meet the requirements of the general permission.
 >
 > amount, general permission, income, land, leasehold estate, own
-
-.
 
 (3) Subsection (1) applies to an amount that is derived on or after 1 April 2013 in relation to a lease or licence entered, renewed, extended, or transferred on or after that date.
 
@@ -218,8 +222,6 @@ In [section CB 36(4)](../2007/97-income-tax-act-2007.md#DLM1793101), delete “f
 > - (d) the distribution is from the amount of the payment that does not increase the company's available subscribed capital.
 >
 > available subscribed capital, bonus issue in lieu, company, consideration, dividend, pay, share, shareholder
-
-.
 
 (2) Subsection (1) applies for the 2008–09 and later tax years.
 
@@ -261,8 +263,6 @@ Before the heading to [subpart CW](../2007/97-income-tax-act-2007.md#DLM1513125)
 >
 > amount, income
 
-.
-
 <a id="DLM5165818"></a>
 
 #### 13 New section CW 8B inserted (Certain amounts derived from use of assets)
@@ -287,8 +287,6 @@ Before the heading to [subpart CW](../2007/97-income-tax-act-2007.md#DLM1513125)
 > (3) An amount of income that the person derives in relation to the private use of an asset as described in section DG 4(1) (Meaning of private use for this subpart) is exempt income.
 >
 > amount, asset, exempt income, income
-
-.
 
 (2) Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i). Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii).
 
@@ -318,16 +316,14 @@ Replace [section CW 31](../2007/97-income-tax-act-2007.md#DLM1513236) with:
 >
 > An amount is exempt income of a person to the extent to which it is income of the person and is not exempt income under another provision of subpart CW, if the amount is travel, accommodation, attendance, and communication services, as defined in section 20A(7) of the Civil List Act 1979, and—
 >
-> - (a) the amount is––
+> - (a) the amount is—
 >   - (i) referred to in section 20A of that Act:
 >   - (ii) paid under section 25 of that Act; and
-> - (b) the amount is––
+> - (b) the amount is—
 >   - (i) provided to a person to whom any of section 25(1)(b) to (e) of that Act applies:
 >   - (ii) provided to a member of the family of a person described in subparagraph (i).
 >
 > amount, exempt income, income
-
-.
 
 <a id="DLM5256211"></a>
 
@@ -336,8 +332,6 @@ Replace [section CW 31](../2007/97-income-tax-act-2007.md#DLM1513236) with:
 (1) Replace [section CW 55BB(2)(a)(i)](../2007/97-income-tax-act-2007.md#DLM4514504) with:
 
 > - (i) a PAYE income payment from which the person's employer is required to withhold tax under the PAYE rules:
-
-.
 
 (2) In [section CW 55BB](../2007/97-income-tax-act-2007.md#DLM4514504), list of defined terms, insert “employer”, “PAYE rules”, and “tax”.
 
@@ -358,7 +352,7 @@ After [section CW 64](../2007/97-income-tax-act-2007.md#DLM1513324), insert:
 > (1) The following are exempt income of KiwiRail Holdings Limited and any company in which it directly or indirectly owns 100% of the shares (**wholly-owned subsidiary**):
 >
 > - (a) an amount derived from the Railways vesting:
-> - (b) an amount derived by KiwiRail Holdings Limited or a wholly-owned subsidiary in relation to––
+> - (b) an amount derived by KiwiRail Holdings Limited or a wholly-owned subsidiary in relation to—
 >   - (i) a disposal or grant of land, if that land is owned on 31 December 2012 by the Crown or New Zealand Railways Corporation:
 >   - (ii) the termination or variation of a lease granted by the Crown or New Zealand Railways Corporation over land, if that land is owned on 31 December 2012 by the Crown or New Zealand Railways Corporation.
 >
@@ -367,8 +361,6 @@ After [section CW 64](../2007/97-income-tax-act-2007.md#DLM1513324), insert:
 > (2) In this section, **Railways vesting** has the same meaning as in section EZ 68 (Definitions).
 >
 > amount, company, dispose, exempt income, land, lease, Railways vesting, share
-
-.
 
 <a id="DLM5165825"></a>
 
@@ -387,8 +379,6 @@ Replace [section CX 12](../2007/97-income-tax-act-2007.md#DLM1513356) with:
 > (2) This section overrides sections CX 5 and CX 28.
 >
 > exempt income, fringe benefit
-
-.
 
 <a id="DLM5256217"></a>
 
@@ -421,8 +411,6 @@ Replace [section CX 12](../2007/97-income-tax-act-2007.md#DLM1513356) with:
 >   - (iii) providing consideration other than money for the goods or services; and
 > - (b) requires the employer to provide some or all of the payment or other consideration for the goods or services; and
 
-.
-
 (3) In [section CX 25](../2007/97-income-tax-act-2007.md#DLM1513384), list of defined terms, insert “employer”, “salary or wages”, and “tax year”.
 
 <a id="DLM5256218"></a>
@@ -437,8 +425,6 @@ After [section CX 33](../2007/97-income-tax-act-2007.md#DLM1513402), insert:
 >
 > FBT rules, fringe benefit
 
-.
-
 <a id="DLM5165829"></a>
 
 #### 23 New section DA 5 inserted (Treatment of expenditure for commercial fit-out)
@@ -450,8 +436,6 @@ After [section CX 33](../2007/97-income-tax-act-2007.md#DLM1513402), insert:
 > When applying the capital limitation to expenditure, to the extent to which the expenditure relates to a building's item of commercial fit-out (the **item**), the expenditure is treated as relating to the item, and not the building.
 >
 > commercial fit-out, expenditure, capital limitation
-
-.
 
 (2) Subsection (1) applies for the 2011–12 and later income years.
 
@@ -519,8 +503,6 @@ After [section CX 33](../2007/97-income-tax-act-2007.md#DLM1513402), insert:
 >
 > amount, capital limitation, deduction, depreciable intangible property, estate, general limitation, general permission, land, leasehold estate, own
 
-.
-
 (2) After section DB 20B, insert:
 
 > #### DB 20C Consideration for agreement to surrender leasehold estate or terminate licence
@@ -543,8 +525,6 @@ After [section CX 33](../2007/97-income-tax-act-2007.md#DLM1513402), insert:
 >
 > amount, capital limitation, deduction, estate, general limitation, general permission, land, leasehold estate, own
 
-.
-
 (3) Subsection (1) applies to an amount that is incurred on or after 1 April 2013 in relation to a lease or licence entered, renewed, extended, or transferred on or after that date.
 
 (4) Subsection (2) applies to an amount that is incurred on or after 1 April 2013.
@@ -563,13 +543,11 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 
 > - (b) in the absence of this section, the person would be allowed a deduction for the relevant capital contribution property, or for the relevant expenditure for the capital contribution property; and
 
-.
-
 (2) Replace [section DB 64(2)](../2007/97-income-tax-act-2007.md#DLM3019326) with:
 
 > **Deductions**
 >
-> (2) For the purposes of quantifying the amount of depreciation loss under subpart EE (Depreciation) in relation to the capital contribution property or the amount of deduction under subpart DO (Farming and aquacultural business expenditure) in relation to expenditure for the capital contribution property,––
+> (2) For the purposes of quantifying the amount of depreciation loss under subpart EE (Depreciation) in relation to the capital contribution property or the amount of deduction under subpart DO (Farming and aquacultural business expenditure) in relation to expenditure for the capital contribution property,—
 >
 > - (a) the capital contribution property's adjusted tax value, base value, cost, or value, as applicable, is reduced by the amount of the capital contribution, under subpart EE:
 > - (b) the relevant expenditure for the capital contribution property is reduced by the amount of the capital contribution, under subpart DO.
@@ -843,10 +821,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (2) The apportionment formula is—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | expenditure | × | income-earning days |
-> |  | (income-earning days + counted days). |  |
+> expenditure × income-earning days ÷ (income-earning days + counted days).
 >
 > **Definition of items in formula**
 >
@@ -939,10 +914,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (4) If the debt value for the income year is more than the asset value for the income year, the company must calculate a reduced amount of interest expenditure for the income year using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | interest expenditure | × | company's asset value |
-> |  | company's debt value. |  |
+> interest expenditure × company's asset value ÷ company's debt value.
 >
 > **Definition of items in formula**
 >
@@ -1019,10 +991,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (5) If company B's debt value for the income year is more than the net asset balance for the income year, company B must calculate a reduced amount of interest expenditure for the income year using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | interest expenditure | × | net asset balance |
-> |  | company B's debt value. |  |
+> interest expenditure × net asset balance ÷ company B's debt value.
 >
 > **Definition of items in formula**
 >
@@ -1083,9 +1052,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (3) The deduction that the company is allowed for interest expenditure incurred for the income year is limited by its share of the net asset balance. The share of the asset balance is calculated using the formula—
 >
-> |  |
-> | --- |
-> | net asset balance × company's interest. |
+> net asset balance × company's interest.
 >
 > **Definition of items in formula**
 >
@@ -1109,10 +1076,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (7) If the debt value for the company for the income year is more than its share of the net asset balance, the company must calculate a reduced amount of interest expenditure incurred for the income year using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | interest expenditure | × | company's share of net asset balance |
-> |  | company's debt value. |  |
+> interest expenditure × company's share of net asset balance<br>÷ company's debt value.
 >
 > **Definition of items in formula**
 >
@@ -1199,9 +1163,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (2) The amount of the person's excess expenditure for the income year is calculated using the formula—
 >
-> |  |
-> | --- |
-> | expenditure – asset income. |
+> expenditure – asset income.
 >
 > **Definition of items in formula**
 >
@@ -1248,9 +1210,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 > - (a) the amount referred to in subsection (1)(a):
 > - (b) the amount calculated using the formula—
 >
-> |  |
-> | --- |
-> | asset income − expenditure. |
+> asset income − expenditure.
 >
 > **Definition of items in formula**
 >
@@ -1310,9 +1270,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (4) The amount of the person's excess expenditure for the income year is calculated using the formula—
 >
-> |  |
-> | --- |
-> | expenditure – outstanding profit balance. |
+> expenditure – outstanding profit balance.
 >
 > **Definition of items in formula**
 >
@@ -1365,9 +1323,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 > - (a) the quarantined amount referred to in subsection (1)(a):
 > - (b) the amount calculated using the formula—
 >
-> |  |
-> | --- |
-> | outstanding profit balance − expenditure. |
+> outstanding profit balance − expenditure.
 >
 > **Definition of items in formula**
 >
@@ -1456,10 +1412,7 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (2) For the purposes of section DG 3(1)(b), the number of days is calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | days | × | 62. |
-> | 365 |  |  |
+> (days ÷ 365) × 62.
 >
 > **When assets acquired during year: debt value**
 >
@@ -1481,18 +1434,13 @@ The heading for [section DB 54](../2007/97-income-tax-act-2007.md#DLM1513738) is
 >
 > (7) For the purposes of section DG 16(1)(b), the threshold is calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | days | × | 2%. |
-> | 365 |  |  |
+> (days ÷ 365) × 2%.
 >
 > **Definition of item in formulas**
 >
 > (8) In the formulas in subsections (2) and (7), **days** is the number of days in the income year on which the person has the asset, and for the purposes of the calculation, section DG 9(4) similarly applies.
 >
 > amount, asset, company, debt value, income year, interest expenditure, private use
-
-.
 
 (2) Subsection (1) applies for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i). Subsection (1) applies for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii).
 
@@ -1527,9 +1475,7 @@ In [section DO 1](../2007/97-income-tax-act-2007.md#DLM1513915), in the heading,
 
 (1) In [section DO 5(4)](../2007/97-income-tax-act-2007.md#DLM1513926), replace the formula with:
 
-> |  |
-> | --- |
-> | rate × diminished value. |
+> rate × diminished value.
 
 (2) Subsection (1) applies for the 2013–14 and later income years.
 
@@ -1566,8 +1512,6 @@ After [section DV 24](../2007/97-income-tax-act-2007.md#DLM3683707), insert:
 > (2) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 >
 > amount, deduction, general limitation, general permission
-
-.
 
 <a id="DLM5165938"></a>
 
@@ -1611,8 +1555,6 @@ After [section DZ 20](../2007/97-income-tax-act-2007.md#DLM4883374), insert:
 >
 > adjusted tax value, amount, asset, company, income year, shareholder
 
-.
-
 <a id="DLM5256322"></a>
 
 #### 38 Section EA 3 amended (Prepayments)
@@ -1620,8 +1562,6 @@ After [section DZ 20](../2007/97-income-tax-act-2007.md#DLM4883374), insert:
 (1) After [section EA 3(2)(d)](../2007/97-income-tax-act-2007.md#DLM1514272), insert:
 
 > - (db) a leasehold estate, or licence to use land, to which section EI 4B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence) applies:
-
-.
 
 (2) In [section EA 3](../2007/97-income-tax-act-2007.md#DLM1514272), list of defined terms, insert “land” and “leasehold estate”.
 
@@ -1639,11 +1579,11 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 >
 > **When this section does not apply**
 >
-> (2) This section does not apply to the transfer of livestock if,––
+> (2) This section does not apply to the transfer of livestock if,—
 >
 > - (a) the transferor and the transferee would not be associated if the transferee or an associate were not the descendants in relation to the transferor or an associate of the transferor; and
 > - (b) the transfer is at market value and the transfer’s consideration is wholly on arm’s length commercial terms and conditions, ignoring terms and conditions relating to financing; and
-> - (c) for the transferor and associates of the transferor, but excluding their descended associates,––
+> - (c) for the transferor and associates of the transferor, but excluding their descended associates,—
 >   - (i) all of their specified livestock in the income year of the transfer have been disposed of; and
 >   - (ii) they do not derive income from the disposal of specified livestock that are part of a farming business in the next 4 income years.
 >
@@ -1657,11 +1597,9 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 >
 > **Formula**
 >
-> (5) The formula, for the purposes of subsections (1) and (4), is––
+> (5) The formula, for the purposes of subsections (1) and (4), is—
 >
-> |  |
-> | --- |
-> | hypothetical end herd scheme amount – minimum herd scheme amount. |
+> hypothetical end herd scheme amount – minimum herd scheme amount.
 >
 > **Definition of items in formula**
 >
@@ -1677,7 +1615,7 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 > (7) In this section,—
 >
 > - (a) **descendant** means the son, daughter, or grandchild of the transferor or of an associate of the transferor:
-> - (b) **descended associate** means––
+> - (b) **descended associate** means—
 >   - (i) an associate (the **associate**) of the transferor that would not be associated if the associate or another associate were not descendants in relation to the transferor or another associate of the transferor:
 >   - (ii) an associate (the **associate**) of the transferor that carries on a farming business separately from the transferor, and would not be associated if the associate or another associate were not relatives in relation to the transferor or another associate of the transferor.
 >
@@ -1703,14 +1641,12 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 >
 > **Different tax year: transferee later**
 >
-> (5) If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then––
+> (5) If the transferee acquires the relevant livestock in a tax year (the **later tax year**) later than the tax year in which the transferor disposes of it, then—
 >
 > - (a) the transfer is treated as a disposal and acquisition at the value of the relevant livestock under the herd scheme at the end of the transferor's corresponding income year:
 > - (b) for the purposes of the transferee's opening value under section EC 16, the transferee is treated as owning and valuing the relevant livestock under the herd scheme on the last day of the transferee's income year corresponding to the tax year before the later tax year.
 >
 > herd scheme, income year, specified livestock, tax year
-
-.
 
 <a id="DLM5165947"></a>
 
@@ -1747,7 +1683,7 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 >
 > **First exception: election after 18 August 2011 for fattening business**
 >
-> (2) Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if––
+> (2) Despite subsection (1), a valuation method other than the herd scheme is available to a person in an income year after the 2011–12 income year, if—
 >
 > - (a) the person gives a notice of election as described in subsection (1)(a); and
 > - (b) the person gives, on or after 18 August 2011, a later notice of election to use another valuation method for the relevant type of specified livestock (the **livestock**); and
@@ -1764,8 +1700,6 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 >
 > class, cost price, herd scheme, income year, national standard cost scheme
 
-.
-
 (2) In [section EC 8](../2007/97-income-tax-act-2007.md#DLM1514359), replace subsections (3) and (4) with:
 
 > **Second exception: increase in a class**
@@ -1774,16 +1708,13 @@ After [section EC 4](../2007/97-income-tax-act-2007.md#DLM1514348), insert:
 >
 > **A definition and a formula**
 >
-> (4) **Class closing animal balance** means the number of animals of a class calculated using the formula––
+> (4) **Class closing animal balance** means the number of animals of a class calculated using the formula—
 >
-> |  |
-> | --- |
-> | last year's class amount<br> + associated class transfers. |
-> |  |
+> last year's class amount + associated class transfers.
 >
 > **Definition of items in formula**
 >
-> (5) In the formula,––
+> (5) In the formula,—
 >
 > - (a) **last year's class amount** is the animals of the relevant class that the person valued under the herd scheme at the end of the year before the current year:
 > - (b) **associated class transfers** is the amount, if positive, calculated under section EC 4B(5), for the relevant class, that are transferred in the current year to the person to the extent to which section EC 4B(4) applies to the type of animals transferred.
@@ -1851,8 +1782,6 @@ Repeal [section EC 21](../2007/97-income-tax-act-2007.md#DLM1514394).
 >
 > amount, close of trading spot exchange rate, excepted financial arrangement, financial arrangement, income year
 
-.
-
 (2) Subsection (1) applies for a person and an excepted financial arrangement on and after 27 September 2012, except if the person takes a tax position for the excepted financial arrangement, relying on an election made under [section EW 8](../2007/97-income-tax-act-2007.md#DLM1515249) before its amendment by this Act,—
 
 - (a) in a return of income received by the Commissioner before 27 September 2012:
@@ -1867,8 +1796,6 @@ Repeal [section EC 21](../2007/97-income-tax-act-2007.md#DLM1514394).
 (2) Replace [section EE 7(e)](../2007/97-income-tax-act-2007.md#DLM1514512) with:
 
 > - (e) excepted financial arrangements other than depreciable intangible property:
-
-.
 
 (3) In [section EE 7](../2007/97-income-tax-act-2007.md#DLM1514512), list of defined terms, insert “depreciable intangible property” and “land”.
 
@@ -1939,8 +1866,6 @@ Repeal [section EC 21](../2007/97-income-tax-act-2007.md#DLM1514394).
 >
 > amount, associated, deduction, estate, income, income year, land, leasehold estate, own
 
-.
-
 (2) Subsection (1) applies to an amount that is incurred or derived on or after 1 April 2013 in relation to a lease or licence entered, renewed, extended, or transferred on or after that date.
 
 <a id="DLM5165959"></a>
@@ -1955,18 +1880,18 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **Application of this subpart**
 >
-> (1) This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge––
+> (1) This subpart applies to determine the income and expenditure for a person's hedges, to the extent to which their hedges have a fair dividend rate hedge portion (*see*: subsection (2) below, and sections EM 5 to EM 7), and their hedges hedge—
 >
-> - (a) Australian non-attributing shares for which––
+> - (a) Australian non-attributing shares for which—
 >   - (i) amounts derived from disposal would be either excluded income of the person under section CX 55 (Proceeds from disposal of investment shares), or the person's capital receipt; and
 >   - (ii) the person determines the market value for each of a number of periods making up the income year:
-> - (b) attributing interests in a FIF for which the person––
+> - (b) attributing interests in a FIF for which the person—
 >   - (i) calculates FIF income using the fair dividend rate method; and
 >   - (ii) uses section EX 53 (Fair dividend rate method for unit-valuing funds and others by choice).
 >
 > **Specific rules**
 >
-> (2) In this subpart,––
+> (2) In this subpart,—
 >
 > - (a) section EM 2 provides rules for who this subpart applies to:
 > - (b) section EM 3 provides rules for what hedges this subpart applies to:
@@ -1986,12 +1911,12 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **Who does this subpart apply to?**
 >
-> (1) This subpart applies to a person if section EM 1 applies to the person, to the extent to which the person––
+> (1) This subpart applies to a person if section EM 1 applies to the person, to the extent to which the person—
 >
 > - (a) is listed in schedule 29, part A or B (Portfolio investment entities: listed investors), but is not a life insurer:
 > - (b) is a separate identifiable fund forming part of a life insurer that holds investment subject to life insurance policies under which benefits are directly linked to the value of the investments held in the fund:
 > - (c) is a fund that is equivalent to an investor class described in section HM 22(1) (Exceptions for certain funds):
-> - (d) is a group investment fund, superannuation fund, or unit trust in which––
+> - (d) is a group investment fund, superannuation fund, or unit trust in which—
 >   - (i) 20 or more people hold an investor interest, and each person who holds an investor interest has 20% or less of the total investor interests for the fund or trust:
 >   - (ii) a person described in paragraph (a) or (b) (a **listed person**) or a person whose only income is charitable income (a **charitable person**) holds an investor interest, and each person who is not a listed person or a charitable person holds an investor interest of 20% or less of the total investor interests for the fund or trust.
 >
@@ -2007,7 +1932,7 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > #### EM 3 What hedges does this subpart apply to?
 >
-> This subpart applies to a person's hedge (an **eligible hedge**) if section EM 1 applies to the hedge, and the hedge––
+> This subpart applies to a person's hedge (an **eligible hedge**) if section EM 1 applies to the hedge, and the hedge—
 >
 > - (a) is a contract to conditionally or unconditionally acquire or dispose of foreign exchange in return for New Zealand currency, or is a swap with one leg denominated in a foreign currency and the other leg denominated in New Zealand currency; and
 > - (b) is not an option; and
@@ -2025,7 +1950,7 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **Elections: specific**
 >
-> (2) For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made––
+> (2) For the purposes of subsection (1), for each eligible hedge, an election under this subsection must, unless subsection (3) applies, be made—
 >
 > - (a) when the hedge is first entered into; and
 > - (b) when a hedge of the hedge is first entered into.
@@ -2060,19 +1985,16 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **First formula**
 >
-> (4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is––
+> (4) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of 100% and the amount, expressed as a percentage, calculated, using the formula in this subsection, when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
 >
-> |  |
-> | --- |
-> | 1.05 × (eligible currency assets + proxied currency assets) – FDR hedges amount |
-> | calculation hedge amount. |
+> (1.05 × (eligible currency assets + proxied currency assets)<br>– FDR hedges amount) ÷ calculation hedge amount.
 >
 > **Definition of items in formula**
 >
-> (5) In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and––
+> (5) In the formula in subsection (4), all items are expressed in the calculation currency (*see*: **eligible currency assets**), and—
 >
 > - (a) **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in the same currency (the **calculation currency**) that the calculation hedge hedges:
-> - (b) **proxied currency assets** is,––
+> - (b) **proxied currency assets** is,—
 >   - (i) unless subparagraph (ii) or (iii) applies, the total market value of a person's assets described in section EM 1(1)(a) and (b) that are denominated in a currency (the **proxied currency**) other than the calculation currency, if an eligible hedge that is denominated in the calculation currency acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and the calculation currency:
 >   - (ii) zero, if the person has hedges denominated in the proxied currency:
 >   - (iii) zero, if the person has a hedge, denominated in a currency other than the proxied currency or the calculation currency, that acts like hedging for the assets due to a relationship between exchange rate movements in the proxied currency and that other currency:
@@ -2081,16 +2003,13 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **Second formula**
 >
-> (6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is––
+> (6) The maximum fair dividend rate hedge portion for a person's eligible hedge (the **calculation hedge**) is the lesser of the amounts, expressed as percentages, calculated using the formula in this subsection and the formula in subsection (9), when the hedge is first entered into. Subsection (8) overrides this subsection. The formula is—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | 1 | – | non-eligible currency assets |
-> |  | hedges amount. |  |
+> 1 – (non-eligible currency assets ÷ hedges amount).
 >
 > **Definition of items in formula**
 >
-> (7) In the formula in subsection (6), all items are expressed in New Zealand currency, and––
+> (7) In the formula in subsection (6), all items are expressed in New Zealand currency, and—
 >
 > - (a) **non-eligible currency assets** is the total market value of a person's assets that:
 >   - (i) are denominated in a foreign currency; and
@@ -2105,14 +2024,11 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > (9) The formula for the purposes of subsection (6) is:
 >
-> |  |
-> | --- |
-> | 1.05 × eligible currency assets – FDR hedges amount |
-> | current hedge amount. |
+> (1.05 × eligible currency assets – FDR hedges amount)<br>÷ current hedge amount.
 >
 > **Definition of items in formula**
 >
-> (10) In the formula in subsection (9), all items are expressed in New Zealand currency, and––
+> (10) In the formula in subsection (9), all items are expressed in New Zealand currency, and—
 >
 > - (a) **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b):
 > - (b) **FDR hedges amount** is the amount of foreign currency hedged by a person’s fair dividend rate hedge portions, but excluding the portion for the calculation hedge:
@@ -2132,16 +2048,13 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **Formula**
 >
-> (2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is––
+> (2) The formula for determining a person's income and expenditure for their fair dividend rate hedge portions is—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | FDR portions' value × 0.05 | × | valuation period |
-> |  | days in the year. |  |
+> FDR portions' value × 0.05 × valuation period ÷ days in the year.
 >
 > **Definition of items in formula**
 >
-> (3) In the formula,––
+> (3) In the formula,—
 >
 > - (a) **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
 > - (b) **valuation period** is the number of days in whichever of the following periods is relevant:
@@ -2159,32 +2072,26 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **First formula**
 >
-> (2) The formula for calculating the person's quarterly FDR hedging ratio is––
+> (2) The formula for calculating the person's quarterly FDR hedging ratio is—
 >
-> |  |
-> | --- |
-> | FDR hedges amount |
-> | eligible currency assets. |
+> FDR hedges amount ÷ eligible currency assets.
 >
 > **Definition of items in formula**
 >
-> (3) In the formula in subsection (2), all items are expressed in New Zealand currency, and––
+> (3) In the formula in subsection (2), all items are expressed in New Zealand currency, and—
 >
 > - (a) **FDR hedges amount** is the total amount of foreign currency that is hedged by a person’s fair dividend rate hedge portions:
 > - (b) **eligible currency assets** is the total market value of a person's assets described in section EM 1(1)(a) and (b).
 >
 > **Second formula**
 >
-> (4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula––
+> (4) If a person's quarterly FDR hedging ratio for a quarter is greater than 1.05 and subsection (6) does not apply, then, despite section EM 5, the fair dividend rate hedge portion of each eligible hedge, from 5 working days after the last day of the quarter, is calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | 0.85 | × | FDR hedge portion. |
-> | quarterly FDR hedging ratio |  |  |
+> (0.85 ÷ quarterly FDR hedging ratio) × FDR hedge portion.
 >
 > **Definition of items in second formula**
 >
-> (5) In the formula in subsection (4),––
+> (5) In the formula in subsection (4),—
 >
 > - (a) **FDR hedge portion** is the fair dividend rate hedge portion of the relevant eligible hedge:
 > - (b) **quarterly FDR hedging ratio** is the person's quarterly FDR hedging ratio for the relevant quarter.
@@ -2197,9 +2104,9 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > #### EM 8 Some definitions
 >
-> In this subpart,––
+> In this subpart,—
 >
-> **Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights––
+> **Australian non-attributing shares** means a person's rights in a FIF in an income year if the rights—
 >
 > - (a) are a share in a company resident in Australia at all times in the year when the person holds a right in the company; and
 > - (b) are not an attributing interest, because of the application of section EX 31 (Exemption for ASX-listed Australian companies)
@@ -2208,12 +2115,12 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 >
 > **fair dividend rate hedge portion** means the percentage portion of the hedging of the foreign currency exchange rate movements in the value of a person's assets for an eligible hedge under this subpart
 >
-> **hedge**––
+> **hedge**—
 >
 > - (a) means 1 or more related financial arrangements that a person enters into with the sole purpose and net effect of offsetting exposure to foreign currency exchange rate movements in the value of their assets, and **hedging** is the effect of holding a hedge for that purpose; and
 > - (b) includes, in a hedge described in paragraph (a), a hedge of that hedge
 >
-> **investor interest** means––
+> **investor interest** means—
 >
 > - (a) if the relevant entity is a company, a shareholding that gives the holder an entitlement to a distribution of the proceeds from the entity's investments; or
 > - (b) if the relevant entity is not a company, an interest that, under the rules of the entity, gives the holder an entitlement to a proportion of the funds available for distribution of the proceeds from the entity's investments, and that distribution is the same as if the entity were a company and the holder were a shareholder in that company
@@ -2249,7 +2156,7 @@ After [subpart EK](../2007/97-income-tax-act-2007.md#DLM1515159), insert:
 
 #### 51 Section EX 21 amended (Attributable CFC amount and net attributable CFC income or loss: calculation rules)
 
-In [section EX 21(13)(f)](../2007/97-income-tax-act-2007.md#DLM1515470),––
+In [section EX 21(13)(f)](../2007/97-income-tax-act-2007.md#DLM1515470),—
 
 - (a) replace “land, except trees” with “land”; and
 - (b) replace “Erosion and shelter plantings” with “Plantings for erosion, shelter, and water protection purposes”.
@@ -2262,8 +2169,6 @@ In [section EX 21(13)(f)](../2007/97-income-tax-act-2007.md#DLM1515470),––
 
 > - (a) the person uses the attributable FIF income method for the foreign company or would be able to use that method in the absence of section EX 35; and
 
-.
-
 (2) Subsection (1) applies for income years beginning on or after 1 July 2011.
 
 <a id="DLM5256334"></a>
@@ -2274,19 +2179,13 @@ In [section EX 21(13)(f)](../2007/97-income-tax-act-2007.md#DLM1515470),––
 
 > - (b) reacquired the interest at the start of the period; and
 
-.
-
 (2) Replace [section EX 63(3)(b)](../2007/97-income-tax-act-2007.md#DLM1515705) with:
 
 > - (b) reacquired the interest at the start of the income year; and
 
-.
-
 (3) Replace [section EX 63(4)(b)](../2007/97-income-tax-act-2007.md#DLM1515705) with:
 
 > - (b) reacquired the interest at the start of the income year; and
-
-.
 
 (4) Subsections (1) to (3) apply for income years beginning on or after 1 July 2011.
 
@@ -2310,7 +2209,7 @@ After [section EZ 63](../2007/97-income-tax-act-2007.md#DLM3066600), insert:
 >
 > **Financial arrangements: consideration**
 >
-> (3) KiwiRail Holdings Limited is treated as––
+> (3) KiwiRail Holdings Limited is treated as—
 >
 > - (a) paying an amount of consideration, for a Railways asset that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012:
 > - (b) being paid an amount of consideration, for a Railways liability that is a financial arrangement, equal to the amount recorded in KiwiRail Holdings Limited's financial accounts for that arrangement on 31 December 2012.
@@ -2346,7 +2245,7 @@ After [section EZ 63](../2007/97-income-tax-act-2007.md#DLM3066600), insert:
 >
 > **Unexpired portion**
 >
-> (2) For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying section EA 3(4) to (7) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating––
+> (2) For the purposes of subsection (1), the **unexpired portion** is the unexpired portion that New Zealand Railways Corporation would have had by applying section EA 3(4) to (7) (Prepayments) on 30 December 2012 to an amount of expenditure incurred by New Zealand Railways Corporation in connection with a Railways asset or liability, treating—
 >
 > - (a) 30 December 2012 as the end of an income year; and
 > - (b) New Zealand Railways Corporation as a taxpayer with a deduction for the expenditure, if that expenditure is described in section EA 3(1).
@@ -2371,12 +2270,12 @@ After [section EZ 63](../2007/97-income-tax-act-2007.md#DLM3066600), insert:
 >
 > #### EZ 68 Definitions
 >
-> In sections EZ 64 to EZ 67,––
+> In sections EZ 64 to EZ 67,—
 >
-> **asset**––
+> **asset**—
 >
 > - (a) means property of any kind, whether or not situated in New Zealand, whether tangible or intangible, real or personal, corporeal or incorporeal, and whether or not subject to rights; and
-> - (b) includes––
+> - (b) includes—
 >   - (i) land, including legal and equitable rights of occupation of land or buildings:
 >   - (ii) buildings, vehicles, plant equipment, machinery, fixtures and fittings, and legal and equitable rights in them:
 >   - (iii) choses in action and money:
@@ -2394,8 +2293,6 @@ After [section EZ 63](../2007/97-income-tax-act-2007.md#DLM3066600), insert:
 >
 > asset, land, legal and equitable rights, liabilities, New Zealand, Railways assets and liabilities, Railways vesting
 
-.
-
 <a id="DLM5256359"></a>
 
 #### 55 Section FB 15 replaced (Specified livestock valued under herd scheme)
@@ -2407,8 +2304,6 @@ Replace [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357) with:
 > If specified livestock is transferred on a settlement of relationship property and the specified livestock is valued under the herd scheme by the transferor, then sections EC 4B and EC 4C apply.
 >
 > herd scheme, settlement of relationship property, specified livestock
-
-.
 
 <a id="DLM5256362"></a>
 
@@ -2476,7 +2371,7 @@ In [section HM 12(1)(b)(ix)](../2007/97-income-tax-act-2007.md#DLM2888729), repl
 
 #### 64 Section HM 19C amended (Modified rules for foreign investment variable-rate PIEs)
 
-In [section HM 19C(1)](../2007/97-income-tax-act-2007.md#DLM2888743), replace “HM 11(1)(a) and (d)” with “HM 11(1)(a) and (b)”.
+In [section HM 19C(1)](../2007/97-income-tax-act-2007.md#DLM4020224), replace “HM 11(1)(a) and (d)” with “HM 11(1)(a) and (b)”.
 
 <a id="DLM5256369"></a>
 
@@ -2492,10 +2387,7 @@ In [section HM 19C(1)](../2007/97-income-tax-act-2007.md#DLM2888743), replace �
 >
 > (3) In the application, under subsection (2), of section HM 36 to a foreign investment PIE, the item deductions in the formula in section HM 35(2) for the investor class consisting of the PIE is treated as being the amount calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | other than notified interests | × | unadjusted item. |
-> | total interests |  |  |
+> (other than notified interests ÷ total interests) × unadjusted item.
 >
 > **Definition of items in formula**
 >
@@ -2565,8 +2457,6 @@ In [section HM 19C(1)](../2007/97-income-tax-act-2007.md#DLM2888743), replace �
 > (3) If the person cannot use all of the available BE loss in the current year, the surplus is available to be carried forward for use under subsection (2) in another tax year.
 >
 > amount, attributable FIF income method, attributing interest, branch equivalent method, CFC, FIF, FIF income, FIF net loss, income interest, tax year
-
-.
 
 (2) Subsection (1) applies for income years beginning on or after 1 July 2011.
 
@@ -2657,8 +2547,6 @@ After [section MB 7](../2007/97-income-tax-act-2007.md#DLM3661986), insert:
 >
 > amount, employee, employer, employment, employment income, family scheme income, fringe benefit, fringe benefit tax, income year, motor vehicle, private use, salary or wages, short-term charge facility
 
-.
-
 <a id="DLM5256384"></a>
 
 #### 77 Section MB 8 amended (Family scheme income from fringe benefits)
@@ -2714,8 +2602,6 @@ In [section OP 6(7)](../2007/97-income-tax-act-2007.md#DLM1519422), replace “s
 (1) After [section RD 39(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520041), insert:
 
 > - (ab) the amount that the organisation pays for or towards consideration, other than money or money's worth, for goods and services obtained by the employee under the short-term charge facility:
-
-.
 
 (2) In [section RD 39(1)(b)](../2007/97-income-tax-act-2007.md#DLM1520041), after “goods and services”, insert “or obtaining other consideration for the goods and services”.
 
@@ -2834,31 +2720,21 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 
 > - (ab) is defined in section DG 3 (Meaning of asset for this subpart) for the purposes of subpart DG (Expenditure related to use of certain assets) and sections CC 1(2B) and CW 8B (which relate to the treatment of certain income):
 
-.
-
 (3) In the definition of **asset**, in paragraph (b), replace “mining)” with “mining):”, and insert:
 
 > - (c) is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
-
-.
 
 (4) Insert, in appropriate alphabetical order:
 
 > **asset value** is defined in section DG 11(8) (Interest expenditure: close companies) for the purposes of subpart DG (Expenditure related to use of certain assets)
 
-.
-
 (5) Insert, in appropriate alphabetical order:
 
 > **Australian non-attributing shares** is defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
-.
-
 (6) Replace the definition of **bonus issue** with:
 
 > **bonus issue** means the issue or subdivision of shares in a company, or the giving of credit for or forgiveness of an amount unpaid on any shares in a company, if the company receives no consideration for the issue, subdivision, crediting, or forgiveness other than the shareholder choosing not to receive an amount as an alternative to the issue or subdivision
-
-.
 
 (7) Replace the definition of **bonus issue** with:
 
@@ -2867,54 +2743,38 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 > - (a) the issue or subdivision of shares in a company, or the giving of credit for or forgiveness of an amount unpaid on any shares in a company, if the company receives no consideration for the issue, subdivision, crediting, or forgiveness other than the shareholder choosing not to receive an amount as an alternative to the issue or subdivision:
 > - (b) the issue of shares under a profit distribution plan
 
-.
-
 (8) In the definition of **capital contribution**, replace paragraph (a)(iii) with:
 
 > - (iii) is not income of the recipient, ignoring sections CC 1B and CG 8; and
-
-.
 
 (9) Replace the definition of **capital contribution**, paragraph (a)(iv) with:
 
 > - (iv) is paid, under the express terms and conditions of the agreement, as a contribution for capital contribution property; and
 
-.
-
 (10) Insert, in appropriate alphabetical order:
 
-> **capital contribution property** means, for a recipient of an amount,––
+> **capital contribution property** means, for a recipient of an amount,—
 >
 > - (a) depreciable property owned or to be acquired by the recipient:
 > - (b) an improvement for which expenditure is or would be deductible for the recipient under section DO 4, DO 11, DO 12, or DO 13 (which relate to farming, horticultural, aquacultural, and forestry improvements):
 > - (c) a listed horticultural plant or land for which expenditure is or would be deductible for the recipient under section DO 5 or DO 6 (which relate to horticultural expenditure on land):
 > - (d) a listed horticultural plant or land to the extent to which some but not all expenditure for replacement plants is deductible under section DO 6
 
-.
-
 (11) Insert, in appropriate alphabetical order:
 
 > **class closing animal balance** is defined in section EC 8(4) (Restrictions arising from use of herd scheme) for the purposes of that section
-
-.
 
 (12) Insert, in appropriate alphabetical order:
 
 > **debt value** is defined in section DG 11(9) (Interest expenditure: close companies) for the purposes of subpart DG (Expenditure related to use of certain assets)
 
-.
-
 (13) Insert, in appropriate alphabetical order:
 
 > **descendant** is defined in section EC 4B(7) (Compulsory use of herd scheme method for associated persons) for the purposes of that section
 
-.
-
 (14) Insert, in appropriate alphabetical order:
 
 > **descended associate** is defined in section EC 4B(7) (Compulsory use of herd scheme method for associated persons) for the purposes of that section
-
-.
 
 (15) Repeal the definition of **development investments**.
 
@@ -2922,13 +2782,9 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 
 > **eligible hedge** is defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
-.
-
 (17) Insert, in appropriate alphabetical order:
 
 > **fair dividend rate hedge portion** is defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
-
-.
 
 (18) In the definition of **FDP rules**, repeal paragraph (d).
 
@@ -2936,52 +2792,36 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 
 > **hedge** and **hedging** are defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
 
-.
-
 (20) Insert, in appropriate alphabetical order:
 
 > **interest expenditure** is defined in section DG 5 (Meaning and treatment of interest expenditure for this subpart) for the purposes of subpart DG (Expenditure related to use of certain assets)
 
-.
-
 (21) Replace the definition of **investor interest** with:
 
-> **investor interest**,––
+> **investor interest**,—
 >
 > - (a) for an investor in a portfolio investment entity, means an interest in the entity that gives the holder an entitlement to a distribution of proceeds from the entity's investments:
 > - (b) is defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
-
-.
 
 (22) In the definition of **land provisions**, after paragraph (b), insert:
 
 > - (bb) section EI 4B (Consideration for agreement to grant, renew, extend, or transfer leasehold estate or licence):
 
-.
-
 (23) Insert, in appropriate alphabetical order:
 
 > **legal and equitable rights** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
-
-.
 
 (24) Insert, in appropriate alphabetical order:
 
 > **liabilities** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
 
-.
-
 (25) In the definition of **market value**, after paragraph (b), insert:
 
 > - (bb) is defined in section DG 3(4) (Meaning of asset for this subpart) for the purposes of subpart DG (Expenditure related to use of certain assets):
 
-.
-
 (26) Insert, in appropriate alphabetical order:
 
 > **net asset balance** is defined in section DG 11(7) for the purposes of subpart DG (Expenditure related to use of certain assets)
-
-.
 
 (27) In the definition of **New Zealand superannuation**, in paragraph (b), repeal subparagraphs (ii) and (iii).
 
@@ -2990,8 +2830,6 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 (29) In the definition of **non-refundable tax credit**, after paragraph (f), insert:
 
 > - (fb) a tax credit under sections LS 2, LS 3(2), and LS 4(2) (which relate to multi-rate PIEs and certain of their investors), if the person having the tax credit is a natural person not having the tax credit as a beneficiary of a trust:
-
-.
 
 (30) In the definition of **non-refundable tax credit**, paragraph (g), delete “(which relate to multi-rate PIEs and certain of their investors)”.
 
@@ -3006,37 +2844,25 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 > - (a) for a motor vehicle, is defined in section CX 36 (Meaning of private use):
 > - (b) for the purposes of subpart DG (Expenditure related to use of certain assets), is defined in section DG 4 (Meaning of private use for this subpart)
 
-.
-
 (34) Insert, in appropriate alphabetical order:
 
 > **quarterly FDR hedging ratio** is defined in section EM 8 (Some definitions) for the purposes of subpart EM (Hedging of currency movements in Australian non-attributing shares and attributing FDR method interests)
-
-.
 
 (35) Insert, in appropriate alphabetical order:
 
 > **Railways assets** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
 
-.
-
 (36) Insert, in appropriate alphabetical order:
 
 > **Railways assets and liabilities** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
-
-.
 
 (37) Insert, in appropriate alphabetical order:
 
 > **Railways liabilities** is defined in section EZ 68 (Definitions) for the purposes of sections EZ 64 to EZ 67 (which relate to New Zealand Railways Corporation restructure)
 
-.
-
 (38) Insert, in appropriate alphabetical order:
 
 > **Railways vesting**  is defined in section EZ 68 (Definitions) for the purposes of sections CW 65, EZ 64 to EZ 67, and YC 18C (which relate to New Zealand Railways Corporation restructure)
-
-.
 
 (39) In the definition of **refundable tax credit**, paragraph (d), after “investors)”, insert “, if the person with the tax credit is not a natural person or is a natural person having the tax credit as a beneficiary of a trust”.
 
@@ -3045,8 +2871,6 @@ In [section RM 33(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520492), replace 
 (41) Replace the definition of **veteran's pension** with:
 
 > **veteran's pension** means a veteran's pension, other than a portable veteran's pension, paid or payable under Part 6 of the War Pensions Act 1954
-
-.
 
 (42) Subsection (6) applies for the 2008–09 and later tax years.
 
@@ -3119,7 +2943,7 @@ After [section YC 18B](../2007/97-income-tax-act-2007.md#DLM2540607), insert:
 >
 > **Loss balance, credit account, and restructuring continuity**
 >
-> (2) Starting from when New Zealand Railways Corporation is first treated as having a notional single person under section YC 5, KiwiRail Holdings Limited is treated as––
+> (2) Starting from when New Zealand Railways Corporation is first treated as having a notional single person under section YC 5, KiwiRail Holdings Limited is treated as—
 >
 > - (a) existing and having the same notional single person under section YC 5 that KiwiRail Holdings Limited has immediately after the Railways vesting:
 > - (b) holding the ownership interests in other companies that New Zealand Railways Corporation held before the Railways vesting.
@@ -3134,15 +2958,13 @@ After [section YC 18B](../2007/97-income-tax-act-2007.md#DLM2540607), insert:
 >
 > **Definitions**
 >
-> (5) In this section,––
+> (5) In this section,—
 >
 > **ownership interest** has the same meaning as in section YC 18(6)
 >
 > **Railways vesting** has the same meaning as in section EZ 68 (Definitions).
 >
 > amalgamation rules, consolidation rules, consolidated group, ownership interest, Railways vesting, shareholder, wholly-owned group
-
-.
 
 <a id="DLM5166094"></a>
 
@@ -3156,7 +2978,7 @@ After [section YC 18B](../2007/97-income-tax-act-2007.md#DLM2540607), insert:
 
 #### 103 Schedule 17 amended (Types and classes of livestock)
 
-(1) In [schedule 17](../2007/97-income-tax-act-2007.md#DLM1523350), column 2,––
+(1) In [schedule 17](../2007/97-income-tax-act-2007.md#DLM1523350), column 2,—
 
 - (a) replace “*Friesian and related breeds*” with “*Friesian and related breeds, Jersey, and other dairy breeds*”; and
 - (b) delete “*Jersey and other dairy breeds*” and the 6 items that follow that heading; and
@@ -3175,7 +2997,13 @@ After [section YC 18B](../2007/97-income-tax-act-2007.md#DLM2540607), insert:
 - (b) replace “12” with “10” in each place where it appears:
 - (c) replace “24” with “20” in each place where it appears.
 
-(2) Subsection (1) applies for the 2013–14 and later income years.
+(2) Subsection (1) applies for an improvement made on or after the first day of the 2013–14 income year.
+
+<details><summary>Amendment history</summary>
+
+- Section 104(2): replaced (with effect on 17 July 2013), on 24 February 2016, by [section 300](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569793) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM5166097"></a>
 
@@ -3351,19 +3179,13 @@ See s 2(26)
 >   - (i) by the performance of the participant of an activity of a kind that may be performed more readily by a participant possessing or exercising some knowledge or skill; or
 >   - (ii) partly by chance and partly by the performance of an activity as described in subparagraph (i), whether or not it may also be performed successfully by chance:
 
-.
-
 (2) In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), insert, in appropriate alphabetical order:
 
 > **Railways assets and liabilities, Railways assets**, and **Railways liabilities** have the same meaning as in section EZ 68 of the Income Tax Act 2007
 
-.
-
 (3) In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), insert, in appropriate alphabetical order:
 
 > **Railways vesting** has the same meaning as in section EZ 68 of the Income Tax Act 2007
-
-.
 
 <a id="DLM5166118"></a>
 
@@ -3392,8 +3214,6 @@ Replace [section 9(2)(e)](../1985/141-goods-and-services-tax-act-1985.md#DLM8241
 > - (e) if the supply is made under section 5(10),—
 >   - (i) for an amount of money paid by a person to participate in gambling (including a New Zealand lottery), on the date on which the first drawing or determination of a result commences, but this subparagraph does not apply to an instant game that is a **New Zealand lottery** or **gambling** played by means of a gaming machine as defined in section 4(1) of the Gambling Act 2003:
 >   - (ii) for an amount of money paid by a person to participate in a prize competition on the date on which the first drawing or determination of the prize competition commences:
-
-.
 
 <a id="DLM5166120"></a>
 
@@ -3445,8 +3265,6 @@ After [section 19(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83446), 
 
 > - (iv) a non-resident; or
 
-.
-
 <a id="DLM5166127"></a>
 
 #### 128 Section 19AB repealed (Local authorities accounting on payments basis on and after 1 July 2001)
@@ -3466,8 +3284,6 @@ In [section 19C(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83461), re
 (1) After [section 20(3)(h)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), insert:
 
 > - (hb) an amount calculated in accordance with section 20G in relation to the supply of an asset during the taxable period:
-
-.
 
 (2) In [section 20(3C)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), replace “subsection (3D) does” with “subsections (3D) or (3L) do”.
 
@@ -3503,14 +3319,11 @@ In [section 19C(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM83461), re
 >
 > (1) A registered person who uses an asset described in section DG 3 of the Income Tax Act 2007 for making taxable supplies has a deduction under section 20(3)(hb) of an amount calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | input tax for asset | × | total income-earning days |
-> |  | total income-earning days + total private days. |  |
+> input tax for asset × total income-earning days<br>÷ (total income-earning days + total private days).
 >
 > (2) In the formula,—
 >
-> - (a) **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is––
+> - (a) **input tax for asset** is the input tax on expenditure that the person incurs in relation to the use of the asset, other than expenditure that is—
 >   - (i) related solely to the income-earning use of the asset as described in section DG 7 of that Act; or
 >   - (ii) related solely to the private use of the asset, as that term is defined in section DG 4 of that Act:
 > - (b) **total income-earning days** is the total number of days in the period on which the person supplies the asset for use and derives consideration for the supply, whether at, above, or below market value as that term is defined in section DG 3(5) of that Act, including any days on which—
@@ -3750,8 +3563,6 @@ After [section 86](../1985/141-goods-and-services-tax-act-1985.md#DLM85578), ins
 
 > - (ia) a payment under a Voluntary Bonding Scheme that is funded by the Ministry for Primary Industries, the Ministry of Health, or the Ministry of Education; and
 
-.
-
 (3) In [section 4](../2006/40-kiwisaver-act-2006.md#DLM378380) of the KiwiSaver Act 2006, in the definition of **salary or wages**, paragraph (b)(ii), replace “(as defined in section YA 1 of the Income Tax Act 2007)” with “for the purposes of the Income Tax Act 2007”.
 
 2013-07-17
@@ -3842,8 +3653,6 @@ see s 2(2) and (3)
 >
 > available subscribed capital, bonus issue in lieu, company, consideration, dividend, share, shareholder
 
-.
-
 (2) Subsection (1) applies for the 2005–06 and later tax years.
 
 <a id="DLM5166162"></a>
@@ -3868,16 +3677,14 @@ see s 2(2) and (3)
 >
 > An amount is exempt income of a person to the extent to which it is income of the person and is not exempt income under another provision of subpart CW, if the amount is travel, accommodation, attendance, and communication services, as defined in section 20A(7) of the Civil List Act 1979, and,—
 >
-> - (a) the amount is––
+> - (a) the amount is—
 >   - (i) referred to in section 20A of that Act:
 >   - (ii) paid under section 25 of that Act; and
-> - (b) the amount is––
+> - (b) the amount is—
 >   - (i) provided to a person to whom any of section 25(1)(b) to (e) of that Act applies:
 >   - (ii) provided to a member of the family of a person described in subparagraph (i).
 >
 > amount, exempt income, income
-
-.
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
@@ -3898,8 +3705,6 @@ see s 2(2) and (3)
 > (2) This section overrides sections CX 5 and CX 24.
 >
 > exempt income, fringe benefit
-
-.
 
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
@@ -3941,8 +3746,6 @@ see s 2(2) and (3)
 
 > - (e) excepted financial arrangements other than depreciable intangible property:
 
-.
-
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
 <a id="DLM5166171"></a>
@@ -3960,8 +3763,6 @@ see s 2(2) and (3)
 (1) In the definition of **bonus issue**, replace paragraph (a) with:
 
 > - (a) means the issue or subdivision of shares in a company, or the giving of credit for some or all of the amount unpaid on any shares in a company, or the forgiveness of some or all of an amount unpaid on any shares in a company, if the company receives no consideration for the issue, subdivision, crediting, or forgiveness other than consideration by way of the shareholder's electing not to receive money or money's worth as an alternative to the issue or subdivision; and
-
-.
 
 (2) Subsection (1) applies for the 2005–06 and later tax years.
 
@@ -4067,8 +3868,6 @@ see s 2(1)
 >
 > - (a) in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in section 35(1), the calendar year ending in that tax year:
 > - (b) in any other case, the tax year immediately preceding the most recent tax year
-
-.
 
 <a id="DLM5342410"></a>
 
@@ -4227,20 +4026,20 @@ The items in column 2 of the [schedule](#DLM5256436) are deleted or repealed fro
 | [section YB 1](../2007/97-income-tax-act-2007.md#DLM1522999) of the Income Tax Act 2007 | section YB 1(5) |
 | [section YB 1](../2007/97-income-tax-act-2007.md#DLM1522999) of the Income Tax Act 2007, the list of defined terms | the words “loss attributing qualifying company” |
 
-**Legislative history**
+**Reprints notes**
 
-2012-09-13 Introduction (Bill 64–1)
+### 1 General
 
-2012-11-29 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-06-06 Reported from Finance and Expenditure Committee (Bill 64–2)
+### 2 Legal status
 
-2013-06-27 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-07-02 Committee of the whole House (Bill 64–3)
+### 3 Editorial and format changes
 
-2013-07-10 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-07-17 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [section 300](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569793)
