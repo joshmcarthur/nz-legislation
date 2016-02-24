@@ -9,9 +9,9 @@ assent: "1990-08-01"
 
 # Finance Act (No 2) 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/73-finance-act-no-2-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/73-finance-act-no-2-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/73-finance-act-no-2-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/73/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/73-finance-act-no-2-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/73-finance-act-no-2-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/73-finance-act-no-2-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/73/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 24 February 2016
 
 **Assent:** 1 August 1990
 
@@ -55,7 +55,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Meaning of approved unit trust
 
-(1) In this Act **approved unit trust** means a unit trust (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) of which the Bank is the manager under which net income is distributed among the unit holders, in whole or in part, by prizes determined by ballot and which is approved for the purposes of this Act by the Minister by notice in the *Gazette*.
+(1) In this Act **approved unit trust** means a unit trust (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, but ignoring paragraph (b)(x) of the definition of **unit trust**) of which the Bank is the manager under which net income is distributed among the unit holders, in whole or in part, by prizes determined by ballot and which is approved for the purposes of this Act by the Minister by notice in the *Gazette*.
 
 (2) The Minister shall not approve, under subsection (1), a unit trust that makes provision for interests to be held by persons who become unit holders by reason only of having been the holders of bonus bonds or Post Office bonus bonds unless—
 
@@ -66,7 +66,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 3(1): amended, on 24 February 2016, by [section 301](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392034) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3(3): substituted, on 8 August 1991, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/93-finance-act-1991.md) of the Finance Act 1991 (1991 No 93).
 
 </details>
@@ -221,6 +221,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [section 301](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392034)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
