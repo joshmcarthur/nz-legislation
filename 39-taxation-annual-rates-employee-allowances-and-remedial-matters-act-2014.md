@@ -9,11 +9,19 @@ assent: "2014-06-30"
 
 # Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/39/en/2014-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/39/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 24 February 2016
 
 **Assent:** 30 June 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Inland Revenue Department.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -89,7 +97,7 @@ This Act is the Taxation (Annual Rates, Employee Allowances, and Remedial Matter
 
 (31) [Section 155](#DLM5736241) comes into force on 1 April 2016 or on an earlier date set by Order in Council.
 
-(32) [Section 32(2)](#DLM5735897) comes into force on the earlier of––
+(32) [Section 32(2)](#DLM5735897) comes into force on the earlier of—
 
 - (a) the date appointed by the Governor-General by Order in Council to bring into force new Part 10 of the [Housing Restructuring and Tenancy Matters Act 1992](../1992/76-housing-restructuring-act-1992.md#DLM269427), as described in the [Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5200602); and
 - (b) 14 April 2016.
@@ -148,7 +156,7 @@ Into force on 1 April 2015: sections 9, 10, 12, 14, 15, 16, 24, 25, 26, 35, 42, 
 
 [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300)
 
-See section 2(32). Section 32(2) comes into force on the earlier of–– (a) the date appointed by the Governor-General by Order in Council to bring into force new Part 10 of the Housing Restructuring and Tenancy Matters Act 1992, as described in the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013; and (b) 14 April 2016.
+See section 2(32). Section 32(2) comes into force on the earlier of— (a) the date appointed by the Governor-General by Order in Council to bring into force new Part 10 of the Housing Restructuring and Tenancy Matters Act 1992, as described in the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013; and (b) 14 April 2016.
 
 <a id="DLM5735814"></a>
 
@@ -196,8 +204,6 @@ Replace [section BB 3(2)](../2007/97-income-tax-act-2007.md#DLM1512324), other t
 >
 > company, estate, interest, land
 
-.
-
 (2) Subsection (1) applies for disposals of land occurring on or after 22 November 2013.
 
 <a id="DLM6047304"></a>
@@ -207,8 +213,6 @@ Replace [section BB 3(2)](../2007/97-income-tax-act-2007.md#DLM1512324), other t
 (1) After [section CB 26(1)(a)](../2007/97-income-tax-act-2007.md#DLM1512473), insert:
 
 > - (ab) the share is not in a listed PIE; and
-
-.
 
 (2) In [section CB 26](../2007/97-income-tax-act-2007.md#DLM1512473), in the list of defined terms, insert “listed PIE”.
 
@@ -267,8 +271,6 @@ After [section CC 1(2B)](../2007/97-income-tax-act-2007.md#DLM1512507), insert:
 >
 > amount, associated, capital contribution, estate, general permission, income, land, leasehold estate, own, pay
 
-.
-
 (2) Subsection (1) applies to an amount derived on or after 1 April 2015.
 
 <a id="DLM6047305"></a>
@@ -279,7 +281,7 @@ After [section CC 1(2B)](../2007/97-income-tax-act-2007.md#DLM1512507), insert:
 
 > (1) This section applies when—
 >
-> - (a) a person (the **payee**) is the owner of––
+> - (a) a person (the **payee**) is the owner of—
 >   - (i) an estate in land from which is granted a right (the **land right**) that is a leasehold estate not including a perpetual right of renewal, or is a licence to use land:
 >   - (ii) the land right; and
 > - (b) derives an amount as consideration for the agreement by the payee to the surrender or termination of the land right.
@@ -315,8 +317,6 @@ In [section CD 32(2)](../2007/97-income-tax-act-2007.md#DLM1512646), replace “
 (1) After [section CE 1(1)(b)](../2007/97-income-tax-act-2007.md#DLM1512779), insert:
 
 > - (bb) the value of accommodation referred to in sections CE 1B to CE 1E:
-
-.
 
 (2) Repeal [section CE 1(1B)](../2007/97-income-tax-act-2007.md#DLM1512779).
 
@@ -453,9 +453,7 @@ After [section CE 1](../2007/97-income-tax-act-2007.md#DLM1512779), insert:
 >
 > (2) The amount of income for an income year is calculated using the formula—
 >
-> |  |
-> | --- |
-> | remuneration × (1 – adjustment) + excess rental. |
+> remuneration × (1 – adjustment) + excess rental.
 >
 > **Definition of items in formula**
 >
@@ -490,8 +488,6 @@ After [section CE 1](../2007/97-income-tax-act-2007.md#DLM1512779), insert:
 >
 > accommodation, amount, business, income year, minister of religion
 
-.
-
 <a id="DLM5735832"></a>
 
 #### 16 Section CE 5 amended (Meaning of expenditure on account of an employee)
@@ -506,15 +502,11 @@ After [section CE 1](../2007/97-income-tax-act-2007.md#DLM1512779), insert:
 >   - (v) section CW 17CC (Payments for distinctive work clothing):
 >   - (vi) section CW 18 (Allowance for additional transport costs):
 
-.
-
 (2) Replace [section CE 5(3)(c)](../2007/97-income-tax-act-2007.md#DLM1512790) with:
 
 > - (c) expenditure, other than an amount to which paragraph (a) applies, that an employee pays in connection with their employment or service to the extent to which—
 >   - (i) the amount of the expenditure is incurred by or on behalf of their employer; and
 >   - (ii) the employee pays the amount on their employer's behalf:
-
-.
 
 (3) In [section CE 5](../2007/97-income-tax-act-2007.md#DLM1512790), in the list of defined terms, insert “amount” and “employment”.
 
@@ -542,16 +534,14 @@ After [section CG 2(4)](../2007/97-income-tax-act-2007.md#DLM1512832), insert:
 >
 > **Income**
 >
-> (2) An amount to which the remission or cancellation applies is income of the person, but only to the extent of the lesser of––
+> (2) An amount to which the remission or cancellation applies is income of the person, but only to the extent of the lesser of—
 >
 > - (a) the total of the amounts to which the remission or cancellation applies; and
-> - (b) either––
+> - (b) either—
 >   - (i) the amount of the person's loss balance at the end of the tax year corresponding to the income year immediately before the income year in which the discharge occurs (the **preceding tax year loss balance**), if the Commissioner has not claimed a provable debt referred to in section 231(1) of the Insolvency Act 2006 in relation to the person; or
 >   - (ii) the amount calculated using the following formula, if the Commissioner has claimed a provable debt referred to in section 231(1) of the Insolvency Act 2006 in relation to the person:
 >
->     |  |
->     | --- |
->     | loss balance – debt adjustment. |
+>     loss balance – debt adjustment.
 >
 > **Definition of items in formula**
 >
@@ -569,8 +559,6 @@ After [section CG 2(4)](../2007/97-income-tax-act-2007.md#DLM1512832), insert:
 > (5) This section overrides section CG 2.
 >
 > amount, Commissioner, deduction, income, income year, loss balance, tax loss component, tax year
-
-.
 
 (2) Before [section CG 3](../2007/97-income-tax-act-2007.md#DLM1512834), insert:
 
@@ -696,8 +684,6 @@ After [section CG 2(4)](../2007/97-income-tax-act-2007.md#DLM1512832), insert:
 >
 > amount, company, consolidated group, group of companies, income, tax loss, tax year
 
-.
-
 (3) Subsection (1) applies to discharges from bankruptcy on or after 1 April 2014.
 
 (4) Subsection (2) applies when an event, listed in the following paragraphs, occurs after 22 November 2013:
@@ -742,8 +728,6 @@ After [section CG 2(4)](../2007/97-income-tax-act-2007.md#DLM1512832), insert:
 >
 > deduction, dispose, income, plant variety rights
 
-.
-
 (2) Subsection (1) applies for the 2014–15 and later income years.
 
 <a id="DLM5735847"></a>
@@ -779,15 +763,13 @@ After [section CV 16](../2007/97-income-tax-act-2007.md#DLM1513097), insert:
 >
 > day of final decision, person, income, income year, year
 
-.
-
 <a id="DLM6047319"></a>
 
 #### 23 Section CV 19 amended (Additional income for certain imputation credits)
 
 (1) Replace [section CV 19(2)](../2007/97-income-tax-act-2007.md#DLM6034606), other than the heading, with:
 
-> (2) For the income year to which the LE 1(4B) income relates, the person derives an amount of income equal to the amount of the tax credit for the imputation credit under section LE 8B (Dividend from certain FIF interests) except if the LE 1(4B) income relates to FIF income or loss calculated under––
+> (2) For the income year to which the LE 1(4B) income relates, the person derives an amount of income equal to the amount of the tax credit for the imputation credit under section LE 8B (Dividend from certain FIF interests) except if the LE 1(4B) income relates to FIF income or loss calculated under—
 >
 > - (a) the comparative value method; or
 > - (b) the deemed rate of return method.
@@ -971,8 +953,6 @@ After [section CV 16](../2007/97-income-tax-act-2007.md#DLM1513097), insert:
 >
 > accommodation, amount, distant workplace, employee, employer, employment, employment income, exempt income, pay, workplace
 
-.
-
 (2) Subsection (1) applies for the 2015–16 and later income years.
 
 <a id="DLM5735876"></a>
@@ -1066,8 +1046,6 @@ After [section CW 17C](../2007/97-income-tax-act-2007.md#DLM2539606), insert:
 >
 > accommodation, amount, business, employee, employer, employment, employment income, exempt income, fringe benefit, fringe benefit tax rules, pay, workplace
 
-.
-
 <a id="DLM5735880"></a>
 
 #### 27 New section CW 17CC inserted (Payments for distinctive work clothing)
@@ -1100,8 +1078,6 @@ After [section CW 17C](../2007/97-income-tax-act-2007.md#DLM2539606), insert:
 >
 > amount, distinctive work clothing, employee, employer, employment, exempt income, pay
 
-.
-
 <a id="DLM5735893"></a>
 
 #### 28 Section CW 38 amended (Public authorities)
@@ -1124,8 +1100,6 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 >   - (i) the day on which the person does not comply with the person's rules contained in the register:
 >   - (ii) the day of final decision:
 
-.
-
 (2) In [section CW 41(5)(c)](../2007/97-income-tax-act-2007.md#DLM1513269), replace “unavailable.” with “unavailable:”, and insert:
 
 > - (d) a person who is removed from the register, in the period starting with the day they are registered on the register and ending with the earlier of the following days:
@@ -1134,7 +1108,7 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 
 (3) In [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269), in the list of defined terms, insert “day of final decision”.
 
-(4) Subsections (1), (2), and (3) apply for a person––
+(4) Subsections (1), (2), and (3) apply for a person—
 
 - (a) for the 2014–15 and subsequent income years; and
 - (b) for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that these subsections apply for the relevant income year.
@@ -1165,7 +1139,7 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 >
 > **Definition**
 >
-> (2) In this section and section LD 3 (Meaning of charitable or other public benefit gift), **community housing entity** means a trust and its trustees, or a company (as applicable, the **entity**), whose activities are predominantly the provision of housing (the **activities**), and––
+> (2) In this section and section LD 3 (Meaning of charitable or other public benefit gift), **community housing entity** means a trust and its trustees, or a company (as applicable, the **entity**), whose activities are predominantly the provision of housing (the **activities**), and—
 >
 > - (a) the activities are not carried on for the private pecuniary profit of any individual; and
 > - (b) all profit is retained by the entity, or distributed or applied to—
@@ -1177,7 +1151,7 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 >
 > **Definition: exception**
 >
-> (3) Despite subsection (2), **community housing entity** does not include a trust and its trustees, or a company (as applicable, the **entity**) if––
+> (3) Despite subsection (2), **community housing entity** does not include a trust and its trustees, or a company (as applicable, the **entity**) if—
 >
 > - (a) less than 85% of the beneficiaries or clients of the entity are, at the time of first becoming beneficiaries or clients, persons, or classes of persons, described in regulations made under section 225D of the Tax Administration Act 1994 (the **regulations**):
 > - (b) the provision of housing to beneficiaries or clients who, at the time of first becoming beneficiaries or clients, are persons, or classes of persons, described in the regulations (the **regulated people**) is substantially different from the provision of housing to beneficiaries and clients who, at the time of first becoming beneficiaries or clients, are not regulated people.
@@ -1196,13 +1170,15 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 >
 > amount, charitable purpose, community housing entity, exempt income, income, income year, tax charity
 
-.
-
 (2) Before section CW 42B(2)(a), insert:
 
-> - (aa) the trust and its trustee or the company, as the case may be, are a registered community housing provider under the Housing Restructuring and Tenancy Matters Act 1992; and
+> - (aa) the entity is a registered community housing provider under the Housing Restructuring and Tenancy Matters Act 1992; and
 
-.
+<details><summary>Amendment history</summary>
+
+- Section 32(2): amended (with effect on 30 June 2014), on 24 February 2016, by [section 298](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569791) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM6145412"></a>
 
@@ -1212,7 +1188,7 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 
 (2) In [section CW 46(a)](../2007/97-income-tax-act-2007.md#DLM1513279), replace “club, society, or association” with “promoter”.
 
-(3) In [section CW 46(c)](../2007/97-income-tax-act-2007.md#DLM1513279),––
+(3) In [section CW 46(c)](../2007/97-income-tax-act-2007.md#DLM1513279),—
 
 - (a) replace “club, society, or association” with “promoter”; and
 - (b) replace “shareholder” with “shareholder, beneficiary”.
@@ -1232,14 +1208,12 @@ In [section CW 39(3)](../2007/97-income-tax-act-2007.md#DLM1513263), replace “
 
 (2) In [section CW 57(2)](../2007/97-income-tax-act-2007.md#DLM1513306), replace the definition of **exploration and development activities** with:
 
-> **exploration and development activities**––
+> **exploration and development activities**—
 >
 > - (a) means the following activities undertaken for the purposes of identifying and developing exploitable petroleum deposits or occurrences in an offshore permit area:
 >   - (i) operating a ship to provide seismic or electromagnetic survey readings:
 >   - (ii) drilling an exploratory well or other well; but
 > - (b) does not include using a drilling rig of modular construction that is installed on an existing offshore platform
-
-.
 
 <a id="DLM5736004"></a>
 
@@ -1259,7 +1233,7 @@ In [section CX 19(1)(c)](../2007/97-income-tax-act-2007.md#DLM1513372), replace 
 
 #### 37 New section CZ 29 inserted (Accommodation expenditure: Canterbury earthquake relief)
 
-(1) Before Part D, insert:
+(1) Before [Part D](../2007/97-income-tax-act-2007.md#DLM1513553), insert:
 
 > #### CZ 29 Accommodation expenditure: Canterbury earthquake relief
 >
@@ -1306,15 +1280,13 @@ In [section CX 19(1)(c)](../2007/97-income-tax-act-2007.md#DLM1513372), replace 
 >
 > accommodation, amount, Canterbury earthquakes, distant workplace, employee, employer, exempt income, greater Christchurch, land, pay, period of continuous work, project of limited duration, rebuilding, recovery
 
-.
-
 (2) Subsection (1) applies for a person's income year that includes 4 September 2010 and for all later income years.
 
 <a id="DLM5736014"></a>
 
 #### 38 New section CZ 30 inserted (Transitional provision: application of certain accommodation provisions)
 
-(1) After section CZ 29, insert:
+(1) After [section CZ 29](../2007/97-income-tax-act-2007.md#DLM6193211), insert:
 
 > #### CZ 30 Transitional provision: application of certain accommodation provisions
 >
@@ -1346,15 +1318,13 @@ In [section CX 19(1)(c)](../2007/97-income-tax-act-2007.md#DLM1513372), replace 
 >
 > accommodation, distant workplace, employee, employer, out-of-town secondment, period of continuous work, project of limited duration, tax
 
-.
-
 (2) Subsection (1) applies for a person's income year that includes 1 January 2011 and for later income years.
 
 <a id="DLM5736017"></a>
 
 #### 39 New section CZ 31 inserted (Accommodation expenditure: New Zealand Defence Force)
 
-After section CZ 30, insert:
+After [section CZ 30](../2007/97-income-tax-act-2007.md#DLM6193227), insert:
 
 > #### CZ 31 Accommodation expenditure: New Zealand Defence Force
 >
@@ -1371,13 +1341,11 @@ After section CZ 30, insert:
 >
 > accommodation, amount, employment
 
-.
-
 <a id="DLM5736020"></a>
 
 #### 40 New section CZ 32 inserted (Treatment of certain petroleum storage facilities)
 
-After section CZ 31, insert:
+After [section CZ 31](../2007/97-income-tax-act-2007.md#DLM6193241), insert:
 
 > #### CZ 32 Treatment of certain petroleum storage facilities
 >
@@ -1389,10 +1357,7 @@ After section CZ 31, insert:
 >
 > (2) Despite section CT 1(2) (Disposal of exploratory material or petroleum mining asset), the miner has an amount of income from the disposal of the storage facility for the income year calculated using the formula—
 >
-> |  |  |  |
-> | --- | --- | --- |
-> | past expenditure | × | amount on disposal. |
-> | total expenditure |  |  |
+> (past expenditure ÷ total expenditure) × amount on disposal.
 >
 > **Definition of items in formula**
 >
@@ -1410,8 +1375,6 @@ After section CZ 31, insert:
 >
 > amount, deduction, income year, petroleum miner, petroleum mining asset, petroleum mining permit
 
-.
-
 <a id="DLM5736024"></a>
 
 #### 41 Section DB 1 amended (Taxes, other than GST, and penalties)
@@ -1419,8 +1382,6 @@ After section CZ 31, insert:
 After [section DB 1(1)(b)](../2007/97-income-tax-act-2007.md#DLM1513572), insert:
 
 > - (bb) an amount withheld under section 1471 or 1472 of the Internal Revenue Code of 1986 (USA), as amended from time to time:
-
-.
 
 <a id="DLM5736025"></a>
 
@@ -1432,7 +1393,7 @@ After [section DB 1(1)(b)](../2007/97-income-tax-act-2007.md#DLM1513572), insert
 
 (3) In [section DB 10](../2007/97-income-tax-act-2007.md#DLM1513595), in the list of defined terms, delete “substituting debenture”.
 
-(4) Subsections (1), (2), and (3) do not apply, for an income year, to a debenture that a person is party to, if––
+(4) Subsections (1), (2), and (3) do not apply, for an income year, to a debenture that a person is party to, if—
 
 - (a) the debenture is issued under an arrangement entered into before 22 November 2013; and
 - (b) a binding ruling on the application of [section FA 2(5)](../2007/97-income-tax-act-2007.md#DLM1516258) was issued to the person in relation to the arrangement; and
@@ -1494,7 +1455,7 @@ After [section DB 1(1)(b)](../2007/97-income-tax-act-2007.md#DLM1513572), insert
 
 (1) In [section DB 25](../2007/97-income-tax-act-2007.md#DLM1513633), in the list of defined terms, delete “profit-related debenture” and “substituting debenture”.
 
-(2) Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if––
+(2) Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if—
 
 - (a) the debenture is issued under an arrangement entered into before 22 November 2013; and
 - (b) a binding ruling on the application of [section FA 2(5)](../2007/97-income-tax-act-2007.md#DLM1516258) was issued to the person in relation to the arrangement; and
@@ -1547,8 +1508,6 @@ After [section DB 1(1)(b)](../2007/97-income-tax-act-2007.md#DLM1513572), insert
 > (3) This section overrides the capital limitation. The general permission must still be satisfied and the other general limitations still apply.
 >
 > capital limitation, deduction, fixed life intangible property, general limitation, general permission, income year, plant variety rights
-
-.
 
 (2) Subsection (1) applies for the 2014–15 and later income years.
 
@@ -1622,8 +1581,6 @@ After [section DB 1(1)(b)](../2007/97-income-tax-act-2007.md#DLM1513572), insert
 >
 > capital limitation, company, deduction, general limitation, general permission, shareholder
 
-.
-
 (2) Subsection (1) applies for the 2014–15 and later income years.
 
 <a id="DLM5736041"></a>
@@ -1661,8 +1618,6 @@ In [section DD 10(a)](../2007/97-income-tax-act-2007.md#DLM1513829), replace “
 >   - (ii) the private use of the asset:
 >   - (iii) the capital use of the asset:
 
-.
-
 (2) In [section DG 9(3)(b)](../2007/97-income-tax-act-2007.md#DLM5494524), delete “under section CW 8B(3) (Certain amounts derived from use of assets)”.
 
 (3) Subsections (1) and (2) apply for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii).
@@ -1674,8 +1629,6 @@ In [section DD 10(a)](../2007/97-income-tax-act-2007.md#DLM1513829), replace “
 (1) Replace [section DG 11(8)(a)](../2007/97-income-tax-act-2007.md#DLM5494531) with:
 
 > - (a) for land, including an improvement to land, the amount given under subsection (8B):
-
-.
 
 (2) After [section DG 11(8)](../2007/97-income-tax-act-2007.md#DLM5494531), insert:
 
@@ -1700,8 +1653,6 @@ In [section DD 10(a)](../2007/97-income-tax-act-2007.md#DLM1513829), replace “
 (1) Replace [section DG 16(1)(b)(i)](../2007/97-income-tax-act-2007.md#DLM5494565) with:
 
 > - (i) for land, including an improvement to land, the amount given under subsection (1B):
-
-.
 
 (2) After [section DG 16(1)](../2007/97-income-tax-act-2007.md#DLM5494565), insert:
 
@@ -1766,9 +1717,7 @@ The examples provided in subparts DG and DZ are amended as indicated in the sche
 
 (1) In [section DO 5(4)](../2007/97-income-tax-act-2007.md#DLM1513926), replace the formula with:
 
-|  |
-| --- |
-| rate × diminished value. |
+rate × diminished value.
 
 (2) Subsection (1) applies for listed horticultural plants that are planted on land on or after the first day of the 2013–14 income year.
 
@@ -1784,7 +1733,7 @@ The examples provided in subparts DG and DZ are amended as indicated in the sche
 
 (2) In [section DP 8](../2007/97-income-tax-act-2007.md#DLM1513993), in the list of defined terms, delete “substituting debenture”.
 
-(3) Subsections (1) and (2) do not apply, for an income year, to a debenture that a person is party to, if––
+(3) Subsections (1) and (2) do not apply, for an income year, to a debenture that a person is party to, if—
 
 - (a) the debenture is issued under an arrangement entered into before 22 November 2013; and
 - (b) a binding ruling on the application of [section FA 2(5)](../2007/97-income-tax-act-2007.md#DLM1516258) was issued to the person in relation to the arrangement; and
@@ -1826,8 +1775,6 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 > - (ab) a lease of land with a perpetual right of renewal:
 
-.
-
 (2) In [section EE 7(c)](../2007/97-income-tax-act-2007.md#DLM1514512), replace “subpart EB (Valuation of trading stock (including dealer's livestock)” with “subpart EC (Valuation of livestock)”.
 
 (3) Subsection (2) applies for the 2008–09 and later income years.
@@ -1840,8 +1787,6 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 > - (a) **cost** is the cost to the person of the plant variety rights application, including an amount incurred for the purpose of lodging an earlier application and giving rise under section CG 7B (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the plant variety rights application:
 
-.
-
 (2) Subsection (1) applies for the 2014–15 and later income years.
 
 <a id="DLM5736052"></a>
@@ -1851,8 +1796,6 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 (1) After [section EE 57(3)(c)](../2007/97-income-tax-act-2007.md#DLM1514707), insert:
 
 > - (cb) expenditure is included in it if the item is a patent application, a patent, plant variety rights, or a resource consent under the Resource Management Act 1991 and the expenditure has given rise under section CG 7B (Disposals or applications after earlier deductions) to a corresponding amount of income relating to the item; and
-
-.
 
 (2) Subsection (1) applies for the 2014–15 and later income years.
 
@@ -1869,8 +1812,6 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 > - (d) for a person and a right (a **land right**) that is a leasehold estate, or a licence to use land, means the number of years, months, and days for which the person or an associated person has an owner's interest in the land right, or in a consecutive or successive land right, under the contract or statute that creates the owner's interest, determined—
 >   - (i) when the person acquires the owner's interest; and
 >   - (ii) assuming that the person or associated person exercises rights of renewal, extension, or further grant that are either essentially unconditional or conditional on the payment of predetermined fees
-
-.
 
 <a id="DLM5736057"></a>
 
@@ -2030,18 +1971,16 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 > - (ae) if the financial arrangement is a foreign ASAP, or is an IFRS designated FX hedge for a foreign ASAP, sections EW 32 and EW 33B apply to value, for IFRS rules, the relevant property or service. Section EW 33B also provides rules for subsequently adjusting the treatment of the relevant hedge:
 
-.
-
 (2) Replace [section EW 15D(2B)(b)](../2007/97-income-tax-act-2007.md#DLM1629852) with:
 
 > - (b) the person uses for the other financial arrangement a method that is not the IFRS financial reporting method.
 
 (3) In [section EW 15D](../2007/97-income-tax-act-2007.md#DLM1629852), in the list of defined terms, insert “foreign ASAP” and “FX hedge”.
 
-(4) Subsections (1), (2), and (3) apply for a financial arrangement entered into by a person––
+(4) Subsections (1), (2), and (3) apply for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2053,14 +1992,12 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 > - (bb) the financial arrangement is not a foreign ASAP; and
 
-.
-
 (2) In [section EW 15F](../2007/97-income-tax-act-2007.md#DLM1629858), in the list of defined terms, insert “foreign ASAP”.
 
-(3) Subsections (1) and (2) apply for a financial arrangement entered into by a person––
+(3) Subsections (1) and (2) apply for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2072,14 +2009,12 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 > - (bb) the financial arrangement is not a foreign ASAP; and
 
-.
-
 (2) In [section EW 15G](../2007/97-income-tax-act-2007.md#DLM1629862), in the list of defined terms, insert “foreign ASAP”.
 
-(3) Subsections (1) and (2) apply for a financial arrangement entered into by a person––
+(3) Subsections (1) and (2) apply for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2089,10 +2024,10 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 (1) Repeal [section EW 15H(1)(d)](../2007/97-income-tax-act-2007.md#DLM1629865).
 
-(2) Subsection (1) applies for a financial arrangement entered into by a person––
+(2) Subsection (1) applies for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2107,10 +2042,10 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 (2) In [section EW 15I](../2007/97-income-tax-act-2007.md#DLM1629867), in the list of defined terms, insert “foreign ASAP” and “life financial reinsurance”.
 
-(3) Subsections (1) and (2) apply for a financial arrangement entered into by a person––
+(3) Subsections (1) and (2) apply for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2148,10 +2083,10 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 (5) In [section EW 32](../2007/97-income-tax-act-2007.md#DLM1515313), in the list of defined terms, insert “12 month ASAP”, “foreign ASAP”, “FX hedge”, “IFRS”, and “rights date”.
 
-(6) Subsections (1), (2), (3), and (5) apply for a financial arrangement entered into by a person––
+(6) Subsections (1), (2), (3), and (5) apply for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2165,7 +2100,7 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 >
 > **When this section applies**
 >
-> (1) This section applies when, for a person's financial arrangement, section EW 32(2B) applies, and––
+> (1) This section applies when, for a person's financial arrangement, section EW 32(2B) applies, and—
 >
 > - (a) the financial arrangement is a foreign ASAP that relates to:
 >   - (i) property that is or will be depreciable property or revenue account property; or
@@ -2174,7 +2109,7 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 >
 > **When this section applies**
 >
-> (2) This section applies when, for a person's financial arrangement, section EW 32(2C), (2D), or (2E) applies, and––
+> (2) This section applies when, for a person's financial arrangement, section EW 32(2C), (2D), or (2E) applies, and—
 >
 > - (a) the financial arrangement is a foreign ASAP that relates to:
 >   - (i) property that is or will be depreciable property or revenue account property; or
@@ -2217,12 +2152,10 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 >
 > amount, consideration, financial arrangement, income year, New Zealand, person, return of income
 
-.
-
-(2) Subsection (1) applies for a financial arrangement entered into by a person––
+(2) Subsection (1) applies for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
@@ -2244,8 +2177,6 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 >   - (i) receive any income of the company for the accounting period in which the time falls; or
 >   - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
 
-.
-
 (2) Replace [section EX 5(1)(d)](../2007/97-income-tax-act-2007.md#DLM1515418) with:
 
 > - (d) a right to—
@@ -2264,8 +2195,6 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 >   - (i) receive any income of the company for the accounting period in which the time falls; or
 >   - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
 
-.
-
 (2) Replace [section EX 9(1)(d)](../2007/97-income-tax-act-2007.md#DLM1515430) with:
 
 > - (d) a right to—
@@ -2280,17 +2209,13 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 (1) In [section EX 20B(1)](../2007/97-income-tax-act-2007.md#DLM2547211), replace the formula with:
 
-> |  |
-> | --- |
-> | gross + arrangement – apportioned funding income. |
+> gross + arrangement – apportioned funding income.
 
 (2) In [section EX 20B(2)](../2007/97-income-tax-act-2007.md#DLM2547211), replace “subsections (3) and (4)” with “subsections (3) to (4B)”.
 
 (3) Replace [section EX 20B(3)(c)](../2007/97-income-tax-act-2007.md#DLM2547211) with:
 
 > - (c) an amount that is a deductible foreign equity distribution or a distribution for fixed-rate equity and is not a distribution from an associated non-attributing active CFC:
-
-.
 
 (4) After [section EX 20B(4)](../2007/97-income-tax-act-2007.md#DLM2547211), insert:
 
@@ -2301,9 +2226,7 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 > - (a) if the CFC is an entity carrying on a business of banking or insurance or is directly or indirectly controlled by such an entity, zero:
 > - (b) if paragraph (a) does not apply, the amount calculated using the formula—
 >
->   |  |
->   | --- |
->   | funding income × funding fraction × (1 – asset fraction). |
+>   funding income × funding fraction × (1 – asset fraction).
 >
 > **Definition of items in formula**
 >
@@ -2334,9 +2257,7 @@ In [section EA 3(7)](../2007/97-income-tax-act-2007.md#DLM1514272), replace “C
 
 (1) In [section EX 20C(2)](../2007/97-income-tax-act-2007.md#DLM2547215), replace the formula with:
 
-> |  |
-> | --- |
-> | attributable CFC – apportioned funding costs – other deductions. |
+> attributable CFC – apportioned funding costs – other deductions.
 
 (2) Repeal [section EX 20C(3)(b)](../2007/97-income-tax-act-2007.md#DLM2547215).
 
@@ -2382,21 +2303,15 @@ In [section EX 21B(4)](../2007/97-income-tax-act-2007.md#DLM2550747), after “i
 >   - (i) has a taxed CFC connection with the country or territory:
 >   - (ii) would be a non-attributing active CFC if not treated as part of a test group and would have a taxed CFC connection with the country or territory in the absence of paragraph (c) of the definition of **taxed CFC connection**; and
 
-.
-
 (2) Replace [section EX 21D(1)(b)](../2007/97-income-tax-act-2007.md#DLM2550753) with:
 
 > - (b) in each of which an income interest of more than 50% is held by—
 >   - (i) the interest holder:
 >   - (ii) companies that are all members of a wholly-owned group of companies that includes the interest holder; and
 
-.
-
 (3) After [section EX 21D(9)(c)](../2007/97-income-tax-act-2007.md#DLM2550753), insert:
 
 > - (cb) income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (1)(a)(ii):
-
-.
 
 (4) In [section EX 21D](../2007/97-income-tax-act-2007.md#DLM2550753), list of defined terms, insert “fixed establishment”, and “wholly-owned group of companies”.
 
@@ -2412,15 +2327,11 @@ In [section EX 21B(4)](../2007/97-income-tax-act-2007.md#DLM2550747), after “i
 >   - (i) has a taxed CFC connection with the country or territory:
 >   - (ii) would be a non-attributing active CFC if not treated as part of a test group and would have a taxed CFC connection with the country or territory in the absence of paragraph (c) of the definition of **taxed CFC connection**; and
 
-.
-
 (2) Replace [section EX 21E(2)(c)](../2007/97-income-tax-act-2007.md#DLM2550756) with:
 
 > - (c) an income interest of more than 50% is held in each company by—
 >   - (i) the interest holder:
 >   - (ii) companies that are all members of a wholly-owned group of companies that includes the interest holder; and
-
-.
 
 (3) Repeal [section EX 21E(3)(b)](../2007/97-income-tax-act-2007.md#DLM2550756).
 
@@ -2438,8 +2349,6 @@ In [section EX 21B(4)](../2007/97-income-tax-act-2007.md#DLM2550747), after “i
 >   - (i) a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
 >   - (ii) a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 
-.
-
 (8) In [section EX 21E(9)(cb)](../2007/97-income-tax-act-2007.md#DLM2550756), replace “financial asset” with “financial asset or financial liability”.
 
 (9) Repeal [section EX 21E(10)(c)(iii)](../2007/97-income-tax-act-2007.md#DLM2550756).
@@ -2450,13 +2359,9 @@ In [section EX 21B(4)](../2007/97-income-tax-act-2007.md#DLM2550747), after “i
 >   - (i) a financial asset other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, if subparagraph (ii) does not apply; or
 >   - (ii) a financial asset or financial liability other than a derivative as defined in NZIAS 39 or a share that is not revenue account property, for a CFC for which foreign exchange gains and losses from financial assets are not readily distinguishable by an interest holder from foreign exchange gains and losses from financial liabilities:
 
-.
-
 (11) After [section EX 21E(12)(d)](../2007/97-income-tax-act-2007.md#DLM2550756), insert:
 
 > - (db) income that is derived from a fixed establishment by a member of the test group and is not an attributable CFC amount, if the member is included in the test group under subsection (2)(b)(ii):
-
-.
 
 (12) In [section EX 21E](../2007/97-income-tax-act-2007.md#DLM2550756), list of defined terms, insert “financial asset”, “financial liability”, “fixed establishment”, and “wholly-owned group of companies”.
 
@@ -2481,8 +2386,6 @@ In [section EX 21B(4)](../2007/97-income-tax-act-2007.md#DLM2550747), after “i
 (1) After [section EX 35(c)](../2007/97-income-tax-act-2007.md#DLM1515530), insert:
 
 > - (cb) the FIF is not a unit trust or is a unit trust subject under Australian law to income tax on its income in the same way as a company; and
-
-.
 
 (2) In [section EX 35(b)(iii)](../2007/97-income-tax-act-2007.md#DLM1515530), replace “governments of other territories” with “governments of other countries or territories”.
 
@@ -2514,8 +2417,6 @@ In [section EX 46(11)](../2007/97-income-tax-act-2007.md#DLM1515559), replace �
 >   - (i) the person incurs in acquiring or increasing the interest:
 >   - (ii) another person incurs on behalf of the person referred to in subparagraph (i) in relation to the interest:
 
-.
-
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
 <a id="DLM5736090"></a>
@@ -2525,8 +2426,6 @@ In [section EX 46(11)](../2007/97-income-tax-act-2007.md#DLM1515559), replace �
 (1) After [section EX 58(1)(a)](../2007/97-income-tax-act-2007.md#DLM1515684), insert:
 
 > - (ab) as a result of an income interest of the CFC in a FIF, the person has an indirect income interest (an **indirect attributing interest**) in the FIF that would be an attributing interest for the person if held as a direct income interest; and
-
-.
 
 (2) Replace [section EX 58(3)(b)](../2007/97-income-tax-act-2007.md#DLM1515684) with:
 
@@ -2572,7 +2471,7 @@ Before [Part F](../2007/97-income-tax-act-2007.md#DLM1523286), insert:
 >
 > **When this section applies**
 >
-> (1) This section applies when a person uses IFRSs to prepare financial statements and to report for financial arrangements, and––
+> (1) This section applies when a person uses IFRSs to prepare financial statements and to report for financial arrangements, and—
 >
 > - (a) the person has a financial arrangement that is a foreign ASAP (the **financial arrangement**) for which section EW 32 (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies to value the relevant property or services; and
 > - (b) the person enters into the financial arrangement before the end of the 2013–14 income year; and
@@ -2580,7 +2479,7 @@ Before [Part F](../2007/97-income-tax-act-2007.md#DLM1523286), insert:
 >
 > **Treatment**
 >
-> (2) The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may––
+> (2) The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may—
 >
 > - (a) treat sections EW 32 and EW 33B (Foreign ASAPs: designated FX hedges) as applying to the financial arrangement for the 2013–14 income year and every earlier income year; or
 > - (b) treat section EW 32 as applying, but excluding section EW 33B. The value of the relevant property or services under IFRS rules is modified by excluding an amount attributed under IFRS rules from the value on account of FX hedges.
@@ -2595,7 +2494,7 @@ Before [Part F](../2007/97-income-tax-act-2007.md#DLM1523286), insert:
 >
 > **When this section applies**
 >
-> (1) This section applies when a person does not use IFRSs to prepare financial statements and to report for financial arrangements, and––
+> (1) This section applies when a person does not use IFRSs to prepare financial statements and to report for financial arrangements, and—
 >
 > - (a) the person has a financial arrangement that is a foreign ASAP (the **financial arrangement**) for which section EW 32 applies to value the relevant property or services; and
 > - (b) the person enters into the financial arrangement before the end of the 2013–14 income year; and
@@ -2606,8 +2505,6 @@ Before [Part F](../2007/97-income-tax-act-2007.md#DLM1523286), insert:
 > (2) The person, applying sections 81 and 82 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 as if in force, may treat sections EW 32 and EW 33C (which relate to certain financial arrangements) as applying to the financial arrangement for the 2013–14 income year and every earlier income year. Section EW 33B (Foreign ASAPs: designated FX hedges) is excluded.
 >
 > amount, financial arrangement, foreign ASAP, FX hedge, IFRS, income year
-
-.
 
 <a id="DLM5736097"></a>
 
@@ -2623,7 +2520,7 @@ After section EZ 76, insert:
 >
 > **Substituting debenture: last day**
 >
-> (2) On 31 March 2015––
+> (2) On 31 March 2015—
 >
 > - (a) the substituting debenture is treated as cancelled; and
 > - (b) an amount equal to the debenture's outstanding principal and outstanding accrued interest is treated as paid to the holder, for the cancellation, by the debenture's issuer.
@@ -2634,7 +2531,7 @@ After section EZ 76, insert:
 >
 > **Subsections (2) and (3) modified**
 >
-> (4) If the repeal of section FA 2(5) arises because a debenture that a person is party to fails to meet a requirement described in section 102(5) of the repealing Act, then––
+> (4) If the repeal of section FA 2(5) arises because a debenture that a person is party to fails to meet a requirement described in section 102(5) of the repealing Act, then—
 >
 > - (a) subsection (2) is modified to apply on the last day of the tax year immediately before the tax year that corresponds to the income year in which the failure to meet a requirement occurs; and
 > - (b) subsection (3) is modified to apply on the first day of the tax year that corresponds to the income year in which the failure to meet a requirement occurs.
@@ -2644,8 +2541,6 @@ After section EZ 76, insert:
 > (5) A change in voting interest or market value interest that arises from the application of section 102 of the repealing Act is ignored for the purposes of the continuity provisions.
 >
 > consideration, continuity provisions, financial arrangement, financial arrangements rules, income year, market value interest, substituting debenture, voting interest
-
-.
 
 <a id="DLM5736100"></a>
 
@@ -2659,7 +2554,7 @@ After section EZ 76, insert:
 
 (4) In [section FA 2](../2007/97-income-tax-act-2007.md#DLM1516258), in the list of defined terms, delete “substituting debenture”.
 
-(5) Subsections (1), (2), (3), and (4) do not apply, for an income year, to a debenture that a person is party to, if––
+(5) Subsections (1), (2), (3), and (4) do not apply, for an income year, to a debenture that a person is party to, if—
 
 - (a) the debenture is issued under an arrangement entered into before 22 November 2013; and
 - (b) a binding ruling on the application of [section FA 2(5)](../2007/97-income-tax-act-2007.md#DLM1516258) was issued to the person in relation to the arrangement; and
@@ -2718,8 +2613,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 >   - (i) holds total ownership interests in the company of 50% or more:
 >   - (ii) has control of the company by any other means:
 
-.
-
 (2) Replace [section FE 2(1)(d)](../2007/97-income-tax-act-2007.md#DLM1516400) with:
 
 > - (d) the trustee of a trust if 50% or more of the value of settlements made on the trust is from settlements made by—
@@ -2727,8 +2620,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 >   - (ii) a person who is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
 >   - (iii) a group of persons who act in concert, each of whom is described in paragraphs (a) to (cc) or would be described by this paragraph or paragraph (db) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored:
 > - (db) the trustee of a trust if a person described in paragraphs (a) to (cc), or would be described by this paragraph or paragraph (d) if settlements made by the trustee and powers of appointment or removal held by the trustee were ignored, has the power to appoint or remove a trustee of the trust other than for the purpose of protecting a security interest:
-
-.
 
 (3) Replace [section FE 2(4)](../2007/97-income-tax-act-2007.md#DLM1516400), other than the heading, with:
 
@@ -2765,8 +2656,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 
 > **Definitions**
 
-.
-
 (2) In [section FE 4](../2007/97-income-tax-act-2007.md#DLM1516404), insert, in appropriate alphabetical order:
 
 > **linked trustee**, for a person, is a trustee to whom the person has provided money under a settlement or arrangement
@@ -2778,8 +2667,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 >   - (ii) the requirements of subparagraph (i) would be met if each of 1 or more members of the group were treated as holding the ownership interests in the company held by the member, and by linked trustees, and were treated as being owed the member debt, the trustee debt, and an amount for a subsidiary debt equal to the product of the subsidiary debt and the ownership interest held in the subsidiary:
 > - (b) the company is not a widely-held company and the company is funded for the income year under an arrangement between the members of the group concerning debt (the **member-linked funding**) under financial arrangements meeting the requirements of section FE 18(3B)(b)(i) to (iii) for the members:
 > - (c) the company has member-linked funding provided in a way recommended to, or implemented for, the members as a group by a person
-
-.
 
 (3) In [section FE 4](../2007/97-income-tax-act-2007.md#DLM1516404), after the definition of **reporting bank**, insert as subsection (2):
 
@@ -2904,8 +2791,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 
 > - (iii) all members of the entity's worldwide group, not including the entity, are resident in New Zealand and the entity's worldwide group is not determined under either of sections FE 3(1)(d) and FE 31D; or
 
-.
-
 (3) In [section FE 18](../2007/97-income-tax-act-2007.md#DLM1516461), in the list of defined terms, insert “associated person”, “deduction”, “excess debt outbound company”, “financial arrangement”, “ownership interest”, “recognised exchange”, “settlor”, and “trustee”.
 
 (4) Subsections (1) and (2) apply for the 2015–16 and later income years.
@@ -2937,16 +2822,12 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 >   - (ii) deriving income, other than non-resident passive income, that has a source in New Zealand and for which relief from New Zealand tax is unavailable under all relevant double tax agreements; or
 > - (bc) the entity is a non-resident owning body; or
 
-.
-
 (2) Replace [section FE 26(3)(c) and (d)](../2007/97-income-tax-act-2007.md#DLM1516511) with:
 
 > - (c) if company A is a non-resident, a non-resident has a direct ownership in company A; and
 > - (d) if company A is resident in New Zealand,—
 >   - (i) a non-resident has a direct ownership interest in company A and ownership interests of 50% or more in the entity and company A; or
 >   - (ii) the requirements of subparagraph (i) are not met and a group of non-residents is a non-resident owning body for the entity and for company A, and has ownership interests of 50% or more in the entity and company A, and no such non-resident owning body for the entity and for company A has a tax-return member; and
-
-.
 
 (3) In [section FE 26(4)(c)](../2007/97-income-tax-act-2007.md#DLM1516511), replace “a non-resident” with “a non-resident, or non-resident owning body,”.
 
@@ -2992,8 +2873,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 > - (b) the entity's New Zealand group.
 >
 > company, ownership interest
-
-.
 
 (2) Subsection (1) applies for the 2015–16 and later income years.
 
@@ -3042,8 +2921,6 @@ In [section FB 15](../2007/97-income-tax-act-2007.md#DLM1516357), replace “EC 
 
 > **Treatment of liabilities generally**
 
-.
-
 (2) In [section FO 5](../2007/97-income-tax-act-2007.md#DLM1516787), replace “CG 2 (Remitted amounts)” with “CG 2, CG 2C (which relate to remitted amounts)”.
 
 (3) In [section FO 5](../2007/97-income-tax-act-2007.md#DLM1516787), insert:
@@ -3091,8 +2968,6 @@ After [section GB 50](../2007/97-income-tax-act-2007.md#DLM1695717), insert:
 >
 > company, ownership interest
 
-.
-
 <a id="DLM5736121"></a>
 
 #### 121 Section HA 31 amended (Revocation of directors' elections)
@@ -3136,7 +3011,7 @@ In [section HC 30(4)(a)](../2007/97-income-tax-act-2007.md#DLM1517338), replace 
 
 (1) In [section HD 14(2)(a)](../2007/97-income-tax-act-2007.md#DLM1517411), delete “or substituting debenture”.
 
-(2) Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if––
+(2) Subsection (1) does not apply, for an income year, to a debenture that a person is party to, if—
 
 - (a) the debenture is issued under an arrangement entered into before 22 November 2013; and
 - (b) a binding ruling on the application of [section FA 2(5)](../2007/97-income-tax-act-2007.md#DLM1516258) was issued to the person in relation to the arrangement; and
@@ -3150,7 +3025,7 @@ In [section HC 30(4)(a)](../2007/97-income-tax-act-2007.md#DLM1517338), replace 
 
 Replace [section HF 11(3)](../2007/97-income-tax-act-2007.md#DLM1517497), other than the heading, with:
 
-> (3) The election takes effect on––
+> (3) The election takes effect on—
 >
 > - (a) the first day of the income year in which the person's notice is given; or
 > - (b) the first day of the next income year, if the person nominates that date in the notice; or
@@ -3184,13 +3059,11 @@ After [section HR 10](../2007/97-income-tax-act-2007.md#DLM2575746), insert:
 >
 > (3) For the purposes of this Act, the consideration for a financial arrangement of the person is the value calculated using the following formula:
 >
-> |  |
-> | --- |
-> | consideration paid to person + expenditure<br>– consideration paid by person – income. |
+> consideration paid to person + expenditure<br>– consideration paid by person – income.
 >
 > **Definition of items in formula**
 >
-> (4) In the formula,––
+> (4) In the formula,—
 >
 > - (a) **consideration paid to person** is the consideration that is paid to the person before the date of cessation:
 > - (b) **expenditure** is the expenditure that would have been incurred under the financial arrangements rules before the date of cessation:
@@ -3206,8 +3079,6 @@ After [section HR 10](../2007/97-income-tax-act-2007.md#DLM2575746), insert:
 > (6) For the purpose of applying this section, the person may use information from their annual returns contained on the register of charitable entities under the Charities Act 2005, if they have no other information that is more readily available.
 >
 > charitable purposes, consideration, financial arrangement, financial arrangements rules, income, tax charity, trading stock
-
-.
 
 <a id="DLM5736132"></a>
 
@@ -3234,7 +3105,7 @@ After [section HR 10](../2007/97-income-tax-act-2007.md#DLM2575746), insert:
 >
 > - (a) assets distributed or applied in the year after the end date, for charitable purposes; and
 > - (b) assets distributed or applied in the year after the end date, in accordance with the person's rules contained on the register; and
-> - (c) assets received from the Crown––
+> - (c) assets received from the Crown—
 >   - (i) to settle a Treaty of Waitangi claim:
 >   - (ii) in accordance with the Maori Fisheries Act 2004; and
 > - (d) assets, other than money, gifted or left to the person when the person met the requirements to derive exempt income under section CW 41 or CW 42.
@@ -3245,12 +3116,17 @@ After [section HR 10](../2007/97-income-tax-act-2007.md#DLM2575746), insert:
 >
 > day of final decision, exempt income, income, net assets
 
-.
+(2) Subsection (1) applies—
 
-(2) Subsection (1) applies––
+- (a) on and after 1 April 2015, unless paragraph (b) or (c) applies:
+- (b) on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because [section 32(1)(f)](../2005/39-charities-act-2005.md#DLM345050) of the Charities Act 2005 applies:
+- (c) on and after 1 April 2017, if the person’s activities involve the provision of housing as part of achieving the person’s objectives and purposes and paragraph (b) does not apply.
 
-- (a) on and after 1 April 2015, unless paragraph (b) applies:
-- (b) on and after 14 April 2014, if the person is removed from the register of charitable entities before 1 April 2015 because [section 32(1)(f)](../2005/39-charities-act-2005.md#DLM345050) of the Charities Act 2005 applies.
+<details><summary>Amendment history</summary>
+
+- Section 129(2): replaced (with effect on 14 April 2014), on 24 February 2016, by [section 299](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392031) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM5736136"></a>
 
@@ -3264,15 +3140,13 @@ In [section IW 1(3)](../2007/97-income-tax-act-2007.md#DLM1517849), replace “t
 
 (1) After [section LD 3(2)(a)](../2007/97-income-tax-act-2007.md#DLM1518022), insert:
 
-> - (ab) an entity that, but for this paragraph, no longer meets the requirements of this subsection, but only for the period starting on the day it fails to meet those requirements and ending on the later of––
+> - (ab) an entity that, but for this paragraph, no longer meets the requirements of this subsection, but only for the period starting on the day it fails to meet those requirements and ending on the later of—
 >   - (i) the day the entity is removed from the register of charitable entities under the Charities Act 2005:
 >   - (ii) the day on which all reasonably contemplated administrative appeals and Court proceedings, including appeal rights, are finalised or exhausted in relation to the person's charitable status.
 
 (2) After [section LD 3(2)(ab)](../2007/97-income-tax-act-2007.md#DLM1518022), insert:
 
 > - (ac) a community housing entity, if the gift is made in a tax year that the entity meets the requirements to derive exempt income under section CW 42B (Community housing trusts and companies):
-
-.
 
 (3) In [section LD 3](../2007/97-income-tax-act-2007.md#DLM1518022), in the list of defined terms, insert “community housing entity”.
 
@@ -3321,13 +3195,11 @@ In [section MB 7B(2)](../2007/97-income-tax-act-2007.md#DLM6031214),—
 
 > - (bb) a repayment of a loan or of a mistaken or misdirected payment:
 > - (bc) a refund of a payment, including a refund of overpaid tax, student loan payments, or child support payments:
-> - (bd) a payment, other than a payment by a trustee, from the person's ownership of an investment activity or business, and the payment––
+> - (bd) a payment, other than a payment by a trustee, from the person's ownership of an investment activity or business, and the payment—
 >   - (i) is received on capital account; and
 >   - (ii) is not a loan:
 > - (be) a payment from a deceased's estate:
 > - (bf) money won from **gambling** or from a **New Zealand lottery**, as those terms are used in the Gambling Act 2003:
-
-.
 
 (2) In [section MB 13](../2007/97-income-tax-act-2007.md#DLM3661999), in the list of defined terms, insert “trustee”.
 
@@ -3361,10 +3233,7 @@ In [section RD 6(1)(a)](../2007/97-income-tax-act-2007.md#DLM1519950), replace �
 
 (1) Replace the formula in [section RE 14(2)](../2007/97-income-tax-act-2007.md#DLM1520237) with:
 
-> |  |  |  |
-> | --- | --- | --- |
-> | tax rate × dividend paid | − | tax paid or credit attached. |
-> | (1 − tax rate) |  |  |
+> (tax rate × dividend paid ÷ (1 − tax rate)) − tax paid or credit attached.
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -3385,9 +3254,7 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 >
 > (2) The formula for the purposes of subsection (1)(b) is:
 >
-> |  |
-> | --- |
-> | CV increase × tax rate. |
+> CV increase × tax rate.
 >
 > **Definition of items in formula in subsection (2)**
 >
@@ -3400,9 +3267,7 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 >
 > (4) The formula for the purposes of subsection (3)(a) is:
 >
-> |  |
-> | --- |
-> | CV current coupon payment<br>− CV previous coupon payment. |
+> CV current coupon payment − CV previous coupon payment.
 >
 > **Definition of items in formula in subsection (4)**
 >
@@ -3415,8 +3280,6 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 >
 > amount, inflation-indexed instrument, interest, money lent, pay
 
-.
-
 <a id="DLM5736154"></a>
 
 #### 143 Section RF 2 amended (Non-resident passive income)
@@ -3425,7 +3288,7 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 > **Inclusion: Capital value increase under inflation-indexed instruments**
 >
-> (1B) **Non-resident passive income** includes an amount, arising at the time of a relevant coupon payment (the **current coupon payment**) equal to the amount given by the formula in section RE 18B(4) (Capital value increase under inflation-indexed instruments: RWT cap) in relation to the current coupon payment, if that current coupon payment is––
+> (1B) **Non-resident passive income** includes an amount, arising at the time of a relevant coupon payment (the **current coupon payment**) equal to the amount given by the formula in section RE 18B(4) (Capital value increase under inflation-indexed instruments: RWT cap) in relation to the current coupon payment, if that current coupon payment is—
 >
 > - (a) non-resident passive income under subsection (1); and
 > - (b) in relation to an inflation-indexed instrument.
@@ -3433,8 +3296,6 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 (2) After [section RF 2(2)(a)](../2007/97-income-tax-act-2007.md#DLM1520312), insert:
 
 > - (b) interest arising because section EI 2 (Interest from inflation-indexed instruments) applies to an inflation-indexed instrument:
-
-.
 
 (3) In [section RF 2](../2007/97-income-tax-act-2007.md#DLM1520312), in the list of defined terms, insert “inflation-indexed instrument”.
 
@@ -3448,15 +3309,13 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 > **12 month ASAP**—
 >
-> - (a) means an agreement for the sale and purchase of property or services (ASAP) for which an amount paid or payable for property or services is pre-paid (the **prepayment**) by reference to the rights date, and the prepayment is paid 12 months or more before the rights date, except if the prepayment is only––
+> - (a) means an agreement for the sale and purchase of property or services (ASAP) for which an amount paid or payable for property or services is pre-paid (the **prepayment**) by reference to the rights date, and the prepayment is paid 12 months or more before the rights date, except if the prepayment is only—
 >   - (i) a payment for progress made on either making or constructing property, or providing services:
 >   - (ii) a deposit for property or services paid within the first 3 months of the ASAP that, when aggregated with all other deposits paid within those first 3 months, totals 10% or less of the amount paid or payable for property or services; and
-> - (b) means an ASAP for which an amount paid or payable for property or services is delayed (the **deferment**) and the deferment is paid 12 months or more after the rights date, except if the deferment is only––
+> - (b) means an ASAP for which an amount paid or payable for property or services is delayed (the **deferment**) and the deferment is paid 12 months or more after the rights date, except if the deferment is only—
 >   - (i) an earnout amount based on business performance after the sale and purchase of property or services:
 >   - (ii) an adjustment to the amount paid or payable for the property or service under a warranty:
 >   - (iii) an adjustment to the amount paid or payable for the property or service on account of working capital
-
-.
 
 (3) Replace the definition of **accommodation** with:
 
@@ -3465,13 +3324,9 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 > - (a) in section CX 28 (Accommodation), includes the use of a house or living premises, or the use of part of a house or living premises, whether permanent or temporary:
 > - (b) is defined in section CE 1(2) for the purposes of sections CE 1B to CE 1E, CW 16B to CW 16F, CW 17CB, CZ 23, CZ 29, and CZ 30 (which relate to accommodation provided in connection with employment)
 
-.
-
 (4) Insert, in appropriate alphabetical order:
 
 > **Canterbury earthquakes** is defined in section CZ 29(5) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
-
-.
 
 (5) In the definition of **capital contribution**, in paragraph (a)(iii), replace “CC 1B” with “CC 1B (Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence)”.
 
@@ -3481,28 +3336,20 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 >   - (i) the quarter, or income year if section RD 60 (Close company option) applies, in which the person does not comply with their rules contained in the register:
 >   - (ii) the quarter, or income year if section RD 60 applies, in which the day of final decision falls; and
 
-.
-
 (7) Insert, in appropriate alphabetical order:
 
 > **community housing entity** is defined in section CW 42B (Community housing trusts and companies)
 
-.
-
 (8) Insert, in appropriate alphabetical order:
 
-> **day of final decision** means the later of––
+> **day of final decision** means the later of—
 >
 > - (a) the day the relevant person is removed from the register of charitable entities under the Charities Act 2005:
 > - (b) the day on which all reasonably contemplated administrative appeals and Court proceedings, including appeal rights, are finalised or exhausted in relation to the person's charitable status
 
-.
-
 (9) Insert, in appropriate alphabetical order:
 
 > **distant workplace** is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects) for the purposes of that section, the definition of **distant workplace**, and sections CW 16C, CW 16E, CW 16F, CW 17CB, and CZ 29 (which relate to time limits for accommodation expenditure and the application of the rules to new employees)
-
-.
 
 (10) In the definition of **distinctive work clothing**, replace “that section” with “that section and section CW 17CC (Payment for distinctive work clothing)”.
 
@@ -3512,13 +3359,9 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 - (b) after paragraph (ab), insert:
 > - (ac) despite paragraph (a), in sections CE 1, CE 1B, and CW 16B to CW 16F (which relate to accommodation provided in connection with employment), includes an employee provided with accommodation or an accommodation payment as described in section CE 1(3)(a) (Amounts derived in connection with employment):
 
-.
-
 (12) In the definition of **employer**, after paragraph (d), insert:
 
 > - (db) is defined in section CE 1(3)(a) (Amounts derived in connection with employment) for the purposes of that section and sections CE 1B, and CW 16B to CW 16F (which relate to accommodation provided in connection with employment)
-
-.
 
 (13) In the definition of **excluded fixed rate security**, delete “substituting debenture or”.
 
@@ -3526,43 +3369,29 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 > **financial liability** has the same meaning as in NZIAS 32
 
-.
-
 (15) Insert, in appropriate alphabetical order:
 
 > **foreign account information-sharing agreement** means a double tax agreement that facilitates the exchange of information named *Agreement between the Government of the United States of America and the Government of New Zealand to Improve International Tax Compliance and to Implement FATCA*
-
-.
 
 (16) Insert, in appropriate alphabetical order:
 
 > **foreign ASAP** means a financial arrangement that is an agreement for the sale and purchase of property or services and, at the time the ASAP is entered into 50% or more of the consideration in New Zealand dollars is in a foreign currency, measured using spot rates at that time
 
-.
-
 (17) Insert, in appropriate alphabetical order:
 
 > **foreign crew of fishing vessels instructions** means the immigration instructions for foreign crew of fishing vessels, certified under section 22(1) of the Immigration Act 2009
-
-.
 
 (18) Insert, in appropriate alphabetical order:
 
 > **FX hedge** means a financial arrangement that is a hedge of foreign exchange risk
 
-.
-
 (19) Insert, in appropriate alphabetical order:
 
 > **greater Christchurch** is defined in section CZ 29(5) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
 
-.
-
 (20) In the definition of **hire purchase agreement**, replace paragraph (a)(i) with:
 
 > - (i) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments:
-
-.
 
 (21) In the definition of **hire purchase agreement**, in paragraph (d), replace “(a) or (b)” with “(a)(i) or (a)(ii)”.
 
@@ -3570,26 +3399,18 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 > **IFRS designated FX hedge** means a FX hedge that is designated, under IFRS rules, as a hedge for a foreign ASAP for which section EW 32(2B) (Consideration for agreement for sale and purchase (ASAP) of property or services, hire purchase agreement, specified option, or finance lease) applies
 
-.
-
 (23) Insert, in appropriate alphabetical order:
 
 > **inflation-indexed instrument** means an instrument under which a person lends money and an amount payable for the money lent is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand
-
-.
 
 (24) In the definition of **land provisions**, after paragraph (b), insert:
 
 > - (bba) section CC 1B (Consideration relating to grant, renewal, extension, or transfer of leasehold estate or licence):
 > - (bbab) section EE 67 (Other definitions):
 
-.
-
 (25) In the definition of **lease**, in paragraph (d), replace subparagraph (v) with:
 
 > - (v) includes an arrangement for the leasing of a personal property lease asset to the lessee or an associated person under 2 or more consecutive or successive leases, treated for this purpose as 1 lease, if the entitlement of the lessee or associated person to each consecutive or successive lease is, when the lessee enters the arrangement, essentially unconditional or conditional on the payment of predetermined fees; and
-
-.
 
 (26) In the definition of **lease**, replace paragraph (f) with:
 
@@ -3598,13 +3419,9 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 >   - (ii) an arrangement relating to property that is land, livestock, or bloodstock and that would be a lease as described in paragraph (d) if the property were a personal property lease asset:
 >   - (iii) an occupation right agreement as defined in the Retirement Villages Act 2003
 
-.
-
 (27) Insert, in appropriate alphabetical order:
 
 > **minister of religion** is defined in section CE 1E(6) (Exception: accommodation provided to ministers of religion) for the purposes of that section
-
-.
 
 (28) In the definition of **net asset balance**, replace “DG 11(7)” with “DG 11(7) (Interest expenditure: close companies)”.
 
@@ -3612,23 +3429,17 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 > **net assets** is defined in section HR 12 (Non-exempt charities: taxation of tax-exempt accumulation) for the purposes of that section
 
-.
-
 (30) Insert, in appropriate alphabetical order:
 
-> **non-IFRS designated FX hedge** means a forward contract for the sale or purchase of foreign currency––
+> **non-IFRS designated FX hedge** means a forward contract for the sale or purchase of foreign currency—
 >
 > - (a) for which a person uses *Determination G14B: forward contracts for foreign exchange and commodities: an expected value approach* under the financial arrangements rules; and
 > - (b) entered into by the person after the start of the first income year for which an election described in section EW 33B(2)(b) (Foreign ASAPs: designated FX hedges) applies; and
 > - (c) entered into by the person for the sole purpose of hedging the foreign exchange risk of a foreign ASAP for which section EW 32(2C), (2D), or (2E) applies, and the person enters into the foreign ASAP after the start of the first income year for which an election described in section EW 33B(2)(b) applies
 
-.
-
 (31) Insert, in appropriate alphabetical order:
 
 > **non-resident owning body** is defined in section FE 4 (Some definitions)
-
-.
 
 (32) Replace the definition of **non-resident seasonal worker** with:
 
@@ -3637,13 +3448,9 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 > - (a) the recognised seasonal employer (RSE) instructions; or
 > - (b) the foreign crew of fishing vessels instructions
 
-.
-
 (33) Insert, in appropriate alphabetical order:
 
 > **out-of-town secondment** is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects) for the purposes of that section and sections CW 16C, CW 16E, and CZ 29 (which relate to time limits for accommodation expenditure and the application of the rules to new employees)
-
-.
 
 (34) Replace the definition of **ownership interest** with:
 
@@ -3654,8 +3461,6 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 >   - (ii) a market value interest in the company determined by applying section YC 4(5):
 > - (b) for the purposes of subpart FE (Interest apportionment on thin capitalisation), is measured under sections FE 38 to FE 41 (which provide for the measurement of ownership interests in companies)
 
-.
-
 (35) Insert, in appropriate alphabetical order:
 
 > **period of continuous work**—
@@ -3663,49 +3468,33 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 > - (a) is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects) for the purposes of that section and sections CW 16C, CW 16D, and CZ 29 (which relate to certain employment and accommodation expenditure); and
 > - (b) is given an extended meaning in section CW 16D(4) (Accommodation expenditure: conferences and overnight stays) for the purposes of that section
 
-.
-
 (36) Insert, in appropriate alphabetical order:
 
 > **project of limited duration** is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects) for the purposes of that section and sections CW 16C and CZ 29 (which relate to certain accommodation expenditure and the time limits applying to that expenditure)
-
-.
 
 (37) Insert, in appropriate alphabetical order:
 
 > **real property** includes a permit as defined in the Crown Minerals Act 1991
 
-.
-
 (38) Insert, in appropriate alphabetical order:
 
 > **rebuilding** is defined in section CZ 29(5) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
-
-.
 
 (39) Replace the definition of **recognised seasonal employment scheme** with:
 
 > **recognised seasonal employment scheme** means the recognised seasonal employer scheme described in immigration instructions certified under section 22(1) of the Immigration Act 2009
 
-.
-
 (40) Replace the definition of **recognised seasonal employment scheme** with:
 
 > **recognised seasonal employer (RSE) instructions** means the recognised seasonal employer (RSE) instructions, certified under section 22(1) of the Immigration Act 2009
-
-.
 
 (41) Insert, in appropriate alphabetical order:
 
 > **recovery** is defined in section CZ 29(5) (Accommodation expenditure: Canterbury earthquake relief) for the purposes of that section
 
-.
-
 (42) Insert, in appropriate alphabetical order:
 
 > **rights date** means, for an agreement for the sale and purchase of property or services, the date on which the first right in the property is transferred or the services are provided
-
-.
 
 (43) Delete the definition of **substituting debenture**.
 
@@ -3713,22 +3502,20 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 > **workplace** is defined in section CW 16B(5) (Accommodation expenditure: out-of-town secondments and projects) for the purposes of that section and sections CW 16C to CW 16F, CW 17CB, and CZ 29 (which relate to certain accommodation and employment expenditure)
 
-.
-
 (45) Subsection (20) applies for the 2008–09 and later income years. However, subsection (20) does not apply to a person in relation to a tax position taken by them—
 
 - (a) in the period from 1 April 2008 to the date of introduction of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Bill; and
 - (b) relating to the application of the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) to hire purchase agreements; and
 - (c) relying on the provisions of the definition of **hire purchase agreement** as it was before the amendment made by subsection (20).
 
-(46) Subsections (2), (22), (30), and (42) apply for a financial arrangement entered into by a person––
+(46) Subsections (2), (22), (30), and (42) apply for a financial arrangement entered into by a person—
 
 - (a) in the 2014–15 income year and later income years, unless paragraph (b) applies:
-- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and––
+- (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and—
   - (i) the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year; and
   - (ii) the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year.
 
-(47) Subsection (6) applies for a person––
+(47) Subsection (6) applies for a person—
 
 - (a) for the 2014–15 and subsequent income years; and
 - (b) for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsection (6) applies for the relevant income year.
@@ -3739,10 +3526,10 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 
 (50) Subsections (4), (19), (38), and (41) apply for a person's income year that includes 4 September 2010 and for all later income years.
 
-(51) Subsections (13) and (43) do not apply, for an income year, to a debenture that a person is party to, if––
+(51) Subsections (13) and (43) do not apply, for an income year, to a debenture that a person is party to, if—
 
 - (a) the debenture is issued under an arrangement entered into before 22 November 2013; and
-- (b) a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and
+- (b) a binding ruling on the application of [section FA 2(5)](../2007/97-income-tax-act-2007.md#DLM1516258) was issued to the person in relation to the arrangement; and
 - (c) the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the [Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014](#DLM5735803) (the **Act**); and
 - (d) for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and
 - (e) the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture.
@@ -3754,8 +3541,6 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 (1) In [section YB 11(2)](../2007/97-income-tax-act-2007.md#DLM1523020), replace paragraph (b) with:
 
 > - (b) is subject to a professional code of conduct, and disciplinary process intended to enforce compliance with the code, of an approved organisation as that term is defined in section 3(1) of the Tax Administration Act 1994, for such providers of professional services; and
-
-.
 
 (2) Subsection (1) applies for the purposes of—
 
@@ -3783,15 +3568,13 @@ After [section RE 18](../2007/97-income-tax-act-2007.md#DLM1520267), insert:
 > |  | “(a) | the 1996–97 tax year, if the consent relates to sections 12 to 15 of that Act; or |
 > |  | “(b) | the 2014–15 income year, if the consent relates to sections 15A and 15B of that Act.” |
 
-.
-
 (2) Subsection (1) applies for the 2014–15 and later income years.
 
 <a id="DLM5736222"></a>
 
 #### 148 Schedule 20 amended (Expenditure on farming, horticultural, aquacultural, and forestry improvements)
 
-(1) In [schedule 20](../2007/97-income-tax-act-2007.md#DLM1523373), parts A to G, column 3,––
+(1) In [schedule 20](../2007/97-income-tax-act-2007.md#DLM1523373), parts A to G, column 3,—
 
 - (a) replace “6” with “5” in each place where it appears:
 - (b) replace “12” with “10” in each place where it appears:
@@ -3855,30 +3638,22 @@ Into force on 1 April 2016 (unless brought into force earlier by OIC): section 1
 
 (1) In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), replace the definition of **competent authority** with:
 
-> **competent authority**––
+> **competent authority**—
 >
 > - (a) has the meaning provided in a double tax agreement or in a tax recovery agreement; and
 > - (b) includes the Commissioner
-
-.
 
 (2) In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), insert, in appropriate alphabetical order:
 
 > **foreign account information-sharing agreement** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-.
-
 (3) In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), insert, in appropriate alphabetical order:
 
 > **inflation-indexed instrument** has the same meaning as in section YA 1 of the Income Tax Act 2007
 
-.
-
 (4) In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), insert, in the appropriate alphabetical order:
 
 > **non-resident seasonal worker** has the meaning given in section YA 1 of the Income Tax Act 2007
-
-.
 
 (5) In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), insert, in appropriate alphabetical order:
 
@@ -3888,17 +3663,13 @@ Into force on 1 April 2016 (unless brought into force earlier by OIC): section 1
 > - (b) the taxpayer and 1 other person jointly own 50% or more of the shares:
 > - (c) the taxpayer is a shareholder-employee, and the company satisfies paragraphs (a) and (c) of the definition of **close company** in section YA 1 of the Income Tax Act 2007
 
-.
-
 (6) In [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353), replace the definition of **tax return** with:
 
-> **tax return––**
+> **tax return—**
 >
 > - (a) means a form or document that a taxpayer is required to complete and return to the Commissioner, whether in electronic or written form and whether provided in relation to a period or not; and
 > - (b) includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
 > - (c) does not include the prescribed form or electronic format under section 185K
-
-.
 
 <a id="DLM5736238"></a>
 
@@ -3907,8 +3678,6 @@ Into force on 1 April 2016 (unless brought into force earlier by OIC): section 1
 After [section 22(2)(lb)](../1994/166-tax-administration-act-1994.md#DLM350462), insert:
 
 > - (lc) the person’s compliance with Part 11B; and
-
-.
 
 <a id="DLM5736239"></a>
 
@@ -3938,8 +3707,6 @@ After section 33AA(1)(l), insert:
 
 > - (lb) for an inflation-indexed instrument, derives no interest payment for which RWT is capped by the application of section RE 18B(1)(a) of the Income Tax Act 2007; and
 
-.
-
 <a id="DLM5736242"></a>
 
 #### 156 Section 51 amended (RWT withholding reconciliation statements)
@@ -3947,8 +3714,6 @@ After section 33AA(1)(l), insert:
 After [section 51(2)(f)](../1994/166-tax-administration-act-1994.md#DLM351555), insert:
 
 > - (g) if, for an inflation-indexed instrument, the recipient derives an interest payment for which RWT is capped by the application of section RE 18B(1)(a) of the Income Tax Act 2007, a statement to that effect; and
-
-.
 
 <a id="DLM6145416"></a>
 
@@ -4065,7 +3830,7 @@ In [section 101B(2)(a)](../1994/166-tax-administration-act-1994.md#DLM354638), r
 
 #### 171 Section 141EB amended (Promoter penalties)
 
-(1) In [section 141EB(3)](../1994/166-tax-administration-act-1994.md#DLM356477),––
+(1) In [section 141EB(3)](../1994/166-tax-administration-act-1994.md#DLM356477),—
 
 - (a) replace “shareholders of a loss-attributing qualifying company” with “owners of an effective look-through interest for a look-through company (the **LTC**)”; and
 - (b) replace “the loss-attributing qualifying company” with “the LTC”.
@@ -4090,13 +3855,9 @@ In [section 101B(2)(a)](../1994/166-tax-administration-act-1994.md#DLM354638), r
 
 > - (a) an assessment (the **new assessment**) of tax for the taxpayer, if the taxpayer has not been assessed earlier for the tax, except by an electronic default assessment:
 
-.
-
 (3) Insert in [section 142A(1)(b)](../1994/166-tax-administration-act-1994.md#DLM356659), before subparagraph (i),—
 
 > - (ia) to which paragraph (a) does not apply; and
-
-.
 
 (4) Repeal [section 142A(3)(ab)](../1994/166-tax-administration-act-1994.md#DLM356659).
 
@@ -4107,8 +3868,6 @@ In [section 101B(2)(a)](../1994/166-tax-administration-act-1994.md#DLM354638), r
 (1) After [section 143(1)(a)](../1994/166-tax-administration-act-1994.md#DLM356684), insert:
 
 > - (ab) fails to register with a foreign government agency as required by Part 11B; or
-
-.
 
 (2) After [section 143(2)](../1994/166-tax-administration-act-1994.md#DLM356684), insert:
 
@@ -4121,8 +3880,6 @@ In [section 101B(2)(a)](../1994/166-tax-administration-act-1994.md#DLM354638), r
 After [section 143A(1)(a)](../1994/166-tax-administration-act-1994.md#DLM356691), insert:
 
 > - (ab) knowingly fails to register with a foreign government agency as required by Part 11B; or
-
-.
 
 <a id="DLM5736264"></a>
 
@@ -4163,10 +3920,10 @@ Replace [section 177A](../1994/166-tax-administration-act-1994.md#DLM358350) wit
 > - (c) for the purposes of section 177B, an instalment arrangement entered into by a taxpayer or a relief company would place the taxpayer, being a natural person, in serious hardship:
 > - (d) for the purposes of section 177C, recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship.
 >
-> (2) The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under section 177 (the **application**), likely have significant financial difficulties because, after the application,––
+> (2) The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under section 177 (the **application**), likely have significant financial difficulties because, after the application,—
 >
 > - (a) the taxpayer or their dependant has a serious illness:
-> - (b) the taxpayer would likely be unable to meet––
+> - (b) the taxpayer would likely be unable to meet—
 >   - (i) minimum living expenses estimated according to normal community standards of cost and quality:
 >   - (ii) the cost of medical treatment for an illness or injury of the taxpayer, or of their dependant:
 >   - (iii) the cost of education for their dependant:
@@ -4208,7 +3965,7 @@ After [Part 11](../1994/166-tax-administration-act-1994.md#DLM358317), insert:
 >
 > #### 185F Permitted choices in relation to foreign account information-sharing agreements
 >
-> (1) This section applies for a person, as described in a foreign account information-sharing agreement (the **agreement**), if––
+> (1) This section applies for a person, as described in a foreign account information-sharing agreement (the **agreement**), if—
 >
 > - (a) the agreement describes or contemplates a choice or a course of action or inaction (a **permitted choice**) in relation to them:
 > - (b) a choice made by the New Zealand government under the agreement allows, as described or contemplated in the agreement, the person a permitted choice.
@@ -4245,7 +4002,7 @@ After [Part 11](../1994/166-tax-administration-act-1994.md#DLM358317), insert:
 > - (a) the information that the New Zealand competent authority is obliged to obtain and exchange with a foreign competent authority:
 > - (b) other information that the person is authorised to obtain and provide to the New Zealand competent authority.
 >
-> (2) Information described in subsection (1) must be obtained and provided in accordance with––
+> (2) Information described in subsection (1) must be obtained and provided in accordance with—
 >
 > - (a) the agreement; and
 > - (b) regulations made by Order in Council by the Governor-General for the purposes of this Part under section 224.
@@ -4256,7 +4013,7 @@ After [Part 11](../1994/166-tax-administration-act-1994.md#DLM358317), insert:
 >
 > (2) A person, as described in the agreement, must obtain and provide information to a third party if that information and its providing and obtaining is described or contemplated in the agreement in relation to the person, and the person is authorised to obtain and provide it to the third party (*for example:* an agreement may contemplate a choice to provide certain information to a third party. If the person chooses to provide that information, section 185F applies to authorise that choice. The person would then have to provide that information to the third party in accordance with their choice and the agreement).
 >
-> (3) Information described in subsections (1) and (2) must be obtained and provided in accordance with––
+> (3) Information described in subsections (1) and (2) must be obtained and provided in accordance with—
 >
 > - (a) the agreement; and
 > - (b) regulations made by Order in Council by the Governor-General for the purposes of this Part under section 224.
@@ -4328,21 +4085,15 @@ Into force on 1 April 2015: section 192(4) & (7). See section 2(30).
 
 > - (ii) a dwelling referred to in paragraph (b)(iii) of the definition of **dwelling**:
 
-.
-
 (2) In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), in the definition of **dwelling**, in paragraph (b)(ii), replace “the premises; and” with “the premises:” and insert:
 
 > - (iii) despite paragraph (a)(ii), a residential unit in a retirement village or rest home when the consideration paid or payable for the supply of accommodation in the unit is for the right to occupy the unit; and
-
-.
 
 (3) In [section 2(1)](../1985/141-goods-and-services-tax-act-1985.md#DLM81045), in the definition of **resident**, after paragraph (b), insert:
 
 > - (c) the effect of the rules in section YD 1(4) and (6) of that Act are ignored in determining the residence or non-residence of a natural person, and residence is treated as—
 >   - (i) starting on the day immediately following the relevant day that triggers residence under section YD 1(3) of that Act; or
 >   - (ii) ending on the day immediately following the relevant day that triggers non-residence under section YD 1(5) of that Act
-
-.
 
 (4) Subsections (1) and (2) apply for the 2011–12 and later income years. However, subsections (1) and (2) do not apply to a person in relation to a tax position taken by them—
 
@@ -4401,8 +4152,6 @@ In [section 3(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823), in t
 >   - (i) directly in connection with goods, the supply of which is subject to section 11(1)(p); and
 >   - (ii) to a recipient who, when the services are performed, is a non-resident and not a registered person; or
 
-.
-
 (2) After [section 11A(3)](../1985/141-goods-and-services-tax-act-1985.md#DLM83012), insert:
 
 > (3B) For the purpose of subsection (1)(k), **outside New Zealand**, for a natural person, includes a minor presence in New Zealand that is not directly in connection with the supply.
@@ -4415,7 +4164,7 @@ In [section 3(2)](../1985/141-goods-and-services-tax-act-1985.md#DLM81823), in t
 
 (2) After [section 20(3L)](../1985/141-goods-and-services-tax-act-1985.md#DLM83479), insert:
 
-> (3LB) Subsection (3LC) applies for the purposes of subsection (3) and despite subsection (3L), when a non-resident person who is registered under section 54B has paid tax under section 12(1) in relation to the importation of goods. However, subsection (3LC) does not apply if the non-resident person––
+> (3LB) Subsection (3LC) applies for the purposes of subsection (3) and despite subsection (3L), when a non-resident person who is registered under section 54B has paid tax under section 12(1) in relation to the importation of goods. However, subsection (3LC) does not apply if the non-resident person—
 >
 > - (a) is the person in New Zealand who receives the goods; and
 > - (b) is not delivering the goods to another person in New Zealand.
@@ -4444,9 +4193,7 @@ After [section 21F](../1985/141-goods-and-services-tax-act-1985.md#DLM83944), in
 >
 > (2) If the use changes to total taxable use, the person's adjustment for the adjustment period referred to in subsection (1)(c)(ii) is an amount of input tax calculated using the formula—
 >
-> |  |
-> | --- |
-> | full input tax deduction − actual deduction. |
+> full input tax deduction − actual deduction.
 >
 > (3) In the formula,—
 >
@@ -4576,8 +4323,6 @@ see section 2(6)-Treated as coming into force on 1 April 2005: sections 197, 199
 >   - (i) receive any income of the company for the accounting period in which the time falls; or
 >   - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
 
-.
-
 (2) Replace [section EX 5(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) with:
 
 > - (d) a right to—
@@ -4595,8 +4340,6 @@ see section 2(6)-Treated as coming into force on 1 April 2005: sections 197, 199
 > - (c) a right to—
 >   - (i) receive any income of the company for the accounting period in which the time falls; or
 >   - (ii) have the income of the company for the accounting period in which the time falls dealt with in their interest or on their behalf:
-
-.
 
 (2) Replace [section EX 9(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) with:
 
@@ -4616,8 +4359,6 @@ see section 2(6)-Treated as coming into force on 1 April 2005: sections 197, 199
 >   - (i) the person incurs in acquiring or increasing the interest:
 >   - (ii) another person incurs on behalf of the person referred to in subparagraph (i) in relation to the interest:
 
-.
-
 (2) Subsection (1) applies for the 2005–06 and later income years.
 
 <a id="DLM5736322"></a>
@@ -4627,8 +4368,6 @@ see section 2(6)-Treated as coming into force on 1 April 2005: sections 197, 199
 (1) In [section OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), in the definition of **hire purchase agreement**, replace paragraph (a) with:
 
 > - (a) an agreement under which goods are let or hired with an option to purchase, however the agreement describes the payments; and
-
-.
 
 (2) Subsection (1) applies for the 2005–06 and later income years. However, subsection (1) does not apply to a person in relation to a tax position taken by them—
 
@@ -4753,23 +4492,23 @@ In [section 142](../1991/142-child-support-act-1991.md#DLM256508), replace “cu
 | [DG 17](../2007/97-income-tax-act-2007.md#DLM5494570) | Replace “remaining $3,000” with “remaining $9,000”. |
 | [DG 18](../2007/97-income-tax-act-2007.md#DLM5494576) | Replace “($7,500 x 50%)” with “($7,000 x 50%)”. |
 | [DG 19](../2007/97-income-tax-act-2007.md#DLM5494581) | Replace the example, other than the heading, with “In the following income year, Aircraft Ltd has calculated an outstanding profit balance of $16,000. Section DG 19 does not apply to Parent Ltd or Hamish because they have no previously quarantined interest expenditure. However, the section does apply to Alisa because she has $4,500 of quarantined interest expenditure from the previous year. Because Parent Ltd does not have any current year expenditure, Alisa's share of the outstanding profit balance of Parent Ltd is $8,000 ($16,000 x 50%).Alisa's current year apportioned interest expenditure is $7,000, calculated under section DG 14. Alisa is allowed a deduction for all her current year expenditure and also a deduction for $1,000 of previously quarantined expenditure ($8,000 – $7,000). Her remaining quarantined expenditure is $3,500 ($4,500 – $1,000).” |
-| [DZ 21](../2007/97-income-tax-act-2007.md#DLM5494590) | Replace “Boat Co has a boat on 31 March 2013 which meets the various requirements set out in subpart DG.” with “On 31 March 2013, Boat Co has a boat with an acquisition cost of $85,000. The boat meets the various requirements set out in subpart DG.” |
-| [DZ 21](../2007/97-income-tax-act-2007.md#DLM5494590) | Replace “and Michelle is treated as acquiring it for $55,000” with “and Michelle is treated as acquiring it for $85,000, and having been allowed a deduction of $30,000 for depreciation loss in past income years”. |
+| [DZ 21](../2007/97-income-tax-act-2007.md#DLM5498070) | Replace “Boat Co has a boat on 31 March 2013 which meets the various requirements set out in subpart DG.” with “On 31 March 2013, Boat Co has a boat with an acquisition cost of $85,000. The boat meets the various requirements set out in subpart DG.” |
+| [DZ 21](../2007/97-income-tax-act-2007.md#DLM5498070) | Replace “and Michelle is treated as acquiring it for $55,000” with “and Michelle is treated as acquiring it for $85,000, and having been allowed a deduction of $30,000 for depreciation loss in past income years”. |
 
-**Legislative history**
+**Reprints notes**
 
-2013-11-22 Introduction (Bill 176–1)
+### 1 General
 
-2013-12-10 First reading and referral to Finance and Expenditure Committee
+This is a reprint of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2014-04-14 Reported from Finance and Expenditure Committee (Bill 176–2)
+### 2 Legal status
 
-2014-05-27 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2014-06-17 Committee of the whole House
+### 3 Editorial and format changes
 
-2014-06-19 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2014-06-30 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Inland Revenue Department.
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 298](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569791) and [299](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392031)
