@@ -2,24 +2,24 @@
 title: "Housing Act 1955"
 work: "act/public/1955/51"
 number: "1955 No 51"
-assent: "1955-10-21"
+assent: "1955-10-20"
 ---
 
 <a id="DLM291039"></a>
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 25 February 2016
 
 **Assent:** 21 October 1955
 
 **Commencement:** 21 October 1955
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
@@ -55,6 +55,8 @@ This Act may be cited as the Housing Act 1955.
 
 **Minister** means the Minister of Housing
 
+**Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Act
+
 **owner**, in relation to any land in respect of which there is registered an easement certificate issued under [section 25](#DLM291318), means the person (including the Crown) for the time being entitled to the rack rent thereof or who would be so entitled if the land were let at a rack rent; and does not include the Crown in any case where any agreement for sale or licence to occupy under [section 16](#DLM291099) or [section 17](#DLM291301) is for the time being in force in respect of the land
 
 **pipeline** means any system of pipes for the passage or disposal of water or storm water or sewage; and includes a septic tank system and a communal water supply system
@@ -81,6 +83,31 @@ Reference to any motorway, road, street, access way, or service lane shall be de
 - Section 2(1) **Corporation**: amended, on 1 July 2001, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 2(1) **district**: inserted, on 1 April 1980, by [section 8(3)](../1979/59-local-government-amendment-act-1979.md#DLM34672) of the Local Government Amendment Act 1979 (1979 No 59).
 - Section 2(1) **local authority**: replaced, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
+- Section 2(1) **Ministry**: inserted, on 25 February 2016, by [section 4](../2016/3-housing-amendment-act-2016.md#DLM6690901) of the Housing Amendment Act 2016 (2016 No 3).
+
+</details>
+
+<a id="DLM6754214"></a>
+
+#### 2A Minister may exclusively administer land declared subject to this section
+
+(1) The Minister may, after notifying the Corporation and by notice in the *Gazette*, declare any State housing land or class of State housing land (including any dwellings, other buildings, and chattels on that land) to be land that is subject to this section (**section 2A land**).
+
+(2) The effect of a declaration is that the Minister, to the exclusion of the Corporation, has and may perform and exercise the functions, powers, and duties of the Corporation under this Act in respect of section 2A land.
+
+(3) However, [sections 32 to 34](#DLM291330) do not apply in respect of section 2A land.
+
+(4) The Corporation is not responsible or liable for the Minister’s performance or exercise of functions, powers, or duties under subsection (2).
+
+(5) A declaration made under subsection (1) is a disallowable instrument but not a legislative instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(6) All amounts payable to the Crown in respect of section 2A land (including all amounts that, if this Act had not been passed, would have been payable into the Housing Account (if any)) must be paid to a Crown Bank Account.
+
+(7) The Ministry must include in its annual report under [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989 a report on the operations in respect of section 2A land for the relevant financial year.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 25 February 2016, by [section 5](../2016/3-housing-amendment-act-2016.md#DLM6516724) of the Housing Amendment Act 2016 (2016 No 3).
 
 </details>
 
@@ -634,14 +661,14 @@ The issue by the Corporation of any certificate which may be registered under [s
 (2) The Corporation shall pay out of the money received pursuant to subsection (1)—
 
 - (a) all necessary expenses which it has to pay for repairing, renovating, rebuilding, and improving any such land, dwellings, buildings, and chattels and keeping them in a fit and proper state:
-- (b) all amounts required for the acquisition of land, dwellings, buildings, and chattels by the Corporation pursuant to Part 1 and for the repair, alteration, enlargement, or improvement thereof:
+- (b) all amounts required for the acquisition of land, dwellings, buildings, and chattels by the Corporation pursuant to [Part 1](#DLM3596000) and for the repair, alteration, enlargement, or improvement thereof:
 - (c) interest and other charges on the capital liability to the Crown in respect of the land and buildings administered by the Corporation:
 - (d) all expenses of or incidental to the administration of this Act, including such remuneration to the Corporation in respect of the administration of this Act as may from time to time be approved by the Minister of Finance:
 - (e) the amount of any loans or payments which under the provisions of any other Act would have been payable out of the Housing Account if this Act had not been passed.
 
 (3) The Corporation shall make such provision as it thinks fit for the depreciation of assets, insurances, reserves, and for such other matters as are in its opinion necessary.
 
-(4) Any money required to carry out works authorized under Part 1 may be paid out of money appropriated by Parliament for the purpose.
+(4) Any money required to carry out works authorized under [Part 1](#DLM3596000) may be paid out of money appropriated by Parliament for the purpose.
 
 (5) Any money required by the Corporation for the purposes of this Act or for the purposes of any other Act directing that money may be paid or loans made for the purposes of housing may be paid by the Minister of Finance to the Corporation out of public money appropriated by Parliament for the purpose.
 
@@ -780,7 +807,7 @@ In respect of the exercise of its functions under this Act the Corporation shall
 
 - (a) prescribing the terms and conditions of agreements for sale of State housing land, including conditions for the rescission of any such agreement:
 - (b) prescribing the conditions subject to which State housing land or buildings thereon may be let or leased:
-- (c) prescribing fees payable on applications for land or buildings under Part 1:
+- (c) prescribing fees payable on applications for land or buildings under [Part 1](#DLM3596000):
 - (d) prescribing or regulating the mode of registration of instruments under [section 18](#DLM291302):
 - (e) empowering the Crown to acquire or construct dwellings for the employees of any Pest Destruction Board constituted under the Agricultural Pest Destruction Act 1967; and prescribing the terms upon which the Crown may sell or lease the dwellings to Pest Destruction Boards, and the terms upon which the provisions of section 17 of the Public Works Amendment Act 1948 may be applied in respect of any such dwelling, and in what circumstances that dwelling may not become a fixture or pass with the land but remain the property of the owner thereof:
 - (f) generally for giving effect to the provisions of this Act.
@@ -967,50 +994,23 @@ In respect of the exercise of its functions under this Act the Corporation shall
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Housing Act 1955. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Housing Act 1955 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Housing Amendment Act 2016](../2016/3-housing-amendment-act-2016.md#DLM6516702) (2016 No 3)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
