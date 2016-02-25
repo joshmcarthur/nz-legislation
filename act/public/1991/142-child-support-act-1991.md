@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 25 February 2016
 
 **Assent:** 18 December 1991
 
@@ -142,7 +142,7 @@ Title
 
 **last relevant tax year** means,—
 
-- (a) in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income, and has no adjustments of the sort referred to in [section 35(1)](#DLM253965), the calendar year ending in that tax year:
+- (a) in a case where a parent's taxable income for the most recent tax year was derived solely from withholding income,  the calendar year ending in that tax year:
 - (b) in any other case, the tax year immediately preceding the most recent tax year
 
 **liable parent** means,—
@@ -186,7 +186,10 @@ Title
 
 **qualifying voluntary agreement** means a voluntary agreement that, under [section 48](#DLM254078), qualifies for acceptance by the Commissioner
 
-**receiving carer** means a carer of a qualifying child who the Commissioner determines under [section 17](#DLM253548) is a receiving carer of the child
+**receiving carer** means—
+
+- (a) a carer of a qualifying child who the Commissioner determines under [section 17](#DLM253548) is a receiving carer of the child; or
+- (b) a person who is entitled to receive child support under [section 58(1)](#DLM254094) or [68(1)](#DLM254300)
 
 **social security benefit** means—
 
@@ -271,6 +274,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **inflation percentage**: replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **last relevant income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **last relevant tax year**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **last relevant tax year** paragraph (a): amended, on 25 February 2016, by [section 4(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **liable parent**: replaced, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **liable spouse**: repealed, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 2(1) **liable spouse or partner**: inserted, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
@@ -287,7 +291,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **proceeding**: amended (with effect on 1 July 1994), on 15 July 1994, by [section 6(1)](../1994/74-child-support-amendment-act-1994.md#DLM332915) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 2(1) **properly made**: replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **qualifying custodian**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 2(1) **receiving carer**: inserted, on 1 April 2015, by [section 5(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 2(1) **receiving carer**: replaced, on 25 February 2016, by [section 4(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **relevant average weekly earnings amount**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **shared custody child**: repealed, on 1 April 2015, by [section 5(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071719) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 2(1) **social security benefit** paragraph (a): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -323,13 +327,15 @@ Subject to [section 186](#DLM257035), this Act shall bind the Crown.
 
 <a id="DLM5151155"></a>
 
-#### 3A Transitional and savings provisions relating to amendments to this Act
+#### 3A Application, transitional, and savings provisions relating to amendments to this Act
 
-[Schedule 1](#DLM5151105) contains transitional and savings provisions (relating to amendments made to this Act on or after 1 April 2015) that affect other provisions of this Act (*see* [section 276](#DLM5151103)).
+[Schedule 1](#DLM5151105) contains application, transitional, and savings provisions (relating to amendments made to this Act on or after 1 April 2015) that affect other provisions of this Act (*see* [section 276](#DLM5151103)).
 
 <details><summary>Amendment history</summary>
 
 - Section 3A: inserted, on 17 April 2013, by [section 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 3A heading: amended (with effect on 1 April 2015), on 25 February 2016, by [section 5(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391519) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 3A: amended (with effect on 1 April 2015), on 25 February 2016, by [section 5(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391519) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 3A: amended (with effect on 17 April 2013), on 27 February 2014, by [section 147](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933108) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -370,7 +376,7 @@ The objects of this Act are—
 
 #### 4A Overview of child support payable under formula assessment
 
-(1) A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child by a liable parent.
+(1) A parent or non-parent carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable for that child.
 
 (2) The Commissioner will then determine the proportion of care that each carer of the child provides, and the income of each parent of the child, and, using that information, will identify the parent or parents who are liable to pay child support, and the carer or carers who are entitled to receive child support, in respect of the child.
 
@@ -383,6 +389,7 @@ The objects of this Act are—
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 1 April 2015, by [section 8](../2013/12-child-support-amendment-act-2013.md#DLM4071754) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 4A: amended, on 25 February 2016, by [section 6](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391520) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -529,7 +536,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 #### 8 Who may apply for formula assessment
 
-(1) Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable by a liable parent in respect of the child, if the applicant is not living with that parent in a marriage, civil union, or de facto relationship.
+(1) Any parent or carer of a qualifying child may apply to the Commissioner for a formula assessment of child support payable in respect of the child.
 
 (2) However, if a qualifying child is a child in respect of whom payments are being made under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989, then, despite subsection (1), the only person who may apply for a formula assessment in relation to the child is either of the following:
 
@@ -539,6 +546,7 @@ that person shall not be a parent of the child for the purposes of this Act.
 <details><summary>Amendment history</summary>
 
 - Section 8: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 8(1): replaced, on 25 February 2016, by [section 7](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391521) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -661,13 +669,42 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (d) the amount payable in respect of each receiving carer; and
 - (e) the date on which the liability of a liable parent to pay child support began or begins.
 
-(2) If, in order to ascertain the matters listed in subsection (1), the Commissioner needs further information from the applicant (such as the name of the other parent), the Commissioner may require the applicant to provide that information and need not take further action with respect to the application until the information is provided.
+(2) If the Commissioner needs further information from the applicant (such as the name of the other parent), the Commissioner may require the applicant to provide that information and need not take further action with respect to the application until the information is provided.
 
 (3) If the Commissioner has already ascertained some or all of the matters listed in subsection (1), the notice under this section may include that information.
+
+(4) The Commissioner’s duty to ascertain the matters listed in subsection (1) is subject to [section 13A](#DLM6759714).
 
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 13(2): amended, on 25 February 2016, by [section 8(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391522) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 13(4): inserted, on 25 February 2016, by [section 8(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391522) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6759714"></a>
+
+#### 13A Cases where formula assessment to be refused
+
+(1) The Commissioner must refuse to make a formula assessment in respect of a qualifying child if subsection (2) or (4) applies.
+
+(2) This subsection applies if the applicant is living with a parent of the child in a marriage, civil union, or de facto relationship.
+
+(3) However, subsection (2) does not apply if—
+
+- (a) the applicant is a parent of the child; and
+- (b) the child has—
+  - (i) a parent with whom the applicant is not living in a marriage, civil union, or de facto relationship; or
+  - (ii) a non-parent carer with whom the applicant is not living in a marriage, civil union, or de facto relationship and who the Commissioner determines is a receiving carer.
+
+(4) This subsection applies if the applicant is a non-parent carer of the child who the Commissioner determines is not a receiving carer.
+
+(5) If the Commissioner refuses to make a formula assessment under this section, the Commissioner must notify the applicant of the refusal (and withdraw any notices given under [section 13](#DLM253540)).
+
+<details><summary>Amendment history</summary>
+
+- Section 13A: inserted, on 25 February 2016, by [section 9](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391523) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -917,12 +954,22 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (b) the day before the date on which the receiving carer ceases to provide at least 35% of ongoing daily care to the child:
 - (c) the day before the date on which the receiving carer starts to live, or resumes living, with the liable parent of the child in a marriage, civil union, or de facto relationship:
 - (d) in any case to which [section 8(2)](#DLM253527) applies, the day before the date on which the carer ceases to be under a duty to make payments under [section 363](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154316) of the Children, Young Persons, and Their Families Act 1989 in respect of the child:
-- (e) the day specified in a notice of election, given under [section 27](#DLM253566), to end the liability of the liable parent to the carer (except that this paragraph does not apply in respect of any carer who is in receipt of a social security benefit):
+- (e) *\[Repealed\]*
 - (f) in a case where a voluntary agreement made in relation to the child between the liable parent and the carer is accepted by the Commissioner, the day before the date on which that voluntary agreement first applies, in accordance with [section 59](#DLM254096).
+
+(4) Subsection (5) applies if the Commissioner accepts an election under [section 27](#DLM253566) to end a formula assessment as it applies in respect of a qualifying child.
+
+(5) A liable parent ceases to be liable to pay child support in respect of the qualifying child under the formula assessment on—
+
+- (a) the day on which the Commissioner received the notice of election; or
+- (b) if the notice of election specified a later day on which the formula assessment as it applies in respect of the qualifying child is to end, that later day.
 
 <details><summary>Amendment history</summary>
 
 - Section 25: replaced, on 1 April 2015, by [section 11](../2013/12-child-support-amendment-act-2013.md#DLM4071778) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 25(3)(e): repealed, on 25 February 2016, by [section 10(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 25(4): inserted, on 25 February 2016, by [section 10(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 25(5): inserted, on 25 February 2016, by [section 10(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -953,22 +1000,48 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 #### 27 Election by receiving carer to end formula assessment
 
-(1) A receiving carer who is not in receipt of a social security benefit may, by notice to the Commissioner (in any form acceptable to the Commissioner), elect that the liability of every liable parent to pay child support to the receiving carer in respect of a child under a formula assessment is to end from a specified future date.
+(1) Where a formula assessment applies in respect of a qualifying child (**child C**), a person may by notice to the Commissioner elect to end the formula assessment as it applies in respect of child C.
 
-(2) The notice must be—
+(2) If a person (**person P**) does so, the Commissioner must accept the election if satisfied that the election qualifies for acceptance (and may refuse to accept the election if not so satisfied) (*see* [section 25(4) and (5)](#DLM253561) for the effect of the Commissioner’s acceptance of the election).
 
-- (a) in the appropriate approved form; and
-- (b) verified as required by the form of notice; and
-- (c) accompanied by such documents (if any) as are required by the form of notice to accompany the notice.
+(3) The election qualifies for acceptance if—
 
-(3) A document that accompanies the notice must also be verified as required by the form of notice.
+- (a) person P is a recognised carer of child C by virtue of subsection (6)(a); and
+- (b) every other recognised carer of child C (if any) agrees to the election.
+
+(4) However, the election does not qualify for acceptance if a recognised carer of child C is, or is expected to be, on the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be),—
+
+- (a) a social security beneficiary by virtue of paragraph (a), (c), or (d) of the definition of social security benefit in section 2(1); or
+- (b) a social security beneficiary by virtue of paragraph (b) of that definition where the unsupported child’s benefit is granted in respect of child C.
+
+(5) In determining whether to accept the election, the Commissioner—
+
+- (a) may act on the basis of any information accompanying the notice of election and any other information in the Commissioner’s possession; and
+- (b) is not required to conduct any enquiries or investigations into the matter.
+
+(6) For the purposes of this section, a **recognised carer of child C** is a person who is either of the following at the time the Commissioner receives the notice of election:
+
+- (a) a receiving carer of child C under the formula assessment:
+- (b) a parent of child C who is not a receiving carer of child C under the formula assessment but who provides at least 28% of ongoing daily care to child C.
+
+(7) The Commissioner’s acceptance of the election is final, unless overturned in accordance with subsection (8) or (9).
+
+(8) The acceptance may be overturned, wholly on the basis of information in the Commissioner’s possession at the time of the acceptance,—
+
+- (a) under Part 6, on an objection to the acceptance made under [section 90(1)(bb)](#DLM255121); or
+- (b) under Part 7, on an appeal against the Commissioner’s disallowance of an objection to the acceptance made under [section 90(1)(bb)](#DLM255121).
+
+(9) The Commissioner may overturn the acceptance if a person whom the Commissioner regarded as being a recognised carer of child C when accepting the election is a social security beneficiary of the kind referred to in subsection (4)(a) or (b) on the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be).
+
+(10) Without affecting the acceptance, subsequent changes may be made to the receiving carers or liable parents, or to their entitlements or liabilities, under the formula assessment in respect of times before the day referred to in [section 25(5)(a) or (b)](#DLM253561) (as the case may be) (and the acceptance does not prevent a person applying for a new formula assessment in respect of child C).
+
+(11) A notice of election must be given using an approved form or given in another way approved by the Commissioner.
 
 Child Support (Assessment) Act 1989 s 151 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 27 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 27(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 27: replaced, on 25 February 2016, by [section 11](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391526) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1099,14 +1172,16 @@ where—
 
 #### 32 Minimum annual rate of child support
 
-If, after assessing the annual amount of child support payable by a liable parent in respect of each of his or her qualifying children, the Commissioner determines that the total amount payable by the parent is less than the minimum annual rate referred to in [section 72(1)(a)](#DLM254334), the Commissioner must, despite [sections 30](#DLM253914) and [31(2)](#DLM253955),—
+If, after assessing the annual amount of child support payable under a formula assessment by a liable parent in respect of each of his or her qualifying children, the Commissioner determines that the total amount payable by the parent is less than the minimum annual rate referred to in [section 72(1)(a)](#DLM254334), the Commissioner must, despite [sections 30](#DLM253914) and [31(2)](#DLM253955),—
 
 - (a) assess the parent's annual rate of child support as the minimum annual rate referred to in [section 72(1)(a)](#DLM254334); and
-- (b) determine the proportion of that minimum annual rate of child support that is payable in respect of each receiving carer, on the basis of the number of qualifying children of the liable parent that each carer provides care for.
+- (b) determine the proportion of that minimum annual rate of child support that is payable in respect of each receiving carer, on the basis of the number of the liable parent’s qualifying children in respect of whom a formula assessment applies that each receiving carer provides care for.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 32: amended, on 25 February 2016, by [section 12(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391531) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 32(b): amended, on 25 February 2016, by [section 12(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391531) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1134,7 +1209,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 #### 34 Child support income amount
 
-(1) A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted taxable income (determined under [section 35](#DLM253965)) for the relevant tax year minus each of the following:
+(1) A parent's **child support income amount** for a child support year in relation to a child is the person's adjusted taxable income (determined under [section 35](#DLM253965)) for the child support year minus each of the following:
 
 - (a) the person's living allowance (as determined under [section 35A](#DLM6438917)) for the child support year:
 - (b) the sum of any dependent child allowances to which the person is entitled under [section 35B](#DLM6438927) for the child support year:
@@ -1150,6 +1225,7 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 <details><summary>Amendment history</summary>
 
 - Section 34: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 34(1): amended, on 25 February 2016, by [section 13](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391532) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1157,33 +1233,38 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 #### 35 Adjusted taxable income
 
-(1) A person's **adjusted taxable income** for a child support year is the person's taxable income for the relevant tax year adjusted by the adjustments (if any) that would be made to the person's taxable income to determine the person's family scheme income under [subpart MB](../2007/97-income-tax-act-2007.md#DLM1518453) of the Income Tax Act 2007, except that the following are not to be treated as being part of the person's family scheme income for this purpose:
+(1) A person’s **adjusted taxable income** for a child support year is—
 
-- (a) income that is exempt income under [section CW 32](../2007/97-income-tax-act-2007.md#DLM1513238) of the Income Tax Act 2007 (child support and spousal maintenance):
-- (b) income referred to in [section MB 11](../2007/97-income-tax-act-2007.md#DLM3661995) of the Income Tax Act 2007 (income derived by dependent children):
-- (c) income referred to in [section MB 12](../2007/97-income-tax-act-2007.md#DLM3661997) of the Income Tax Act 2007 (non-residents' foreign-sourced income of the person's spouse or partner).
+- (a) the person’s income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year, the person’s taxable income was derived solely from withholding income; or
+- (b) if paragraph (a) does not apply, the person’s taxable income in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year.
 
-(2) However, for the purposes of an assessment of child support for the child support year commencing 1 April 2015 only, the adjustments referred to in subsection (1) must not be applied to a person's taxable income.
+(2) *\[Repealed\]*
 
-(3) A person's taxable income must be taken to be their income from employment for the calendar year immediately preceding the start of the child support year if, in the most recent tax year,—
+(3) *\[Repealed\]*
 
-- (a) the person's taxable income was derived solely from withholding income; and
-- (b) no adjustments of the sort referred to in subsection (1) are made.
+(4) *\[Repealed\]*
 
-(4) If subsection (3) does not apply, a person's taxable income for a child support year must be taken to be their taxable income in the tax year immediately preceding the most recent tax year, inflated by the inflation percentage for the child support year.
-
-(5) The adjustments under subsection (1) that must be applied are those that applied in the tax year immediately preceding the most recent tax year.
+(5) *\[Repealed\]*
 
 (6) If a person's taxable income for a tax year has not been assessed, the Commissioner must determine the person's taxable income,—
 
 - (a) if an income statement has been issued, on that basis; and
 - (b) in any other case, on the basis of the income and any other particulars known to the Commissioner.
 
-(7) Subsections (3) to (6) are subject to [sections 38 to 39A](#DLM253981).
+(7) This section is subject to—
+
+- (a) [sections 38 to 39A](#DLM253981) (which relate to ascertaining taxable income, etc); and
+- (b) [sections 40AA to 44A](#DLM6438961) (which permit elections for adjusted taxable income to be assessed using estimated taxable income).
 
 <details><summary>Amendment history</summary>
 
 - Section 35: replaced, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 35(1): replaced, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(2): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(3): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(4): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(5): repealed, on 25 February 2016, by [section 14(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35(7): replaced, on 25 February 2016, by [section 14(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1198,9 +1279,9 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 
 (2) The amount of living allowance is as follows:
 
-- (a) for every person other than a person identified in paragraph (b) or (c), the amount specified in [Schedule 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 as the amount of domestic purposes benefit payable to a beneficiary with 1 or more dependent children:
-- (b) for a person who has been granted a domestic purposes benefit at the rate payable to a single beneficiary with 1 or more dependent children, under [section 27G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (domestic purposes benefit for care at home of the sick or infirm), the amount specified in [Schedule 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act for that benefit type:
-- (c) for a person who has been granted an invalid's benefit at the rate payable to a single beneficiary with 1 or more dependent children, under section 40 of the Social Security Act 1964, the amount specified in [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act for that benefit type.
+- (a) for every person other than a person identified in paragraph (b), the rate set out in clause 1 of [Schedule 3A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 (ignoring the reference to Income Test 1):
+- (b) for a person granted a supported living payment under [section 40B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) or [40D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 who is, for the purposes of that benefit, a single beneficiary with 1 or more dependent children, the rate set out in clause 1(c) of [Schedule 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act (ignoring the reference to Income Test 1).
+- (c) *\[Repealed\]*
 
 (3) The version of the appropriate schedule of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) that applies in a child support year is the version in force on 1 January in the immediately preceding child support year.
 
@@ -1209,6 +1290,9 @@ A parent's **income percentage**, in relation to a qualifying child, is the perc
 <details><summary>Amendment history</summary>
 
 - Section 35A: inserted, on 1 April 2015, by [section 12](../2013/12-child-support-amendment-act-2013.md#DLM4071781) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 35A(2)(a): replaced (with effect on 1 April 2015), on 25 February 2016, by [section 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35A(2)(b): replaced (with effect on 1 April 2015), on 25 February 2016, by [section 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 35A(2)(c): repealed (with effect on 1 April 2015), on 25 February 2016, by [section 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1512,12 +1596,14 @@ Child Support (Assessment) Act 1989 s 58 (Aust)
 (3) Without limiting the generality of subsection (2), those modifications include modifications so that—
 
 - (a) *\[Repealed\]*
-- (b) references to “tax year” and “relevant tax year” are references to income periods of the relevant country that most appropriately correspond to the equivalent New Zealand periods:
+- (b) references to “tax year” and “relevant tax year” are references to—
+  - (i) income periods of the relevant country that most appropriately correspond to the equivalent New Zealand periods; or
+  - (ii) such other periods as the Commissioner considers appropriate in the circumstances:
 - (c) *\[Repealed\]*
-- (d) [section 38](#DLM253981) applies in respect of assessments and amended assessments of taxable income that are made by the government of the relevant country as if made by the Commissioner, if the Commissioner has information as to the assessment or amended assessment:
-- (e) [section 40](#DLM254018) allows for elections to estimate taxable income by a parent outside New Zealand:
-- (f) [section 44](#DLM254043) allows for reconciliations of estimated and actual taxable income derived by a parent outside New Zealand:
-- (g) [section 81](#DLM254387) enables the Commissioner to require the parent to supply a return or estimate of the parent's overseas taxable income.
+- (d) [section 38](#DLM253981) applies in respect of assessments and amended assessments of income that are made by the government of the relevant country as if made by the Commissioner, if the Commissioner has information as to the assessment or amended assessment:
+- (e) [section 40](#DLM254018) allows for elections to estimate income by a parent outside New Zealand:
+- (f) [section 44](#DLM254043) allows for reconciliations of estimated and actual income derived by a parent outside New Zealand:
+- (g) [section 81](#DLM254387) enables the Commissioner to require the parent to supply a return or estimate of the parent's overseas income.
 
 <details><summary>Amendment history</summary>
 
@@ -1525,10 +1611,15 @@ Child Support (Assessment) Act 1989 s 58 (Aust)
 - Section 39A heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 39A(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 39A(3)(a): repealed, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(3)(b): replaced, on 25 February 2016, by [section 16(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391536) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 39A(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 39A(3)(c): repealed, on 24 October 2001 (applying on first day of 2002–03 income year), by [section 262(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116878) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 39A(3)(d): amended, on 25 February 2016, by [section 16(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391536) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 39A(3)(e): amended, on 25 February 2016, by [section 16(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391536) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 39A(3)(e): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(3)(f): amended, on 25 February 2016, by [section 16(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391536) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 39A(3)(f): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 39A(3)(g): amended, on 25 February 2016, by [section 16(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391536) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 39A(3)(g): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -1557,7 +1648,7 @@ where—
 
 *b* is the number of days in the election period
 
-**election** means an election, made by a person under [section 40](#DLM254018), to have the person’s estimated taxable income, instead of their original taxable income, applied for the purpose of calculating the person’s adjusted taxable income for an election period
+**election** means an election, made by a person under [section 40](#DLM254018), to have the person’s estimated taxable income, instead of their income referred to in [section 35(1)(a) or (b)](#DLM253965), applied for the purpose of calculating the person’s adjusted taxable income for an election period
 
 **election period**, in relation to a child support year to which an election relates, means,—
 
@@ -1568,13 +1659,13 @@ where—
 
 **original adjusted taxable income** means the adjusted taxable income that would have been used to assess a person's child support liability during an election period if the person had not made an election
 
-**original taxable income**, in relation to a person and a child support year, means the person's taxable income, plus any relevant inflation percentage, that would have applied to the person if the person had not made an election
-
 **year-to-date income** means a person's taxable income specified in a notice of election given under [section 40](#DLM254018) for the period beginning with the start of a child support year and ending with the end of the month immediately preceding the month in which the notice of an election is given.
 
 <details><summary>Amendment history</summary>
 
 - Section 40AA: inserted, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 40AA **election**: amended, on 25 February 2016, by [section 17(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391537) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 40AA **original taxable income**: repealed, on 25 February 2016, by [section 17(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391537) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1590,9 +1681,9 @@ where—
 
 #### 40 Estimated taxable income
 
-(1) Any person may, by notice to the Commissioner given before or during a child support year, elect that the taxable income to be used to assess their adjusted taxable income for an election period relating to that child support year must be the estimated taxable income specified in the notice of election.
+(1) Any person may, by notice to the Commissioner given before or during a child support year, elect that the income to be used to assess their adjusted taxable income for an election period relating to that child support year must be the estimated taxable income specified in the notice of election.
 
-(2) The Commissioner, subject to subsections (4) and (6), must accept an election if the sum of the person's year-to-date income (if any) and the person's estimated taxable income is 85% or less than the person's original taxable income.
+(2) The Commissioner, subject to subsections (4) and (6), must accept an election if the sum of the person's year-to-date income (if any) and the person's estimated taxable income is 85% or less than the person's original adjusted taxable income.
 
 (3) A notice of election must,—
 
@@ -1607,7 +1698,7 @@ where—
 - (b) the person is subject to an order of the court under [section 187](#DLM257040); or
 - (c) the person has made an election within the previous 3 months, and the proposed new election would change the person’s annualised estimated taxable income by $500 or less; or
 - (d) the person made an election in relation to an earlier child support year and was required to provide a return of income under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342) in relation to that year, but, at the time the notice is given under this section, the person is in breach of the requirement to furnish a return of income in respect of that year; or
-- (e) the person's annualised estimated taxable income is more than their original taxable income.
+- (e) the person's annualised estimated taxable income is more than their original adjusted taxable income.
 
 (5) A notice under this section may be given in any form acceptable to the Commissioner, and is to be treated by the Commissioner as having been given in the month in which it was sent or provided by the person making the election, even if it is received by the Commissioner in the following month.
 
@@ -1616,8 +1707,11 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 40(1): amended, on 25 February 2016, by [section 18(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391538) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 40(1): amended, on 1 April 2015, by [section 208(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 40(1): amended, on 1 April 2015, by [section 208(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736329) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 40(2): amended, on 25 February 2016, by [section 18(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391538) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 40(4)(e): amended, on 25 February 2016, by [section 18(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391538) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1625,10 +1719,7 @@ where—
 
 #### 41 Effect of election
 
-(1) If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted taxable income by—
-
-- (a) calculating the person’s annualised estimated taxable income; and
-- (b) adjusting the annualised estimated taxable income by the adjustments referred to in [section 35](#DLM253965), based on the adjustments applying to the tax year immediately preceding the most recent tax year, and applying those adjustments at a uniform daily rate throughout the election period.
+(1) If the Commissioner accepts an election made by a person, the Commissioner must determine the person's adjusted taxable income by calculating the person’s annualised estimated taxable income.
 
 (2) The Commissioner must then adjust any formula assessment applying to the person during the election period and take whatever steps are necessary to ensure that the amount of child support payable per day during the election period reflects the adjusted assessment.
 
@@ -1637,6 +1728,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 41: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 41(1): replaced, on 25 February 2016, by [section 19](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391539) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1651,7 +1743,7 @@ where—
 - (a) if the Commissioner accepts the later election,—
   - (i) the later election takes effect from the start of the month in which the notice of election is given, and [section 41](#DLM254025) applies accordingly; and
   - (ii) the earlier election ceases to have effect on the last day of the previous month:
-- (b) if the Commissioner does not accept the later election because the amount of year-to-date taxable income plus the new estimated taxable income is more than 85% of the person's original taxable income, then the earlier estimate is deemed to be revoked:
+- (b) if the Commissioner does not accept the later election because the amount of year-to-date taxable income plus the new estimated taxable income is more than 85% of the person's original adjusted taxable income, then the earlier estimate is deemed to be revoked:
 - (c) if the Commissioner does not accept the election for any other reason, the earlier estimate remains in effect.
 
 (3) A revocation is of no effect to the extent that it is inconsistent with an income amount order.
@@ -1659,6 +1751,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 42: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 42(2)(b): amended, on 25 February 2016, by [section 20](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391540) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1683,13 +1776,13 @@ where—
 
 #### 44 End-of-year reconciliation
 
-(1) For the purpose of determining whether a person has, or has been, underpaid or overpaid child support in an election period, after the end of the child support year to which an election relates, the Commissioner must complete an assessment for the person based on the income amount determined under subsection (2).
+(1) For the purpose of determining whether a person has, or has been, underpaid or overpaid child support in an election period, after the end of the child support year to which an election relates, the Commissioner must complete an assessment for the person treating the amount determined under subsection (2) as the person’s adjusted taxable income.
 
-(2) The income amount to be used for the assessment is,—
+(2) The amount to be treated as the person’s adjusted taxable income for the purposes of the assessment is,—
 
-- (a) if the actual taxable income earned by the person during the year is equal to or less than the year-to-date income specified in the notice of election, the value of any adjustments made under [section 41(1)(b)](#DLM254025); or
+- (a) if the actual taxable income earned by the person during the year is equal to or less than the year-to-date income specified in the notice of election, nil; or
 - (b) if the actual taxable income earned by the person during the year is more than the year-to-date income specified in the notice of election, the lesser of the following:
-  - (i) the person's actual taxable income earned in the election period (which is the actual taxable income earned in the full year less the year-to-date income specified in a notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual taxable income in the election period**), and adjusted in accordance with [section 41(1)(b)](#DLM254025):
+  - (i) the person's actual taxable income earned in the election period (which is the actual taxable income earned in the full year less the year-to-date income specified in a notice of election), annualised in accordance with the formula in subsection (3) (which gives the **annualised actual taxable income in the election period**):
   - (ii) the person's original adjusted taxable income.
 
 (3) The formula for annualising a person's actual taxable income in an election period is—
@@ -1709,7 +1802,11 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 44: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 44(1): amended, on 25 February 2016, by [section 21(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 44(2): replaced, on 1 April 2015, by [section 209](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736330) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 44(2): amended, on 25 February 2016, by [section 21(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 44(2)(a): amended, on 25 February 2016, by [section 21(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 44(2)(b)(i): amended, on 25 February 2016, by [section 21(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391541) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -1719,7 +1816,7 @@ where—
 
 (1) This section applies if the Commissioner cannot determine the person's actual taxable income during a child support year because the person, having been required to provide a return of income in respect of the tax year that corresponds to the child support year, has failed to provide it within 28 days of the requirement to provide it.
 
-(2) Where this section applies, the Commissioner must determine that the amount to be used for the purpose of the assessment under [section 44(2)](#DLM254043) is the same as the person’s original adjusted taxable income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
+(2) Where this section applies, the Commissioner must determine that the amount to be treated as the person’s adjusted taxable income for the purpose of the assessment under [section 44(2)](#DLM254043) is the same as the person’s original adjusted taxable income, unless the Commissioner is satisfied that there is reasonable cause for the failure to provide the return of income.
 
 (3) A determination under subsection (2) is final unless, within 28 days after the person receives notification from the Commissioner of the determination, the person—
 
@@ -1731,40 +1828,29 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 44A: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 44A(2): amended, on 25 February 2016, by [section 22](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391542) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
 ### Penalties for underestimation
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed (with effect on 1 April 2015), on 25 February 2016, pursuant to [section 23](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391543) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
 <a id="DLM254058"></a>
 
 #### 45 Penalty if estimated income less than 80% of actual income
 
-(1) A person is liable to a penalty under this section if their year-to-date income (if any) specified in the notice of election plus the estimated taxable income for the election period is less than 80% of—
-
-- (a) their actual taxable income for the child support year; or
-- (b) the amount determined under [section 44A(2)](#DLM254052).
-
-(2) The penalty is 10% of the difference between—
-
-- (a) the annual amount of child support that was assessed under [section 41](#DLM254025) as payable in the election period; and
-- (b) the reconciled annual amount of child support payable in the election period, as determined under [section 44](#DLM254043).
-
-(3) However, no penalty is payable by a receiving parent if the amount that the liable parent pays has been determined under the multi-group cap referred to in [section 31(3)](#DLM253955).
-
-(4) The Commissioner must write off a penalty to which a person is liable under this section, or any part of the penalty, if the Commissioner is satisfied that the person, in relation to an election period in a child support year, has become liable to pay a penalty under this section as the result of the taxable income derived by the person in the child support year being higher than it would otherwise have been by reason of—
-
-- (a) the enactment of any Act amending the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the making of any regulation or Order in Council relating to income tax, during the period commencing on the first day of the last month in that child support year and ending with the due date for payments in respect of that month; or
-- (b) the Commissioner making public, during that period, any ruling in relation to any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and that ruling is different from a ruling previously made public by the Commissioner in relation to that provision; or
-- (c) the adoption by the person of an incorrect interpretation of any provision of this Act or of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), being an interpretation which, although incorrect, is reasonable having regard to the circumstances of the case.
-
-(5) Subject to the other provisions of this Part, the other Parts of this Act apply with respect to any penalty payable under this section as if it were a penalty payable under [section 134](#DLM256023), except that late payment penalties do not apply to penalties imposed under this section.
-
 <details><summary>Amendment history</summary>
 
-- Section 45: replaced, on 1 April 2015, by [section 13](../2013/12-child-support-amendment-act-2013.md#DLM4837610) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 45: repealed (with effect on 1 April 2015), on 25 February 2016, by [section 23](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391543) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM254066"></a>
 
@@ -1887,12 +1973,20 @@ shall not qualify for acceptance by the Commissioner under this Act unless the a
 
 <a id="DLM254081"></a>
 
-#### 51 Exception in respect of child support voluntary agreement where formula assessment in force
+#### 51 Exception in respect of child support voluntary agreement where formula assessment applies
 
 Any voluntary agreement for child support shall not qualify for acceptance by the Commissioner under this Act if—
 
-- (a) a formula assessment of child support is in force requiring one party to the agreement to pay child support to the other in respect of the child; and
-- (b) the application to accept the voluntary agreement is not accompanied by an election made by the payee under [section 27](#DLM253566).
+- (a) a formula assessment of child support applies in respect of the child; and
+- (b) the Commissioner has not accepted an election under [section 27](#DLM253566) to end the formula assessment as it applies in respect of the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 51 heading: amended, on 25 February 2016, by [section 24(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391544) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 51(a): amended, on 25 February 2016, by [section 24(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391544) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 51(b): replaced, on 25 February 2016, by [section 24(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391544) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM254082"></a>
 
@@ -2658,7 +2752,9 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
   - (ii) the respective amounts payable in respect of different receiving carers; and
 - (c) at the beginning of each later child support year.
 
-(2) The notice of assessment must set out, as a minimum, the relevant matters identified in [section 88A](#DLM6439542), but in no case may a notice of assessment reveal any more detail about another person who is a parent or carer than the person's name (subject to subsection (5)) and, in relation to a qualifying child, the person's proportion of care and care cost percentage.
+(2) As a minimum, the notice of assessment must set out, in relation to each qualifying child to whom the notice relates, the matters identified in section 88A so far as they are relevant to the assessment as it applies in respect of the child.
+
+(2A) However, in no case may a notice of assessment reveal any more detail about another person who is a parent or carer than the person’s name (subject to subsection (5)) and, in relation to a qualifying child, the person’s proportion of care and care cost percentage.
 
 (3) Without limiting subsection (2), the notice of assessment must contain sufficient information to enable the recipient to exercise his or her rights to object under [section 90](#DLM255121) or [91](#DLM255129).
 
@@ -2676,6 +2772,8 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 88: replaced, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 88(2): replaced, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88(2A): inserted, on 25 February 2016, by [section 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -2683,35 +2781,35 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 
 #### 88A Details in notices of assessments
 
-(1) A notice of assessment given to a liable parent must set out all of the following that are applicable in relation to each qualifying child to whom the notice relates:
+(1) The matters referred to in [section 88(2)](#DLM254708) for a notice of assessment given to a liable parent are as follows:
 
 - (a) the child's first names and date of birth:
 - (b) the names of the child's other parent (subject to [section 88(5)](#DLM254708)):
 - (c) the names of any non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708)):
 - (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the liable parent provides to the child:
 - (e) the care cost percentage of the liable parent in relation to the child, as determined under [section 16](#DLM253547):
-- (f) the liable parent's adjusted taxable income:
-- (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the liable parent and the amount of the dependent child allowance for each dependent child:
+- (f) the liable parent's adjusted taxable income or such other details as the Commissioner considers appropriate of any income of the liable parent taken into account in making the assessment:
+- (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the liable parent and the sum of any dependent child allowances to which the liable parent is entitled:
 - (h) the amount of any multi-group allowance to which the liable parent is entitled:
 - (i) the liable parent's child support income amount in relation to the child:
 - (j) the combined child support income amounts of the liable parent and the child's other parent, in relation to the child:
 - (k) the liable parent's income percentage in relation to the child.
 
-(2) A notice of assessment given to a parent of a child who is a receiving carer must set out all of the following that are applicable in relation to each qualifying child to whom the notice relates:
+(2) The matters referred to in [section 88(2)](#DLM254708) for a notice of assessment given to a parent of a child who is a receiving carer are as follows:
 
 - (a) the child's first names and date of birth:
 - (b) the names of the child's liable parent or parents, and of any other parents (subject to [section 88(5)](#DLM254708)):
 - (c) the names of any non-parent receiving carers of the child (subject to [section 88(5)](#DLM254708):
 - (d) the proportion of ongoing daily care that the Commissioner has established (under [section 14](#DLM253542)) that the parent provides to the child:
 - (e) the care cost percentage of the parent in relation to the child, as determined under [section 16](#DLM253547):
-- (f) the parent's adjusted taxable income:
-- (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the parent and the amount of the dependent child allowance for each dependent child:
+- (f) the parent's adjusted taxable income or such other details as the Commissioner considers appropriate of any income of the parent taken into account in making the assessment:
+- (g) the first names and date of birth of every dependent child (as defined in [section 35B(3)](#DLM6438927)) of the parent and the sum of any dependent child allowances to which the parent is entitled:
 - (h) the amount of any multi-group allowance to which the parent is entitled:
 - (i) the parent's child support income amount in relation to the child:
 - (j) the combined child support income amounts of the parent and all the child's other parents in relation to the child:
 - (k) the parent's income percentage in relation to the child.
 
-(3) A notice of assessment given under this section to a non-parent receiving carer of a child must set out all of the following that are applicable in relation to each qualifying child to whom the notice relates:
+(3) The matters referred to in [section 88(2)](#DLM254708) for a notice of assessment given to a non-parent receiving carer of a child are as follows:
 
 - (a) the child's first names and date of birth:
 - (b) the names of the child's liable parent or parents, and any other parent (subject to [section 88(5)](#DLM254708)):
@@ -2724,6 +2822,13 @@ Child Support (Assessment) Act 1989 s 75 (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 88A: inserted, on 1 April 2015, by [section 17](../2013/12-child-support-amendment-act-2013.md#DLM4071829) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 88A(1): amended, on 25 February 2016, by [section 26(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(1)(f): amended, on 25 February 2016, by [section 26(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(1)(g): amended, on 25 February 2016, by [section 26(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(2): amended, on 25 February 2016, by [section 26(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(2)(f): amended, on 25 February 2016, by [section 26(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(2)(g): amended, on 25 February 2016, by [section 26(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 88A(3): amended, on 25 February 2016, by [section 26(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -3143,9 +3248,12 @@ In this Part, unless the context otherwise requires,—
 
 (3) The parties to the application are the liable person and the payee.
 
+(4) The determinations that the Commissioner may make under this subpart are not limited by the terms of the application.
+
 <details><summary>Amendment history</summary>
 
 - Section 89L: inserted, on 26 September 2006, by [section 17(1)](../2006/42-child-support-amendment-act-2006.md#DLM380694) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 89L(4): inserted, on 25 February 2016, by [section 27](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391547) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -3599,9 +3707,11 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 - (a) a decision to make, or refuse to make, a formula assessment of child support:
 - (b) a decision under [section 14](#DLM253542) establishing the proportion of ongoing daily care that a carer provides to a qualifying child:
 - (ba) a decision as to whether a particular child is or is not a dependent child of a person:
+- (bb) a decision to accept an election under [section 27](#DLM253566):
+- (bc) a decision not to accept an election under [section 27](#DLM253566) (including a decision to overturn the acceptance of an election under section 27(9)):
 - (c) a decision not to accept an election made under [section 40](#DLM254018):
 - (ca) a decision under [section 44A](#DLM254052) to reconcile estimated income where no return of income is furnished under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) and the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342):
-- (d) a decision that a penalty has been imposed by operation of [section 45](#DLM254058) or [134](#DLM256023):
+- (d) a decision that a penalty has been imposed by operation of section [134](#DLM256023):
 - (e) *\[Repealed\]*
 - (f) a decision under [section 57(1)](#DLM254093) to accept an application for acceptance of an agreement:
 - (g) a decision under [section 57(2)](#DLM254093) to refuse to accept an application for acceptance of an agreement:
@@ -3619,9 +3729,12 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 - Section 90(1)(a): replaced, on 1 April 2015, by [section 20(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 90(1)(b): replaced, on 1 April 2015, by [section 20(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 90(1)(ba): inserted, on 1 April 2015, by [section 20(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 90(1)(bb): inserted, on 25 February 2016, by [section 28(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 90(1)(bc): inserted, on 25 February 2016, by [section 28(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 90(1)(ca): inserted, on 24 July 1999, by [section 23](../1999/81-child-support-amendment-act-1999.md#DLM31252) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 90(1)(ca): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90(1)(d): replaced, on 1 April 2015, by [section 20(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 90(1)(d): amended, on 25 February 2016 (with effect on 1 April 2015), by [section 28(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 90(1)(e): repealed, on 24 July 1999, by [section 17(2)](../1999/81-child-support-amendment-act-1999.md#DLM31246) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 90(1)(ha): inserted, on 1 April 2015, by [section 20(3)](../2013/12-child-support-amendment-act-2013.md#DLM4071835) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 90(1)(i): amended, on 26 September 2006, by [section 18](../2006/42-child-support-amendment-act-2006.md#DLM380968) of the Child Support Amendment Act 2006 (2006 No 42).
@@ -3633,23 +3746,32 @@ A person to whom an exemption has been granted in respect of a part or parts of 
 
 #### 91 Objections to assessments
 
-(1) An objection to an assessment may be made on any or all of the following grounds, but on no other ground:
+(1) An objection to an assessment, other than an amended assessment, may be made on any or all of the following grounds, but on no other ground:
 
 - (a) *\[Repealed\]*
 - (b) that the annual or monthly rate of financial support specified in the assessment has not been correctly calculated in accordance with this Act; or
 - (c) that the assessment has incorrectly determined the days in relation to which the financial support is payable; or
 - (d) that an annual rate of financial support specified in the assessment is not correctly assessed because the Commissioner has failed to give effect to any provision of this Act in relation to the assessment.
 
-(2) An objection under this section may be made by any person who is affected by the assessment.
+(1A) An objection to an amended assessment may be made on any or all of the grounds listed in subsection (1)(b) to (d), but—
 
-(3) Where the assessment objected to under this section is an amended assessment, the person so assessed shall have no further right of objection than that person would have had if the amendment had not been made, except to the extent to which by reason of the amendment a fresh liability in respect of any particular is imposed on that person or an existing liability in respect of any particular is increased.
+- (a) on no other ground; and
+- (b) only if the matters covered by the objection are attributable to the amendment of the assessment.
+
+(2) An objection under this section may be made by any person to whom the Commissioner is required to give notice of the assessment under [section 88](#DLM254708) or [89](#DLM254710).
+
+(3) *\[Repealed\]*
 
 1976 No 65 s 30
 
 <details><summary>Amendment history</summary>
 
+- Section 91(1): amended, on 25 February 2016, by [section 29(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391549) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 91(1)(a): repealed, on 1 April 2015, by [section 21(1)](../2013/12-child-support-amendment-act-2013.md#DLM4071836) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 91(1A): inserted, on 25 February 2016, by [section 29(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391549) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 91(2): replaced, on 1 April 2015, by [section 21(2)](../2013/12-child-support-amendment-act-2013.md#DLM4071836) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 91(2): amended, on 25 February 2016, by [section 29(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391549) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 91(3): repealed, on 25 February 2016, by [section 29(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391549) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -3800,9 +3922,10 @@ the Commissioner may make the determination.
 (2) For the purposes of subsection (1)(b)(i),—
 
 - (a) the grounds for departure are the same as the grounds for departure set out in [section 105(2)](#DLM255350); and
-- (b) [section 105(2)(b)(i)](#DLM255350) has effect subject to section 105(3).
+- (b) [section 105(2)(b)(i)](#DLM255350) has effect subject to section 105(3); and
+- (c) [section 105(2)(d)](#DLM255350) has effect subject to section 105(3D).
 
-(3) Subsections (4) to (6) of [section 105](#DLM255350) apply to the Commissioner in the exercise of his or her powers under this section as if—
+(3) Subsections (3C) and (4) to (6) of [section 105](#DLM255350) apply to the Commissioner in the exercise of his or her powers under this section as if—
 
 - (a) any reference in those subsections to the court were a reference to the Commissioner; and
 - (b) any reference to an order were a reference to a determination.
@@ -3813,6 +3936,9 @@ Child Support (Assessment) Act 1989 s 98C (Aust); Child Support Legislation Amen
 
 - Section 96C: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
 - Section 96C(1)(b)(ii)(A): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96C(2)(b): amended, on 25 February 2016, by [section 30(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391550) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96C(2)(c): inserted, on 25 February 2016, by [section 30(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391550) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96C(3): amended, on 25 February 2016, by [section 30(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391550) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -3824,8 +3950,11 @@ Child Support (Assessment) Act 1989 s 98C (Aust); Child Support Legislation Amen
 
 - (a) [section 98](#DLM255320) (which sets the minimum liability in respect of child support):
 - (b) [section 106(2) to (4)](#DLM255352) (which relate to the orders that may be made):
+- (ba) [section 106A](#DLM255352) (further provision on orders for re-establishment costs situations if income increases):
 - (c) [section 107](#DLM255357) (which relates to implementation of orders):
 - (d) [section 119(1)(a)](#DLM255385) (which relates to the cessation of orders).
+
+(1A) The determinations that the Commissioner may make under subsection (1) are not limited by the terms of the application under [section 96B](#DLM255143).
 
 (2) The Commissioner shall give each party, in writing, the reasons for making the determination (including the reasons for which the Commissioner is satisfied as required by [section 105(1)](#DLM255350)).
 
@@ -3836,7 +3965,9 @@ Child Support (Assessment) Act 1989 s 98D (Aust); Child Support Legislation Amen
 <details><summary>Amendment history</summary>
 
 - Section 96D: inserted (with effect on 1 July 1994), on 15 July 1994, by [section 5(1)](../1994/74-child-support-amendment-act-1994.md#DLM332914) of the Child Support Amendment Act 1994 (1994 No 74).
+- Section 96D(1)(ba): inserted, on 25 February 2016, by [section 31(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96D(1)(d): added, on 26 September 2006, by [section 20](../2006/42-child-support-amendment-act-2006.md#DLM380970) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96D(1A): inserted, on 25 February 2016, by [section 31(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96D(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -4274,57 +4405,72 @@ As soon as practicable after the expiry of the period referred to in [section 96
 
 <a id="DLM255195"></a>
 
-#### 96X Commissioner to notify receiving carers and liable parent who is not subject parent
+#### 96X Commissioner to notify receiving carers and liable parent with rights of election under section 96Y
 
 If the Commissioner decides to start proceedings under this Part, the Commissioner must notify the receiving carers and any liable parent who is not the subject parent, in writing, of—
 
 - (a) the Commissioner's decision; and
 - (b) the receiving carer's or liable parent's rights of election under [section 96Y](#DLM255197); and
-- (c) the rights of the subject parent and of any receiving carer or liable parent who elects to become a party under [section 96Y](#DLM255197) to make written representations and receive information in accordance with [section 96Z](#DLM255199).
+- (c) the rights of the subject parent and of any receiving carer or liable parent who has rights of election under [section 96Y](#DLM255197) to make written representations and receive information in accordance with [section 96Z](#DLM255199).
 
 <details><summary>Amendment history</summary>
 
 - Section 96X: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96X heading: amended, on 25 February 2016, by [section 32(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391552) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96X heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96X: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96X(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96X(c): amended, on 25 February 2016, by [section 32(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391552) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96X(c): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
 <a id="DLM255197"></a>
 
-#### 96Y Election by receiving carer or by liable parent who is not subject parent to become party or discontinue proceedings
+#### 96Y Election by receiving carer or by liable parent to become party or discontinue proceedings
 
-(1) Any receiving carer, or any liable parent who is not the subject parent, may elect to become a party to proceedings before the Commissioner under this Part.
+(1) Any relevant person (*see* subsection (8)) may elect to become a party to proceedings before the Commissioner under this Part.
 
-(2) A receiving carer, or a liable parent who is not a subject parent, may elect to discontinue proceedings in relation to a formula assessment of child support that was or will become payable, except that—
+(2) A relevant person may elect to discontinue proceedings in relation to a formula assessment of child support that was or will become payable, except that—
 
 - (a) a receiving carer who was a social security beneficiary during a particular period may not elect to discontinue proceedings in respect of child support that was payable during that period; and
 - (b) a receiving carer who is a social security beneficiary may not elect to discontinue proceedings in respect of child support that will become payable.
 
-(3) If a receiving carer or liable parent makes an election under subsection (1) or (2), the election must be—
+(3) If a relevant person makes an election under subsection (1) or (2), the election must be—
 
 - (a) in writing; and
-- (b) filed with the Commissioner within 14 days after the date on which the Commissioner sends notification to the receiving carer or liable parent under [section 96X](#DLM255195).
+- (b) filed with the Commissioner within 14 days after the date on which the Commissioner sends notification to the relevant person under [section 96X](#DLM255195).
 
-(4) The Commissioner must inform the subject parent of any election made by a receiving carer or by a liable parent who is not the subject parent under this section as soon as practicable after it is filed with the Commissioner.
+(4) The Commissioner must inform the subject parent of any election made by a relevant person under this section as soon as practicable after it is filed with the Commissioner.
 
-(5) A receiving carer or liable parent who is not the subject parent may become a party to proceedings under this Part only in accordance with this section.
+(5) A relevant person may become a party to proceedings under this Part only in accordance with this section.
 
-(6) If a receiving carer or liable parent who is not the subject parent makes an election under subsection (2) to discontinue proceedings in relation to formula assessment of child support that was or will become payable, the Commissioner must discontinue the proceedings that relate to formula assessment of that child support in accordance with the election.
+(6) If a relevant person makes an election under subsection (2) to discontinue proceedings in relation to formula assessment of child support that was or will become payable, the Commissioner must discontinue the proceedings that relate to formula assessment of that child support in accordance with the election.
+
+(7) However, if there is more than 1 relevant person, the Commissioner must not discontinue the proceedings unless each relevant person has elected under subsection (2) to discontinue them.
+
+(8) In this section and [sections 96Z](#DLM255199) and [96ZA](#DLM255301), **relevant person** means—
+
+- (a) a receiving carer who is not the subject parent; or
+- (b) a liable parent who is not the subject parent.
 
 <details><summary>Amendment history</summary>
 
 - Section 96Y: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 96Y heading: amended, on 25 February 2016, by [section 33(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(1): amended, on 25 February 2016, by [section 33(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Y(2): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(2): amended, on 25 February 2016, by [section 33(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(3): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(3)(b): amended, on 25 February 2016, by [section 33(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(4): amended, on 25 February 2016, by [section 33(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Y(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(5): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96Y(6): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Y(5): amended, on 25 February 2016, by [section 33(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(6): amended, on 25 February 2016, by [section 33(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(7): inserted, on 25 February 2016, by [section 33(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 96Y(8): inserted, on 25 February 2016, by [section 33(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -4339,13 +4485,13 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 - (a) made to the Commissioner in a manner specified by the Commissioner; and
 - (b) filed with the Commissioner,—
   - (i) in the case of a subject parent, within 14 days after the date on which the subject parent is sent notification under [section 96W](#DLM255193); and
-  - (ii) in the case of a receiving carer or a liable parent who is not the subject parent, within 14 days after the date on which the receiving carer or a liable parent who is not the subject parent is sent notification under [section 96X](#DLM255195).
+  - (ii) in the case of a relevant person (*see* [section 96Y(8)](#DLM255197)), within 14 days after the date on which the relevant person is sent notification under [section 96X](#DLM255195).
 
-(3) A subject parent is entitled to receive a copy of any written representations (and any accompanying documentation) that the receiving carer or liable parent who is not the subject parent provides to the Commissioner under this section.
+(3) A subject parent is entitled to receive a copy of any written representations (and any accompanying documentation) that a relevant person provides to the Commissioner under this section.
 
-(4) A receiving carer or liable parent who is not the subject parent who elects to become a party in accordance with [section 96Y](#DLM255197) is entitled to receive a copy of any written representations (and any accompanying documentation) that the subject parent provides to the Commissioner under this section if those representations are provided to the Commissioner after the subject parent is sent notification under [section 96W](#DLM255193).
+(4) A relevant person who elects to become a party in accordance with [section 96Y](#DLM255197) is entitled to receive a copy of any written representations (and any accompanying documentation) that the subject parent provides to the Commissioner under this section if those representations are provided to the Commissioner after the subject parent is sent notification under [section 96W](#DLM255193).
 
-(5) For the purposes of this Part, a receiving carer or liable parent who is not the subject parent is not entitled to any information relating to the subject parent that is in the Commissioner's possession other than information that came into the Commissioner's possession in the course of proceedings under this Part after those proceedings are started under [section 96V](#DLM255191).
+(5) For the purposes of this Part, a relevant person is not entitled to any information relating to the subject parent that is in the Commissioner's possession other than information that came into the Commissioner's possession in the course of proceedings under this Part after those proceedings are started under [section 96V](#DLM255191).
 
 <details><summary>Amendment history</summary>
 
@@ -4354,9 +4500,13 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 - Section 96Z(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Z(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 96Z(2)(b)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(2)(b)(ii): replaced, on 25 February 2016, by [section 34(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391555) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Z(2)(b)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(3): amended, on 25 February 2016, by [section 34(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391555) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Z(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(4): amended, on 25 February 2016, by [section 34(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391555) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Z(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96Z(5): amended, on 25 February 2016, by [section 34(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391555) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 96Z(5): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
@@ -4377,7 +4527,7 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 - (a) empowers the Commissioner to compel a party to appear before the Commissioner in the presence of the other party; or
 - (b) applies if the Commissioner refuses to make a determination under [section 96ZC](#DLM255305).
 
-(4) Despite subsection (2), if a receiving carer or liable parent who is not the subject parent who elects to become a party in accordance with [section 96Y](#DLM255197) fails to file any written representations within the prescribed time, the Commissioner may refuse to hear that person.
+(4) Despite subsection (2), if a relevant person (*see* [section 96Y(8)](#DLM255197)) who elects to become a party in accordance with [section 96Y](#DLM255197) fails to file any written representations within the prescribed time, the Commissioner may refuse to hear that person.
 
 (5) Any hearing before the Commissioner, and any enquiry or investigation carried out by the Commissioner, must be carried out as the Commissioner thinks fit and the Commissioner is not bound by any rules of evidence.
 
@@ -4387,7 +4537,7 @@ If the Commissioner decides to start proceedings under this Part, the Commission
 
 - Section 96ZA: inserted, on 26 September 2006, by [section 24](../2006/42-child-support-amendment-act-2006.md#DLM380975) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 96ZA(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 96ZA(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 96ZA(4): amended, on 25 February 2016, by [section 35](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391556) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -4552,7 +4702,7 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 - (a) an order would, but for this section, operate in a child support year so as to reduce the annual rate of child support payable under a formula assessment below the minimum annual rate for that year under [section 72(1)(a)](#DLM254334); and
 - (b) the child support payable is payable under the formula assessment in respect of more than 1 receiving carer.
 
-(2A) When this subsection applies, the annual rate of child support payable in the child support year to each receiving carer is the minimum annual rate under [section 72(1)(a)](#DLM254334) divided between the receiving carers on the basis of the number of qualifying children of the liable parent that each receiving carer provides care for.
+(2A) When this subsection applies, the annual rate of child support payable in the child support year to each receiving carer is the minimum annual rate under [section 72(1)(a)](#DLM254334) divided between the receiving carers on the basis of the number of the liable parent’s qualifying children in respect of whom a formula assessment applies that each receiving carer provides care for.
 
 (3) Subsection (2A) applies notwithstanding—
 
@@ -4564,6 +4714,7 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 - Section 98(1): substituted, on 7 November 2001, by [section 5(2)](../2001/90-child-support-amendment-act-2001.md#DLM119913) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 98(2): replaced, on 1 April 2015, by [section 213(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 98(2A): inserted, on 1 April 2015, by [section 213(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 98(2A): amended, on 25 February 2016, by [section 36](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391557) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 98(3): amended, on 1 April 2015, by [section 213(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736335) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
 </details>
@@ -4572,11 +4723,15 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 #### 99 Declarations in respect of step-parents
 
-(1) A parent or receiving carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
+(1) A parent or carer of a child may apply to a Family Court for a declaration that a specified person is a step-parent of the child.
 
 (2) Any person who wishes to be declared to be a step-parent of a child for the purposes of this Act may apply to a Family Court for a declaration to that effect.
 
-(3) Subject to [section 125](#DLM256006), the parties to the proceeding are the applicant for the declaration under this section and the person whom the application seeks to be declared to be a step-parent of the child.
+(3) Subject to [section 125](#DLM256006), the parties to the proceeding are—
+
+- (a) the applicant for the declaration under this section; and
+- (b) the person whom the application seeks to be declared to be a step-parent of the child (if that person is not the applicant); and
+- (c) any other person who is a parent or carer of the child when the application is made.
 
 (4) In determining whether to grant a declaration that a person is a step-parent of a child, the court shall have regard to the following circumstances:
 
@@ -4592,8 +4747,9 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 <details><summary>Amendment history</summary>
 
+- Section 99(1): amended, on 25 February 2016, by [section 37(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391558) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 99(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 99(3): replaced, on 25 February 2016, by [section 37(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391558) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 99(4)(d): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -4632,7 +4788,7 @@ The Supreme Court, the Court of Appeal, the High Court, District Courts, and Fam
 
 (2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
-(3) Subject to [section 125](#DLM256006), the parties to any appeal against a decision of the Commissioner under [Part 3](#DLM254070) to accept, or to refuse to accept, a voluntary agreement are the objector and the Commissioner.
+(3) Subject to [section 125](#DLM256006), the parties to the appeal are the objector and the Commissioner.
 
 (4) A court hearing such an appeal may make such order as it considers appropriate in relation to the decision to which the appeal relates, including an order confirming or varying the decision.
 
@@ -4644,6 +4800,7 @@ Child Support (Assessment) Act 1989 s 132 (Aust)
 
 - Section 102 heading: amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 102(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 102(3): replaced, on 25 February 2016, by [section 38](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391559) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -4651,25 +4808,25 @@ Child Support (Assessment) Act 1989 s 132 (Aust)
 
 #### 103 Appeals against assessments
 
-(1) Where the Commissioner disallows in whole or in part an objection made under [section 91](#DLM255129) to an assessment, any person affected by the assessment may appeal to a Family Court against the assessment.
+(1) Where the Commissioner disallows in whole or in part an objection made under [section 91](#DLM255129) to an assessment, the objector may appeal to a Family Court against the assessment.
 
 (2) The appeal must be lodged within 2 months after the date upon which notice of disallowance of the objection is given to the objector by or on behalf of the Commissioner.
 
-(3) The parties to the appeal are the person or persons affected by the assessment and the Commissioner.
+(3) Subject to [section 125](#DLM256006), the parties to the appeal are the objector and the Commissioner.
 
 (4) A Family Court hearing an appeal under this section shall make such order correcting the assessment to which the appeal relates as the circumstances require.
 
 (5) When a Family Court makes an order under this section, the Commissioner shall, as soon as practicable, take such action as is necessary to give effect to the decision (whether by amending the assessment or otherwise).
 
-(6) In subsequently making any assessment in relation to the persons concerned, the Commissioner shall act on the basis of the decision of the court to the extent to which it is applicable.
+(6) In subsequently making any assessment in relation to a person affected by the assessment that was objected to, the Commissioner shall act on the basis of the decision of the court to the extent to which it is applicable.
 
 Child Support (Assessment) Act 1989 ss 110, 111 (Aust)
 
 <details><summary>Amendment history</summary>
 
-- Section 103(1): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 103(3): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
-- Section 103(6): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 103(1): amended, on 25 February 2016, by [section 39(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 103(3): replaced, on 25 February 2016, by [section 39(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 103(6): amended, on 25 February 2016, by [section 39(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -4885,9 +5042,23 @@ the court may make the order.
 - (c) that, by virtue of special circumstances, application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because of—
   - (i) the income, earning capacity, property, and financial resources of either parent or the child; or
   - (ii) any payments, and any transfer or settlement of property, previously made (whether under this Act, the [Property (Relationships) Act 1976](../1976/166-matrimonial-property-act-1976.md#DLM440944) or otherwise) by the liable parent or a receiving carer to the child, to a liable parent or a receiving carer, or to any other person for the benefit of the child; or
-  - (iii) an entitlement of the liable parent or receiving carer to the continued occupancy of a property in which the liable parent or receiving carer has a financial interest.
+  - (iii) an entitlement of the liable parent or receiving carer to the continued occupancy of a property in which the liable parent or receiving carer has a financial interest; or.
+
+**Re-establishment costs situation if income increases**
+
+- (d) that the application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of child support to be provided by the liable parent for the child in respect of a child support year because—
+  - (i) the adjusted taxable income of a parent of the child for the child support year includes income from relevant additional work (*see* subsections (3A) to (3C)); and
+  - (ii) some or all of the income from relevant additional work has been used, or will be used, by the parent to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
 
 (3) For the purposes of subsection (2)(b)(i), costs incurred in enabling a parent or receiving carer to have contact with the child are not to be taken to be high unless the total of those costs during a child support year is more than 5% of the adjusted taxable income for the year of the person incurring the costs.
+
+(3A) In subsection (2)(d), **relevant additional work** means work done by the parent during the relevant 3-year period that, in quantity or nature or both, is additional to work that he or she did before the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
+
+(3B) In subsection (3A), **the relevant 3-year period** means the 3-year period starting on the date on which the child’s parents ceased to live together in a marriage, civil union, or de facto relationship.
+
+(3C) For the purpose of calculating that 3-year period, the court may exclude a period or periods of resumed cohabitation with, or each with, the sole or main motive of reconciliation if that period does not exceed, or those periods in aggregate do not exceed, 3 months.
+
+(3D) The ground in subsection (2)(d) applies only in relation to child support in respect of the child support year starting on 1 April 2016 or a later child support year.
 
 (4) In determining whether it would be just and equitable as regards the child, a receiving carer, and the liable parent to make a particular order of the type specified in [section 106](#DLM255352), the court shall have regard to—
 
@@ -4920,8 +5091,15 @@ Child Support (Assessment) Act 1989 s 117 (Aust)
 - Section 105(2)(b)(i): replaced, on 1 April 2015, by [section 25(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)(c)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(2)(c)(ii): amended, on 1 February 2002, by [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570) of the Property (Relationships) Amendment Act 2001 (2001 No 5).
+- Section 105(2)(c)(iii): amended, on 25 February 2016, by [section 40(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(2)(c)(iii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(2)(d) heading: inserted, on 25 February 2016, by [section 40(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(2)(d): inserted, on 25 February 2016, by [section 40(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(3): replaced, on 1 April 2015, by [section 25(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837642) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 105(3A): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(3B): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(3C): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 105(3D): inserted, on 25 February 2016, by [section 40(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391561) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 105(4): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)(f): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 105(4)(g)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
@@ -4959,6 +5137,21 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 
 </details>
 
+<a id="DLM6762124"></a>
+
+#### 106A Further provision on orders for re-establishment costs situations if income increases
+
+The amount that an order under [section 106](#DLM255352) on the ground in [section 105(2)(d)](#DLM255350) excludes, or in effect excludes, from the parent’s adjusted taxable income is not to exceed the lesser of the following:
+
+- (a) so much of the income from relevant additional work as has been used, or will be used, by the parent as referred to in [section 105(2)(d)(ii)](#DLM255350):
+- (b) 30% of the parent’s adjusted taxable income.
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 25 February 2016, by [section 41(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391564) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
 <a id="DLM255357"></a>
 
 #### 107 Implementation of orders
@@ -4972,6 +5165,8 @@ Child Support (Assessment) Act 1989 s 118 (Aust)
 - (a) amend an existing formula assessment in relation to the child, the receiving carer, and the liable parent concerned to reflect that change in such manner as the Commissioner considers appropriate; or
 - (b) in subsequently making a formula assessment in relation to the child, the receiving carer, and the liable parent concerned while the order is in force, act on the basis of the provisions of this Act as modified to reflect the tenor of the order and the change in circumstances that has occurred since the order was made.
 
+(4) Without limiting subsections (1) to (3), the Commissioner may, in taking action under any of those subsections, apply some or all of the provisions of this Act relating to the amount of child support payable in relation to a receiving carer under a formula assessment (for example, [sections 36A to 36C](#DLM6438942)) with the modifications the Commissioner considers necessary to achieve fully the intention of the court’s order.
+
 Child Support (Assessment) Act 1989 s 119 (Aust)
 
 <details><summary>Amendment history</summary>
@@ -4980,6 +5175,7 @@ Child Support (Assessment) Act 1989 s 119 (Aust)
 - Section 107(2): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(3)(a): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 107(3)(b): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 107(4): inserted, on 25 February 2016, by [section 42](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391568) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -5522,9 +5718,24 @@ Any amount of financial support payable under this Act (including any penalty or
 
 <a id="DLM256013"></a>
 
-#### 129 Right to choose payment method
+#### 129 Right to choose voluntary automatic deductions or other payment method
 
-Subject to [section 130](#DLM256014) and [section 131](#DLM256015), any person who becomes liable to pay financial support under this Act shall be entitled to choose the method in which the money so payable is to be paid to the Commissioner.
+(1) Subject to [sections 130](#DLM256014) and [131](#DLM256015), any person who is liable to pay financial support under this Act must pay the money so payable to the Commissioner—
+
+- (a) by way of automatic deduction under [Part 10](#DLM256550) from source deduction payments paid by an employer of the person, if the conditions in subsection (2) are met; or
+- (b) if those conditions are not met, by any other payment method acceptable to the Commissioner.
+
+(2) The conditions are that—
+
+- (a) the person is, or will be, the recipient of source deduction payments from the employer; and
+- (b) the person chooses, in a way acceptable to the Commissioner, for deductions in respect of future payments of financial support to be made from source deduction payments paid by the employer; and
+- (c) the Commissioner does not consider automatic deductions inappropriate in the person’s case.
+
+<details><summary>Amendment history</summary>
+
+- Section 129: replaced, on 25 February 2016, by [section 43](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391569) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM256014"></a>
 
@@ -5533,7 +5744,15 @@ Subject to [section 130](#DLM256014) and [section 131](#DLM256015), any person w
 Where any person makes default in any payment of financial support under this Act,—
 
 - (a) [section 129](#DLM256013) shall cease to apply in respect of that payment and shall not apply in respect of any further payment of financial support required to be made by that person, whether in that child support year or in any future child support year; and
-- (b) that payment, and those further payments, of financial support shall be payable, unless the Commissioner considers it to be inappropriate, by way of automatic deduction under [Part 10](#DLM256550).
+- (b) that payment, and those further payments, of financial support are to be paid—
+  - (i) by way of automatic deduction under [Part 10](#DLM256550); or
+  - (ii) if the Commissioner considers automatic deduction inappropriate in the person’s case, by another payment method acceptable to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(b): replaced, on 25 February 2016, by [section 44](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391571) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM256015"></a>
 
@@ -5612,7 +5831,7 @@ Where any person who is required to pay financial support under this Act is in r
 
 <a id="DLM256026"></a>
 
-#### 135 Interpretation for purposes of sections 135A to 135O
+#### 135 Interpretation for purposes of sections 135AA to 135O
 
 For the purposes of [sections 135A to 135O](#DLM256036), unless the context otherwise requires,—
 
@@ -5625,6 +5844,37 @@ For the purposes of [sections 135A to 135O](#DLM256036), unless the context othe
 <details><summary>Amendment history</summary>
 
 - Section 135: substituted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135 heading: amended, on 25 February 2016, by [section 40(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837627) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+### Sufficient reason for declining to enter into or make payment agreement
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2016, by [section 41](../2013/12-child-support-amendment-act-2013.md#DLM4837628) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6763197"></a>
+
+#### 135AA Non-compliance without reasonable cause with previous payment agreements
+
+(1) The Commissioner may decline to enter into a payment agreement with a liable person solely for the reason that the Commissioner is satisfied on the basis of information available to the Commissioner of both of the following matters:
+
+- (a) that the liable person has not complied with 1 or more earlier payment agreements; and
+- (b) that no reasonable cause existed for the liable person's non-compliance with all or any of those agreements.
+
+(2) This section does not prevent the Commissioner from—
+
+- (a) declining to enter into the agreement for any other reason; or
+- (b) ceasing, because of further information available to the Commissioner, to be satisfied of either or both of those matters.
+
+(3) For the purposes of [section 96](#DLM255137) (which identifies matters with respect to which [Part 6](#DLM255120) does not confer any right of objection), the Commissioner's decision whether to enter into or make a payment agreement is a matter left by this section to the discretion of the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 135AA: inserted, on 25 February 2016, by [section 41](../2013/12-child-support-amendment-act-2013.md#DLM4837628) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -5638,11 +5888,11 @@ For the purposes of [sections 135A to 135O](#DLM256036), unless the context othe
 
 <a id="DLM256036"></a>
 
-#### 135A Application of sections 135B to 135G
+#### 135A Application of sections 135B to 135GA
 
-(1) [Sections 135B to 135G](#DLM256038) apply in relation to a penalty that is payable by a liable person in relation to a financial support debt.
+(1) [Sections 135B to 135GA](#DLM256038) apply in relation to a penalty that is payable by a liable person in relation to a financial support debt.
 
-(2) The Commissioner may grant relief to a liable person on any of the grounds specified in [sections 135B to 135G](#DLM256038) by—
+(2) The Commissioner may grant relief to a liable person on any of the grounds specified in [sections 135B to 135GA](#DLM256038) by—
 
 - (a) writing off the whole or part of a penalty; or
 - (b) if a penalty has been paid, in whole or in part, refunding to the liable person the whole or any part of that penalty that has been paid, with or without the writing off of any part of that penalty that has not been paid.
@@ -5650,6 +5900,9 @@ For the purposes of [sections 135A to 135O](#DLM256036), unless the context othe
 <details><summary>Amendment history</summary>
 
 - Section 135A: substituted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135A heading: amended, on 25 February 2016, by [section 42(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837629) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135A(1): amended, on 25 February 2016, by [section 42(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837629) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135A(2): amended, on 25 February 2016, by [section 42(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837629) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -5742,18 +5995,18 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 
 <a id="DLM256049"></a>
 
-#### 135G Discretionary relief for residual incremental penalty debt
+#### 135G Discretionary relief from payment of incremental penalties
 
 (1) The Commissioner may grant relief to a liable person from the payment of incremental penalties in the manner prescribed by [section 135A](#DLM256036) if—
 
-- (a) the liable person has paid all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
+- (a) the liable person has paid some or all of the financial support debt and initial late payment penalties to which the incremental penalties relate; and
 - (b) the Commissioner is satisfied that recovery of the incremental penalties—
   - (i) would involve an inefficient use of the Commissioner's resources; or
   - (ii) would place the liable person in serious hardship.
 
 (2) Before making a decision under subsection (1)(b), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
 
-(3) In this section,—
+(3) In this section and [sections 135GA](#DLM6763402) and [180A(1)(b)(i)](#DLM257024),—
 
 **serious hardship**, in relation to a liable person,—
 
@@ -5771,6 +6024,35 @@ The Commissioner may grant relief to a liable person in the manner prescribed by
 <details><summary>Amendment history</summary>
 
 - Section 135G: inserted, on 26 September 2006, by [section 32(1)](../2006/42-child-support-amendment-act-2006.md#DLM381307) of the Child Support Amendment Act 2006 (2006 No 42).
+- Section 135G heading: amended, on 25 February 2016, by [section 44(1)](../2013/12-child-support-amendment-act-2013.md#DLM4837631) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135G(1)(a): amended, on 25 February 2016, by [section 44(2)](../2013/12-child-support-amendment-act-2013.md#DLM4837631) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 135G(3): amended, on 25 February 2016, by [section 44(3)](../2013/12-child-support-amendment-act-2013.md#DLM4837631) of the Child Support Amendment Act 2013 (2013 No 12).
+
+</details>
+
+<a id="DLM6763402"></a>
+
+#### 135GA Discretionary relief for residual penalty-only debt
+
+(1) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by [section 135A](#DLM256036) if—
+
+- (a) the liable person has paid, or had written off in accordance with this Act, all of the liable person's financial support debt; and
+- (b) the Commissioner is satisfied that recovery of those penalties would do either or both of the following:
+  - (i) place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)):
+  - (ii) involve an inefficient use of the Commissioner’s resources.
+
+(2) The Commissioner may grant relief to a liable person from the payment of initial late payment penalties or incremental penalties or both in the manner prescribed by [section 135A](#DLM256036) if—
+
+- (a) the Commissioner has under [section 180A](#DLM257024) written off some or all of the benefit component of an amount of child support (as defined in section 180A(2)) that is payable by the liable person to the Crown under this Act; and
+- (b) the Commissioner is satisfied that those penalties relate to, or arise from, some or all of that written-off benefit component, and that recovery of those penalties would do either or both of the following:
+  - (i) place the liable person in serious hardship (as defined in [section 135G(3)](#DLM256049)):
+  - (ii) involve an inefficient use of the Commissioner's resources.
+
+(3) Before making a decision under subsection (1)(b) or (2)(b), the Commissioner must have regard to the matters referred to in [sections 6](../1994/166-tax-administration-act-1994.md#DLM350134) and [6A](../1994/166-tax-administration-act-1994.md#DLM350137) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 135GA: inserted, on 25 February 2016, by [section 45](../1994/166-tax-administration-act-1994.md#DLM351396) of the Child Support Amendment Act 2013 (2013 No 12).
 
 </details>
 
@@ -6470,11 +6752,12 @@ In any case where—
 
 (1) If 2 parents are each to be liable to pay the other an amount of child support, the Commissioner may at any time before both of the amounts of child support concerned become due and payable offset one liability against the other.
 
-(2) However, the Commissioner cannot exercise this power in respect of any liability of a parent in respect of a period if during that period the parent is expected to be a social security beneficiary (as defined in [section 2(1)](#DLM253157)).
+(2) However, the Commissioner cannot exercise this power in respect of any liability of a parent in respect of a period if during that period the other parent is expected to be a social security beneficiary (as defined in [section 2(1)](#DLM253157)).
 
 <details><summary>Amendment history</summary>
 
 - Section 152B: inserted, on 1 April 2015, by [section 28](../2013/12-child-support-amendment-act-2013.md#DLM4071845) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 152B(2): amended, on 25 February 2016, by [section 49](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643901) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -6502,13 +6785,19 @@ In this Part, unless the context otherwise requires,—
 
 #### 154 Deduction notice
 
-(1) Where, in accordance with [section 130](#DLM256014) or [section 131](#DLM256015), financial support is payable by way of automatic deduction, the Commissioner may, for the purpose of collecting that financial support, give a notice to any person—
+(1) The Commissioner may, for the purpose of collecting financial support by way of automatic deduction in accordance with any of [sections 129 to 131](#DLM256013), give a notice to any person—
 
 - (a) specifying the name of the liable person and other particulars of the liable person sufficient to enable the liable person to be identified by that person; and
 - (b) instructing that person to make, in accordance with [section 159](#DLM256571), as from a specified day, a single deduction or periodic deductions of a specified daily, weekly, fortnightly, or monthly amount from any money payable to the liable person by that person; and
 - (c) instructing that person to pay to the Commissioner, in accordance with [section 163](#DLM256575), amounts so deducted.
 
 (2) Every notice under this section shall be given in writing or in any other form to which the person to whom it is directed agrees.
+
+<details><summary>Amendment history</summary>
+
+- Section 154(1): amended, on 25 February 2016, by [section 50](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391572) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM256563"></a>
 
@@ -6588,6 +6877,17 @@ The requirement that the person is to make periodic deductions from any money pa
 
 - (a) a notice of revocation; or
 - (b) a new deduction notice in respect of the liable person.
+
+(3) A person who has chosen under [section 129](#DLM256013) to pay financial support by way of automatic deduction under this Part may at any time choose, in a way acceptable to the Commissioner, to stop automatic deduction.
+
+(4) In that case, the Commissioner must revoke any relevant deduction notice under subsection (2)(a) unless [section 130](#DLM256014) or [131](#DLM256015) applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 158(3): inserted, on 25 February 2016, by [section 51](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391573) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 158(4): inserted, on 25 February 2016, by [section 51](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391573) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM256571"></a>
 
@@ -6956,7 +7256,9 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 (2) This section does not entitle an election to be made in relation to an amount of child support payable to a payee, other than pursuant to a lump sum order made under [section 109](#DLM255362),—
 
 - (a) under subsection (1)(a) or subsection (1)(b), if the payee is or was a social security beneficiary at the time the child support is or was payable; or
-- (b) under subsection (1)(b), if the payee is not a social security beneficiary at the time the child support is payable unless, at the time of making the election, the payee also elects that the liability of the liable parent to pay child support is to end under [section 27](#DLM253566) or [section 64](#DLM254311) or [section 70](#DLM254328).
+- (b) under subsection (1)(b), if the payee is not a social security beneficiary at the time the child support is payable unless, at the time of the making of the election,—
+  - (i) the Commissioner has accepted an election under [section 27](#DLM253566) that covers the liability of the liable parent to pay child support; or
+  - (ii) the payee elects that the liability of the liable parent to pay child support is to end under [section 64](#DLM254311) or [70](#DLM254328).
 
 (3) Where the Commissioner receives an election under subsection (1) that complies with the requirements of this section, the amount of money that is or becomes unpaid and in arrear, to the extent that the payee has elected that the Commissioner not pursue payment,—
 
@@ -6970,6 +7272,7 @@ Subject to [section 180](#DLM257024), no legal action may be taken by a payee in
 
 - Section 180: substituted, on 24 July 1999, by [section 31](../1999/81-child-support-amendment-act-1999.md#DLM31261) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 180(1): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
+- Section 180(2)(b): replaced, on 25 February 2016, by [section 52](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391574) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 180(4): amended, on 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 
 </details>
@@ -8277,7 +8580,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 
 - (a) the communication of such information as is necessary for the purpose of any prosecution under any Act of the Parliament of New Zealand or under the law of any country or territory outside New Zealand, or such information as the Commissioner considers desirable for the purpose of any investigation into any suspected offence being a prosecution or, as the case may be, an investigation in relation to—
   - (i) any threat made by a liable parent against the welfare of any carer of any child of that person or the welfare of that child; or
-  - (ii) any threat made by a liable parent against the welfare of the person to whom the liable parent is required to make payments under this Act; or
+  - (ii) any threat made by a liable spouse or partner against the welfare of the person to whom the liable spouse or partner is required to make payments under this Act; or
   - (iii) any threat made by a liable person against the welfare of an officer of the Inland Revenue Department:
 - (b) the communication, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person of the amount of any such financial support that is in arrear and unpaid by the liable person and the enforcement actions that have been taken or are proposed for the purpose of securing payment of that amount:
 - (ba) the communication from time to time, to the person who, in relation to any liable person and to any financial support payable by the liable person under this Act, is the payee, of such information as the Commissioner considers desirable for the purpose of informing that person, in relation to any period, of the amount of any such financial support that has been paid by the liable person for or during that period, and the date or dates on which the payment or payments have been made:
@@ -8341,6 +8644,7 @@ Every question of fact arising in any proceeding under this Act (not being crimi
 - Section 240(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
 - Section 240(2)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 240(2)(a)(i): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 240(2)(a)(ii): amended, on 25 February 2016, by [section 53](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391575) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 240(2)(a)(ii): amended, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 240(2)(a)(ii): amended, of 26 April 2005, by [section 3](../2005/6-child-support-amendment-act-2005.md#DLM335005) of the Child Support Amendment Act 2005 (2005 No 6).
 - Section 240(2)(ba): inserted, on 1 February 1999, by [section 80](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -8875,27 +9179,48 @@ the repealed provision shall be deemed to continue in effect for the purpose of 
 
 <a id="DLM5151103"></a>
 
-#### 276 Transitional and savings provisions relating to amendments to Act
+#### 276 Application, transitional, and savings provisions relating to amendments to Act
 
-The transitional and savings provisions set out in [Schedule 1](#DLM5151105), which relate to amendments to this Act that come into force on and after 1 April 2015, have effect for the purposes of this Act.
+(1) The application, transitional, and savings provisions set out in [Schedule 1](#DLM5151105), which relate to amendments to this Act that come into force on and after 1 April 2015, have effect for the purposes of this Act.
+
+(2) The application, transitional, and savings provisions are set out in the following Parts of [Schedule 1](#DLM5151105):
+
+| **Part heading** | **Part of Schedule 1** |
+| --- | --- |
+| Child Support Amendment Act 2013, etc: provisions relating to amendments effective on 1 April 2015 | 1 |
+| Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 | 1A |
 
 <details><summary>Amendment history</summary>
 
-- Section 276: amended (with effect on 17 April 2013), on 27 February 2014, by [section 148](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933109) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 276: inserted, on 17 April 2013, by [section 31](../2013/12-child-support-amendment-act-2013.md#DLM4837653) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 276 heading: amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(1)](#DLM254085) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 276(1): amended (with effect on 1 April 2015), on 25 February 2016, by [section 54(2)](#DLM254085) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 276(1): amended (with effect on 17 April 2013), on 27 February 2014, by [section 148](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933109) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 276(2): inserted, on 25 February 2016, by [section 54(3)](#DLM254085) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
 <a id="DLM5151105"></a>
 
-## Schedule 1 Transitional and savings provisions relating to amendments to Act made on or after 1 April 2015
+## Schedule 1 Application, transitional, and savings provisions relating to amendments to Act made on or after 1 April 2015
 
 [ss 3A](#DLM5151155), [276](#DLM5151103)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: inserted, on 17 April 2013, by [section 32](../2013/12-child-support-amendment-act-2013.md#DLM4837655) of the Child Support Amendment Act 2013 (2013 No 12).
+- Schedule 1 heading: amended (with effect on 1 April 2015), on 25 February 2016, by [section 55(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 1 heading: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6763645"></a>
+
+## Part 1 Child Support Amendment Act 2013, etc: provisions relating to amendments effective on 1 April 2015
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 25 February 2016, by [section 55(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -8905,25 +9230,54 @@ The transitional and savings provisions set out in [Schedule 1](#DLM5151105), wh
 
 In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise requires,—
 
-**commencement date** means 1 April 2015 (which is the date on which [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) (except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [18](../2013/12-child-support-amendment-act-2013.md#DLM4837640), [19](../2013/12-child-support-amendment-act-2013.md#DLM4837641), 19A, [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655)) of the Child Support Amendment Act 2013 comes into force)
+**commencement date** means 1 April 2015 (which is the date on which the enactments listed in [clause 1A(2)](#DLM6763116) come into force)
 
-**new assessment** means a formula assessment made or applied for under the new provisions and applying after the commencement date to the child support year ending on 31 March 2016
+**new assessment** means a formula assessment made or applied for under the new provisions
 
 **new formula** means the formula assessment as provided for by the new provisions
 
-**new provisions** means the provisions of this Act as amended by [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013; and references to **new section** and **new Part** have a corresponding meaning
+**new provisions** means the provisions of this Act as amended by the enactments listed in [clause 1A(2)](#DLM6763116); and references to **new section** and **new Part** have a corresponding meaning
 
 **old assessment** means a formula assessment made or applied for under the old provisions
 
 **old formula** means the formula assessment as provided for under the old provisions
 
-**old provisions** means the provisions of this Act as they are immediately before [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013 comes into force; and references to **old section** and **old Part** have a corresponding meaning.
+**old provisions** means the provisions of this Act as they are immediately before the enactments listed in [clause 1A(2)](#DLM6763116) come into force; and references to **old section** and **old Part** have a corresponding meaning.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 clause 1 **commencement date**: amended (with effect on 1 April 2015), on 25 February 2016, by [section 55(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Schedule 1 clause 1 **commencement date**: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(2)(a)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Schedule 1 clause 1 **commencement date**: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(2)(b)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Schedule 1 clause 1 **new assessment**: amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Schedule 1 clause 1 **new assessment**: amended (with effect on 1 April 2015), on 25 February 2016, by [section 55(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 1 clause 1 **new provisions**: amended (with effect on 1 April 2015), on 25 February 2016, by [section 55(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Schedule 1 clause 1 **old provisions**: amended (with effect on 1 April 2015), on 25 February 2016, by [section 55(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763116"></a>
+
+#### 1A Application of Act to financial support for child support years ending before 1 April 2015
+
+(1) This Act applies on and after 1 April 2015 in relation to financial support in respect of a child support year ending before that date as if the amendments made by the enactments listed in subclause (2) had not been made.
+
+(2) The enactments are:
+
+- (a) [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4837674) of the Child Support Amendment Act 2013, except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [18](../2013/12-child-support-amendment-act-2013.md#DLM4071774), [19](../2013/12-child-support-amendment-act-2013.md#DLM4071776), [19A](../2013/12-child-support-amendment-act-2013.md#DLM5967315), [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655):
+- (b) [sections 206 to 215](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014:
+- (c) [sections 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535), [23](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391543), and [28(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016.
+
+(3) Subclause (1) does not prevent—
+
+- (a) [section 179A(3)](#DLM6439595) from applying in relation to child support payments in respect of a child support year ending before 1 April 2015; or
+- (b) where [section 179A(3)](#DLM6439595) applies in relation to any such payments, relief being given under [section 135F(a)(i)](#DLM256036) in respect of any related penalties.
+
+(4) Subclause (1) does not limit the application of [sections 17 to 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999 in relation to financial support in respect of a child support year ending before 1 April 2015.
+
+(5) In this clause, references to financial support in respect of a child support year ending before 1 April 2015 include a reference to a penalty imposed under this Act (whether before, on, or after that date) that is treated as being of the same nature as an amount of such financial support.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 1A: inserted (with effect on 1 April 2015), on 25 February 2016, by [section 55(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -8943,6 +9297,18 @@ In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise r
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 2(1): amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6763135"></a>
+
+#### 2A Reconciliation of estimation made under old provisions
+
+Without limiting [clause 1A](#DLM6763116), old sections 44 to 45 continue to apply on and after the commencement date in relation to old assessments.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2A: inserted (with effect on 1 April 2015), on 25 February 2016, by [section 55(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -9001,6 +9367,148 @@ After the commencement date, if any person applies for a variation of a court or
 <details><summary>Amendment history</summary>
 
 - Schedule 1 clause 8(4): amended (with effect on 17 April 2013), on 27 February 2014, by [section 149(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933110) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6763652"></a>
+
+## Part 1A Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1A: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763138"></a>
+
+#### 8A Amendment of sections 4A, 8, and 13 and insertion of new section 13A (applications for formula assessments)
+
+The amendments made by [sections 6 to 9](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391520) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply only in relation to applications for formula assessments made after the date on which that Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8A: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763139"></a>
+
+#### 8B Amendment of sections 2(1), 34, 35, 40AA, 40, 41, 42, 44, and 44A (adjusted taxable income)
+
+The amendments made by [sections 4(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516), [13](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391532), [14](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391533), and [17 to 22](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391537) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply only in relation to child support in respect of the child support year commencing on 1 April 2016 or a later child support year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8B: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763140"></a>
+
+#### 8C Amendment of sections 25, 51, 90(1), and 180 and replacement of section 27 (election by receiving carer to end formula assessment, etc)
+
+The amendments made by [sections 10](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391525), [11](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391526), [24](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391544), [28(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548), [65](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391574), and [65](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391603) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016—
+
+- (a) apply only in relation to child support in respect of the child support year commencing on 1 April 2015 or a later child support year; but
+- (b) do not apply in relation to a formula assessment as it applies in respect of a qualifying child if, on or before the date on which the [Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391502) receives the Royal assent, a receiving carer of the child makes an election under [section 27](#DLM253566) of this Act that the liability of every liable parent to pay child support to the receiving carer in respect of the child under the formula assessment is to end.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8C: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763141"></a>
+
+#### 8D Amendment of sections 88, 88A, 91, and 103 (notices of, and objections to, assessments)
+
+(1) The amendments made by [sections 25](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391545), [26](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391546), [29](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391549), and [39](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391560) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply only in relation to assessments (including amended assessments) made after the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year (subject to subclause (2)).
+
+(2) The amendments made by [section 29(1), (2), and (4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391549) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 also apply in relation to amended assessments made on or before the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year.
+
+(3) The Commissioner must, despite [section 92(1) and (2)](#DLM255131), accept for consideration an objection to an amended assessment in relation to which the amendments referred to in subclause (2) apply if—
+
+- (a) the Commissioner gave notice of the amended assessment before the date on which the Act referred to in subclause (2) received the Royal assent; and
+- (b) the objection could not have been made on or before that date because of [section 91(3)](#DLM255129) (as in force on and before that date); and
+- (c) the objection is delivered or posted to the Commissioner after that date within a period that the Commissioner considers to be reasonable; and
+- (d) the objection is otherwise properly made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8D: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763142"></a>
+
+#### 8E Amendment of sections 89L and 96D (determinations that may be made by Commissioner under subpart 3 of Part 5A or Part 6A)
+
+The amendments made by [sections 27](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391547) and [31(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391551) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply only in relation to applications made after the date on which that Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8E: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763143"></a>
+
+#### 8F Amendment of sections 96X, 96Y, 96Z, and 96ZA (proceedings under Part 6B)
+
+The amendments made by [sections 32 to 35](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391552) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply only for cases where the Commissioner’s decision to start proceedings under [Part 6B](#DLM255179) is made after the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8F: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763144"></a>
+
+#### 8G Amendment of section 99 (declarations in respect of step-parents)
+
+The amendment made by [section 37(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391558) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 applies only in relation to proceedings on applications made after the date on which that Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8G: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763145"></a>
+
+#### 8H Amendment of section 102 (appeals against Commissioner’s disallowance of objections)
+
+The amendment made by [section 38](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391559) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 applies only in relation to objections made after the date on which that Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8H: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763146"></a>
+
+#### 8I Amendment of section 107 (implementation of orders)
+
+The amendment made by [section 42](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391568) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 applies only in relation to orders under [section 106](#DLM255352), or determinations under [section 89M](#DLM254773), [89N](#DLM254775), [96D](#DLM255147), or [96ZB](#DLM255303), made after the date on which that Act receives the Royal assent in respect of the child support year commencing on 1 April 2015 or a later child support year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8I: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6763147"></a>
+
+#### 8J Amendment of sections 130, 154, and 158 and replacement of section 129 (payment of financial support)
+
+The amendments made by [sections 43](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391569), [44](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391571), [50](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391572), and [51](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391573) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 apply in relation to the payment of financial support after the date on which that Act receives the Royal assent (including where the liability to pay the financial support arises on or before that date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8J: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -9579,6 +10087,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 4–55](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
