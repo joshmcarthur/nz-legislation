@@ -9,9 +9,9 @@ assent: "1974-06-29"
 
 # Housing Corporation Act 1974
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/19-housing-corporation-act-1974.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1974/19-housing-corporation-act-1974.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1974/19-housing-corporation-act-1974.md) · [Official version](https://www.legislation.govt.nz/act/public/1974/19/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2015
+**Version as at:** 25 February 2016
 
 **Assent:** 29 June 1974
 
@@ -21,7 +21,7 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Treasury.
 
 Title
 
@@ -138,6 +138,18 @@ In this Act, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM6756604"></a>
+
+#### 2A Act binds the Crown
+
+This Act binds the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 25 February 2016, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
 <a id="DLM411899"></a>
 
 ## Part 1 Housing New Zealand Corporation
@@ -214,14 +226,14 @@ The Corporation's objectives are—
   - (i) exhibits a sense of social responsibility by having regard to the interests of the community in which it operates; and
   - (ii) exhibits a sense of environmental responsibility by having regard to the environmental implications of its operations; and
   - (iii) operates with good financial oversight and stewardship, and efficiently and effectively manages its assets and liabilities and the Crown's investment.
-- (b) *\[Repealed\]*
+- (b) but *see* [section 50J](#DLM6756171) for [Part 5A](#DLM6756151) objectives.
 - (c) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 3B: inserted, on 1 July 2001, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/37-housing-corporation-amendment-act-2001.md) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 3B(a)(iii): amended, on 28 May 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
-- Section 3B(b): repealed, on 28 May 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2015 (2015 No 52).
+- Section 3B(b): inserted, on 25 February 2016, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
 - Section 3B(c): repealed, on 6 August 2010, by [section 6(2)(b)](../2010/101-affordable-housing-enabling-territorial-authorities-act-repeal-act-2010.md#DLM2925110) of the Affordable Housing: Enabling Territorial Authorities Act Repeal Act 2010 (2010 No 101).
 
 </details>
@@ -1247,6 +1259,436 @@ Every reference to the Corporation under its former name of the Housing Corporat
 - Section 50(3)(b): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
 - Section 50(3)(b): amended, on 1 May 1993, by section 15 of the Housing Corporation Amendment Act 1992 (1992 No 78).
 - Section 50(4): amended, on 1 July 2001, by section 24(2) of the Housing Corporation Amendment Act 2001 (2001 No 37).
+
+</details>
+
+<a id="DLM6756151"></a>
+
+## Part 5A Social housing reform
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+### Purpose, overview, and interpretation
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756153"></a>
+
+#### 50A Purpose of this Part
+
+The purpose of this Part is to enable social housing transactions to be entered into and implemented.
+
+<details><summary>Amendment history</summary>
+
+- Section 50A: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756155"></a>
+
+#### 50B Overview of this Part
+
+(1) This Part—
+
+- (a) gives powers to the Minister to enter into social housing transactions for and on behalf of the Corporation or subsidiary; and
+- (b) provides for both the Minister and the Corporation to have a role in implementing social housing transactions; and
+- (c) provides for other matters, such as delegation of the Minister’s powers, and provisions relating to liabilities.
+
+(2) Subsection (1) is only a guide to the general scheme and effect of this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 50B: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756157"></a>
+
+#### 50C Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**assets** has the same meaning as in [section 51](#DLM412435)
+
+**contract** includes a deed
+
+**Corporation or subsidiary** means any 1 or more of the following, as relevant:
+
+- (a) the Corporation:
+- (b) any 1 or more Crown entity subsidiary of the Corporation
+
+**member** means a member of a relevant board
+
+**Ministry** means the department of State that, with the authority of the Prime Minister, is responsible for the administration of this Part
+
+**person** includes the Crown
+
+**relevant board** means the board of the Corporation or subsidiary, as relevant
+
+**settled**, in respect of a social housing transaction, means that all conditions (if any) relating to the transfer of assets or interests in assets have been satisfied, and all assets or interests in assets have been transferred, under all relevant transfer contracts
+
+**social housing reform objectives** has the meaning set out in [section 50D](#DLM6754535)
+
+**social housing transaction** means a transaction that is contemplated by a contract, or 2 or more related contracts, entered into under [section 50E](#DLM6754537) or [50F](#DLM6754545)
+
+**transaction process** means the process beginning with the steps taken to identify the relevant market for a social housing transaction or potential social housing transaction and ending with the entry into the social housing transaction (or earlier termination of the process)
+
+**transfer contract** has the meaning set out in [section 50E](#DLM6754537)
+
+**transferee** means a person who is a party (other than the Corporation or subsidiary) to a social housing transaction, or a nominee of that person
+
+**transitional services contract** has the meaning set out in [section 50F](#DLM6754545).
+
+<details><summary>Amendment history</summary>
+
+- Section 50C: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+### Entry into and implementation of social housing transactions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6754535"></a>
+
+#### 50D Meaning and relevance of social housing reform objectives
+
+(1) The social housing reform objectives are any 1 or more of the following:
+
+- (a) people who need housing support can access it and receive social services that meet their needs:
+- (b) social housing is of the right size and configuration, and in the right areas, for households that need it:
+- (c) social housing tenants are helped to independence, as appropriate:
+- (d) there is more diverse ownership or provision of social housing:
+- (e) there is more innovation and more responsiveness to social housing tenants and communities:
+- (f) the supply of affordable housing is increased, especially in Auckland.
+
+(2) The social housing reform objectives are relevant to decisions by the Minister to enter into transfer contracts (*see* [section 50E](#DLM6754537)) but may also be relevant to other decisions by the Minister under or in relation to this Part.
+
+<details><summary>Amendment history</summary>
+
+- Section 50D: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6754537"></a>
+
+#### 50E Minister may enter into transfer contracts as Corporation or subsidiary
+
+(1) The Minister may enter into a contract, for and on behalf of the Corporation or subsidiary, that provides for either or both of the following (a **transfer contract**), if the Minister considers that the entry into the contract is for the purpose of any 1 or more of the social housing reform objectives:
+
+- (a) the transfer of ownership of assets of the Corporation or subsidiary:
+- (b) the grant of an interest in assets of the Corporation or subsidiary.
+
+(2) A transfer contract may be on any terms and conditions (including as to consideration) that the Minister may agree with the transferee.
+
+<details><summary>Amendment history</summary>
+
+- Section 50E: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6754545"></a>
+
+#### 50F Minister may enter into transitional services contracts as Corporation or subsidiary
+
+(1) The Minister may enter into a contract, for and on behalf of the Corporation or subsidiary, that relates to any assets that are the subject of a transfer contract and that provides for either or both of the following (a **transitional services contract**):
+
+- (a) the provision of housing related services by the Corporation or subsidiary, to the transferee, on a transitional basis:
+- (b) the provision of access to information and information technology systems and processes of the Corporation or subsidiary, to the transferee, on a transitional basis.
+
+(2) A transitional services contract may be on any terms and conditions (including as to consideration) that the Minister may agree with the transferee.
+
+(3) *See* also [section 50M](#DLM6756128) (which relates to prior notification).
+
+<details><summary>Amendment history</summary>
+
+- Section 50F: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6754551"></a>
+
+#### 50G Minister may do other things as Corporation or subsidiary relating to and to implement social housing transactions
+
+The Minister may, for and on behalf of the Corporation or subsidiary, do anything—
+
+- (a) that the Minister considers necessary or desirable in relation to the negotiation of, or entry or potential entry into, a transfer contract or a transitional services contract:
+- (b) to effect a transfer of assets or a grant of an interest in assets under a transfer contract:
+- (c) that the Minister otherwise considers necessary or desirable for the implementation of a social housing transaction.
+
+<details><summary>Amendment history</summary>
+
+- Section 50G: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756165"></a>
+
+#### 50H Provisions applying to things Minister may do
+
+(1) In acting under [section 50E](#DLM6754537), [50F](#DLM6754545), or [50G](#DLM6754551), the Minister may do anything that the Corporation or subsidiary has the capacity, power, right, privilege, function, or discretion to do (including form an opinion).
+
+(2) However, the Minister is not constrained by, and [sections 50E to 50G](#DLM6754537) apply despite,—
+
+- (a) the objectives, functions, or powers of the Corporation or subsidiary:
+- (b) the statement of intent or statement of performance expectations for the Corporation or subsidiary:
+- (c) the constitution of any subsidiary:
+- (d) the role, authority, powers, or duties of any relevant board:
+- (e) anything to the contrary contained or implied in this Act, the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), or the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569):
+- (f) any rule of law to the contrary relating to capacity or validity of acts.
+
+(3) An act of the Minister in accordance with this Part binds the Corporation or subsidiary (regardless of the capacity of the entity or entities concerned).
+
+1993 No 105 [ss 16–17](../1993/105-companies-act-1993.md#DLM320117), [181(2)](../1993/105-companies-act-1993.md#DLM320848); 2004 No 115 [ss 16–19](../2004/115-crown-entities-act-2004.md#DLM329930), [129(2)](../2004/115-crown-entities-act-2004.md#DLM330396)
+
+<details><summary>Amendment history</summary>
+
+- Section 50H: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756167"></a>
+
+#### 50I Application of Public Works Act 1981
+
+(1) Nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 applies to land to be (or that may be) transferred, or to interests in land to be (or that may be) granted, under a transfer contract.
+
+(2) Subsection (1) applies despite the powers exercised (and exercisable) by the Minister under this Part.
+
+(3) Nothing in subsection (1) limits [section 27(4A)](../1992/76-housing-restructuring-act-1992.md#DLM269631) of the Housing Restructuring and Tenancy Matters Act 1992.
+
+<details><summary>Amendment history</summary>
+
+- Section 50I: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+### Facilitation and implementation of social housing transactions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756171"></a>
+
+#### 50J Objectives of Corporation for this Part
+
+(1) The Corporation’s principal objectives for this Part are to facilitate the transaction processes and to facilitate and implement social housing transactions.
+
+(2) The Corporation’s principal objectives for this Part prevail over the Corporation’s other objectives.
+
+<details><summary>Amendment history</summary>
+
+- Section 50J: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756173"></a>
+
+#### 50K Functions of Corporation for this Part
+
+(1) Despite [section 18(1)](#DLM412066), the Corporation’s principal function for this Part is to achieve the Corporation’s principal objectives for this Part.
+
+(2) The Corporation’s functions for this Part include—
+
+- (a) performing social housing transactions:
+- (b) taking action in relation to or in connection with social housing transactions (including action under or in relation to transfer contracts or transitional services contracts, and including action provided for in the Corporation’s current statement of intent or statement of performance expectations):
+- (c) taking action in relation to or in connection with potential social housing transactions (including action provided for in the Corporation’s current statement of intent or statement of performance expectations):
+- (d) any other functions conferred on it by this Part.
+
+(3) Subsection (2) does not limit subsection (1).
+
+<details><summary>Amendment history</summary>
+
+- Section 50K: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+### Miscellaneous
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756177"></a>
+
+#### 50L Publication of social housing transaction
+
+(1) The Minister must, as soon as practicable after a social housing transaction is settled,—
+
+- (a) publish a notice in the *Gazette* describing the general nature of the social housing transaction; and
+- (b) present a copy of that notice to the House of Representatives.
+
+(2) The Ministry must,—
+
+- (a) as soon as practicable after the Minister’s notice is published in the *Gazette*, publish that notice on an Internet site maintained by or on behalf of the Ministry; and
+- (b) ensure that the notice remains on the site and accessible to members of the public at all reasonable times.
+
+<details><summary>Amendment history</summary>
+
+- Section 50L: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756128"></a>
+
+#### 50M Minister must notify Corporation or subsidiary of intention to enter into transitional services contract
+
+(1) The Minister must give written notice to the Corporation or subsidiary, as relevant, of the Minister’s intention to enter into a transitional services contract, at least 5 working days before entering into the contract.
+
+(2) The notice must be accompanied by a copy of the proposed contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 50M: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756180"></a>
+
+#### 50N Minister must notify Corporation or subsidiary of social housing transaction
+
+(1) The Minister must give written notice to the Corporation or subsidiary, as relevant, as soon as practicable after entering into a social housing transaction that is, or has become, unconditional.
+
+(2) The notice must be accompanied by—
+
+- (a) the 1 or more contracts that give effect to the social housing transaction; and
+- (b) a copy of any related documents (for example, any notices given); and
+- (c) a description of the general nature of anything else done (or anticipated to be done) under [section 50G](#DLM6754551).
+
+<details><summary>Amendment history</summary>
+
+- Section 50N: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756182"></a>
+
+#### 50O Corporation or subsidiary must supply information
+
+(1) The Corporation or subsidiary must supply to the Minister any information requested in writing by the Minister to facilitate a transaction process, or to facilitate the implementation by the Minister of a social housing transaction.
+
+(2) Subsection (1) does not apply to the extent that the supply of the information would breach the information privacy principles set out in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(3) The Corporation or subsidiary must supply the information as soon as practicable after receiving the Minister’s written request.
+
+(4) [Section 178](../1993/105-companies-act-1993.md#DLM320841) of the Companies Act 1993 does not entitle a Crown entity subsidiary of the Corporation to refuse to provide information requested under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 50O: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756184"></a>
+
+#### 50P Method of contracting
+
+(1) The Minister may enter into a contract or other enforceable obligation in accordance with this Part, for and on behalf of the Corporation or subsidiary, by signing under the name of the entity or entities concerned.
+
+(2) A contract or other enforceable obligation entered into by the Minister for and on behalf of the Corporation under subsection (1) is deemed to be entered into in accordance with [section 127(2)](../2004/115-crown-entities-act-2004.md#DLM330394) of the Crown Entities Act 2004.
+
+(3) A contract or other enforceable obligation entered into by the Minister for and on behalf of a Crown entity subsidiary of the Corporation under subsection (1) is deemed to be entered into in accordance with [section 180(1)(a)](../1993/105-companies-act-1993.md#DLM320845) of the Companies Act 1993.
+
+1993 No 105 [s 180](../1993/105-companies-act-1993.md#DLM320845); 2004 No 115 [s 127](../2004/115-crown-entities-act-2004.md#DLM330394)
+
+<details><summary>Amendment history</summary>
+
+- Section 50P: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756186"></a>
+
+#### 50Q Delegation
+
+(1) The Minister may delegate all or any of the Minister’s functions and powers under this Part to the chief executive of the Ministry.
+
+(2) [Section 28(2) to (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) and [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 apply to every delegation under subsection (1) of this section as if that delegation were a delegation under section 28 of that Act and the Minister were the appropriate Minister.
+
+(3) [Section 41(2) and (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 does not apply to a delegation to the chief executive of the Ministry of the Minister’s functions and powers under this Part.
+
+(4) Every person purporting to act under this Part pursuant to any delegation under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988—
+
+- (a) must produce evidence of his or her authority to do so if signing a document in the nature of a deed or if reasonably requested to do so; and
+- (b) must otherwise, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+
+(5) This section applies despite any enactment or rule of law to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 50Q: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+### Legal effect
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756190"></a>
+
+#### 50R Legal effect of things done by Minister
+
+(1) The Corporation or subsidiary is responsible and liable for anything done, or not done, under [section 50E](#DLM6754537), [50F](#DLM6754545), or [50G](#DLM6754551) as if the Corporation or subsidiary had acted, or not acted, under those sections with the same powers as the Minister.
+
+(2) Neither the Crown nor the Minister is responsible or liable to any person by reason of acting, or having not acted, under [section 50E](#DLM6754537), [50F](#DLM6754545), or [50G](#DLM6754551).
+
+(3) In subsections (1) and (2), **not acted** includes failed to do something before acting.
+
+(4) Anything done, or purported to be done, under [section 50E](#DLM6754537), [50F](#DLM6754545), or [50G](#DLM6754551) is deemed to be done by the Corporation or subsidiary for the purpose of performing, or assisting the Corporation to perform, the Corporation’s functions.
+
+(5) This section applies despite any enactment or rule of law to the contrary.
+
+(6) Nothing in this section affects the right of a person to apply, in accordance with the law, for judicial review.
+
+<details><summary>Amendment history</summary>
+
+- Section 50R: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
+
+</details>
+
+<a id="DLM6756192"></a>
+
+#### 50S Protection from liability for board, members, individuals, etc
+
+(1) No relevant board or member, nor any office holder or employee of the Corporation or subsidiary, is liable to any person for—
+
+- (a) a decision of the Minister under this Part; or
+- (b) the exercise by the Minister of a power under [section 50E](#DLM6754537), [50F](#DLM6754545), or [50G](#DLM6754551).
+
+(2) The effect of this Part must be taken into account in determining the nature of the duties of each relevant board and member in respect of acts or omissions under this Part (for example, under [section 51](../2004/115-crown-entities-act-2004.md#DLM329980) or [56](../2004/115-crown-entities-act-2004.md#DLM329986) of the Crown Entities Act 2004 and under [section 137](../1993/105-companies-act-1993.md#DLM320668) of the Companies Act 1993).
+
+(3) The benefit of the immunity in [section 121](../2004/115-crown-entities-act-2004.md#DLM330373) of the Crown Entities Act 2004 extends to each director, office holder, and employee of a Crown entity subsidiary of the Corporation as if they were in the same position as a member, office holder, or employee of the Corporation in respect of the performance or intended performance of the functions of the Corporation under this Part, with any necessary modifications.
+
+(4) [Section 138A(2)](../1993/105-companies-act-1993.md#DLM6183100) of the Companies Act 1993 must be read as extending to powers or duties exercised or performed in relation to this Part in a manner that the director reasonably believed would best achieve the Corporation’s principal function for this Part, even though, in other respects, it may not have been in the best interests of the Corporation or subsidiary.
+
+(5) A requirement to keep accounting records (for example, as in [section 168(1)](../2004/115-crown-entities-act-2004.md#DLM330574) of the Crown Entities Act 2004) applies for this Part to the extent that a relevant board has actual or constructive knowledge of the matters.
+
+(6) This section applies despite any enactment or rule of law to the contrary.
+
+<details><summary>Amendment history</summary>
+
+- Section 50S: inserted, on 25 February 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) of the Housing Corporation (Social Housing Reform) Amendment Act 2016 (2016 No 4).
 
 </details>
 
@@ -2594,6 +3036,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Corporation (Social Housing Reform) Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/4-housing-corporation-social-housing-reform-amendment-act-2016.md) (2016 No 4)
 
 [Housing Corporation (Social Housing Reform) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/52-housing-corporation-social-housing-reform-amendment-act-2015.md) (2015 No 52)
 
