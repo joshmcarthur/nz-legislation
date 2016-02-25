@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2015
+**Version as at:** 25 February 2016
 
 **Assent:** 19 August 2000
 
@@ -258,7 +258,7 @@ In this Act, unless the context otherwise requires,—
 
 **member of the Authority** means a member of the Authority who holds office under [section 166(1)](#DLM60949); and includes a temporary member who holds office under [section 172](#DLM60956)
 
-**minimum entitlements** means wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386)
+**minimum entitlements** means wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) or the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902)
 
 **Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
@@ -292,6 +292,7 @@ In this Act, unless the context otherwise requires,—
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 5 **minimum entitlements**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 5 **minimum entitlements**: amended, on 25 February 2016, by [section 32(2)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601011) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 5 **relevant Acts**: replaced, on 6 March 2015, by [section 5](../2014/61-employment-relations-amendment-act-2014.md#DLM5160214) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
@@ -6932,6 +6933,7 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
   - (i) under this Act for a breach of an employment agreement:
   - (ii) under this Act for a breach of any provision of this Act (being a provision that provides for the penalty to be recovered in the Authority):
   - (iii) under [section 76](../2003/129-holidays-act-2003.md#DLM237184) of the Holidays Act 2003:
+  - (iiia) under [section 25](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601000) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016:
   - (iv) under [section 10](../1983/115-minimum-wage-act-1983.md#DLM74447) of the Minimum Wage Act 1983:
   - (v) under [section 13](../1983/143-wages-protection-act-1983.md#DLM74856) of the Wages Protection Act 1983:
 - (n) compliance orders under [section 137](#DLM60387):
@@ -6963,6 +6965,7 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 - Section 161(1)(ga): inserted, on 6 March 2015, by [section 66(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(1)(la): inserted, on 6 March 2015, by [section 66(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(1)(m)(iii): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(2): amended, on 6 March 2015, by [section 66(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
@@ -8314,6 +8317,7 @@ Nothing in the [Official Information Act 1982](../1982/156-official-information-
 - (a) this Act; and
 - (b) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769); and
 - (c) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
+- (ca) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902); and
 - (d) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); and
 - (da) the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103); and
 - (e) the [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765); and
@@ -8326,6 +8330,7 @@ Nothing in the [Official Information Act 1982](../1982/156-official-information-
 <details><summary>Amendment history</summary>
 
 - Section 223(1)(c): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 223(1)(ca): inserted, on 25 February 2016, by [section 31(4)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 223(1)(da): inserted, on 1 July 2002, by [section 6](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134910) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 
 </details>
@@ -8740,6 +8745,7 @@ that employer may choose any other person to represent that employer for the pur
 - (b) the Accident Compensation Act 2001:
 - (c) the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
 - (d) the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
+- (da) the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902):
 - (e) the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211):
 - (f) the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
 - (g) the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
@@ -8752,6 +8758,7 @@ that employer may choose any other person to represent that employer for the pur
 - Section 236(4)(b): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 236(4)(b): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 236(4)(d): substituted, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 236(4)(da): inserted, on 25 February 2016, by [section 31(5)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 236(4)(h): amended, on 1 October 2008, pursuant to [section 130(4)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -11151,6 +11158,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 31](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009)
 
 [Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201) (2014 No 61)
 
