@@ -9,9 +9,9 @@ assent: "1992-08-18"
 
 # Housing Restructuring and Tenancy Matters Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2015-05-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/76-housing-restructuring-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/76-housing-restructuring-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/76/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 May 2015
+**Version as at:** 25 February 2016
 
 **Former title:** Housing Restructuring Act 1992
 
@@ -636,9 +636,17 @@ made between the owner for the time being of the land and the holder for the tim
 
 (4) Nothing in [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 shall apply to the vesting of land in the company pursuant to this Part.
 
+(4A) To avoid doubt, [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 do not apply (and have never applied) to the sale or disposal by the company of land vested in the company pursuant to this Part.
+
 (5) Nothing in this Part or in any vesting of land in the company pursuant to this Part shall derogate from the provisions of [section 10](../1991/70-crown-minerals-act-1991.md#DLM246310) or [section 11](../1991/70-crown-minerals-act-1991.md#DLM246311) of the Crown Minerals Act 1991.
 
 1986 No 124 [s 24(2)–(5)](../1986/124-state-owned-enterprises-act-1986.md#DLM98075); 1987 No 117 s 7(1), (2); 1990 No 31 [s 37](../1990/31-conservation-law-reform-act-1990.md#DLM208750); 1991 No 70 s 121
+
+<details><summary>Amendment history</summary>
+
+- Section 27(4A): inserted, on 25 February 2016, by [section 4](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016 (2016 No 5).
+
+</details>
 
 <a id="DLM269632"></a>
 
@@ -5663,6 +5671,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2016](../2016/5-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6737602) (2016 No 5)
 
 [Housing Restructuring and Tenancy Matters (Social Housing Reform) Amendment Act 2015](../2015/50-housing-restructuring-and-tenancy-matters-social-housing-reform-amendment-act.md#DLM6481202) (2015 No 50)
 
