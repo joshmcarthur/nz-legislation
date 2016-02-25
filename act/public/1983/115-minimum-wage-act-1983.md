@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 25 February 2016
 
 **Assent:** 16 December 1983
 
@@ -323,7 +323,8 @@ This Act shall not apply to—
 - (a) *\[Repealed\]*
 - (b) apprentices bound by an indenture of apprenticeship entered into under the [Maori Housing Amendment Act 1938](../1938/17-native-housing-amendment-act-1938.md#DLM224191), the [New Zealand Railways Corporation Act 1981](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57005), the Defence Act 1971, the Post Office Act 1959, or the State Services Act 1962, or under any other Act:
 - (c) *\[Repealed\]*
-- (d) inmates of any charitable institution (not being persons residing on the premises by reason only of their being employed therein) who, as such inmates, do any work in or in connection with the institution.
+- (d) inmates of any charitable institution (not being persons residing on the premises by reason only of their being employed therein) who, as such inmates, do any work in or in connection with the institution:
+- (e) employees to whom the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902) applies, in respect of travel between clients (as defined in [section 4](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600918) of that Act) undertaken by those employees.
 
 1945 No 44 s 3; 1946 No 40 [s 55](../1946/40-statutes-amendment-act-1946.md#DLM242416); 1968 No 94 s 2; 1970 No 137 [s 6](../1970/137-age-of-majority-act-1970.md#DLM396805)
 
@@ -331,6 +332,7 @@ This Act shall not apply to—
 
 - Section 9(a): repealed, on 23 April 2014, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md) of the Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16).
 - Section 9(c): repealed, on 17 June 2003, by [section 4](../2003/24-minimum-wage-amendment-act-2003.md#DLM197072) of the Minimum Wage Amendment Act 2003 (2003 No 24).
+- Section 9(e): inserted, on 25 February 2016, by [section 30](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601008) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 
 </details>
 
@@ -510,6 +512,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 30](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601008)
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
