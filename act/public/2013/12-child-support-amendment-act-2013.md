@@ -9,9 +9,9 @@ assent: "2013-04-16"
 
 # Child Support Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/12-child-support-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/12-child-support-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/12/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 25 February 2016
 
 **Assent:** 16 April 2013
 
@@ -501,10 +501,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (2) The **child expenditure amount** for a qualifying child in a child support year is—
 >
-> |  |
-> | --- |
-> | e |
-> | n |
+> e ÷ n
 >
 > where—
 >
@@ -620,10 +617,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (2) The amount of a parent's dependent child allowance, in relation to each dependent child, is—
 >
-> |  |  |
-> | --- | --- |
-> | c% × | e |
-> | n |  |
+> c% × (e ÷ n)
 >
 > where—
 >
@@ -649,10 +643,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (4) The multi-group cost of child D is—
 >
-> |  |
-> | --- |
-> | e |
-> | n |
+> e ÷ n
 >
 > where—
 >
@@ -681,10 +672,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (3) If the liable parent is liable to pay child support in respect of 2 non-parent receiving carers, the amount of child support payable in respect of each carer is—
 >
-> |  |  |
-> | --- | --- |
-> | f × | c% |
-> | g% |  |
+> f × c% ÷ g%
 >
 > where—
 >
@@ -746,10 +734,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > **annualised estimated taxable income** means the amount that a person estimates will be their taxable income in an election period, annualised (if the estimate does not cover a full child support year) in accordance with the following formula:
 >
-> |  |  |
-> | --- | --- |
-> | a | × 365 |
-> | b |  |
+> (a ÷ b) × 365
 >
 > where—
 >
@@ -843,10 +828,7 @@ The following section is inserted after [section 4](../1991/142-child-support-ac
 >
 > (3) The formula for annualising a person's actual taxable income in an election period is—
 >
-> |  |  |
-> | --- | --- |
-> | a | × 365 |
-> | b |  |
+> (a ÷ b) × 365
 >
 > where—
 >
@@ -1336,150 +1318,43 @@ The principal Act is consequentially amended in the manner set out in [Schedule 
 
 ### Amendments to Part 7 (grounds for departure from formula assessment)
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 February 2016, by [section 58](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391596) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
 <a id="DLM4071854"></a>
 
 #### 37 Matters as to which court must be satisfied before making order
 
-(1) [Section 105(2)](../1991/142-child-support-act-1991.md#DLM255350) is amended by adding “; or” and also by adding the following paragraph:
+<details><summary>Amendment history</summary>
 
-> - (d) that, at any time within 3 years starting on the date on which the child's parents ceased to live together in a marriage, civil union, or de facto relationship, the application in relation to the child of the provisions of this Act relating to formula assessment of child support would result in an unjust and inequitable determination of the level of financial support to be provided by the liable parent for the child because a re-establishment costs situation exists under subsection (7).
+- Section 37: repealed, on 25 February 2016, by [section 58](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391596) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
-(2) [Section 105](../1991/142-child-support-act-1991.md#DLM255350) is amended by adding the following subsections:
+</details>
 
-> (7) A re-establishment costs situation exists under this subsection for the purposes of subsection (2)(d) if, and only if,—
->
-> - (a) the adjusted taxable income of a parent of the child for the child support year concerned includes a proportion that is—
->   - (i) no more than 30% of that income; and
->   - (ii) income from work done by that parent and that, in quantity or nature or both, is additional to work that he or she did before the child's parents ceased to live together in a marriage, civil union, or de facto relationship; and
-> - (b) some or all of that proportion of that income is used, or needs to be used, by a parent of the child in that child support year to meet, wholly or partly, actual and reasonable costs incurred to re-establish himself or herself, and any child or other person that he or she has a duty to maintain, after the child's parents ceased to live together in a marriage, civil union, or de facto relationship.
->
-> (8) In computing, for the purposes of subsection (2)(d), the 3-year period after the child's parents ceased to live together in a marriage, civil union, or de facto relationship, the court may exclude a period or periods of resumed cohabitation with, or each with, the sole or main motive of reconciliation if that period does not exceed, or those periods in aggregate do not exceed, 3 months.
+*\[Repealed\]*
 
 ### Amendments to Part 8 (automatic deduction)
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 February 2016, by [section 59](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391597) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM4071856"></a>
 
 #### 38 New heading and sections 129 to 131B substituted
 
-[Sections 129 to 131](../1991/142-child-support-act-1991.md#DLM256013) and the heading above [section 129](../1991/142-child-support-act-1991.md#DLM256013) are repealed and the following sections and heading substituted:
-
-> ### Financial support to be collected only by automatic deduction or other method acceptable to Commissioner
->
-> #### 129 Financial support generally to be paid only by automatic deduction
->
-> (1) All financial support that an automatic deduction person is required by this Act to pay on or after 1 April 2016 must be paid only by way of automatic deduction under Part 10 except insofar as the Commissioner considers that method inappropriate.
->
-> (2) The Commissioner considers automatic deduction under Part 10 to be an inappropriate method of payment for some or all of the financial support specified in subsection (1) only if, and to the extent that, all or any of the following apply:
->
-> - (a) the Commissioner considers automatic deduction under Part 10 of that financial support (or of that part of it) to be administratively inappropriate:
-> - (b) the Commissioner grants recognition under section 131(3) of qualifying payments for the child's direct benefit made by the automatic deduction person:
-> - (c) the automatic deduction person is, in the Commissioner's discretion, permitted for cultural reasons, privacy reasons, or other exceptional reasons to pay that financial support (or that part of it) by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner.
->
-> (3) The Commissioner's discretion under subsection (2)(c) is exercisable on an application for the purpose or on the Commissioner's own motion.
->
-> (4) **Automatic deduction person**, in this section and section 130, means (subject to subsections (5) to (7)) a person who is 1 or more of the following:
->
-> - (a) a person who is a PAYE or ACC income recipient, but only if or to the extent that he or she is not a person who is in receipt of a benefit specified in paragraph (c) or a grant specified in paragraph (d):
-> - (b) a person who, on or after 1 April 2016, defaults in a payment of financial support under this Act:
-> - (c) a person who is in receipt of a benefit under the Social Security Act 1964, the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990, Part 6 of the Veterans' Support Act 2014, or the New Zealand Superannuation and Retirement Income Act 2001:
-> - (d) a person who is in receipt of a basic grant or an independent circumstances grant under the Student Allowances Regulations 1998.
->
-> (5) **PAYE or ACC income recipient**, in subsection (4)(a), means a person whose income is or includes either or both of the following:
->
-> - (a) income specified in paragraph (a) of the definition of withholding income in section 2(1):
-> - (b) earnings related compensation (as defined in section 82(9) of the Tax Administration Act 1994).
->
-> (6) A person mentioned in subsection (4)(a) to (d) is an automatic deduction person regardless of whether the person's liability to pay that financial support arises before, on, or after 1 April 2016.
->
-> (7) A person mentioned in subsection (4)(a), (c), and (d) is an automatic deduction person regardless of whether the person defaults or has defaulted in a payment or payments of that financial support.
->
-> (8) Automatic deduction required by subsection (1) in respect of a person specified in subsection (4)(c) must be from an instalment of a benefit to which the person is or may become entitled under the Act or Part specified in subsection (4)(c).
->
-> #### 130 Payments to be made by other methods if automatic deduction not required or inappropriate
->
-> All financial support that a person is required by this Act to pay on or after 1 April 2016 must be paid by a payment method or methods (other than automatic deduction under Part 10) acceptable to the Commissioner to the extent that either or both of the following apply:
->
-> - (a) the person is not an automatic deduction person (as defined in section 129(4) to (7)):
-> - (b) the Commissioner under section 129(1) considers payment of financial support referred to in section 129(1) by way of automatic deduction under Part 10 to be inappropriate.
->
-> #### 131 Payment of child support by recognition of qualifying payments for child's direct benefit
->
-> (1) The other payment method or methods referred to in section 130 may be, for some or all of the child support for a child in respect of a child support year, payment by way of recognition under this section of 1 or more qualifying payments for the child's direct benefit.
->
-> (2) A **qualifying payment for the child's direct benefit**, in this section and section 131A, means a payment that is made—
->
-> - (a) by or on behalf of the liable parent, and to a person other than the Commissioner; and
-> - (b) for goods or services that benefit directly the child (regardless of whether they also benefit, directly or indirectly, any other person).
->
-> (3) The Commissioner may, to enable the liable parent to pay some of the child support for a child that this Act requires the liable parent to pay in a child support year, recognise under this section 1 or more payments—
->
-> - (a) on an application for the purpose in a form acceptable to the Commissioner; and
-> - (b) if, and only if, there is compliance with the conditions in section 131A.
->
-> (4) The Commissioner may, in the Commissioner's discretion (and despite section 131A(1)(e)(i)), recognise under subsection (3), for child support for a child in respect of a child support year, a payment made within the last 12 months.
->
-> (5) If asked to recognise a payment (or under section 131B to amend or revoke recognition of a payment) under subsection (3), the Commissioner may require a parent or carer of the child to produce any evidence that the Commissioner, in his or her discretion, considers appropriate to enable the Commissioner to decide whether to do so.
->
-> (6) Recognition under subsection (3) that involves a particular liable parent may be applied for and granted under this section even though earlier recognition of that kind was applied for and granted but ceased or was revoked under section 131B.
->
-> (7) For the purposes of section 96 (which identifies matters with respect to which Part 6 does not confer any right of objection), all decisions under this section and sections 131A and 131B are matters left by those sections to the discretion of the Commissioner.
->
-> #### 131A Conditions for recognition of payments under section 131
->
-> (1) The conditions for recognition referred to in section 131(3) are as follows:
->
-> - (a) the liable parent who has made the payment is not, at the time that the application for recognition is made, providing ongoing daily care for the child, established under section 14, that is or exceeds 28%; and
-> - (b) the liable parent and a receiving carer have at any time given the Commissioner an agreement that complies with subsection (2); and
-> - (c) no receiving carer who is a party to the agreement is, at the time that the application for recognition is made, a social security beneficiary; and
-> - (d) no party to the agreement has, at the time that the application for recognition is made, child support debt (which, under section 134A(b), may be debt that is or includes related penalties) that remains unpaid after the time it became due and payable; and
-> - (e) the Commissioner is satisfied, on the basis of information available to the Commissioner, that—
->   - (i) each payment to be recognised is a qualifying payment for the child's direct benefit made at a time that is within 12 months before the time that the Commissioner receives the application for recognition; and
->   - (ii) the amount of the payment or payments to be recognised is at least 10% of the child support liability for the child for the child support year at the time that the application for recognition is made.
->
-> (2) An agreement referred to in subsection (1)(b) complies with this subsection if it—
->
-> - (a) is in a form acceptable to, and contains all the material information required by, the Commissioner; and
-> - (b) identifies the payments that the parties to the agreement want to be recognised; and
-> - (c) identifies the child to whom those payments relate; and
-> - (d) identifies how the recognised payments will be used to satisfy monthly child support liabilities; and
-> - (e) is agreed to by the parties to it.
->
-> #### 131B Effect, amendment, and cessation of recognition under section 131
->
-> (1) Recognition under section 131(3) granted during a month takes effect at the start of the next month.
->
-> (2) Recognition under section 131(3) ceases (if not earlier revoked) at the end of the day before the day on which any of the following occurs:
->
-> - (a) the liable parent who has made the payment provides in the child support year ongoing daily care for the child, established under section 14, that is or exceeds 28%:
-> - (b) the liable parent who has made the payment ceases to be liable to pay child support for the child:
-> - (c) a receiving carer in respect of the child starts to receive a social security benefit (as defined in section 2(1) of this Act).
->
-> (3) The Commissioner may revoke recognition under section 131(3) with immediate effect if, after the recognition takes effect, the liable parent fails to pay an amount of child support by the time that the amount is due and payable.
->
-> (4) The Commissioner may, in the Commissioner's discretion, amend or revoke any recognition under section 131(3) of a qualifying payment (with effect at a time at or after the amendment or revocation the Commissioner identifies) if the Commissioner considers that changes to circumstances make it necessary or desirable to do so.
->
-> (5) Recognition under section 131(3) of a qualifying payment is not affected, and must not be revoked under this section, if a reassessment after recognition of the qualifying payment results in either or both of the following:
->
-> - (a) a debt that did not exist at the time of the recognition of the qualifying payment:
-> - (b) the amount of the qualifying payment being less than 10% of the child support for the child for the child support year.
->
-> (6) If recognition of a qualifying payment is amended under this section, the Commissioner must as soon as practicable give the liable parent written notice of the amendment.
->
-> (7) If recognition of a qualifying payment is revoked under this section,—
->
-> - (a) the Commissioner must as soon as practicable give the liable parent written notice of the revocation; and
-> - (b) the liable parent must pay within 30 days after the date on which notice of the revocation was given by the Commissioner, and using another permitted payment method, every amount of child support that was to be, but on the revocation had not been, paid by recognition of the qualifying payment.
-
 <details><summary>Amendment history</summary>
 
-- Section 38: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
-- Section 38: amended, on 27 February 2014, by [section 155(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 38: amended, on 27 February 2014, by [section 155(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 38: amended, on 27 February 2014, by [section 155(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 38: amended, on 27 February 2014, by [section 155(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933120) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 38: amended, on 5 December 2013, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md) of the Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132).
+- Section 38: repealed, on 25 February 2016, by [section 59](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391597) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
+
+*\[Repealed\]*
 
 ### Amendments to Part 8 (penalties)
 
@@ -1630,15 +1505,17 @@ The following section is inserted after [section 135F](../1991/142-child-support
 > - (a) the amount of the initial debt; and
 > - (b) the amount of financial support (if any) that the person will become liable to pay during the term of the payment agreement.
 >
-> (2) The Commissioner may grant relief to the liable person in the manner prescribed by section 135A in respect of the incremental penalties of the liable person that were unpaid at the time a payment agreement was entered into if the Commissioner is satisfied that recovery of those incremental penalties would do either or both of the following:
+> (2) The Commissioner may grant relief to the liable person in the manner prescribed by section 135A in respect of the incremental penalties of the liable person that were unpaid at the time a payment agreement was entered into if the Commissioner is satisfied—
 >
-> - (a) place the liable person in serious hardship (as defined in section 135G(3)):
-> - (b) involve an inefficient use of the Commissioner's resources.
+> - (a) that recovery of those incremental penalties would place the liable person in serious hardship (as defined in section 135G(3)); or
+> - (b) that it would be fair and reasonable to grant relief.
 >
-> (3) Before making a decision under subsection (2)(b), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
+> (3) Before making a decision under subsection (2)(a), the Commissioner must have regard to the matters referred to in sections 6 and 6A of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
+- Section 43: amended, on 25 February 2016, by [section 60(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495426) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 43: amended, on 25 February 2016, by [section 60(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6495426) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 43: amended, on 27 February 2014, by [section 158(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933123) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 43: amended, on 27 February 2014, by [section 158(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933123) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
@@ -1814,7 +1691,7 @@ The following section is inserted after [section 135G](../1991/142-child-support
 
 #### 51 Method in which payments to be made
 
-The heading to [section 14](../1991/142-child-support-act-1991.md#DLM256538)8 is amended by omitting “**in**” and substituting “**by**”.
+The heading to [section 148](../1991/142-child-support-act-1991.md#DLM256538) is amended by omitting “**in**” and substituting “**by**”.
 
 <a id="DLM4837659"></a>
 
@@ -1835,7 +1712,7 @@ The heading to [section 14](../1991/142-child-support-act-1991.md#DLM256538)8 is
 
 #### 53 New section 151AA inserted
 
-The following section is inserted after [section 15](../1991/142-child-support-act-1991.md#DLM256544)1:
+The following section is inserted after [section 151](../1991/142-child-support-act-1991.md#DLM256544):
 
 > #### 151AA Overpayments to payees on or after 1 April 2016
 >
@@ -1899,31 +1776,33 @@ The following section is inserted after [section 15](../1991/142-child-support-a
 
 #### 57 New section 152B inserted
 
-Section 152B (as inserted by [section 28](#DLM4071845) of this Act) is repealed and the following section substituted:
+<details><summary>Amendment history</summary>
 
-> #### 152B Offsetting child support payments
->
-> (1) If 2 parents are each liable to pay the other an amount of, or of the same nature as, child support, whether that amount is by way of New Zealand child support, foreign child support, or both (as those terms are defined in section 214) and whether or not those amounts have become due and payable, the Commissioner may offset one liability against the other.
->
-> (2) One or both of the 2 parents' liabilities that the Commissioner offsets under subsection (1) may be, wholly or in part, all or any of the following:
->
-> - (a) liabilities in respect of the 2 parents caring at different times for the same child:
-> - (b) liabilities in respect of the 2 parents caring at the same time for 2 or more different children:
-> - (c) liabilities in respect of the current year or child support year, or 1 or more previous years or child support years:
-> - (d) liabilities in respect of child support payable under this Act:
-> - (e) liabilities in respect of child support under an arrangement given force and effect in relation to New Zealand by an Order in Council under section 215 (adoption of reciprocal agreement with other countries).
->
-> (3) Subsection (2) does not limit subsection (1).
->
-> (4) However, the Commissioner cannot exercise this power in respect of any liability of a parent in respect of a period if during that period the parent is expected to be or (as the case requires) was a social security beneficiary (as defined in section 2(1)).
+- Section 57: repealed, on 25 February 2016, by [section 63](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391601) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Part 10 (automatic deductions)
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 25 February 2016, by [section 64](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391602) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM4071909"></a>
 
 #### 58 Deduction notice
 
-[Section 154(1)](../1991/142-child-support-act-1991.md#DLM256562) is amended by omitting “section 130 or section 131” and substituting “section 129”.
+<details><summary>Amendment history</summary>
+
+- Section 58: repealed, on 25 February 2016, by [section 64](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391602) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendments to Part 11 (discretion to write off certain child support debt and recognition of qualifying payments for child's direct benefit)
 
@@ -1936,13 +1815,20 @@ Section 152B (as inserted by [section 28](#DLM4071845) of this Act) is repealed 
 > (2) This section does not entitle an election to be made in relation to an amount of child support payable to a payee, other than pursuant to a lump sum order made under section 109,—
 >
 > - (a) under subsection (1)(a), if the amount of child support was payable in respect of a period during which the payee was a social security beneficiary (as defined in section 2(1)); or
-> - (b) under subsection (1)(b), if the payee—
->   - (i) is a social security beneficiary (as so defined) at the time of making the election; or
->   - (ii) is not a social security beneficiary (as so defined) at the time of making the election, and does not also at the same time elect that the liability of the liable parent to pay child support is to end under section 27, 64, or 70.
+> - (b) under subsection (1)(b), if the payee is a social security beneficiary (as so defined) at the time of the making of the election; or
+> - (c) under subsection (1)(b), if the payee is not a social security beneficiary (as so defined) at the time of the making of the election, unless, at that time,—
+>   - (i) the Commissioner has accepted an election under section 27 that covers the liability of the liable parent to pay child support; or
+>   - (ii) the payee elects that the liability of the liable parent to pay child support is to end under section 64 or 70.
+
+<details><summary>Amendment history</summary>
+
+- Section 59: amended, on 25 February 2016, by [section 65](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391603) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM4071911"></a>
 
-#### 60 New sections 180A to 180C inserted
+#### 60 New sections 180A to 180D inserted
 
 The following sections are inserted after [section 180](../1991/142-child-support-act-1991.md#DLM257024):
 
@@ -1955,7 +1841,7 @@ The following sections are inserted after [section 180](../1991/142-child-suppor
 >   - (i) place the liable person in serious hardship (as defined in section 135G(3)):
 >   - (ii) involve an inefficient use of the Commissioner's resources.
 >
-> (2) The **benefit component** of an amount of child support, in subsection (1), means so much of that amount as is not payable to the receiving carer under section 142(1)(f).
+> (2) The **benefit component** of an amount of child support, in subsection (1), means the proportion of that amount that is deductible under section 142 or 143 in respect of social security benefit or unsupported child’s benefit (or any lesser amount that would be deductible in lieu of that proportion under those sections).
 >
 > #### 180B Commissioner may write off child support debt if liable person has died and his or her estate is insufficient
 >
@@ -1972,39 +1858,50 @@ The following sections are inserted after [section 180](../1991/142-child-suppor
 >
 > - (a) the receiving carer has died; and
 > - (b) the Commissioner is satisfied that the part, or all, of the amount is for any reason likely to be unable to be recovered.
+>
+> #### 180D Sections 180B and 180C to cover child support penalties
+>
+> In sections 180B and 180C, **child support debt** includes the following:
+>
+> - (a) an initial late payment penalty (as defined in section 135) imposed in relation to child support:
+> - (b) an incremental penalty (as defined in section 135) imposed in relation to child support:
+> - (c) a penalty imposed under section 45 as in force before 1 April 2015 (including as applied on and after that date by clauses 1A and 2A of Schedule 1).
+
+<details><summary>Amendment history</summary>
+
+- Section 60 heading: amended, on 25 February 2016, by [section 66(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391604) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 60: amended, on 25 February 2016, by [section 66(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391604) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 60: amended, on 25 February 2016, by [section 66(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391604) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM4837667"></a>
 
 #### 61 Direct payment to payee
 
-[Section 206](../1991/142-child-support-act-1991.md#DLM257071) is amended by adding the following subsection as subsection (2):
+<details><summary>Amendment history</summary>
 
-> (2) Subsection (1) is subject to section 131 (which relates to recognition of qualifying payments for a child's direct benefit).
+- Section 61: repealed, on 25 February 2016, by [section 67](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391606) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+*\[Repealed\]*
 
 ### Amendment to Part 16 (transitional and savings provisions)
 
 <a id="DLM4837669"></a>
 
-#### 62 New section 276 substituted
+#### 62 Section 276 amended
 
-Section 276 (as added by [section 31](#DLM4837653) of this Act and amended by the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014) is repealed and the following section substituted:
+In [section 276(2)](../1991/142-child-support-act-1991.md#DLM5151103) (as inserted by [section 54(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391576) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016), after the item relating to Part 1A of Schedule 1, insert:
 
-> #### 276 Transitional and savings provisions relating to amendments to Act
->
-> (1) The transitional and savings provisions set out in Schedule 1, which relate to amendments to this Act that come into force on and after 1 April 2015, have effect for the purposes of this Act.
->
-> (2) The transitional and savings provisions relating to, or to the provisions of, the amendment Acts specified in the first column of the following table are set out in the Parts of Schedule 1 specified in the second column of that table:
->
-> | **Amendment Act or provisions of it** | **Schedule 1 Part** |
-> | --- | --- |
-> | Child Support Amendment Act 2013: Part 1 (except sections 6, 18, 19, 19A, 31, and 32) | Part 1 |
-> | Child Support Amendment Act 2013: Part 2 | Part 2 |
+|  |  |
+| --- | --- |
+| Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2016 | 2 |
 
 <details><summary>Amendment history</summary>
 
-- Section 62: amended, on 27 February 2014, by [section 162(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933127) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 62: amended, on 27 February 2014, by [section 162(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933127) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 62: amended, on 27 February 2014, by [section 162(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933127) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 62: replaced, on 25 February 2016, by [section 68](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391607) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -2014,20 +1911,15 @@ Section 276 (as added by [section 31](#DLM4837653) of this Act and amended by th
 
 #### 63 Schedule 1 amended
 
-(1) [Schedule 1](#DLM4837678) (as inserted by [section 32](#DLM4837655) of this Act) is amended by inserting the following Part heading before clause 1:
+(1) *\[Repealed\]*
 
-> ## Part 1 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2015
-
-(2) [Schedule 1](#DLM4837678) (as inserted by [section 32](#DLM4837655) of this Act) is amended by adding the following Part:
+(2) [Schedule 1](#DLM4837678) (as inserted by [section 32](#DLM4837655) of this Act and amended by [section 55](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016) is amended by adding the following Part:
 
 > ## Part 2 Child Support Amendment Act 2013: Provisions relating to amendments effective on 1 April 2016
 >
 > #### 9 Amendments to Part 7 (grounds for departure from formula assessment)
 >
-> Section 105(2)(d), (7), and (8) (as substituted or added on 1 April 2016 by the Child Support Amendment Act 2013) apply only to the following made on or after 1 April 2016:
->
-> - (a) applications under section 96B:
-> - (b) applications under section 104.
+> *\[Repealed\]*
 >
 > #### 10 Amendments to Part 8 (penalties imposed under section 134 before 1 April 2016)
 >
@@ -2042,12 +1934,20 @@ Section 276 (as added by [section 31](#DLM4837653) of this Act and amended by th
 > (5) Section 134(5) or (6) (as substituted on 1 April 2016) applies (as the case requires) to a financial support debt on which an incremental penalty under (as the case requires) section 134(1)(b) or (c) (as in force before 1 April 2016) was imposed on or after 1 March 2016.
 >
 > (6) The Commissioner may, in the Commissioner's discretion, grant relief from initial late payment penalties, incremental penalties, or both, imposed on a person under section 134 (as substituted on 1 April 2016) if satisfied that the relief is necessary or desirable to prevent unfairness arising from corresponding equivalent penalties also having been imposed on the person under section 134 (as in force before 1 April 2016).
+>
+> #### 11 Insertion of sections 180A and 180C (Writing off of child support debt)
+>
+> (1) In relation to child support in respect of a child support year ending before 1 April 2015, section 180A(1)(a) applies as if the reference to the receiving carer were to the qualifying custodian.
+>
+> (2) In relation to child support in respect of a child support year ending before 1 April 2015 (including any penalty referred to in section 180D(a) to (c) relating to such child support), section 180C(a) applies as if the reference to the receiving carer were to the qualifying custodian.
 
 <details><summary>Amendment history</summary>
 
-- Section 63(1): amended, on 27 February 2014, by [section 163(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section 63(1): repealed, on 25 February 2016, by [section 69(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391610) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 63(2): amended, on 25 February 2016, by [section 69(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391610) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 63(2): amended, on 25 February 2016, by [section 69(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391610) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 63(2): amended, on 25 February 2016, by [section 69(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391610) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 63(2): amended, on 27 February 2014, by [section 163(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section 63(2): amended, on 27 February 2014, by [section 163(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 63(2): amended, on 27 February 2014, by [section 163(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 63(2): amended, on 27 February 2014, by [section 163(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 63(2): amended, on 27 February 2014, by [section 163(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933128) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -2766,12 +2666,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 57](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391595), [61–62](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391599)
-
-Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 57–69](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391595)
 
 Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4): [sections 150–164](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5933114)
-
-Social Welfare (Transitional Provisions) Amendment Act 2013 (2013 No 132): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/132-social-welfare-transitional-provisions-amendment-act-2013.md)
 
 Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52): [sections 166–171](52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5342404)
