@@ -10,9 +10,9 @@ gazetted: "2011-03-31"
 
 # Land Transport (Motor Vehicle Registration and Licensing) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/79-land-transport-motor-vehicle-registration-and-licensing-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/79/en/2016-02-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 26 February 2016
 
 Anand Satyanand, Governor-General
 
@@ -1229,6 +1229,20 @@ The Registrar may require a person operating a motor vehicle that has affixed to
 
 *\[Expired\]*
 
+<a id="DLM6746295"></a>
+
+#### 64B Additional fee for certain RUC vehicles
+
+(1) The additional fee payable under [section 269A](../../../act/public/1998/110-land-transport-act-1998.md#DLM6087601) of the Act in respect of certain classes of RUC vehicles is specified in [Part 2AC](#DLM6746292) of Schedule 5.
+
+(2) The additional fee is payable at the same time as the fee payable in respect of an application for a licence for a motor vehicle or for the issue of trade plates (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 64B: inserted, on 26 February 2016, by [regulation 4](../2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727406) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016 (LI 2016/25).
+
+</details>
+
 <a id="DLM2938414"></a>
 
 #### 65 Fees for replacement certificates and licences, and duplicate and replacement plates
@@ -1985,6 +1999,21 @@ In this schedule, **total piston displacement**, in relation to the motor of a m
 
 </details>
 
+<a id="DLM6746292"></a>
+
+### Part 2AC Additional fee payable in respect of certain classes of RUC vehicles
+
+<details><summary>Amendment history</summary>
+
+- Schedule 5 Part 2AC: inserted, on 26 February 2016, by [regulation 5](../2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727410) of the Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016 (LI 2016/25).
+
+</details>
+
+|  | **Vehicle type** | **Fee ($)** |
+| --- | --- | --- |
+| 1 | Additional fee payable in respect of a tractor operated at a speed that exceeds 40 km per hour | 367.00 |
+| 2 | Additional fee for trade plates for use on heavy RUC vehicles within the meaning of the [Road User Charges Act 2012](../../../act/public/2012/1-road-user-charges-act-2012.md#DLM3394800) | 201.50 |
+
 <a id="DLM2938477"></a>
 
 ### Part 3 Additional annual licence fee to fund safety standards
@@ -2274,6 +2303,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2016](../2016/25-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6727418) (LI 2016/25)
 
 [Land Transport (Motor Vehicle Registration and Licensing) Amendment Regulations 2015](../2015/73-land-transport-motor-vehicle-registration-and-licensing-amendment-regulations.md#DLM6415048) (LI 2015/73)
 
