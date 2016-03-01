@@ -9,9 +9,9 @@ assent: "2005-12-21"
 
 # Veterinarians Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/126-veterinarians-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/126-veterinarians-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/126-veterinarians-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/126/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 21 December 2005
 
@@ -1776,7 +1776,7 @@ A registrar of a court who knows that a person convicted in the court is a veter
   - (ii) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501); or
   - (iii) the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663); or
   - (iv) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622); or
-  - (v) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); or
+  - (v) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); or
   - (vi) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221); or
   - (vii) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789); or
   - (viii) the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100); or
@@ -1785,6 +1785,7 @@ A registrar of a court who knows that a person convicted in the court is a veter
 <details><summary>Amendment history</summary>
 
 - Section 89A: inserted, on 12 December 2012, by [section 9](../2012/116-veterinarians-amendment-act-2012.md#DLM4989128) of the Veterinarians Amendment Act 2012 (2012 No 116).
+- Section 89A(a)(v): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -2455,6 +2456,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): section 150
 
