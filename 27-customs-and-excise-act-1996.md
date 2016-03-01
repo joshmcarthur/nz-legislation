@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 4 June 1996
 
@@ -5058,7 +5058,7 @@ An entity must not access, transmit information to, or receive information from,
 - (a) [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
 - (b) [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
 - (c) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
-- (d) [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
+- (d) [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
 - (e) [Hazardous Substances and New Organisms Act 1996](30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
 - (f) [Human Assisted Reproductive Technology Act 2004](../2004/92-human-assisted-reproductive-technology-act-2004.md#DLM319240):
 - (g) [Immigration Advisers Licensing Act 2007](../2007/15-immigration-advisers-licensing-act-2007.md#DLM406944):
@@ -5078,6 +5078,7 @@ An entity must not access, transmit information to, or receive information from,
 <details><summary>Amendment history</summary>
 
 - Section 132B: inserted, on 24 June 2014, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 132B(1)(d): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -9919,7 +9920,7 @@ In this section and [sections 282E to 282L](#DLM4421640), unless the context oth
   - (i) to achieve the purpose of [Part 3](../1993/95-biosecurity-act-1993.md#DLM315267) of that Act; or
   - (ii) for the administration of [Part 3](../1993/95-biosecurity-act-1993.md#DLM315267) of that Act:
 - (c) any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
-  - (i) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
+  - (i) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
   - (ii) the [Hazardous Substances and New Organisms Act 1996](30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
   - (iii) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
   - (iv) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
@@ -9934,6 +9935,7 @@ In this section and [sections 282E to 282L](#DLM4421640), unless the context oth
 - Section 282D **computer system**: repealed, on 24 June 2014, by [section 27(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282D **Joint Border Management System** or **JBMS**: repealed, on 24 June 2014, by [section 27(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282D **Ministry-related border management function**: inserted, on 24 June 2014, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 282D **Ministry-related border management function** paragraph (c)(i): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -10550,7 +10552,7 @@ An amendment to, or replacement of, provisions incorporated under [section 287A]
 - (c) an Act that is specified by regulations under [section 165A](../1993/95-biosecurity-act-1993.md#DLM4417036) of the Biosecurity Act 1993 to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of that Act (*see* section 7E(3)(b) of that Act); or
 - (d) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576) (*see* [section 4B(3)(b)](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM6167400) of that Act); or
 - (e) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) (*see* [section 6A(3)(b)](../1999/93-animal-products-act-1999.md#DLM6167700) of that Act); or
-- (f) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) (*see* [section 8AAA(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of that Act); or
+- (f) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) (*see* [section 132](../2014/32-food-act-2014.md#DLM6087016) of that Act); or
 - (g) the [Hazardous Substances and New Organisms Act 1996](30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221) (*see* [section 97AA(3)(b)](30-hazardous-substances-and-new-organisms-act-1996.md#DLM6167901) of that Act); or
 - (h) the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446) (*see* [section 113A(3)(b)](../2003/114-wine-act-2003.md#DLM6168500) of that Act).
 
@@ -10601,6 +10603,7 @@ An amendment to, or replacement of, provisions incorporated under [section 287A]
 - Section 288(1)(i): amended, on 2 July 2004, by [section 45(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/55-customs-and-excise-amendment-act-2004.md) of the Customs and Excise Amendment Act 2004 (2004 No 55).
 - Section 288(1)(j): inserted, on 24 June 2014, by [section 35(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(1A): inserted, on 24 June 2014, by [section 35(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+- Section 288(1A)(f): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 288(2A): inserted, on 24 June 2014, by [section 35(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(5): amended, on 24 June 2014, by [section 35(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 288(11): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
@@ -11219,7 +11222,7 @@ False or counterfeit coin or banknotes; and any coin that is not of the establis
 
 Goods manufactured or produced wholly or in part by prison labour, or within or in connection with any prison, jail, or penitentiary, excluding a bona fide gift made by a prisoner for the personal use of a private individual, also goods similar in character to those manufactured or produced in such institutions when sold or offered for sale by any person, firm, or corporation having a contract for the manufacture or production of such articles in such institutions, or by an agent of such person, firm, or corporation, or when originally purchased from or transferred by any such contractor.
 
-Every article whose sale in New Zealand would be an offence against the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md).
+Every article whose sale in New Zealand would be an offence against the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) or the [Food (Safety) Regulations 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/396-food-safety-regulations-2002.md).
 
 Every pipe, other utensil, or identifiable component of a pipe or other utensil whose importation into New Zealand is absolutely prohibited by a notice issued under [section 22(1A)](../1975/116-misuse-of-drugs-act-1975.md#DLM436453) of the Misuse of Drugs Act 1975.
 
@@ -11232,6 +11235,7 @@ Goods that, having regard to all relevant circumstances, it would be reasonable 
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Schedule 1: amended, on 6 April 2012, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
 - Schedule 1: amended, on 9 August 2011, by [section 13(2)](../2011/54-misuse-of-drugs-amendment-act-no-2-2011.md#DLM2827725) of the Misuse of Drugs Amendment Act (No 2) 2011 (2011 No 54).
 - Schedule 1: amended, on 6 March 2007, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
@@ -11425,7 +11429,7 @@ the chief executive may determine the Customs value of the goods by proceeding s
   - (iii) the cost to the public of obtaining them where they are available generally to the public; or
   - (iv) the cost of production thereof where they were produced by the buyer or a person related to the buyer at the time of their production.
 
-(3) For the purposes of paragraph (c) of subclause (1), the expression **carrier media** does not include integrated circuits, semi-conductors and similar devices, or articles incorporating such circuits or devices; and the expression **data or instructions** does not include sound, cinematic, or video recordings.
+(3) For the purposes of paragraph (c) of subclause (1), the expression **carrier media** does not include integrated circuits, semiconductors and similar devices, or articles incorporating such circuits or devices; and the expression **data or instructions** does not include sound, cinematic, or video recordings.
 
 (4) Where any adjustment in terms of the foregoing subclause cannot, in the opinion of the chief executive, be made because of the lack of sufficient information, the transaction value of the goods being valued cannot be determined under [clause 2](#DLM380241).
 
@@ -12834,6 +12838,8 @@ Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing
 [Customs and Excise Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/72-customs-and-excise-amendment-act-2014.md) (2014 No 72)
 
 Trade (Safeguard Measures) Act 2014 (2014 No 66): [section 29](../2014/66-trade-safeguard-measures-act-2014.md#DLM1587488)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 [Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) (2014 No 10)
 
