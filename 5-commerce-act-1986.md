@@ -9,9 +9,9 @@ assent: "1986-04-28"
 
 # Commerce Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/5-commerce-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/5-commerce-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/5-commerce-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/5/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 28 April 1986
 
@@ -1264,7 +1264,9 @@ Trade Practices Act 1974 s 100(1), (2) (Aust)
 - (b) *\[Repealed\]*
 - (c) to the entering into of a contract of service or a contract for the provision of services in so far as it contains a provision by which a person, not being a body corporate, agrees to accept restrictions as to the work, whether as an employee or otherwise, in which that person may engage during, or after the termination of, the contract:
 - (d) to the entering into of a contract for, or the giving or requiring the giving of a covenant in connection with, the sale of a business or shares in the capital of a body corporate carrying on a business in so far as it contains a provision that is solely for the protection of the purchaser in respect of the goodwill of the business:
-- (e) to the entering into of a contract, or arrangement, or arriving at an understanding in so far as it contains a provision obligating a person to comply with or apply standards of dimension, design, quality, or performance prepared or approved by the Standards Association of New Zealand or by any association or body prescribed for the purpose of this paragraph by regulations made under this Act:
+- (e) to the entering into of a contract, or arrangement, or arriving at an understanding in so far as it contains a provision obliging a person to comply with or apply—
+  - (i) a New Zealand Standard relating to dimension, design, quality, or performance; or
+  - (ii) a standard of dimension, design, quality, or performance prepared or approved by any association or body prescribed for the purpose of this paragraph by regulations made under this Act:
 - (f) to the entering into of a contract, or arrangement, or arriving at an understanding in so far as it contains a provision that relates to the remuneration, conditions of employment, hours of work, or working conditions of employees:
 - (g) to the entering into of a contract, or arrangement, or arriving at an understanding in so far as it contains a provision that relates exclusively to the export of goods from New Zealand or exclusively to the supply of services wholly outside New Zealand, if full and accurate particulars of the provision (not including particulars of prices for goods or services but including particulars of any method of fixing, controlling, or maintaining such prices) were furnished to the Commission before the expiration of 15 working days after the date on which the contract or arrangement was made or the understanding was arrived at, or 60 working days after the commencement of this Act, whichever is the later:
 - (h) to any act done, otherwise than in trade, in concert by users of goods or services against the suppliers of those goods or services:
@@ -1287,6 +1289,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 <details><summary>Amendment history</summary>
 
 - Section 44(1)(b): repealed, on 26 May 2001, by [section 10(1)](../2001/32-commerce-amendment-act-2001.md#DLM92245) of the Commerce Amendment Act 2001 (2001 No 32).
+- Section 44(1)(e): replaced, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 44(1A): inserted, on 26 May 2001, by [section 10(2)](../2001/32-commerce-amendment-act-2001.md#DLM92245) of the Commerce Amendment Act 2001 (2001 No 32).
 - Section 44(3): added, on 31 August 1990, by section 11(1) of the Port Companies Amendment Act 1990 (1990 No 120).
 
@@ -1323,7 +1326,7 @@ Trade Practices Act 1974 s 51(2), (2A) (Aust)
 - Section 45(2)(a): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 45(2)(c): substituted, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 - Section 45(2)(d): substituted, on 1 January 1995, by [section 236(1)](../1994/143-copyright-act-1994.md#DLM347117) of the Copyright Act 1994 (1994 No 143).
-- Section 45(3)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the  Patents Act 2013 (2013 No 68).
+- Section 45(3)(a): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 45(3)(c): amended, on 20 August 2003, by [section 201](../2002/49-trade-marks-act-2002.md#DLM165256) of the Trade Marks Act 2002 (2002 No 49).
 
 </details>
@@ -7987,6 +7990,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Commerce (Part 4 Regulation—Gas Pipeline Services) Order 2014](../../../secondary-legislation/pco-drafted/2014/19-commerce-part-4-regulationgas-pipeline-services-order-2014.md#DLM5893800) (LI 2014/19)
 
