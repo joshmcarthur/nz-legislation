@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 8 September 1999
 
@@ -228,14 +228,11 @@ and **contaminated** has a corresponding meaning
 
 **fit for intended purpose**, used in relation to any animal product, is described in [section 5](#DLM34195)
 
-**Food Act regime** means the alternative regimes under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) that consist of, or relate to,—
+**Food Act regime** means the regime under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
-- (a) [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of that Act and food safety programmes:
-- (b) the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md)
+**food control plan** has the meaning given to it in the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
-**food safety programme** means an appropriate food safety programme within the meaning of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), being a programme whose adoption gives rise to an exemption from the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) under [Part 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of that Act
-
-**Food Standards Code** means the code incorporated into New Zealand law by the New Zealand (Australia New Zealand Food Standards Code) Food Standards 2002 and issued by the Minister under [section 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981
+**Food Standards Code** has the same meaning as adopted joint food standard under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
 **game estate** has the meaning given it by [section 65B](#DLM34855)
 
@@ -266,6 +263,8 @@ and **homekill product** has a corresponding meaning
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Ministry** means the Ministry of Agriculture and Forestry or such other Ministry as has, with the authority of the Prime Minister, for the time being assumed responsibility for the administration of this Act
+
+**national programme** has the meaning given to it in the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
 **notice of recognition** means, as applicable,—
 
@@ -354,13 +353,15 @@ and **recreational catch product** has a corresponding meaning
 
 **registered risk management programme** means a risk management programme that is currently registered under [Part 2](#DLM34308)
 
-**regulated animal product** means animal material or product for trade or export that is processed, or has been or is required to be processed, in accordance with [Parts 2 to 4](#DLM34308) (or with the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)); and does not include any homekill or recreational catch product, or any product processed by a homekill or recreational catch service provider that ceases to be regulated animal product in terms of [section 72](#DLM34893)
+**regulated animal product** means animal material or product for trade or export that is processed, or has been or is required to be processed, in accordance with [Parts 2 to 4](#DLM34308) (or with the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)); and does not include any homekill or recreational catch product, or any product processed by a homekill or recreational catch service provider that ceases to be regulated animal product in terms of [section 72](#DLM34893)
 
 **regulated control scheme** means a scheme of a kind described in [section 38](#DLM34391), and includes an emergency control scheme instituted under [section 41](#DLM34395)
 
 **rendering** means the breaking down of animal tissues into constituent fat and protein elements, whether by the application of heat and pressure or otherwise
 
 **retail butcher** includes any type of butchery engaged in retail trade in regulated animal products
+
+**risk-based measure** has the meaning given to it in the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
 **risk factors** means—
 
@@ -429,9 +430,13 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **dairy product**: inserted, on 1 June 2005, by [section 5(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **farm dairy**: inserted, on 1 June 2005, by [section 5(3)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 4(1) **farm dairy operator**: inserted, on 1 June 2005, by [section 5(3)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 4(1) **Food Standards Code**: inserted, on 1 June 2005, by [section 5(4)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **Food Act regime**: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 4(1) **food control plan**: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 4(1) **food safety programme**: repealed, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 4(1) **Food Standards Code**: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **game estate**: inserted, on 26 September 2002, by [section 5(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **milk**: inserted, on 1 June 2005, by [section 5(5)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 4(1) **national programme**: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **notice of recognition**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **permissible functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **primary processor** paragraph (b): substituted, on 26 September 2002, by [section 5(3)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
@@ -445,7 +450,9 @@ and **recreational catch product** has a corresponding meaning
 - Section 4(1) **recognised risk management programme verifying agency**: replaced, on 31 August 2012, by [section 4(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **recognised verifying agency**: repealed, on 26 September 2002, by [section 5(5)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **recreational catch** paragraph (a): amended, on 26 September 2002, by [section 5(6)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **regulated animal product**: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **rendering**: inserted, on 26 September 2002, by [section 5(7)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 4(1) **risk-based measure**: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 4(1) **risk factors**: amended, on 26 September 2002, by [section 5(8)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 4(1) **specified functions and activities**: inserted, on 31 August 2012, by [section 4(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443707) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 4(1) **verification**: amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
@@ -492,11 +499,16 @@ Except where the context otherwise requires,—
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 - (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-(4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
+(4) In this section,—
+
+**border information** and **JBMS** have the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993
+
+**Ministry** has the meaning given in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993 and also has the meaning given in [section 4(1)](#DLM33515) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 6A: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 6A(4): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -513,9 +525,15 @@ Except where the context otherwise requires,—
 
 (2) The specific requirements of this Act apply principally to animal material and animal products that are intended for human or animal consumption, but may also apply or be made to apply to animal material and products intended for other purposes.
 
-(3) This Act applies to the processing of animal products that are also foods within the meaning of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) to the extent provided in [sections 32 to 34](#DLM34376).
+(3) This Act applies to the processing of animal products that are also foods within the meaning of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) to the extent provided in [sections 32 to 34](#DLM34376).
 
 (4) This Act applies to the processing of animals that are homekill or recreational catch in the manner specified in [Part 6](#DLM34877).
+
+<details><summary>Amendment history</summary>
+
+- Section 7(3): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM34301"></a>
 
@@ -613,12 +631,13 @@ hazards and other risk factors in relation to the production and processing of a
 
 (4A) A risk management programme may also apply to 1 or more comparable animal product businesses in cases where the Director-General has given approval under [section 17A](#DLM34334).
 
-(5) A food safety programme may be registered as a risk management programme in accordance with [section 34](#DLM34379).
+(5) A food control plan may be registered as a risk management programme in accordance with [section 34](#DLM34379).
 
 <details><summary>Amendment history</summary>
 
 - Section 12(3A): inserted, on 26 September 2002, by [section 8(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148021) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 12(4A): inserted, on 26 September 2002, by [section 8(2)](../2002/29-animal-products-amendment-act-2002.md#DLM148021) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 12(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -636,7 +655,7 @@ hazards and other risk factors in relation to the production and processing of a
 (2) While a secondary processor of animal products intended for export to an overseas market for which an official assurance under [Part 5](#DLM34802) is required is not obliged by subsection (1) to have a registered risk management programme,—
 
 - (a) such a person should be aware of the implications of not having a programme as set out in [section 33](#DLM34377); and
-- (b) if the person elects under [section 32](#DLM34376) to operate under a registered risk management programme, or to register a food safety programme as a risk management programme under [section 34](#DLM34379) for the purposes of certain operations, they will be treated as a person who is required to have a registered risk management programme in respect of the animal products or operations concerned.
+- (b) if the person elects under [section 32](#DLM34376) to operate under a registered risk management programme, or to register a food control plan as a risk management programme under [section 34](#DLM34379) for the purposes of certain operations, they will be treated as a person who is required to have a registered risk management programme in respect of the animal products or operations concerned.
 
 (3) Nothing in subsection (1) requires a person to operate under a risk management programme in respect of—
 
@@ -653,6 +672,7 @@ hazards and other risk factors in relation to the production and processing of a
 - Section 13(1): amended, on 1 June 2005, by [section 8(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338065) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 13(1): amended, on 26 September 2002, by [section 9(a)](../2002/29-animal-products-amendment-act-2002.md#DLM148022) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(1)(d): amended, on 26 September 2002, by [section 9(a)](../2002/29-animal-products-amendment-act-2002.md#DLM148022) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 13(2)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 13(3): amended, on 26 September 2002, by [section 9(b)](../2002/29-animal-products-amendment-act-2002.md#DLM148022) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 13(3)(e): substituted, on 1 June 2005, by [section 8(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338065) of the Animal Products Amendment Act 2005 (2005 No 26).
 
@@ -768,7 +788,7 @@ hazards and other risk factors in relation to the production and processing of a
 
 (4) A proposed risk management programme must also make appropriate provision for verification activities and the rights of recognised risk management programme verifiers, as specified by the Director-General by notice under [section 167](#DLM36133).
 
-(5) A risk management programme may contain, as a component part, an appropriate food safety programme within the meaning of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), provided the food safety programme is registered as a risk management programme under [section 34](#DLM34379).
+(5) A risk management programme may contain, as a component part, an appropriate food control plan within the meaning of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) or components of a national programme.
 
 <details><summary>Amendment history</summary>
 
@@ -778,6 +798,7 @@ hazards and other risk factors in relation to the production and processing of a
 - Section 17(4): amended, on 7 July 2010, by [section 5](../2010/47-animal-products-amendment-act-2010.md#DLM3039706) of the Animal Products Amendment Act 2010 (2010 No 47).
 - Section 17(4): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 17(4): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 17(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -820,7 +841,7 @@ hazards and other risk factors in relation to the production and processing of a
 (1) The Director-General must keep and maintain a register of risk management programmes that records—
 
 - (a) all risk management programmes registered under this Part; and
-- (b) matters relating to the registration of food safety programmes as risk management programmes under [section 34](#DLM34379).
+- (b) matters relating to the registration of food control plans as risk management programmes under [section 34](#DLM34379).
 
 (2) The purpose of the register is—
 
@@ -839,6 +860,12 @@ hazards and other risk factors in relation to the production and processing of a
 - (b) that permits the information so recorded to be readily inspected or reproduced in usable form; and
 - (c) that permits the information in the register to be accessed by electronic means, including (without limitation) by means of remote logon access.
 
+<details><summary>Amendment history</summary>
+
+- Section 18(1)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
+
 <a id="DLM34341"></a>
 
 #### 19 Matters to be shown in register of risk management programmes
@@ -851,9 +878,9 @@ The register of risk management programmes must contain the following particular
 - (d) the types of animal material and animal product to which the programme applies:
 - (e) the principal categories of processing and other operations carried out under the programme:
 - (f) the location (if appropriate) and type of premises or place to which the programme applies (or, if more appropriate, a place where the general public can obtain up-to-date information of the location and type of premises or place to which the programme applies):
-- (g) the name of the recognised risk management programme verifying agency (and, if appropriate in the case of a food safety programme registered as a risk management programme under [section 34](#DLM34379), the approved auditor under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md)) responsible for the verification function under the programme:
+- (g) the name of the recognised risk management programme verifying agency  responsible for the verification function under the programme:
 - (h) identification of any risk management programme whose registration amounts to an election under [section 32](#DLM34376):
-- (i) identification of any food safety programme that is registered as a risk management programme under [section 34](#DLM34379):
+- (i) identification of any food control plan that is registered as a risk management programme under [section 34](#DLM34379):
 - (j) the date on which the most recent amendment to the risk management programme has been registered under [section 25](#DLM34359):
 - (k) the date of any update of the risk management programme under [section 26](#DLM34362):
 - (l) the date (and period, if appropriate) of any suspension of operations under the programme or any deregistration or surrender of registration of the programme:
@@ -863,7 +890,9 @@ The register of risk management programmes must contain the following particular
 <details><summary>Amendment history</summary>
 
 - Section 19(f): amended, on 26 September 2002, by [section 14](../2002/29-animal-products-amendment-act-2002.md#DLM148028) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 19(g): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 19(g): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 19(i): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 19(j): amended, on 26 September 2002, by [section 16](../2002/29-animal-products-amendment-act-2002.md#DLM148030) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -922,7 +951,7 @@ The register of risk management programmes must contain the following particular
 
 (1A) Nothing in subsection (1) requires the Director-General to register a risk management programme that purports to apply to a business or part-business of a person other than the applicant if the Director-General has not approved the programme's coverage of that business or part-business under [section 17A](#DLM34334).
 
-(2) Registration may be subject to such reasonable conditions as the Director-General may specify, including conditions relating to the commencement of operations under the programme.
+(2) Registration may be subject to any reasonable conditions that the Director-General specifies. The conditions may include, but are not limited to, conditions relating to the commencement of operations under the programme.
 
 (3) The Director-General must, as soon as practicable after registering a risk management programme, supply the applicant with—
 
@@ -931,7 +960,10 @@ The register of risk management programmes must contain the following particular
 - (c) a registration number or other unique identifier; and
 - (d) an authorised copy of the registered risk management programme.
 
-(3A) The Director-General may, at any time during the 12-month period following the commencement of operations under a registered risk management programme, by written notice to the operator concerned, impose further conditions as if they were imposed on registration under subsection (2), or amend or revoke any conditions imposed under that subsection.
+(3A) The Director-General may, at any time, give the operator a notice in writing—
+
+- (a) imposing further conditions as if they were imposed on registration under subsection (2); or
+- (b) amending or revoking any conditions imposed under that subsection.
 
 (4) The Director-General must, as soon as practicable after registering a risk management programme, supply the operator's recognised risk management programme verifying agency with an authorised copy of the registered risk management programme.
 
@@ -941,7 +973,8 @@ The register of risk management programmes must contain the following particular
 
 - Section 22(1)(c): amended, on 1 April 2008, by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(1A): inserted, on 1 June 2005, by [section 12(1)](../2005/26-animal-products-amendment-act-2005.md#DLM338069) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 22(3A): inserted, on 1 June 2005, by [section 12(2)](../2005/26-animal-products-amendment-act-2005.md#DLM338069) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 22(2): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 22(3A): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 22(4): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1062,6 +1095,15 @@ The register of risk management programmes must contain the following particular
 
 (4) If the Director-General considers it necessary in the circumstances, and after having notified the operator of the proposed extension and the reasons for it and having given the operator a reasonable opportunity to be heard, the period of suspension may be extended for such further period not exceeding 3 months as the Director-General notifies to the operator in writing before the expiry of the original suspension.
 
+(4A) The operator of a registered risk management programme may suspend all or any operations under the programme for a minimum of 3 months and a maximum of 12 months.
+
+(4B) An operator who suspends a programme under subsection (4A) must give the Director-General a notice in writing stating—
+
+- (a) the date on which the suspension starts, which must be a date after the date of the notice; and
+- (b) the date on which the suspension ends; and
+- (c) which operations are suspended; and
+- (d) how the operator intends to deal with any affected animal material or product.
+
 (5) The Director-General must notify the appropriate recognised risk management programme verifying agency of any suspension under this section.
 
 (6) The Director-General may notify any suspension under this section in the *Gazette*.
@@ -1074,6 +1116,8 @@ The register of risk management programmes must contain the following particular
 
 <details><summary>Amendment history</summary>
 
+- Section 27(4A): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 27(4B): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 27(5): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1094,10 +1138,16 @@ The register of risk management programmes must contain the following particular
   - (iii) the material or product being produced or processed; or
   - (iv) the type of production or processing being carried out.
 
-(2) The Director-General may not deregister a risk management programme under this section unless he or she has first—
+(2) The Director-General may deregister a risk management programme under this section only if—
 
-- (a) notified the operator of the programme (whether orally or in writing) of the intention to deregister and the reason for deregistration; and
-- (b) given the operator an opportunity to be heard.
+- (a) the Director-General has given the operator of the programme notice orally or in writing—
+  - (i) saying that the Director-General intends to deregister the programme; and
+  - (ii) stating the reason for deregistration; and
+  - (iii) setting a reasonable date by which the operator must respond to the Director-General; and
+  - (iv) stating that the operator’s response may be made orally or in writing; and
+- (b) the Director-General—
+  - (i) has heard any representations that the operator wants to make; or
+  - (ii) has received no response from the operator by the date set.
 
 (3) Where the Director-General determines to deregister a risk management programme, the Director-General must—
 
@@ -1115,6 +1165,7 @@ The register of risk management programmes must contain the following particular
 <details><summary>Amendment history</summary>
 
 - Section 28(1)(c): substituted, on 26 September 2002, by [section 19](../2002/29-animal-products-amendment-act-2002.md#DLM148033) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 28(2): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 28(3)(b): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1173,14 +1224,16 @@ Where there is any conflict between the requirements of a registered risk manage
 
 #### 31 Object of sections 32 to 34
 
-The object of [sections 32 to 34](#DLM34376) is to recognise the general equivalence of food safety programmes and risk management programmes, and to minimise the problems of overlap of 2 separate legislative regimes, by—
+The object of [sections 32 to 34](#DLM34376) is to recognise the general equivalence of food control plans and risk management programmes, and to minimise the problems of overlap of 2 separate legislative regimes, by—
 
 - (a) allowing, in [section 32](#DLM34376), a secondary processor of an animal product which is a food to elect to operate solely under a risk management programme and this Act, rather than under the equivalent Food Act regime (particularly where the food is for export, and may require official assurances); and
-- (b) providing, in [section 34](#DLM34379), for the registration of food safety programmes as risk management programmes, and allowing switching between programmes in the case of persons who wish to operate principally under one regime, but may also need or wish to operate from time to time under the other regime in respect of all or part of their operations.
+- (b) providing, in [section 34](#DLM34379), for the registration of food control plans as risk management programmes, and allowing switching between plans and programmes in the case of persons who wish to operate principally under one regime, but may also need or wish to operate from time to time under the other regime in respect of all or part of their operations.
 
 <details><summary>Amendment history</summary>
 
+- Section 31: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 31: amended, on 26 September 2002, by [section 21](../2002/29-animal-products-amendment-act-2002.md#DLM148036) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 31(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -1188,7 +1241,7 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 #### 32 Secondary processors of animal products which are food may elect to operate under risk management programme
 
-(1) A secondary processor of an animal product which is a food within the meaning of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) may elect under this section to operate under a registered risk management programme rather than under a food safety programme or under the [Food Hygiene Regulations 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1974/169-food-hygiene-regulations-1974.md) in respect of that product.
+(1) A secondary processor of an animal product which is a food within the meaning of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) may elect under this section to operate under a registered risk management programme rather than under the applicable risk-based measure under the Food Act 2014 in respect of that product.
 
 (2) An election under this section—
 
@@ -1206,10 +1259,17 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 (6) When the Director-General has registered a secondary processor's risk management programme following an election of the processor under this section, the Director-General must—
 
-- (a) notify the chief executive of the agency for the time being responsible for the administration of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) and any relevant territorial authority (as defined in [section 8B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981) of the election; and
+- (a) notify the chief executive of the agency for the time being responsible for the administration of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) and any relevant territorial authority (as defined in [section 8(1)](../2014/32-food-act-2014.md#DLM2995824) of the Food Act 2014) of the election; and
 - (b) note the election on the register of risk management programmes in accordance with [section 19](#DLM34341).
 
 (7) Where an election is treated as revoked by subsection (5), the Director-General must similarly notify the chief executive and relevant territorial authority referred to in subsection (6)(a), and must note the revocation on the register.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 32(6)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM34377"></a>
 
@@ -1220,10 +1280,11 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 - (a) the product must meet the requirements imposed by or under this Act for the giving of official assurances, if any official assurance is to be given under this Act in relation to the product; and
 - (b) if it does not, it cannot be the subject of an official assurance under this Act.
 
-(2) For the purposes of subsection (1)(a), the secondary processor must operate under either a registered risk management programme or a food safety programme that is registered as a risk management programme in accordance with [section 34](#DLM34379), and meet such additional requirements as may be notified or made available under [section 60](#DLM34835).
+(2) For the purposes of subsection (1)(a), the secondary processor must operate under either a registered risk management programme or a food control plan that is registered as a risk management programme in accordance with [section 34](#DLM34379), and meet such additional requirements as may be notified or made available under [section 60](#DLM34835).
 
 <details><summary>Amendment history</summary>
 
+- Section 33(2): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 33(2): amended, on 26 September 2002, by [section 22](../2002/29-animal-products-amendment-act-2002.md#DLM148037) of the Animal Products Amendment Act 2002 (2002 No 29).
 
 </details>
@@ -1232,42 +1293,55 @@ The object of [sections 32 to 34](#DLM34376) is to recognise the general equival
 
 #### 34 Alternate or intermittent use of risk management programmes and food safety programmes
 
-(1) A secondary processor who wishes to have a food safety programme recognised as a risk management programme to be operated on an intermittent basis may apply to the Director-General for registration of the programme as a risk management programme.
+(1) A secondary processor who wishes to have a food control plan recognised as a risk management programme to be operated on an intermittent basis may apply to the Director-General for registration of the plan as a risk management programme.
 
 (2) The application must be in a manner approved by the Director-General and be accompanied by the prescribed fee (if any), and [sections 20(2) to 23](#DLM34345) apply to any such application as if it were an application under section 20(1).
 
-(3) Where a food safety programme is registered as a risk management programme,—
+(3) Where a food control plan is registered as a risk management programme,—
 
 - (a) its operator may operate under it only at the times and in the manner, and on the giving of such notification, as may be specified in conditions (if any) imposed under [section 22](#DLM34351); and
-- (b) during, or in respect of matters occurring during, any period when the operator operates under the programme as a risk management programme,—
+- (b) during, or in respect of matters occurring during, any period when the operator operates under the plan as a risk management programme,—
   - (i) for the purposes of this Act the operator is to be treated in respect of those operations as a person who is required to have a risk management programme in respect of those operations; and
   - (ii) subject to any regulations made under this section, the Food Act regime does not apply to those operations; and
 - (c) during, or in respect of matters occurring during any period when the operator does not so operate, the operator is to be treated as subject to the Food Act regime, and, subject to any regulations made under this section, this Part does not apply in relation to that period or matters occurring during it; and
-- (d) despite anything in this Act or the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the risk management programme is subject to whichever audit or verification regime is specified by the Director-General under subsection (4).
+- (d) despite anything in this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), the risk management programme is subject to whichever audit or verification regime is specified by the Director-General under subsection (4).
 
 (4) In imposing conditions on registration under [section 22(3)](#DLM34351), the Director-General—
 
-- (a) must specify whether and to what extent the programme is to be subject to the verification requirements of this Act or the audit requirements of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); and
-- (b) in making such a specification, is to have regard to the desirability of continuity in audit or verification services, functions, or requirements and to any overseas market access requirements notified or made available under [section 60](#DLM34835); and
-- (c) may impose such other conditions as are reasonable in light of the operator's proposed use of the programme.
+- (a) must specify whether and to what extent the plan is to be subject to the verification requirements of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
+- (b) in making such a specification, is to have regard to the desirability of continuity in verification services, functions, or requirements and to any overseas market access requirements notified or made available under [section 60](#DLM34835); and
+- (c) may impose such other conditions as are reasonable in light of the operator's proposed use of the plan.
 
-(5) Before registering a food safety programme as a risk management programme, the Director-General must advise the applicant of the conditions of the proposed registration and give the applicant the opportunity to withdraw the application.
+(5) Before registering a food control plan as a risk management programme, the Director-General must advise the applicant of the conditions of the proposed registration and give the applicant the opportunity to withdraw the application.
 
-(6) On registering a programme, the Director-General must as soon as practicable notify the fact and the conditions of the registration to—
+(6) On registering a plan, the Director-General must as soon as practicable notify the fact and the conditions of the registration to—
 
 - (a) the applicant; and
-- (b) the chief executive of the agency for the time being responsible for the administration of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), or the relevant territorial authority; and
+- (b) the chief executive of the agency for the time being responsible for the administration of the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), or the relevant territorial authority; and
 - (c) the applicant's recognised risk management programme verifying agency (if applicable); and
-- (d) the applicant's approved auditor under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md).
+- (d) the applicant's verifier or verification agency under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802).
 
-(7) Regulations and specifications made under [sections 166](#DLM36129) and [167](#DLM36133) may provide for matters relating to the registration of food safety programmes as risk management programmes under this Act. Such regulations may—
+(7) Regulations and specifications made under [sections 166](#DLM36129) and [167](#DLM36133) may provide for matters relating to the registration of food control plans as risk management programmes under this Act. Such regulations may—
 
-- (a) specify or set criteria for determining whether all or any 1 or more classes of such programmes are to be subject to the verification regime of this Act or the audit regime of the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); and
+- (a) specify or set criteria for determining whether all or any 1 or more classes of such plans are to be subject to the verification regime of this Act or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); and
 - (b) exempt persons or provide for their exemption, whether wholly, partially, or conditionally, from compliance with specified requirements imposed by or under either Act, where such exemptions are appropriate in the interests of avoiding unnecessary or undesirable duplication of equivalent duties or matters under the 2 Acts.
 
 <details><summary>Amendment history</summary>
 
+- Section 34(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(3): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(3)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(3)(d): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(4)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(4)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(4)(c): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(6): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(6)(b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 34(6)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 34(6)(d): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(7): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 34(7)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -1885,7 +1959,7 @@ If a person acting under the delegated authority of the Director-General refuses
 
 (1) The Director-General may, by notice under [section 167](#DLM36133), where satisfied that it is appropriate to do so having regard to the requirements of the relevant overseas market,—
 
-- (a) exempt from the requirements of any food standards issued under [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981 or any standards specified by notice under [section 167](#DLM36133) of this Act any 1 or more classes or descriptions of animal material or animal product that is intended for export from New Zealand to any destination other than Australia:
+- (a) exempt from the requirements of any food standards issued under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) or any standards specified by notice under [section 167](#DLM36133) of this Act any 1 or more classes or descriptions of animal material or animal product that is intended for export from New Zealand to any destination other than Australia:
 - (b) exempt from the requirements of any such food standards that apply only in New Zealand any 1 or more classes or descriptions of animal material or animal product that is intended for export to Australia.
 
 (2) Regulations made under [section 166](#DLM36129) may also provide for exemptions of a kind referred to in subsection (1)(a) or (b).
@@ -1893,6 +1967,7 @@ If a person acting under the delegated authority of the Director-General refuses
 <details><summary>Amendment history</summary>
 
 - Section 60B: inserted, on 1 June 2005, by [section 17](../2005/26-animal-products-amendment-act-2005.md#DLM338075) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 60B(1)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -2697,7 +2772,7 @@ The Director-General may delegate under [section 41](https://github.com/joshmcar
 
 (1) An animal product officer may, for the purpose of determining whether or not any person is complying with this Act or any animal material or animal product or associated thing is in compliance with the requirements of this Act, without a warrant enter any place (other than a dwellinghouse or marae) at, in, or from which—
 
-- (a) any primary producer operates, or any animal product business that is subject to a risk management programme or a regulated control scheme or a food safety programme that is also registered as a risk management programme is operated; or
+- (a) any primary producer operates, or any animal product business that is subject to a risk management programme or a regulated control scheme or a food control plan that is also registered as a risk management programme is operated; or
 - (b) any kind of goods that is or includes animal material or product is processed for sale or sold; or
 - (c) any registered exporter operates; or
 - (d) any listed homekill or recreational catch service provider operates; or
@@ -2717,6 +2792,7 @@ The Director-General may delegate under [section 41](https://github.com/joshmcar
 <details><summary>Amendment history</summary>
 
 - Section 87(1): amended, on 1 October 2012, by [section 190(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136910) of the Search and Surveillance Act 2012 (2012 No 24).
+- Section 87(1)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 87(1)(b): amended, on 26 September 2002, by [section 37(1)](../2002/29-animal-products-amendment-act-2002.md#DLM148069) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 87(1)(e): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 87(1)(f): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
@@ -4220,6 +4296,18 @@ The explanatory note of regulations made under [section 118](#DLM35725) must ind
 
 These regulations deemed revoked on close of 30 June 2015 unless confirmed prior to that date.
 
+2017-07-01
+
+[Animal Products (Fees, Charges, and Levies) Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/99-animal-products-fees-charges-and-levies-amendment-regulations-2016.md#DLM6836819)
+
+revoked at the close of 30 June 2017, unless earlier confirmed by an Act of Parliament
+
+2017-07-01
+
+[Animal Products (Dairy Industry Fees, Charges, and Levies) Amendment Regulations 2016](../../../secondary-legislation/pco-drafted/2016/100-animal-products-dairy-industry-fees-charges-and-levies-amendment-regulations.md#DLM6836725)
+
+revoked at the close of 30 June 2017, unless earlier confirmed by an Act of Parliament
+
 <details><summary>Amendment history</summary>
 
 - Section 125: replaced, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -4440,25 +4528,28 @@ These regulations deemed revoked on close of 30 June 2015 unless confirmed prior
 
 - (a) any animal product officer, official assessor, or recognised risk management programme verifier; or
 - (b) an assistant of such a person; or
-- (c) any recognised agency, recognised person, or other authorised person (including a person having functions or powers under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) in relation to a food safety programme that is registered as a risk management programme pursuant to [section 34](#DLM34379)),—
+- (c) any recognised agency, recognised person, or other authorised person (including a person having functions or powers under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)),—
 
 who is acting in the exercise or performance of a function, power, or duty under this Act or under any risk management programme.
 
 (2) A person commits an offence against this Act who, with intent to deceive, personates or pretends to be an animal product officer, official assessor, recognised risk management programme verifier or recognised risk management programme verifying agency, or a person referred to in subsection (1)(c).
 
-(3) A person who commits an offence against this section is liable on conviction to a fine not exceeding—
+(3) A person who commits an offence against this section is liable,—
 
-- (a) $250,000, in the case of a body corporate; or
-- (b) $50,000, in the case of an individual.
+- (a) for a body corporate, to a fine not exceeding $250,000:
+- (b) for an individual, to—
+  - (i) imprisonment for a term not exceeding 3 months; and
+  - (ii) a fine not exceeding $50,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 133(1)(a): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 133(1)(c): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 133(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 133(1)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 133(2): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 133(2): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
-- Section 133(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 133(3): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -4473,40 +4564,20 @@ who is acting in the exercise or performance of a function, power, or duty under
 - (c) being a recognised person, breaches or fails to carry out any of the duties specified in [section 112H](#DLM4715490); or
 - (d) being a registered exporter, breaches or fails to carry out any of the duties specified in [section 51](#DLM34811).
 
-(2) A person who commits an offence under subsection (1) is liable on conviction—
+(2) A person who commits an offence under subsection (1) is liable on conviction to—
 
-- (a) in the case of a breach or failure in relation to any of the duties specified in subsection (3), to—
-  - (i) in the case of a body corporate, a fine not exceeding $200,000:
-  - (ii) in the case of an individual, a fine not exceeding $50,000:
-- (b) in any other case, to—
-  - (i) in the case of a body corporate, a fine not exceeding $100,000:
-  - (ii) in the case of an individual, a fine not exceeding $25,000.
+- (a) in the case of a body corporate, a fine not exceeding $200,000:
+- (b) in the case of an individual, a fine not exceeding $50,000.
 
-(3) The duties that attract a penalty referred to in subsection (2)(a) are as follows:
-
-- (a) for operators of risk management programmes, the duties specified in—
-  - (i) [section 16(1)(c)](#DLM34325) (ensuring operations under a programme are adequately implemented and resourced):
-  - (ii) [section 16(1)(d)](#DLM34325) (ensuring operations under a programme are commensurate with capability and capacity of premises or place, facilities, equipment, and staff, etc):
-  - (iii) [section 16(1)(e)](#DLM34325) (giving recognised agencies and recognised persons appropriate freedom and access for their functions and activities):
-- (b) for recognised persons, the duties specified in—
-  - (i) [section 112H(c)](#DLM4715490) (maintaining impartiality and independence):
-  - (ii) [section 112H(e)](#DLM4715490) (reporting required matters to Ministry):
-  - (iii) *\[Repealed\]*
-- (c) for exporters, the duties specified in [section 51(b)](#DLM34811) (export only material or products that meet relevant standards and specifications, and relevant overseas market access requirements).
+(3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 134(1)(b): amended, on 31 August 2012, by [section 12(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(1)(c): amended, on 31 August 2012, by [section 12(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 134(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 134(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 134(3)(a)(iii): amended, on 31 August 2012, by [section 12(3)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 134(3)(a)(iii): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 134(3)(b): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
-- Section 134(3)(b)(i): amended, on 31 August 2012, by [section 12(4)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 134(3)(b)(ii): amended, on 31 August 2012, by [section 12(5)(a)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 134(3)(b)(ii): amended, on 31 August 2012, by [section 12(5)(b)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
-- Section 134(3)(b)(iii): repealed, on 31 August 2012, by [section 12(6)](../2012/59-animal-products-amendment-act-2012.md#DLM4443796) of the Animal Products Amendment Act 2012 (2012 No 59).
+- Section 134(2): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 134(3): repealed, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -4579,7 +4650,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
   - (iv) a specified operation was or was not suspended under [section 27](#DLM34363) or [section 58](#DLM34825); or
   - (v) any official assurance, or any statement under [section 83](#DLM35217), had or had not been given in respect of any animal material or animal product or consignment; or
   - (vi) a named person had or had not made an election under [section 32](#DLM34376) to operate under a registered risk management programme; or
-  - (vii) a specified food safety programme was or was not registered as a risk management programme, with specified conditions, pursuant to [section 34](#DLM34379); or
+  - (vii) a specified food control plan was or was not registered as a risk management programme, with specified conditions, pursuant to [section 34](#DLM34379); or
   - (viii) a specified document was or was not a copy of an official assurance given under this Act; or
   - (ix) a specified document was or was not a copy of a registered risk management programme; or
   - (x) a specified document was or was not a copy of a notice or direction given under this Act; or
@@ -4610,6 +4681,7 @@ In any proceedings for an offence against this Act relating to the sale of anima
 - Section 140(1)(a)(i): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(1)(a)(i): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
 - Section 140(1)(a)(iia): inserted, on 1 June 2005, by [section 23](../2005/26-animal-products-amendment-act-2005.md#DLM338088) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 140(1)(a)(vii): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 140(1)(c): amended, on 31 August 2012, by [section 13(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 140(1)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 140(3): amended, on 31 August 2012, by [section 13(2)](../2012/59-animal-products-amendment-act-2012.md#DLM4443797) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -4707,9 +4779,15 @@ the rules relating to the practice and procedure of District Courts for the time
 
 #### 148 Notification of application
 
-(1) Except as provided in [section 151](#DLM35779) (which relates to temporary compliance orders), the Director-General must serve notice of the application on every person directly affected by the application.
+(1) Except as provided in [section 151](#DLM35779) (which relates to interim compliance orders), the Director-General must serve notice of the application on every person directly affected by the application.
 
 (2) The notice must be served within 5 working days after the date on which the application is filed in the District Court, or within such further time as a District Court may allow.
+
+<details><summary>Amendment history</summary>
+
+- Section 148(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM35777"></a>
 
@@ -4930,7 +5008,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 #### 161 Disclosure of information for purpose of ensuring product safety, etc
 
-(1) The purpose of this section is to ensure that government agencies and other persons and agencies involved in risk management programmes, food safety programmes, or in the administration of other requirements imposed by or under this Act, are able to disclose to each other such information as is desirable or necessary to ensure—
+(1) The purpose of this section is to ensure that government agencies and other persons and agencies involved in risk management programmes, regulated control schemes, risk-based measures, or in the administration of other requirements imposed by or under this Act, are able to disclose to each other such information as is desirable or necessary to ensure—
 
 - (a) the health or well-being of producers, processors, consumers, and users of animal material and products; or
 - (b) the fitness for intended purpose of animal products; or
@@ -4955,7 +5033,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
   - (iva) the Marine Farming Act 1971:
   - (ivb) the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900):
   - (v) the Meat Act 1981:
-  - (vi) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
+  - (vi) *\[Repealed\]*
   - (vii) the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
   - (viii) the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
   - (viiia) the [National Animal Identification and Tracing Act 2012](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430202):
@@ -4965,26 +5043,37 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
   - (xi) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
   - (xia) the [Animal Welfare Act 1999](142-animal-welfare-act-1999.md#DLM49663):
   - (xib) the [Dairy Industry Restructuring Act 2001](../2001/51-dairy-industry-restructuring-act-2001.md#DLM106750):
+  - (xic) the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872):
+  - (xid) the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446):
+  - (xie) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
   - (xii) any other Act enacted in substitution for any of the above enactments:
 - (b) any primary producer, processor, transporter of animal material or product, or exporter:
 - (c) any recognised risk management programme verifier or recognised risk management programme verifying agency:
 - (d) any other person or body having functions or duties under this Act:
-- (e) any other person or body having an involvement in 1 or more risk management programmes or food safety programmes whose proper performance of their functions or duties depends on the supply of the relevant information:
-- (f) any management agency that is charged with the administration of pest management plans or pathway management plans under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622).
+- (e) any other person or body having an involvement in 1 or more risk management programmes or food control plans whose proper performance of their functions or duties depends on the supply of the relevant information:
+- (f) any management agency that is charged with the administration of pest management plans or pathway management plans under the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
+- (g) a territorial authority, as defined in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 <details><summary>Amendment history</summary>
 
+- Section 161(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(a)(ii): repealed, on 1 June 2005, by [section 24(a)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(iva): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(ivb): inserted, on 1 June 2005, by [section 24(b)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(ivb): amended, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 161(5)(a)(vi): repealed, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(a)(viiia): replaced, on 21 February 2012, by [section 75](../2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430572) of the National Animal Identification and Tracing Act 2012 (2012 No 2).
 - Section 161(5)(a)(viiib): inserted, on 1 June 2005, by [section 24(c)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(a)(xia): inserted, on 1 January 2000, by [section 194](142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
 - Section 161(5)(a)(xib): inserted, on 1 June 2005, by [section 24(d)](../2005/26-animal-products-amendment-act-2005.md#DLM338089) of the Animal Products Amendment Act 2005 (2005 No 26).
+- Section 161(5)(a)(xic): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 161(5)(a)(xid): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 161(5)(a)(xie): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(c): amended, on 1 June 2005, by [section 5(8)](../2005/26-animal-products-amendment-act-2005.md#DLM338037) of the Animal Products Amendment Act 2005 (2005 No 26).
 - Section 161(5)(c): amended, on 26 September 2002, by [section 5(10)](../2002/29-animal-products-amendment-act-2002.md#DLM148007) of the Animal Products Amendment Act 2002 (2002 No 29).
+- Section 161(5)(e): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 161(5)(f): amended, on 18 September 2012, by [section 93](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Section 161(5)(g): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -5162,7 +5251,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 (1) The Governor-General may from time to time, by Order in Council, make regulations for all or any of the following purposes:
 
-- (a) prescribing requirements, criteria, specifications, procedures, and related matters in relation to risk management programmes and the amending and updating of risk management programmes, and to elections to operate under a risk management programme under [section 32](#DLM34376) or the registration of a food safety programme as a risk management programme under [section 34](#DLM34379):
+- (a) prescribing requirements, criteria, specifications, procedures, and related matters in relation to risk management programmes and the amending and updating of risk management programmes, and to elections to operate under a risk management programme under [section 32](#DLM34376) or the registration of a food control plan as a risk management programme under [section 34](#DLM34379):
 - (b) prescribing requirements, criteria, specifications, and other related matters in respect of regulated control schemes in accordance with [section 38](#DLM34391):
 - (c) prescribing animal product standards, including criteria, specifications, and other related matters, in accordance with [section 44](#DLM34399):
 - (d) prescribing exemptions for any class of consignment, animal material or product, or person for the purposes of [section 50](#DLM34810), including prescribing conditions in respect of any such exemption and authorising the Director-General to exempt or impose conditions in relation to any consignment, animal material or product, or person of a prescribed class:
@@ -5197,6 +5286,7 @@ A person who is required by or under [section 159](#DLM35796) to keep records or
 
 <details><summary>Amendment history</summary>
 
+- Section 166(1)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 166(1)(e): replaced, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(ea): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
 - Section 166(1)(eb): inserted, on 31 August 2012, by [section 16(1)](../2012/59-animal-products-amendment-act-2012.md#DLM4443800) of the Animal Products Amendment Act 2012 (2012 No 59).
@@ -5373,6 +5463,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
