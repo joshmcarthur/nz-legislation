@@ -9,9 +9,9 @@ assent: "2002-12-24"
 
 # Local Government Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/84-local-government-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/84-local-government-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/84-local-government-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/84/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 24 December 2002
 
@@ -5006,6 +5006,34 @@ Regulations under [section 259](#DLM174083) may do any or all of the following:
 
 </details>
 
+<a id="DLM6760000"></a>
+
+#### 152A Effect of Food Act 2014 on bylaws
+
+(1) This section applies to the following documents:
+
+- (a) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
+- (b) regulations under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
+- (c) adopted joint food standards under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
+- (d) domestic food standards under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
+- (e) notices under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
+- (f) directions given by the chief executive of the Ministry under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802).
+
+(2) If a bylaw made by a council is inconsistent with a document,—
+
+- (a) the document prevails and the bylaw has no effect to the extent of the inconsistency; and
+- (b) the council must amend or revoke the bylaw to remove the inconsistency.
+
+(3) The council need not use the special consultative procedure set out in [section 83](#DLM172328) to amend or revoke the bylaw to remove the inconsistency, despite anything in this Act.
+
+(4) A council must not make a bylaw that is inconsistent with a document.
+
+<details><summary>Amendment history</summary>
+
+- Section 152A: inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
+
 ### The Crown bound by certain bylaws
 
 <a id="DLM172998"></a>
@@ -9718,7 +9746,7 @@ All applications, actions, appeals, proceedings, and other matters under any Act
 
 #### 310 Saving in respect of bylaws of Transit New Zealand
 
-The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.md#DLM423807) and of section 684(2) of the Local Government Act 1974 by this Act does not affect any bylaws made by Transit New Zealand under [section 61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of the Transit New Zealand Act 1989 or the power of the New Zealand Transport Agency to make further bylaws under section 61(3) of Government Roading Powers Act 1989.
+The repeal of [section 684(1)(38) to (40)](../1974/66-local-government-act-1974.md#DLM423807) and of section 684(2) of the Local Government Act 1974 by this Act does not affect any bylaws made by Transit New Zealand under [section 61(3)](../1989/75-transit-new-zealand-act-1989.md#DLM175419) of the Transit New Zealand Act 1989 or the power of the New Zealand Transport Agency to make further bylaws under section 61(3) of the Government Roading Powers Act 1989.
 
 <details><summary>Amendment history</summary>
 
@@ -19396,6 +19424,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Local Government Act 2002 Amendment Act 2015](../2015/21-local-government-act-2002-amendment-act-2015.md#DLM6403500) (2015 No 21)
 
 [Local Government Act 2002 Amendment Act 2014](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5706802) (2014 No 55)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
