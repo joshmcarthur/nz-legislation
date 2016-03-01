@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 24 August 2004
 
@@ -3697,12 +3697,12 @@ In [sections 118 to 120](#DLM306890), unless the context otherwise requires, **b
 - (a) an amendment to the standard specification referred to in subsection (1)(a); or
 - (b) a standard specification that is in substitution for the standard specification referred to in that subsection.
 
-(4) The Minister must, no later than 6 months after the date on which an amendment or a standard specification is promulgated by the Standards Council,—
+(4) The Minister must, no later than 6 months after the date on which an amendment or a standard specification is promulgated by the NZ Standards Organisation,—
 
 - (a) make a recommendation under subsection (3) in relation to the amendment or standard specification; or
 - (b) decide not to make a recommendation.
 
-(5) In this section, **Standards Council** means the Standards Council continued in existence under [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+(5) In this section, **NZ Standards Organisation** has the meaning given to it in [section 4(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015.
 
 1991 No 150 s 47A(3)
 
@@ -3710,6 +3710,8 @@ In [sections 118 to 120](#DLM306890), unless the context otherwise requires, **b
 
 - Section 119 heading: amended, on 28 November 2013, by [section 26(1)](../2013/100-building-amendment-act-2013.md#DLM3957278) of the Building Amendment Act 2013 (2013 No 100).
 - Section 119(2): amended, on 28 November 2013, by [section 26(2)](../2013/100-building-amendment-act-2013.md#DLM3957278) of the Building Amendment Act 2013 (2013 No 100).
+- Section 119(4): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 119(5): replaced, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -10568,9 +10570,15 @@ Material incorporated by reference in an instrument that expires or that is revo
 
 <a id="DLM309088"></a>
 
-#### 413 Application of Standards Act 1988 not affected
+#### 413 Application of Standards and Accreditation Act 2015 not affected
 
-[Sections 405 to 412](#DLM309074) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+[Sections 405 to 412](#DLM309074) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
+
+<details><summary>Amendment history</summary>
+
+- Section 413: amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
 
 ### Amendments and repeal
 
@@ -12275,6 +12283,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
