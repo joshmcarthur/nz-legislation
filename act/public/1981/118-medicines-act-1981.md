@@ -2,16 +2,16 @@
 title: "Medicines Act 1981"
 work: "act/public/1981/118"
 number: "1981 No 118"
-assent: "1981-10-23"
+assent: "1981-10-22"
 ---
 
 <a id="DLM53789"></a>
 
 # Medicines Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/118-medicines-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/118-medicines-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/118-medicines-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/118/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 23 October 1981
 
@@ -220,7 +220,7 @@ on or at any time after the importation of those goods and before they have ceas
 
 **pack** means to enclose in a container for the purpose of sale or supply
 
-**package**, in relation to any medicine or medical device, means any box, packet, or other receptacle in which 1 or more containers of the medicine or device, are or are to be enclosed; and, where any such box, packet, or other receptacle is or is to be itself enclosed in 1 or more other boxes, packets, or other receptacles, includes every such box, packet, or other receptacle
+**package**, in relation to any medicine or medical device, means any box, packet, or other receptacle in which 1 or more containers of the medicine or device are or are to be enclosed; and, where any such box, packet, or other receptacle is or is to be itself enclosed in 1 or more other boxes, packets, or other receptacles, includes every such box, packet, or other receptacle
 
 **pharmacist** means a health practitioner who is, or is deemed to be, registered with the Pharmacy Council established by the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) as a practitioner of the profession of pharmacy
 
@@ -297,7 +297,7 @@ and **sale** has a corresponding meaning
 - Section 2(1) **approved laboratory**: inserted, on 1 July 1992, by [section 2(2)](../1992/50-medicines-amendment-act-1992.md#DLM266220) of the Medicines Amendment Act 1992 (1992 No 50).
 - Section 2(1) **authorised prescriber**: replaced, on 1 July 2014, by [section 4(1)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **controlled drug**: inserted, on 22 October 2003, by [section 3(1)](../2003/84-medicines-amendment-act-no-3-2003.md#DLM217675) of the Medicines Amendment Act (No 3) 2003 (2003 No 84).
-- Section 2(1) **Customs**  or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
+- Section 2(1) **Customs** or **the Customs**: inserted, on 1 October 1996, by [section 289(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (1996 No 27).
 - Section 2(1) **delegated prescriber**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **delegated prescribing order**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
 - Section 2(1) **delegated prescribing rights**: inserted, on 1 July 2014, by [section 4(6)](../2013/141-medicines-amendment-act-2013.md#DLM4096113) of the Medicines Amendment Act 2013 (2013 No 141).
@@ -918,9 +918,9 @@ any medicine to which this section applies before the consent or provisional con
 - (o) a coloured specimen of every label and other descriptive matter proposed to be used on or included in, or to accompany, packages or containers containing the medicine:
 - (p) the name and address of the place or places where the manufacture, preparation, or packing is intended to be carried out.
 
-(3) Notwithstanding anything in subsection (1), in the case of a medicine to which [section 20](#DLM55054)  applies by virtue of subsection (1) of that section, the notice deposited with the Director-General under [section 24](#DLM55089) shall, subject to subsections (4) and (5), be a sufficient application for the consent of the Minister under the said section 20.
+(3) Notwithstanding anything in subsection (1), in the case of a medicine to which [section 20](#DLM55054) applies by virtue of subsection (1) of that section, the notice deposited with the Director-General under [section 24](#DLM55089) shall, subject to subsections (4) and (5), be a sufficient application for the consent of the Minister under the said section 20.
 
-(4) At any time before the publication of a notice in the *Gazette* signifying the consent of the Minister to the distribution of a medicine in respect of which an application under [section 20](#DLM55054)  has been made, the Director-General may, by notice in writing given to the person in whose name the application was made, require that person to supply—
+(4) At any time before the publication of a notice in the *Gazette* signifying the consent of the Minister to the distribution of a medicine in respect of which an application under [section 20](#DLM55054) has been made, the Director-General may, by notice in writing given to the person in whose name the application was made, require that person to supply—
 
 - (a) such samples of the medicine; and
 - (b) such further information or particulars concerning the medicine, or the manufacture, intended sale, distribution, or advertising of the medicine,—
@@ -1008,7 +1008,7 @@ In this section, and in [sections 23B](#DLM55085) and [23C](#DLM55087), unless t
 
 **application** means an application for the consent of the Minister under [section 20](#DLM55054), or for the provisional consent of the Minister under [section 23](#DLM55061), in relation to a medicine
 
-**commencement date** means the date this section, and [sections 23B](#DLM55085), and [23C](#DLM55087)  come into force
+**commencement date** means the date this section and [sections 23B](#DLM55085) and [23C](#DLM55087) come into force
 
 **confidential information** includes—
 
@@ -1084,7 +1084,7 @@ Where the Minister receives, or received not more than 5 years before the commen
   - (ii) if that disclosure or use is, in the opinion of the Minister, necessary to protect the health or safety of members of the public; or
 - (b) if, in the opinion of the Minister, the relevant committee, adviser, government department, statutory body, or person will take reasonable steps to ensure the confidential supporting information is kept confidential, disclose that confidential supporting information to—
   - (i) an advisory or technical committee appointed under [section 8](#DLM55016); or
-  - (ii) the Medicines Classifications Committee appointed under [section 9](#DLM55017); or
+  - (ii) the Medicines Classification Committee appointed under [section 9](#DLM55017); or
   - (iii) the Medicines Review Committee established under [section 10](#DLM55019); or
   - (iv) any adviser for the purpose of obtaining advice about the medicine to which the confidential supporting information relates; or
   - (v) a government department or statutory body for the purposes of the government department or statutory body; or
@@ -1347,7 +1347,7 @@ On the expiry of an approval of an application under [section 24D](#DLM55408), t
   - (ii) in the ordinary course of business with reference to the needs expressed by that person; or
 - (b) the sale or supply of a prescription medicine otherwise than pursuant to a prescription.
 
-(4) Subject to subsection (2), nothing in [section 20](#DLM55054) or [section 24](#DLM55089)  shall apply in respect of the sale or supply by a pharmacist of a medicine compounded by that pharmacist to suit the needs of a particular person.
+(4) Subject to subsection (2), nothing in [section 20](#DLM55054) or [section 24](#DLM55089) shall apply in respect of the sale or supply by a pharmacist of a medicine compounded by that pharmacist to suit the needs of a particular person.
 
 1960 No 97 ss 11(1), (2)(c), 13(1)(a), (2), 14(1)(a)
 
@@ -1496,7 +1496,7 @@ shall extend and apply to any agent or employee of a person so authorised acting
 
 #### 32 Exemptions for natural therapists and others
 
-Notwithstanding [sections 17](#DLM55034) and [20 to 24](#DLM55054)  or anything in any licence, but subject to the other provisions of this Act and to any regulations made under this Act, any natural therapist or other person may manufacture, pack, label, sell by retail, or supply in circumstances corresponding to retail sale, any medicine that neither is nor contains—
+Notwithstanding [sections 17](#DLM55034) and [20 to 24](#DLM55054) or anything in any licence, but subject to the other provisions of this Act and to any regulations made under this Act, any natural therapist or other person may manufacture, pack, label, sell by retail, or supply in circumstances corresponding to retail sale, any medicine that neither is nor contains—
 
 - (a) a prescription medicine; or
 - (b) a restricted medicine; or
@@ -1542,7 +1542,7 @@ and, subject to subsection (2), in doing any of those things, it shall not be ne
 
 #### 33 Exemptions in respect of procuring and exporting medicines
 
-Notwithstanding [sections 17 to 24](#DLM55034)  or anything in any licence, but subject to the other provisions of this Act and to any regulations made under this Act,—
+Notwithstanding [sections 17 to 24](#DLM55034) or anything in any licence, but subject to the other provisions of this Act and to any regulations made under this Act,—
 
 - (a) any person may procure a medicine if the person from whom he procures that medicine is authorised by or under this Act to sell or supply the medicine to him:
 - (b) any person may export, in the course or for the purpose of sale, any medicine that, at the time when it is exported, might lawfully be sold by a pharmacist to a person in New Zealand, whether pursuant to a prescription or otherwise.
@@ -1665,7 +1665,7 @@ Medicines Act 1968 s 63 (UK)
 
 (1) If a standard is prescribed in respect of a medicine, or a medical device, or the ingredient of a medicine, no person shall, in the course of any business, sell or supply any substance or article under a name that is likely to cause the person to whom the substance or article is sold or supplied to believe that that person is purchasing or otherwise acquiring that medicine, or that medical device, or a substance containing that ingredient, unless the substance or article, or the ingredient of the substance or article, complies with the standard.
 
-(2) If a persons sells an article to a purchaser in response to a request for a medicine or a medical device of a kind for which a standard is prescribed, he shall be deemed to sell a medicine or medical device of that kind and under such a description as is specified in subsection (1) unless he clearly notifies the purchaser at the time of sale that the article is not of that kind.
+(2) If a person sells an article to a purchaser in response to a request for a medicine or a medical device of a kind for which a standard is prescribed, he shall be deemed to sell a medicine or medical device of that kind and under such a description as is specified in subsection (1) unless he clearly notifies the purchaser at the time of sale that the article is not of that kind.
 
 (3) Notwithstanding that a medicine, or a medical device, or an ingredient of a medicine, otherwise conforms with the standard prescribed for that medicine, medical device, or ingredient, it shall be deemed not to conform with that standard if anything has been added to it—
 
@@ -2071,7 +2071,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 
 (1) Subject to subsection (2) and to [sections 52](#DLM56005), [55A](#DLM56012), and [55B](#DLM56014), on receiving an application, the licensing authority shall issue a licence, in accordance with regulations made under this Act, to the applicant if he is satisfied in respect of all the following matters:
 
-- (a) that the requirements of [section 50](#DLM55494)  have been complied with:
+- (a) that the requirements of [section 50](#DLM55494) have been complied with:
 - (b) that, in the case of an application made by a natural person on his own behalf, the applicant is a fit and proper person to hold the licence applied for, or, in the case of an application made on behalf of a body corporate, the applicant (body corporate) is of good repute:
 - (c) that the applicant is not subject to any disqualification under [section 83](#DLM56083):
 - (d) that, in the case of an application made by a natural person on his own behalf, the applicant, or, in the case of an application made on behalf of a body corporate, every person proposed to be a responsible person for the purposes of the licence applied for, has a sufficient knowledge of the obligations of a licensee and of the hazards associated with the medicines in which it is proposed to deal:
@@ -2234,7 +2234,7 @@ SR 1964/64 r 20A; SR 1969/45 r 6
 
 #### 55B Licensing authority may require further information
 
-(1) The licensing authority, may for 1 or more of the purposes set out in subsection (2), require an applicant for a licence to operate a pharmacy to supply information additional to that contained in the application.
+(1) The licensing authority may, for 1 or more of the purposes set out in subsection (2), require an applicant for a licence to operate a pharmacy to supply information additional to that contained in the application.
 
 (2) The purposes referred to in subsection (1) are—
 
@@ -2488,7 +2488,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 60 Exemption for certain advertisements
 
-Without limiting any power to make regulations under this Act, nothing in [section 57(1)(g)](#DLM56045) or [section 58](#DLM56046) or [section 59](#DLM56047)  shall apply to any medical advertisement that—
+Without limiting any power to make regulations under this Act, nothing in [section 57(1)(g)](#DLM56045) or [section 58](#DLM56046) or [section 59](#DLM56047) shall apply to any medical advertisement that—
 
 - (a) is distributed only to persons referred to in [section 58(1)(c)(ii)](#DLM56046); or
 - (b) is contained in a publication that in the ordinary course circulates solely or principally, or is distributed solely or principally, to those persons; or
@@ -2576,11 +2576,11 @@ Without limiting any power to make regulations under this Act, nothing in [secti
 
 #### 64 Further provisions relating to seizure and detention of articles
 
-(1) If any officer seizes any article under [section 63](#DLM56052)  in any premises or vehicle that is not in the occupation or use of the owner of the article, he shall forthwith give notice in writing of the seizure to the owner, or to the consignor or consignee, or to the agent of the owner, of the article, if his name and address are on or attached to the article or are otherwise known to the officer, and the address is that of a place in New Zealand.
+(1) If any officer seizes any article under [section 63](#DLM56052) in any premises or vehicle that is not in the occupation or use of the owner of the article, he shall forthwith give notice in writing of the seizure to the owner, or to the consignor or consignee, or to the agent of the owner, of the article, if his name and address are on or attached to the article or are otherwise known to the officer, and the address is that of a place in New Zealand.
 
 (2) Subject to subsection (3), where any article is seized under paragraph (i) or paragraph (j) of [section 63(2)](#DLM56052), it may, at the option of the officer concerned, be detained in the premises or vehicle where it was ordered to be seized, or removed to another place and detained there, at the expense of the owner at the time of the seizure.
 
-(3) An officer shall release any article seized by him under [section 63](#DLM56052)  when he is satisfied—
+(3) An officer shall release any article seized by him under [section 63](#DLM56052) when he is satisfied—
 
 - (a) that all the provisions of this Act and of any regulations made under this Act, to the extent that they are material, have been complied with in respect of the article; and
 - (b) that the article is fit for the purpose for which it is intended to be sold or used.
@@ -2589,7 +2589,7 @@ Without limiting any power to make regulations under this Act, nothing in [secti
 
 (5) Without prejudice to the owner's liability under subsections (2) and (4), where the article was, at the time of the seizure, in the possession of a person who was not the owner and the identity of the owner is not known to the officer, the person in whose possession the article was at that time shall be liable for any costs and expenses incurred in the detention, removal, or disposition of that article.
 
-(6) If any article seized under [section 63](#DLM56052)  is not destroyed or otherwise disposed of under this section, it shall be returned to the person from whom it was seized when the officer concerned is satisfied of the matters referred to in subsection (3).
+(6) If any article seized under [section 63](#DLM56052) is not destroyed or otherwise disposed of under this section, it shall be returned to the person from whom it was seized when the officer concerned is satisfied of the matters referred to in subsection (3).
 
 1969 No 7 s 21(5)–(8)
 
@@ -2743,7 +2743,7 @@ No prosecutor or witness in any prosecution under this Act shall be compelled to
 
 (2) A certificate referred to in subsection (1) shall be admissible in evidence only if—
 
-- (a) at least 14 clear days before the hearing at which the certificate is tendered, a copy of that certificate (in addition to the copy required by [section 77(4)](#DLM56077)  to be served with the summons) is served, by or on behalf of the prosecutor, on the defendant, and the defendant is, at the same time, informed in writing that the prosecutor does not propose to call the analyst as a witness at the hearing; and
+- (a) at least 14 clear days before the hearing at which the certificate is tendered, a copy of that certificate (in addition to the copy required by [section 77(4)](#DLM56077) to be served with the summons) is served, by or on behalf of the prosecutor, on the defendant, and the defendant is, at the same time, informed in writing that the prosecutor does not propose to call the analyst as a witness at the hearing; and
 - (b) the defendant does not, by notice in writing given to the prosecutor at least 7 clear days before the hearing, require the analyst to be called by the prosecutor as a witness at the hearing.
 
 (3) No certificate referred to in subsection (1) shall be admissible in evidence if the court, of its own motion, directs that the result of the analysis shall be disregarded unless that result is proved by the oral evidence of the analyst.
@@ -2800,7 +2800,7 @@ No prosecutor or witness in any prosecution under this Act shall be compelled to
 
 #### 74 Certificates of Director-General or Medical Officer of Health
 
-(1) In any proceedings under this Act, a copy of a record or an extract therefrom made by an officer pursuant to this Act and certified to be a true copy by the officer who made it pursuant to [section 63(2)(h)](#DLM56052)  or the person who was caused by the Director-General or the Medical Officer of Health to make it pursuant to [section 66(2)](#DLM56058)  shall be deemed to be a true and correct copy until the contrary is proved.
+(1) In any proceedings under this Act, a copy of a record or an extract therefrom made by an officer pursuant to this Act and certified to be a true copy by the officer who made it pursuant to [section 63(2)(h)](#DLM56052) or the person who was caused by the Director-General or the Medical Officer of Health to make it pursuant to [section 66(2)](#DLM56058) shall be deemed to be a true and correct copy until the contrary is proved.
 
 (2) In any proceedings under this Act, a certificate purporting to be signed by a licensing authority—
 
@@ -2821,7 +2821,7 @@ shall, without proof of the signature of the licensing authority, be sufficient 
 
 - (a) except with the authority of an officer or under an order of a court, he removes, alters, or interferes in any way with any article seized or detained under this Act; or
 - (b) except with the authority of an officer or of an analyst or under an order of a court, he erases, alters, opens, breaks, or removes any mark, seal, or fastening placed by an officer under this Act on any sample or part of a sample procured under this Act, other than a part of a sample or bottle or container left with the owner of the medicine from which the sample was taken or the person from whom the sample was procured; or
-- (c) he refuses to sell to an officer, or to allow an officer to take, in the quantity that the officer reasonably requires as a sample, any medicine that appears to the officer to be intended for sale or to have been sold, or any advertising material or labelling material, that appears to the officer to be intended for use in connection with the sale of any article to which [section 63](#DLM56052)  applies or to have been so used; or
+- (c) he refuses to sell to an officer, or to allow an officer to take, in the quantity that the officer reasonably requires as a sample, any medicine that appears to the officer to be intended for sale or to have been sold, or any advertising material or labelling material, that appears to the officer to be intended for use in connection with the sale of any article to which [section 63](#DLM56052) applies or to have been so used; or
 - (d) he refuses or fails to give an officer any assistance that that officer may reasonably require him to give, or to give to an officer any information, or to produce or permit an officer to examine and make copies of and extracts from any books, documents, or other records, that that officer is expressly authorised by this Act to require to be given or produced or to examine or make, or may reasonably require to be given or produced or to examine or make, or when required to give any such information or to produce any such books, documents, or other records, knowingly makes any false statement in respect thereof.
 
 1969 No 7 s 29; 1979 No 27 s 59
@@ -3144,7 +3144,7 @@ may appeal to the High Court.
 
 (1) Subject to any order made by the court pursuant to paragraph (a) of subsection (5) of [section 89](#DLM56091), every decision referred to in subsection (1) of that section shall take effect according to its terms, notwithstanding that the time for appealing has not expired or that an appeal has not been determined.
 
-(2) No person shall be deprived of the right of appeal conferred by [section 89](#DLM56091)  merely because he has accepted a licence or complied with any requirement or condition imposed under this Act.
+(2) No person shall be deprived of the right of appeal conferred by [section 89](#DLM56091) merely because he has accepted a licence or complied with any requirement or condition imposed under this Act.
 
 (3) Where the High Court or the Court of Appeal modifies a decision of the Medicines Review Committee, or substitutes a new decision, the Minister, or the Director-General, or the licensing authority, as the case may require, shall take all necessary measures to implement the decision of the court.
 
@@ -4112,7 +4112,7 @@ Varicose veins
 
 ## Schedule 3 Incorporation by reference
 
-s 105F(2)
+[s 105F(2)](#DLM6194406)
 
 <details><summary>Amendment history</summary>
 
@@ -4245,9 +4245,16 @@ s 105F(2)
 
 <a id="DLM6194422"></a>
 
-#### 8 Application of Standards Act 1988, other enactments, and rules of law not affected
+#### 8 Application of Standards and Accreditation Act 2015, other enactments, and rules of law not affected
 
-Nothing in this schedule affects the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988, any other enactment, or any rule of law.
+Nothing in this schedule affects the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015, any other enactment, or any rule of law.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8 heading: amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Schedule 3 clause 8: amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
 
 **Human Assisted Reproductive Technology Act 2004**
 
@@ -4290,6 +4297,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Medicines Amendment Act 2013](../2013/141-medicines-amendment-act-2013.md#DLM4096102) (2013 No 141)
 
