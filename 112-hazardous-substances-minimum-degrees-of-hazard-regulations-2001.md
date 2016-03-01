@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/112/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/112/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 1 March 2016
 
 Silvia Cartwright, Governor-General
 
@@ -142,9 +142,16 @@ In these regulations, unless the context otherwise requires,—
 
 (2) In this regulation,—
 
-**food** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981, except that it does not include a food additive if that food additive has not been mixed with or added to any other food or drink
+**food** has the same meaning as in [section 9](../../../act/public/2014/32-food-act-2014.md#DLM2996074) of the Food Act 2014, except that it does not include a food additive if that food additive has not been mixed with or added to any other food or drink
 
-**food additive** has the same meaning as in section 2(1) of the Food Regulations 1984 (SR 1984/262).
+**food additive** means a substance added to food and regulated under an adopted joint food standard as defined in the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2) **food**: amended, on 1 March 2016, by [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Regulation 6(2) **food additive**: replaced, on 1 March 2016, by [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM5496102"></a>
 
@@ -591,6 +598,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Act 2014 (2014 No 32): [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621)
 
 Medicines Amendment Act 2013 (2013 No 141): [section 49](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096218)
 
