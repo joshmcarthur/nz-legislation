@@ -9,9 +9,9 @@ assent: "2002-11-18"
 
 # Climate Change Response Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/40-climate-change-response-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/40-climate-change-response-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/40-climate-change-response-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/40/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 18 November 2002
 
@@ -7610,13 +7610,15 @@ Material incorporated by reference in regulations that expires, or that is revok
 
 <a id="DLM1662758"></a>
 
-#### 177 Application of Standards Act 1988 not affected
+#### 177 Application of Standards and Accreditation Act 2015 not affected
 
-[Sections 169 to 176](#DLM1662746) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+[Sections 169 to 176](#DLM1662746) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
 
 <details><summary>Amendment history</summary>
 
 - Section 177: added, on 26 September 2008, by [section 50](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1131123) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
+- Section 177 heading: amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 177: amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -12354,6 +12356,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Climate Change Response (Unit Restriction) Amendment Act 2014](../2014/30-climate-change-response-unit-restriction-amendment-act-2014.md#DLM6111600) (2014 No 30)
 
