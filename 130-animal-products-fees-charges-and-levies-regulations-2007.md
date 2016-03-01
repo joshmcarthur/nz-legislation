@@ -10,9 +10,9 @@ gazetted: "2007-05-31"
 
 # Animal Products (Fees, Charges, and Levies) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/130-animal-products-fees-charges-and-levies-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/130/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2016
 
 Anand Satyanand, Governor-General
 
@@ -193,7 +193,7 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 1 | Application under [section 20](../../../act/public/1999/93-animal-products-act-1999.md#DLM34345) for registration of risk management programme | $155.00 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
 | 2 | Application under [section 25](../../../act/public/1999/93-animal-products-act-1999.md#DLM34359) for agreement to amendment of risk management programme | $77.50 per application<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
 | 3 | Fee in relation to update of risk management programme under [section 26](../../../act/public/1999/93-animal-products-act-1999.md#DLM34362) | $77.50 per application<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
-| 4 | Application under [section 34](../../../act/public/1999/93-animal-products-act-1999.md#DLM34379) for registration of food safety programme as risk management programme | $102.27 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
+| 4 | Application under [section 34](../../../act/public/1999/93-animal-products-act-1999.md#DLM34379) for registration of food control plan as risk management programme | $102.27 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
 | 5 | Application under [section 54](../../../act/public/1999/93-animal-products-act-1999.md#DLM34820) for registration as exporter | $155.00 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
 | 6 | Application for approval of premises for export of products where required under export requirements | $155.00 per application<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
 | 7 | Annual exporter registration fee under [section 57](../../../act/public/1999/93-animal-products-act-1999.md#DLM34824) | $155.00<br>plus assessment charge on hourly basis after the first hour as specified in [Part 2](#DLM437413) |
@@ -233,6 +233,12 @@ The Animal Products (Fees, Charges, and Levies) Regulations 2002 (SR 2002/138) a
 | 41 | Performance of a function, power, or duty that is—<br>- required to be undertaken under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices; and<br>- not prescribed elsewhere in these regulations | $77.50<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
 | 42 | Application for approval of any maintenance compounds that is required to be undertaken under the [Animal Products Act 1999](../../../act/public/1999/93-animal-products-act-1999.md#DLM33501), including under any regulations or notices | $77.50 per application<br>plus assessment charge on hourly basis after the first 30 minutes as specified in [Part 2](#DLM437413) |
 | \*Fee or charge exclusive of any applicable costs payable under [Parts 3](#DLM437415), [4](#DLM437416), and [5](#DLM437417) |  |  |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1 item 4: amended, on 1 March 2016, by [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM437413"></a>
 
@@ -628,5 +634,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2015](../2015/94-animal-products-fees-charges-and-levies-amendment-regulations-2015.md#DLM6466523) (LI 2015/94)
+
+Food Act 2014 (2014 No 32): [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621)
 
 [Animal Products (Fees, Charges, and Levies) Amendment Regulations 2011](../2011/270-animal-products-fees-charges-and-levies-amendment-regulations-2011.md#DLM3921213) (SR 2011/270)
