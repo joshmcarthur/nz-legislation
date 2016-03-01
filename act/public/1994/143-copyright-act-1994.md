@@ -9,9 +9,9 @@ assent: "1994-12-15"
 
 # Copyright Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/143-copyright-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/143-copyright-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/143-copyright-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/143/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 15 December 1994
 
@@ -490,7 +490,7 @@ Copyright, Designs and Patents Act 1988 s 9(1)–(3) (UK)
 
 #### 9 Meaning of issue to the public
 
-(1) References in this Act to the **issue of copies of a work to the public** mean the act of putting into circulation copies not previously put into circulation; and do not include the acts of—
+(1) References in this Act to the issue of copies of a work to the public mean the act of putting into circulation copies not previously put into circulation; and do not include the acts of—
 
 - (a) subsequent distribution or sale of those copies; or
 - (b) subject to subsections (2) and (3), subsequent hiring or loan of those copies; or
@@ -946,6 +946,8 @@ Copyright in a typographical arrangement of a published edition expires at the e
 
 (1B) Except as specified in subsection (1A), nothing in subsection (1) affects copyright in any work that is incorporated by reference in a work referred to in subsection (1).
 
+(1C) Subsection (1A) does not affect copyright in any New Zealand Standard (as that term is defined in the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900)).
+
 (2) Subsection (1) shall come into force on a date to be appointed by the Governor-General by Order in Council; and 1 or more Orders in Council may be made appointing different dates for different paragraphs of that subsection.
 
 <details><summary>Amendment history</summary>
@@ -955,6 +957,7 @@ Copyright in a typographical arrangement of a published edition expires at the e
 - Section 27(1)(i): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
 - Section 27(1A): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
 - Section 27(1B): inserted, on 14 April 2005, by [section 3](../2005/33-copyright-amendment-act-2005.md#DLM341203) of the Copyright Amendment Act 2005 (2005 No 33).
+- Section 27(1C): inserted, on 1 March 2016, by [section 44(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM6203033) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -9247,6 +9250,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 44](../2015/91-standards-and-accreditation-act-2015.md#DLM6203033)
 
 [Copyright (Infringing File Sharing and Cellular Mobile Networks) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/208-copyright-infringing-file-sharing-and-cellular-mobile-networks-order-2015.md) (LI 2015/208)
 
