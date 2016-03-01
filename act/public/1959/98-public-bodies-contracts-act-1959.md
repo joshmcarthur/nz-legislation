@@ -2,16 +2,16 @@
 title: "Public Bodies Contracts Act 1959"
 work: "act/public/1959/98"
 number: "1959 No 98"
-assent: "1959-10-23"
+assent: "1959-10-22"
 ---
 
 <a id="DLM324218"></a>
 
 # Public Bodies Contracts Act 1959
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1959/98-public-bodies-contracts-act-1959.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1959/98-public-bodies-contracts-act-1959.md) · [Official version](https://www.legislation.govt.nz/act/public/1959/98/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 23 October 1959
 
@@ -220,7 +220,6 @@ but no oral contract shall be made for any sum exceeding $1,000.
 | Rural Electrical Reticulation Council | [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857) (1992 No 122) |
 | South Canterbury Wallaby Board | Agricultural Pests Destruction Amendment Act 1971 (1971 No 74) |
 | Sport and Recreation New Zealand | [Sport and Recreation New Zealand Act 2002](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157116) (2002 No 38) |
-| Standards Council | [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) (1988 No 5) |
 | University Grants Committee | Universities Act 1961 (1961 No 54) |
 | Veterinary Council of New Zealand | [Veterinarians Act 2005](../2005/126-veterinarians-act-2005.md#DLM363858) (2005 No 126) |
 | Wairarapa Cadet Training Farm Trust Board | [Taratahi Agricultural Training Centre (Wairarapa) Act 1969](../1969/138-wairarapa-cadet-training-farm-act-1969.md#DLM394056) (1969 No 138) |
@@ -305,7 +304,7 @@ but no oral contract shall be made for any sum exceeding $1,000.
 - Schedule 1 Part 2 Rural Electrical Reticulation Council: amended, on 1 April 1993, by [section 173(2)](../1992/122-electricity-act-1992.md#DLM284137) of the Electricity Act 1992 (1992 No 122).
 - Schedule 1 Part 2 South Canterbury Wallaby Board: inserted, on 1 April 1972, by section 5(1) of the Agricultural Pests Destruction Amendment Act 1971 (1971 No 74).
 - Schedule 1 Part 2 Sport and Recreation New Zealand: inserted, on 1 January 2003, by [section 62](../2002/38-sport-and-recreation-new-zealand-act-2002.md#DLM157684) of the Sport and Recreation New Zealand Act 2002 (2002 No 38).
-- Schedule 1 Part 2 Standards Council: replaced, on 1 July 1988, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988 (1988 No 5).
+- Schedule 1 Part 2 Standards Council: repealed, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Part 2 Testing Laboratory Registration Council: repealed, on 21 October 2015, by [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 Part 2 Trade Union Education Authority: repealed, on 4 December 1992, by [section 10](../1992/102-union-representatives-education-leave-act-repeal-act-1992.md#DLM280652) of the Union Representatives Education Leave Act Repeal Act 1992 (1992 No 102).
 - Schedule 1 Part 2 Trustees of the National Library: repealed, on 6 May 2003, by [section 47](../2003/19-national-library-of-new-zealand-te-puna-matauranga-o-aotearoa-act-2003.md#DLM192277) of the National Library of New Zealand (Te Puna Mātauranga o Aotearoa) Act 2003 (2003 No 19).
@@ -578,7 +577,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
@@ -655,8 +654,6 @@ Consumer Council Act Repeal Act 1988 (1988 No 144):[section 9](https://github.co
 Development Finance Corporation of New Zealand Amendment Act 1988 (1988 No 141): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/141-development-finance-corporation-of-new-zealand-amendment-act-1988.md)
 
 Soil Conservation and Rivers Control Amendment Act 1988 (1988 No 48): [section 42(2)(a)](../1988/48-soil-conservation-and-rivers-control-amendment-act-1988.md#DLM131666)
-
-Standards Act 1988 (1988 No 5): [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md)
 
 New Zealand Horticulture Export Authority Act 1987 (1987 No 93): [section 64(2)](../1987/93-new-zealand-horticulture-export-authority-act-1987.md#DLM118177)
 
