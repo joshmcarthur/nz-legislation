@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Fair Trading Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/121-fair-trading-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/121-fair-trading-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/121-fair-trading-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/121/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 17 December 1986
 
@@ -144,8 +144,8 @@ Title
 
 **official standard** means—
 
-- (a) a New Zealand Standard within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988; or
-- (b) a standard specification prescribed by a body, organisation, or association having or performing similar functions to those of the Standards Council within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988
+- (a) a New Zealand Standard within the meaning of [section 4(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015; or
+- (b) a standard specification prescribed by a body, organisation, or association having or performing similar functions to those of the NZ Standards Organisation (as that term is defined in the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900))
 
 **person** includes a local authority, and any association of persons whether incorporated or not
 
@@ -223,6 +223,8 @@ and **supply** as a noun, **supplied**, and **supplier** have corresponding mean
 - Section 2(1) **negotiation**: inserted, on 18 December 2013, by [section 6(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 2(1) **officer of the Commission**: repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2(1) **official standard**: inserted, on 28 July 1997, by [section 2](../1997/43-fair-trading-amendment-act-1997.md#DLM410341) of the Fair Trading Amendment Act 1997 (1997 No 43).
+- Section 2(1) **official standard** paragraph (a): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 2(1) **official standard** paragraph (b): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) **place**: inserted, on 1 July 1990, by section 2 of the Fair Trading Amendment Act 1990 (1990 No 42).
 - Section 2(1) **services** paragraph (a)(iv): added, on 8 July 2003, by [section 3(2)](../2003/34-fair-trading-amendment-act-no-2-2003.md#DLM198934) of the Fair Trading Amendment Act (No 2) 2003 (2003 No 34).
 - Section 2(1) **standard form consumer contract**: inserted, on 17 June 2014, by [section 6(3)](../2013/143-fair-trading-amendment-act-2013.md#DLM3672927) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -4166,6 +4168,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
