@@ -9,11 +9,19 @@ assent: "2015-10-20"
 
 # Standards and Accreditation Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/91-standards-and-accreditation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/91/en/2015-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/91-standards-and-accreditation-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/91-standards-and-accreditation-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/91/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2016
 
 **Assent:** 20 October 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -35,6 +43,12 @@ This Act is the Standards and Accreditation Act 2015.
 (2) The remainder of this Act comes into force on a date appointed by the Governor-General by Order in Council.
 
 (3) Any provision of this Act that is not already in force on the day that is 6 months after the date on which this Act receives the Royal assent comes into force on that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): the remainder of this Act brought into force, on 1 March 2016, by the [Standards and Accreditation Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md#DLM6667209) (LI 2015/312).
+
+</details>
 
 <a id="DLM5946907"></a>
 
@@ -1659,20 +1673,20 @@ In [regulation 16](../../../secondary-legislation/pco-drafted/1999/373-weights-a
 
 > - (c) the Accreditation Council:
 
-**Legislative history**
+**Reprints notes**
 
-2014-07-22 Introduction (Bill 230–1)
+### 1 General
 
-2014-11-04 First reading and referral to Commerce Committee
+This is a reprint of the Standards and Accreditation Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-03-31 Reported from Commerce Committee (Bill 230–2)
+### 2 Legal status
 
-2015-05-19 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-07-01 Committee of the whole House (Bill 230–3)
+### 3 Editorial and format changes
 
-2015-10-15 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2015-10-20 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+[Standards and Accreditation Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/312-standards-and-accreditation-act-commencement-order-2015.md#DLM6667209) (LI 2015/312)
