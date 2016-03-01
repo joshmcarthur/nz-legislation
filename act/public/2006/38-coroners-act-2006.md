@@ -9,15 +9,15 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2013-08-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 27 August 2013
+**Version as at:** 1 March 2016
 
 **Assent:** 29 August 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -199,7 +199,7 @@ In this Act, unless the context otherwise requires,—
 - (b) to avoid doubt, includes persons whose relationship to the dead person is, or is through 1 or more relationships that are, that or those of—
   - (i) spouse, civil union partner, or de facto partner of the dead person:
   - (ii) child, parent, guardian, grandparent, brother, or sister of the dead person:
-  - (iii) stepchild, stepparent, stepbrother, or stepsister of the dead person
+  - (iii) stepchild, step-parent, stepbrother, or stepsister of the dead person
 
 **inquest** means a hearing held by a coroner in connection with an inquiry opened and conducted by a coroner under [Part 3](#DLM377591)
 
@@ -232,7 +232,7 @@ In this Act, unless the context otherwise requires,—
 - (d) the Director or a Deputy Director or a district inspector as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (e) a district inspector as defined in [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
 - (f) the Health and Disability Commissioner appointed under [section 8](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the Health and Disability Commissioner Act 1994:
-- (g) the Director or an officer as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981:
+- (g) a food safety officer as defined in [section 8(1)](../2014/32-food-act-2014.md#DLM2995824) of the Food Act 2014:
 - (h) an inspector appointed under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
 - (i) the New Zealand Transport Agency established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003:
 - (j) a Medical Officer of Health under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
@@ -260,7 +260,7 @@ In this Act, unless the context otherwise requires,—
 **specified recommendations or comments** means, in relation to a death, recommendations or comments by the designated coroner on either or both of the following:
 
 - (a) the avoidance of circumstances similar to those in which the death occurred:
-- (b) the way in which any people should act in circumstances of that kind
+- (b) the way in which any person should act in circumstances of that kind
 
 **vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water.
 
@@ -269,6 +269,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 9 **body** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9 **other investigating authority** paragraph (g): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 9 **other investigating authority** paragraph (i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 **other investigating authority** paragraph (l): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 **other investigating authority** paragraph (o): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
@@ -1023,7 +1024,7 @@ In ascertaining whether the family members or other people to whom the body is t
 
 (1) A part or sample referred to in [section 53](#DLM377587) or [55](#DLM377589) may be retained, or may be returned subject to specified conditions (for example, conditions relating to the storage of the part or sample in a sealed container) if, in the pathologist's opinion, returning it, or returning it otherwise than subject to the specified conditions, would endanger the health or safety of the public or a member of the public.
 
-(2) No part or sample referred to in [section 53](#DLM377587) or [55](#DLM377589) or [section 56](#DLM377590) may be returned or disposed of under that section unless—
+(2) No part or sample referred to in [sections 53](#DLM377587), [55](#DLM377589), or [56](#DLM377590) may be returned or disposed of under that section unless—
 
 - (a) the coroner has first confirmed in writing that the return or disposal (as the case requires) of the part or sample appears unlikely to prejudice the prevention, detection, investigation, prosecution, and punishment of criminal offences relating to the death concerned or its circumstances; and
 - (b) the return or disposal is otherwise lawful.
@@ -2503,7 +2504,7 @@ The chief coroner's functions under [section 7](#DLM377067).
 
 #### 1
 
-In this schedule, **former Act** means the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), and **former coroner**,—
+In this schedule, **former Act** means the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), and **former coroner**—
 
 - (a) means a person who, immediately before the repeal of the former Act by [section 143](#DLM378300), held office under the former Act as a coroner or deputy coroner; and
 - (b) in [clauses 7](#DLM378315), [8](#DLM378316), [14 to 16](#DLM378322), and [18](#DLM378327), includes a person who, at any time before the repeal of the former Act,—
@@ -2638,22 +2639,15 @@ Insert after the definition of **complaint** or **complaint about a Judge**:
 > - (a) holds office as the chief coroner or acting chief coroner, or as a relief coroner, under the Coroners Act 2006, or is (under section 8(d) of the District Courts Act 1947) a coroner by virtue of holding office as a District Court Judge; and
 > - (b) is exercising the judicial authority conferred on a coroner by the Coroners Act 2006
 
-.
-
 Paragraph (h) of the definition of **Head of Bench**: repeal and substitute:
 
-> (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
->
-> (i) in relation to a coroner, the chief coroner
-
-.
+> - (h) in relation to the Maori Land Court, the Chief Judge of the Maori Land Court:
+> - (i) in relation to a coroner, the chief coroner
 
 Paragraph (a)(viii) of the definition of **Judge**: repeal and substitute:
 
 > - (viii) a Judge of the Maori Land Court; or
 > - (ix) a coroner; and
-
-.
 
 <a id="DLM1434211"></a>
 
@@ -2727,9 +2721,9 @@ Definition of **coroner's order** in [section 2](https://github.com/joshmcarthur
 
 #### Corrections Act 2004 (2004 No 50)
 
-[Schedule 2](../2004/50-corrections-act-2004.md#DLM297181): repeal so much as relates to the Coroners Act 1988.
+[Schedule 2](../2004/50-corrections-act-2004.md#DLM1827005): repeal so much as relates to the Coroners Act 1988.
 
-[Part 1](../2004/50-corrections-act-2004.md#DLM298003) of Schedule 4: repeal so much as relates to the Coroners Act 1988.
+Part 1 of [Schedule 4](../2004/50-corrections-act-2004.md#DLM298002): repeal so much as relates to the Coroners Act 1988.
 
 <a id="DLM1434219"></a>
 
@@ -2770,8 +2764,6 @@ Insert after [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/
 [Section 84(1)(a)](../1956/65-health-act-1956.md#DLM307263): repeal and substitute:
 
 > - (a) provide, equip, and maintain places for the reception of dead bodies (**mortuaries**) pending the carrying out of any post-mortem examination or until removal for interment, and provide facilities for carrying out in the mortuaries post-mortems authorised or directed under the Coroners Act 2006 or under any other enactment and for making good for burial dead bodies on which post-mortems of that kind have been carried out:
-
-.
 
 <a id="DLM1434225"></a>
 
@@ -2849,8 +2841,6 @@ Heading to [section 19](../2004/59-visiting-forces-act-2004.md#DLM302835): omit 
 
 > - (a) if the coroner has not opened an inquiry into the death, he or she must not open an inquiry into the death until the criminal or disciplinary proceedings against the person have been finally concluded:
 
-.
-
 [Section 19(6)(b)](../2004/59-visiting-forces-act-2004.md#DLM302835): omit “inquest” in both places where it occurs and substitute in each case “inquiry”.
 
 [Schedule 2](../2004/59-visiting-forces-act-2004.md#DLM302863): repeal so much as relates to the Coroners Act 1988.
@@ -2869,13 +2859,15 @@ This is a reprint of the Coroners Act 2006 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Inquiries Act 2013 (2013 No 60): [section 39](../2013/60-inquiries-act-2013.md#DLM1566190)
 
