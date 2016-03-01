@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2015-10-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 October 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 17 November 1994
 
@@ -11600,7 +11600,7 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 - (c) standards, requirements, or rules—
   - (i) of any classification society or similar organisation; or
   - (ii) of any maritime sporting or maritime recreational organisation; or
-  - (iii) of Standards New Zealand, or a body or organisation outside New Zealand that has functions corresponding to the functions of the New Zealand Standards Council; or
+  - (iii) of the NZ Standards Organisation, or a body or organisation outside New Zealand that has functions corresponding to the functions of the NZ Standards Organisation; or
   - (iv) of a specialist body or organisation:
 - (d) any other material or document that, in the opinion of the Minister or the Director, is too large or impractical to be printed as part of the rule.
 
@@ -11631,13 +11631,15 @@ Before making any emergency rule under [section 37](#DLM335696) or [section 391]
 
 (8) Nothing in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 requires material that is incorporated by reference in a rule to be presented to the House of Representatives.
 
-(9) Subsections (1) to (8) do not affect the application of [sections 22 to 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+(9) Subsections (1) to (8) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
 
 1990 No 98 [s 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 452: replaced, on 23 October 2013, by [section 82](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698962) of the Maritime Transport Amendment Act 2013 (2013 No 84).
+- Section 452(1)(c)(iii): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+- Section 452(9): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -14670,6 +14672,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475001) (LI 2015/111)
 
