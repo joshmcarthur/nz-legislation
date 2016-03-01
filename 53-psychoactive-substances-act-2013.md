@@ -9,9 +9,9 @@ assent: "2013-07-17"
 
 # Psychoactive Substances Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2014-05-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/53-psychoactive-substances-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/53-psychoactive-substances-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/53/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 May 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 17 July 2013
 
@@ -285,12 +285,18 @@ In this Act, unless the context otherwise requires,—
 - (c) a medicine within the meaning of [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981 or a related product within the meaning of [section 94](../1981/118-medicines-act-1981.md#DLM56098) of that Act:
 - (d) a herbal remedy (within the meaning of [section 2(1)](../1981/118-medicines-act-1981.md#DLM53795) of the Medicines Act 1981):
 - (e) a dietary supplement (within the meaning of [regulation 2A](../../../secondary-legislation/pco-drafted/1985/208-dietary-supplements-regulations-1985.md#DLM2856310) of the Dietary Supplements Regulations 1985):
-- (f) any food (within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981):
+- (f) anything that is ordinarily used or represented for use as food or drink for human beings:
 - (g) any alcohol, unless the alcohol contains a psychoactive substance as defined in subsection (1) or (2) that is not alcohol:
 - (h) any tobacco product (within the meaning of [section 2(1)](../1990/108-smoke-free-environments-act-1990.md#DLM223196) of the Smoke-free Environments Act 1990), unless the tobacco product contains a psychoactive substance as defined in subsection (1) or (2) that is not tobacco:
 - (i) a substance, mixture, preparation, article, device, or thing that is, or that is of a kind that is, or belongs to a class that is, declared by the Governor-General by Order in Council made under [section 99](#DLM5043132) not to be a psychoactive substance for the purposes of this Act.
 
 2005 No 81 [s 31](../2005/81-misuse-of-drugs-amendment-act-2005.md#DLM356285)
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3)(f): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM5043008"></a>
 
@@ -2111,8 +2117,6 @@ The application, savings, and transitional provisions set out in [Schedule 1](#D
 
 > - (ba) an infringement offence against the Psychoactive Substances Act 2013; or
 
-.
-
 (3) In [section 272(5)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM153418), replace “subsection (3)(c), where a young person is charged with” with “subsection (3)(ba) or (c), where a young person is charged with an infringement offence referred to in subsection (3)(ba) or”.
 
 2013-07-18
@@ -2524,8 +2528,6 @@ In [section 2(1)](../1975/116-misuse-of-drugs-act-1975.md#DLM436106), definition
 
 > - (c) an approved product within the meaning of the Psychoactive Substances Act 2013
 
-.
-
 Repeal [sections 4C to 4E](../1975/116-misuse-of-drugs-act-1975.md#DLM3935908).
 
 <a id="DLM5043160"></a>
@@ -2560,8 +2562,6 @@ In the [Schedule](../2012/24-search-and-surveillance-act-2012.md#DLM4356950), in
 In [section 2(1)](../1957/87-summary-proceedings-act-1957.md#DLM310749), definition of **infringement notice**, after paragraph (j), insert:
 
 > - (ja) section 74 of the Psychoactive Substances Act 2013; or
-
-.
 
 <a id="DLM5043165"></a>
 
@@ -2616,5 +2616,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 [Psychoactive Substances Amendment Act 2014](../2014/24-psychoactive-substances-amendment-act-2014.md#DLM6099302) (2014 No 24)
