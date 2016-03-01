@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 13 August 1996
 
@@ -4378,7 +4378,7 @@ the person shall on the expiration of that period be deemed to have admitted the
 - (d) any whitebait, sports fish, ornamental fish, or unwanted aquatic life; or
 - (e) fish, aquatic life, or seaweed by any person in accordance with an authorisation given under the [Marine Reserves Act 1971](../1971/15-marine-reserves-act-1971.md#DLM397837); or
 - (f) seaweed of the class Rhodophyceae while it is unattached and cast ashore; or
-- (g) samples of fish, aquatic life, or seaweed under the authority of [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981 by an officer as defined in that Act or by a person assisting such an officer; or
+- (g) samples of fish, aquatic life, or seaweed under the authority of [sections 304](../2014/32-food-act-2014.md#DLM2996434) and [312](../2014/32-food-act-2014.md#DLM2996442) of the Food Act 2014 by a food safety officer as defined in that Act or by a person assisting such an officer; or
 - (h) samples of fish, aquatic life, or seaweed under the authority of section 6 of the Meat Act 1981 by an inspector as defined in that Act or by a person assisting such an inspector; or
 - (ha) samples of fish, aquatic life, or seaweed under the authority of Part 7 of the Animal Products Act 1999 by an animal product officer or official assessor as defined in that Act, or by a person assisting such an officer or assessor; or
 - (i) fish, aquatic life, or seaweed under the authority of a foreign fishing vessel licence issued under [section 83](#DLM396597); or
@@ -4431,6 +4431,7 @@ under the authority of a fishing permit unless that person is the holder of that
 
 <details><summary>Amendment history</summary>
 
+- Section 89(2)(g): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 89(2)(ha): inserted, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 89(2A): substituted, on 1 October 2004, by [section 35](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310911) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
 - Section 89(2B): repealed, on 1 October 2004, by [section 35](../2004/76-fisheries-amendment-act-no-3-2004.md#DLM310911) of the Fisheries Amendment Act (No 3) 2004 (2004 No 76).
@@ -18828,6 +18829,8 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 [Fisheries (Schedule 6) Order 2014](../../../secondary-legislation/pco-drafted/2014/281-fisheries-schedule-6-order-2014.md#DLM6240900) (LI 2014/281)
 
 [Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794400) (2014 No 60)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409): [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md)
 
