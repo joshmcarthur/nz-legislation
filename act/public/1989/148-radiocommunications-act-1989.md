@@ -9,15 +9,15 @@ assent: "1989-12-19"
 
 # Radiocommunications Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/148-radiocommunications-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/148-radiocommunications-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/148-radiocommunications-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/148/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 1 March 2016
 
 **Assent:** 19 December 1989
 
 **Commencement:** 19 December 1989
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -2904,7 +2904,13 @@ Where any person is alleged to have committed an infringement offence, that pers
 
 (2) Any reference standard may be in like manner amended or revoked at any time.
 
-(3) Any reference standard may adopt as a standard or specification any New Zealand Standard within the meaning of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md), or any specified part of any such New Zealand Standard.
+(3) Any reference standard may adopt as a standard or specification any New Zealand Standard or any part of a New Zealand Standard (as that term is defined in the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900)).
+
+<details><summary>Amendment history</summary>
+
+- Section 133(3): replaced, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
 
 <a id="DLM197387"></a>
 
@@ -3148,7 +3154,7 @@ Nothing in this Act shall prohibit any person in distress from using any means a
 
 (2) Nothing in subsection (1) applies in respect of the acquisition, by the Crown, of the management rights in relation to any radio frequencies where those management rights are acquired by the Crown—
 
-- (a) on the recording, under [section 10(2)](#DLM196513), of a record of management rights in relation to the frequencies to which those rights relate; or
+- (a) on the recording, under [section 10(2)](#DLM196513), of a record of management rights in relation to the frequencies to which those rights relate.
 - (b) *\[Repealed\]*
 
 (3) Nothing in subsection (1) applies in respect of the acquisition, by any person, of any management rights or any spectrum licence, where those management rights or that spectrum licence are or is acquired by that person pursuant to any right conferred on that person by [Part 16](#DLM197931).
@@ -3847,7 +3853,7 @@ Where, pursuant to [section 162(4)](#DLM197994), any person is registered as man
 
 (3) Where, in accordance with subsection (1), a spectrum licence is granted under [section 48](#DLM196937) to any body or organisation to transmit radio waves on any frequency, the conditions that apply to that spectrum licence shall, so far as possible, correspond to—
 
-- (a) the terms, conditions, and restrictions that applied to the radio licence held by that body or organisation in relation to that frequency immediately before a record of management rights was recorded under [section 10(2)](#DLM196513)  in relation to that frequency (or, where no such radio licence was held by that body or organisation at that time, the terms, conditions, and restrictions that applied to the radio licence last held by that body or organisation in relation to that frequency); and
+- (a) the terms, conditions, and restrictions that applied to the radio licence held by that body or organisation in relation to that frequency immediately before a record of management rights was recorded under [section 10(2)](#DLM196513) in relation to that frequency (or, where no such radio licence was held by that body or organisation at that time, the terms, conditions, and restrictions that applied to the radio licence last held by that body or organisation in relation to that frequency); and
 - (b) the restrictions that applied pursuant to [section 171](#DLM198223) in relation to—
   - (i) the broadcasting, by that body or organisation, of advertising programmes on that frequency; and
   - (ii) the purposes for which a radio licence was granted to that body or organisation in relation to that frequency,—
@@ -4468,9 +4474,15 @@ Material incorporated by reference in regulations that expires or is revoked, or
 
 <a id="DLM1460715"></a>
 
-#### 8 Application of Standards Act 1988 not affected
+#### 8 Application of Standards and Accreditation Act 2015 not affected
 
-[Clauses 1 to 7](#DLM1460706) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+[Clauses 1 to 7](#DLM1460706) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 8: replaced, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
 
 **Radiocommunications Amendment Act 2000**
 
@@ -4547,13 +4559,15 @@ This is a reprint of the Radiocommunications Act 1989 that incorporates all the 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
