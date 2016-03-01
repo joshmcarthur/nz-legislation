@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 26 August 1993
 
@@ -2815,7 +2815,7 @@ the Director-General may approve the place as a transitional facility for the pu
   - (i) to achieve the purpose of this Part; or
   - (ii) for the administration of this Part:
 - (c) any function, duty, or power imposed or conferred on the Ministry by or under any of the following Acts in relation to the effective management of risks associated with the movement of goods, persons, or craft into or out of New Zealand:
-  - (i) the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md):
+  - (i) the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802):
   - (ii) the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
   - (iii) the [Agricultural Compounds and Veterinary Medicines Act 1997](../1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md#DLM414576):
   - (iv) the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
@@ -2836,6 +2836,7 @@ the Director-General may approve the place as a transitional facility for the pu
 - Section 41A(1) **computer system**: replaced, on 24 June 2014, by [section 7(3)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 41A(1) **Joint Border Management System** or **JBMS**: replaced, on 24 June 2014, by [section 7(4)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 41A(1) **Ministry-related border management function**: inserted, on 24 June 2014, by [section 7(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 41A(1) **Ministry-related border management function** paragraph (c)(i): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 41A(2): inserted, on 24 June 2014, by [section 7(5)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965816) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
@@ -5664,6 +5665,12 @@ The explanatory note of a levy order made under [section 100L](#DLM4758114) must
 - (a) it is a confirmable instrument under [section 47B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012; and
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+2017-07-01
+
+[Biosecurity (Bovine Tuberculosis—Cattle and Deer Levy) Order 2016](../../../secondary-legislation/pco-drafted/2016/111-biosecurity-bovine-tuberculosiscattle-and-deer-levy-order-2016.md#DLM6838534)
+
+Biosecurity (Bovine Tuberculosis—Cattle and Deer Levy) Order 2016 revoked at the close of 30 June 2017, unless earlier confirmed (see LI 2016/111)
 
 <details><summary>Amendment history</summary>
 
@@ -8526,13 +8533,14 @@ In [sections 142M to 142S](#DLM4759433),—
 
 (2) [Subpart 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 3 of the Legislation Act 2012 applies to regulations that incorporate material, but the requirement in [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) to present a disallowable instrument to the House of Representatives does not apply to material incorporated in regulations.
 
-(3) [Sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988 are not affected by [sections 142L to 142R](#DLM4759419).
+(3) [Sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015 are not affected by [sections 142L to 142R](#DLM4759419).
 
 <details><summary>Amendment history</summary>
 
 - Section 142S: inserted, on 18 September 2012, by [section 59](../2012/73-biosecurity-law-reform-act-2012.md#DLM3388430) of the Biosecurity Law Reform Act 2012 (2012 No 73).
 - Section 142S(1): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 142S(2): replaced, on 1 February 2014, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 142S(3): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -11650,11 +11658,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
 [Biosecurity Amendment Act (No 2) 2015](../2015/56-biosecurity-amendment-act-no-2-2015.md#DLM6477601) (2015 No 56)
 
 [Biosecurity Amendment Act 2015](../2015/8-biosecurity-amendment-act-2015.md#DLM6403202) (2015 No 8)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 [Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965802) (2014 No 11)
 
