@@ -2,16 +2,16 @@
 title: "Food Act 1981"
 work: "act/public/1981/45"
 number: "1981 No 45"
-assent: "1981-10-14"
+assent: "1981-10-13"
 ---
 
 <a id="DLM48686"></a>
 
 # Food Act 1981
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2014-06-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1981/45-food-act-1981.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1981/45-food-act-1981.md) · [Official version](https://www.legislation.govt.nz/act/public/1981/45/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 June 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 14 October 1981
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Food Act 1981: repealed, on 1 March 2016, by [section 420(2)](../2014/32-food-act-2014.md#DLM2996583) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 An Act to consolidate and amend the law relating to the sale of food
 
@@ -3484,7 +3490,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Food Act 2014 (2014 No 32): [section 420(1)](../2014/32-food-act-2014.md#DLM2996583)
+Food Act 2014 (2014 No 32): [section 420(1), (2)](../2014/32-food-act-2014.md#DLM2996583)
 
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
