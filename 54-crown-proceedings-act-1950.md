@@ -2,16 +2,16 @@
 title: "Crown Proceedings Act 1950"
 work: "act/public/1950/54"
 number: "1950 No 54"
-assent: "1950-11-23"
+assent: "1950-11-22"
 ---
 
 <a id="DLM261466"></a>
 
 # Crown Proceedings Act 1950
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/54-crown-proceedings-act-1950.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1950/54-crown-proceedings-act-1950.md) · [Official version](https://www.legislation.govt.nz/act/public/1950/54/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 23 November 1950
 
@@ -150,7 +150,7 @@ This Act is subject to the [Limitation Act 2010](../2010/110-limitation-act-2010
 
 #### 6 Liability of the Crown in tort
 
-(1) Subject to the provisions of this Act and any other Act, and except as provided in subsection (4A), the Crown shall be subject to all those liabilities in tort to which, if it were a private person of full age and capacity, it would be subject—
+(1) Subject to the provisions of this Act and any other Act, and except as provided in subsection (4A) or (4B), the Crown shall be subject to all those liabilities in tort to which, if it were a private person of full age and capacity, it would be subject—
 
 - (a) in respect of torts committed by its servants or agents;
 - (b) in respect of any breach of those duties which a person owes to his or her servants or agents at common law by reason of being their employer; and
@@ -162,12 +162,17 @@ provided that no proceedings shall lie against the Crown by virtue of paragraph 
 
 (3) Where any functions are conferred or imposed upon an officer of the Crown as such either by any rule of the common law or by statute, and that officer commits a tort while performing or purporting to perform those functions, the liabilities of the Crown in respect of the tort shall be such as they would have been if those functions had been conferred or imposed solely by virtue of instructions lawfully given by the Crown.
 
-(4) Except as provided in subsection (4A), any enactment which negatives or limits the amount of the liability of any government department or officer of the Crown in respect of any tort committed by that department or officer shall, in the case of proceedings against the Crown under this section in respect of a tort committed by that department or officer, apply in relation to the Crown as it would have applied in relation to that department or officer if the proceedings against the Crown had been proceedings against that department or officer.
+(4) Except as provided in subsection (4A) or (4B), any enactment which negatives or limits the amount of the liability of any government department or officer of the Crown in respect of any tort committed by that department or officer shall, in the case of proceedings against the Crown under this section in respect of a tort committed by that department or officer, apply in relation to the Crown as it would have applied in relation to that department or officer if the proceedings against the Crown had been proceedings against that department or officer.
 
 (4A) Despite certain Crown servants being immune from liability under [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988,—
 
 - (a) a court may find the Crown itself liable in tort in respect of the actions or omissions of those servants; and
 - (b) for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md).
+
+(4B) Despite specified persons being immune from liability under [section 351](../2014/32-food-act-2014.md#DLM2996493) of the Food Act 2014,—
+
+- (a) a court may find the Crown itself liable in tort in respect of the actions or omissions of those persons; and
+- (b) for the purpose of determining whether the Crown is so liable, the court must disregard the immunity in [section 351](../2014/32-food-act-2014.md#DLM2996493).
 
 (5) No proceedings shall lie against the Crown by virtue of this section in respect of anything done or omitted to be done by any person while discharging or purporting to discharge any responsibilities of a judicial nature vested in him or her, or any responsibilities which he or she has in connection with the execution of judicial process.
 
@@ -175,9 +180,12 @@ provided that no proceedings shall lie against the Crown by virtue of paragraph 
 
 <details><summary>Amendment history</summary>
 
+- Section 6(1): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 6(1): amended, on 18 July 2013, by [section 62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 6(4): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 6(4): amended, on 18 July 2013, by [section 62(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
 - Section 6(4A): inserted, on 18 July 2013, by [section 62(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/49-state-sector-amendment-act-2013.md) of the State Sector Amendment Act 2013 (2013 No 49).
+- Section 6(4B): inserted, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -996,6 +1004,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
