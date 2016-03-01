@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2015-08-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 August 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 17 May 1993
 
@@ -4115,6 +4115,7 @@ The income of the Commissioner shall be exempt from income tax.
 | Financial Reporting Act 2013 | [Section 36N](../2013/101-financial-reporting-act-2013.md#DLM6521226) |
 | Financial Service Providers (Registration and Dispute Resolution) Act 2008 | [Section 24](../2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109527) |
 | Fisheries Act 1996 | [Sections 98](../1996/88-fisheries-act-1996.md#DLM396955) and [124](../1996/88-fisheries-act-1996.md#DLM397621) |
+| Food Act 2014 | [Clauses 2](../2014/32-food-act-2014.md#DLM2996851), [5](../2014/32-food-act-2014.md#DLM2996855), [8](../2014/32-food-act-2014.md#DLM5434038), [11](../2014/32-food-act-2014.md#DLM2996863), and [14](../2014/32-food-act-2014.md#DLM3435532) of Schedule 5 |
 | Friendly Societies and Credit Unions Act 1982 | [Sections 5](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59817), [40](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59863), and [130](../1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM60858) |
 | Gambling Act 2003 | [Section 204](../2003/51-gambling-act-2003.md#DLM209389) |
 | Health and Safety in Employment Act 1992 | [Section 19ZZB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) |
@@ -4151,6 +4152,7 @@ The income of the Commissioner shall be exempt from income tax.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 Part 1: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Schedule 2 Part 1: amended, on 1 July 2015, by [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335) of the Financial Reporting Amendment Act 2014 (2014 No 64).
 - Schedule 2 Part 1: amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Schedule 2 Part 1: amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
@@ -4808,6 +4810,8 @@ Public Safety (Public Protection Orders) Act 2014 (2014 No 68): [section 143](..
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
 Victims' Orders Against Violent Offenders Act 2014 (2014 No 45): [section 30](../2014/45-victims-orders-against-violent-offenders-act-2014.md#DLM5956629)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Privacy (Information Sharing Agreement between Inland Revenue and Internal Affairs) Order 2014 (LI 2014/223): [clause 14](../../../secondary-legislation/pco-drafted/2014/223-privacy-information-sharing-agreement-between-inland-revenue-and-internal.md#DLM6162817)
 
