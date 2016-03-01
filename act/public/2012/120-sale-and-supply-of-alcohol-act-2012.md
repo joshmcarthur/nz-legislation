@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 18 December 2012
 
@@ -1393,7 +1393,7 @@ The holder of an on-licence issued for premises or an off-licence (other than an
 
 (3) In subsection (1),—
 
-**appropriate New Zealand food standard**, in relation to any kind of alcohol, means the standard for alcohol of that kind that is for the time being in force under [section 11C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981
+**appropriate New Zealand food standard**, in relation to any kind of alcohol, means the standard for alcohol of that kind that is for the time being in force under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802)
 
 **beer** means the product, characterised by the presence of hops or preparations of hops, prepared by the yeast fermentation of an aqueous extract of malted or unmalted cereals, or both
 
@@ -1409,6 +1409,12 @@ The holder of an on-licence issued for premises or an off-licence (other than an
 **mead** means the product prepared from the complete or partial fermentation of honey.
 
 1989 No 63 [s 37(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(3): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM3339534"></a>
 
@@ -7641,6 +7647,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 [Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015](../2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md#DLM6559200) (2015 No 69)
 
 [Sale and Supply of Alcohol Amendment Act 2015](../2015/33-sale-and-supply-of-alcohol-amendment-act-2015.md#DLM6404802) (2015 No 33)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Auctioneers Act 2013 (2013 No 148): [section 28(3)](../2013/148-auctioneers-act-2013.md#DLM5788558)
 
