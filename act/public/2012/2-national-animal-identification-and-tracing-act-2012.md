@@ -9,9 +9,9 @@ assent: "2012-02-20"
 
 # National Animal Identification and Tracing Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/2-national-animal-identification-and-tracing-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/2/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 20 February 2012
 
@@ -63,7 +63,7 @@ Schedule 1, in relation to deer (cattle was brought into force by OIC on 1 July 
 
 <details><summary>Amendment history</summary>
 
-- Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the [National Animal Identification and Tracing Act Commencement Order 2012](../../../secondary-legislation/pco-drafted/2012/113-national-animal-identification-and-tracing-act-commencement-order-2012.md#DLM4499919) (SR 2012/113).
+- Section 2: sections 26, 29, 30(1)(b), 31, 32, and 33 and Schedule 1, but only in relation to cattle, brought into force, on 1 July 2012, by the National Animal Identification and Tracing Act Commencement Order 2012 (SR 2012/113).
 - Section 2: Schedule 1 brought into force for all purposes, on 1 March 2013, by [section 2(3)(b)](#DLM3752700).
 
 </details>
@@ -1675,7 +1675,13 @@ The explanatory note of an Order in Council made under [section 67(2)](#DLM34305
 
 (2) If material is incorporated by reference in regulations or standards made under this Act, [Schedule 3](#DLM4274907) applies to that material.
 
-(3) However, if the incorporated material is a New Zealand Standard (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988), that Act applies.
+(3) However, if the incorporated material is a New Zealand Standard (as defined in [section 4(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015), that Act applies.
+
+<details><summary>Amendment history</summary>
+
+- Section 70(3): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
 
 ### Transitional provisions
 
@@ -2307,7 +2313,7 @@ An application for a search warrant must contain or be accompanied by a statemen
 
 #### 34 Restrictions on issue of search warrant
 
-(1) An issuing officer may issue a search warrant on application by a NAIT officer, if the issuing officer is satisfied that there are reasonable grounds—
+(1) An issuing officer may issue a search warrant on application by a NAIT officer if the issuing officer is satisfied that there are reasonable grounds—
 
 - (a) to suspect that an offence against this Act has been, is being, or will be committed; and
 - (b) to believe that the search will find evidence in respect of the offence.
@@ -3551,7 +3557,7 @@ If a body corporate is convicted of an offence against this Act, a director or m
 
 #### Ombudsmen Act 1975 (1975 No 9)
 
-[Part 2 of Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431744): insert the following in its appropriate alphabetical order:
+Part 2 of [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204): insert the following in its appropriate alphabetical order:
 
 > National Animal Identification and Tracing Organisation
 
@@ -3588,6 +3594,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [National Animal Identification and Tracing Amendment Act 2015](../2015/26-national-animal-identification-and-tracing-amendment-act-2015.md#DLM6404102) (2015 No 26)
 
