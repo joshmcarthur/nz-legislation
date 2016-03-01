@@ -2,16 +2,16 @@
 title: "Social Security Act 1964"
 work: "act/public/1964/136"
 number: "1964 No 136"
-assent: "1964-12-04"
+assent: "1964-12-03"
 ---
 
 <a id="DLM359106"></a>
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 4 December 1964
 
@@ -5883,6 +5883,12 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
 
+2017-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md)
+
+This order deemed revoked, or taken to have been invalid for past operation, at the close of 30 June 2017, unless earlier confirmed by an Act of Parliament.
+
 <details><summary>Amendment history</summary>
 
 - Section 61H: replaced, on 19 March 1990, by section 3(1) of the Social Security Amendment Act 1990 (1990 No 5).
@@ -6935,7 +6941,7 @@ such overseas benefit, pension, or periodical allowance, or part of it, as the c
   - (iii) a supported living payment on the ground of sickness, injury, disability, or total blindness, under [section 40B](#DLM361695); or
   - (iiia) *\[Repealed\]*
   - (iv) *\[Repealed\]*
-  - (v) jobseeker support; or
+  - (v) jobseeker support, except where granted under [section 88C(2) or (3)](#DLM5478530); or
   - (va) a young parent payment; or
   - (vi) an emergency benefit granted, on an application made after 31 July 1991, under [section 61](#DLM362536); and
 - (c) who, in respect of any dependent child in the care of the beneficiary, fails or refuses—
@@ -6984,7 +6990,7 @@ by an amount equal to $22.
 - Section 70A(1)(b)(iii): replaced, on 15 July 2013, by [section 90](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 70A(1)(b)(iiia): repealed, on 15 April 2005, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(1)(b)(iv): repealed, on 15 July 2013, by [section 104](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 70A(1)(b)(v): amended, on 15 July 2013, by [section 128(1)(k)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 70A(1)(b)(v): replaced, on 1 March 2016, by [section 70](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643905) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 70A(1)(b)(va): replaced, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 70A(1)(c): replaced, on 15 April 2005, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/30-social-security-social-assistance-amendment-act-2005.md) of the Social Security (Social Assistance) Amendment Act 2005 (2005 No 30).
 - Section 70A(2): amended, on 1 October 1993, by section 92(5) of the Income Tax Amendment Act (No 3) 1993 (1993 No 130).
@@ -9194,7 +9200,7 @@ In this Part, unless the context otherwise requires,—
 
 - (a) a standard for drug tests for evidential purposes; and
 - (b) a New Zealand standard, joint Australian/New Zealand standard, or other national or international standard; and
-- (c) prescribed (whether under [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988, or otherwise) in regulations made under [section 132](#DLM365893)
+- (c) prescribed (whether under [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015, or otherwise) in regulations made under [section 132](#DLM365893)
 
 **fail**, for a person and a drug test, means,—
 
@@ -9228,6 +9234,7 @@ In this Part, unless the context otherwise requires,—
 - Section 88A **controlled drug**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A **drug test**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A **evidential drug test**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88A **evidential drug test** paragraph (c): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 88A **fail**: inserted, on 15 July 2013, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 88A **job seeker agreement**: repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 88A **job seeker development activity**: repealed, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
@@ -17061,11 +17068,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [section 70](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6643905)
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Social Security (Long-term Residential Care) Amendment Regulations (No 3) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/291-social-security-long-term-residential-care-amendment-regulations-no-3-2015.md) (LI 2015/291)
 
 [Social Security (Commencement of Benefits) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) (2015 No 113)
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 3](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222926)
 
