@@ -2,16 +2,16 @@
 title: "Health Act 1956"
 work: "act/public/1956/65"
 number: "1956 No 65"
-assent: "1956-10-25"
+assent: "1956-10-24"
 ---
 
 <a id="DLM305839"></a>
 
 # Health Act 1956
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/65-health-act-1956.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1956/65-health-act-1956.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1956/65-health-act-1956.md) · [Official version](https://www.legislation.govt.nz/act/public/1956/65/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 25 October 1956
 
@@ -2110,7 +2110,7 @@ In this Part, unless the context otherwise requires,—
   - (ii) in the case of water available for supply, water that is—
     - (A) held out by its supplier as being suitable for drinking and other forms of domestic and food preparation use, whether in New Zealand or overseas; or
     - (B) supplied to people known by its supplier to have no reasonably available and affordable source of water suitable for drinking and other forms of domestic and food preparation use other than the supplier and to be likely to use some of it for drinking and other forms of domestic and food preparation use; but
-- (b) while standards applying to bottled water are in force under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), does not include—
+- (b) while standards applying to bottled water are in force under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), does not include—
   - (i) any bottled water that is covered by those standards; or
   - (ii) any bottled water that is exported; and
 - (c) to avoid doubt, does not include any water used by animals or for irrigation purposes that does not enter a dwellinghouse or other building in which water is drunk by people or in which other domestic and food preparation use occurs
@@ -2261,6 +2261,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 69G: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69G **drinking water** paragraph (b): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 69G **public health risk management plan**: repealed, on 5 December 2013, by [section 4(1)](../2013/119-health-amendment-act-2013.md#DLM5622408) of the Health Amendment Act 2013 (2013 No 119).
 - Section 69G **water safety plan**: inserted, on 5 December 2013, by [section 4(2)](../2013/119-health-amendment-act-2013.md#DLM5622408) of the Health Amendment Act 2013 (2013 No 119).
 
@@ -3482,7 +3483,7 @@ No drinking-water emergency declaration may remain in force for longer than 28 d
 - (a) may be declared even if an emergency has been declared under another enactment:
 - (b) remains in force in accordance with [section 69ZZB](#DLM1410319), even if an emergency has been declared under another enactment.
 
-(2) Despite subsection (1), if an emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), unless the Director-General directs otherwise, any designated officer is, when exercising any powers conferred by [section 69ZZD](#DLM1410321), subject to the direction of—
+(2) Despite subsection (1), if an emergency is declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) or the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), unless the Director-General directs otherwise, any designated officer is, when exercising any powers conferred by [section 69ZZD](#DLM1410321), subject to the direction of,—
 
 - (a) in the case of an emergency declared under the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md), the Controller (within the meaning of [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md) of the Civil Defence Emergency Management Act 2002); or
 - (b) in the case of an emergency declared under the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), the relevant office-holder who appointed the enforcement officer who declared the emergency.
@@ -4166,12 +4167,13 @@ The Director-General may, for the purpose of protecting the public, publish stat
 
 This Part does not apply to any water—
 
-- (a) supplied for food preparation use that is regulated under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); or
+- (a) supplied for food preparation use that is regulated under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); or
 - (b) that is subject to regulations or specifications made or issued under the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) or the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446).
 
 <details><summary>Amendment history</summary>
 
 - Section 69ZZZE: inserted, on 1 July 2008, by [section 7](../2007/92-health-drinking-water-amendment-act-2007.md#DLM969845) of the Health (Drinking Water) Amendment Act 2007 (2007 No 92).
+- Section 69ZZZE(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -6478,13 +6480,13 @@ Standards incorporated by reference in regulations that expire or that are revok
 
 <a id="DLM307981"></a>
 
-#### 112ZO Application of Standards Act 1988 not affected
+#### 112ZO Application of Standards and Accreditation Act 2015 not affected
 
-[Sections 112ZG to 112ZN](#DLM307957) do not affect the application of [sections 22 to 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) of the Standards Act 1988.
+[Sections 112ZG to 112ZM](#DLM307957) do not affect the application of [sections 29 to 32](../2015/91-standards-and-accreditation-act-2015.md#DLM5946960) of the Standards and Accreditation Act 2015.
 
 <details><summary>Amendment history</summary>
 
-- Section 112ZO: inserted, on 7 March 2005, by [section 4](../2004/3-health-national-cervical-screening-programme-amendment-act-2004.md#DLM238121) of the Health (National Cervical Screening Programme) Amendment Act 2004 (2004 No 3).
+- Section 112ZO: replaced, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 
 </details>
 
@@ -7100,7 +7102,7 @@ For the purposes of this Act any medical officer of health, or any health protec
 
 (3) Notice of any application under subsection (2) shall be given to the person against whom it is sought to bring the proceedings, and that person shall be entitled to be heard against the application.
 
-(4) Leave to bring such proceedings shall not be granted unless application for such leave is made within 6 months after the act, failure, or refusal, complained of, or, in the case of a continuance of injury or damage, within 6 months after the ceasing of the injury or damage.
+(4) Leave to bring such proceedings shall not be granted unless application for such leave is made within 6 months after the act, failure, or refusal complained of, or, in the case of a continuance of injury or damage, within 6 months after the ceasing of the injury or damage.
 
 (5) In granting leave to bring any such proceedings as aforesaid, the Judge may limit the time within which such leave may be exercised.
 
@@ -8289,9 +8291,11 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Infectious and Notifiable Diseases Order 2014](../../../secondary-legislation/pco-drafted/2014/293-infectious-and-notifiable-diseases-order-2014.md#DLM6248500) (LI 2014/293)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 [Health Amendment Act 2013](../2013/119-health-amendment-act-2013.md#DLM5622400) (2013 No 119)
 
