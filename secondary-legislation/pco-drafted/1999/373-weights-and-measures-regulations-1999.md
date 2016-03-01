@@ -10,9 +10,9 @@ gazetted: "1999-10-21"
 
 # Weights and Measures Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/373-weights-and-measures-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/373/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 1 March 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -122,7 +122,7 @@ Pursuant to [sections 41](../../../act/public/1987/15-weights-and-measures-act-1
 
 **solid fuel** means coal, coke, and any solid fuel derived from coal or of which coal or coke is a constituent
 
-**spirit dispenser** means a device that allows for the dispensing of a set measurement of spirits (as described in regulations 233 to 233H of the Food Regulations 1984)
+**spirit dispenser** means a device that allows for the dispensing of a set measurement of spirits (as described in an adopted joint food standard as defined in the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802))
 
 **stamp**,—
 
@@ -140,6 +140,7 @@ Pursuant to [sections 41](../../../act/public/1987/15-weights-and-measures-act-1
 <details><summary>Amendment history</summary>
 
 - Regulation 2(1) **scale interval**: substituted, on 1 April 2010, by [regulation 4](../2009/377-weights-and-measures-amendment-regulations-2009.md#DLM2599007) of the Weights and Measures Amendment Regulations 2009 (SR 2009/377).
+- Regulation 2(1) **spirit dispenser**: amended, on 1 March 2016, by [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -3318,6 +3319,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Food Act 2014 (2014 No 32): [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621)
 
 [Weights and Measures Amendment Regulations 2014](../2014/136-weights-and-measures-amendment-regulations-2014.md#DLM6063900) (LI 2014/136)
 
