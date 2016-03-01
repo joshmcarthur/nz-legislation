@@ -9,15 +9,15 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 1 March 2016
 
 **Assent:** 17 December 1992
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -180,7 +180,7 @@ The purposes of this Act are—
 
 **official standard** means—
 
-- (a) a New Zealand Standard within the meaning of the [Standards Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md):
+- (a) a New Zealand Standard within the meaning of the [Standards and Accreditation Act 2015](../2015/91-standards-and-accreditation-act-2015.md#DLM5946900):
 - (b) a standard specification prescribed by any standards organisation within the meaning of that Act
 
 **place** means—
@@ -356,6 +356,7 @@ and, in this definition,—
 - Section 2(1) **Minister**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) **Ministry**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) **national grid**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
+- Section 2(1) **official standard** paragraph (a): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Section 2(1) **performance standards**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **place**: inserted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **Plumbers, Gasfitters, and Drainlayers Board**: inserted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -6823,7 +6824,7 @@ Notwithstanding the repeals effected by [section 173(1)](#DLM284137), where any 
 - (a) that, immediately before the date of the commencement of this section, was the holder of a licence issued under section 20 of the Electricity Act 1968 and in force immediately before that date; or
 - (b) that is the successor of a person or body that, immediately before that date, was the holder of such a licence.
 
-(2) Every electricity distributor to which this section applies shall, during the period of 1 year beginning on the date of the commencement of this section, ensure that there is available, within the area that, immediately before the commencement of this section, was specified in the licence held by that electricity distributor or the person or body of which that electricity distributor is the successor, such number of persons as is sufficient to ensure that persons wishing to have prescribed electrical work tested, certified, or inspected for the purposes of [section 114(1)](#DLM283116) are able to have that testing, certification, and inspection carried out promptly and efficiently and at a reasonable cost.
+(2) Every electricity distributor to which this section applies shall, during the period of 1 year beginning on the date of the commencement of this section, ensure that there is available, within the area that, immediately before the commencement of this section, was specified in the licence held by that electricity distributor or the person or body of which that electricity distributor is the successor, such number of persons as is sufficient to ensure that persons wishing to have prescribed electrical work tested, certified, or inspected for the purposes of [section 114(1)](#DLM2859641) are able to have that testing, certification, and inspection carried out promptly and efficiently and at a reasonable cost.
 
 <a id="DLM284155"></a>
 
@@ -8007,13 +8008,15 @@ This is a reprint of the Electricity Act 1992 that incorporates all the amendmen
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
