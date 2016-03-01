@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 18 December 1991
 
@@ -198,7 +198,7 @@ Title
 - (c) where the person is a sole parent within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the application for the benefit was made after 24 July 1990,—
   - (i) *\[Repealed\]*
   - (ii) a supported living payment granted under section 40B on the ground of sickness, injury, disability, or total blindness of that Act:
-  - (iii) jobseeker support:
+  - (iii) subject to subsection (1A), jobseeker support:
   - (iv) *\[Repealed\]*
   - (v) young parent payment:
 - (d) where the person is a sole parent within the meaning of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and the application for the benefit was made on or after 1 August 1991, an emergency benefit granted under [section 61](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act,—
@@ -223,6 +223,8 @@ and **social security beneficiary** means a person who is in receipt of one of t
 
 - (a) income from employment that has a New Zealand source that is subject to the PAYE rules (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007):
 - (b) interest or a dividend that has a New Zealand source that is subject to the RWT rules (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007).
+
+(1A) The reference to jobseeker support in paragraph (c)(iii) of the definition of social security benefit in subsection (1) does not include jobseeker support granted under [section 88C(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964.
 
 (2) Unless otherwise specified, the application of any provision of this Act to a person, assessment, payment, or other matter shall be determined in respect of each day in a child support year, and any assessment or other calculation shall be made on the basis of the circumstances existing in relation to that day.
 
@@ -297,8 +299,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **social security benefit** paragraph (a): amended, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(i): repealed, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(ii): amended, on 15 July 2013, by [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 2(1) **social security benefit** paragraph (c)(iii): substituted, on 1 July 2001, by [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
-- Section 2(1) **social security benefit** paragraph (c)(iii): amended, on 15 July 2013, by [section 129](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 2(1) **social security benefit** paragraph (c)(iii): replaced, on 1 March 2016, by [section 4(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(1) **social security benefit** paragraph (c)(iv): repealed, on 15 July 2013, by [section 114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 2(1) **social security benefit** paragraph (c)(v): replaced, on 20 August 2012, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 2(1) **source deduction payment**: substituted, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -309,6 +310,7 @@ and **social security beneficiary** means a person who is in receipt of one of t
 - Section 2(1) **withholding income**: added (with effect on 1 April 2001), on 7 November 2001, by [section 3(1)(b)](../2001/90-child-support-amendment-act-2001.md#DLM119907) of the Child Support Amendment Act 2001 (2001 No 90).
 - Section 2(1) **withholding income** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **withholding income** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1A): inserted, on 1 March 2016, by [section 4(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 2(3): added, on 24 July 1999, by [section 2(3)](../1999/81-child-support-amendment-act-1999.md#DLM31220) of the Child Support Amendment Act 1999 (1999 No 81).
 - Section 2(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -9262,7 +9264,7 @@ In this clause and [clauses 2 to 8](#DLM5151125), unless the context otherwise r
 
 (2) The enactments are:
 
-- (a) [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4837674) of the Child Support Amendment Act 2013, except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [18](../2013/12-child-support-amendment-act-2013.md#DLM4071774), [19](../2013/12-child-support-amendment-act-2013.md#DLM4071776), [19A](../2013/12-child-support-amendment-act-2013.md#DLM5967315), [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655):
+- (a) [Part 1](../2013/12-child-support-amendment-act-2013.md#DLM4071717) of the Child Support Amendment Act 2013, except [sections 6](../2013/12-child-support-amendment-act-2013.md#DLM4837603), [18](../2013/12-child-support-amendment-act-2013.md#DLM4071774), [19](../2013/12-child-support-amendment-act-2013.md#DLM4071776), [19A](../2013/12-child-support-amendment-act-2013.md#DLM5967315), [31](../2013/12-child-support-amendment-act-2013.md#DLM4837653), and [32](../2013/12-child-support-amendment-act-2013.md#DLM4837655):
 - (b) [sections 206 to 215](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736327) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014:
 - (c) [sections 15](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391535), [23](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391543), and [28(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391548) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016.
 
@@ -9377,6 +9379,20 @@ After the commencement date, if any person applies for a variation of a court or
 <details><summary>Amendment history</summary>
 
 - Schedule 1 Part 1A: inserted, on 25 February 2016, by [section 55(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6773609"></a>
+
+#### 8AA Amendment of definition of social security benefit in section 2
+
+(1) The amendments made by [section 4(3) and (4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (the **2016 Act**) apply in relation to jobseeker support granted under [section 88C(2) or (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 whether the grant is made before, on, or after the day referred to in [section 2(2)(d)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391512) of the 2016 Act.
+
+(2) In relation to times before that day, this Act applies on and after that day as if those amendments had not been made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 8AA: inserted, on 1 March 2016, by [section 55(10)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391578) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -10157,8 +10173,6 @@ New Zealand Superannuation Act 2001 (2001 No 84): [section 77](../2001/84-new-ze
 Government Superannuation Fund Amendment Act 2001 (2001 No 47): [section 40](../2001/47-government-superannuation-fund-amendment-act-2001.md#DLM99003)
 
 Property (Relationships) Amendment Act 2001 (2001 No 5): [section 64(2)](../2001/5-property-relationships-amendment-act-2001.md#DLM87570)
-
-Social Security Amendment Act 2001 (2001 No 1): [section 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md)
 
 Family Courts Amendment Act 2000 (2000 No 65): [section 6](../2000/65-family-courts-amendment-act-2000.md#DLM76831)
 
