@@ -9,11 +9,21 @@ assent: "2006-09-25"
 
 # Standards Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/44-standards-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/44-standards-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/44/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/44-standards-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/44-standards-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/44-standards-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/44/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2016
 
 **Assent:** 25 September 2006
 
-This Act is administered by the Ministry of Economic Development.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Standards Amendment Act 2006: repealed, on 1 March 2016, pursuant to [section 46(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947000) of the Standards and Accreditation Act 2015 (2015 No 91).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -76,8 +86,6 @@ The following section is inserted after section [2](https://github.com/joshmcart
 
 > - (ca) to recommend specifications other than standards:
 
-.
-
 (3) Section [10(2)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) is amended by adding “and other specifications”.
 
 (4) Section [10(2)(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/5-standards-act-1988.md) is amended by inserting “and other specifications” after “standards”.
@@ -96,8 +104,16 @@ The following heading and section are inserted after section [25](https://github
 >
 > The Governor-General may, by Order in Council, make regulations that provide for the way in which nominations and appointments may be made under section 4(2).
 
-**Legislative history**
+**Eprint notes**
 
-13 September 2006 Divided from Standards and Conformance Bill (Bill 276-1) as Bill 276-2A
+### 1 General
 
-14 September 2006 Third reading
+This is an eprint of the Standards Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Standards and Accreditation Act 2015 (2015 No 91): [section 46(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947000)
