@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 March 2016
 
 **Assent:** 21 November 1997
 
@@ -272,14 +272,16 @@ The purpose of this Act is to—
 
 (4) The Director-General may also issue notices that set out the technical detail of how compliance with conditions imposed by regulations can be achieved.
 
-(5) This Act, by its subject matter, has a relationship with other Acts such as the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), and the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). Generally, the outcomes for which this Act regulates are those set under the other related Acts. For example:
+(5) This Act, by its subject matter, has a relationship with other Acts such as the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), and the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221). Generally, the outcomes for which this Act regulates are those set under the other related Acts. For example:
 
-- (a) maximum residue limits for food products are set under the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md); while
+- (a) maximum residue limits for food products are set under the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802); while
 - (b) this Act assesses and controls agricultural compounds to ensure the Food Act residue limit is not breached.
 
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 18 October 2007, by [section 6](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970093) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 4A(5): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 4A(5)(a): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -299,11 +301,16 @@ The purpose of this Act is to—
 - (a) must be notified via an Internet site that is, so far as practicable, publicly available free of charge; and
 - (b) may be set out, for the information of registered JBMS users, in Customs rules under [section 288(1)(j)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996.
 
-(4) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993.
+(4) In this section,—
+
+**border information** and **JBMS** have the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993
+
+**Ministry** has the meaning given in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993 and also has the meaning given in [section 2(1)](#DLM414583) of this Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 4B: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 4B(4): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -2585,7 +2592,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - (d) without reasonable excuse obstructs or hinders an ACVM officer, a recognised agency, or a recognised person in the exercise or performance of any functions, powers, or duties conferred or imposed by or under this Act; or
 - (e) interferes with any samples taken or tests carried out for the purposes of this Act.
 
-(3) Every veterinarian commits an offence who knowingly fails to provide any client with information to prevent the occurrence, in any primary produce from any animal treated with an agricultural compound, of residues of that compound which contravene any requirements of the Dairy Industry Act 1952, the Meat Act 1981, the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), or the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or any regulations or notices in force under those Acts.
+(3) Every veterinarian commits an offence who knowingly fails to provide any client with information to prevent the occurrence, in any primary produce from any animal treated with an agricultural compound, of residues of that compound which contravene any requirements of the Dairy Industry Act 1952, the Meat Act 1981, the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501), or the [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) or any regulations or notices in force under those Acts.
 
 (4) Every person commits an offence against this Act who—
 
@@ -2615,6 +2622,7 @@ the appeal is ready for hearing and the Registrar must arrange a hearing date as
 - Section 55(2)(d): amended, on 31 August 2012, by [section 12(2)(a)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)(d): amended, on 31 August 2012, by [section 12(2)(b)](../2012/58-agricultural-compounds-and-veterinary-medicines-amendment-act-2012.md#DLM3453111) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2012 (2012 No 58).
 - Section 55(2)(d): amended, on 18 October 2007, by [section 30(5)(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970137) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 55(3): amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 55(3): amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
 - Section 55(5): replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -3243,17 +3251,22 @@ and the Minister must take into account the results of that consultation.
 
 <a id="DLM415175"></a>
 
-#### 79 Relationship to other Acts
+#### 79 Relationship with other Acts
 
-Nothing in this Act affects the requirements of the [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663), the [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100), the [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622), the [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md), the [Wine Act 2003](../2003/114-wine-act-2003.md#DLM222446), the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839) (despite [section 138](../1956/65-health-act-1956.md#DLM308724) of that Act), the [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789), the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622), the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), or the [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501) in relation to any substance, mixture of substances, or biological compound.
+Nothing in this Act affects the requirements of any of the following Acts in relation to any substance, mixture of substances, or biological compound:
+
+- (a) [Misuse of Drugs Act 1975](../1975/116-misuse-of-drugs-act-1975.md#DLM436100):
+- (b) [Wild Animal Control Act 1977](../1977/111-wild-animal-control-act-1977.md#DLM16622):
+- (c) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789):
+- (d) [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622):
+- (e) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+- (f) [Animal Products Act 1999](../1999/93-animal-products-act-1999.md#DLM33501):
+- (g) [Animal Welfare Act 1999](../1999/142-animal-welfare-act-1999.md#DLM49663):
+- (h) [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802).
 
 <details><summary>Amendment history</summary>
 
-- Section 79: amended, on 18 October 2007, by [section 49(a)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 79: amended, on 18 October 2007, by [section 49(b)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 79: amended, on 18 October 2007, by [section 49(c)](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970162) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
-- Section 79: amended, on 1 January 2000, by [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965) of the Animal Welfare Act 1999 (1999 No 142).
-- Section 79: amended, on 1 November 1999, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md) of the Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94).
+- Section 79: replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -4428,6 +4441,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
+
 Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
@@ -4455,7 +4470,5 @@ Veterinarians Act 2005 (2005 No 126): [section 105](../2005/126-veterinarians-ac
 [Agricultural Compounds and Veterinary Medicines Act Commencement Order 2001](../../../secondary-legislation/pco-drafted/2001/100-agricultural-compounds-and-veterinary-medicines-act-commencement-order-2001.md#DLM27741) (SR 2001/100)
 
 [Agricultural Compounds and Veterinary Medicines Amendment Act 2000](../2000/50-agricultural-compounds-and-veterinary-medicines-amendment-act-2000.md#DLM75094) (2000 No 50)
-
-Animal Welfare Act 1999 (1999 No 142): [section 194](../1999/142-animal-welfare-act-1999.md#DLM51965)
 
 Animal Products (Ancillary and Transitional Provisions) Act 1999 (1999 No 94): [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/94-animal-products-ancillary-and-transitional-provisions-act-1999.md)
