@@ -10,9 +10,9 @@ gazetted: "2001-05-31"
 
 # Hazardous Substances (Classes 6, 8, and 9 Controls) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/117/en/2015-03-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/117-hazardous-substances-classes-6-8-and-9-controls-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/117/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 March 2015
+**Version as at:** 1 March 2016
 
 Silvia Cartwright, Governor-General
 
@@ -83,7 +83,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) means a route by which a person or other living organism can absorb a substance; and
 - (b) includes ingestion, inhalation, dermal contact, or contact with the eye or mucous membranes
 
-**food** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) of the Food Act 1981
+**food** has the same meaning as in [section 9](../../../act/public/2014/32-food-act-2014.md#DLM2996074) of the Food Act 2014
 
 **LOAEL** means the lowest observable adverse effect level, being the lowest dose or concentration of a substance at which a significant adverse biological effect or toxic effect is observed
 
@@ -109,6 +109,12 @@ In these regulations, unless the context otherwise requires,—
 **valid** has the same meaning as in [Schedule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/112-hazardous-substances-minimum-degrees-of-hazard-regulations-2001.md) of the Hazardous Substances (Minimum Degrees of Hazard) Regulations 2001
 
 **workplace exposure standard** means a concentration of a substance in air set in accordance with [regulations 29](#DLM40715) and [30](#DLM40718).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **food**: amended, on 1 March 2016, by [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
 
 <a id="DLM39666"></a>
 
@@ -1049,6 +1055,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 [Hazardous Substances (Classes 6, 8, and 9 Controls) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/46-hazardous-substances-classes-6-8-and-9-controls-amendment-regulations-2015.md) (LI 2015/46)
+
+Food Act 2014 (2014 No 32): [section 447](../../../act/public/2014/32-food-act-2014.md#DLM2996621)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
