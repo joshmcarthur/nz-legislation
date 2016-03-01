@@ -10,7 +10,9 @@ gazetted: "2015-05-14"
 
 # Food (Fees and Charges) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2015-05-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/96-food-fees-and-charges-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/96/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 March 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 11th day of May 2015
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry for Primary Industries.
 
 Pursuant to [sections 203](../../../act/public/2014/32-food-act-2014.md#DLM6087076), [204](../../../act/public/2014/32-food-act-2014.md#DLM2996315), and [208](../../../act/public/2014/32-food-act-2014.md#DLM2996318) of the Food Act 2014, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -43,22 +51,55 @@ These regulations come into force on 1 March 2016.
 
 #### 3 Fees and charges
 
-(1) The fees and charges set out in the [Schedule](#DLM6464408) are payable in respect of the matters specified in that schedule.
+(1) The fees and charges set out in the [Schedule](#DLM6464408) are payable in respect of the services (provided by the Ministry) that are specified in that schedule.
 
 (2) The fees and charges are exclusive of goods and services tax.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1): amended, on 1 March 2016, by [regulation 4](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646855) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+
+</details>
+
 <a id="DLM6464407"></a>
 
-#### 4 Chief executive and territorial authorities may grant exemption or waiver
+#### 4 Chief executive may exempt, waive, or refund fees and charges
 
-(1) The chief executive or a territorial authority may grant an exemption from, or waive or refund, any fee or charge specified in the [Schedule](#DLM6464408), in whole or in part, in any particular case or class of cases to which 1 or more of the following apply:
+The chief executive may grant an exemption from, or a waiver or refund of, any fee or charge for services (provided by the Ministry) specified in the [Schedule](#DLM6464408), in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
 
 - (a) the amount of the fee or charge is less than the reasonable cost of recovering the fee or charge:
-- (b) there has been administrative error on the part of the Ministry or the territorial authority:
-- (c) the chief executive or the territorial authority is satisfied that it would be unreasonable or unfair to require the payment of the fee or charge:
-- (d) the chief executive or the territorial authority considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
+- (b) the Ministry has made an administrative error:
+- (c) the chief executive is satisfied that it would be unreasonable or unfair to require payment of the fee or charge:
+- (d) the chief executive considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
 
-(2) This regulation is revoked—
+<details><summary>Amendment history</summary>
+
+- Regulation 4: replaced, on 1 March 2016, by [regulation 5](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646856) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+
+</details>
+
+<a id="DLM6763205"></a>
+
+#### 5 Territorial authorities may exempt, waive, or refund fees
+
+A territorial authority may grant an exemption from, or a waiver or refund of, any fee fixed by the territorial authority under [section 205](../../../act/public/2014/32-food-act-2014.md#DLM6087077) of the Food Act 2014, in whole or in part, in any particular case or class of case to which 1 or more of the following circumstances apply:
+
+- (a) the amount of the fee is less than the reasonable cost of recovering the fee:
+- (b) the territorial authority has made an administrative error:
+- (c) the territorial authority is satisfied that it would be unreasonable or unfair to require payment of the fee:
+- (d) the territorial authority considers that more efficient processes can be used (for example, batching services), resulting in lower costs.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: inserted, on 1 March 2016, by [regulation 5](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646856) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+
+</details>
+
+<a id="DLM6763214"></a>
+
+#### 6 Revocation of regulations 4 and 5
+
+[Regulations 4](#DLM6464407) and [5](#DLM6763205) are revoked—
 
 - (a) on 30 June 2019, if regulations are not made under [section 417](../../../act/public/2014/32-food-act-2014.md#DLM2996580) of the Food Act 2014 on or before that date; or
 - (b) on the earlier of the following dates, if regulations are made under [section 417](../../../act/public/2014/32-food-act-2014.md#DLM2996580) of the Food Act 2014 on or before 30 June 2019:
@@ -69,13 +110,19 @@ These regulations come into force on 1 March 2016.
 
 [Food (Fees and Charges) Regulations 2015](#DLM6464400)
 
-Regulation 4 is revoked on 30 June 2019, if regulations are not made under section 417 of the Food Act 2014 on or before that date see Reg 4(2)(a)
+Regulations 4 and 5 are revoked on 30 June 2019, if regulations are not made under section 417 of the Food Act 2014 on or before that date see Reg 6(a)
 
 2021-02-28
 
 [Food (Fees and Charges) Regulations 2015](#DLM6464400)
 
-Regulation 4 is revoked on the earlier of 28 February 2021 or the date specified as the end date of the principal Act’s introductory period in those regulations: see Reg 4(2)(b)
+Regulations 4 and 5 are revoked on the earlier of 28 February 2021 or the date specified as the end date of the principal Act’s introductory period in those regulations: see Reg 6(b)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6: inserted, on 1 March 2016, by [regulation 5](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646856) of the Food (Fees and Charges) Amendment Regulations 2015 (LI 2015/311).
+
+</details>
 
 <a id="DLM6464408"></a>
 
@@ -141,29 +188,24 @@ The chief executive may require payment of the Ministry’s actual and reasonabl
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6464415"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 March 2016, set fees and charges for services provided and functions performed under the [Food Act 2014](../../../act/public/2014/32-food-act-2014.md#DLM2995802) (the **principal Act**).
-
-The fees and charges are set out in the *[Schedule](#DLM6464408)*. *[Part 2](#DLM6464411) of the Schedule* sets out the fixed and hourly fees and charges for services and functions. The figures in *Part 2* are exclusive of goods and services tax (*see [regulation 3(2)](#DLM6464406)*). *Part 2* also provides when and by whom the fees and charges are payable. *[Part 3](#DLM6464413) of the Schedule* provides that disbursements may be payable in relation to the services and functions specified in *Part 2*.
-
-*[Regulation 4](#DLM6464407)* provides that the chief executive or a territorial authority may grant an exemption from, or waive or refund, any fee or charge under these regulations if certain circumstances exist. *Regulation 4* is made under [section 208](../../../act/public/2014/32-food-act-2014.md#DLM2996318) of the principal Act. Regulations made under that section must expire within a specified period not exceeding 5 years (*see* section 208(2)(a)). If regulations are made under [section 417](../../../act/public/2014/32-food-act-2014.md#DLM2996580) of the principal Act on or before 30 June 2019, *regulation 4* is revoked on the earlier of 28 February 2021 or the date specified as the end date of the principal Act’s introductory period in those regulations. Otherwise, *regulation 4* is revoked on 30 June 2019.
-
-**Regulatory impact statement**
-
-The Ministry for Primary Industries produced a regulatory impact statement on 18 March 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://mpi.govt.nz/law-and-policy/legal-overviews/regulatory-impact-statements/etc
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 May 2015.
 
-These regulations are administered by the Ministry for Primary Industries.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Food (Fees and Charges) Regulations 2015 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Food (Fees and Charges) Amendment Regulations 2015](311-food-fees-and-charges-amendment-regulations-2015.md#DLM6646847) (LI 2015/311)
