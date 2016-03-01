@@ -9,9 +9,9 @@ assent: "2012-04-05"
 
 # Search and Surveillance Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2015-05-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/24-search-and-surveillance-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/24-search-and-surveillance-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/24/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 May 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 5 April 2012
 
@@ -6700,9 +6700,25 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 |  | [199A](../1996/88-fisheries-act-1996.md#DLM4428301) | Fishery officer may enter, examine, and search any thing that relates to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) | All (except subparts 3 and 8) |
 |  | [200(1)](../1996/88-fisheries-act-1996.md#DLM398610) | Fishery officer may enter dwellinghouse or surrounds or Māori reservation (under power conferred elsewhere in [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191)) if authorised to do so by issuing officer | [Subparts 1](#DLM2136771), [3](#DLM2136781), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [207(1)](../1996/88-fisheries-act-1996.md#DLM398625) | Property seized by fishery officer in relation to suspected offence against [Fisheries Act 1996](../1996/88-fisheries-act-1996.md#DLM394191) may be held | [Subparts 1](#DLM2136771), [5](#DLM2136842), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
-| [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | [12(1) and (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | Food officer may seize and detain articles and advertising material or labelling material reasonably believed to be in contravention of [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) or, as applicable, any food standards or regulations made under that Act | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813), [119](#DLM2136815), [125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839)) |
-|  | [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | Local authority inspector and any assistant under his or her direction may seize and detain any food or appliance related to certain suspected offences under [Food Act 1981](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813), [119](#DLM2136815), [125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839)) |
-|  | [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1981/45-food-act-1981.md) | Authorised officer may apply for search warrant in relation to specified offences | [Section 6](#DLM2136635) |
+| [Food Act 2014](../2014/32-food-act-2014.md#DLM2995802) | [282](../2014/32-food-act-2014.md#DLM2996410) | Chief executive may give directions to complete and supply declaration | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [283](../2014/32-food-act-2014.md#DLM2996412) | Chief executive may give directions to impose movement or related controls | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [292](../2014/32-food-act-2014.md#DLM2996424) | Chief executive may require production of information | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [293](../2014/32-food-act-2014.md#DLM2996425) | Chief executive may require production of information | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [294](../2014/32-food-act-2014.md#DLM2996427) | Verifiers' rights of access and certain other powers | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [295](../2014/32-food-act-2014.md#DLM5431600) | Recognised person may exercise right of access to places, information, documents, etc | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [299](../2014/32-food-act-2014.md#DLM2996431) | Use of equipment by food safety officers to facilitate entry and search | [Section 110(e)](#DLM2136804) |
+|  | [300](../2014/32-food-act-2014.md#DLM2996432) | Food safety officer may copy documents, etc | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [306](../2014/32-food-act-2014.md#DLM2996436) | Food safety officer may seize, condemn, and require disposal | [Part 4](#DLM2136770) (other than [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813), [119](#DLM2136815), [125(4)](#DLM2136824), [131(5)(f)](#DLM2136838), and [133](#DLM2136839)) |
+|  | [308](../2014/32-food-act-2014.md#DLM2996438) | Food safety officer may ask about documents, etc | [Subpart 5](#DLM2136842) of Part 4 |
+|  | [309](../2014/32-food-act-2014.md#DLM2996439) | Food safety officer must identify himself or herself | [Section 131](#DLM2136838) |
+|  | [311](../2014/32-food-act-2014.md#DLM2996441) | Food safety officer may enter places without search warrant | [Part 4](#DLM2136770) (other than [subparts 2](#DLM4355336), [3](#DLM2136781), [6](#DLM2136860), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
+|  | [322](../2014/32-food-act-2014.md#DLM5431602) | Requirements about applications for search warrant | [Sections 98 to 100](#DLM2136789) |
+|  | [323](../2014/32-food-act-2014.md#DLM2996456) | Issuing officer's power to issue search warrant | [Sections 102 to 104](#DLM2136794) and [107](#DLM2136799), and [subpart 5](#DLM2136842) of Part 4 |
+|  | [325](../2014/32-food-act-2014.md#DLM1369903) | How search warrant can be transmitted | [Section 105](#DLM2136797) |
+|  | [326](../2014/32-food-act-2014.md#DLM2996458) | Search powers under warrant | [Section 110](#DLM2136804) |
+|  | [327](../2014/32-food-act-2014.md#DLM5431603) | How search powers to be carried out | [Sections 106](#DLM2136798), [111 to 114](#DLM3330247), [115(1)(b) and (3)](#DLM2136807), [116 to 130](#DLM2136809), [131(1) to (5)](#DLM2136838), [132](#DLM3330253), [133](#DLM2136839), [134](#DLM2136840), and [135](#DLM2136841) |
+|  | [328](../2014/32-food-act-2014.md#DLM2996462) | How seized property may be disposed of | Part 4 (other than [subparts 2](#DLM4355336), [3](#DLM2136781), [4](#DLM2136801), and [8](#DLM2136883)) |
+|  | [329](../2014/32-food-act-2014.md#DLM1369904) | Documents relating to search warrant must be retained | [Section 101](#DLM2136792) |
 | [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) | [67D(1)(e)](../1949/19-forests-act-1949.md#DLM256611) | Timber seized by Secretary (chief executive of Ministry of Agriculture and Forestry) or forestry officer may be disposed of in accordance with [Part 4](#DLM2136770) of the Search and Surveillance Act 2012 | [Subparts 1](#DLM2136771), [6](#DLM2136860), [7](#DLM2136877), [9](#DLM2136888), and [10](#DLM2136896) |
 |  | [67R](../1949/19-forests-act-1949.md#DLM256679) | Secretary (chief executive of Ministry of Agriculture and Forestry) and any forestry officer may enter various places to inspect indigenous timber from indigenous forest land and may seize indigenous timber involved in a contravention of [Forests Act 1949](../1949/19-forests-act-1949.md#DLM255625) | All (except [subparts 2](#DLM4355336), [3](#DLM2136781), [5](#DLM2136842), and [8](#DLM2136883) and [sections 118](#DLM2136813) and [119](#DLM2136815)) |
 |  | [71B(1)](../1949/19-forests-act-1949.md#DLM257401) | Various powers of entry conferred by Forests Act 1949 are subject to specified statutory restrictions (including all of [Part 4](#DLM2136770) of Search and Surveillance Act 2012) | All (except that [sections 118](#DLM2136813) and [119](#DLM2136815) apply to constables only) |
@@ -6803,6 +6819,7 @@ Until the commencement date (within the meaning of [section 394](../2011/81-crim
 
 <details><summary>Amendment history</summary>
 
+- Schedule: amended, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Schedule: amended, on 7 May 2015, by [section 114(2)](../2015/48-immigration-amendment-act-2015.md#DLM5655201) of the Immigration Amendment Act 2015 (2015 No 48).
 - Schedule: amended, on 26 March 2015, by [section 8(2)](../2015/17-land-transport-amendment-act-2015.md#DLM6402936) of the Land Transport Amendment Act 2015 (2015 No 17).
 - Schedule: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
@@ -6837,6 +6854,8 @@ Immigration Amendment Act 2015 (2015 No 48): [section 114(2)](../2015/48-immigra
 Land Transport Amendment Act 2015 (2015 No 17): [section 8](../2015/17-land-transport-amendment-act-2015.md#DLM6402936)
 
 New Zealand Security Intelligence Service Amendment Act 2014 (2014 No 73): [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/73-new-zealand-security-intelligence-service-amendment-act-2014.md)
+
+Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
 Road User Charges Amendment Act 2014 (2014 No 23): [section 16](../2014/23-road-user-charges-amendment-act-2014.md#DLM6040526)
 
