@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2015
+**Version as at:** 1 March 2016
 
 **Assent:** 17 December 1982
 
@@ -1587,6 +1587,8 @@ New Zealand Racing Board
 
 New Zealand Security Intelligence Service
 
+New Zealand Standards Approval Board
+
 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra
 
 Parliamentary Commissioner for the Environment
@@ -1744,6 +1746,7 @@ Winston Churchill Memorial Trust Board
 - Schedule 1 New Zealand Racing Authority: repealed, on 1 August 1992, by section 41 of the Racing Amendment Act 1992 (1992 No 41).
 - Schedule 1 New Zealand Racing Board: inserted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Schedule 1 New Zealand Racing Industry Board: repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
+- Schedule 1 New Zealand Standards Approval Board: inserted, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
 - Schedule 1 New Zealand Symphony Orchestra and any subsidiary of the New Zealand Symphony Orchestra: inserted, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 - Schedule 1 New Zealand Symphony Orchestra Limited: repealed, on 6 April 2004, by [section 36](../2004/20-new-zealand-symphony-orchestra-act-2004.md#DLM243147) of the New Zealand Symphony Orchestra Act 2004 (2004 No 20).
 - Schedule 1 New Zealand Trade Development Board: repealed, on 1 July 2003, by [section 84](../2003/27-new-zealand-trade-and-enterprise-act-2003.md#DLM197801) of the New Zealand Trade and Enterprise Act 2003 (2003 No 27).
@@ -1890,7 +1893,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
 [Official Information Amendment Act 2015](../2015/29-official-information-amendment-act-2015.md#DLM6403857) (2015 No 29)
 
