@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2015-07-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2016-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 July 2015
+**Version as at:** 4 March 2016
 
 **Assent:** 26 July 1989
 
@@ -6027,16 +6027,18 @@ This Part is repealed 4 years after the commencement date.
 | --- | --- | --- | --- | --- | --- |
 | Crown Asset Management Limited |  | ✓ | ✓ | ✓ |  |
 | Crown Fibre Holdings Limited |  |  |  |  |  |
-| Fairway Resolution Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Education Payroll Limited | ✓ | ✓ | ✓ | ✓ |  |
+| Fairway Resolution Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Health Benefits Limited | ✓ | ✓ | ✓ | ✓ |  |
-| The Network for Learning Limited |  |  |  |  |  |
+| Ōtākaro Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Research and Education Advanced Network New Zealand Limited | ✓ | ✓ | ✓ | ✓ |  |
 | Southern Response Earthquake Services Limited | ✓ | ✓ |  | ✓ |  |
 | Tāmaki Redevelopment Company Limited | ✓ | ✓ | ✓ | ✓ |  |
+| The Network for Learning Limited |  |  |  |  |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4A: amended, on 4 March 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md#DLM6739473) of the Public Finance (Ōtākaro Limited) Order 2016 (LI 2016/37).
 - Schedule 4A: amended, on 5 September 2014, by [clause 3](../../../secondary-legislation/pco-drafted/2014/290-public-finance-education-payroll-limited-order-2014.md#DLM6217003) of the Public Finance (Education Payroll Limited) Order 2014 (LI 2014/290).
 
 </details>
@@ -6181,6 +6183,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Public Finance (Ōtākaro Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md#DLM6739480) (LI 2016/37)
 
 [Public Finance (Road Safety Trust) Order 2015](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503600) (LI 2015/147)
 
