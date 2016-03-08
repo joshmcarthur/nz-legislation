@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2016-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 8 March 2016
 
 **Assent:** 17 October 2002
 
@@ -193,7 +193,7 @@ The purpose of this Act is—
 - (b) a radioactive material dispersal device; or
 - (c) a radiation-emitting device
 
-**radioactive material** has the same meaning as in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/23-radiation-protection-act-1965.md) of the Radiation Protection Act 1965
+**radioactive material** has the meaning given in Article 1 of the Nuclear Terrorism Convention
 
 **relevant date** has the meaning given to it in [section 69(4)](#DLM153351)
 
@@ -284,7 +284,7 @@ The purpose of this Act is—
 - Section 4(1) **plastic explosives**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **Plastic Explosives Convention**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 4(1) **radioactive device**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
-- Section 4(1) **radioactive material**: inserted, on 18 January 2004, by [section 4(1)](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219440) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
+- Section 4(1) **radioactive material**: replaced, on 8 March 2016, by [section 98(2)](../2016/6-radiation-safety-act-2016.md#DLM6339758) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 4(1) **Resolution 1267**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1333**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 4(1) **Resolution 1390**: inserted, on 20 November 2007, by [section 5](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034400) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -624,6 +624,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
   - (i) that causes death, injury, or disease to any person or substantial damage to property; or
   - (ii) with intent to cause, or being reckless as to whether it causes death, injury, or disease to any person or substantial damage to property; or
   - (iii) that causes, or is likely to cause, substantial damage to the environment; or
+- (aa) without lawful authority, carries, sends, transports, or otherwise moves nuclear material into or out of New Zealand; or
 - (b) commits theft, as defined in [section 219](../1961/43-crimes-act-1961.md#DLM329897) of the Crimes Act 1961, of nuclear material knowing that it was nuclear material; or
 - (c) fraudulently obtains nuclear material, knowing that it was nuclear material; or
 - (d) makes a demand for nuclear material by threat, or by use of force, or by any other form of intimidation with intent to steal it; or
@@ -639,6 +640,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 - Section 13C: inserted, on 18 January 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 13C(1)(a)(iii): added, on 20 November 2007, by [section 12(1)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13C(1)(aa): inserted, on 8 March 2016, by [section 98(3)](../2016/6-radiation-safety-act-2016.md#DLM6339758) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 13C(1)(e)(ii): amended, on 20 November 2007, by [section 12(2)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)(f): amended, on 20 November 2007, by [section 12(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
 - Section 13C(1)(g): added, on 20 November 2007, by [section 12(3)](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034439) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
@@ -686,7 +688,7 @@ A person commits an offence and is liable on conviction to a term of imprisonmen
   - (i) with intent to cause death or serious injury to any person or substantial damage to property or to the environment; or
   - (ii) with intent to compel any person, international organisation, or State to do, or refrain from doing an act; or
 - (c) threatens to commit an offence set out in paragraph (b); or
-- (d) unlawfully and intentionally demands radioactive material by threat, in circumstances that indicate the credibility of the threat; or
+- (d) unlawfully and intentionally demands by threat, in circumstances that indicate the credibility of the threat, or by use of force or by any other form of intimidation, any radioactive material, radioactive device, or nuclear facility; or
 - (e) by use of force,—
   - (i) uses or threatens to use radioactive material or a radioactive device; or
   - (ii) uses or damages or threatens to use or damage a nuclear facility.
@@ -696,6 +698,7 @@ A person commits an offence and is liable on conviction to a term of imprisonmen
 <details><summary>Amendment history</summary>
 
 - Section 13E: inserted, on 20 November 2007, by [section 13](../2007/102-terrorism-suppression-amendment-act-2007.md#DLM1034440) of the Terrorism Suppression Amendment Act 2007 (2007 No 102).
+- Section 13E(1)(d): replaced, on 8 March 2016, by [section 98(4)](../2016/6-radiation-safety-act-2016.md#DLM6339758) of the Radiation Safety Act 2016 (2016 No 6).
 - Section 13E(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -4189,6 +4192,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Radiation Safety Act 2016 (2016 No 6): [section 98](../2016/6-radiation-safety-act-2016.md#DLM6339758)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
