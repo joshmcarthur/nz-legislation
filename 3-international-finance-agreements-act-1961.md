@@ -9,9 +9,9 @@ assent: "1961-08-16"
 
 # International Finance Agreements Act 1961
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2015-12-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1961/3-international-finance-agreements-act-1961.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1961/3-international-finance-agreements-act-1961.md) · [Official version](https://www.legislation.govt.nz/act/public/1961/3/en/2016-03-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 11 December 2015
+**Version as at:** 11 March 2016
 
 **Assent:** 16 August 1961
 
@@ -706,7 +706,7 @@ To enable the Fund to fulfil the functions with which it is entrusted, the statu
 
 #### Section 2 Status of the Fund
 
-The Fund shall possess full juridicial personality, and in particular, the capacity:
+The Fund shall possess full juridical personality, and in particular, the capacity:
 
 - (i) to contract;
 - (ii) to acquire and dispose of immovable and movable property; and
@@ -824,28 +824,18 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 #### Section 3 Executive Board
 
 - (a) The Executive Board shall be responsible for conducting the business of the Fund, and for this purpose shall exercise all the powers delegated to it by the Board of Governors.
-- (b) The Executive Board shall consist of Executive Directors with the Managing Director as chairman. Of the Executive Directors:
-  - (i) five shall be appointed by the five members having the largest quotas; and
-  - (ii) fifteen shall be elected by the other members.
-
-  For the purpose of each regular election of Executive Directors, the Board of Governors, by an eighty-five percent majority of the total voting power, may increase or decrease the number of Executive Directors in (ii) above. The number of Executive Directors in (ii) above shall be reduced by one or two, as the case may be, if Executive Directors are appointed under (c) below, unless the Board of Governors decides, by an eighty-five percent majority of the total voting power, that this reduction would hinder the effective discharge of the functions of the Executive Board or of Executive Directors or would threaten to upset a desirable balance in the Executive Board.
-
-- (c) If, at the second regular election of Executive Directors and thereafter, the members entitled to appoint Executive Directors under (b)(i) above do not include the two members, the holdings of whose currencies by the Fund in the General Resources Account have been, on the average over the preceding two years, reduced below their quotas by the largest absolute amounts in terms of the special drawing right, either one or both of such members, as the case may be, may appoint an Executive Director.
-- (d) Elections of elective Executive Directors shall be conducted at intervals of two years in accordance with the provisions of Schedule E, supplemented by such regulations as the Fund deems appropriate. For each regular election of Executive Directors, the Board of Governors may issue regulations making changes in the proportion of votes required to elect Executive Directors under the provisions of Schedule E.
+- (b) Subject to (c) below, the Executive Board shall consist of twenty Executive Directors elected by the members, with the Managing Director as chairman.
+- (c) For the purpose of each regular election of Executive Directors, the Board of Governors, by an eighty-five percent majority of the total voting power, may increase or decrease the number of Executive Directors specified in (b) above.
+- (d) Elections of Executive Directors shall be conducted at intervals of two years in accordance with regulations which shall be adopted by the Board of Governors. Such regulations shall include a limit on the total number of votes that more than one member may cast for the same candidate.
 - (e) Each Executive Director shall appoint an Alternate with full power to act for him when he is not present, provided that the Board of Governors may adopt rules enabling an Executive Director elected by more than a specified number of members to appoint two Alternates. Such rules, if adopted, may only be modified in the context of the regular election of Executive Directors and shall require an Executive Director appointing two Alternates to designate: (i) the Alternate who shall act for the Executive Director when he is not present and both Alternates are present and (ii) the Alternate who shall exercise the powers of the Executive Director under (f) below. When the Executive Directors appointing them are present, Alternates may participate in meetings but may not vote.
-- (f) Executive Directors shall continue in office until their successors are appointed or elected. If the office of an elected Executive Director becomes vacant more than ninety days before the end of his term, another Executive Director shall be elected for the remainder of the term by the members that elected the former Executive Director. A majority of the votes cast shall be required for election. While the office remains vacant, the Alternate of the former Executive Director shall exercise his powers, except that of appointing an Alternate.
+- (f) Executive Directors shall continue in office until their successors are elected. If the office of an Executive Director becomes vacant more than ninety days before the end of his term, another Executive Director shall be elected for the remainder of the term by the members that elected the former Executive Director. A majority of the votes cast shall be required for election. While the office remains vacant, the Alternate of the former Executive Director shall exercise his powers, except that of appointing an Alternate.
 - (g) The Executive Board shall function in continuous session at the principal office of the Fund and shall meet as often as the business of the Fund may require.
 - (h) A quorum for any meeting of the Executive Board shall be a majority of the Executive Directors having not less than one-half of the total voting power.
-
-|  |  |  |
-| --- | --- | --- |
-| (i) | (i) | Each appointed Executive Director shall be entitled to cast the number of votes allotted under Section 5 of this Article to the member appointing him. |
-|  | (ii) | If the votes allotted to a member that appoints an Executive Director under (c) above were cast by an Executive Director together with the votes allotted to other members as a result of the last regular election of Executive Directors, the member may agree with each of the other members that the number of votes allotted to it shall be cast by the appointed Executive Director. A member making such an agreement shall not participate in the election of Executive Directors. |
-|  | (iii) | Each elected Executive Director shall be entitled to cast the number of votes which counted towards his election. |
-|  | (iv) | When the provisions of Section 5(b) of this Article are applicable, the votes which an Executive Director would otherwise be entitled to cast shall be increased or decreased correspondingly. All the votes which an Executive Director is entitled to cast shall be cast as a unit. |
-|  | (v) | When the suspension of the voting rights of a member is terminated under Article XXVI, Section 2(b), and the member is not entitled to appoint an Executive Director, the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph 3(c)(i) of Schedule L or with (f) above, shall be entitled to cast the number of votes allotted to the member. The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member. |
-
-- (j) The Board of Governors shall adopt regulations under which a member not entitled to appoint an Executive Director under (b) above may send a representative to attend any meeting of the Executive Board when a request made by, or a matter particularly affecting, that member is under consideration.
+- (i) \_\_\_\_
+  - (i) Each Executive Director shall be entitled to cast the number of votes which counted towards his election.
+  - (ii) When the provisions of Section 5(b) of this Article are applicable, the votes which an Executive Director would otherwise be entitled to cast shall be increased or decreased correspondingly. All the votes which an Executive Director is entitled to cast shall be cast as a unit.
+  - (iii) When the suspension of the voting rights of a member is terminated under Article XXVI, Section 2(b), the member may agree with all the members that have elected an Executive Director that the number of votes allotted to that member shall be cast by such Executive Director, provided that, if no regular election of Executive Directors has been conducted during the period of the suspension, the Executive Director in whose election the member had participated prior to the suspension, or his successor elected in accordance with paragraph 3(c)(i) of Schedule L or with (f) above, shall be entitled to cast the number of votes allotted to the member. The member shall be deemed to have participated in the election of the Executive Director entitled to cast the number of votes allotted to the member.
+- (j) The Board of Governors shall adopt regulations under which a member may send a representative to attend any meeting of the Executive Board when a request made by, or a matter particularly affecting, that member is under consideration.
 
 <a id="DLM4297071"></a>
 
@@ -904,7 +894,7 @@ The Fund shall have a Board of Governors, an Executive Board, a Managing Directo
 
 #### Section 8 Communication of views to members
 
-The Fund shall at all times have the right to communicate its views informally to any member on any matter arising under this Agreement. The Fund may, by a seventy percent majority of the total voting power, decide to publish a report made to a member regarding its monetary or economic conditions and developments which directly tend to produce a serious disequilibrium in the international balance of payments of members. If the member is not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Section 3(j) of this Article. The Fund shall not publish a report involving changes in the fundamental structure of the economic organization of members.
+The Fund shall at all times have the right to communicate its views informally to any member on any matter arising under this Agreement. The Fund may, by a seventy percent majority of the total voting power, decide to publish a report made to a member regarding its monetary or economic conditions and developments which directly tend to produce a serious disequilibrium in the international balance of payments of members. The relevant member shall be entitled to representation in accordance with Section 3(j) of this Article. The Fund shall not publish a report involving changes in the fundamental structure of the economic organization of members.
 
 <a id="DLM4297076"></a>
 
@@ -1168,7 +1158,7 @@ Interest, charges, and assessments shall be paid in special drawing rights. A pa
 
 - (a) The General Department and the Special Drawing Rights Department shall be administered in accordance with the provisions of Article XII, subject to the following provisions:
   - (i) For meetings of or decisions by the Board of Governors on matters pertaining exclusively to the Special Drawing Rights Department only requests by, or the presence and the votes of, Governors appointed by members that are participants shall be counted for the purpose of calling meetings and determining whether a quorum exists or whether a decision is made by the required majority.
-  - (ii) For decisions by the Executive Board on matters pertaining exclusively to the Special Drawing Rights Department only Executive Directors appointed or elected by at least one member that is a participant shall be entitled to vote. Each of these Executive Directors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants whose votes counted towards his election. Only the presence of Executive Directors appointed or elected by members that are participants and the votes allotted to members that are participants shall be counted for the purpose of determining whether a quorum exists or whether a decision is made by the required majority. For the purposes of this provision, an agreement under Article XII, Section 3(i)(ii) by a member that is a participant shall entitle an appointed Executive Director to vote and cast the number of votes allotted to the member.
+  - (ii) For decisions by the Executive Board on matters pertaining exclusively to the Special Drawing Rights Department only Executive Directors elected by at least one member that is a participant shall be entitled to vote. Each of these Executive Directors shall be entitled to cast the number of votes allotted to the members that are participants whose votes counted towards his election. Only the presence of Executive Directors elected by members that are participants and the votes allotted to members that are participants shall be counted for the purpose of determining whether a quorum exists or whether a decision is made by the required majority.
   - (iii) Questions of the general administration of the Fund, including reimbursement under Article XVI, Section 2, and any question whether a matter pertains to both Departments or exclusively to the Special Drawing Rights Department shall be decided as if they pertained exclusively to the General Department. Decisions with respect to the method of valuation of the special drawing right, the acceptance and holding of special drawing rights in the General Resources Account of the General Department and the use of them, and other decisions affecting the operations and transactions conducted through both the General Resources Account of the General Department and the Special Drawing Rights Department shall be made by the majorities required for decisions on matters pertaining exclusively to each Department. A decision on a matter pertaining to the Special Drawing Rights Department shall so indicate.
 - (b) In addition to the privileges and immunities that are accorded under Article IX of this Agreement, no tax of any kind shall be levied on special drawing rights or on operations or transactions in special drawing rights.
 - (c) A question of interpretation of the provisions of this Agreement on matters pertaining exclusively to the Special Drawing Rights Department shall be submitted to the Executive Board pursuant to Article XXIX(a) only on the request of a participant. In any case where the Executive Board has given a decision on a question of interpretation pertaining exclusively to the Special Drawing Rights Department only a participant may require that the question be referred to the Board of Governors under Article XXIX(b). The Board of Governors shall decide whether a Governor appointed by a member that is not a participant shall be entitled to vote in the Committee on Interpretation on questions pertaining exclusively to the Special Drawing Rights Department.
@@ -1321,7 +1311,7 @@ When a member withdraws from the Fund, normal operations and transactions of the
 
 ### Article XXIX Interpretation
 
-- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Fund or between any members of the Fund shall be submitted to the Executive Board for its decision. If the question particularly affects any member not entitled to appoint an Executive Director, it shall be entitled to representation in accordance with Article XII, Section 3(j).
+- (a) Any question of interpretation of the provisions of this Agreement arising between any member and the Fund or between any members of the Fund shall be submitted to the Executive Board for its decision. If the question particularly affects any member, it shall be entitled to representation in accordance with Article XII, Section 3(j).
 - (b) In any case where the Executive Board has given a decision under (a) above, any member may require, within three months from the date of the decision, that the question be referred to the Board of Governors, whose decision shall be final. Any question referred to the Board of Governors shall be considered by a Committee on Interpretation of the Board of Governors. Each Committee member shall have one vote. The Board of Governors shall establish the membership, procedures, and voting majorities of the Committee. A decision of the Committee shall be the decision of the Board of Governors unless the Board of Governors, by an eighty-five percent majority of the total voting power, decides otherwise. Pending the result of the reference to the Board of Governors the Fund may, so far as it deems necessary, act on the basis of the decision of the Executive Board.
 - (c) Whenever a disagreement arises between the Fund and a member which has withdrawn, or between the Fund and any member during liquidation of the Fund, such disagreement shall be submitted to arbitration by a tribunal of three arbitrators, one appointed by the Fund, another by the member or withdrawing member, and an umpire who, unless the parties otherwise agree, shall be appointed by the President of the International Court of Justice or such other authority as may have been prescribed by regulation adopted by the Fund. The umpire shall have full power to settle all questions of procedure in any case where the parties are in disagreement with respect thereto.
 
@@ -1382,15 +1372,23 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 - Schedule 1 Article V section 12(h): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article V section 12(k): inserted, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 3(b): replaced, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 3(c): replaced, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 3(d): replaced, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XII section 3(e): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
-- Schedule 1 Article XII section 3(i)(v): inserted, on 1 June 1993, by section 2(1) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+- Schedule 1 Article XII section 3(f): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 3(i): replaced, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 3(j): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XII section 5(a): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XII section 6(f)(iii): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XII section 6(f)(vi): replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Article XII section 8: amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XV section 1: replaced, on 1 October 2010, by [section 2(1)](../1998/115-international-finance-agreements-amendment-act-1998.md#DLM18063) of the International Finance Agreements Amendment Act 1998 (1998 No 115).
+- Schedule 1 Article XXI paragraph (a)(ii): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Article XXVI section 2(b): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 - Schedule 1 Article XXVI section 2(c): replaced, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
 - Schedule 1 Article XXVI section 2(d): inserted, on 1 June 1993, by section 2(2) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+- Schedule 1 Article XXIX paragraph (a): amended, on 11 March 2016, by [section 6](../../../secondary-legislation/pco-drafted/2013/4-overseas-investment-australia-amendment-regulations-2013.md#DLM5000427) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 </details>
 
@@ -1464,7 +1462,7 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 
 |  |  |  |
 | --- | --- | --- |
-| 1. | (a) | Each member that appoints an Executive Director and each group of members that has the number of votes allotted to them cast by an elected Executive Director shall appoint to the Council one Councillor, who shall be a Governor, Minister in the government of a member, or person of comparable rank, and may appoint not more than seven Associates. The Board of Governors may change, by an eighty-five percent majority of the total voting power, the number of Associates who may be appointed. A Councillor or Associate shall serve until a new appointment is made or until the next regular election of Executive Directors, whichever shall occur sooner. |
+| 1. | (a) | Each member or group of members that has the number of votes allotted to it or them cast by an Executive Director shall appoint to the Council one Councillor, who shall be a Governor, Minister in the government of a member, or person of comparable rank, and may appoint not more than seven Associates. The Board of Governors may change, by an eighty-five percent majority of the total voting power, the number of Associates who may be appointed. A Councillor or Associate shall serve until a new appointment is made or until the next regular election of Executive Directors, whichever shall occur sooner. |
 |  | (b) | Executive Directors, or in their absence their Alternates, and Associates shall be entitled to attend meetings of the Council, unless the Council decides to hold a restricted session. Each member and each group of members that appoints a Councillor shall appoint an Alternate who shall be entitled to attend a meeting of the Council when the Councillor is not present, and shall have full power to act for the Councillor. |
 | 2. | (a) | The Council shall supervise the management and adaptation of the international monetary system, including the continuing operation of the adjustment process and developments in global liquidity, and in this connection shall review developments in the transfer of real resources to developing countries. |
 |  | (b) | The Council shall consider proposals pursuant to Article XXVIII(a) to amend the Articles of Agreement. |
@@ -1476,26 +1474,31 @@ Done at Washington, in a single copy which shall remain deposited in the archive
 |  | (b) | For decisions by the Council on matters pertaining exclusively to the Special Drawing Rights Department only Councillors appointed by a member that is a participant or a group of members at least one member of which is a participant shall be entitled to vote. Each of these Councillors shall be entitled to cast the number of votes allotted to the member which is a participant that appointed him or to the members that are participants in the group of members that appointed him, and may cast the votes allotted to a participant with which arrangements have been made pursuant to the last sentence of 3(b) above. |
 |  | (c) | The Council may by regulation establish a procedure whereby the Executive Board may obtain a vote of the Councillors on a specific question without a meeting of the Council when in the judgment of the Executive Board an action must be taken by the Council which should not be postponed until the next meeting of the Council and which does not warrant the calling of a special meeting. |
 |  | (d) | Article IX, Section 8 shall apply to Councillors, their Alternates, and Associates, and to any other person entitled to attend a meeting of the Council. |
-|  | (e) | For the purposes of (b) and 3(b) above, an agreement under Article XII, Section 3(i)(ii) by a member, or by a member that is a participant, shall entitle a Councillor to vote and cast the number of votes allotted to the member. |
-|  | (f) | When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section 3(i)(v), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member. |
+|  | (e) | When an Executive Director is entitled to cast the number of votes allotted to a member pursuant to Article XII, Section 3(i)(iii), the Councillor appointed by the group whose members elected such Executive Director shall be entitled to vote and cast the number of votes allotted to such member. The member shall be deemed to have participated in the appointment of the Councillor entitled to vote and cast the number of votes allotted to the member. |
+|  | (f) | *\[Repealed\]* |
 | 6. |  | The first sentence of Article XII, Section 2(a) shall be deemed to include a reference to the Council. |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Schedule D paragraph 5(f): inserted, on 1 June 1993, by section 2(3) of the International Finance Agreements Amendment Act 1992 (1992 No 132).
+- Schedule 1 Schedule D paragraph 1(a): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Schedule D paragraph 5(e): replaced, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Schedule D paragraph 5(f): repealed, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 </details>
 
 <a id="DLM4368404"></a>
 
-### Schedule E Election of Executive Directors
+### Schedule E Transitional Provisions with Respect to Executive Directors
 
-- (1.) The election of the elective Executive Directors shall be by ballot of the Governors eligible to vote.
-- (2.) In balloting for the Executive Directors to be elected, each of the Governors eligible to vote shall cast for one person all of the votes to which he is entitled under Article XII, Section 5(a). The fifteen persons receiving the greatest number of votes shall be Executive Directors, provided that no person who received less than four percent of the total number of votes that can be cast (eligible votes) shall be considered elected.
-- (3.) When fifteen persons are not elected in the first ballot, a second ballot shall be held in which there shall vote only (a) those Governors who voted in the first ballot for a person not elected, and (b) those Governors whose votes for a person elected are deemed under 4 below to have raised the votes cast for that person above nine percent of the eligible votes. If in the second ballot there are more candidates than the number of Executive Directors to be elected, the person who received the lowest number of votes in the first ballot shall be ineligible for election.
-- (4.) In determining whether the votes cast by a Governor are to be deemed to have raised the total of any person above nine percent of the eligible votes the nine percent shall be deemed to include, first, the votes of the Governor casting the largest number of votes for such person, then the votes of the Governor casting the next largest number, and so on until nine percent is reached.
-- (5.) Any Governor part of whose votes must be counted in order to raise the total of any person above four percent shall be considered as casting all of his votes for such person even if the total votes for such person thereby exceed nine percent.
-- (6.) If, after the second ballot, fifteen persons have not been elected, further ballots shall be held on the same principles until fifteen persons have been elected, provided that after fourteen persons are elected, the fifteenth may be elected by a simple majority of the remaining votes and shall be deemed to have been elected by all such votes.
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Schedule E: replaced, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+
+</details>
+
+- (1) Upon the entry into force of this Schedule:
+  - (a) Each Executive Director who was appointed pursuant to former Article XII, Sections 3(b)(i) or 3(c), and was in office immediately prior to the entry into force of this Schedule, shall be deemed to have been elected by the member who appointed him; and
+  - (b) Each Executive Director who cast the number of votes of a member pursuant to former Article XII, Section 3(i)(ii) immediately prior to the entry into force of this Schedule, shall be deemed to have been elected by such a member.
 
 <a id="DLM4368405"></a>
 
@@ -1608,18 +1611,20 @@ In the case of a suspension of voting rights of a member under Article XXVI, Sec
 | --- | --- | --- | --- |
 | 1. | The member shall not: |  |  |
 |  | (a) | participate in the adoption of a proposed amendment of this Agreement, or be counted in the total number of members for that purpose, except in the case of an amendment requiring acceptance by all members under Article XXVIII(b) or pertaining exclusively to the Special Drawing Rights Department; |  |
-|  | (b) | appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or appoint, elect, or participate in the election of an Executive Director. |  |
+|  | (b) | appoint a Governor or Alternate Governor, appoint or participate in the appointment of a Councillor or Alternate Councillor, or elect, or participate in the election of an Executive Director. |  |
 | 2. | The number of votes allotted to the member shall not be cast in any organ of the Fund. They shall not be included in the calculation of the total voting power, except for purposes of: (a) the acceptance of a proposed amendment pertaining exclusively to the Special Drawing Rights Department and (b) the calculation of basic votes pursuant to Article XII, Section 5(a)(i). |  |  |
 | 3. | (a) | The Governor and Alternate Governor appointed by the member shall cease to hold office. |  |
 |  | (b) | The Councillor and Alternate Councillor appointed by the member, or in whose appointment the member has participated, shall cease to hold office, provided that, if such Councillor was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended, another Councillor and Alternate Councillor shall be appointed by such other members under Schedule D, and, pending such appointment, the Councillor and Alternate Councillor shall continue to hold office, but for a maximum of 30 days from the date of the suspension. |  |
-|  | (c) | The Executive Director appointed or elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case: |  |
+|  | (c) | The Executive Director elected by the member, or in whose election the member has participated, shall cease to hold office, unless such Executive Director was entitled to cast the number of votes allotted to other members whose voting rights have not been suspended. In the latter case: |  |
 |  |  | (i) | if more than 90 days remain before the next regular election of Executive Directors, another Executive Director shall be elected for the remainder of the term by such other members by a majority of the votes cast; pending such election, the Executive Director shall continue to hold office, but for a maximum of 30 days from the date of suspension; |
 |  |  | (ii) | if not more than 90 days remain before the next regular election of Executive Directors, the Executive Director shall continue to hold office for the remainder of the term. |
 |  |  | The member shall be entitled to send a representative to attend any meeting of the Board of Governors, the Council, or the Executive Board, but not any meeting of their committees, when a request made by, or a matter particularly affecting, the member is under consideration. |  |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 Schedule L paragraph 1(b): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 - Schedule 1 Schedule L paragraph 2: replaced, on 27 February 2013, by [section 5](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068710) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
+- Schedule 1 Schedule L paragraph 3(c): amended, on 11 March 2016, by [section 6](../2013/4-international-finance-agreements-amendment-act-2013.md#DLM4068711) of the International Finance Agreements Amendment Act 2013 (2013 No 4).
 
 </details>
 
@@ -2008,7 +2013,7 @@ Loan contracts under section 1(a)(i) or (ii) of this article shall be made in ac
   In the case of loans made under section 1(a)(ii) of this article during the first 10 years of the Bank's operations, this rate of commission shall be not less than 1 per cent per annum and not greater than 1<sup>1</sup>/<sub>2</sub> per cent per annum, and shall be charged on the outstanding portion of any such loan. At the end of this period of 10 years, the rate of commission may be reduced by the Bank with respect both to the outstanding portions of loans already made and to future loans, if the reserve accumulated by the Bank under section 6 of this article and out of other earnings is considered by it sufficient to justify a reduction. In the case of future loans the Bank shall also have discretion to increase the rate of commission beyond the above limit, if experience indicates that an increase is advisable:
 
 - (b) All loan contracts shall stipulate the currency or currencies in which payments under the contract shall be made to the Bank. At the option of the borrower, however, such payments may be made in gold, or subject to the agreement of the Bank, in the currency of a member other than that prescribed in the contract:
-  - (i) In the case of loans made under section 1(a)(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies. These payments, subject to the provisions of Articles II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
+  - (i) In the case of loans made under section 1(a)(i) of this article, the loan contracts shall provide that payments to the Bank of interest, other charges and amortisation shall be made in the currency loaned, unless the member whose currency is loaned agrees that such payments shall be made in some other specified currency or currencies. These payments, subject to the provisions of Article II, section 9(c), shall be equivalent to the value of such contractual payments at the time the loans were made, in terms of a currency specified for the purpose by the Bank by a three-fourths majority of the total voting power.
   - (ii) In the case of loans made under section 1(a)(ii) of this article, the total amount outstanding and payable to the Bank in any one currency shall at no time exceed the total amount of the outstanding borrowings made by the Bank under section 1(a)(ii) and payable in the same currency:
 - (c) If a member suffers from an acute exchange stringency, so that the service of any loan contracted by that member or guaranteed by it or by one of its agencies cannot be provided in the stipulated manner, the member concerned may apply to the Bank for a relaxation of the conditions of payment. If the Bank is satisfied that some relaxation is in the interests of the particular member and of the operations of the Bank and of its members as a whole, it may take action under either, or both, of the following paragraphs with respect to the whole, or part, of the annual service:
   - (i) The Bank may, in its discretion, make arrangements with the member concerned to accept service payments on the loan in the member's currency for periods not to exceed three years upon appropriate terms regarding the use of such currency and the maintenance of its foreign exchange value; and for the repurchase of such currency on appropriate terms:
@@ -3130,7 +3135,7 @@ For the purposes of this Convention:
 
 #### Article 6 Subscription of Shares
 
-Each original member of the Agency shall subscribe at par to the number of shares of capital stock set forth opposite its name in Schedule A hereto. Each other member shall subscribe to such number of shares of capital stock on such terms and conditions as may be determined by the Council, but in not event at an issue price of less than par. No member shall subscribe to less that fifty shares. The Council may prescribe rules by which members may subscribe to additional shares of the authorized capital stock.
+Each original member of the Agency shall subscribe at par to the number of shares of capital stock set forth opposite its name in Schedule A hereto. Each other member shall subscribe to such number of shares of capital stock on such terms and conditions as may be determined by the Council, but in no event at an issue price of less than par. No member shall subscribe to less than fifty shares. The Council may prescribe rules by which members may subscribe to additional shares of the authorized capital stock.
 
 <a id="DLM4357440"></a>
 
@@ -3161,7 +3166,7 @@ Whenever it shall be necessary for the purposes of this Convention to determine 
 #### Article 10 Refunds
 
 - (a) The Agency shall, as soon as practicable, return to members amounts paid on calls on subscribed capital if and to the extent that:
-  - (i) the call shall have been made to pay a claim resulting from a guarantee or reinsurance contract and thereafter the Agency shall have recovered its payment, in whole or in par, in a freely usable currency; or
+  - (i) the call shall have been made to pay a claim resulting from a guarantee or reinsurance contract and thereafter the Agency shall have recovered its payment, in whole or in part, in a freely usable currency; or
   - (ii) the call shall have been made because of a default in payment by a member and thereafter such member shall have made good such default in whole or in part; or
   - (iii) the Council, by special majority, determines that the financial position of the Agency permits all or part of such amounts to be returned out of the Agency's revenues.
 - (b) Any refund effected under this Article to a member shall be made in freely usable currency in the proportion of the payments made by that member to the total amount paid pursuant to calls made prior to such refund.
@@ -3221,7 +3226,7 @@ Whenever it shall be necessary for the purposes of this Convention to determine 
   - (ii) such juridical person is incorporated and has its principal place of business in a member or the majority of its capital is owned by a member or members or nationals thereof, provided that such member is not the host country in any of the above cases; and
   - (iii) such juridical person, whether or not it is privately owned, operates on a commercial basis.
 - (b) In case the investor has more than one nationality, for the purposes of Section (a) above the nationality of a member shall prevail over the nationality of a non-member, and the nationality of the host country shall prevail over the nationality of any other member.
-- (c) Upon the join application of the investor and the host country, the Board, by special majority, may extend eligibility to a natural person who is a national of the host country or a juridical person which is incorporated in the host country or the majority of whose capital is owned by its nationals, provided that the assets invested are transferred from outside the host country.
+- (c) Upon the joint application of the investor and the host country, the Board, by special majority, may extend eligibility to a natural person who is a national of the host country or a juridical person which is incorporated in the host country or the majority of whose capital is owned by its nationals, provided that the assets invested are transferred from outside the host country.
 
 <a id="DLM4357448"></a>
 
@@ -3318,7 +3323,7 @@ The Agency shall carry out its activities in accordance with sound business and 
 
 <a id="DLM4357460"></a>
 
-#### Article 26 Premium and Fees
+#### Article 26 Premiums and Fees
 
 The Agency shall establish and periodically review the rates of premiums, fees and other charges, if any applicable to each type of risk.
 
@@ -3393,7 +3398,7 @@ The Agency shall have a Council of Governors, a Board of Directors, a President 
 
 #### Article 34 Political Activity Prohibited
 
-The Agency, its President and staff shall not interfere in the political affairs of any member. Without prejudice to the right of the Agency to take into account all the circumstances surrounding an investment, they shall not be influenced in their decisions by the political character of the member or members concerned. Considerations relevant to their decisions shall be weighed impartially in order to achieve the purposes states in Article 2.
+The Agency, its President and staff shall not interfere in the political affairs of any member. Without prejudice to the right of the Agency to take into account all the circumstances surrounding an investment, they shall not be influenced in their decisions by the political character of the member or members concerned. Considerations relevant to their decisions shall be weighed impartially in order to achieve the purposes stated in Article 2.
 
 <a id="DLM4357470"></a>
 
@@ -3418,7 +3423,7 @@ Each member shall designate its central bank as a depository in which the Agency
 
 #### Article 38 Channel of Communication
 
-- (a) Each member shall designate an appropriate authority with which the Agency may communicate in connections with any matter arising under this Convention. The Agency may rely on statements of such authority as being statements of the member. The Agency, upon the request of a member, shall consult with that member with respect to matters dealt with in Articles 19 to 21 and related to entities or insurers of that member.
+- (a) Each member shall designate an appropriate authority with which the Agency may communicate in connection with any matter arising under this Convention. The Agency may rely on statements of such authority as being statements of the member. The Agency, upon the request of a member, shall consult with that member with respect to matters dealt with in Articles 19 to 21 and related to entities or insurers of that member.
 - (b) Whenever the approval of any member is required before any act may be done by the Agency, approval shall be deemed to have been given unless the member presents an objection within such reasonable period as the Agency may fix in notifying the member of the proposed act.
 
 <a id="DLM4357474"></a>
@@ -3433,7 +3438,7 @@ Each member shall designate its central bank as a depository in which the Agency
 - (b) If at any time within three years after the entry into force of this Convention the aggregate sum of membership and subscription votes of members which belong to either of the two Categories of States listed in Schedule A of this Convention is less than forty percent of the total voting power, members from such a Category shall have such number of supplementary votes as shall be necessary for the aggregate voting power of the Category to equal such a percentage of the total voting power. Such supplementary votes shall be distributed among the members of such Category in the proportion that the subscription votes of each bears to the aggregate of subscription votes of the Category. Such supplementary votes shall be subject to automatic adjustment to ensure that such percentage is maintained and shall be canceled at the end of the above-mentioned three-year period.
 - (c) During the third year following the entry into force of this Convention, the Council shall review the allocation of shares and shall be guided in its decision by the following principles:
   - (i) the votes of members shall reflect actual subscriptions to the Agency's capital and the membership votes as set out in Section (a) of this Article;
-  - (ii) shares allocated to countries which shall not have signed the Convention shall be made available for reallocation to such members and in such manner as to make possible voting parity between the above mentioned Categories; and
+  - (ii) shares allocated to countries which shall not have signed the Convention shall be made available for reallocation to such members and in such manner as to make possible voting parity between the above-mentioned Categories; and
   - (iii) the council will take measures that will facilitate members' ability to subscribe to share allocated to them.
 - (d) Within the three-year period provided for in Section (b) of this Article, all decisions of the Council and Board shall be taken by special majority, except that decisions requiring a higher majority under this Convention shall be taken by such higher majority.
 - (e) In case the capital stock of the Agency is increased pursuant to Section (c) of Article 5, each member which so requests shall be authorized to subscribe a proportion of the increase equivalent to the proportion which its stock theretofore subscribed bears to the total capital stock of the Agency, but no member shall be obligated to subscribe any part of the increased capital.
@@ -3701,7 +3706,7 @@ DONE at Seoul, in a single copy which shall remain deposited in the archives of 
 
 #### Article 4 Valuation of Currencies and Refunds
 
-The provisions on valuation of currencies and refunds contained in this Convention with respect to capital subscriptions shall be applied *mutatis mutandis* to funds paid by members on account of Sponsored investments.
+The provisions on valuation of currencies and refunds contained in this Convention with respect to capital subscriptions shall be applied *mutatis mutandis* to funds paid by members on account of sponsored investments.
 
 <a id="DLM4357512"></a>
 
@@ -3753,22 +3758,22 @@ The parties to a dispute within the scope of this Annex shall attempt to settle 
   - (ii) the parties shall have failed to accept all of the proposals contained in the report within sixty days after its receipt; or
   - (iii) the parties, after an exchange of views on the report, shall have failed to agree on a settlement of all controversial issues within sixty days after receipt of the conciliator's report; or
   - (iv) a party shall have failed to express its views on the report as prescribed in Section (f) above.
-- (h) Unless the parties agree otherwise, the fees of the conciliator shall be determined on the basis of the rates applicable to ICSID Conciliation. These fees and the other costs of the conciliation proceedings shall be borne equally by the parties. Each party shall defray its own expenses.
+- (h) Unless the parties agree otherwise, the fees of the conciliator shall be determined on the basis of the rates applicable to ICSID conciliation. These fees and the other costs of the conciliation proceedings shall be borne equally by the parties. Each party shall defray its own expenses.
 
 <a id="DLM4357519"></a>
 
 #### Article 4 Arbitration
 
 - (a) Arbitration proceedings shall be instituted by means of a notice by the party seeking arbitration (the claimant) addressed to the other party or parties to the dispute (the respondent). The notice shall specify the nature of the dispute, the relief sought and the name of the arbitrator appointed by the claimant. The respondent shall, within thirty days after the date of receipt of the notice, notify the claimant of the name of the arbitrator appointed by it. The two parties shall, within a period of thirty days from the date of appointment of the second arbitrator, select a third arbitrator, who shall act as President of the Arbitral Tribunal (the Tribunal).
-- (b) If the Tribunal shall not have been constituted within sixty days from the date of the notice, the arbitrator not yet appointed or the President not yet selected shall be appointed, at the joint request of the parties, by the Secretary-General of ICSID. If there is not such joint request, of if the Secretary-General shall fail to make the appointment within thirty days of the request, either party may request the President of the International Court of Justice to make the appointment.
+- (b) If the Tribunal shall not have been constituted within sixty days from the date of the notice, the arbitrator not yet appointed or the President not yet selected shall be appointed, at the joint request of the parties, by the Secretary-General of ICSID. If there is not such joint request, or if the Secretary-General shall fail to make the appointment within thirty days of the request, either party may request the President of the International Court of Justice to make the appointment.
 - (c) No party shall have the rights to change the arbitrator appointed by it once the hearing of the dispute has commenced. In case any arbitrator (including the President of the Tribunal) shall resign, die, or become incapacitated, a successor shall be appointed in the manner followed in the appointment of his predecessor and such successor shall have the same powers and duties of the arbitrator he succeeds.
 - (d) The Tribunal shall convene first at such time and place as shall be determined by the President. Thereafter, the Tribunal shall determine the place and dates of its meetings.
 - (e) Unless otherwise provided in this Annex or agreed upon by the parties, the Tribunal shall determine its procedure and shall be guided in this regard by the arbitration rules adopted pursuant to the Convention on the Settlement of Investment Disputes between States and Nationals of Other States.
 - (f) The Tribunal shall be the judge of its own competence except that, if any objection is raised before the Tribunal to the effect that the dispute falls within the jurisdiction of the Board or the Council under Article 56 or within the jurisdiction of a judicial or arbitral body designated in an agreement under Article 1 of this Annex and the Tribunal is satisfied that the objection is genuine, the objection shall be referred by the Tribunal to the Board or the Council or the designated body, as the case may be, and the arbitration proceedings shall be stayed until a decision has been reached on the matter, which shall be binding upon the Tribunal.
 - (g) The Tribunal shall, in any dispute within the scope of this Annex, apply the provisions of this Convention, any relevant agreement between the parties to the dispute, the Agency's by-laws and regulations, the applicable rules of international law, the domestic law of the member concerned as well as the applicable provisions of the investment contract, if any. Without prejudice to the provisions of this Convention, the Tribunal may decide a dispute *ex aequo et bono* if the Agency and the member concerned so agree. The Tribunal may not bring a finding of *non liquet* on the ground of silence or obscurity of the law.
 - (h) The Tribunal shall afford a fair hearing to all the parties. All decisions of the Tribunal shall be taken by a majority vote and shall state the reasons on which they are based. The award of the Tribunal shall be in writing, and shall be signed by at least two arbitrators and a copy thereof shall be transmitted to each party. The award shall be final and binding upon the parties and shall not be subject to appeal, annulment or revision.
-- (i) If any dispute shall arise between the Parties as to the meaning or scope of an award, either party may, within sixty days after the award was rendered, request interpretation of the award by an application in writing to the President of the Tribunal which rendered the award. The President shall, if possible, submit the request to the Tribunal which rendered the award and shall convene such Tribunal within sixty days after receipt of the application. If this shall not be possible, a ne Tribunal shall be constituted in accordance with the provisions of Sections (a) to (d) above. The Tribunal may stay enforcement of the award pending its decision on the requested interpretation.
-- (j) Each member shall recognize and award rendered pursuant to this Article as binding and enforceable within its territories as if it were a final judgment of a court in that member. Execution of the award shall be governed by the laws concerning the execution of judgments in force in the State in whose territories such execution is sought and shall not derogate from the law in force relating to immunity from execution.
+- (i) If any dispute shall arise between the Parties as to the meaning or scope of an award, either party may, within sixty days after the award was rendered, request interpretation of the award by an application in writing to the President of the Tribunal which rendered the award. The President shall, if possible, submit the request to the Tribunal which rendered the award and shall convene such Tribunal within sixty days after receipt of the application. If this shall not be possible, a new Tribunal shall be constituted in accordance with the provisions of Sections (a) to (d) above. The Tribunal may stay enforcement of the award pending its decision on the requested interpretation.
+- (j) Each member shall recognize an award rendered pursuant to this Article as binding and enforceable within its territories as if it were a final judgment of a court in that member. Execution of the award shall be governed by the laws concerning the execution of judgments in force in the State in whose territories such execution is sought and shall not derogate from the law in force relating to immunity from execution.
 - (k) Unless the parties shall agree otherwise, the fees and remuneration payable to the arbitrators shall be determined on the basis of the rates applicable to ICSID arbitration. Each party shall defray its own costs associated with the arbitration proceedings. The costs of the Tribunal shall be borne by the parties in equal proportion unless the Tribunal decides otherwise. Any question concerning the division of the Cost of the Tribunal or the procedure for payment of such costs shall be decided by the Tribunal.
 
 <a id="DLM4357520"></a>
@@ -3947,7 +3952,7 @@ Service of any notice or process in connection with any proceeding under this An
 | Zimbabwe | 236 | 2.36 |
 | **Total** | **40,527** | **405.27** |
 | **Total: Categories One and Two** | **100,000** | **1,000.00** |
-| \* Countries listed under Category Two are developing member countries for the purposes of this Convention. |  |  |
+| \* Countries listed under Category Two are developing member countries for the purpose of this Convention. |  |  |
 
 <a id="DLM4368423"></a>
 
