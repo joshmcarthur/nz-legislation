@@ -9,15 +9,15 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2016-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 14 March 2016
 
 **Assent:** 18 December 2006
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -2709,7 +2709,7 @@ The [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmca
 (1) The [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) is amended—
 
 - (a) by omitting from [section 398(2)(b)](../2004/72-building-act-2004.md#DLM309063) “2002” and substituting “2006”; and
-- (b) by repealing so much of [Part 1](../2004/72-building-act-2004.md#DLM309389) of Schedule 4 (enactments amended) as relates to the former Act.
+- (b) by repealing so much of [Part 1](../2004/72-building-act-2004.md#DLM1854117) of Schedule 4 (enactments amended) as relates to the former Act.
 
 (2) [Section 27(2)](../2002/46-construction-contracts-act-2002.md#DLM163408) of the Construction Contracts Act 2002 is amended—
 
@@ -2717,7 +2717,7 @@ The [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmca
 - (b) by omitting “2002” and substituting “2006”; and
 - (c) by omitting “or adjudicator” in each place where it appears and substituting in each case “or member”.
 
-(3) The item relating to the former Act in [Part 1](55-insolvency-act-2006.md#DLM387878) of Schedule 2 of the Insolvency Act 2006 is amended—
+(3) The item relating to the former Act in [Part 1](55-insolvency-act-2006.md#DLM1448302) of Schedule 2 of the Insolvency Act 2006 is amended—
 
 - (a) by omitting “**2002 (2002 No 47)**” and substituting “**2006 (2006 No 84)**”; and
 - (b) by omitting “55(2)(a)” and substituting “63(a)”; and
@@ -2734,8 +2734,6 @@ The [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmca
 (5) [Section 44A(2)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123065) of the Local Government Official Information and Meetings Act 1987 is amended by inserting the following paragraph after paragraph (e):
 
 > - (ea) information notified to the territorial authority under section 124 of the Weathertight Homes Resolution Services Act 2006:
-
-.
 
 (6) [Schedule 4](../1977/110-higher-salaries-commission-act-1977.md#DLM16452) (officers whose remuneration is to be determined by Authority) of the Remuneration Authority Act 1977 is amended by inserting the following item after the item relating to the members of the Waitangi Tribunal:
 
@@ -3215,6 +3213,78 @@ This Act does not limit or affect the exercise, in accordance with [section 11](
 - (c) designate or provide employees of the Ministry to act as other officers of the tribunal under [section 108(2) or (4)](#DLM404159):
 - (d) any other act or thing for the purposes of any other provision of [Part 1](#DLM403535).
 
+<a id="DLM6785900"></a>
+
+### Subpart 8 Validations connected to 2011 *Gazette* notice
+
+<details><summary>Amendment history</summary>
+
+- Subpart 8: inserted (with effect on 23 February 2015), on 14 March 2016, by [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6785901"></a>
+
+#### 161 Validation of clauses 1B and 1C of 2011 *Gazette* notice
+
+Clauses 1B and 1C of the 2011 *Gazette* notice were validly made and have always been valid.
+
+<details><summary>Amendment history</summary>
+
+- Section 161: inserted (with effect on 23 February 2015), on 14 March 2016, by [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6785902"></a>
+
+#### 162 Certain decisions not invalid because of lack of agreement by participating territorial authority
+
+(1) A decision referred to in subsection (2) is not invalid merely because a participating territorial authority did not agree to the claimant receiving a financial contribution under the package of financial assistance measures.
+
+(2) This subsection refers to a decision, made before 23 February 2015, that a claimant was not a qualifying claimant because the criteria in clause 1B or 1C of the 2011 *Gazette* notice were not met.
+
+<details><summary>Amendment history</summary>
+
+- Section 162: inserted (with effect on 23 February 2015), on 14 March 2016, by [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6785903"></a>
+
+#### 163 Certain applications continue on basis of law as amended
+
+(1) This section applies to an application made under [section 125C](#DLM3913748) but not decided before the commencement of this section.
+
+(2) For the purposes of determining the application, the amendments made by the [Weathertight Homes Resolution Services Amendment Act 2016](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033502) must be treated as having been in force on and from the time the application was made.
+
+<details><summary>Amendment history</summary>
+
+- Section 163: inserted (with effect on 23 February 2015), on 14 March 2016, by [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6785904"></a>
+
+#### 164 Amendments to 2011 *Gazette* notice
+
+(1) This section amends the 2011 *Gazette* notice.
+
+(2) Delete all the words after the heading “**Contribution Criteria: Financial Assistance Package**” and before the heading “**Definitions**”.
+
+(3) In clause 1, delete “To qualify for a contribution from the Crown, all of the criteria in this clause 1 must be met:”.
+
+(4) Revoke clauses 1B and 1C.
+
+(5) In clause 2, delete “Subject to clause 2C, to qualify for a contribution from a Participating Territorial Authority:”.
+
+(6) Revoke clause 2A.
+
+<details><summary>Amendment history</summary>
+
+- Section 164: inserted (with effect on 23 February 2015), on 14 March 2016, by [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
 <a id="DLM404426"></a>
 
 ## Schedule 1 Overview of types of claims by owners of dwellinghouses
@@ -3231,7 +3301,7 @@ This Act does not limit or affect the exercise, in accordance with [section 11](
 
 ![Schedule 2 Overview of types of claims by representatives of multi-unit complexes](84-weathertight-homes-resolution-services-act-2006/weathertightsch2g1.jpg) Is there damage to a multi-unit complex<br>No<br>Go to Overview of types of claims by owners of dwellinghouses (Schedule 1)<br>Yes<br>Is there damage to a dwellinghouse or dwellinghouses and a common area?<br>No Yes<br>Is there damage only to a dwellinghouse or dwellinghouses?<br>Multi-unit complex claim (sections 16 and 19)<br>• Claim may be brought by representative of owners for damage to dwellinghouses and common areas in multi-unit complex.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>Is there damage only to a dwellinghouse or dwellinghouses?<br>No Yes<br>Is the dwellinghouse or dwellinghouses that are damaged in a separate building or buildings with no common areas?<br>No<br>Is only one dwellinghouse damaged?<br>No<br>Multi-unit complex claim (sections 16 and 19)<br>• Claim may be brought by representative of owners for damage to dwellinghouses and common areas in multi-unit complex.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>Yes<br>Go to Overview of types of claims by owners of dwellinghouses (Schedule 1)<br>Yes<br>Claim in respect of dwellinghouse(s) in stand-alone complex (sections 18 and 21)<br>• Representative may bring claim in respect of 1 or more dwellinghouses that are separate buildings with no common areas, or for all dwellinghouses in a separate building with no common areas.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the dwellinghouses but has not caused damage to any common area of the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>If representative authorised to bring claim<br>Common areas only claim (sections 17 and 20)<br>• Representative of owners in multi-unit complex may bring common area only claim.<br>Requirements of claim<br>• Water has penetrated the complex because of some aspect of its design, construction, or alteration, or of materials used in its construction or alteration.<br>• Penetration of water has caused damage to the common area but has not caused damage to any dwellinghouse in the complex.<br>Procedure for bringing claim<br>• Go to summary below of relevant sections.<br>If representative authorised to bring claim<br>Application for assessor’s report<br>• Representative applies for assessor’s report (sections 32 to 36).<br>• Representative may apply for a full assessor’s report or an eligibility assessor’s report (section 38).<br>• Eligibility assessor’s report is a report of the kind described in section 41.<br>• Full assessor’s report is a report of the kind described in section 42.<br>If representative brings claim<br>Decision on eligibility<br>• Chief executive decides whether claim meets relevant eligibility criteria (section 48).<br>• Claimant may write to chair of tribunal asking for chief executive’s decision to be reconsidered (section 49).<br>Summary of procedure for bringing multi-unit claim (sections 16, 19, and 22)<br>• Owners appoint representative (as defined in section 8).<br>• Owners of 75% of the dwellinghouses authorise representative to bring and resolve claim for their dwellinghouses (section 19).<br>• Same owners of 75% of the dwellinghouses consent to invasive testing on their dwellinghouses (section 19(a)).<br>• At a general meeting dwellinghouse owners authorise representative to bring a claim for the multi-unit complex, and authorise invasive testing of the common areas (section 22(4)).<br>• Representative brings claim for all common areas and some or all dwellinghouses (section 19).<br>◦ Representative provides consent to invasive testing on common areas (section 19(d)(i)).<br>◦ Representative provides statutory declaration that above procedures complied with (section 19(3)(ii)).<br>Summary of procedure for bringing common areas only claim (sections 17, 20, 22, and 36(b))<br>• Owners appoint a representative (as defined in section 8).<br>• At a general meeting dwellinghouse owners authorise representative to bring a claim for common area, and authorise invasive testing of the common area (section 22(4)).<br>• Representative brings claim for common areas (section 20).<br>◦ Representative provides consent to invasive testing on common areas (section 20(b)).<br>◦ Representative must provide statutory declaration that no damage to dwellinghouses (section 36(b)).<br>Summary of procedure for bringing stand-alone complex claim (sections 18, 21, and 36(c))<br>• Owners appoint a representative (as defined in section 8) unless section 21(2) applies.<br>• Owners authorise the representative to bring and resolve a stand-alone complex claim in respect of their dwellinghouses (section 21(1)(c)(i)).<br>• Owners consent to invasive testing on their dwellinghouses (section 21(1)(c)(ii))<br>• Representative brings stand-alone complex claim for dwellinghouses.<br>◦ Representative provides consent to invasive testing on dwellinghouses.<br>◦ Representative must provide statutory declaration that no damage to common areas (section 36(c)).
 
-![Image](84-weathertight-homes-resolution-services-act-2006/weathertightsch2g2.jpg)
+![Schedule 2 Overview of types of claims by representatives of multi-unit complexes (continued)](84-weathertight-homes-resolution-services-act-2006/weathertightsch2g2.jpg)
 
 <a id="DLM404431"></a>
 
@@ -3578,13 +3648,15 @@ This is a reprint of the Weathertight Homes Resolution Services Act 2006 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7): [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
