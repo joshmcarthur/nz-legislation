@@ -9,9 +9,9 @@ assent: "2006-12-18"
 
 # Weathertight Homes Resolution Services Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2016-03-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/84-weathertight-homes-resolution-services-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/84/en/2016-03-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 March 2016
+**Version as at:** 15 March 2016
 
 **Assent:** 18 December 2006
 
@@ -117,7 +117,12 @@ In general terms, this Act provides for the following matters:
 
 **Repeals, transitional provisions, etc**
 
-- (i) [subparts 1 to 7](#DLM404181) of Part 2 repeal the [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md), make consequential amendments, and specify how [Part 1](#DLM403535) applies to, and who is to deal with, claims under that former Act that have not been disposed of before the transition date.
+- (i) [Part 2](#DLM404180)—
+  - (i) repeals the [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md); and
+  - (ii) makes consequential amendments; and
+  - (iii) specifies how [Part 1](#DLM403535) of this Act applies to, and who is to deal with, claims under the [Weathertight Homes Resolution Services Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md) that have not been disposed of before the transition date (1 April 2007); and
+  - (iv) validates certain matters in relation to the 2011 *Gazette* notice; and
+  - (v) deems certain claims to be eligible claims under the Act.
 
 2002 No 47 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/47-weathertight-homes-resolution-services-act-2002.md)
 
@@ -125,6 +130,7 @@ In general terms, this Act provides for the following matters:
 
 - Section 4(ha) heading: inserted, on 23 July 2011, by [section 5](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389713) of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
 - Section 4(ha): inserted, on 23 July 2011, by [section 5](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389713) of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 4(i): replaced, on 15 March 2016, by [section 6](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6492103) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
 
 </details>
 
@@ -2348,7 +2354,9 @@ The purpose of this Part is to facilitate the repair of leaky buildings by provi
 
 #### 125B Interpretation
 
-(1) In this Part, unless the context otherwise requires,—
+(1) In this Part and [subpart 8](#DLM6785900) of Part 2, unless the context otherwise requires,—
+
+**2011 Gazette notice** means the notice published in the *Gazette* on 28 July 2011, at pp 3198 and 3199, issued under this Act and entitled “Contribution Criteria: Financial Assistance Package”
 
 **additional contributing party**—
 
@@ -2402,10 +2410,9 @@ The purpose of this Part is to facilitate the repair of leaky buildings by provi
 
 **lender** means a financial institution of a type specified under [section 125J(1)(a)](#DLM3913760) that satisfies the criteria specified for it under section 125J(1)(b)
 
-**qualifying claimant** means a claimant who—
+**participating territorial authority** means the relevant territorial authority if it has agreed to participate in the package of financial assistance measures
 
-- (a) has an eligible claim in respect of a dwellinghouse; and
-- (b) meets the contribution criteria that are specified by the chief executive by notice in the *Gazette* in respect of the package of financial assistance measures
+**qualifying claimant** has the meaning given in [section 125BA](#DLM6786316)
 
 **relevant territorial authority**, in relation to a dwellinghouse, means the territorial authority for the district in which the dwellinghouse is situated
 
@@ -2418,11 +2425,67 @@ The purpose of this Part is to facilitate the repair of leaky buildings by provi
 
 **territorial authority** means a territorial authority within the meaning of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
-(2) In this Part, unless the context otherwise requires, **approved**, **chief executive**, **civil proceedings**, **claim**, **claimant**, **court of competent jurisdiction**, **damages**, **department**, **dwellinghouse**, **eligible claim**, **leaky building**, and **Minister** have the meanings given to them by [section 8](#DLM403542).
+(2) In this Part and [subpart 8](#DLM6785900) of Part 2, unless the context otherwise requires, **approved**, **chief executive**, **civil proceedings**, **claim**, **claimant**, **court of competent jurisdiction**, **damages**, **department**, **dwellinghouse**, **eligible claim**, **leaky building**, and **Minister** have the meanings given to them by [section 8](#DLM403542).
 
 <details><summary>Amendment history</summary>
 
 - Section 125B: inserted, on 23 July 2011, by [section 7](../2011/50-weathertight-homes-resolution-services-financial-assistance-package-amendment.md#DLM3389714) of the Weathertight Homes Resolution Services (Financial Assistance Package) Amendment Act 2011 (2011 No 50).
+- Section 125B(1): amended, on 15 March 2016, by [section 4(1)](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(1) **2011 Gazette notice**: inserted, on 15 March 2016, by [section 4(3)](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(1) **participating territorial authority**: inserted, on 15 March 2016, by [section 4(3)](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(1) **qualifying claimant**: replaced, on 15 March 2016, by [section 4(2)](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+- Section 125B(2): amended, on 15 March 2016, by [section 4(1)](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033513) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6786316"></a>
+
+#### 125BA Meaning of qualifying claimant
+
+(1) In this Part, **qualifying claimant** means a claimant who has an eligible claim in respect of a dwellinghouse and who—
+
+- (a) meets—
+  - (i) the contribution criteria specified by the chief executive in either clause 1 of the 2011 *Gazette* notice (as amended by the [Weathertight Homes Resolution Services Amendment Act 2016](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033502)) or any other notice in the *Gazette* that the chief executive has issued for the purposes of setting contribution criteria; and
+  - (ii) the contribution criteria specified in subsection (2); or
+- (b) in the chief executive’s opinion, is taking all reasonable steps to meet the contribution criteria described in paragraph (a).
+
+(2) The contribution criteria referred to in subsection (1)(a)(ii) are as follows:
+
+- (a) if the claimant has applied for adjudication under this Act (regardless of whether the claimant has commenced mediation or adjudication) and the relevant participating territorial authority was either named as a party in the application or later joined to the application, then—
+  - (i) the participating territorial authority must agree to the claimant receiving a financial contribution under the package of financial assistance measures; and
+  - (ii) the claimant must withdraw from adjudication in accordance with [section 67](#DLM404110); and
+- (b) if the claimant has applied for or is involved in any other civil proceedings relating to the weathertightness of the dwellinghouse to which the relevant participating territorial authority is named as a party, or has been joined as a party,—
+  - (i) the participating territorial authority must agree to the claimant receiving a financial contribution under the package of financial assistance measures; and
+  - (ii) the claimant must discontinue the civil proceedings entirely; and
+  - (iii) if the claimant has applied for mediation or adjudication under the Act in respect of the same dwellinghouse, the claimant must also comply with paragraph (a)(ii).
+
+(3) To avoid doubt, a claimant is not required to withdraw an application for adjudication under subsection (2)(a), or to discontinue civil proceedings under subsection (2)(b), until all other applicable criteria that a person needs to meet in order to become a qualifying claimant are met.
+
+<details><summary>Amendment history</summary>
+
+- Section 125BA: inserted, on 15 March 2016, by [section 5](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6522903) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+### Eligibility for financial assistance measures
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 15 March 2016, by [section 5](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6522903) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6786319"></a>
+
+#### 125BB Eligibility for financial assistance measures
+
+(1) All qualifying claimants are eligible for financial assistance measures from the Crown.
+
+(2) Only those qualifying claimants who also meet the criteria specified in clause 2 of the 2011 *Gazette* notice (or the equivalent clause in any other *Gazette* notice) are eligible for financial assistance measures from participating territorial authorities.
+
+<details><summary>Amendment history</summary>
+
+- Section 125BB: inserted, on 15 March 2016, by [section 5](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6522903) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
 
 </details>
 
@@ -3285,6 +3348,57 @@ Clauses 1B and 1C of the 2011 *Gazette* notice were validly made and have always
 
 </details>
 
+<a id="DLM6786332"></a>
+
+### Subpart 9 Certain claimants deemed to have eligible claims
+
+<details><summary>Amendment history</summary>
+
+- Subpart 9: inserted, on 15 March 2016, by [section 8](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6601401) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6786333"></a>
+
+#### 165 Meaning of affected claimant
+
+In [section 166](#DLM6786335), **affected claimant** means a person to whom the following circumstances apply:
+
+- (a) the person brought a claim under [section 9](#DLM403933) in respect of the construction or alteration of a dwellinghouse for which—
+  - (i) 1 or more code compliance certificates were issued for the relevant building work; and
+  - (ii) the certificate or certificates were issued before 1 January 2012; and
+- (b) the claim was brought within the period of 10 years immediately before the day on which the code compliance certificate was issued (or, if more than 1 certificate was issued, the day on which the final certificate was issued); and
+- (c) the chief executive or the chair decided, within the period starting on 1 April 2007 and ending on 10 June 2014, that the claim was not an eligible claim; and
+- (d) the sole reason for the chief executive’s or the chair’s decision was that the claim failed to satisfy the criteria in, as the case may be, [section 14(a)](#DLM403939), [15(c)](#DLM403940), [16(a)](#DLM403941), [17(a)](#DLM403942), or [18(c)](#DLM403943); and
+- (e) in reaching that decision, the chief executive or the chair treated the date on which the dwellinghouse was constructed or altered as a date earlier than the date on which the code compliance certificate for the relevant building work was issued (or, if more than 1 certificate was issued, the date on which the final certificate was issued); and
+- (f) on the commencement of this section, the person still owned the dwellinghouse.
+
+<details><summary>Amendment history</summary>
+
+- Section 165: inserted, on 15 March 2016, by [section 8](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6601401) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
+<a id="DLM6786335"></a>
+
+#### 166 Affected claimants deemed to have eligible claims
+
+(1) An affected claimant is deemed to have an eligible claim under this Act in respect of the dwellinghouse concerned, and the provisions of this Act and the 2011 *Gazette* notice (as amended by the [Weathertight Homes Resolution Services Amendment Act 2016](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033502)) apply accordingly, subject to the rest of this section.
+
+(2) A claim must be treated as eligible on and from the date on which the claim would have been an eligible claim if the chief executive or the chair had originally decided the claim in the person’s favour.
+
+(3) Clause 1G of the 2011 *Gazette* notice does not apply to an affected claimant.
+
+(4) A claim must be treated as satisfying the requirements of clause 1H(i) and (ii) and I(i) and (ii) of the 2011 *Gazette* notice.
+
+(5) To avoid doubt, this section does not automatically confer on an affected claimant the status of a qualifying claimant.
+
+<details><summary>Amendment history</summary>
+
+- Section 166: inserted, on 15 March 2016, by [section 8](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6601401) of the Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7).
+
+</details>
+
 <a id="DLM404426"></a>
 
 ## Schedule 1 Overview of types of claims by owners of dwellinghouses
@@ -3656,7 +3770,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Weathertight Homes Resolution Services Amendment Act 2016 (2016 No 7): [section 7](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033521)
+[Weathertight Homes Resolution Services Amendment Act 2016](../2016/7-weathertight-homes-resolution-services-amendment-act-2016.md#DLM6033502) (2016 No 7)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
