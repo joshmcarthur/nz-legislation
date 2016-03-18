@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2016-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 18 March 2016
 
 **Assent:** 10 July 1987
 
@@ -2900,11 +2900,13 @@ The department may not recover any payment or part of a payment under this Part 
 
 - (a) prescribing forms for the purposes of this Act:
 - (aa) prescribing the manner in which an application for, or other notices relating to, a parental leave payment must be made:
-- (ab) prescribing the information that employees and employers must give in, or the documents that employees or employers must attach to, an application for, or other notice relating to, a parental leave payment:
+- (ab) prescribing the information that must be given in, or the documents that must be attached to, an application for, or other notice relating to, a parental leave payment:
 - (aba) prescribing the information that self-employed persons must give in, or the documents that self-employed persons must attach to, an application for, or other notices relating to, a parental leave payment:
-- (ac) prescribing the way in which adjustments must be made under [section 71N](#DLM121724) and making the adjustments required under that section:
+- (abb) prescribing the evidence that must be provided to an employer by an employee who requests parental leave in respect of a child to whom the employee, or the employee’s spouse or partner, does not give birth:
+- (abc) prescribing the information that must be given in, or the documents that must be attached to, an application for, or other notice relating to, a preterm baby payment:
+- (ac) *\[Repealed\]*
 - (ad) increasing the amount under [section 71O](#DLM121728):
-- (ada) setting the amount under [section 71OA](#DLM121731), including the amount that applies on 1 July 2006:
+- (ada) *\[Repealed\]*
 - (ae) extending the class or classes of person entitled to a parental leave payment under [Part 7A](#DLM121500):
 - (b) prescribing procedures and practices for the implementation of this Act:
 - (c) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for the due administration thereof.
@@ -2930,11 +2932,13 @@ Order deemed expired on close of 31 December 2010 unless confirmed during 2010.
 <details><summary>Amendment history</summary>
 
 - Section 73(1)(aa): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ab): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(ab): replaced, on 18 March 2016, by [section 80(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553892) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 73(1)(aba): inserted, on 17 May 2006, by [section 45(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373514) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
-- Section 73(1)(ac): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
+- Section 73(1)(abb): inserted, on 18 March 2016, by [section 80(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553892) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 73(1)(abc): inserted, on 18 March 2016, by [section 80(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553892) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 73(1)(ac): repealed, on 18 March 2016, by [section 80(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553892) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 73(1)(ad): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
-- Section 73(1)(ada): inserted, on 17 May 2006, by [section 45(2)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373514) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 73(1)(ada): repealed, on 18 March 2016, by [section 80(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553892) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 73(1)(ae): inserted, on 31 March 2002, by [section 5(1)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(2): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 73(3): added, on 31 March 2002, by [section 5(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134909) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
@@ -3072,6 +3076,38 @@ s 2C
 - (b) apply for a parental leave payment under [Part 7A](#DLM121500) as if those amendments were already in force.
 
 2004 No 89 [ss 4](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM316666), [26](../2004/89-parental-leave-and-employment-protection-amendment-act-2004.md#DLM317207)
+
+<a id="DLM6790415"></a>
+
+## Part 3 Transitional provisions relating to amendments to this Act made by Parental Leave and Employment Protection Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3: inserted, on 18 March 2016, by [section 81](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553893) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+<a id="DLM6790416"></a>
+
+#### 3 Application of Parental Leave and Employment Protection Amendment Act 2016
+
+(1) The amendments made by the [Parental Leave and Employment Protection Amendment Act 2016](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553704) apply to a person who takes parental leave or applies for a parental leave payment in respect of a child if,—
+
+- (a) in the case of a child born to the person or to the person’s spouse or partner,—
+  - (i) the expected date of delivery of the child is on or after 1 April 2016; or
+  - (ii) the child is born on or after 1 April 2016; or
+- (b) in any other case, the person or his or her spouse or partner becomes the primary carer in respect of a child on or after 1 April 2016.
+
+(2) A person to whom the amendments referred to in subclause (1) apply may, before 1 April 2016,—
+
+- (a) give notice of a request to take parental leave, in which case the person may begin his or her parental leave before 1 April 2016 as if those amendments were already in force; and
+- (b) apply for a parental leave payment under [Part 7A](#DLM121500) as if those amendments were already in force.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA Part 3 clause 3: inserted, on 18 March 2016, by [section 81](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553893) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
 
 <a id="DLM121795"></a>
 
@@ -3320,6 +3356,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [sections 80](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553892), [81](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553893)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
