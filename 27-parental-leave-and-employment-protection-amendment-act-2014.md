@@ -9,11 +9,19 @@ assent: "2014-05-19"
 
 # Parental Leave and Employment Protection Amendment Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/27/en/2014-05-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/27/en/2016-03-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 March 2016
 
 **Assent:** 19 May 2014
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -181,43 +189,85 @@ In [section 1A(c)](../1987/129-parental-leave-and-employment-protection-act-1987
 
 #### 21 Section 19A amended (Extension of partner's/paternity leave entitlements for spouses or partners of employees in certain circumstances)
 
-In [section 19A(3)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120612), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 21: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107739"></a>
 
 #### 22 Section 19B amended (Extension of partner's/paternity leave of adoptive parent)
 
-In [section 19B(2)(a)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120621), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 22: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107740"></a>
 
 #### 23 Section 26 amended (Duration of extended leave)
 
-In [section 26(2)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120649), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 23: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107741"></a>
 
 #### 24 Section 27 amended (Extended leave to be shared between parents)
 
-In [section 27(2)(c)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120655), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 24: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107742"></a>
 
 #### 25 Section 32 amended (Requirements where extended leave sought)
 
-In [section 32(d)(i)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120677), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 25: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107743"></a>
 
 #### 26 Section 45 amended (Early ending and extension of parental leave)
 
-In [section 45(4)(a) and (c)(i)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121007), replace “16 weeks” with “18 weeks”.
+In [section 45(4)(a)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121007), replace “16 weeks” with “18 weeks”.
+
+<details><summary>Amendment history</summary>
+
+- Section 26: amended, on 18 March 2016, by [section 82(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
 
 <a id="DLM6107744"></a>
 
 #### 27 Section 71A amended (Purpose)
 
-In [section 71A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121503), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 27: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107745"></a>
 
@@ -229,13 +279,25 @@ In [section 71J(a) and (b)](../1987/129-parental-leave-and-employment-protection
 
 #### 29 Section 71L amended (End of parental leave payment for employees)
 
-In [section 71L(1)(a)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121703), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 29: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107747"></a>
 
 #### 30 Section 71LA amended (End of parental leave payment for self-employed persons)
 
-In [section 71LA(1)(a)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121711), replace “16 weeks” with “18 weeks”.
+<details><summary>Amendment history</summary>
+
+- Section 30: repealed, on 18 March 2016, by [section 82(2)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6107748"></a>
 
@@ -363,10 +425,20 @@ In [regulation 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 In the Schedule, [form 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md), notes, replace “16 weeks” with “18 weeks” in each place.
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-15 Divided from Budget Measures (Financial Support for Newborn Children) Bill (Bill 211–1) by committee of the whole House, third reading
+### 1 General
 
-2014-05-19 Royal assent
+This is a reprint of the Parental Leave and Employment Protection Amendment Act 2014 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 82](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553894)
