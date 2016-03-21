@@ -10,7 +10,7 @@ gazetted: "2016-03-24"
 
 # Employment Relations (Infringement and Reminder Notices) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/67/en/2016-03-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/67-employment-relations-infringement-and-reminder-notices-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/67/en/2016-03-21B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -64,7 +64,7 @@ A reminder notice in respect of an infringement notice must be in the form set o
 
 ### Form Infringement notice
 
-Employment Relations Act 2000, [section 235D](../../../act/public/2000/24-employment-relations-act-2000.md#DLM6803826)
+Employment Relations Act 2000, [section 235DA](../../../act/public/2000/24-employment-relations-act-2000.md#LMS936019)
 
 Infringement Notice No:
 
@@ -272,7 +272,7 @@ If there is anything in these notes you do not understand, you should consult a 
 
 ###### Rights and obligations: further information
 
-- (8) Further details of your rights and obligations are set out in sections 235A to 235G of the Employment Relations Act 2000 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+- (8) Further details of your rights and obligations are set out in [sections 235A to 235G](../../../act/public/2000/24-employment-relations-act-2000.md#DLM6803822) of the Employment Relations Act 2000 and [section 21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
 
 ###### Address for correspondence and payment
 
