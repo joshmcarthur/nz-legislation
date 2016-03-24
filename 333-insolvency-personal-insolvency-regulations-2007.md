@@ -10,9 +10,9 @@ gazetted: "2007-11-01"
 
 # Insolvency (Personal Insolvency) Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/333/en/2007-11-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/333-insolvency-personal-insolvency-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/333/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 November 2007
+**Version as at:** 24 March 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 29th day of October 2007
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-The Insolvency (Personal Insolvency) Regulations 2007 are administered by the Ministry of Economic Development.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 441](../../../act/public/2006/55-insolvency-act-2006.md#DLM387846) of the Insolvency Act 2006, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -75,7 +75,7 @@ This Part lists those documents for which these regulations prescribe the conten
 
 **Documents relating to bankruptcy**
 
-- (a) statement of affairs (*see* [regulations 6](#DLM981339), [8(2)](#DLM981341), and [65(4)](#DLM981412)):
+- (a) statement of affairs (*see* [regulations 6](#DLM981339), [8(2)](#DLM981341), and [65(3)](#DLM981412)):
 - (b) application by debtor for automatic adjudication (*see* [regulation 7](#DLM981340)):
 - (c) notice to bankrupt to file statement of affairs (*see* [regulation 9](#DLM981342) and [form 1](#DLM981423) of the Schedule):
 - (d) bankrupt's application for Assignee's consent to enter into business (*see* [regulation 10](#DLM981344)):
@@ -90,8 +90,8 @@ This Part lists those documents for which these regulations prescribe the conten
 **Documents relating to proposals**
 
 - (i) resolution accepting proposal (*see* [regulation 22](#DLM981362)):
-- (j) notice to insolvent and creditors of hearing of trustee's application to court for approval of proposal (*see* [regulation 23(2)](#DLM981363) and [form 2](#DLM981425) of the Schedule):
-- (k) form of postal vote (*see* [regulation 34(2)](#DLM981375) and [form 3](#DLM981427) of the Schedule):
+- (j) notice to insolvent and creditors of hearing of trustee's application to court for approval of proposal (*see* [regulation 23](#DLM981363) and [form 2](#DLM981425) of the Schedule):
+- (k) form of postal vote (*see* [regulation 34](#DLM981375) and [form 3](#DLM981427) of the Schedule):
 - (l) trustee's summary of receipts and payments (*see* [regulation 37(2)](#DLM981380) and [form 4](#DLM981429) of the Schedule):
 
 **Documents relating to summary instalment orders**
@@ -104,8 +104,17 @@ This Part lists those documents for which these regulations prescribe the conten
 **Documents relating to no asset procedure**
 
 - (q) application for entry to no asset procedure (*see* [regulation 65(2) and (3)](#DLM981412)):
-- (r) Assignee's notice to debtor of admission to no asset procedure (*see* [regulation 67(2)](#DLM981414)):
+- (r) Assignee's notice to debtor of admission to no asset procedure (*see* [regulation 67](#DLM981414)):
 - (s) Assignee's notice of termination of debtor's participation in no asset procedure (*see* [regulation 68](#DLM981415)).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(2)(a): amended, on 24 March 2016, by [regulation 4(1)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 5(2)(j): amended, on 24 March 2016, by [regulation 4(2)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 5(2)(k): amended, on 24 March 2016, by [regulation 4(3)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 5(2)(r): amended, on 24 March 2016, by [regulation 4(4)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736410) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+
+</details>
 
 <a id="DLM981338"></a>
 
@@ -122,9 +131,11 @@ This Part lists those documents for which these regulations prescribe the conten
 
 (2) The statement of affairs must contain the following information:
 
-- (a) the debtor's full name:
+- (a) the debtor's full legal name:
 - (b) the debtor's current address, telephone number, and any other contact detail (such as a mobile telephone number or an email address):
-- (c) if the debtor has used any other name, including any alias in the last 7 years, those other names and aliases:
+- (ba) any previous address of the debtor at which the debtor has resided in the previous 5 years, but, if there are more than 2, only the 2 most recent:
+- (c) any other name used by the debtor in the previous 7 years, including any alias but excluding any trading name:
+- (ca) any trading name used by the debtor in the previous 5 years (solely or with other persons):
 - (d) the debtor's date of birth:
 - (e) whether the debtor is male or female:
 - (f) the debtor's tax file number (IRD number):
@@ -132,19 +143,84 @@ This Part lists those documents for which these regulations prescribe the conten
 - (h) if the debtor is employed—
   - (i) the employer's name and address:
   - (ii) the debtor's occupation:
+- (ha) the following details for each account held by the debtor (solely or with other persons) with any bank in the previous 5 years:
+  - (i) the account name:
+  - (ii) the account number:
+  - (iii) the bank and bank branch:
+  - (iv) the name of each signatory:
 - (i) a statement of the debtor's income:
 - (j) an itemised statement of the debtor's expenses:
 - (k) if the debtor has included his or her partner's expenses under paragraph (j), a statement of the partner's income:
 - (l) a statement of the debtor's current assets, including the description, value, and location of those assets:
-- (m) a statement of any assets that the debtor has disposed of in the previous 36 months:
+- (m) a statement of any assets that the debtor has disposed of in the previous 5 years:
 - (n) a statement of the debtor's liabilities, including any contingent liabilities, with the following details for each liability:
   - (i) the amount:
-  - (ii) whether it includes goods and services tax:
+  - (ia) each creditor’s name, address, telephone number, and any other contact detail (such as a mobile telephone number or an email address):
+  - (ib) if it is a joint liability, the following:
+    - (A) a statement that it is a joint liability:
+    - (B) each other debtor’s name, address, telephone number, and any other contact detail (such as a mobile telephone number or an email address):
+  - (ii) *\[Revoked\]*
   - (iii) how it was incurred:
   - (iv) whether it is secured:
   - (v) if it is secured, a description of the security:
-  - (vi) whether it is a preferential debt:
-- (o) a statement of all financial transactions by the debtor during the previous 36 months.
+  - (vi) *\[Revoked\]*
+- (o) a statement of all financial transactions by the debtor during the previous 3 years:
+- (p) the following details for any person who, as a lawyer or an accountant, provided services to the debtor in the previous 5 years:
+  - (i) the person’s name, address, telephone number, and any other contact detail (such as a mobile telephone number or an email address):
+  - (ii) the name of the body corporate, partnership, or other organisation (if any) through which the person provided the services (whether as an employee or otherwise):
+- (q) the following details for any person not covered by paragraph (p) who, as a professional adviser, provided services to the debtor in the previous 5 years in respect of the debtor’s financial affairs (including the valuation of any of the debtor’s assets or liabilities):
+  - (i) the person’s name, address, telephone number, and any other contact detail (such as a mobile telephone number or an email address):
+  - (ii) the name of the body corporate, partnership, or other organisation (if any) through which the person provided the services (whether as an employee or otherwise):
+- (r) a statement of the debtor’s involvement with any trust in the previous 5 years as a settlor, trustee, or beneficiary, including details of the following:
+  - (i) any money or other assets paid or transferred by the debtor to the trustee, or by the trustee to the debtor, in the previous 5 years:
+  - (ii) any liability currently owed to the debtor by the trustee:
+- (s) a statement of any agreement entered into by the debtor in the previous 5 years under [section 21](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441364), [21A](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441371), or [21B](../../../act/public/1976/166-matrimonial-property-act-1976.md#DLM441375) of the Property (Relationships) Act 1976, including the following:
+  - (i) the name of the other party to the agreement:
+  - (ii) details of the assets and liabilities dealt with by the agreement:
+- (t) a statement of any lump sum contributions made by the debtor in the previous 5 years to a retirement scheme.
+
+(3) In subclause (2), references to the previous 3, 5, or 7 years are to the period of 3, 5, or 7 years that ends with—
+
+- (a) the date of the statement of affairs; or
+- (b) the date of adjudication, if this regulation is being applied in accordance with [regulation 8](#DLM981341).
+
+(4) In subclause (2)(ha), **bank** means—
+
+- (a) a registered bank, or an overseas bank, as defined in [section 2(1)](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989; or
+- (b) a building society as defined in [section 2(1)](../../../act/public/1965/22-building-societies-act-1965.md#DLM367774) of the Building Societies Act 1965 or a body corporate or other organisation of the same, or substantially the same, nature operating outside New Zealand; or
+- (c) a credit union as defined in [section 2](../../../act/public/1982/118-friendly-societies-and-credit-unions-act-1982.md#DLM59737) of the Friendly Societies and Credit Unions Act 1982 or a body corporate or other organisation of the same, or substantially the same, nature operating outside New Zealand.
+
+(5) In subclause (2)(p), **lawyer** includes a person practising law outside New Zealand (in addition to a person covered by the definition of lawyer in [section 3](../../../act/public/2006/55-insolvency-act-2006.md#DLM385805)).
+
+(6) In subclause (2)(t), **retirement scheme**—
+
+- (a) means a retirement scheme within the meaning of [section 6(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090590) of the Financial Markets Conduct Act 2013; and
+- (b) includes a scheme registered before 1 December 2014 in the KiwiSaver schemes register under the [KiwiSaver Act 2006](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM378371) or a scheme registered before that date under the [Superannuation Schemes Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/10-superannuation-schemes-act-1989.md).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(2)(a): amended, on 24 March 2016, by [regulation 5(1)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(ba): inserted, on 24 March 2016, by [regulation 5(2)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(c): replaced, on 24 March 2016, by [regulation 5(3)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(ca): inserted, on 24 March 2016, by [regulation 5(3)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(ha): inserted, on 24 March 2016, by [regulation 5(4)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(m): amended, on 24 March 2016, by [regulation 5(5)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(n)(ia): inserted, on 24 March 2016, by [regulation 5(6)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(n)(ib): inserted, on 24 March 2016, by [regulation 5(6)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(n)(ii): revoked, on 24 March 2016, by [regulation 5(7)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(n)(vi): revoked, on 24 March 2016, by [regulation 5(7)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(o): amended, on 24 March 2016, by [regulation 5(8)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(p): inserted, on 24 March 2016, by [regulation 5(9)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(q): inserted, on 24 March 2016, by [regulation 5(9)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(r): inserted, on 24 March 2016, by [regulation 5(9)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(s): inserted, on 24 March 2016, by [regulation 5(9)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(2)(t): inserted, on 24 March 2016, by [regulation 5(9)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(3): inserted, on 24 March 2016, by [regulation 5(10)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(4): inserted, on 24 March 2016, by [regulation 5(10)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(5): inserted, on 24 March 2016, by [regulation 5(10)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 6(6): inserted, on 24 March 2016, by [regulation 5(10)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736412) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+
+</details>
 
 <a id="DLM981340"></a>
 
@@ -311,11 +387,19 @@ The Assignee must pay all money received by him or her into a bank account to hi
 
 (1) Except when subclause (2) applies, the rates of remuneration for the Assignee and his or her staff are the following (in each case, exclusive of goods and services tax):
 
-- (a) the Assignee and Deputy Assignee: $200 per hour:
-- (b) legal and accounting staff: $200 per hour:
-- (c) insolvency officers: $140 per hour.
+- (a) the Assignee and Deputy Assignee: $230 per hour:
+- (b) legal and accounting staff: $230 per hour:
+- (c) insolvency officers: $160 per hour.
 
 (2) When the Assignee carries out his or her duties, and exercises his or her powers, under [subpart 3](../../../act/public/2006/55-insolvency-act-2006.md#DLM387583) of Part 5 of the Act, the Assignee's rate of remuneration is 2.5% of the value of the assets of the debtor recovered by the supervisor.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(1)(a): amended, on 24 March 2016, by [regulation 6(1)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736414) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 18(1)(b): amended, on 24 March 2016, by [regulation 6(1)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736414) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+- Regulation 18(1)(c): amended, on 24 March 2016, by [regulation 6(2)](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736414) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+
+</details>
 
 ### Discharge
 
@@ -778,11 +862,20 @@ The supervisor must perform diligently and competently the duties of a superviso
 
 #### 63 Payments to creditors
 
-(1) Unless the order provides otherwise, payments to creditors must be made every 4 months while the summary instalment order is operative.
+(1) Unless the order provides otherwise, payments to creditors must be made as follows while the summary instalment order is operative:
+
+- (a) every 4 months, if the order is made before 24 March 2016:
+- (b) every 6 months, in any other case.
 
 (2) However, if a dividend (other than a final dividend) is less than $20, the supervisor may hold that and subsequent dividends over until the accumulated dividend to be paid exceeds $20.
 
 (3) Despite anything in these regulations, the supervisor may, if he or she thinks fit, liquidate a debt if the total of the debt payable to the creditor under the order is less than $200, in preference to other admitted debts of greater amount.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 63(1): replaced, on 24 March 2016, by [regulation 7](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736416) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+
+</details>
 
 <a id="DLM981410"></a>
 
@@ -870,7 +963,13 @@ The Assignee may refuse access to a public register maintained under [section 62
 
 #### 70 Additional information in public registers
 
-In addition to the information specified in [section 449(1)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387862), a public register maintained under [section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948), [354](../../../act/public/2006/55-insolvency-act-2006.md#DLM387599), or [368](../../../act/public/2006/55-insolvency-act-2006.md#DLM387717) must contain the year of birth of the person who is or has been bankrupt or who is subject to a current summary instalment order or currently admitted to the no asset procedure.
+In addition to the information specified in [section 449(1)](../../../act/public/2006/55-insolvency-act-2006.md#DLM387862), a public register maintained under [section 62](../../../act/public/2006/55-insolvency-act-2006.md#DLM385948), [354](../../../act/public/2006/55-insolvency-act-2006.md#DLM387599), or [368](../../../act/public/2006/55-insolvency-act-2006.md#DLM387717) must contain the year and month of birth of the person who is or has been bankrupt or who is subject to a current summary instalment order or currently admitted to the no asset procedure.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70: amended, on 24 March 2016, by [regulation 8](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736418) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+
+</details>
 
 <a id="DLM981419"></a>
 
@@ -879,9 +978,15 @@ In addition to the information specified in [section 449(1)](../../../act/public
 (1) When, under the Act or these regulations, the Assignee must advertise a document, proceeding, or other step to be taken, the Assignee must advertise it by publishing it—
 
 - (a) once in the *Gazette*; and
-- (b) on the Insolvency and Trustee Service maintained by the Ministry for 4 years after the date of discharge.
+- (b) on the Insolvency and Trustee Service website maintained by the Ministry for 4 years after the date of discharge.
 
 (2) An advertisement by the Assignee may advertise a document, proceeding, or other step in relation to more than 1 bankruptcy or other administration of an estate.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71(1)(b): amended, on 24 March 2016, by [regulation 9](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736420) of the Insolvency (Personal Insolvency) Amendment Regulations 2016 (LI 2016/34).
+
+</details>
 
 <a id="DLM981420"></a>
 
@@ -998,63 +1103,24 @@ Signature of trustee:
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-<a id="DLM1278400"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 3 December 2007, complement the [Insolvency Act 2006](../../../act/public/2006/55-insolvency-act-2006.md#DLM385298) (the **new Act**), which comes into force on the same day and replaces the [Insolvency Act 1967](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md) (the **1967 Act**).
-
-In large part, these regulations carry over aspects of the [Insolvency Regulations 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/260-insolvency-regulations-1970.md) (the regulations made under the 1967 Act) and the [Summary Instalment Orders (District Courts) Rules 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1970/271-summary-instalment-orders-district-courts-rules-1970.md), both of which are revoked by the new Act. Under the 1967 Act, summary instalment orders were made by the District Court. That function under the new Act is vested in the Official Assignee, so that there is no longer any need for District Court rules in relation to summary instalment orders.
-
-Specific mention must be made of [Part 6](#DLM981411) of these regulations, which relates to the no asset procedure. The no asset procedure is an innovation under the new Act, and so the regulations relating to that procedure have no antecedents in the Insolvency Regulations 1970. That said, the regulations in Part 6 are procedural only, providing for the application for entry to the no asset procedure, the means test for determining entry, the Assignee's notice to the debtor that the debtor has been admitted to the no asset procedure, and the Assignee's notice to the debtor that his or her participation in the no asset procedure has been terminated.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 November 2007.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Insolvency (Personal Insolvency) Regulations 2007. The reprint incorporates all the amendments to the Insolvency (Personal Insolvency) Regulations 2007 as at 2 November 2007, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Insolvency (Personal Insolvency) Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Insolvency (Personal Insolvency) Amendment Regulations 2016](../2016/34-insolvency-personal-insolvency-amendment-regulations-2016.md#DLM6736448) (LI 2016/34)
