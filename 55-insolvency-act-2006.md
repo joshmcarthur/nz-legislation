@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2015-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 September 2015
+**Version as at:** 24 March 2016
 
 **Assent:** 7 November 2006
 
@@ -2241,13 +2241,19 @@ If the bankrupt defaults in making a payment required under [section 147](#DLM38
 
 - (a) the bankrupt's necessary tools of trade—the maximum value is fixed in the Assignee's discretion:
 - (b) necessary household furniture and effects, including clothing, for the bankrupt and his or her relatives and dependants—the maximum value is fixed in the Assignee's discretion:
-- (c) motor vehicle—$5,000.
+- (c) motor vehicle—$6,000.
 
 (4) For the purposes of this section, the value of an asset is the value that the Assignee in his or her discretion places on it.
 
 (5) The Governor-General may, by Order in Council, amend subsection (3)(c) by increasing the maximum value, to take account of any rise in the all groups index number of the Consumer Price Index.
 
 1967 No 54 [s 52(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 158(3)(c): amended, on 24 March 2016 (applying only to persons adjudicated bankrupt under [section 10(2)](#DLM385872) on or after that date), by [clause 3(1)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
+
+</details>
 
 <a id="DLM386498"></a>
 
@@ -2293,11 +2299,17 @@ The Assignee may make an allowance out of the property of the bankrupt to the ba
 
 #### 164 Assignee may allow bankrupt to retain money
 
-(1) The Assignee may allow the bankrupt to retain, for the immediate maintenance of the bankrupt and his or her relatives and dependants, any money up to a maximum of $1,000 that the bankrupt has in the bankrupt's possession or in a bank account at the time of adjudication.
+(1) The Assignee may allow the bankrupt to retain, for the immediate maintenance of the bankrupt and his or her relatives and dependants, any money up to a maximum of $1,200 that the bankrupt has in the bankrupt's possession or in a bank account at the time of adjudication.
 
 (2) The Governor-General may, by Order in Council, amend subsection (1) by increasing the maximum amount that the Assignee may allow the bankrupt to retain, to take account of any rise in the Consumer Price Index.
 
 1967 No 54 [s 53(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 164(1): amended, on 24 March 2016 (applying only to persons adjudicated bankrupt under [section 10(2)](#DLM385872) on or after that date), by [clause 3(2)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
+
+</details>
 
 <a id="DLM386904"></a>
 
@@ -3325,7 +3337,7 @@ After 1 year after the discharge of the bankrupt, the Assignee may dispose of th
 
 #### 235 Assignee must give creditor notice of grounds of rejection
 
-If the Assignee rejects a creditor's claim, or part of it, the Assignee must as soon as practicable give the creditor notice of the Assignee's grounds for rejecting the claim.
+If the Assignee rejects a creditor's claim, or part of it, the Assignee must, as soon as practicable, give the creditor notice of the Assignee's grounds for rejecting the claim.
 
 1967 No 54 [s 89(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
 
@@ -4983,7 +4995,7 @@ The Assignee may make a summary instalment order on the application of—
 
 (1) The Assignee may make a summary instalment order if the Assignee is satisfied that—
 
-- (a) the debtor's total unsecured debts (excluding any student loan balance) that would be provable in the debtor's bankruptcy are not more than $40,000; and
+- (a) the debtor's total unsecured debts (excluding any student loan balance) that would be provable in the debtor's bankruptcy are not more than $47,000; and
 - (b) the debtor is unable immediately to pay those debts.
 
 (2) Before making the order, the Assignee must allow the debtor or a creditor to make representations, if the debtor or creditor wants to do so.
@@ -4996,6 +5008,12 @@ The Assignee may make a summary instalment order on the application of—
 (4) The amount in subsection (1)(a) may be varied by the Governor-General by Order in Council to take account of increases in the all groups index number of the Consumer Price Index.
 
 1967 No 54 [s 146(4), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1967/54-insolvency-act-1967.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 343(1)(a): amended, on 24 March 2016, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
+
+</details>
 
 <a id="DLM387588"></a>
 
@@ -5252,7 +5270,7 @@ This subpart sets out a procedure for dealing with a debtor who has no realisabl
 - (a) the debtor has no realisable assets; and
 - (b) the debtor has not previously been admitted to the no asset procedure; and
 - (c) the debtor has not previously been adjudicated bankrupt; and
-- (d) the debtor has total debts (excluding any student loan balance) that are not less than $1,000 and not more than $40,000; and
+- (d) the debtor has total debts (excluding any student loan balance) that are not less than $1,000 and not more than $47,000; and
 - (e) under a prescribed means test, the debtor does not have the means of repaying any amount towards those debts.
 
 (2) In this section, **realisable assets** does not include the assets that a bankrupt is allowed to retain under [section 158](#DLM386496), but does include any assets (for example, gifted assets) that might be recoverable by the Assignee if the debtor were adjudicated bankrupt on the date of application for entry to the no asset procedure and if the irregular transaction provisions in [subpart 7](#DLM386946) of Part 3 applied.
@@ -5261,6 +5279,7 @@ This subpart sets out a procedure for dealing with a debtor who has no realisabl
 
 <details><summary>Amendment history</summary>
 
+- Section 363(1)(d): amended, on 24 March 2016, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735812) of the Insolvency (CPI Adjustments) Amendment Order 2016 (LI 2016/33).
 - Section 363(2): amended, on 17 November 2009, by [section 7](../2009/52-insolvency-amendment-act-2009.md#DLM2098101) of the Insolvency Amendment Act 2009 (2009 No 52).
 
 </details>
@@ -7021,7 +7040,7 @@ Definition of **disposition** in [section 8(3)](https://github.com/joshmcarthur/
 
 <a id="DLM1448314"></a>
 
-#### Energy Companies Act 1992 (1992 No 52)
+#### Energy Companies Act 1992 (1992 No 56)
 
 [Section 6(1)(c)](../1992/56-energy-companies-act-1992.md#DLM267715): omit “section 111 of the Insolvency Act 1967” and substitute “section 299 of the Insolvency Act 2006”.
 
@@ -7495,6 +7514,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Insolvency (CPI Adjustments) Amendment Order 2016](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735821) (LI 2016/33)
 
 Insolvency (Maximum Priority Amount) Order 2015 (LI 2015/202): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/202-insolvency-maximum-priority-amount-order-2015.md)
 
