@@ -9,9 +9,9 @@ assent: "2001-10-11"
 
 # New Zealand Superannuation and Retirement Income Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/84-new-zealand-superannuation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/84/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 1 April 2016
 
 **Former title:** New Zealand Superannuation Act 2001
 
@@ -1984,36 +1984,32 @@ The following rates are before deduction of tax:
 
 |  |  | **$** |
 | --- | --- | --- |
-| 1 | - (a) to a person at the single living alone rate | $431.10 a week |
-|  | - (b) to a person at the single sharing accommodation rate | $396.17 a week |
-|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $326.30 a week |
+| 1 | - (a) to a person at the single living alone rate | $443.43 a week |
+|  | - (b) to a person at the single sharing accommodation rate | $407.53 a week |
+|  | - (c) to a person who is married or in a civil union or in a de facto relationship | $335.74 a week |
 | - (2) Alternative rate for a person who is married or in a civil union or in a de facto relationship and whose spouse or partner is not entitled to receive New Zealand superannuation or a veteran’s pension— |  |  |
-|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $652.60 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
-|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $618.08 a week, subject to Income Test 3 |
+|  | - (a) to a person who is married or in a civil union or in a de facto relationship and who was receiving, or had applied for and was entitled to receive, New Zealand superannuation or a veteran’s pension at the alternative rate before 1 October 1991 | $671.48 a week subject to Income Test 3, or the rate for the time being stated in paragraph (b), whichever is the greater |
+|  | - (b) to any other person who is married or in a civil union or in a de facto relationship | $636.20 a week, subject to Income Test 3 |
 | - (3) Hospital rate payable under [section 19](#DLM114237) to a person who is married or in a civil union or in a de facto relationship and who has no dependent children, or a single person, who receives New Zealand superannuation |  | An amount that, after income tax is deducted under tax code M (as stated in [section 24B](../1994/166-tax-administration-act-1994.md#DLM1252632) of the Tax Administration Act 1994) is equal to $43.45 a week |
 | - (4) Rate of special disability allowance under [section 20](#DLM114246) |  | An amount that, after deduction of any income tax, is equal to $38.48 per week |
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 clause 1(a): amended, on 1 April 2015 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
-- Schedule 1 clause 1(a): amended, on 1 April 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 1 clause 1(a): amended (with effect from the close of 31 March 2016), on 1 April 2016, by [clause 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md) of the Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53).
 - Schedule 1 clause 1(a): amended, on 2 September 2013, by [section 11(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(b): amended, on 1 April 2015 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
-- Schedule 1 clause 1(b): amended, on 1 April 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 1 clause 1(b): amended (with effect from the close of 31 March 2016), on 1 April 2016, by [clause 3(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md) of the Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53).
 - Schedule 1 clause 1(b): amended, on 2 September 2013, by [section 11(2)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365238) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
 - Schedule 1 clause 1(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 1(c): amended, on 1 April 2015 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
-- Schedule 1 clause 1(c): amended, on 1 April 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 1 clause 1(c): amended (with effect from the close of 31 March 2016), on 1 April 2016, by [clause 3(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md) of the Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53).
 - Schedule 1 clause 1(c): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 1(c): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2: amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2: amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(a): amended, on 1 April 2015, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 1 clause 2(a): amended (with effect from the close of 31 March 2016), on 1 April 2016, by [clause 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md) of the Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53).
 - Schedule 1 clause 2(a): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2(a): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
-- Schedule 1 clause 2(b): amended, on 1 April 2015 (immediately after clause 5 of the order came into force), by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
-- Schedule 1 clause 2(b): amended, on 1 April 2015, by [clause 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
+- Schedule 1 clause 2(b): amended (with effect from the close of 31 March 2016), on 1 April 2016, by [clause 3(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md) of the Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53).
 - Schedule 1 clause 2(b): amended, on 1 April 2007, by [section 4](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336343) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 2(b): amended, on 26 April 2005, by [section 3](../2005/17-new-zealand-superannuation-amendment-act-2005.md#DLM336342) of the New Zealand Superannuation Amendment Act 2005 (2005 No 17).
 - Schedule 1 clause 3: amended, on 1 April 2015, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md) of the Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33).
@@ -3116,15 +3112,17 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Social Security (Rates of Benefits and Allowances) Order 2016 (LI 2016/53): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md)
+
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [New Zealand Superannuation and Retirement Income Amendment Act 2015](../2015/93-new-zealand-superannuation-and-retirement-income-amendment-act-2015.md#DLM5708801) (2015 No 93)
 
-Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): [Part 2 subpart 1](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222917)
+Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 1](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222917)
 
 Social Security Amendment Act 2015 (2015 No 41): [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/41-social-security-amendment-act-2015.md)
 
-Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): [clauses 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md), [6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
+Social Security (Rates of Benefits and Allowances) Order 2015 (LI 2015/33): [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/33-social-security-rates-of-benefits-and-allowances-order-2015.md)
 
 Social Security (Rates of Benefits and Allowances) Order 2014 (LI 2014/39): [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/39-social-security-rates-of-benefits-and-allowances-order-2014.md)
 
