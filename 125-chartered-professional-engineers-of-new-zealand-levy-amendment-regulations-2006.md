@@ -2,6 +2,7 @@
 title: "Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/125"
 number: "SR 2006/125"
+made: "2006-05-15"
 gazetted: "2006-05-18"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-05-18"
 
 # Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/125/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/125-chartered-professional-engineers-of-new-zealand-levy-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/125/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Department of Building and Housing.
+**Version as at:** 1 April 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006: revoked, on 1 April 2016, pursuant to [regulation 5](../2016/55-chartered-professional-engineers-of-new-zealand-levy-regulations-2016.md#DLM6734009) of the Chartered Professional Engineers of New Zealand Levy Regulations 2016 (LI 2016/55).
+
+</details>
 
 <a id="DLM382423"></a>
 
@@ -57,6 +68,20 @@ for Clerk of the Executive Council.
 
 These regulations, which come into force on 1 July 2006, amend the [Chartered Professional Engineers of New Zealand Levy Regulations 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/230-chartered-professional-engineers-of-new-zealand-levy-regulations-2004.md). The amendment lowers the annual levy payable, by the Registration Authority (the Institution of Professional Engineers of New Zealand Incorporated) to the Chartered Professional Engineers Council, from $50,000 to $30,000.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 May 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Chartered Professional Engineers of New Zealand Levy Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Chartered Professional Engineers of New Zealand Levy Regulations 2016 (LI 2016/55): [regulation 5](../2016/55-chartered-professional-engineers-of-new-zealand-levy-regulations-2016.md#DLM6734009)
