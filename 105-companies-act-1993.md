@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2015-11-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 November 2015
+**Version as at:** 1 April 2016
 
 **Assent:** 28 September 1993
 
@@ -3495,6 +3495,7 @@ A company must have 1 or more directors (*see* [section 10(d)](#DLM320108)).
 - (e) a person who is prohibited from being a director or promoter of or being concerned or taking part in the management of a company under [section 382](#DLM323249), [383](#DLM323252), [385](#DLM323259), or [385AA](#DLM6463614):
 - (eaa) a person who is prohibited from being a general partner or promoter of, or being concerned or taking part in the management of, a limited partnership under [section 103A](../2008/1-limited-partnerships-act-2008.md#DLM6252154), [103B](../2008/1-limited-partnerships-act-2008.md#DLM6252156), [103D](../2008/1-limited-partnerships-act-2008.md#DLM6252159), or [103E](../2008/1-limited-partnerships-act-2008.md#DLM6252161) of the Limited Partnerships Act 2008:
 - (ea) a person who is prohibited from being a director or promoter of, or being concerned or taking part in the management of, an incorporated or unincorporated body under the [Financial Markets Conduct Act 2013](../2013/69-financial-markets-conduct-act-2013.md#DLM4090503) or the [Takeovers Act 1993](107-takeovers-act-1993.md#DLM325508):
+- (eab) in the case of a company that is an employer, a person who is prohibited from being an officer of an employer under [sections 142M](../2000/24-employment-relations-act-2000.md#DLM6803084) and [142N(1)(b)](../2000/24-employment-relations-act-2000.md#DLM6803085) of the Employment Relations Act 2000:
 - (eb) a person who is prohibited from 1 or more of the following under an order made, or a notice given, under a law of a prescribed country, State, or territory outside New Zealand:
   - (i) being a director of an overseas company:
   - (ii) being a promoter of an overseas company:
@@ -3519,6 +3520,7 @@ A company must have 1 or more directors (*see* [section 10(d)](#DLM320108)).
 - Section 151(2)(eaa): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 - Section 151(2)(ea): inserted, on 25 October 2006, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/46-securities-amendment-act-2006.md) of the Securities Amendment Act 2006 (2006 No 46).
 - Section 151(2)(ea): amended, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section 151(2)(eab): inserted, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 151(2)(eb): inserted, on 18 June 2007, by [section 5(1)](../2006/62-companies-amendment-act-no-2-2006.md#DLM392158) of the Companies Amendment Act (No 2) 2006 (2006 No 62).
 - Section 151(2)(ec): inserted, on 1 September 2014, by [section 58](../2014/46-companies-amendment-act-2014.md#DLM4095029) of the Companies Amendment Act 2014 (2014 No 46).
 
@@ -15969,6 +15971,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
 
 [Companies Amendment Act 2015](../2015/97-companies-amendment-act-2015.md#DLM6602502) (2015 No 97)
 
