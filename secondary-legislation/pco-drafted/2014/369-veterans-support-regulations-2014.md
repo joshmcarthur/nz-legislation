@@ -10,9 +10,9 @@ gazetted: "2014-12-04"
 
 # Veterans' Support Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/369-veterans-support-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/369/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2016
+**Version as at:** 1 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -931,23 +931,23 @@ For the purposes of [section 153(5)](../../../act/public/2014/56-veterans-suppor
 
 (1) This regulation specifies the rates of veteran’s pension payable under [Part 6](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537987) of the Act (subject to any abatement under [section 171](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5537722) of the Act).
 
-(2) The single living alone rate is $431.10 per week.
+(2) The single living alone rate is $443.43 per week.
 
-(3) The single sharing accommodation rate is $396.17 per week.
+(3) The single sharing accommodation rate is $407.53 per week.
 
-(4) The relationship rate is $326.30 per week.
+(4) The relationship rate is $335.74 per week.
 
-(5) The relationship (partner not receiving superannuation or pension) rate is $618.08 per week.
+(5) The relationship (partner not receiving superannuation or pension) rate is $636.20 per week.
 
-(6) The relationship (partner not receiving superannuation or pension) legacy rate is $652.60 per week.
+(6) The relationship (partner not receiving superannuation or pension) legacy rate is $671.48 per week.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 42(2): amended, on 1 April 2015, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
-- Regulation 42(3): amended, on 1 April 2015, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
-- Regulation 42(4): amended, on 1 April 2015, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
-- Regulation 42(5): amended, on 1 April 2015, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
-- Regulation 42(6): amended, on 1 April 2015, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/50-veterans-support-amendment-regulations-2015.md) of the Veterans' Support Amendment Regulations 2015 (LI 2015/50).
+- Regulation 42(2): amended, on 1 April 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) of the Veterans’ Support Amendment Regulations (No 2) 2016 (LI 2016/56).
+- Regulation 42(3): amended, on 1 April 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) of the Veterans’ Support Amendment Regulations (No 2) 2016 (LI 2016/56).
+- Regulation 42(4): amended, on 1 April 2016, by [regulation 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) of the Veterans’ Support Amendment Regulations (No 2) 2016 (LI 2016/56).
+- Regulation 42(5): amended, on 1 April 2016, by [regulation 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) of the Veterans’ Support Amendment Regulations (No 2) 2016 (LI 2016/56).
+- Regulation 42(6): amended, on 1 April 2016, by [regulation 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) of the Veterans’ Support Amendment Regulations (No 2) 2016 (LI 2016/56).
 
 </details>
 
@@ -2263,6 +2263,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Veterans’ Support Amendment Regulations (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/56-veterans-support-amendment-regulations-no-2-2016.md) (LI 2016/56)
 
 [Veterans' Support Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/32-veterans-support-amendment-regulations-2016.md) (LI 2016/32)
 
