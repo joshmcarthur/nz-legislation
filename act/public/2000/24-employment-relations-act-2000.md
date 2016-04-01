@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2016
+**Version as at:** 1 April 2016
 
 **Assent:** 19 August 2000
 
@@ -50,8 +50,9 @@ The object of this Act is—
   - (ii) by acknowledging and addressing the inherent inequality of power in employment relationships; and
   - (iii) by promoting collective bargaining; and
   - (iv) by protecting the integrity of individual choice; and
-  - (v) by promoting mediation as the primary problem-solving mechanism; and
+  - (v) by promoting mediation as the primary problem-solving mechanism other than for enforcing employment standards; and
   - (vi) by reducing the need for judicial intervention; and
+- (ab) to promote the effective enforcement of employment standards, in particular by conferring enforcement powers on Labour Inspectors, the Authority, and the court; and
 - (b) to promote observance in New Zealand of the principles underlying International Labour Organisation Convention 87 on Freedom of Association, and Convention 98 on the Right to Organise and Bargain Collectively.
 
 <details><summary>Amendment history</summary>
@@ -59,6 +60,8 @@ The object of this Act is—
 - Section 3(a): amended, on 1 December 2004, by [section 4(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315915) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 3(a)(i): substituted, on 1 December 2004, by [section 4(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315915) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 3(a)(ii): amended, on 1 December 2004, by [section 4(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315915) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 3(a)(v): replaced, on 1 April 2016, by [section 4(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774110) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 3(ab): inserted, on 1 April 2016, by [section 4(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774110) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -161,6 +164,28 @@ A party to an employment relationship who fails to comply with the duty of good 
 
 </details>
 
+### Records relating to minimum entitlement provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 5](../2016/9-employment-relations-amendment-act-2016.md#DLM6774111) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6802603"></a>
+
+#### 4B Employer’s general obligation to keep records relating to minimum entitlement provisions
+
+(1) An employer must keep records in sufficient detail to demonstrate that the employer has complied with minimum entitlement provisions.
+
+(2) The obligation in subsection (1) is in addition to the requirements in the other provisions of this Act or any other enactment relating to the keeping of records.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 1 April 2016, by [section 5](../2016/9-employment-relations-amendment-act-2016.md#DLM6774111) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
 <a id="DLM58335"></a>
 
 ## Part 2 Preliminary provisions
@@ -172,6 +197,8 @@ A party to an employment relationship who fails to comply with the duty of good 
 #### 5 Interpretation
 
 In this Act, unless the context otherwise requires,—
+
+**agreed hours of work** means the hours of work specified in accordance with [section 67C(1)](#DLM6803000)
 
 **applicable collective agreement** means the collective agreement that is binding on the relevant union and employer, at the relevant point in time in relation to an employee of the employer who is a member of the union
 
@@ -235,6 +262,15 @@ In this Act, unless the context otherwise requires,—
 
 **employment relationship problem** includes a personal grievance, a dispute, and any other problem relating to or arising out of an employment relationship, but does not include any problem with the fixing of new terms and conditions of employment
 
+**employment standards** means any of the following:
+
+- (a) the requirements of any of [sections 64](#DLM59155), [69Y](#DLM1940663), [69ZD](#DLM1940671), [69ZE](#DLM1940672), and [130](#DLM60375):
+- (b) the provisions of the [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
+- (c) the minimum entitlements and payment for those under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
+- (d) the requirements of [sections 81](../2003/129-holidays-act-2003.md#DLM237190) and [82](../2003/129-holidays-act-2003.md#DLM237191) of the Holidays Act 2003:
+- (e) the minimum entitlements under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
+- (f) the provisions of the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807)
+
 **essential service** means a service specified in [Schedule 1](#DLM61702)
 
 **homeworker**—
@@ -258,7 +294,11 @@ In this Act, unless the context otherwise requires,—
 
 **member of the Authority** means a member of the Authority who holds office under [section 166(1)](#DLM60949); and includes a temporary member who holds office under [section 172](#DLM60956)
 
-**minimum entitlements** means wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) or the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902)
+**minimum entitlement provisions** means—
+
+- (a) the minimum entitlements and payment for those under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
+- (b) the minimum entitlements under the [Minimum Wage Act 1983](../2003/129-holidays-act-2003.md#DLM236386); and
+- (c) the provisions of the [Wages Protection Act 1983](../2003/129-holidays-act-2003.md#DLM236386)
 
 **Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
@@ -287,12 +327,14 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 5 **agreed hours of work**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **coverage clause** paragraph (a): substituted, on 1 December 2004, by [section 7(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **dwellinghouse**: substituted, on 1 December 2004, by [section 7(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 5 **employment standards**: inserted, on 1 April 2016, by [section 6(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **homeworker** paragraph (b): amended, on 1 December 2004, by [section 7(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM315920) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 5 **intended agreement**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 5 **minimum entitlements**: inserted, on 1 April 2011, by [section 4](../2010/125-employment-relations-amendment-act-2010.md#DLM3172514) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 5 **minimum entitlements**: amended, on 25 February 2016, by [section 32(2)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601011) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
+- Section 5 **minimum entitlement provisions**: inserted, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 5 **minimum entitlements**: repealed, on 1 April 2016, by [section 6(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774114) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 5 **relevant Acts**: replaced, on 6 March 2015, by [section 5](../2014/61-employment-relations-amendment-act-2014.md#DLM5160214) of the Employment Relations Amendment Act 2014 (2014 No 61).
 
 </details>
@@ -2022,7 +2064,7 @@ The object of this Part is—
 - (a) individual employment agreement or current terms and conditions of employment retained under subsection (1); or
 - (b) intended agreement retained under subsection (2).
 
-(4) An employer who fails to comply with subsection (1), (2), or (3) is liable, in an action brought by a Labour Inspector, to a penalty imposed by the Authority.
+(4) An employer who fails to comply with subsection (1), (2), or (3) is liable, in an action brought by a Labour Inspector or the employee concerned, to a penalty imposed by the Authority.
 
 (5) Before bringing an action under subsection (4), the Labour Inspector must—
 
@@ -2037,6 +2079,7 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 64: substituted, on 1 July 2011, by [section 11](../2010/125-employment-relations-amendment-act-2010.md#DLM3172525) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 64(4): amended, on 1 April 2016, by [section 7](../2016/9-employment-relations-amendment-act-2016.md#DLM6774122) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -2055,7 +2098,7 @@ The object of this Part is—
   - (i) the names of the employee and employer concerned; and
   - (ii) a description of the work to be performed by the employee; and
   - (iii) an indication of where the employee is to perform the work; and
-  - (iv) an indication of the arrangements relating to the times the employee is to work; and
+  - (iv) any agreed hours of work specified in accordance with [section 67C](#DLM6803000) or, if no hours of work are agreed, an indication of the arrangements relating to the times the employee is to work; and
   - (v) the wages or salary payable to the employee; and
   - (vi) a plain language explanation of the services available for the resolution of employment relationship problems, including a reference to the period of 90 days in [section 114](#DLM60354) within which a personal grievance must be raised; and
 - (b) must not contain anything—
@@ -2064,14 +2107,16 @@ The object of this Part is—
 
 (3) *\[Repealed\]*
 
-(4) An employer who fails to comply with this section is liable, in an action brought by a Labour Inspector, to a penalty imposed by the Authority.
+(4) An employer who fails to comply with this section is liable, in an action brought by a Labour Inspector or the employee concerned, to a penalty imposed by the Authority.
 
 <details><summary>Amendment history</summary>
 
 - Section 65 heading: replaced, on 6 March 2015, by [section 20(1)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 65(1): amended, on 6 March 2015, by [section 20(2)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
+- Section 65(2)(a)(iv): amended, on 1 April 2016, by [section 8(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774123) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 65(3): repealed, on 6 March 2015, by [section 20(3)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160237) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 65(4): added, on 1 April 2011, by [section 12](../2010/125-employment-relations-amendment-act-2010.md#DLM3172527) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 65(4): amended, on 1 April 2016, by [section 8(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774123) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -2204,6 +2249,188 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
+
+</details>
+
+<a id="DLM6803000"></a>
+
+#### 67C Agreed hours of work
+
+(1) Hours of work agreed by an employer and employee must be specified as follows:
+
+- (a) in the case of an employee covered by a collective agreement,—
+  - (i) in the collective agreement; and
+  - (ii) if [section 61](#DLM59142) applies, in the employee’s additional terms and conditions of employment included under that section; or
+- (b) in the case of an employee covered by an individual employment agreement, in the employee’s individual employment agreement.
+
+(2) In subsection (1), **hours of work** includes any or all of the following:
+
+- (a) the number of guaranteed hours of work:
+- (b) the days of the week on which work is to be performed:
+- (c) the start and finish times of work:
+- (d) any flexibility in the matters referred to in paragraph (b) or (c).
+
+<details><summary>Amendment history</summary>
+
+- Section 67C: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803002"></a>
+
+#### 67D Availability provision
+
+(1) In this section and [section 67E](#DLM6803004), an **availability provision** means a provision in an employment agreement under which—
+
+- (a) the employee’s performance of work is conditional on the employer making work available to the employee; and
+- (b) the employee is required to be available to accept any work that the employer makes available.
+
+(2) An availability provision may only—
+
+- (a) be included in an employment agreement that specifies agreed hours of work and that includes guaranteed hours of work among those agreed hours; and
+- (b) relate to a period for which an employee is required to be available that is in addition to those guaranteed hours of work.
+
+(3) An availability provision must not be included in an employment agreement unless—
+
+- (a) the employer has genuine reasons based on reasonable grounds for including the availability provision and the number of hours of work specified in that provision; and
+- (b) the availability provision provides for the payment of reasonable compensation to the employee for making himself or herself available to perform work under the provision.
+
+(4) An availability provision that is not included in an employment agreement in accordance with subsection (3) is not enforceable against the employee.
+
+(5) In considering whether there are genuine reasons based on reasonable grounds for including an availability provision, an employer must have regard to all relevant matters, including the following:
+
+- (a) whether it is practicable for the employer to meet business demands for the work to be performed by the employee without including an availability provision:
+- (b) the number of hours for which the employee would be required to be available:
+- (c) the proportion of the hours referred to in paragraph (b) to the agreed hours of work.
+
+(6) Compensation payable under an availability provision must be determined having regard to all relevant matters, including the following:
+
+- (a) the number of hours for which the employee is required to be available:
+- (b) the proportion of the hours referred to in paragraph (a) to the agreed hours of work:
+- (c) the nature of any restrictions resulting from the availability provision:
+- (d) the rate of payment under the employment agreement for the work for which the employee is available:
+- (e) if the employee is remunerated by way of salary, the amount of the salary.
+
+(7) For the purposes of subsection (3)(b), an employer and an employee who is remunerated for agreed hours of work by way of salary may agree that the employee’s remuneration includes compensation for the employee making himself or herself available for work under an availability provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 67D: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803004"></a>
+
+#### 67E Employee may refuse to perform certain work
+
+An employee is entitled to refuse to perform work in addition to any guaranteed hours specified in the employee’s employment agreement if the agreement does not contain an availability provision that provides for the payment of reasonable compensation to the employee for making himself or herself available to perform work under the availability provision.
+
+<details><summary>Amendment history</summary>
+
+- Section 67E: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803005"></a>
+
+#### 67F Employee not to be treated adversely because of refusal to perform certain work
+
+(1) An employer must not treat adversely an employee who refuses to perform work under [section 67E](#DLM6803004).
+
+(2) In this section, an employer **treats an employee adversely** if the employer—
+
+- (a) refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially the same qualifications, experience, or skills employed in the same or substantially similar circumstances; or
+- (b) dismisses that employee or subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed or subjected to such detriment; or
+- (c) retires that employee, or requires or causes that employee to retire or resign.
+
+(3) For the purposes of subsection (2)(b), **detriment** includes anything that has a detrimental effect on that employee’s employment, job performance, or job satisfaction.
+
+<details><summary>Amendment history</summary>
+
+- Section 67F: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803008"></a>
+
+#### 67G Cancellation of shifts
+
+(1) This section applies in relation to an employee who is required under the employee’s employment agreement to undertake shift work.
+
+(2) The employer must not cancel a shift of the employee unless the employee’s employment agreement specifies—
+
+- (a) a reasonable period of notice that must be given before the cancellation of a shift; and
+- (b) reasonable compensation that must be paid to the employee if the employer cancels a shift of the employee without giving the specified notice.
+
+(3) In cancelling a shift of an employee, the employer must—
+
+- (a) give the employee the notice specified in the employee’s employment agreement under subsection (2)(a); or
+- (b) if that notice is not given, pay to the employee the compensation specified in the employee’s employment agreement under subsection (2)(b).
+
+(4) The period of notice specified under subsection (2)(a) must be determined having regard to all relevant factors, including—
+
+- (a) the nature of the employer’s business, including the employer’s ability to control or foresee the circumstances that have given rise to the proposed cancellation; and
+- (b) the nature of the employee’s work, including the likely effect of the cancellation on the employee; and
+- (c) the nature of the employee’s employment arrangements, including whether there are agreed hours of work in the employee’s employment agreement and, if so, the number of guaranteed hours of work (if any) included among those agreed hours.
+
+(5) Compensation specified under subsection (2)(b) must be determined having regard to all relevant matters, including the following:
+
+- (a) the period of notice specified in the employee’s employment agreement under subsection (2)(a):
+- (b) the remuneration that the employee would have received for working the shift:
+- (c) whether the nature of the work requires the employee to incur any costs in preparing for the shift.
+
+(6) Without limiting subsection (5), an employee is entitled to what he or she would have earned for working a shift if—
+
+- (a) the shift is cancelled and the employee’s employment agreement does not comply with this section; or
+- (b) the shift is cancelled, but the employee has not been notified of the cancellation until the commencement of the shift; or
+- (c) the remainder of a shift is cancelled after the shift has begun.
+
+(7) If an employee whose shift is cancelled is entitled, under his or her employment agreement or under subsection (6), to the remuneration that he or she would have earned for working the shift, that remuneration is a part of the employee’s ordinary weekly pay and relevant daily pay for the purposes of [sections 8](../2003/129-holidays-act-2003.md#DLM236852) and [9](../2003/129-holidays-act-2003.md#DLM236856) of the Holidays Act 2003.
+
+(8) To avoid doubt, nothing in this section enables an employer to cancel an employee’s shift if that cancellation would breach the employee’s employment agreement.
+
+(9) In this section, **shift** means a period of work performed in a system of work in which periods of work—
+
+- (a) are continuous or effectively continuous; and
+- (b) may occur at different times on different days of the week.
+
+<details><summary>Amendment history</summary>
+
+- Section 67G: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803010"></a>
+
+#### 67H Secondary employment provisions
+
+(1) In this section, a **secondary employment provision** is a provision in an employee’s employment agreement that—
+
+- (a) prohibits or restricts the employee from performing work for another person; or
+- (b) prohibits or restricts the employee from performing work for another person without the employer’s consent.
+
+(2) A secondary employment provision must not be included in an employee’s employment agreement unless—
+
+- (a) the employer has genuine reasons based on reasonable grounds for including the provision; and
+- (b) the reasons are stated in the employee’s employment agreement.
+
+(3) For the purposes of subsection (2)(a) and without limiting that provision, a **genuine reason** may relate to—
+
+- (a) protecting an employer’s commercially sensitive information; or
+- (b) protecting an employer’s intellectual property rights; or
+- (c) protecting an employer’s commercial reputation; or
+- (d) preventing a real conflict of interest that cannot be managed without including a secondary employment provision.
+
+(4) A secondary employment provision in an employee’s employment agreement must not—
+
+- (a) prohibit the employee from performing work for another person unless it is necessary having regard to the reasons for which the provision is included; or
+- (b) restrict the employee from performing work for another person to a greater extent than is necessary having regard to the reasons for which the provision is included.
+
+(5) This section does not limit or affect the law relating to restraint of trade provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 67H: inserted, on 1 April 2016, by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -5551,7 +5778,8 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (e) that the employee has been racially harassed in the employee's employment; or
 - (f) that the employee has been subject to duress in the employee's employment in relation to membership or non-membership of a union or employees organisation; or
 - (g) that the employee's employer has failed to comply with a requirement of [Part 6A](#DLM59172); or
-- (h) *\[Repealed\]*
+- (h) that the employee has been disadvantaged by the employee’s employment agreement not being in accordance with [section 67C](#DLM6803000), [67D](#DLM6803002), [67G](#DLM6803008), or [67H](#DLM6803010); or
+- (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(4)](#DLM6803008).
 
 (2) For the purposes of this Part, a **representative**, in relation to an employer and in relation to an alleged personal grievance, means a person—
 
@@ -5569,7 +5797,8 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(f): amended, on 14 September 2006, by [section 7(1)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 103(1)(g): added, on 14 September 2006, by [section 7(2)](../2006/41-employment-relations-amendment-act-2006.md#DLM380660) of the Employment Relations Amendment Act 2006 (2006 No 41).
 - Section 103(1)(g): amended, on 10 September 2008, by [section 7(1)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
-- Section 103(1)(h): repealed, on 16 December 2008, by [section 8](../2008/106-employment-relations-amendment-act-2008.md#DLM1765623) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 103(1)(h): replaced, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -6059,18 +6288,47 @@ Where the remedy of reinstatement is provided by the Authority or the court, the
 - (d) the kind of work on which the employee is usually employed:
 - (e) whether the employee is employed under an individual employment agreement or a collective agreement:
 - (f) in the case of an employee employed under a collective agreement, the title and expiry date of the agreement, and the employee's classification under it:
-- (g) where necessary for the purpose of calculating the employee's pay, the hours between which the employee is employed on each day, and the days of the employee's employment during each pay period:
+- (g) the number of hours worked each day in a pay period and the pay for those hours:
 - (h) the wages paid to the employee each pay period and the method of calculation:
 - (i) details of any employment relations education leave taken under [Part 7](#DLM59935):
 - (j) such other particulars as may be prescribed.
 
+(1A) The wages and time record must be kept—
+
+- (a) in written form; or
+- (b) in a form or in a manner that allows the information in the record to be easily accessed and converted into written form.
+
+(1B) If an employee’s number of hours worked each day in a pay period and the pay for those hours are agreed and the employee works those hours (the **usual hours**), it is sufficient compliance with subsection (1)(g) if those usual hours and pay are stated in—
+
+- (a) the wages and time record; or
+- (b) the employment agreement; or
+- (c) a roster or any other document or record used in the normal course of the employee’s employment.
+
+(1C) In subsection (1B), the **usual hours** of an employee who is remunerated by way of salary include any additional hours worked by the employee in accordance with the employee’s employment agreement.
+
+(1D) Despite subsection (1C), the employer must record any additional hours worked that need to be recorded to enable the employer to comply with the employer’s general obligation under [section 4B(1)](#DLM6802603).
+
 (2) Every employer must, upon request by an employee or by a person authorised under [section 236](#DLM61477) to represent an employee, provide that employee or person immediately with access to or a copy of or an extract from any part or all of the wages and time record relating to the employment of the employee by the employer at any time in the preceding 6 years at which the employer was obliged to keep such a record.
 
-(3) Where an employer keeps a wages and time record in accordance with any other Act, that employer is not required to keep a wages and time record under this Act in respect of the same matters.
+(3) *\[Repealed\]*
 
 (4) Every employer who fails to comply with any requirement of this section is liable to a penalty imposed by the Authority.
 
+(5) An action to recover a penalty under subsection (4) may also be brought by a Labour Inspector.
+
 1991 No 22 s 47
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1)(g): replaced, on 1 April 2016, by [section 11(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 130(1A): inserted, on 1 April 2016, by [section 11(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 130(1B): inserted, on 1 April 2016, by [section 11(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 130(1C): inserted, on 1 April 2016, by [section 11(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 130(1D): inserted, on 1 April 2016, by [section 11(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 130(3): repealed, on 1 April 2016, by [section 11(3)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 130(5): inserted, on 1 April 2016, by [section 11(4)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774139) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM60376"></a>
 
@@ -6135,6 +6393,26 @@ the whole or any part, as the case may require, of any such wages or other money
 
 1991 No 22 s 51
 
+<a id="DLM6803043"></a>
+
+#### 133A Matters Authority and court to have regard to in determining amount of penalty
+
+In determining an appropriate penalty for a breach referred to in [section 133](#DLM60380), the Authority or court (as the case may be) must have regard to all relevant matters, including—
+
+- (a) the object stated in [section 3](#DLM58323); and
+- (b) the nature and extent of the breach or involvement in the breach; and
+- (c) whether the breach was intentional, inadvertent, or negligent; and
+- (d) the nature and extent of any loss or damage suffered by any person, or gains made or losses avoided by the person in breach or the person involved in the breach, because of the breach or involvement in the breach; and
+- (e) whether the person in breach or the person involved in the breach has paid an amount of compensation, reparation, or restitution, or has taken other steps to avoid or mitigate any actual or potential adverse effects of the breach; and
+- (f) the circumstances in which the breach, or involvement in the breach, took place, including the vulnerability of the employee; and
+- (g) whether the person in breach or the person involved in the breach has previously been found by the Authority or the court in proceedings under this Act, or any other enactment, to have engaged in any similar conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 1 April 2016, by [section 12](../2016/9-employment-relations-amendment-act-2016.md#DLM6774142) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
 <a id="DLM60381"></a>
 
 #### 134 Penalties for breach of employment agreement
@@ -6190,6 +6468,8 @@ the whole or any part, as the case may require, of any such wages or other money
 - (a) the date when the cause of action first became known to the person bringing the action; or
 - (b) the date when the cause of action should reasonably have become known to the person bringing the action.
 
+(6) Despite subsection (5), if a court refuses to make a pecuniary penalty order under [section 142E](#DLM6803072), an action for the recovery of a penalty under this Act in relation to the same matter must be commenced within 3 months after the refusal.
+
 1991 No 22 s 53
 
 <details><summary>Amendment history</summary>
@@ -6199,6 +6479,19 @@ the whole or any part, as the case may require, of any such wages or other money
 - Section 135(4A): inserted, on 1 December 2004, by [section 44(1)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316441) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 135(4B): inserted, on 1 April 2011, by [section 18(3)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172536) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 135(5): substituted, on 1 December 2004, by [section 44(2)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316441) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 135(6): inserted, on 1 April 2016, by [section 13](../2016/9-employment-relations-amendment-act-2016.md#DLM6774144) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803048"></a>
+
+#### 135A Chief executive or Labour Inspector may enforce payment of penalty
+
+The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any penalty ordered by the Authority or the court under [section 135](#DLM60382) to be paid to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 135A: inserted, on 1 April 2016, by [section 14](../2016/9-employment-relations-amendment-act-2016.md#DLM6774145) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -6314,13 +6607,22 @@ the whole or any part, as the case may require, of any such wages or other money
 - (a) any provision of [Part 8](#DLM59963); or
 - (b) any order, determination, direction, or requirement made or given under this Act by the court.
 
-(2) Where this section applies, the court may, in addition to any other power it may exercise, by order require, in or in conjunction with any proceedings under this Act to which that person is a party or in respect of which that person is a witness, that person to do any specified thing or to cease any specified activity, for the purpose of preventing further non-observance of or non-compliance with that provision, order, determination, direction, or requirement.
+(1A) This section also applies to a person in relation to whom the court has made a declaration of breach under [section 142B](#DLM6803068).
+
+(2) Where this section applies, the court may, in addition to any other power it may exercise, by order require, in or in conjunction with any proceedings under this Act to which that person is a party or in respect of which that person is a witness, that person to do any specified thing or to cease any specified activity, for the purpose of preventing further non-observance of or non-compliance with that provision, order, determination, direction, requirement, or (in the case of a declaration of breach) the provision that the declaration relates to.
 
 (3) The court must specify a time within which the order is to be obeyed.
 
 (4) Where any person (being an employee, employer, union, or employer organisation) alleges that that person has been affected by a non-observance or non-compliance of the kind described in subsection (1), that person may commence proceedings against any other person in respect of the non-observance or non-compliance by applying to the court for an order of the kind described in subsection (2).
 
 1991 No 22 s 56(1), (2)
+
+<details><summary>Amendment history</summary>
+
+- Section 139(1A): inserted, on 1 April 2016, by [section 15(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774147) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 139(2): amended, on 1 April 2016, by [section 15(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774147) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM60397"></a>
 
@@ -6350,7 +6652,38 @@ the whole or any part, as the case may require, of any such wages or other money
 - (d) order that the person in default be fined a sum not exceeding $40,000:
 - (e) order that the property of the person in default be sequestered.
 
+(7) An order under subsection (6)(d) may direct that the whole or any part of the fine must be paid to the employee concerned.
+
 1991 No 22 s 56(3)–(7)
+
+<details><summary>Amendment history</summary>
+
+- Section 140(7): inserted, on 1 April 2016, by [section 17](../2016/9-employment-relations-amendment-act-2016.md#DLM6774150) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803053"></a>
+
+#### 140AA Sanctions for breaches without compliance order
+
+(1) This section applies in relation to an order, determination, direction, or requirement referred to in [section 137(1)(b)](#DLM60387) or [139(1)(b)](#DLM60396).
+
+(2) If, after the order, determination, direction, or requirement is made or given, there has been non-observance of or non-compliance with the order, determination, direction, or requirement, the court may, on the application of a Labour Inspector, do 1 or more of the things specified in [section 140(6)(a) to (e)](#DLM60397) without first making a compliance order.
+
+(3) However, the court must not do any of the things specified in [section 140(6)(a) to (e)](#DLM60397) unless the court—
+
+- (a) has provided the person in default with the opportunity to make submissions to the court; and
+- (b) is satisfied that—
+  - (i) the matter arises from a breach of employment standards and relates to the payment of wages or other money owed, or penalties ordered, as a result of the breach; and
+  - (ii) the matter involves a breach that was not minor or inadvertent; and
+  - (iii) there was no reasonable excuse for the breach; and
+  - (iv) there are reasonable grounds for believing that, if a compliance order were made, the person in default would not comply with it.
+
+<details><summary>Amendment history</summary>
+
+- Section 140AA: inserted, on 1 April 2016, by [section 16](../2016/9-employment-relations-amendment-act-2016.md#DLM6774148) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM60398"></a>
 
@@ -6409,9 +6742,18 @@ the whole or any part, as the case may require, of any such wages or other money
 
 #### 141 Enforcement of order
 
-Any order made or judgment given under this Act by the Authority or the court (including an order imposing a fine) may be filed in any District Court, and is then enforceable in the same manner as an order made or judgment given by the District Court.
+(1) Any order made or judgment given under any of the Acts referred to in [section 223(1)](#DLM61444) by the Authority or the court (including an order imposing a fine) may be filed in any District Court, and is then enforceable in the same manner as an order made or judgment given by the District Court.
+
+(2) To avoid doubt, an order imposing a fine is enforceable under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
 
 1991 No 22 s 58
+
+<details><summary>Amendment history</summary>
+
+- Section 141(1): amended, on 1 April 2016, by [section 18(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774151) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 141(2): inserted, on 1 April 2016, by [section 18(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774151) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 ### Limitation period for actions other than personal grievances
 
@@ -6420,6 +6762,660 @@ Any order made or judgment given under this Act by the Authority or the court (i
 #### 142 Limitation period for actions other than personal grievances
 
 No action may be commenced in the Authority or the court in relation to an employment relationship problem that is not a personal grievance more than 6 years after the date on which the cause of action arose.
+
+<a id="DLM6803065"></a>
+
+## Part 9A Additional provisions relating to enforcement of employment standards
+
+<details><summary>Amendment history</summary>
+
+- Part 9A: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803066"></a>
+
+#### 142A Object of this Part
+
+(1) The object of this Part is to provide additional enforcement measures to promote the more effective enforcement of employment standards (especially minimum entitlement provisions) by—
+
+- (a) providing for a Labour Inspector to apply to the court for—
+  - (i) declarations of breach in relation to breaches of minimum entitlement provisions that are serious:
+  - (ii) pecuniary penalty orders for breaches of minimum entitlement provisions that are serious:
+  - (iii) compensation orders for serious breaches of minimum entitlement provisions to compensate employees who have suffered or are likely to suffer loss or damage as a result:
+  - (iv) banning orders based on certain grounds, including persistent breach of employment standards; and
+- (b) making insurance for pecuniary penalties unlawful; and
+- (c) providing for—
+  - (i) what is meant by being involved in a breach of employment standards; and
+  - (ii) when states of mind or conduct by certain persons are to be attributed to bodies corporate and principals; and
+- (d) providing certain defences to breaches of minimum entitlement provisions.
+
+(2) The provisions in this Part are in addition to the provisions in—
+
+- (a) [sections 133 to 142](#DLM60380); and
+- (b) [sections 223 to 235](#DLM61444).
+
+<details><summary>Amendment history</summary>
+
+- Section 142A: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Declarations of breach
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803068"></a>
+
+#### 142B Court may make declarations of breach
+
+(1) A Labour Inspector (but no other person) may apply to the court for a declaration of breach.
+
+(2) The court may make a declaration of breach if the court is satisfied that—
+
+- (a) a person has—
+  - (i) breached a minimum entitlement provision; or
+  - (ii) been involved in a breach of a minimum entitlement provision; and
+- (b) the breach of the minimum entitlement provision is serious.
+
+(3) Whether a breach of a minimum entitlement provision is serious is a question of fact.
+
+(4) In determining whether a breach of a minimum entitlement provision is serious, the court may take into account—
+
+- (a) the amount of money involved:
+- (b) whether the breach comprises a single instance or a series of instances:
+- (c) if the breach comprises a series of instances,—
+  - (i) how many instances it comprises; and
+  - (ii) the period over which they occurred:
+- (d) whether the breach was intentional or reckless:
+- (e) whether the employer concerned has complied with any relevant record-keeping obligations imposed by any Act:
+- (f) any other relevant matter.
+
+<details><summary>Amendment history</summary>
+
+- Section 142B: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803069"></a>
+
+#### 142C Purpose and effect of declarations of breach
+
+(1) The purpose of a declaration of breach is to enable an applicant for an order against a person under this Part to rely on the declaration of breach made against the person in the proceedings for that order and not be required to prove the breach or involvement in the breach.
+
+(2) Accordingly, a declaration of breach made against a person is conclusive evidence in relation to the person of the matters that must be stated in it under [section 142D](#DLM6803070).
+
+<details><summary>Amendment history</summary>
+
+- Section 142C: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803070"></a>
+
+#### 142D What declaration of breach must state
+
+A declaration of breach must state the following:
+
+- (a) the minimum entitlement provision that the breach or involvement in the breach relates to; and
+- (b) the person the declaration applies to; and
+- (c) the conduct that constituted the breach or the involvement in the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 142D: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Pecuniary penalty orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803072"></a>
+
+#### 142E Pecuniary penalty orders
+
+(1) The court may make a pecuniary penalty order against a person in respect of whom the court has made a declaration of breach.
+
+(2) An application for a pecuniary penalty order may be made—
+
+- (a) only by a Labour Inspector; and
+- (b) at the following times:
+  - (i) when application is made for a declaration of breach; or
+  - (ii) subsequently, whether before or after the application for a declaration of breach is determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 142E: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803073"></a>
+
+#### 142F Matters court to have regard to in determining amount of pecuniary penalty
+
+In determining an appropriate pecuniary penalty under [section 142E](#DLM6803072), the court must have regard to all relevant matters, including—
+
+- (a) the object stated in [section 3](#DLM58323); and
+- (b) the nature and extent of the breach or involvement in the breach; and
+- (c) whether the breach was intentional, inadvertent, or negligent; and
+- (d) the nature and extent of any loss or damage suffered by any person, or gains made or losses avoided by the person in breach or the person involved in the breach, because of the breach or involvement in the breach; and
+- (e) whether the person in breach or the person involved in the breach has paid an amount of compensation, reparation, or restitution, or has taken other steps to avoid or mitigate any actual or potential adverse effects of the breach; and
+- (f) the circumstances in which the breach, or involvement in the breach, took place, including the vulnerability of the employee; and
+- (g) whether the person in breach or the person involved in the breach has previously been found by the Authority or the court in proceedings under this Act or any other enactment to have engaged in any similar conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 142F: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803074"></a>
+
+#### 142G Maximum amount of pecuniary penalty
+
+If the court determines that it should make a pecuniary penalty order, the maximum amount it may specify in the order is,—
+
+- (a) in the case of an individual, $50,000:
+- (b) in the case of a body corporate, the greater of—
+  - (i) $100,000; or
+  - (ii) 3 times the amount of the financial gain made by the body corporate from the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 142G: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803075"></a>
+
+#### 142H Chief executive or Labour Inspector may enforce payment of pecuniary penalty
+
+The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any pecuniary penalty ordered by the court under [section 142E](#DLM6803072).
+
+<details><summary>Amendment history</summary>
+
+- Section 142H: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803076"></a>
+
+#### 142I Limitation period for actions for pecuniary penalty orders
+
+An application for a pecuniary penalty order under this Part must be made within 12 months after the earlier of—
+
+- (a) the date when the breach first became known to a Labour Inspector; and
+- (b) the date when the breach should reasonably have become known to a Labour Inspector.
+
+<details><summary>Amendment history</summary>
+
+- Section 142I: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Compensation orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803078"></a>
+
+#### 142J Court may make compensation orders
+
+(1) The court may make a compensation order against a person if—
+
+- (a) the court has made a declaration of breach in respect of the person; and
+- (b) the court is satisfied that the employee concerned (the **aggrieved employee**) has suffered, or is likely to suffer, loss or damage because of the breach.
+
+(2) The court may not make a compensation order against a person involved in a breach for wages or other money payable to an employee except to the extent that the employee’s employer is unable to pay the wages or other money.
+
+(3) An application for a compensation order may be made—
+
+- (a) only by a Labour Inspector or the aggrieved employee; and
+- (b) at one of the following times:
+  - (i) the same time as the application for a declaration of breach; or
+  - (ii) subsequently, whether before or after the application for a declaration of breach is determined.
+
+<details><summary>Amendment history</summary>
+
+- Section 142J: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803080"></a>
+
+#### 142K Application of section 132 of this Act and section 83 of Holidays Act 2003
+
+[Section 132](#DLM60378) of this Act and [section 83](../2003/129-holidays-act-2003.md#DLM237192) of the Holidays Act 2003 apply for the purposes of [section 142J](#DLM6803078) to the extent that they are relevant to the breach in respect of which the compensation order is being sought.
+
+<details><summary>Amendment history</summary>
+
+- Section 142K: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803081"></a>
+
+#### 142L Terms of compensation orders
+
+(1) If [section 142J](#DLM6803078) applies, the court may make any order it thinks just to compensate an aggrieved employee in whole or in part for the loss or damage, or to prevent or reduce the loss or damage, referred to in that section.
+
+(2) An order under this section may include an order to direct a relevant person to pay to the aggrieved employee the amount of the loss or damage (in whole or in part).
+
+(3) Subsection (2) does not limit subsection (1).
+
+(4) In this section, **relevant person** means—
+
+- (a) any person in breach; or
+- (b) any person involved in the breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 142L: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Banning orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803084"></a>
+
+#### 142M Banning orders
+
+(1) The court may make a banning order against a person if—
+
+- (a) the court has made a declaration of breach in respect of the person; or
+- (b) the court is satisfied that the person has persistently breached, or persistently been involved in the breach of, 1 or more employment standards; or
+- (c) the person has been convicted of an offence under [section 351](../2009/51-immigration-act-2009.md#DLM1441158) of the Immigration Act 2009.
+
+(2) The persons who may apply for a banning order are—
+
+- (a) a Labour Inspector:
+- (b) an immigration officer under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300).
+
+(3) For the purposes of subsection (1)(b), a past breach is not evidence that a person has persistently breached, or persistently been involved in the breach of, 1 or more employment standards if the person concerned established a defence under [section 142ZC](#DLM6803109) or [142ZD](#DLM6803112) (as the case may be) in relation to that past breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 142M: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803085"></a>
+
+#### 142N Terms of banning order
+
+(1) If the court makes a banning order, the order must prohibit the person from doing 1 or more of the following:
+
+- (a) entering into an employment agreement as an employer:
+- (b) being an officer of an employer:
+- (c) being involved in the hiring or employment of employees.
+
+(2) A person who is subject to a banning order may do something prohibited by the order if the person first obtains the leave of the court to do so.
+
+(3) In this section, **officer** means—
+
+- (a) a person occupying the position of a director of a company if the employer is a company:
+- (b) a partner if the employer is a partnership:
+- (c) a general partner if the employer is a limited partnership:
+- (d) a person occupying a position comparable with that of a director of a company if the employer is not a company, partnership, or limited partnership:
+- (e) any other person occupying a position in the employer if the person is in a position to exercise significant influence over the management or administration of the employer.
+
+<details><summary>Amendment history</summary>
+
+- Section 142N: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803087"></a>
+
+#### 142O Duration of banning order
+
+A banning order under [section 142M](#DLM6803084) has effect for—
+
+- (a) 10 years; or
+- (b) any shorter period specified in the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 142O: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803088"></a>
+
+#### 142P Variation of banning order
+
+A banning order may be—
+
+- (a) made subject to the terms and conditions that the court thinks fit; and
+- (b) cancelled or varied at any time by the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 142P: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803089"></a>
+
+#### 142Q General provisions for banning orders
+
+(1) A Registrar of the court must, as soon as practicable after making a banning order,—
+
+- (a) give notice to the chief executive that the order has been made; and
+- (b) publish a notice in the *Gazette* stating—
+  - (i) the name of the person against whom the banning order has been made; and
+  - (ii) the terms of the order; and
+  - (iii) the period or dates for which the order applies.
+
+(2) A person intending to apply for the leave of the court under [section 142N(2)](#DLM6803085) must give the chief executive at least 10 working days’ written notice of that intention.
+
+(3) The department, and any other person the court thinks fit, may attend and be heard at the hearing of an application for leave.
+
+<details><summary>Amendment history</summary>
+
+- Section 142Q: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803090"></a>
+
+#### 142R Offence to breach banning order
+
+A person who breaches a banning order commits an offence and is liable on conviction by a District Court or the High Court to a fine not exceeding $200,000, a term of imprisonment not exceeding 3 years, or both.
+
+<details><summary>Amendment history</summary>
+
+- Section 142R: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Standard of proof
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803092"></a>
+
+#### 142S Standard of proof
+
+To avoid doubt, in proceedings under this Part for a declaration of breach, pecuniary penalty order, compensation order, or banning order, the standard of proof is the standard of proof that applies in civil proceedings.
+
+<details><summary>Amendment history</summary>
+
+- Section 142S: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Interrelationship of orders
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803094"></a>
+
+#### 142T More than one kind of order may be made for same breach
+
+(1) The court may make one kind of order under this Part against a person even though the court has made another kind of order, whether under this Part or another Part, against the person in relation to the same breach.
+
+(2) Without limiting subsection (1) and by way of example,—
+
+- (a) a pecuniary penalty order and a compliance order may be made against a person for the same breach:
+- (b) a compensation order and a banning order may be made against a person for the same breach.
+
+<details><summary>Amendment history</summary>
+
+- Section 142T: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803095"></a>
+
+#### 142U No pecuniary penalty and criminal sanction or other penalty for same conduct
+
+(1) A person cannot be ordered to pay a pecuniary penalty and be liable to a fine or term of imprisonment under this Act or the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) for the same conduct.
+
+(2) A person cannot be ordered to pay a pecuniary penalty and be liable to another penalty under this Act for the same breach of employment standards.
+
+<details><summary>Amendment history</summary>
+
+- Section 142U: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Insurance against pecuniary penalties unlawful and of no effect
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803097"></a>
+
+#### 142V Insurance against pecuniary penalties unlawful
+
+(1) To the extent that an insurance policy or a contract of insurance indemnifies or purports to indemnify a person for the person's liability to pay a pecuniary penalty under this Act,—
+
+- (a) the policy or contract is of no effect; and
+- (b) no court or tribunal has jurisdiction to grant relief in respect of the policy or contract, whether under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md) of the Illegal Contracts Act 1970 or otherwise.
+
+(2) A person must not—
+
+- (a) enter into, or offer to enter into, a policy or contract described in subsection (1); or
+- (b) indemnify, or offer to indemnify, another person for the other person's liability to pay a pecuniary penalty under this Act; or
+- (c) be indemnified, or agree to be indemnified, by another person for that person's liability to pay a pecuniary penalty under this Act; or
+- (d) pay to another person, or receive from another person, an indemnity for a pecuniary penalty under this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 142V: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Liability of persons involved in breach, bodies corporate, and principals
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803099"></a>
+
+#### 142W Involvement in breaches
+
+(1) In this Act, a person is **involved in a breach** if the breach is a breach of employment standards and the person—
+
+- (a) has aided, abetted, counselled, or procured the breach; or
+- (b) has induced, whether by threats or promises or otherwise, the breach; or
+- (c) has been in any way, directly or indirectly, knowingly concerned in, or party to, the breach; or
+- (d) has conspired with others to effect the breach.
+
+(2) However, if the person in breach is a company, partnership, limited partnership, or sole trader, a person holding a position in relation to the person in breach may be treated as a person involved in a breach only if the person is an officer of the person in breach.
+
+(3) For the purposes of subsection (2), the following persons are to be treated as officers of a person in breach:
+
+- (a) a person occupying the position of a director of a company if the person in breach is a company:
+- (b) a partner if the person in breach is a partnership:
+- (c) a general partner if the person in breach is a limited partnership:
+- (d) a person occupying a position comparable with that of a director of a company if the person in breach is not a company, partnership, or limited partnership:
+- (e) any other person occupying a position in relation to the person in breach if the person is in a position to exercise significant influence over the management or administration of the person in breach.
+
+(4) This section does not apply to proceedings for offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 142W: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803101"></a>
+
+#### 142X Person involved in breach liable to penalty
+
+(1) A person involved in a breach is liable to a penalty under this Act if—
+
+- (a) the person is involved in the breach within the meaning of [section 142W](#DLM6803099); and
+- (b) this Act provides a penalty for the breach.
+
+(2) An application for a penalty against a person involved in a breach may be made only by a Labour Inspector.
+
+<details><summary>Amendment history</summary>
+
+- Section 142X: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803102"></a>
+
+#### 142Y When person involved in breach liable for default in payment of wages or other money due to employee
+
+(1) A Labour Inspector or an employee may recover from a person who is not the employee’s employer any wages or other money payable to the employee if—
+
+- (a) there has been a default in the payment of wages or other money payable to the employee; and
+- (b) the default is due to a breach of employment standards; and
+- (c) the person is a person involved in the breach within the meaning of [section 142W](#DLM6803099).
+
+(2) However, arrears in wages or other money may be recovered under subsection (1) only,—
+
+- (a) in the case of recovery by an employee, with the prior leave of the Authority or the court; and
+- (b) to the extent that the employee’s employer is unable to pay the arrears in wages or other money.
+
+<details><summary>Amendment history</summary>
+
+- Section 142Y: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803103"></a>
+
+#### 142Z State of mind of directors, employees, or agents attributed to body corporate or other principal
+
+(1) If, in a proceeding under this Act in respect of any conduct engaged in by a body corporate, being conduct in relation to which any provision of this Act applies, it is necessary to establish the state of mind of the body corporate, it is sufficient to show that a director, an employee, or an agent of the body corporate, acting within the scope of his or her actual or apparent authority, had that state of mind.
+
+(2) If, in a proceeding (other than a proceeding for an offence) under this Act in respect of any conduct engaged in by a person other than a body corporate, being conduct in relation to which any provision of this Act applies, it is necessary to establish the state of mind of the person, it is sufficient to show that an employee or agent of the person, acting within the scope of his or her actual or apparent authority, had that state of mind.
+
+(3) In this Act, **state of mind**, in relation to a person, includes the knowledge, intention, opinion, belief, or purpose of the person and the person's reasons for that intention, opinion, belief, or purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 142Z: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803105"></a>
+
+#### 142ZA Conduct of directors, employees, or agents attributed to body corporate or other principal
+
+(1) Conduct engaged in on behalf of a body corporate by any of the following must be treated, for the purposes of this Act, as having been engaged in also by the body corporate:
+
+- (a) a director, an employee, or an agent of the body corporate who is acting within the scope of his, her, or its actual or apparent authority:
+- (b) any other person at the direction or with the consent or agreement (whether express or implied) of a director, an employee, or an agent of the body corporate, given within the scope of the actual or apparent authority of the director, employee, or agent.
+
+(2) Conduct engaged in on behalf of a person other than a body corporate (**A**) by any of the following must be treated, for the purposes of this Act, as having been engaged in also by A:
+
+- (a) an employee or an agent of A who is acting within the scope of his, her, or its actual or apparent authority:
+- (b) any other person who is acting at the direction or with the consent or agreement (whether express or implied) either of A or of an employee or an agent of A, given within the scope of the actual or apparent authority of the employee or agent.
+
+<details><summary>Amendment history</summary>
+
+- Section 142ZA: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+### Defences relating to breach of minimum entitlement provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803108"></a>
+
+#### 142ZB Proceedings in which defences apply
+
+The defences described in [sections 142ZC](#DLM6803109) and [142ZD](#DLM6803112) apply to the following proceedings in relation to a breach of a minimum entitlement provision:
+
+- (a) an action to recover wages or other money under [section 142Y](#DLM6803102) of this Act, [section 77A](../2003/129-holidays-act-2003.md#DLM6805606) of the Holidays Act 2003, [section 11AA](../1983/115-minimum-wage-act-1983.md#DLM6804613) of the Minimum Wage Act 1983, or [section 11A](../1983/143-wages-protection-act-1983.md#DLM6803307) of the Wages Protection Act 1983:
+- (b) an action to recover a penalty under [section 135](#DLM60382) of this Act, [section 76](../2003/129-holidays-act-2003.md#DLM237184) of the Holidays Act 2003, [section 10](../1983/115-minimum-wage-act-1983.md#DLM74447) of the Minimum Wage Act 1983, or [section 13](../1983/143-wages-protection-act-1983.md#DLM74856) of the Wages Protection Act 1983:
+- (c) an application under [section 142E](#DLM6803072) for a pecuniary penalty order:
+- (d) an application under [section 142J](#DLM6803078) for a compensation order:
+- (e) an application under [section 142M(1)(a)](#DLM6803084) for a banning order.
+
+<details><summary>Amendment history</summary>
+
+- Section 142ZB: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803109"></a>
+
+#### 142ZC Defences for person in breach
+
+(1) In a proceeding referred to in [section 142ZB](#DLM6803108) against a person (**A**) for a breach of a minimum entitlement provision, it is a defence if A proves that—
+
+- (a) A's breach was due to reasonable reliance on information supplied by another person; or
+- (b) both of the following apply:
+  - (i) A's breach was due to the act or default of another person, or to an accident or to some other cause beyond A's control; and
+  - (ii) A took reasonable precautions and exercised due diligence to avoid the breach.
+
+(2) In a proceeding referred to in [section 142ZB(d)](#DLM6803108), a defence under subsection (1) does not apply to the extent that the compensation is in relation to wages or other money owed as a result of a breach of a minimum entitlement provision.
+
+(3) For the purposes of subsection (1)(a) and (b), **another person** does not include a director, an employee, or an agent of A.
+
+<details><summary>Amendment history</summary>
+
+- Section 142ZC: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803112"></a>
+
+#### 142ZD Defences for person involved in breach
+
+(1) This section applies if—
+
+- (a) a person (**A**) breaches a minimum entitlement provision; and
+- (b) another person (**B**) is involved in the breach.
+
+(2) In a proceeding referred to in [section 142ZB](#DLM6803108) against B for involvement in the breach of a minimum entitlement provision, it is a defence if B proves that—
+
+- (a) B's involvement in the breach was due to reasonable reliance on information supplied by another person; or
+- (b) B took all reasonable and proper steps to ensure that A complied with the provision.
+
+(3) For the purposes of subsection (2)(a), **another person** does not include a director, an employee, or an agent of B.
+
+<details><summary>Amendment history</summary>
+
+- Section 142ZD: inserted, on 1 April 2016, by [section 19](../2016/9-employment-relations-amendment-act-2016.md#DLM6774152) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM60904"></a>
 
@@ -6581,18 +7577,24 @@ must keep confidential any statement, admission, or document created or made for
 
 <a id="DLM3640697"></a>
 
-#### 148A Minimum entitlements
+#### 148A Certain entitlements may be subject to mediation and agreed terms of settlement
 
-(1) Minimum entitlements may be the subject of—
+(1) The entitlements specified in subsection (3) may be the subject of—
 
 - (a) mediation under this Part; and
 - (b) agreed terms of settlement under [section 149(1)](#DLM60919).
 
-(2) Despite subsection (1), a person who is employed or engaged by the chief executive to provide mediation services and who holds a general authority to sign agreed terms of settlement under [section 149(1)](#DLM60919) must not sign agreed terms of settlement in which a party agrees to forgo all, or part, of the party's minimum entitlements.
+(2) Despite subsection (1), a person who is employed or engaged by the chief executive to provide mediation services and who holds a general authority to sign agreed terms of settlement under [section 149(1)](#DLM60919) must not sign agreed terms of settlement in which a party agrees to forgo all, or part, of the party's entitlements specified in subsection (3).
+
+(3) This section applies to wages or holiday pay or other money payable by the employer to the employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386), or the [Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6600902).
 
 <details><summary>Amendment history</summary>
 
 - Section 148A: inserted, on 1 April 2011, by [section 22](../2010/125-employment-relations-amendment-act-2010.md#DLM3172540) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 148A heading: replaced, on 1 April 2016, by [section 20(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 148A(1): amended, on 1 April 2016, by [section 20(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 148A(2): amended, on 1 April 2016, by [section 20(3)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 148A(3): inserted, on 1 April 2016, by [section 20(4)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774204) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -6846,15 +7848,35 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
   - (iv) will be otherwise impractical or inappropriate in the circumstances; and
 - (c) must, in the course of investigating any matter, consider from time to time, as the Authority thinks fit, whether to direct the parties to use mediation.
 
-(1A) If the matter before the Authority was brought by a Labour Inspector and relates to an employee's minimum entitlements, the Authority must, before giving a direction under subsection (1)(b) or (c), consider whether it is appropriate to direct that mediation or further mediation be used in order to prevent the matter being resolved in a manner that involves a reduction of those minimum entitlements.
+(1A) *\[Repealed\]*
 
 (2) Where the Authority gives a direction under subsection (1)(b) or subsection (1)(c), the parties must comply with the direction and attempt in good faith to reach an agreed settlement of their differences, and proceedings in relation to the request before the Authority are suspended until the parties have done so or the Authority otherwise directs (whichever first occurs).
+
+(3) This section applies subject to [section 159AA](#DLM6803201).
 
 <details><summary>Amendment history</summary>
 
 - Section 159(1)(b)(iii): amended, on 1 April 2011, by [section 27(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172548) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 159(1)(b)(iv): added, on 1 April 2011, by [section 27(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172548) of the Employment Relations Amendment Act 2010 (2010 No 125).
-- Section 159(1A): inserted, on 1 April 2011, by [section 27(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3172548) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 159(1A): repealed, on 1 April 2016, by [section 21(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774205) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 159(3): inserted, on 1 April 2016, by [section 21(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774205) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803201"></a>
+
+#### 159AA When mediation in relation to breach of employment standards is appropriate
+
+If a matter before the Authority relates principally to an alleged breach of employment standards relating to an employee, the Authority must not give a direction that the parties use mediation or further mediation unless—
+
+- (a) the Authority is satisfied that mediation will be a cheaper and quicker way to clarify disputed facts or otherwise assist the Authority in considering the matter; or
+- (b) the alleged breach appears to be minor and inadvertent; or
+- (c) both parties agree; or
+- (d) the Authority is satisfied that, in the circumstances and having regard to [section 3(ab)](#DLM58323), mediation is appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 159AA: inserted, on 1 April 2016, by [section 22](../2016/9-employment-relations-amendment-act-2016.md#DLM6774206) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -6942,6 +7964,7 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 - (q) actions of the type referred to in [section 228(1)](#DLM61454):
 - (qa) disputes about an invention made by an employee (either alone or jointly with any other person) or any patent granted, or to be granted, in respect of that invention:
 - (qb) reviews under [section 30](../2013/68-patents-act-2013.md#DLM1419254) of the Patents Act 2013:
+- (qc) determining whether an employer has complied with section 30D of the Parental Leave and Employment Protection Act 1987:
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
 
@@ -6968,6 +7991,7 @@ Proceedings before the Authority are to be commenced by the lodging of an applic
 - Section 161(1)(m)(iiia): inserted, on 25 February 2016, by [section 31(3)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009) of the Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2).
 - Section 161(1)(qa): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 161(1)(qb): inserted, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
+- Section 161(1)(qc): inserted, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 161(2): amended, on 6 March 2015, by [section 66(4)](../2014/61-employment-relations-amendment-act-2014.md#DLM5160335) of the Employment Relations Amendment Act 2014 (2014 No 61).
 - Section 161(2): amended, on 1 December 2004, by [section 55(3)](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316454) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
@@ -7541,6 +8565,24 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 </details>
 
+<a id="DLM6803891"></a>
+
+#### 179C Limitations on consideration by Employment Court of matters arising under section 30D of Parental Leave and Employment Protection Act 1987
+
+(1) This section applies to a reference to the Authority under section 30I of the Parental Leave and Employment Protection Act 1987 for a determination as to whether the employer has complied with section 30D of that Act.
+
+(2) The Authority may not refer a question of law to the court under [section 177](#DLM60963) if the question of law arises during an investigation of the Authority into a reference referred to in subsection (1).
+
+(3) No matter, or part of a matter, may be removed to the court under [section 178](#DLM60965) if the matter, or the part of the matter, arises during an investigation of the Authority into a reference referred to in subsection (1).
+
+(4) No party who is dissatisfied with a determination, or any part of a determination, of the Authority of a reference referred to in subsection (1) may elect, under [section 179](#DLM60967), to have the matter heard by the court.
+
+<details><summary>Amendment history</summary>
+
+- Section 179C: inserted, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+
+</details>
+
 <a id="DLM60972"></a>
 
 #### 180 Election not to operate as stay
@@ -7677,6 +8719,7 @@ the court must direct, in relation to the issues involved in the matter, the nat
   - (i) an employee within the meaning of this Act; or
   - (ii) a worker or employee within the meaning of any of the Acts referred to in [section 223(1)](#DLM61444):
 - (g) to order compliance under [section 139](#DLM60396):
+- (ga) to hear and determine proceedings for a declaration of breach, pecuniary penalty order, compensation order, or banning order under [Part 9A](#DLM6803065):
 - (h) to hear and determine proceedings founded on tort and resulting from or related to a strike or lockout:
 - (i) to hear and determine any application for an injunction of a type specified in [section 100](#DLM60301):
 - (j) to hear and determine any application for review of the type referred to in [section 194](#DLM60990):
@@ -7689,6 +8732,12 @@ the court must direct, in relation to the issues involved in the matter, the nat
 (3) Except as provided in this Act, no other court has jurisdiction in relation to any matter that, under subsection (1), is within the exclusive jurisdiction of the court.
 
 1991 No 22 s 104(1)(a), (c), (d), (e), (j), (l), (m), (n), (o)
+
+<details><summary>Amendment history</summary>
+
+- Section 187(1)(ga): inserted, on 1 April 2016, by [section 23](../2016/9-employment-relations-amendment-act-2016.md#DLM6774208) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM60983"></a>
 
@@ -7714,9 +8763,31 @@ the court must direct, in relation to the issues involved in the matter, the nat
   - (i) that it has followed, is following, or is intending to follow; or
   - (ii) without limiting subparagraph (i), that it may follow or adopt.
 
+(5) This section applies subject to [section 188A](#DLM6803208).
+
 <details><summary>Amendment history</summary>
 
 - Section 188(4): substituted, on 1 December 2004, by [section 63](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316463) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 188(5): inserted, on 1 April 2016, by [section 24](../2016/9-employment-relations-amendment-act-2016.md#DLM6774209) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803208"></a>
+
+#### 188A When mediation in relation to breach of employment standards is appropriate
+
+(1) If an application is made for a declaration or an order under [section 142B](#DLM6803068), [142E](#DLM6803072), [142J](#DLM6803078), or [142M](#DLM6803084), the court must not give a direction that the parties use mediation or further mediation.
+
+(2) However, if the matter relates principally to an alleged breach of employment standards relating to an employee (other than an application under [section 142B](#DLM6803068), [142E](#DLM6803072), [142J](#DLM6803078), or [142M](#DLM6803084)), the court may give a direction to use mediation or further mediation, but only if—
+
+- (a) the court is satisfied that mediation will be a cheaper and quicker way to clarify disputed facts or otherwise assist the court in considering the application; or
+- (b) the alleged breach appears to be minor and inadvertent; or
+- (c) both parties agree; or
+- (d) the court is satisfied that, in the circumstances and having regard to [section 3(ab)](#DLM58323), mediation is appropriate.
+
+<details><summary>Amendment history</summary>
+
+- Section 188A: inserted, on 1 April 2016, by [section 25](../2016/9-employment-relations-amendment-act-2016.md#DLM6774210) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -8137,7 +9208,22 @@ In any matter before the court the Judge may, of the Judge's own motion, or on t
 
 proceedings in the court under those sections are to be regulated by the rules applicable to proceedings founded on tort, injunctions, and judicial review in the High Court, as far as they are applicable and with all necessary modifications.
 
+(3) To the extent that the court does not make rules under subsection (1) regulating the practice and procedure of the court under—
+
+- (a) [section 142B](#DLM6803068) (declarations of breach); and
+- (b) [section 142E](#DLM6803072) (pecuniary penalty orders); and
+- (c) [section 142J](#DLM6803078) (compensation orders); and
+- (d) [section 142M](#DLM6803084) (banning orders),—
+
+proceedings in the court under those sections are to be regulated by the rules applicable to civil proceedings in the High Court, as far as they are applicable and with all necessary modifications.
+
 1991 No 22 s 130
+
+<details><summary>Amendment history</summary>
+
+- Section 212(3): inserted, on 1 April 2016, by [section 26](../2016/9-employment-relations-amendment-act-2016.md#DLM6774212) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 ### Review of proceedings
 
@@ -8182,6 +9268,26 @@ proceedings in the court under those sections are to be regulated by the rules a
 - Section 214 heading: amended, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 214(1): substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 214(7): repealed, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+
+</details>
+
+<a id="DLM6803226"></a>
+
+#### 214AA Appeals against decisions under Part 9A
+
+(1) A party to a proceeding for a declaration of breach, pecuniary penalty order, compensation order, or banning order under [Part 9A](#DLM6803065) who is dissatisfied with the decision of the court may appeal to the Court of Appeal against the decision on a question of fact or law, or both.
+
+(2) An appeal under subsection (1) does not require the leave of the Court of Appeal.
+
+(3) [Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies to an appeal under subsection (1).
+
+(4) In determining an appeal, the Court of Appeal may confirm, modify, or reverse the decision, or any part of the decision, appealed against.
+
+(5) An appeal under subsection (1) does not operate as a stay of proceedings to which the appeal relates unless the Court of Appeal orders otherwise.
+
+<details><summary>Amendment history</summary>
+
+- Section 214AA: inserted, on 1 April 2016, by [section 27](../2016/9-employment-relations-amendment-act-2016.md#DLM6774213) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -8241,13 +9347,17 @@ In determining an appeal under [section 214](#DLM61425) or [section 218](#DLM614
 
 #### 217 Appeal to Court of Appeal against conviction or order or sentence in respect of contempt of court
 
-Any person who has been convicted of an offence against this Act, and any person against whom an order (other than an order to the effect only that a person be taken into custody until the rising of the court) has been made under [section 140(6)](#DLM60397) or [section 196](#DLM60995) of this Act or [section 11A(7)](../1983/115-minimum-wage-act-1983.md#DLM74455) of the Minimum Wage Act 1983, may appeal to the Court of Appeal against the order as if that person were a defendant who had been convicted on a charge and sentenced by the High Court.
+(1) Any person who has been convicted of an offence against this Act, and any person against whom an order (other than an order to the effect only that a person be taken into custody until the rising of the court) has been made under [section 140(6)](#DLM60397) or [section 196](#DLM60995), may appeal to the Court of Appeal against the order as if that person were a defendant who had been convicted on a charge and sentenced by the High Court.
+
+(2) Subsection (1) does not apply to an offence under [section 142R](#DLM6803090), but the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902) applies to that offence.
 
 1991 No 22 s 133
 
 <details><summary>Amendment history</summary>
 
-- Section 217: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 217(1): amended, on 1 April 2016, by [section 28(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774215) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 217(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 217(2): inserted, on 1 April 2016, by [section 28(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774215) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -8306,6 +9416,34 @@ Nothing in the [Official Information Act 1982](../1982/156-official-information-
 
 ## Part 11 General provisions
 
+### Chief executive
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 29](../2016/9-employment-relations-amendment-act-2016.md#DLM6774216) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803235"></a>
+
+#### 223AAA Functions of chief executive
+
+The functions of the chief executive under this Act are—
+
+- (a) to promote the objects of this Act by, among other things,—
+  - (i) providing information and advice about employment relationships, including the rights and obligations of employees, employers, and other interested parties; and
+  - (ii) promoting the effective resolution of employment relationship problems by providing problem and dispute resolution services; and
+  - (iii) publishing information, reports, and guidelines about employment relationships; and
+  - (iv) publishing comments about employment relationship matters in relation to particular persons; and
+- (b) to maintain a strategy for promoting compliance with, and enforcement of, the Acts specified in [section 223(1)](#DLM61444); and
+- (c) to perform any other functions and duties conferred on the chief executive by or under the Acts specified in [section 223(1)](#DLM61444).
+
+<details><summary>Amendment history</summary>
+
+- Section 223AAA: inserted, on 1 April 2016, by [section 29](../2016/9-employment-relations-amendment-act-2016.md#DLM6774216) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
 ### Labour Inspectors
 
 <a id="DLM61444"></a>
@@ -8343,13 +9481,16 @@ The functions of a Labour Inspector include—
 
 - (a) determining whether the provisions of the relevant Acts have been complied with; and
 - (b) taking all reasonable steps to ensure that the relevant Acts are complied with; and
-- (c) supporting employers, employees, and other persons in complying with the relevant Acts by providing information and education; and
-- (d) preventing non-compliance with the relevant Acts by assisting employers to implement systems and practices that comply with the provisions of the relevant Acts; and
-- (e) providing any other services that assist employers and employees to resolve, promptly and effectively, employment relationship problems arising under the relevant Acts.
+- (c) monitoring and enforcing compliance with employment standards; and
+- (d) performing any other functions conferred by or under the relevant Acts.
+- (e) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 223A: inserted, on 1 April 2011, by [section 37](../2010/125-employment-relations-amendment-act-2010.md#DLM3172563) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 223A(c): replaced, on 1 April 2016, by [section 30](../2016/9-employment-relations-amendment-act-2016.md#DLM6774219) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 223A(d): replaced, on 1 April 2016, by [section 30](../2016/9-employment-relations-amendment-act-2016.md#DLM6774219) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 223A(e): repealed, on 1 April 2016, by [section 30](../2016/9-employment-relations-amendment-act-2016.md#DLM6774219) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -8548,7 +9689,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 #### 228 Actions by Labour Inspector
 
-(1) A Labour Inspector may commence an action in the name and on behalf of an employee to recover any wages or holiday pay or other money payable by an employer to that employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386).
+(1) A Labour Inspector may commence an action on behalf of an employee to recover any wages or holiday pay or other money payable by an employer to that employee under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092) or the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386).
 
 (2) If a Labour Inspector commences an action under subsection (1), the Labour Inspector must not issue an improvement notice under [section 223D](#DLM3641367) or serve a demand notice under [section 224](#DLM61448) in respect of the same wages or holiday pay or other money.
 
@@ -8556,6 +9697,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 <details><summary>Amendment history</summary>
 
+- Section 228(1): amended, on 1 April 2016, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/9-united-nations-iranjoint-comprehensive-plan-of-action-regulations-2016.md) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 228(1): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 228(2): substituted, on 1 April 2011, by [section 38](../2010/125-employment-relations-amendment-act-2010.md#DLM3172574) of the Employment Relations Amendment Act 2010 (2010 No 125).
 
@@ -8574,6 +9716,7 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 - (c) the power to require the production of, and to inspect and take copies from,—
   - (i) any wages and time record or any holiday and leave record whether kept under this Act or any other Act:
   - (ii) any other document held which records the remuneration of any employees:
+  - (iii) any other document that the Labour Inspector reasonably believes may assist in determining whether the requirements of the Acts referred to in [section 223(1)](#DLM61444) have been complied with:
 - (d) the power to require any employer to supply to the Labour Inspector a copy of the wages and time record or holiday and leave record or employment agreement or both of any employee of that employer:
 - (e) the power to inspect, and take copies of, any record kept under [section 98](#DLM59998) of strikes and lockouts:
 - (f) the power to question any employer about compliance with any of the Acts referred to in [section 223(1)](#DLM61444).
@@ -8586,6 +9729,8 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 (5) No person is, on examination or inquiry under this section, required to give to any question any answer tending to incriminate that person.
 
+(5A) A person is not excused from answering a Labour Inspector’s questions under subsection (1) on the grounds that doing so might expose the person to a pecuniary penalty under [Part 9A](#DLM6803065), but any answers given are not admissible in criminal proceedings or in proceedings under that Part for pecuniary penalties.
+
 (6) Despite subsection (1), the power of a Labour Inspector to enter any defence area within the meaning of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972) is subject to any regulations made under [section 93](../1990/28-defence-act-1990.md#DLM206915) of that Act.
 
 (7) A Labour Inspector may recover a penalty under this Act in the Authority for a breach of any provision that provides for the imposition of a penalty and is a provision of any of the Acts referred to in [section 223(1)](#DLM61444).
@@ -8596,8 +9741,10 @@ A demand notice may be withdrawn at any time by a Labour Inspector, but the with
 
 - Section 229(1)(a): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 229(1)(c)(i): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 229(1)(c)(iii): inserted, on 1 April 2016, by [section 32(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774221) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 229(1)(d): amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
 - Section 229(3): amended, on 1 December 2004, by [section 66](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316467) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 229(5A): inserted, on 1 April 2016, by [section 32(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774221) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
 
@@ -8669,40 +9816,81 @@ may issue a warrant authorising a Labour Inspector named in it to enter that dwe
 - (c) the date and time of the entry; and
 - (d) the reasons for the entry.
 
-(5) Except for the purposes of an Act specified in [section 223(1)](#DLM61444), any Labour Inspector who inspects, or is supplied with a copy of, any document pursuant to [section 229](#DLM61457) must not disclose to any person any information obtained as a result of the inspection of the document or the supply of the copy.
+(5) *\[Repealed\]*
 
 1991 No 22 s 145
+
+<details><summary>Amendment history</summary>
+
+- Section 233(5): repealed, on 1 April 2016, by [section 33](../2016/9-employment-relations-amendment-act-2016.md#DLM6774222) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803806"></a>
+
+#### 233A Obligation of Labour Inspector and department not to disclose information
+
+(1) Neither a Labour Inspector who inspects, or is supplied with a copy of, a document under [section 229](#DLM61457) nor the department may disclose to any person any information obtained as a result of the inspection of the document or the supply of the copy, unless the disclosure is for the purposes of an Act specified in [section 223(1)](#DLM61444).
+
+(2) This section applies subject to [section 233B](#DLM6803807).
+
+<details><summary>Amendment history</summary>
+
+- Section 233A: inserted, on 1 April 2016, by [section 34](../2016/9-employment-relations-amendment-act-2016.md#DLM6774223) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803807"></a>
+
+#### 233B Information sharing
+
+(1) A Labour Inspector and the department may provide to a regulatory agency any information, or a copy of any document, that the Labour Inspector or department—
+
+- (a) holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to the Acts specified in [section 223(1)](#DLM61444); and
+- (b) considers may assist the regulatory agency in the performance or exercise of the regulatory agency’s functions, duties, or powers under or in relation to any enactment.
+
+(2) A regulatory agency may provide a Labour Inspector or the department with any information, or a copy of any document, that the regulatory agency—
+
+- (a) holds in relation to the performance or exercise of its functions, duties, or powers under or in relation to any enactment; and
+- (b) considers may assist the Labour Inspector or department in the performance or exercise of its functions, duties, or powers under or in relation to any of the Acts specified in [section 223(1)](#DLM61444).
+
+(3) A Labour Inspector, the department, or a regulatory agency who provides information or a copy of a document under this section may impose conditions relating to the provision of the information, including conditions relating to—
+
+- (a) the storage and use of, or access to, anything provided:
+- (b) the copying, returning, or disposing of any documents provided.
+
+(4) This section applies subject to any other enactment, including the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md).
+
+(5) This section overrides provisions in contracts, deeds, and other documents that are inconsistent with this section.
+
+(6) In this section, **regulatory agency** means—
+
+- (a) an immigration officer under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+- (b) the Inland Revenue Department:
+- (c) the Ministry of Social Development:
+- (d) the Ministry for Primary Industries:
+- (e) the New Zealand Police:
+- (f) the Registrar of Companies:
+- (g) WorkSafe New Zealand and any agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
+- (h) any other department of State, person, or organisation defined in regulations as a regulatory agency for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 233B: inserted, on 1 April 2016, by [section 34](../2016/9-employment-relations-amendment-act-2016.md#DLM6774223) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM61467"></a>
 
 #### 234 Circumstances in which officers, directors, or agents of company liable for minimum wages and holiday pay
 
-(1) This section applies in any case where a Labour Inspector commences an action in the Authority against a company to recover any money payable by way of minimum wages or holiday pay to an employee of the company.
-
-(2) Where, in any case to which this section applies, the Labour Inspector establishes on the balance of probabilities that the amount claimed in the action by way of minimum wages or holiday pay or both is, if judgment is given for that amount, unlikely to be paid in full, whether because—
-
-- (a) the company is in receivership or liquidation; or
-- (b) there are reasonable grounds for believing that the company does not have sufficient assets to pay that amount in full,—
-
-the Authority may authorise the Labour Inspector to bring an action for the recovery of that amount against any officer, director, or agent of the company who has directed or authorised the default in payment of the minimum wages or holiday pay or both.
-
-(3) Where, in any action authorised under subsection (2), it is proved that the officer, director, or agent of the company against whom the action is brought directed or authorised the default in payment of the minimum wages or holiday pay or both, that officer, director, or agent is with the company (and any other officer, director, or agent of the company who directed or authorised the default in payment) jointly and severally liable to pay the amounts recoverable in the action and judgment may be given accordingly.
-
-(4) In this section,—
-
-**company** has the meaning given to it by [section 2(1)](../1993/122-receiverships-act-1993.md#DLM327646) of the Receiverships Act 1993
-
-**holiday pay** means any amount payable under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) to an employee as pay for an annual holiday or public holiday
-
-**minimum wages** means minimum wages payable under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092).
-
-(5) Nothing in this section affects any other remedies for the recovery of wages or holiday pay or other money payable by a company to any employee of that company.
-
 <details><summary>Amendment history</summary>
 
-- Section 234(4) **holiday pay**: amended, on 1 April 2004, by [section 91(2)](../2003/129-holidays-act-2003.md#DLM237502) of the Holidays Act 2003 (2003 No 129).
+- Section 234: repealed, on 1 April 2016, by [section 35](../2016/9-employment-relations-amendment-act-2016.md#DLM6774227) of the Employment Relations Amendment Act 2016 (2016 No 9).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM61475"></a>
 
@@ -8716,6 +9904,136 @@ the Authority may authorise the Labour Inspector to bring an action for the reco
 any Labour Inspector while the Labour Inspector is lawfully exercising or performing any power, function, or duty.
 
 (2) A person who commits an offence against subsection (1) is liable on conviction by the court to a fine not exceeding $10,000.
+
+### Infringement offences
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803822"></a>
+
+#### 235A Interpretation
+
+In [sections 235B to 235F](#DLM6803824), **infringement offence** means—
+
+- (a) a failure by an employer to comply with the requirements of [section 64(1) or (2)](#DLM59155) or [130(1)](#DLM60375) of this Act or [section 81(2)](../2003/129-holidays-act-2003.md#DLM237190) of the Holidays Act 2003:
+- (b) breaches of this Act that are prescribed by regulations as infringement offences.
+
+<details><summary>Amendment history</summary>
+
+- Section 235A: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803824"></a>
+
+#### 235B Infringement offences
+
+(1) If a person is alleged to have committed an infringement offence, the person may—
+
+- (a) be proceeded against by filing a charging document under [section 14](../2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Criminal Procedure Act 2011; or
+- (b) be served with an infringement notice as provided in [section 235D](#DLM6803826).
+
+(2) Proceedings commenced in the way described in subsection (1)(a) require the leave of a District Court Judge or Registrar under [section 21(1)(a)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957.
+
+<details><summary>Amendment history</summary>
+
+- Section 235B: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803825"></a>
+
+#### 235C Infringement notices
+
+(1) An infringement notice may be issued to a person if there are reasonable grounds for believing that the person is committing, or has committed, an infringement offence.
+
+(2) Only a Labour Inspector may issue an infringement notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 235C: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803826"></a>
+
+#### 235D Procedural requirements for infringement notices
+
+(1) An infringement notice may be served on a person who the Labour Inspector believes has committed the infringement offence—
+
+- (a) by delivering it, or a copy of it, personally to the person; or
+- (b) by sending it, or a copy of it, by post, addressed to the person at the person’s last known place of residence or business.
+
+(2) An infringement notice sent under subsection (1)(b) must be treated as having been served on the person on the date it was posted.
+
+(3) An infringement notice must be in the prescribed form and must contain—
+
+- (a) details of the alleged infringement offence that are sufficient to fairly inform a person of the time, place, and nature of the alleged offence; and
+- (b) the amount of the infringement fee; and
+- (c) an address at which the infringement fee may be paid; and
+- (d) the time within which the infringement fee must be paid; and
+- (e) a summary of the provisions of [section 21(10)](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957; and
+- (f) a statement that the person served with the notice has a right to request a hearing; and
+- (g) a statement of what will happen if the person served with the notice does not pay the fee and does not request a hearing; and
+- (h) any other prescribed matters.
+
+(4) If an infringement notice has been issued, proceedings in respect of the infringement offence to which the notice relates may be commenced in accordance with [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 and, in that case,—
+
+- (a) reminder notices may be prescribed; and
+- (b) in all other respects, [section 21](../1957/87-summary-proceedings-act-1957.md#DLM311346) of the Summary Proceedings Act 1957 applies with all necessary modifications.
+
+(5) Reminder notices must contain the prescribed information.
+
+<details><summary>Amendment history</summary>
+
+- Section 235D: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803827"></a>
+
+#### 235E Infringement fees
+
+(1) The infringement fee payable for an infringement offence is—
+
+- (a) $1,000 for an infringement offence specified in [section 235A(a)](#DLM6803822):
+- (b) the infringement fee specified in regulations for an infringement offence prescribed by regulations under [section 235A(b)](#DLM6803822).
+
+(2) However, the maximum aggregate infringement fees an employer is liable to pay in a 3-month period is $20,000, whether for breaches of the same provision or breaches of different provisions.
+
+<details><summary>Amendment history</summary>
+
+- Section 235E: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803828"></a>
+
+#### 235F Payment of infringement fee
+
+All infringement fees received must be paid into a Crown Bank Account.
+
+<details><summary>Amendment history</summary>
+
+- Section 235F: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
+
+<a id="DLM6803829"></a>
+
+#### 235G Infringement fee and penalty not payable for the same conduct
+
+A person is not liable to pay an infringement fee and penalty under this Act for the same conduct.
+
+<details><summary>Amendment history</summary>
+
+- Section 235G: inserted, on 1 April 2016, by [section 36](../2016/9-employment-relations-amendment-act-2016.md#DLM6774228) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 ### Representation
 
@@ -8779,9 +10097,20 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (f) prescribing charges or fees in relation to—
   - (i) services provided by the chief executive under this Act; or
   - (ii) the functions of the Authority or the court:
+- (fa) prescribing regulatory agencies for the purposes of [section 233B(6)](#DLM6803807):
+- (fb) prescribing infringement offences for the purposes of [section 235A(b)](#DLM6803822):
+- (fc) prescribing infringement fees (not exceeding $1,000) for the purposes of [section 235E(1)(b)](#DLM6803827):
 - (g) providing for such matters as are contemplated by or necessary for giving full effect to the provisions of this Act and for its due administration.
 
 1991 No 22 s 146
+
+<details><summary>Amendment history</summary>
+
+- Section 237(fa): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 237(fb): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 237(fc): inserted, on 1 April 2016, by [section 37](../2016/9-employment-relations-amendment-act-2016.md#DLM6774238) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM6408481"></a>
 
@@ -9013,11 +10342,21 @@ The application, savings, and transitional provisions set out in [Schedule 1AA](
 
 </details>
 
-<a id="DLM6408486"></a>
+<a id="DLM6803856"></a>
 
 #### 1 Interpretation
 
-In this schedule, **2014 Act** means the [Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201).
+In this schedule,—
+
+**2014 Act** means the [Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201)
+
+**2016 Act** means the [Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 1: replaced, on 1 April 2016, by [section 38(1)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774239) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM6408487"></a>
 
@@ -9075,6 +10414,36 @@ In this schedule, **2014 Act** means the [Employment Relations Amendment Act 201
 **Repeal of section 237A**
 
 (11) On the commencement of the 2014 Act, any request made under [section 237A(3)(a)](#DLM61482) of this Act lapses and, to avoid doubt, neither the Minister nor any other person is required to take any action, or any further action, in relation to such a request.
+
+<a id="DLM6803864"></a>
+
+#### 3 Application, savings, and transitional provisions arising from 2016 Act
+
+(1) The amendments made by the 2016 Act do not apply to conduct that occurred before the commencement of that Act.
+
+(2) If a collective agreement (the **previous agreement**) is in force immediately before the commencement of the 2016 Act (whether or not bargaining has been initiated under [section 41(3) or (4)](#DLM58676)), [sections 67C to 67H](#DLM6803000) (as inserted by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of that Act) apply to—
+
+- (a) any collective agreement that replaces the previous agreement, on the commencement of the replacement agreement; and
+- (b) an individual employment agreement that comes into force under [section 61(2)(a)](#DLM59142), based on the previous agreement and any additional terms and conditions agreed under section 61(1), on the commencement of the individual employment agreement.
+
+(3) If an individual employment agreement has been entered into, or has come into force under [section 61(2)(a)](#DLM59142), before the commencement of the 2016 Act, [sections 67C to 67H](#DLM6803000) (as inserted by [section 9](../2016/9-employment-relations-amendment-act-2016.md#DLM6774124) of that Act) apply to the agreement from 1 April 2017.
+
+(4) Subclause (1) applies subject to subclauses (5) to (7).
+
+(5) The amendment to [section 140](#DLM60397) (made by [section 17](../2016/9-employment-relations-amendment-act-2016.md#DLM6774150) of the 2016 Act) (which relates to compliance orders made by the court) applies to an order imposing a fine whether the breach that the fine relates to occurred before, on, or after the commencement of the 2016 Act.
+
+(6) [Sections 159AA](#DLM6803201) (inserted by [section 22](../2016/9-employment-relations-amendment-act-2016.md#DLM6774206) of the 2016 Act) and [188A](#DLM6803208) (inserted by [section 25](../2016/9-employment-relations-amendment-act-2016.md#DLM6774210) of the 2016 Act) (both relating to when mediation in relation to breaches of employment standards is appropriate)—
+
+- (a) apply only to proceedings filed after the commencement of the 2016 Act; but
+- (b) may apply to conduct whether it occurred before, on, or after the commencement of the 2016 Act.
+
+(7) [Section 234](#DLM61467) (which relates to the circumstances in which officers, directors, or agents of a company are liable for minimum wages and holiday pay) continues to apply (despite its repeal by [section 35](../2016/9-employment-relations-amendment-act-2016.md#DLM6774227) of the 2016 Act) to proceedings brought in relation to conduct that occurred before the commencement of the 2016 Act, whether or not the proceedings were brought before that commencement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA clause 3: inserted, on 1 April 2016, by [section 38(2)](../2016/9-employment-relations-amendment-act-2016.md#DLM6774239) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM61702"></a>
 
@@ -10391,7 +11760,7 @@ Where any party to any proceedings applies to the court to accord urgency to the
 
 > ## Schedule 3 Procedure for conciliation and arbitration
 >
-> [s 67(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md)
+> s 67(6)
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1958/109-police-act-1958.md).*
 
@@ -11158,6 +12527,10 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102) (2016 No 9)
+
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
 
 Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 31](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009)
 
