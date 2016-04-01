@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 1 April 2016
 
 **Assent:** 1 November 2007
 
@@ -5099,7 +5099,7 @@ amount, corresponding income year, income, income year, personal service rehabil
 - (c) an income-tested benefit:
 - (d) *\[Repealed\]*
 - (e) a New Zealand superannuation payment:
-- (f) a parental leave payment paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
+- (f) a parental leave payment or preterm baby payment paid under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
 - (g) a pension:
 - (h) a veteran’s pension:
 - (i) a retirement lump sum paid under Part 5, [subpart 7](../2014/56-veterans-support-act-2014.md#DLM6209607) of the Veterans’ Support Act 2014:
@@ -5142,6 +5142,7 @@ accident compensation payment, amount, chief executive of the administering depa
 <details><summary>Amendment history</summary>
 
 - Section CF 1(1)(d): repealed, on 2 September 2013 (applying for the 2011–12 tax year and later tax years), by [section 16(1)](../2013/11-social-assistance-living-alone-payments-amendment-act-2013.md#DLM3365250) of the Social Assistance (Living Alone Payments) Amendment Act 2013 (2013 No 11).
+- Section CF 1(1)(f): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section CF 1(1)(h): replaced (with effect on 7 December 2014), on 31 March 2015, by [section 11(1)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(1)(i): replaced, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section CF 1(1)(j): inserted, on 31 March 2015, by [section 11(2)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
@@ -23322,17 +23323,17 @@ amount, capital limitation, deduction, diminished value, general limitation, gen
 
 <a id="DLM4883374"></a>
 
-#### DZ 20 Expenditure incurred while income-earning activity interrupted by Canterbury earthquake
+#### DZ 20 Expenditure incurred while income-earning activity interrupted by Canterbury earthquake)
 
 **When this section applies**
 
-(1) This section applies for a person and an income year (the **current year**) before the 2016–17 income year when—
+(1) This section applies for a person and an income year (the **current year**) before the 2019–20 income year when—
 
 - (a) the person has an income-earning activity in greater Christchurch (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011) immediately before a Canterbury earthquake (as defined in that section); and
 - (b) the activity is interrupted for a period (the **period of interruption**) as a result of the Canterbury earthquake; and
 - (c) in the current year, during the period of interruption, the person incurs expenditure or loss (the **interruption expenditure**) in meeting an obligation relating to the income-earning activity; and
 - (d) the interruption expenditure does not meet the requirements of the general permission for the person and the income-earning activity but would do so but for the interruption; and
-- (e) the person resumes the income-earning activity in an income year (the **resumption year**) before the 2016–17 income year.
+- (e) the person resumes the income-earning activity in an income year (the **resumption year**) before the 2019–20 income year.
 
 **Deduction for interruption expenditure**
 
@@ -23350,7 +23351,7 @@ deduction, general limitation, general permission, income, income year, loss
 
 <details><summary>Amendment history</summary>
 
-- Section DZ 20: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by [section 29(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691310) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section DZ 20: replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 44(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5747915) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -23370,7 +23371,7 @@ deduction, general limitation, general permission, income, income year, loss
 
 **Disposal by transferor**
 
-(2) For the purposes of [section CG 1](#DLM1512830) (Amount of depreciation recovery income) and subpart EE (Depreciation),—
+(2) For the purposes of [section CG 1](#DLM1512830) (Amount of depreciation recovery income) and [subpart EE](#DLM1514489) (Depreciation),—
 
 - (a) the company is treated as disposing of the asset for an amount equal to the adjusted tax value of the asset on the day of the transfer; and
 - (b) the shareholder is treated as having—
@@ -33313,7 +33314,7 @@ business, Commissioner, environmental restoration account, income tax, income ye
   - (ii) the person determines the market value for each of a number of periods making up the income year:
 - (b) attributing interests in a FIF for which the person—
   - (i) calculates FIF income using the fair dividend rate method; and
-  - (ii) uses [section EX 53](#DLM1515604) (Fair dividend rate method for unit-valuing funds and others by choice).
+  - (ii) uses [section EX 53](#DLM1515604) (Fair dividend rate periodic method).
 
 **Specific rules**
 
@@ -33336,6 +33337,7 @@ attributing interests, Australian non-attributing shares, eligible hedge, exclud
 <details><summary>Amendment history</summary>
 
 - Section EM 1: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 1(1)(b)(ii): replaced, on 1 April 2016, by [section 129](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391704) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -33525,7 +33527,7 @@ FDR portions’ value × 0.05 × valuation period ÷ days in the year.
 - (a) **FDR portions' value** is the market value of a person's fair dividend rate hedge portions at the start of a relevant valuation period in New Zealand currency:
 - (b) **valuation period** is the number of days in whichever of the following periods is relevant:
   - (i) the period described in [section EM 1(1)(a)(ii)](#DLM5502524):
-  - (ii) the unit valuation period described in [section EX 53](#DLM1515604) (Fair dividend rate method for unit-valuing funds and others by choice):
+  - (ii) the unit valuation period described in [section EX 53](#DLM1515604) (Fair dividend rate periodic method):
 - (c) **days in the year** is the number of days in the income year in which the relevant period falls.
 
 amount, fair dividend rate hedge portion, income, income year
@@ -33533,6 +33535,7 @@ amount, fair dividend rate hedge portion, income, income year
 <details><summary>Amendment history</summary>
 
 - Section EM 6: inserted, on 17 July 2013, by [section 49](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165959) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EM 6(3)(b)(ii): replaced, on 1 April 2016, by [section 130](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391705) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -37577,7 +37580,7 @@ attributable CFC − apportioned funding costs − other deductions.
 - (a) the amounts do not relate to a financial arrangement or share and—
   - (i) are incurred for the purpose of deriving an attributable CFC amount; and
   - (ii) are not incurred for the purpose of deriving an amount that is not an attributable CFC amount; and
-  - (iii) are deductions of the CFC:
+  - (iii) correspond to amounts that would be deductions of the CFC after the adjustments that would be made under [sections CH 2](#DLM1512848) and [DB 50](#DLM1513728) (which relate to adjustments for prepayments) if the CFC were a resident:
 - (b) the amounts relate to financial arrangements or shares referred to in the definition of the item **funding** in subsection (7)(a) and exceed in total the amount given by multiplying the items **funding costs** and **funding fraction**, used in calculating the item **apportioned funding costs** under subsection (3)(c):
 - (c) the amounts—
   - (i) do not relate to financial arrangements that provide funds for the CFC; and
@@ -37616,6 +37619,7 @@ accounting period, attributable CFC amount, CFC, deductible foreign equity distr
 - Section EX 20C(12): amended (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(6)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(13) heading: inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(7)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section EX 20C(13): inserted (with effect on 30 June 2009), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 42(7)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691317) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EX 20C(13)(a)(iii): replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 138(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391712) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -39839,22 +39843,60 @@ amount, attributing interest, calculation method, comparative value method, FIF,
 
 </details>
 
+<a id="DLM6820007"></a>
+
+#### EX 52A Fair dividend rate method: use of different forms
+
+**When this section applies**
+
+(1) This section applies when a person calculates FIF income from an attributing interest in a FIF for an income year (the **current year**) under the fair dividend rate method.
+
+**When person must use fair dividend rate periodic method**
+
+(2) A person must use the fair dividend rate periodic method under [section EX 53](#DLM1515604) for the attributing interest for the current year if the person—
+
+- (a) is a unit trust or other entity that—
+  - (i) makes investments for the benefit of other persons (the **investors**); and
+  - (ii) assigns each investor an interest in a proportion of the net returns from the investments; and
+  - (iii) determines the value of each investor’s interests for each of a number of periods making up the income year:
+- (b) for the attributing interest, uses the fair dividend rate periodic method for the income year ending before the beginning of the current year and uses the fair dividend rate annual method under [section EX 52](#DLM1515590) for an income year included in the period that is the shortest of—
+  - (i) the 4-year period ending before the beginning of the current year:
+  - (ii) the period from the beginning of the income year in which the person acquired the attributing interest and ending before the beginning of the current year:
+  - (iii) the period from the beginning of the 2015–16 income year and ending before the beginning of the current year.
+
+**When person must use fair dividend rate annual method**
+
+(3) A person must use the fair dividend rate annual method for the attributing interest for the current year if the person uses for the attributing interest—
+
+- (a) the fair dividend rate annual method for the income year ending before the beginning of the current year; and
+- (b) the fair dividend rate periodic method for an income year included in the period that is the shortest of—
+  - (i) the 4-year period ending before the beginning of the current year:
+  - (ii) the period from the beginning of the income year in which the person acquired the attributing interest and ending before the beginning of the current year:
+  - (iii) the period from the beginning of the 2015–16 income year and ending before the beginning of the current year.
+
+attributing interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, income year, unit trust
+
+<details><summary>Amendment history</summary>
+
+- Section EX 52A: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 149(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391725) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
 <a id="DLM1515590"></a>
 
-#### EX 52 Fair dividend rate method: usual method
+#### EX 52 Fair dividend rate annual method
 
 **When this section applies**
 
 (1) This section applies when a person—
 
 - (a) calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
-- (b) is neither—
-  - (i) a unit-valuing fund that is subject to [section EX 53](#DLM1515604); nor
-  - (ii) another person that determines the market value of the attributing interest for each period of a day in the income year and that chooses to apply the method in [section EX 53](#DLM1515604).
+- (b) is not required under [section EX 52A](#DLM6820007) to use the fair dividend rate periodic method; and
+- (c) does not choose under [section EX 53](#DLM1515604) to use the fair dividend rate periodic method.
 
 **FIF income**
 
-(2) The person's total FIF income for the income year from the attributing interests in FIFs (the **FDR interests**) for which the person uses the fair dividend rate method is calculated using the formula in subsection (3).
+(2) The person's total FIF income for the income year from the attributing interests in FIFs (the **FDR interests**) for which the person uses the fair dividend rate annual method is calculated using the formula in subsection (3).
 
 **FIF income formula**
 
@@ -39893,8 +39935,8 @@ amount, attributing interest, calculation method, comparative value method, FIF,
 
 (7) **Quick sale adjustment** is the lesser of—
 
-- (a) the total of the amounts (the **peak holding method amount**) calculated for each FDR interest using the formula in subsection (8):
-- (b) the total of the amounts (the **quick sale gain amount**) calculated for each FDR interest using the formula in subsection (12), treating a negative total as being zero.
+- (a) the total of the amounts (the **peak holding method amount**) calculated for each FDR interest from the shareholding for the FDR interest using the formula in subsection (8):
+- (b) the total of the amounts (the **quick sale gain amount**) calculated for each FDR interest from the shareholding for the FDR interest using the formula in subsection (12), treating a negative total as being zero.
 
 **Peak holding method amount formula**
 
@@ -39910,10 +39952,10 @@ amount, attributing interest, calculation method, comparative value method, FIF,
 
 (10) **Peak holding differential** is,—
 
-- (a) if no share reorganisation occurs in the income year, the lesser of—
+- (a) if no share reorganisation affecting the shareholding for the FDR interest occurs in the income year, the lesser of—
   - (i) the difference between the greatest shareholding in the year and the shareholding at the start of the year:
   - (ii) the difference between the greatest shareholding in the year and the shareholding at the end of the year; or
-- (b) if a share reorganisation occurs in the income year, the amount calculated under [section EX 54](#DLM1515625) for the year.
+- (b) if a share reorganisation affecting the shareholding for the FDR interest occurs in the income year, the amount calculated under [section EX 54](#DLM1515625) for the year.
 
 **Average cost**
 
@@ -39948,21 +39990,24 @@ gain − (interest × average cost).
 
 **Treatment of attributing interests subject to returning share transfer**
 
-(14C) If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate method to calculate FIF income, the attributing interest is treated as held by the share supplier.
+(14C) If an attributing interest in a FIF is an original share subject to a returning share transfer, for the purposes of a person using the fair dividend rate annual method to calculate FIF income, the attributing interest is treated as held by the share supplier.
 
 **Meaning of shareholding**
 
 (15) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier
+amount, attributing interest, direct income interest, fair dividend rate annual method, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, original share, portfolio investment entity, returning share transfer, share, shareholding, share reorganisation, share supplier
 
 2004 No 35 ss [EX 44B(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EX 44C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EX 52 heading: replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 177(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 52(1)(b): substituted, on 1 April 2008, by [section 394(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EX 52(1)(b): replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 52(1)(c): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(2): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 177(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(5): amended, on 1 April 2008, by [section 394(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(5)(a): added, on 1 April 2008, by [section 394(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -39972,7 +40017,11 @@ amount, attributing interest, direct income interest, fair dividend rate method,
 - Section EX 52(5B)(b): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 177(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(6): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(7)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(7)(a): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52(7)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 177(7)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(7)(b): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 52(10)(a): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 52(10)(b): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52(11)(a): amended, on 1 April 2008, by [section 394(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(12) formula: amended, on 1 April 2008, by [section 394(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(13)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 177(8)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -39982,7 +40031,10 @@ amount, attributing interest, direct income interest, fair dividend rate method,
 - Section EX 52(14B): inserted, on 1 April 2008, by [section 394(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172531) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EX 52(14C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52(14C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(9)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 52(14C): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 150(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52 list of defined terms **direct income interest**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 37(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324042) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 52 list of defined terms **fair dividend rate annual method**: inserted, on 1 April 2016, by [section 150(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 52 list of defined terms **fair dividend rate periodic method**: inserted, on 1 April 2016, by [section 150(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391728) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 52 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 177(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 177(11)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 52 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 177(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400392) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -39996,27 +40048,20 @@ amount, attributing interest, direct income interest, fair dividend rate method,
 
 <a id="DLM1515604"></a>
 
-#### EX 53 Fair dividend rate method for unit-valuing funds and others by choice
+#### EX 53 Fair dividend rate periodic method
 
-**When this section applies: first case**
+**When this section applies**
 
-(1) This section applies when a person—
+(1) This section applies when a person (the **interest holder**), who calculates under the fair dividend rate method the FIF income from an attributing interest in a FIF for an income year,—
 
-- (a) calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
-- (b) is a unit trust or other entity (the **fund**) that—
-  - (i) makes investments for the benefits of other persons (the **investors**); and
-  - (ii) assigns each investor an interest (the **unit**) in a proportion of the net returns from the investments; and
-  - (iii) determines the value of the investor’s units for each of a number of periods (the **unit valuation periods**) making up the income year.
+- (a) is required under [section EX 52A](#DLM6820007) to use the fair dividend rate periodic method:
+- (b) determines the market value of the attributing interest for each period of a day (the **unit valuation period**) in the income year and—
+  - (i) is not required to use the fair dividend rate periodic method; and
+  - (ii) chooses to use the fair dividend rate periodic method.
 
 **When this section applies: second case**
 
-(1B) This section applies also when a person—
-
-- (a) calculates FIF income from an attributing interest in a FIF for an income year under the fair dividend rate method; and
-- (b) the person is not subject to subsection (1); and
-- (c) the person—
-  - (i) determines the market value of the attributing interest for each period of a day (the **unit valuation period**) in the income year; and
-  - (ii) chooses that this section applies.
+(1B) *\[Repealed\]*
 
 **FIF income**
 
@@ -40126,18 +40171,17 @@ gain − (interest × average cost).
 
 (17) In this section, **shareholding** means the number of shares or units in an attributing interest.
 
-amount, attributing interest, direct income interest, fair dividend rate method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, shareholding
+amount, attributing interest, direct income interest, fair dividend rate method, fair dividend rate periodic method, FIF, FIF income, foreign PIE equivalent, income year, investor, life insurance, market value, New Zealand, original share, portfolio investment entity, returning share transfer, share, share reorganisation, share supplier, shareholding
 
 2004 No 35 ss [EX 44B(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [EX 44D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section EX 53 heading: amended, on 1 April 2008, by [section 395(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1) heading: amended, on 1 April 2008, by [section 395(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 178(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section EX 53(1B) heading: inserted, on 1 April 2008, by [section 395(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1B): inserted, on 1 April 2008, by [section 395(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section EX 53(1B)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 178(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 53 heading: replaced, on 1 April 2016, by [section 151(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1) heading: replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 151(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1): replaced, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 151(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1B) heading: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), pursuant to [section 151(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EX 53(1B): repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 151(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 53(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 178(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 178(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(5): amended, on 1 April 2008, by [section 395(5)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172534) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -40160,6 +40204,7 @@ amount, attributing interest, direct income interest, fair dividend rate method,
 - Section EX 53(16C) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53(16C): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(10)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **direct income interest**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 38(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324043) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 53 list of defined terms **fair dividend rate periodic method**: inserted, on 1 April 2016, by [section 151(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391729) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 53 list of defined terms **foreign investment vehicle**: repealed, on 1 April 2010, by [section 178(12)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 178(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 53 list of defined terms **life insurance**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 178(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400393) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -44528,183 +44573,61 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 
 #### EZ 23C Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition
 
-**When this section applies**
-
-(1) This section applies for a person and an item of depreciable property and an income year (the **current year**) before the 2016–17 income year when—
-
-- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
-- (b) the person is entitled to an amount of insurance or compensation for the damage to the item; and
-- (c) the item is assessed by the payer of the insurance or compensation (the **insurer**) as uneconomic to repair; and
-- (d) the damage does not meet the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)).
-
-**Treatment as disposal and reacquisition of item**
-
-(2) The person is treated as, on the date of the Canterbury earthquake,—
-
-- (a) disposing of the item for the amount of insurance or compensation; and
-- (b) reacquiring the item for zero consideration.
-
-**Relationship with section EE 52**
-
-(3) This section overrides [section EE 52](#DLM1514690) (Amount of depreciation recovery income when compensation received).
-
-amount, depreciable property, income year
-
 <details><summary>Amendment history</summary>
 
-- Section EZ 23C: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by [section 57(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691336) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section EZ 23C heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section EZ 23C(2) heading: amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 23C: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 66(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603813) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4886631"></a>
 
 #### EZ 23D Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income
 
-**When this section applies**
-
-(1) This section applies for a person and an item of depreciable property and an income year (the **current year**) before the 2016–17 income year when—
-
-- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
-- (b) the person is entitled to an amount of insurance or compensation for the damage to the item; and
-- (c) the damage does not meet the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); and
-- (d) [section EZ 23C](#DLM4886620) does not apply for the item.
-
-**Limit on depreciation recovery income under section EE 52**
-
-(2) If the person would derive depreciation recovery income under [section EE 52](#DLM1514690) (Amount of depreciation recovery income when compensation received) in an income year for the item in the absence of this section, the person derives in the income year an amount of depreciation recovery income equal to the lesser of—
-
-- (a) the amount of depreciation recovery income under [section EE 52](#DLM1514690) that the person would derive in the income year for the item in the absence of this section:
-- (b) the total of the amounts of depreciation loss for which the person has been allowed deductions for the item.
-
-**Relationship with section EE 52**
-
-(3) This section overrides [section EE 52](#DLM1514690).
-
-amount, deduction, depreciable property, depreciation loss, depreciation recovery income, income year
-
 <details><summary>Amendment history</summary>
 
-- Section EZ 23D: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by [section 58(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691339) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 23D: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 66(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603813) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4886648"></a>
 
 #### EZ 23E Item treated as available for use if access restricted due to Canterbury earthquake
 
-An item of depreciable property is treated for an income year as being available for use while access to the item is affected by a restriction imposed due to the effects of a Canterbury earthquake (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011), if—
-
-- (a) the item was used or available for use immediately before the restriction was imposed; and
-- (b) the item would be used or available for use in the absence of the restriction; and
-- (c) the income year is the 2015–16 or an earlier income year.
-
-depreciable property, income year
-
 <details><summary>Amendment history</summary>
 
-- Section EZ 23E: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by [section 59(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691342) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 23E: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 66(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603813) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4886654"></a>
 
 #### EZ 23F Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions
 
-**When this section applies**
-
-(1) This section applies for a person and an item of depreciable property when—
-
-- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400114) of the Canterbury Earthquake Recovery Act 2011; and
-- (b) the damage—
-  - (i) results in the item being affected by a disposal and reacquisition under [section EZ 23C](#DLM4886620); or
-  - (ii) meets the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); and
-- (c) the person is entitled to an amount of insurance or compensation for the damage to the item; and
-- (d) the person chooses to apply this section for all items of depreciable property meeting the requirements of paragraphs (a) to (c).
-
-**Attribution of income from insurance and disposal**
-
-(2) If the amount of insurance or compensation for the damage (the **insurance receipt**) is derived or able to be reasonably estimated before the end of the 2015–16 income year, the person's income from the insurance receipt and the consideration derived from the disposal of the item is attributed to the earlier of—
-
-- (a) the 2015–16 income year:
-- (b) the first income year in which—
-  - (i) the amount of the cost of disposing of the item (the **disposal cost**) is or has been incurred or able to be reasonably estimated; and
-  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated; and
-  - (iii) the consideration from the disposal of the item is or has been derived or able to be reasonably estimated.
-
-**Attribution of deductions**
-
-(3) If the disposal cost is incurred or able to be reasonably estimated before the end of the 2015–16 income year, the person's deductions for the disposal cost and for depreciation loss under [section EE 48](#DLM1514660) (Effect of disposal or event) are attributed to the earlier of—
-
-- (a) the 2015–16 income year:
-- (b) the first income year in which—
-  - (i) the disposal cost is or has been incurred or able to be reasonably estimated; and
-  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated; and
-  - (iii) the consideration from the disposal of the item is or has been derived or able to be reasonably estimated.
-
-**Relationship with other sections**
-
-(4) This section overrides [sections EE 1](#DLM1514496), [EE 22](#DLM1514571), and [EE 48](#DLM1514660) (which state when depreciation loss and depreciation recovery income arise) in relation to the timing of the person's—
-
-- (a) income from the insurance receipt and consideration from the disposal of the item:
-- (b) deductions for the disposal cost and depreciation loss.
-
-amount, building, deduction, grandparented structure, income, income year
-
 <details><summary>Amendment history</summary>
 
-- Section EZ 23F: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by [section 60(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691345) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 23F: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 66(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603813) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4886672"></a>
 
 #### EZ 23G Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions
 
-**When this section applies**
-
-(1) This section applies for a person and an item of depreciable property when—
-
-- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
-- (b) the damage—
-  - (i) does not result in the item being subject to a disposal and reacquisition under [section EZ 23C](#DLM4886620); and
-  - (ii) does not meet the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); and
-- (c) the person is entitled to an amount of insurance or compensation for the damage to the item; and
-- (d) the person chooses to apply this section for all items of depreciable property meeting the requirements of paragraphs (a) to (c).
-
-**Attribution of income from insurance**
-
-(2) If the amount of insurance or compensation for the damage (the **insurance receipt**) is derived or able to be reasonably estimated before the end of the 2015–16 income year, the person's income from the insurance receipt is attributed to the earlier of—
-
-- (a) the 2015–16 income year:
-- (b) the first income year in which—
-  - (i) the amount of expenditure for total repair of the damage (the **repair cost**) is or has been incurred or able to be reasonably estimated; and
-  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated.
-
-**Attribution of deductions for repairs**
-
-(3) If the repair cost is incurred or able to be reasonably estimated before the end of the 2015–16 income year, the person's deductions for the repair cost are attributed to the earlier of—
-
-- (a) the 2015–16 income year:
-- (b) the first income year in which—
-  - (i) the repair cost is or has been incurred or able to be reasonably estimated; and
-  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated.
-
-**Relationship with other sections**
-
-(4) This section overrides [sections CG 4](#DLM1512836), [EE 22](#DLM1514571), and [EE 52](#DLM1514690) (which provide for receipts of insurance or indemnity payments) in relation to the timing of the person's—
-
-- (a) income from the insurance receipt:
-- (b) deductions for the repair cost.
-
-amount, deduction, income, income year
-
 <details><summary>Amendment history</summary>
 
-- Section EZ 23G: inserted (with effect on 4 September 2010), on 2 November 2012 (applying for the 2010–11 to the 2015–16 income years), by [section 61(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691348) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section EZ 23G: repealed, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 66(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603813) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
+
+*\[Repealed\]*
 
 ### Definitions
 
@@ -46748,6 +46671,196 @@ financial arrangement, IFRS, income year
 <details><summary>Amendment history</summary>
 
 - Section EZ 69B: inserted (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 158(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391738) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+### Damage from Canterbury earthquakes
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 68(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603814) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6820046"></a>
+
+#### EZ 70 Insurance for Canterbury earthquake damage of property: treatment as disposal and reacquisition
+
+**When this section applies**
+
+(1) This section applies for a person and an item of depreciable property and an income year before the 2019–20 income year when—
+
+- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (b) the person is entitled to an amount of insurance or compensation for the damage to the item; and
+- (c) the item is assessed by the payer of the insurance or compensation (the **insurer**) as uneconomic to repair; and
+- (d) the damage does not meet the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)).
+
+**Treatment as disposal and reacquisition of item**
+
+(2) The person is treated as, on the date of the Canterbury earthquake,—
+
+- (a) disposing of the item for the amount of insurance or compensation; and
+- (b) reacquiring the item for zero consideration.
+
+**Relationship with section EE 52**
+
+(3) This section overrides [section EE 52](#DLM1514690) (Amount of depreciation recovery income when compensation received).
+
+amount, depreciable property, income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 70: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 68(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603814) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 70 heading: amended, on 1 April 2016, by [section 159(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391741) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EZ 70(2) heading: amended, on 1 April 2016, by [section 159(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391741) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
+<a id="DLM6820048"></a>
+
+#### EZ 71 Insurance for Canterbury earthquake damage of property: limit on depreciation recovery income
+
+**When this section applies**
+
+(1) This section applies for a person and an item of depreciable property and an income year before the 2019–20 income year when—
+
+- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (b) the person is entitled to an amount of insurance or compensation for the damage to the item; and
+- (c) the damage does not meet the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); and
+- (d) [section EZ 70](#DLM6820046) does not apply for the item.
+
+**Limit on depreciation recovery income under section EE 52**
+
+(2) If the person would derive depreciation recovery income under [section EE 52](#DLM1514690) (Amount of depreciation recovery income when compensation received) in an income year for the item in the absence of this section, the person derives in the income year an amount of depreciation recovery income equal to the lesser of—
+
+- (a) the amount of depreciation recovery income under [section EE 52](#DLM1514690) that the person would derive in the income year for the item in the absence of this section:
+- (b) the total of the amounts of depreciation loss for which the person has been allowed deductions for the item.
+
+**Relationship with section EE 52**
+
+(3) This section overrides [section EE 52](#DLM1514690).
+
+amount, deduction, depreciable property, depreciation loss, depreciation recovery income, income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 71: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 68(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603814) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6820050"></a>
+
+#### EZ 72 Item treated as available for use if access restricted due to Canterbury earthquake
+
+An item of depreciable property is treated for an income year as being available for use while access to the item is affected by a restriction imposed due to the effects of a Canterbury earthquake (as defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011), if—
+
+- (a) the item was used or available for use immediately before the restriction was imposed; and
+- (b) the item would be used or available for use in the absence of the restriction; and
+- (c) the income year is the 2018–19 or an earlier income year.
+
+depreciable property, income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 72: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 68(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603814) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6820052"></a>
+
+#### EZ 73 Insurance for Canterbury earthquake damage causing disposal: optional timing rule for income, deductions
+
+**When this section applies**
+
+(1) This section applies for a person and an item of depreciable property when—
+
+- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (b) the damage—
+  - (i) results in the item being affected by a disposal and reacquisition under [section EZ 70](#DLM6820046); or
+  - (ii) meets the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); and
+- (c) the person is entitled to an amount of insurance or compensation for the damage to the item; and
+- (d) the person chooses to apply this section for all items of depreciable property meeting the requirements of paragraphs (a) to (c).
+
+**Attribution of income from insurance and disposal**
+
+(2) If the amount of insurance or compensation for the damage (the **insurance receipt**) is derived or able to be reasonably estimated before the end of the 2018–19 income year, the person's income from the insurance receipt and the consideration derived from the disposal of the item is attributed to the earlier of—
+
+- (a) the 2018–19 income year:
+- (b) the first income year in which—
+  - (i) the amount of the cost of disposing of the item (the **disposal cost**) is or has been incurred or able to be reasonably estimated; and
+  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated; and
+  - (iii) the consideration from the disposal of the item is or has been derived or able to be reasonably estimated.
+
+**Attribution of deductions**
+
+(3) If the disposal cost is incurred or able to be reasonably estimated before the end of the 2018–19 income year, the person's deductions for the disposal cost and for depreciation loss under [section EE 48](#DLM1514660) (Effect of disposal or event) are attributed to the earlier of—
+
+- (a) the 2018–19 income year:
+- (b) the first income year in which—
+  - (i) the disposal cost is or has been incurred or able to be reasonably estimated; and
+  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated; and
+  - (iii) the consideration from the disposal of the item is or has been derived or able to be reasonably estimated.
+
+**Relationship with other sections**
+
+(4) This section overrides [sections EE 1](#DLM1514491), [EE 22](#DLM1514571), and [EE 48](#DLM1514660) (which state when depreciation loss and depreciation recovery income arise) in relation to the timing of the person's—
+
+- (a) income from the insurance receipt and consideration from the disposal of the item:
+- (b) deductions for the disposal cost and depreciation loss.
+
+amount, deduction, grandparented structure, income, income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 73: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 68(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603814) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+
+</details>
+
+<a id="DLM6820054"></a>
+
+#### EZ 74 Insurance for repairs of Canterbury earthquake damage: optional timing rule for income, deductions
+
+**When this section applies**
+
+(1) This section applies for a person and an item of depreciable property when—
+
+- (a) the item is damaged by a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+- (b) the damage—
+  - (i) does not result in the item being subject to a disposal and reacquisition under [section EZ 70](#DLM6820046); and
+  - (ii) does not meet the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); and
+- (c) the person is entitled to an amount of insurance or compensation for the damage to the item; and
+- (d) the person chooses to apply this section for all items of depreciable property meeting the requirements of paragraphs (a) to (c).
+
+**Attribution of income from insurance**
+
+(2) If the amount of insurance or compensation for the damage (the **insurance receipt**) is derived or able to be reasonably estimated before the end of the 2018–19 income year, the person's income from the insurance receipt is attributed to the earlier of—
+
+- (a) the 2018–19 income year:
+- (b) the first income year in which—
+  - (i) the amount of expenditure for total repair of the damage (the **repair cost**) is or has been incurred or able to be reasonably estimated; and
+  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated.
+
+**Attribution of deductions for repairs**
+
+(3) If the repair cost is incurred or able to be reasonably estimated before the end of the 2018–19 income year, the person's deductions for the repair cost are attributed to the earlier of—
+
+- (a) the 2018–19 income year:
+- (b) the first income year in which—
+  - (i) the repair cost is or has been incurred or able to be reasonably estimated; and
+  - (ii) the insurance receipt is or has been derived or able to be reasonably estimated.
+
+**Relationship with other sections**
+
+(4) This section overrides [sections CG 4](#DLM1512836), [EE 22](#DLM1514571), and [EE 52](#DLM1514690) (which provide for receipts of insurance or indemnity payments) in relation to the timing of the person's—
+
+- (a) income from the insurance receipt:
+- (b) deductions for the repair cost.
+
+amount, deduction, income, income year
+
+<details><summary>Amendment history</summary>
+
+- Section EZ 74: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 68(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603814) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
 
@@ -53781,6 +53894,34 @@ arrangement, associated person, attributed CFC loss, CFC, control interest, cont
 arrangement, associated person, CFC, Commissioner, income interest, international tax rules
 
 2004 No 35 s [GC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<a id="DLM6820320"></a>
+
+#### GB 15BA CFC income or loss: arrangements for inclusion of CFC in test group
+
+**When this section applies**
+
+(1) This section applies when—
+
+- (a) for a person and 2 or more accounting periods, a CFC is not a non-attributing active CFC unless the person chooses to test the CFC together with other CFCs as a group (the **test group**) under—
+  - (i) [section EX 21D](#DLM2550753) (Non-attributing active CFC: default test); or
+  - (ii) [section EX 21E](#DLM2550756) (Non-attributing active CFC: test based on accounting standard); and
+- (b) the person enters into an arrangement to—
+  - (i) choose to include the CFC in the test group for 1 of the accounting periods; and
+  - (ii) not choose to include the CFC in the test group for another of the accounting periods; and
+- (c) the effect of the arrangement in the absence of this section would be that the person had less net attributable CFC income when the CFC was in the test group and greater net attributable CFC losses when the CFC was not in the test group.
+
+**Treatment of election**
+
+(2) The Commissioner may treat an election as having been made or not made, as appropriate to prevent the arrangement having the effect referred to in subsection (1)(c).
+
+accounting period, arrangement, CFC, Commissioner, net attributable CFC income, net attributable CFC loss, non-attributing active CFC
+
+<details><summary>Amendment history</summary>
+
+- Section GB 15BA: inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 183(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391771) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
 
 <a id="DLM2566600"></a>
 
@@ -72056,7 +72197,7 @@ tax credit
 
 - (a) a person who is employed in a pay period that is longer than 1 week is treated as undertaking the employment activities to a uniform daily extent for the period:
 - (b) a person who is employed becomes incapacitated as described in subsection (3) and is unable to undertake employment in a week in which but for the incapacity they would be employed for the number of hours set out in subsection (1)(a) and (b) is treated as having been employed for the hours referred to:
-- (c) a person who is taking parental leave under the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) for which a parental leave payment under Part 7A of that Act is payable, is treated as employed in the week for the number of hours for which they would have worked but for the period of parental leave:
+- (c) a person is treated as employed in any week in relation to which the person receives parental leave payments or preterm baby payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 for the number of hours that the person would have worked in a week that the person normally worked in their last period of employment before that week:
 - (d) a person who receives or will receive weekly compensation from the Accident Compensation Corporation, Veterans' Affairs New Zealand, or both, as a surviving spouse or partner of a deceased claimant is treated as being employed, during the week to which that compensation relates, for the number of hours that the deceased claimant would have been employed for in a week before dying, but for their incapacity. The number of hours under this paragraph are in addition to the person's own hours.
 
 **Incapacity**
@@ -72077,7 +72218,7 @@ accident compensation earnings-related payment, civil union partner, de facto pa
 
 - Section MA 7(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MA 7(2)(b): amended (with effect on 1 April 2008), on 6 October 2009, by [section 349(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178652) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section MA 7(2)(c): amended (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section MA 7(2)(c): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MA 7(2)(d): inserted (with effect on 1 April 2008), on 2 November 2012, by [section 120(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985891) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MA 7(2)(d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans' Support Act 2014 (2014 No 56).
 - Section MA 7(3): replaced, on 31 March 2015, by [section 13](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6419309) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
@@ -73517,7 +73658,7 @@ civil union partner, de facto partner, income-tested benefit, in-work tax credit
 (3) The following PAYE income payments are excluded from income under subsection (2):
 
 - (a) a payment referred to in paragraphs (a) to (c) of the definition of **accident compensation earnings-related payment**:
-- (b) a PAYE income payment referred to in [section RD 5(6)(a)](#DLM1519947) (Salary or wages), other than a parental leave payment referred to in [section CF 1](#DLM1512819) (Benefits, pensions, compensation, and government grants):
+- (b) a PAYE income payment referred to in [section RD 5(6)(a)](#DLM1519947) (Salary or wages), other than a parental leave payment or preterm baby payment referred to in [section CF 1](#DLM1512819) (Benefits, pensions, compensation, and government grants):
 - (c) a PAYE income payment referred to in [section RD 5(6)(bb), (bc), or (bd)](#DLM1519947):
 - (d) a schedular payment that is a contract payment for a contract activity or service of a non-resident contractor:
 - (e) an amount paid as a result of incapacity, suffered before 1 January 2006, due to personal injury by accident within the meaning of [section 26](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100910) of the Accident Compensation Act 2001.
@@ -73548,6 +73689,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 - Section MD 9(2)(c): amended (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(2)(d): added (with effect on 1 July 2008), on 6 October 2009, by [section 360(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MD 9(3): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 360(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178662) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MD 9(3)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 9(3)(c): amended (with effect on 5 January 2010), on 29 August 2011, by [section 109](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819715) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section MD 9(3)(e): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section MD 9(4)(b): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -73578,7 +73720,7 @@ amount, business, child, child tax credit, civil union partner, close company, c
 
 (3) In the formula,—
 
-- (a) **amount A** is $3,120:
+- (a) **amount A** is $3,770:
 - (b) **amount B** is $780:
 - (c) **children** is the greater of—
   - (i) 3; and
@@ -73599,6 +73741,7 @@ amount, child, civil union partner, de facto partner, entitlement period, in-wor
 
 - Section MD 10 heading: amended, on 1 April 2008, by [section 475(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(1): amended, on 1 April 2008, by [section 475(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MD 10(3)(a): amended, on 1 April 2016, by [section 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 10(3)(c)(ii): amended, on 1 April 2008, by [section 475(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172788) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MD 10(3)(d)(i): amended (with effect on 1 April 2011), on 2 November 2012, by [section 127(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section MD 10(3)(d)(ii): amended (with effect on 1 April 2008), on 2 November 2012, by [section 127(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985898) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -73622,7 +73765,7 @@ amount, child, civil union partner, de facto partner, entitlement period, in-wor
 - (a) a person qualifies under [section MC 2](#DLM1518477) (Who qualifies for entitlements under family scheme?) in relation to a dependent child; and
 - (b) neither the person nor their spouse, civil union partner, or de facto partner receives—
   - (i) a social assistance payment or has a suspended entitlement to an income-tested benefit at any time during the first 70 days after the date of the dependent child’s birth (the **parental entitlement period**); or
-  - (ii) a parental leave payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 at any time for the child.
+  - (ii) a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 at any time for the child.
 
 **Entitlement**
 
@@ -73644,7 +73787,7 @@ amount, child, civil union partner, de facto partner, entitlement period, in-wor
 (5) [Section 2B](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120430) of the Parental Leave and Employment Protection Act 1987 applies for the purposes of subsection (1)(b) if a person—
 
 - (a) gives birth to 2 or more children as a result of 1 pregnancy; or
-- (b) assumes the care of 2 or more children with a view to adoption.
+- (b) becomes the primary carer (as defined in the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103)) in respect of 2 or more children within a 4-week period.
 
 **Payment of parental tax credit**
 
@@ -73662,6 +73805,8 @@ assessment, civil union partner, de facto partner, dependent child, income-teste
 <details><summary>Amendment history</summary>
 
 - Section MD 11(1)(b)(i): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(1)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11(1)(b)(ii): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section MD 11(5)(b): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(6)(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(2)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(6)(b)(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(3)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 
@@ -73738,8 +73883,8 @@ full-year abatement × days ÷ 365.
 (3) In the formula,—
 
 - (a) **full-year abatement** is,—
-  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,350, 21.25 cents for each complete dollar of the excess; or
-  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,350, 21.25 cents for each complete dollar of the excess:
+  - (i) if the person has no spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income for the relationship period containing the entitlement period is more than $36,350, 22.5 cents for each complete dollar of the excess; or
+  - (ii) if the person has a spouse, civil union partner, or de facto partner during the entitlement period, and the person’s family scheme income, the family scheme income of their spouse, civil union partner, or de facto partner, or the sum of those incomes for the relationship period containing the entitlement period is more than $36,350, 22.5 cents for each complete dollar of the excess:
 - (b) **days** is the number of days in the entitlement period excluding the days of any calendar months in which the person receives protected family tax credit as described in [section MD 14](#DLM1518559).
 
 **When 70-day period includes 31 March**
@@ -73759,9 +73904,11 @@ amount, civil union partner, de facto partner, entitlement period, family credit
 
 <details><summary>Amendment history</summary>
 
+- Section MD 13(3)(a)(i): amended, on 1 April 2016, by [section 5(a)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 13(3)(a)(i): amended, on 1 April 2012, by [section 5(1)(a)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MD 13(3)(a)(i): amended, on 1 April 2009, by [section 6(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(i): amended (with effect from 1 April 2008), on 29 May 2008, by [section 6(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section MD 13(3)(a)(ii): amended, on 1 April 2016, by [section 5(b)](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411) of the Taxation (Support for Children in Hardship) Act 2015 (2015 No 118).
 - Section MD 13(3)(a)(ii): amended, on 1 April 2012, by [section 5(1)(b)](../2011/23-taxation-annual-rates-and-budget-measures-act-2011.md#DLM3741011) of the Taxation (Annual Rates and Budget Measures) Act 2011 (2011 No 23).
 - Section MD 13(3)(a)(ii): amended, on 1 April 2009, by [section 6(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section MD 13(3)(a)(ii): amended (with effect from 1 April 2008), on 29 May 2008, by [section 6(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328019) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
@@ -73893,7 +74040,7 @@ s KD 2B does not exist in ITA 04 (SH)
 
 (3) In the formula,—
 
-- (a) **prescribed amount** is $23,036:
+- (a) **prescribed amount** is $23,764:
 - (b) **net family scheme income** is the net family scheme income, calculated using the formula in [section ME 3](#DLM1686886), for a relationship period containing the entitlement period, of—
   - (i) the person; or
   - (ii) their spouse, civil union partner, or de facto partner; or
@@ -73917,7 +74064,7 @@ amount, civil union partner, de facto partner, entitlement period, full-time ear
 - Section ME 1 heading: substituted, on 1 April 2008, by [section 480(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(1): amended, on 1 April 2008, by [section 480(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1(2) formula: substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 113(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123532) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section ME 1(3)(a): amended, on 1 April 2015 (applying in respect of the 2015/16 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/350-income-tax-minimum-family-tax-credit-order-2014.md) of the Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350).
+- Section ME 1(3)(a): the amount appearing as an item in the formula for the minimum family tax credit in that section is increased to $23,764, on 1 April 2016 (applying in respect of the 2016/17 tax year and later tax years), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/294-income-tax-minimum-family-tax-credit-order-2015.md) of the Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294).
 - Section ME 1(3)(b): amended, on 1 April 2008, by [section 480(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **family tax credit**: repealed, on 1 April 2008, by [section 480(4)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section ME 1 list of defined terms **minimum family tax credit**: inserted, on 1 April 2008, by [section 480(4)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172799) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -74429,7 +74576,7 @@ amount, civil union partner, Commissioner, de facto partner, income tax, notify,
 
 **Underpayment**
 
-(3) For an underpayment of the entitlement, an amount equal to the shortfall is used to satisfy the person's income tax liability, and any balance remaining is treated as tax paid in excess and available for use under [section LA 7(2)](#DLM1517905) (Remaining refundable credits: tax credits under social policy schemes).
+(3) For an underpayment of the entitlement, an amount equal to the shortfall is used to satisfy the person's income tax liability, and any balance remaining is treated as tax paid in excess and available for use under [section LA 7(2)](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives).
 
 amount, Commissioner, family scheme, income tax liability, notice of entitlement, pay, tax, tax credit, tax year
 
@@ -74437,6 +74584,7 @@ amount, Commissioner, family scheme, income tax liability, notice of entitlement
 
 - Section MF 6: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 365(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178670) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 6(1)(a): amended, on 1 April 2008, by [section 488](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172817) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 6(3): amended, on 1 April 2016, by [section 212](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391802) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -86555,7 +86703,7 @@ provisional tax, provisional tax rules
 (2) Despite subsection (1), the following persons do not pay provisional tax:
 
 - (a) a company that does not have a fixed establishment in New Zealand and is not treated as resident in New Zealand:
-- (b) a person referred to in [section 33A(1)](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994:
+- (b) a person who meets the requirements of [section 33AA(1)](../1994/166-tax-administration-act-1994.md#DLM6803656) of the Tax Administration Act 1994:
 - (c) a non-resident contractor who has not been given an exemption certificate by the Commissioner for the tax year:
 - (d) a multi-rate PIE that does not choose to calculate and pay tax using the provisional tax calculation option under [section HM 44](#DLM2888805) (Provisional tax calculation option).
 
@@ -86565,10 +86713,11 @@ provisional tax, provisional tax rules
 
 Commissioner, company, exemption certificate, fixed establishment, multi-rate PIE, New Zealand, non-resident, non-resident contractor, pay, provisional tax, resident in New Zealand, residual income tax, tax year
 
-2004 No 35 ss [MB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “provisional taxpayer”
+2004 No 35 [ss MB 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “provisional taxpayer”
 
 <details><summary>Amendment history</summary>
 
+- Section RC 3(2)(b): amended, on 1 April 2016, by [section 137](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505164) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RC 3(2)(d): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 498(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 3 list of defined terms **multi-rate PIE**: inserted, on 1 April 2010, by [section 498(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 3 list of defined terms **portfolio tax rate entity**: repealed, on 1 April 2010, by [section 498(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401081) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -87151,6 +87300,7 @@ amount, GST ratio, pay, provisional tax, registered person, residual income tax,
 
 - (a) their GST registration ends under [section 52](../1985/141-goods-and-services-tax-act-1985.md#DLM84836) of the Goods and Services Tax Act 1985 in the tax year; or
 - (b) they no longer qualify under [section RC 16(2)](#DLM1519846) as a result of an amended assessment of their income tax liability or their GST liability for the preceding tax year; or
+- (bb) their residual income tax, as disclosed in a return of income filed in the tax year, means they no longer meet the requirements of [section RC 16(2)](#DLM1519846); or
 - (c) they no longer qualify under [section RC 16(3)](#DLM1519846) as a result of a change in their taxable period.
 
 **No GST return**
@@ -87186,13 +87336,16 @@ amount, GST ratio, pay, provisional tax, registered person, residual income tax,
 - (a) the person fails to file a return due after the date of the notice unless the failure is anticipated and referred to in the notice; and
 - (b) the instalment period begins on or after the due date of the return described in paragraph (a).
 
-assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, tax year, taxable period
+assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, residual income tax, return of income, tax year, taxable period
 
 2004 No 35 s [MB 15(5)–(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RC 17(1)(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 222(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391838) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 17(4)(a): amended, on 1 April 2008, by [section 532](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172911) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 17 list of defined terms **residual income tax**: inserted, on 1 April 2016, by [section 222(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391838) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 17 list of defined terms **return of income**: inserted, on 1 April 2016, by [section 222(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391838) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -87217,20 +87370,21 @@ assessment, Commissioner, corresponding income year, GST ratio, income tax liabi
 
 - (a) the date their GST registration ends; or
 - (b) the date of the amended assessment of their income tax liability or GST liability for the preceding tax year; or
+- (bb) the date the person’s return of income referred to in [section RC 17(1)(bb)](#DLM1519848) is received by the Commissioner; or
 - (c) the effective date of a change in taxable period; or
 - (d) the last day of the period in which a return is liable to be provided under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
 
 **Changing method before date of instalment A**
 
-(4) If the person is unable or decides not to use a GST ratio before the date of instalment A, they may choose to determine the amount of provisional tax payable under [section RC 5(2), (3) or](#DLM1519810) (5). The person is treated as never having chosen to use the GST ratio method and, for the purposes of [section 120KE(5)](../1994/166-tax-administration-act-1994.md#DLM355315) of the Tax Administration Act 1994, as never having changed the way they determine an amount of provisional tax under this section.
+(4) If the person is unable or decides not to use a GST ratio before the date of instalment A, and [section RC 3(3)](#DLM1519805) does not apply, they may choose to determine the amount of provisional tax payable under [section RC 5(2), (3) or](#DLM1519810) (5). The person is treated as never having chosen to use the GST ratio method and, for the purposes of [section 120KE(5)](../1994/166-tax-administration-act-1994.md#DLM355315) of the Tax Administration Act 1994, as never having changed the way they determine an amount of provisional tax under this section.
 
 **Changing method after instalment date**
 
-(5) If the person is unable or decides not to use the GST ratio after an instalment date, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under [section RC 5(5)](#DLM1519810) using the estimation method. For this purpose, the person may provide the estimate in writing or by telephone.
+(5) If the person is unable or decides not to use the GST ratio after an instalment date, and [section RC 3(3)](#DLM1519805) does not apply, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under [section RC 5(5)](#DLM1519810) using the estimation method. For this purpose, the person may provide the estimate in writing or by telephone.
 
 **Date of application when method changed**
 
-(6) If the person changes their calculation method under subsection (4) or (5), the date on which the change applies may be a future date agreed between the person and the Commissioner.
+(6) If the person changes their calculation method under subsection (4) or (5), and the change is not required by [section RC 17(1)(bb)](#DLM1519848), the date on which the change applies may be a future date agreed between the person and the Commissioner.
 
 **Other consequences of changing method**
 
@@ -87244,14 +87398,19 @@ assessment, Commissioner, corresponding income year, GST ratio, income tax liabi
   - (ii) their 6-month taxable period is aligned with their balance date under [section 15B](../1985/141-goods-and-services-tax-act-1985.md#DLM83418) of the Goods and Services Tax Act 1985:
 - (c) [section 120KE(5) to (7)](../1994/166-tax-administration-act-1994.md#DLM355315) of the Tax Administration Act 1994 applies in deciding whether use of money interest is payable in relation to instalments under the new method.
 
-amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, instalment date, pay, provisional tax, tax year, taxable period
+amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, instalment date, pay, provisional tax, return of income, tax year, taxable period
 
 2004 No 35 s [MB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RC 18(2): amended, on 1 April 2008, by [section 533(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172912) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 18(3)(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18(4): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 18(4): amended, on 1 April 2008, by [section 533(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172912) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 18(5): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18(6): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18 list of defined terms **return of income**: inserted, on 1 April 2016, by [section 223(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -88182,9 +88341,9 @@ amount, amount of tax, Commissioner, employee, employer, employer monthly schedu
 - (bg) weekly compensation or aggregated payments, as applicable, paid under schedule 2, part 4, [clause 54](../2014/56-veterans-support-act-2014.md#DLM5602412), [55](../2014/56-veterans-support-act-2014.md#DLM5602413), [58](../2014/56-veterans-support-act-2014.md#DLM5602416), or [59](../2014/56-veterans-support-act-2014.md#DLM5602417) of the Veterans’ Support Act 2014:
 - (c) a basic grant and independent circumstances grant made under regulations made under [section 193](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964, [section 303](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989, or an enactment substituted for those sections.
 
-**Parental leave payments**
+**Parental leave and preterm baby payments**
 
-(7) A parental leave payment made under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
+(7) A parental leave payment or preterm baby payment made under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is included in salary or wages.
 
 **Accommodation benefits**
 
@@ -88223,6 +88382,8 @@ accident compensation earnings-related payment, accommodation, amount, de facto 
 - Section RD 5(6)(bf): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(bg): inserted, on 31 March 2015, by [section 14(3)](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320719) of the Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40).
 - Section RD 5(6)(c): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 122(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819725) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RD 5(7) heading: replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section RD 5(7): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section RD 5(8) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): added (with effect on 1 April 2008), on 6 October 2009, by [section 504(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1940801) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 5(8): amended, on 1 April 2015, by [section 138](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736144) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -124704,24 +124865,20 @@ This Act is the [Taxation (Annual Rates, Returns Filing, and Remedial Matters) A
 
 #### 154 Definitions
 
-(1)–(24) *Amendment(s) incorporated in the Act(s).*
+(1) This section amends section YA 1.
 
-(25) In the definition of **non-filing taxpayer**, paragraph (a), “to whom section 33A(1) of the Tax Administration Act 1994 applies” is replaced by “who meets the requirements of section 33AA(1) of the Tax Administration Act 1994”.
-
-(26)–(41) *Amendment(s) incorporated in the Act(s).*
+(2)–(41) *Amendment(s) incorporated in the Act(s).*
 
 (42) Subsections (3) and (4) apply for the 2011–12 and later tax years, except for a tax position that is—
 
 - (a) inconsistent with subsections (3) and (4); and
 - (b) taken in a tax return filed before the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Bill is first considered by a committee of the whole House.
 
-(43)–(45) *Amendment(s) incorporated in the Act(s).*
+(43) Subsections (7) and (11) apply for the 2008–09 and later income years.
 
-<details><summary>Amendment history</summary>
+(44) Subsection (8) applies for income years beginning on or after 1 July 2009.
 
-- Section 154(25) not yet in force.
-
-</details>
+(45) Subsections (34) and (35) apply for income years beginning on or after the date on which the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 receives the Royal assent.
 
 **Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014**
 
@@ -124896,7 +125053,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [Part 3](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391614)
+
+Taxation (Support for Children in Hardship) Act 2015 (2015 No 118): [sections 4](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653410), [5](../2015/118-taxation-support-for-children-in-hardship-act-2015.md#DLM6653411)
+
+Income Tax (Minimum Family Tax Credit) Order 2015 (LI 2015/294): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/294-income-tax-minimum-family-tax-credit-order-2015.md)
 
 Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 1](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567210)
 
@@ -124907,8 +125070,6 @@ Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 1
 [Income Tax (Maximum Pooling Value) Order 2015](../../../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md#DLM6481010) (LI 2015/141)
 
 Taxation (KiwiSaver HomeStart and Remedial Matters) Act 2015 (2015 No 40): [sections 11–14](../2015/40-taxation-kiwisaver-homestart-and-remedial-matters-act-2015.md#DLM6320716)
-
-Income Tax (Minimum Family Tax Credit) Order 2014 (LI 2014/350): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/350-income-tax-minimum-family-tax-credit-order-2014.md)
 
 Veterans' Support Act 2014 (2014 No 56): [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587)
 
