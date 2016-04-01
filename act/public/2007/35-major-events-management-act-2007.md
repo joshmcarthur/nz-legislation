@@ -9,15 +9,15 @@ assent: "2007-08-28"
 
 # Major Events Management Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/35-major-events-management-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/35-major-events-management-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/35-major-events-management-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/35/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2016
 
 **Assent:** 28 August 2007
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -1267,7 +1267,7 @@ If more than 1 person is interested in the goods, material, or object to which a
 
 #### 63 Position where no order made under section 57
 
-If the court decides that no order should be made under [section 57](#DLM413226), the person who had possesion, custody, or control of the goods, material, or object before they were or it was delivered up is entitled to their or its return.
+If the court decides that no order should be made under [section 57](#DLM413226), the person who had possession, custody, or control of the goods, material, or object before they were or it was delivered up is entitled to their or its return.
 
 <a id="DLM413233"></a>
 
@@ -1581,69 +1581,71 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 ## Part 1 Emblems
 
-|  |
-| --- |
-| THE FIVE RING OLYMPIC SYMBOL<br>(as depicted below, or in black) |
-
-![Olympic Rings](35-major-events-management-act-2007/majorschpart1g1.jpg)
-
-|  |
-| --- |
-| THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF<br>(as depicted below, or in black, with or without the words “New Zealand” or “New Zealand Olympic Committee” or any abbreviation or combination of those words) |
-
-![Olympic Rings with a Fern Leaf](35-major-events-management-act-2007/majorschpart1g2.jpg)
-
-|  |
-| --- |
-| THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF AND THE WORDS “NEW ZEALAND”<br>(as depicted below) |
-
-![Olympic Rings with a Fern Leaf and words "New Zealand"](35-major-events-management-act-2007/majorschpart1g3.jpg)
-
-|  |
-| --- |
-| “GOLDIE” THE OFFICIAL NEW ZEALAND OLYMPIC MASCOT<br>(as depicted below, or in any other form, colours, or pose, with or without any sporting equipment, with or without the New Zealand Flag or any flag picturing the five Olympic rings, and with or without words or other symbols) |
-
-!["Goldie" - the official New Zealand Olympic mascot](35-major-events-management-act-2007/majorschpart1g4.jpg)
-
-|  |
-| --- |
-| THE OLYMPIC FLAME SYMBOL<br>(as depicted below, or in any other form, colours, context, or position, or in a hand-held torch with the Five Ring Olympic symbol, whether or not the Five Ring Olympic symbol is on a flag, and whether or not the torch and symbol are with the New Zealand Flag, or a Fern Leaf, or both) |
-
-![Olympic flame symbol](35-major-events-management-act-2007/majorschpart1g5.jpg)
-
-|  |
-| --- |
-| THE NEW ZEALAND COMMONWEALTH GAMES SYMBOL <br>(as depicted below, or in black) |
-
-![NZ Commonwealth Games symbol](35-major-events-management-act-2007/majorschpart1g6.jpg)
-
-|  |
-| --- |
-| THE NEW ZEALAND COMMONWEALTH YOUTH GAMES EMBLEM<br>(as depicted below, or in black) |
-
-![NZ Commonwealth Youth Games emblem](35-major-events-management-act-2007/majorschpart1g7.jpg)
-
-|  |
-| --- |
-| THE NEW ZEALAND YOUTH OLYMPIC FESTIVAL EMBLEM<br>(as depicted below, or in black) |
-
-![\`NZ Youth Olympic Festival emblem](35-major-events-management-act-2007/majorschpart1g8.jpg)
-
-|  |
-| --- |
-| THE COMMONWEALTH GAMES FEDERATION EMBLEM<br>(as depicted below, or in black) |
-
-![Commonwealth Games Federation emblem](35-major-events-management-act-2007/majorschpart1g9.jpg)
-
-![Commonwealth Games Federation emblem](35-major-events-management-act-2007/majorschpt1g1v1.jpg)
-
-![Commonwealth Games Federation emblem](35-major-events-management-act-2007/majorschpt1g2v1.jpg)
-
 <details><summary>Amendment history</summary>
 
-- Schedule Part 1: amended, on 7 June 2012, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
+- Schedule Part 1: replaced, on 1 April 2016, by [clause 3(a)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
 
 </details>
+
+|  |
+| --- |
+| THE FIVE RING OLYMPIC SYMBOL |
+| (as depicted below, or in black) |
+
+![THE FIVE RING OLYMPIC SYMBOL](35-major-events-management-act-2007/majorschpart1g1v2.jpg)
+
+|  |
+| --- |
+| <br>THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF |
+| (as depicted below, or in black, with or without the words “New Zealand” or “New Zealand Olympic Committee” or any abbreviation or combination of those words) |
+
+![THE FIVE RING OLYMPIC SYMBOL WITH A FERN LEAF](35-major-events-management-act-2007/majorschpart1g2v2.jpg)
+
+|  |
+| --- |
+| <br>“GOLDIE” THE OFFICIAL NEW ZEALAND OLYMPIC MASCOT |
+| (as depicted below, or in any other form, colours, or pose, with or without any sporting equipment, with or without the New Zealand Flag or any flag picturing the five Olympic rings, and with or without words or other symbols) |
+
+!["GOLDIE" THE OFFICIAL NEW ZEALAND OLYMPIC MASCOT](35-major-events-management-act-2007/majorschpart1g3v2.jpg)
+
+|  |
+| --- |
+| <br>THE OLYMPIC FLAME SYMBOL |
+| (as depicted below, or in any other form, colours, context, or position, or in a hand-held torch with the Five Ring Olympic symbol, whether or not the Five Ring Olympic symbol is on a flag, and whether or not the torch and symbol are with the New Zealand Flag, or a Fern Leaf, or both) |
+
+![THE OLYMPIC FLAME SYMBOL](35-major-events-management-act-2007/majorschpart1g4v2.jpg)
+
+|  |
+| --- |
+| <br>THE NEW ZEALAND COMMONWEALTH GAMES SYMBOL |
+| (as depicted below, or in black) |
+
+![THE NEW ZEALAND COMMONWEALTH GAMES SYMBOL](35-major-events-management-act-2007/majorschpart1g5v2.jpg)
+
+|  |
+| --- |
+| <br>THE COMMONWEALTH GAMES FEDERATION EMBLEM |
+| (as depicted below, or in black) |
+
+![THE COMMONWEALTH GAMES FEDERATION EMBLEM](35-major-events-management-act-2007/majorschpart1g6v2.jpg)
+
+![THE COMMONWEALTH GAMES FEDERATION EMBLEM](35-major-events-management-act-2007/majorschpart1g7v2.jpg)
+
+|  |
+| --- |
+| <br>THE COMMONWEALTH GAMES FEDERATION “THE BAR” EMBLEM |
+| (as depicted below, or in any colours) |
+
+![THE COMMONWEALTH GAMES FEDERATION "THE BAR" EMBLEM](35-major-events-management-act-2007/majorschpart1g8v2.jpg)
+
+|  |
+| --- |
+| <br>THE GAME ON! EMBLEM |
+| (as depicted below, or in any colours) |
+
+![THE GAME ON! EMBLEM](35-major-events-management-act-2007/majorschpart1g9v2.jpg)
+
+![THE GAME ON! EMBLEM](35-major-events-management-act-2007/majorschpart1g10v2.jpg)
 
 <a id="DLM1190438"></a>
 
@@ -1651,7 +1653,9 @@ The [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and
 
 <a id="DLM1190431"></a>
 
-#### 1 Commonwealth Games
+#### 1 Comité International Olympique
+
+Commonwealth Games
 
 Five Ring Olympic symbol
 
@@ -1691,7 +1695,8 @@ Olympic Gold
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 2 item 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
+- Schedule Part 2 clause 1: amended, on 1 April 2016, by [clause 3(b)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
+- Schedule Part 2 clause 1: amended, on 7 June 2012, by [clause 3(3)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (SR 2012/80).
 
 </details>
 
@@ -1701,56 +1706,64 @@ Olympic Gold
 
 <details><summary>Amendment history</summary>
 
-- Schedule Part 3: replaced, on 7 June 2012, by [clause 3(4)](../../../secondary-legislation/pco-drafted/2012/80-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM4416506) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2012 (2012/80).
+- Schedule Part 3: replaced, on 1 April 2016, by [clause 3(c)](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730206) of the Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016 (LI 2016/24).
 
 </details>
 
-- (1) The expressions “Innsbruck 2012”, “London 2012”, “Sochi 2014”, “Glasgow 2014”, “Rio de Janeiro 2016”, “Rio 2016”, and any words in column A when used in connection with any words in column B.
+- (1) The expressions “Rio de Janeiro 2016”, “Rio 2016”, “Buenos Aires 2018”, “Gold Coast 2018”, “PyeongChang 2018”, and “Tokyo 2020”.
+- (2) Any word or words in column A when used in connection with any word or words in column B.
 
-  |  |  |
-  | --- | --- |
   | **Column A** | **Column B** |
-  | Commonwealth | Innsbruck |
-  | Games | London |
-  | Olympiad | Sochi |
-  | Olympian | Glasgow |
-  | Olympic | Rio de Janeiro |
-  | Olympics | Rio |
-  | Winter Olympics | 2012 |
-  |  | 2014 |
-  |  | 2016 |
-  |  | First |
-  |  | 1st |
-  |  | I |
-  |  | Twentieth |
-  |  | 20th |
-  |  | XXth |
-  |  | 26th |
-  |  | Twenty-sixth |
-  |  | XXVIth |
-  |  | 29th |
-  |  | Twenty-ninth |
-  |  | XXIXth |
+  | --- | --- |
+  | Commonwealth | Rio de Janeiro |
+  | Games | Rio |
+  | Olympiad | Buenos Aires |
+  | Olympian | Gold Coast |
+  | Olympic | PyeongChang |
+  | Olympics | Tokyo |
+  | Winter Olympics | 2016 |
+  |  | 2018 |
+  |  | 2020 |
+  |  | II |
+  |  | 2nd |
+  |  | Second |
+  |  | III |
+  |  | 3rd |
+  |  | Third |
+  |  | XXI |
+  |  | 21st |
+  |  | Twenty-first |
+  |  | XXIII |
+  |  | 23rd |
+  |  | Twenty-third |
+  |  | XXXI |
+  |  | 31st |
+  |  | Thirty-first |
+  |  | XXXII |
+  |  | 32nd |
+  |  | Thirty-second |
 
-- (2) The expressions “Games City” and “Gold Games”.
-- (3) Any abbreviation, extension, or derivation of a word or words in clause 1 or 2.
-- (4) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1 or 2.
+- (3) The expressions “Games City”, “Gold Games”, “Citius Altius Fortius”, and “Faster Higher Stronger”.
+- (4) Any abbreviation, extension, or derivation of a word or words in clause 1, 2, or 3.
+- (5) Words that have the same meaning as, or a similar meaning to, a word or words in clause 1, 2, or 3.
 
 **Reprints notes**
 
 ### 1 General
 
-This is a reprint of the *\[name\]* that incorporates all the amendments to that *\[type\]* as at the date of the last amendment to *\[it/them\]*.
+This is a reprint of the Major Events Management Act 2007 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Major Events Management (Olympic Games and Commonwealth Games Emblems and Words) Order 2016](../../../secondary-legislation/pco-drafted/2016/24-major-events-management-olympic-games-and-commonwealth-games-emblems-and-words.md#DLM6730200) (LI 2016/24)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
