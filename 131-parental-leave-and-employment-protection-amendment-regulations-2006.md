@@ -2,6 +2,7 @@
 title: "Parental Leave and Employment Protection Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/131"
 number: "SR 2006/131"
+made: "2006-05-22"
 gazetted: "2006-05-25"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-05-25"
 
 # Parental Leave and Employment Protection Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/131/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/131/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Department of Labour.
+**Version as at:** 1 April 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Parental Leave and Employment Protection Amendment Regulations 2006: revoked, on 1 April 2016, pursuant to [regulation 19](../2016/68-parental-leave-and-employment-protection-regulations-2016.md#DLM6781040) of the Parental Leave and Employment Protection Regulations 2016 (LI 2016/68).
+
+</details>
 
 <a id="DLM382490"></a>
 
@@ -144,7 +155,7 @@ Regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 (1) The heading to regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) is amended by inserting “or partners” after “spouses”.
 
-(2) Regulation [11](#DLM383306) is amended by revoking subclause [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) and substituting the following subclauses:
+(2) Regulation [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) is amended by revoking subclause [(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) and substituting the following subclauses:
 
 > (3) If the mother's spouse or partner to whom all or part of the entitlement to a parental leave payment is to be transferred is a self-employed person, the mother must specify on the transfer application that the self-employed person is her spouse or partner and the spouse or partner must specify—
 >
@@ -190,7 +201,7 @@ Regulation [13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 15 Notices about early return to work, etc
 
-(1) Regulation [14](#DLM383310) is amended by omitting subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) and substituting the following subclause:
+(1) Regulation [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) is amended by omitting subclause [(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) and substituting the following subclause:
 
 > (1) This regulation applies to a mother or her spouse or partner if, during the period for which either of them is receiving a parental leave payment under the Act,—
 >
@@ -246,13 +257,27 @@ These regulations set out the information and documents that must be provided in
 
 Notably, a self-employed person must provide either—
 
-- • a statement and declaration by his or her chartered accountant relating to his or her eligibility for a parental leave payment; or
-- • a declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) by the self-employed person relating to his or her eligibility for a parental leave payment.
+- a statement and declaration by his or her chartered accountant relating to his or her eligibility for a parental leave payment; or
+- a declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) by the self-employed person relating to his or her eligibility for a parental leave payment.
 
 The form of the statement and declaration by the chartered accountant and the alternative declaration by the self-employed person are set out in new form 5 and form 6.
 
 Other regulations in the principal regulations are also amended so that self-employed persons are treated consistently with employees. For example, self-employed persons who return to work early are required to notify the Inland Revenue Department in the same way that employees are required to do so.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 May 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Parental Leave and Employment Protection Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Parental Leave and Employment Protection Regulations 2016 (LI 2016/68): [regulation 19](../2016/68-parental-leave-and-employment-protection-regulations-2016.md#DLM6781040)
