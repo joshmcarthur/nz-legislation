@@ -9,13 +9,21 @@ assent: "2015-09-04"
 
 # Employment Relations Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/73-employment-relations-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/73/en/2015-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/73-employment-relations-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/73/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 April 2016
 
 **Former title:** Health and Safety Reform Bill
 
 **Assent:** 4 September 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -53,11 +61,17 @@ In [section 67B(3)](../2000/24-employment-relations-act-2000.md#DLM1867208), rep
 
 #### 5 Section 103 amended (Personal grievance)
 
-After [section 103(1)(g)](../2000/24-employment-relations-act-2000.md#DLM60322), insert:
+After [section 103(1)(i)](../2000/24-employment-relations-act-2000.md#DLM60322), insert:
 
-> - (h) that the employee’s employer has, in relation to the employee,—
+> - (j) that the employee’s employer has, in relation to the employee,—
 >   - (i) engaged in adverse conduct for a prohibited health and safety reason; or
 >   - (ii) contravened section 92 of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement).
+
+<details><summary>Amendment history</summary>
+
+- Section 5: amended, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM6565310"></a>
 
@@ -128,12 +142,20 @@ Repeal [section 138(1)(b)(ii)](../2000/24-employment-relations-act-2000.md#DLM60
 
 In paragraph (f), replace “place of work (within the meaning of the Health and Safety in Employment Act 1992)” with “workplace”.
 
-**Legislative history**
+**Reprints notes**
 
-2015-08-25 Divided from Health and Safety Reform Bill (Bill 192–2) as Bill 192–3D
+### 1 General
 
-2015-08-27 Third reading
+This is a reprint of the Employment Relations Amendment Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-09-04 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
