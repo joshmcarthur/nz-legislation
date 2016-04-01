@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Wages Protection Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/143-wages-protection-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/143-wages-protection-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/143-wages-protection-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/143/en/2015-03-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/143-wages-protection-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/143-wages-protection-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/143-wages-protection-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/143/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 March 2015
+**Version as at:** 1 April 2016
 
 **Assent:** 16 December 1983
 
@@ -39,7 +39,9 @@ An Act to consolidate and amend the law relating to the payment of wages and sal
 
 In this Act, unless the context otherwise requires,—
 
-**employer** means a person employing any worker or workers; and includes any manager, foreman, clerk, agent, or other person engaged on behalf of that person in the hiring, employment, or supervision of the service or work of any worker
+**employer** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
+
+**employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
 **financial institution** means a financial institution within the meaning of [section 2](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199370) of the Reserve Bank of New Zealand Act 1989; and includes the Post Office Savings Bank and the Reserve Bank of New Zealand
 
@@ -57,9 +59,23 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **employer**: replaced, on 1 April 2016, by [section 4](../2016/12-wages-protection-amendment-act-2016.md#DLM6774008) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 2 **employment agreement**: inserted, on 1 April 2016, by [section 4](../2016/12-wages-protection-amendment-act-2016.md#DLM6774008) of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 2 **financial institution**: amended, on 1 February 1990, pursuant to [section 186(1)](../1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM202446) of the Reserve Bank of New Zealand Act 1989 (1989 No 157).
 - Section 2 **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
 - Section 2 **worker**: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+<a id="DLM6803305"></a>
+
+#### 2A Provisions affecting application of amendments to this Act
+
+The [Schedule](#DLM6803311) contains application, savings, and transitional provisions relating to amendments made to this Act on or after 1 April 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 April 2016, by [section 5](../2016/12-wages-protection-amendment-act-2016.md#DLM6774014) of the Wages Protection Amendment Act 2016 (2016 No 12).
 
 </details>
 
@@ -83,12 +99,12 @@ Subject to [sections 5(1)](#DLM74833) and [6(2)](#DLM74834), an employer shall, 
 
 #### 5 Deductions with worker's consent
 
-(1) An employer may, for any lawful purpose,—
+(1) An employer may, for a lawful purpose, make deductions from wages payable to a worker—
 
-- (a) with the written consent of a worker; or
-- (b) on the written request of a worker—
+- (a) with the written consent of the worker (including consent in a general deductions clause in the worker’s employment agreement); or
+- (b) on the written request of the worker.
 
-make deductions from wages payable to that worker.
+(1A) An employer must not make a specific deduction in accordance with a general deductions clause in a worker’s employment agreement without first consulting the worker.
 
 (2) A worker may vary or withdraw a consent given or request made by that worker for the making of deductions from that worker's wages, by giving the employer written notice to that effect; and in that case, that employer shall—
 
@@ -98,6 +114,25 @@ make deductions from wages payable to that worker.
 cease making or vary, as the case requires, the deductions concerned.
 
 1964 No 58 ss 7(1), 9
+
+<details><summary>Amendment history</summary>
+
+- Section 5(1): replaced, on 1 April 2016, by [section 6(1)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774016) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 5(1A): inserted, on 1 April 2016, by [section 6(2)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774016) of the Wages Protection Amendment Act 2016 (2016 No 12).
+
+</details>
+
+<a id="DLM6803306"></a>
+
+#### 5A Unreasonable deductions
+
+An employer must not make a deduction under [section 5](#DLM74833) from wages payable to a worker if the deduction is unreasonable.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 April 2016, by [section 7](../2016/12-wages-protection-amendment-act-2016.md#DLM6774017) of the Wages Protection Amendment Act 2016 (2016 No 12).
+
+</details>
 
 <a id="DLM74834"></a>
 
@@ -177,7 +212,7 @@ The Crown, or a local authority, may pay to a worker by specified cheque any wag
 - (a) with the written consent of a worker; or
 - (b) on the written request of a worker,—
 
-pay to that worker by postal order, money order, specified cheque, or lodgment at a financial institution to the credit of an account standing in the name of that worker or in the name of that worker and some other person or persons jointly, any wages that have become payable to that worker.
+pay to that worker by postal order, money order, specified cheque, or lodgement at a financial institution to the credit of an account standing in the name of that worker or in the name of that worker and some other person or persons jointly, any wages that have become payable to that worker.
 
 (2) A worker may vary or withdraw a consent given or request made by that worker under subsection (1) by giving the employer written notice to that effect; and in that case, that employer shall—
 
@@ -198,9 +233,9 @@ Where any wages become payable to a worker who is for the time being absent from
 
 <a id="DLM74849"></a>
 
-#### 11 Worker may recover wages
+#### 11 Recovery of wages
 
-(1) Subject to subsections (2) and (3), a worker may recover from that worker's employer, by action in the Employment Relations Authority, established by the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), in the prescribed manner,—
+(1) Subject to subsections (2) and (3), a worker, or a Labour Inspector on behalf of a worker, may recover from that worker's employer, by action in the Employment Relations Authority, established by the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), in the prescribed manner,—
 
 - (a) any deduction made (otherwise than pursuant to [section 6](#DLM74834)) by that employer from wages that have been paid, or but for that deduction would have been paid, by that employer to that worker, if—
   - (i) that deduction was not consented to, or requested by, that worker in writing; or
@@ -215,7 +250,39 @@ Where any wages become payable to a worker who is for the time being absent from
 
 <details><summary>Amendment history</summary>
 
+- Section 11 heading: replaced, on 1 April 2016, by [section 8(1)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774019) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 11(1): amended, on 1 April 2016, by [section 8(2)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774019) of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 11(1): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+<a id="DLM6803307"></a>
+
+#### 11A Proceedings by Labour Inspector or worker to recover arrears of wages from person involved in failure to comply
+
+(1) A Labour Inspector or a worker may recover from a person who is not the worker’s employer any arrears of wages that the worker is entitled to if—
+
+- (a) the worker is entitled to the wages under this Act; and
+- (b) the wages are unpaid due to non-compliance with this Act; and
+- (c) the person from whom the wages are sought to be recovered is a person involved in the non-compliance.
+
+(2) However, unpaid wages may be recovered under subsection (1) only,—
+
+- (a) in the case of recovery by a worker, with the prior leave of the Authority or court; and
+- (b) to the extent that the worker’s employer is unable to pay the wages.
+
+(3) A Labour Inspector, worker, or person concerned may recover from a person involved in non-compliance with [section 12A](#DLM74853) any premium paid in breach of that section.
+
+(4) However, a premium may be recovered under subsection (3) only,—
+
+- (a) in the case of recovery by a worker or person concerned, with the prior leave of the Authority or court; and
+- (b) to the extent that the employer concerned is unable to pay the premium.
+
+(5) For the purposes of subsections (1) and (3), a person is **involved in the non-compliance** if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 11A: inserted, on 1 April 2016, by [section 9](../2016/12-wages-protection-amendment-act-2016.md#DLM6774020) of the Wages Protection Amendment Act 2016 (2016 No 12).
 
 </details>
 
@@ -231,7 +298,7 @@ No employer shall impose any requirement on any worker as to any place or manner
 
 #### 12A No premium to be charged for employment
 
-(1) No employer shall seek or receive any premium in respect of the employment of any person, whether the premium is sought or received from the person employed or proposed to be employed or from any other person.
+(1) No employer or person engaged on behalf of the employer shall seek or receive any premium in respect of the employment of any person, whether the premium is sought or received from the person employed or proposed to be employed or from any other person.
 
 (2) Where an employer receives any amount of money in contravention of subsection (1), whether by way of deduction from wages or otherwise, then, irrespective of any penalty to which the employer thereby becomes liable, the person by whom the money was paid or, as the case may be, from whose wages it was deducted, may recover that amount from the employer as a debt due to the person; and civil proceedings for the recovery of the amount may be instituted in the Employment Relations Authority by the person or, notwithstanding any disability to which the person is subject, by a Labour Inspector designated under [section 223](../2000/24-employment-relations-act-2000.md#DLM61444) of the Employment Relations Act 2000 on behalf of the person.
 
@@ -240,6 +307,7 @@ No employer shall impose any requirement on any worker as to any place or manner
 <details><summary>Amendment history</summary>
 
 - Section 12A: inserted, on 1 April 1993, by [section 62(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 (1992 No 96).
+- Section 12A(1): amended, on 1 April 2016, by [section 10](../2016/12-wages-protection-amendment-act-2016.md#DLM6774023) of the Wages Protection Amendment Act 2016 (2016 No 12).
 - Section 12A(2): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
 
 </details>
@@ -248,16 +316,25 @@ No employer shall impose any requirement on any worker as to any place or manner
 
 #### 13 Penalties
 
-Where—
+(1) Where—
 
 - (a) any payment is made by or on behalf of any employer in contravention of this Act; or
 - (b) any employer or any person on that employer's behalf contravenes or fails to comply with any of the provisions of this Act,—
 
-that employer is liable, at the suit of the worker or of a Labour Inspector designated under [section 223](../2000/24-employment-relations-act-2000.md#DLM61444) of the Employment Relations Act 2000, to a penalty imposed under that Act by the Employment Relations Authority.
+that employer, and every person involved in the contravention or failure, is liable to a penalty imposed under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) by the Employment Relations Authority.
+
+(2) A worker or a Labour Inspector may recover a penalty under subsection (1), but the worker may recover a penalty only in relation to the employer.
+
+(3) For the purposes of subsection (1), a person is involved in the contravention or failure if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
 
 - Section 13: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 13(1): amended, on 1 April 2016, by [section 11(1)(a)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774024) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 13(1): amended, on 1 April 2016, by [section 11(1)(b)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774024) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 13(1): amended, on 1 April 2016, by [section 11(1)(c)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774024) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 13(2): inserted, on 1 April 2016, by [section 11(2)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774024) of the Wages Protection Amendment Act 2016 (2016 No 12).
+- Section 13(3): inserted, on 1 April 2016, by [section 11(2)](../2016/12-wages-protection-amendment-act-2016.md#DLM6774024) of the Wages Protection Amendment Act 2016 (2016 No 12).
 
 </details>
 
@@ -326,6 +403,32 @@ Any contract for the payment of wages by cheque, draft, or order in writing for 
 
 The Wages Protection Act 1964 and the Wages Protection Amendment Act 1983 are hereby consequentially repealed.
 
+<a id="DLM6803311"></a>
+
+## Schedule Application, savings, and transitional provisions relating to amendments made to this Act on or after 1 April 2016
+
+[s 2A](#DLM6803305)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 1 April 2016, by [section 12](../2016/12-wages-protection-amendment-act-2016.md#DLM6774025) of the Wages Protection Amendment Act 2016 (2016 No 12).
+
+</details>
+
+<a id="DLM6803309"></a>
+
+#### 1 Interpretation
+
+In this schedule, 2016 Act means the [Wages Protection Amendment Act 2016](../2016/12-wages-protection-amendment-act-2016.md#DLM6774000).
+
+<a id="DLM6803310"></a>
+
+#### 2 Application, savings, and transitional provisions arising from 2016 Act
+
+(1) [Section 5A](#DLM6803306) (as inserted by [section 7](../2016/12-wages-protection-amendment-act-2016.md#DLM6774017) of the 2016 Act) applies only to deductions made after the commencement of that Act and, in relation to deductions made under an employment agreement, applies whether the employment agreement was made before, on, or after the commencement of that Act.
+
+(2) The amendments made by the 2016 Act do not apply to conduct that occurred before the commencement of that Act.
+
 **Reprints notes**
 
 ### 1 General
@@ -341,6 +444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Wages Protection Amendment Act 2016](../2016/12-wages-protection-amendment-act-2016.md#DLM6774000) (2016 No 12)
 
 Employment Relations Amendment Act 2014 (2014 No 61): [section 78](../2014/61-employment-relations-amendment-act-2014.md#DLM5160344)
 
