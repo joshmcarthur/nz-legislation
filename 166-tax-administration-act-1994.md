@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 1 April 2016
 
 **Assent:** 20 December 1994
 
@@ -737,7 +737,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 - (j) the balance of a tax account or memorandum account of any type or description, or a debit or credit to such an account:
 - (k) the estimation of the provisional tax payable:
 - (l) whether the taxpayer must request an income statement or respond to an income statement issued by the Commissioner:
-- (m) the application of [section 33A(1)](#DLM351039):
+- (m) the application of [section 33AA](#DLM6803656):
 - (n) a right to a tax credit:
 - (o) the amount of a subsidy claimed under [section RP 4](../2007/97-income-tax-act-2007.md#DLM1520507) of the Income Tax Act 2007 to a listed PAYE intermediary
 
@@ -1120,6 +1120,7 @@ under the tax law
 - Section 3(1) **tax position** paragraph (k): inserted, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 68(3)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **tax position** paragraph (l): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax position** paragraph (m): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 3(1) **tax position** paragraph (m): amended, on 1 April 2016, by [section 170(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985964) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 3(1) **tax position** paragraph (n): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 3(1)(d)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431922) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 3(1) **tax position** paragraph (n): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax position** paragraph (o): inserted, on 3 April 2006, by [section 210(16)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -2926,7 +2927,7 @@ and shall retain all such records for a period of at least 7 years after the end
 
 (2C) If there are more than 1 resident foreign trustee of a foreign trust, the resident foreign trustees may appoint one of themselves as an agent for the purposes of keeping the records required by subsection (2).
 
-(3) A taxpayer to whom [section 33A](#DLM351039) applies and who is required by subsection (2) to retain records of income of that taxpayer from which tax has been withheld or deducted at source need retain those records only until the expiry of 12 months after the end of the income year in which the income was received by the taxpayer.
+(3) A taxpayer who meets the requirements of [section 33AA(1)](#DLM6803656), or is issued an income statement or required to request or be issued an income statement, and who is required by subsection (2) to retain records of income of that taxpayer from which tax has been withheld or deducted at source need retain those records only until the expiry of 12 months after the end of the income year in which the income was received by the taxpayer.
 
 (4) This section shall not require the retention of any records—
 
@@ -3031,11 +3032,12 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(lc): inserted, on 1 July 2014, by [section 152](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736238) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 22(2)(m): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(2C): inserted, on 1 October 2006, by [section 211(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
-- Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(3): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 22(3): amended, on 1 April 2016, by [section 171(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(3): amended (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(6)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 22(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -3272,15 +3274,13 @@ An employee who receives a PAYE income payment of an income-tested benefit and a
 
 #### 24D Tax code for parental leave payment
 
-The tax code applying to an employee’s parental leave payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is their tax code before the parental leave from their employment started unless the employee provides a further tax code notification.
-
-2004 No 35 [s NC 8(9A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
-
 <details><summary>Amendment history</summary>
 
-- Section 24D: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24D: repealed, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1253915"></a>
 
@@ -4541,7 +4541,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 #### 33 Returns of income
 
-(1) In each tax year, a taxpayer, other than a taxpayer to whom [section 33A](#DLM351039) applies or a multi-rate PIE that calculates income tax using the exit calculation or quarterly calculation option under [sections HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) and [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
+(1) In each tax year, a taxpayer, other than a person who meets the requirements of [section 33AA(1)](#DLM6803656), or is issued an income statement or required to request or be issued an income statement, or a multi-rate PIE that calculates income tax using the exit calculation or quarterly calculation option under [sections HM 42](../2007/97-income-tax-act-2007.md#DLM2888801) and [HM 43](../2007/97-income-tax-act-2007.md#DLM2888803) of the Income Tax Act 2007, must furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed.
 
 (1B) In an income year, a trust, society or institution to which [section CW 41](../2007/97-income-tax-act-2007.md#DLM1513269) or [CW 42](../2007/97-income-tax-act-2007.md#DLM1513271) of the Income Tax Act 2007 applies, may furnish to the Commissioner a return of income in the prescribed form for the preceding tax year, together with such other particulars as may be prescribed if the trust, society or institution receives a taxable Maori authority distribution.
 
@@ -4559,6 +4559,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 33 heading: amended (with effect on 1 October 2007), on 19 December 2007, by [section 196(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172155) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 33 heading: amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 89(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 618(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401618) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 33(1): amended, on 1 April 2016, by [section 176](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505213) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 33(1B): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 89(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186702) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 33(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 33(1B): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -4568,202 +4569,101 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 </details>
 
+<a id="DLM6803656"></a>
+
+#### 33AA Exceptions to requirement for return of income
+
+(1) A natural person is not required to furnish a return of income for a tax year if, for the corresponding income year, the person—
+
+- (a) derives no assessable income other than income meeting the requirements of subsection (2); and
+- (b) derives no income from employment for which an amount of tax that is withheld or deducted is determined under a special tax code certificate issued under [section 24F](#DLM1253917); and
+- (c) derives from schedular payments a total amount of $200 or less, not including an amount or proportion of an amount for which the Commissioner has made a determination under [section RD 8(3)](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007; and
+- (d) derives no beneficiary income or has assessable income of $200 or less; and
+- (e) derives no income for providing personal services to a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or meets the requirements of [section 33C](#DLM1412108); and
+- (f) is at all times—
+  - (i) a New Zealand resident:
+  - (ii) a non-resident deriving no income with a source in New Zealand other than non-resident passive income referred to in [section RF 2(3)](../2007/97-income-tax-act-2007.md#DLM1520312) of the Income Tax Act 2007; and
+- (g) is not a provisional taxpayer; and
+- (h) is a cash basis person; and
+- (i) has no tax loss balance or tax loss component, other than a tax loss component under [section LE 2](../2007/97-income-tax-act-2007.md#DLM1518028) of the Income Tax Act 2007; and
+- (j) has no loss balance; and
+- (k) has not carried forward to the tax year a tax credit under [section LE 3](../2007/97-income-tax-act-2007.md#DLM1518034) of the Income Tax Act 2007; and
+- (l) at no time holds an RWT exemption certificate under [section 32E](#DLM1258114); and
+- (lb) for an inflation-indexed instrument, derives no interest payment for which RWT is capped by the application of [section RE 18B(1)(a)](../2007/97-income-tax-act-2007.md#DLM6201310) of the Income Tax Act 2007; and
+- (m) is not required under [section 44](#DLM351362) to furnish a return of income; and
+- (n) is not considered by the Commissioner to be a person who should furnish a return of income; and
+- (o) is not issued a family notice of entitlement for any part of the tax year; and
+- (p) is not living in a marriage, civil union, or de facto relationship, with a person who—
+  - (i) is issued with a family notice of entitlement for any part of the tax year:
+  - (ii) is paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under [section MD 13](../2007/97-income-tax-act-2007.md#DLM1518553) of the Income Tax Act 2007 is greater than zero.
+
+(2) A person’s assessable income meets the requirements of this subsection if the assessable income,—
+
+- (a) except for a total of $200 or less, consists of—
+  - (i) income from employment that is subject to the PAYE rules:
+  - (ii) interest or a dividend that is subject to the RWT rules:
+  - (iii) interest or a dividend that does not have a New Zealand source:
+  - (iv) a taxable Maori authority distribution:
+  - (v) a schedular payment; and
+- (b) includes a total of $200 or less of amounts referred to in subsection (3).
+
+(3) The amounts relevant to subsection (2)(b) for a person and an income year are—
+
+- (a) an amount of income for which the obligations under the PAYE rules of the person are not met:
+- (b) an amount of income from which the combined tax and earner-related payment is not withheld correctly:
+- (c) an amount of interest or a dividend that is resident passive income to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies, other than interest for which an RWT withholding certificate was not required under [section 25(7)](#DLM350728), and from which RWT is withheld at a rate other than—
+  - (i) 0.175, if the person's annual gross income is more than $14,000 and not more than $48,000; or
+  - (ii) 0.300, if the person's annual gross income is more than $48,000 and not more than $70,000; or
+  - (iii) 0.330, if the person's annual gross income is more than $70,000:
+- (d) an amount of income from employment that is an extra pay from which tax is withheld at a rate other than—
+  - (i) 0.175, if the person's annual gross income is more than $14,000 and not more than $48,000; or
+  - (ii) 0.300, if the person's annual gross income is more than $48,000 and not more than $70,000; or
+  - (iii) 0.330, if the person's annual gross income is more than $70,000:
+- (e) an amount of income from employment that is secondary employment earnings from which tax is withheld at a rate other than—
+  - (i) 0.175, if the person's annual gross income is more than $14,000 and not more than $48,000; or
+  - (ii) 0.300, if the person's annual gross income is more than $48,000 and not more than $70,000; or
+  - (iii) 0.330, if the person's annual gross income is more than $70,000:
+- (f) a taxable Maori authority distribution if the person's annual gross income is more than $48,000:
+- (g) an amount of interest, a dividend, or a taxable Maori authority distribution if the person is required to pay financial support in the tax year under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150):
+- (h) an amount of interest or a dividend that does not have a New Zealand source and is not resident passive income to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies:
+- (i) an amount of salary or wages from employment as an election day worker, if the worker has used the “EDW” tax code:
+- (j) an amount of salary or wages from employment as casual agricultural employee, if the worker has used the “CAE” tax code.
+
+(4) *\[Repealed\]*
+
+(5) *\[Repealed\]*
+
+(6) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 33AA: inserted, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 177(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985980) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 33AA(1)(a): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(1)(c): amended, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(1)(d): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(1)(lb): inserted, on 1 April 2016, by [section 155](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736241) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 33AA(1)(o): inserted, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(1)(p): inserted, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(2): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(3): amended, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(3)(a): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(4): repealed, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(5): repealed, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(6): repealed, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(8)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+
+</details>
+
 <a id="DLM351039"></a>
 
 #### 33A Annual returns of income not required
 
-(1) A natural person is not required to furnish a return of income for a tax year and will not receive an income statement from the Commissioner for the year if, in the corresponding income year, the person—
-
-- (a) had assessable income for the tax year that was derived only from—
-  - (i) income from employment that is subject to the PAYE rules; or
-  - (ii) interest or a dividend that is subject to the RWT rules; or
-  - (iii) interest or a dividend that does not have a New Zealand source; or
-  - (iiib) a taxable Maori authority distribution; or
-  - (iiic) a schedular payment; or
-  - (iv) a source or sources other than those listed in subparagraphs (i) to (iiic) and the total amount derived is $200 or less; and
-- (b) derives a total of $200 or less of—
-  - (i) income that is subject to the PAYE rules in relation to which the person's obligations under those rules are not met; and
-  - (ii) *\[Repealed\]*
-  - (iii) income from employment from which the earner premium or earner levy is not withheld or deducted correctly; and
-  - (iv) interest or a dividend that is resident passive income to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies (other than interest for which an RWT withholding certificate did not have to be prepared under [section 25(7)](#DLM350728)), from which RWT has been withheld at a rate other than that specified in—
-    - (AA) *\[Repealed\]*
-    - (AAA) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), Part D, table 2, row 5 or 6 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
-    - (A) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), Part D, table 2, row 4 of the Income Tax Act 2007 if that person’s annual gross income is more than $48,000 but not more than $70,000; or
-    - (BA) *\[Repealed\]*
-    - (B) [Schedule 1](../2007/97-income-tax-act-2007.md#DLM1523192), Part D, table 2, row 1, 2, or 3 of the Income Tax Act 2007 if that person’s annual gross income is more than $70,000; and
-  - (v) income from employment being extra emoluments from which tax has been withheld at a rate other than that specified in—
-    - (AA) *\[Repealed\]*
-    - (AAA) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part B, row 2 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
-    - (A) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part B, table 1, row 3 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
-    - (BA) *\[Repealed\]*
-    - (B) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part B, table 1, row 4 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
-  - (vi) income from employment being secondary employment earnings from which tax has been withheld at a rate other than that specified in—
-    - (AA) *\[Repealed\]*
-    - (AAA) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part A, clause 4 of the Income Tax Act 2007 if that person's annual gross income is more than $14,000 but not more than $48,000; or
-    - (A) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part A, clause 5 of the Income Tax Act 2007 if that person's annual gross income is more than $48,000 but not more than $70,000; or
-    - (BA) *\[Repealed\]*
-    - (B) [Schedule 2](../2007/97-income-tax-act-2007.md#DLM1523232), Part A, clause 6 of the Income Tax Act 2007 if that person's annual gross income is more than $70,000; and
-  - (via) *\[Repealed\]*
-  - (vib) taxable Maori authority distributions if the person's annual gross income is more than $48,000; and
-  - (vii) interest, dividends, or taxable Maori authority distributions, if the person is required to pay financial support in the tax year under the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150); and
-  - (viii) *\[Repealed\]*
-  - (ix) salary or wages from employment as an election day worker, if the worker has used the “EDW” tax code; and
-  - (ixa) salary or wages from employment as a casual agricultural employee, if the employee has used the “CAE” tax code; and
-  - (ixb) *\[Repealed\]*
-  - (ixc) *\[Repealed\]*
-  - (x) interest or a dividend that—
-    - (A) does not have a New Zealand source; and
-    - (B) was not resident passive income to which [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 applies; and
-  - (xi) attributed PIE income that is not excluded income; and
-- (c) does not receive income from employment from which an amount of tax is withheld or deducted and the amount is determined in whole or in part by a special tax code certificate issued under [section 24F](#DLM1253917); and
-- (d) is not issued a family notice of entitlement for any part of the tax year; and
-- (e) is not living in a marriage, civil union, or de facto relationship, with a person who is issued with a family notice of entitlement for any part of the tax year; and
-- (f) or the person with whom the natural person lives in a marriage, civil union, or de facto relationship, is not paid by the chief executive of the administering department a family assistance credit for which the amount of family credit abatement under [section MD 13](../2007/97-income-tax-act-2007.md#DLM1518553) of the Income Tax Act 2007 is greater than zero; and
-- (g) *\[Repealed\]*
-- (h) *\[Repealed\]*
-- (i) *\[Repealed\]*
-- (j) *\[Repealed\]*
-
-(1B) A natural person is not required to furnish a return of income for a tax year and will not receive an income statement from the Commissioner for the year if, in the corresponding income year, the person is a non-resident seasonal worker.
-
-(2) Subsection (1) does not apply to a natural person who, in the tax year—
-
-- (a) is a non-resident; or
-- (b) is a provisional taxpayer; or
-- (c) is not a cash basis person; or
-- (cb) *\[Repealed\]*
-- (d) derives from schedular payments a total amount of more than $200 that is not—
-  - (i) an amount or proportion of a schedular payment for which the Commissioner has made a determination under [section RD 8(3)](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007:
-  - (ii) income that is a personal service rehabilitation payment for a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493); or
-- (dba) derives assessable income of more than $200 that includes beneficiary income; or
-- (db) *\[Repealed\]*
-- (e) has a tax loss or tax loss component, other than a tax loss component under [section LE 2](../2007/97-income-tax-act-2007.md#DLM1518028) of the Income Tax Act 2007; or
-- (f) has a loss balance; or
-- (g) has carried forward to the income year a tax credit under [section LE 3](../2007/97-income-tax-act-2007.md#DLM1518034) of the Income Tax Act 2007; or
-- (h) held an RWT exemption certificate under [section 32E](#DLM1258114) at any time in the tax year; or
-- (i) for an inflation-indexed instrument, derives an interest payment for which RWT is capped by the application of [section RE 18B(1)(a)](../2007/97-income-tax-act-2007.md#DLM1520267) of the Income Tax Act 2007.
-- (j) *\[Repealed\]*
-- (k) *\[Repealed\]*
-- (kb) *\[Repealed\]*
-- (l) *\[Repealed\]*
-- (m) *\[Repealed\]*
-- (n) *\[Repealed\]*
-- (o) *\[Repealed\]*
-
-(2B) Subsection (1) does not apply to a natural person who, at any time,—
-
-- (a) is required under [section 44](#DLM351362) to furnish a return of income for the tax year; or
-- (b) leaves New Zealand and contacts the Commissioner for an assessment for the tax year; or
-- (c) is a person who the Commissioner considers should furnish a return of income for the tax year.
-
-(3) A person to whom subsection (2) or subsection (2B) applies for a tax year is required to furnish a return of income for that year and is not a person to whom an income statement is required to be issued.
-
-(4) Subject to [section 80D](#DLM352149), the Commissioner may not issue an income statement to a person to whom subsection (1) applies.
-
-(5) The Commissioner may issue an income statement to a natural person to whom none of [section 33A(1), (2) and (2B)](#DLM351039) applies.
-
 <details><summary>Amendment history</summary>
 
-- Section 33A: replaced, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 9(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431932) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 33A heading: amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 193(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116778) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
-- Section 33A(1): replaced, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 33A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(a): replaced, on 17 October 2002 (applying on and after 17 October 2002), by [section 75(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(1)(a): amended (with effect on 1 April 2005), on 18 December 2006, by [section 183](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401602) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
-- Section 33A(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(a)(iii): amended, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(1)(a)(iiib): inserted (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by [section 107(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 33A(1)(a)(iiic): replaced (with effect on 1 April 2014), on 24 February 2016, by [section 249(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391976) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 33A(1)(a)(iv): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 75(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(1)(a)(iv): amended, on 1 July 2008, by [section 197(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172156) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 33A(1)(a)(iv): amended (with effect on 26 March 2003), on 25 November 2003 (applying for 2004–05 and subsequent income years), by [section 107(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232674) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
-- Section 33A(1)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(ii): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 33A(1)(b)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(iii): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
-- Section 33A(1)(b)(iv): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(iv)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(iv)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(iv)(A): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(iv)(A): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(iv)(A): amended (with effect on 1 April 2008), on 29 May 2008, by [section 56(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(iv)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(c)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(iv)(B): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(3)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(d)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(iv)(B): amended (with effect on 1 April 2008), on 29 May 2008, by [section 56(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(v): replaced, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)(b)(v)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(v)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(v)(A): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(v)(A): amended, on 1 April 2009 (applying for 2009–10 income years and later income years), by [section 17(1)(e)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(v)(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(v)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(f)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(v)(B): amended, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(6)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(v)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(h)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(v)(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(vi): replaced, on 24 December 1999 (applying to 2000–2001 and subsequent income years), by [section 16(1)](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52552) of the Taxation (Tax Rate Increase) Act 1999 (1999 No 143).
-- Section 33A(1)(b)(vi)(AA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(g)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vi)(AAA): inserted, on 1 April 2010 (applying for 2010–11 and later income years), by [section 134(7)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(1)(b)(vi)(A): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(h)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vi)(A): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(vi)(BA): repealed, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(i)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vi)(B): amended (with effect on 1 April 2008), on 29 May 2008 (applying for 2008–09 income year and later income years), by [section 10(1)(l)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328032) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
-- Section 33A(1)(b)(vi)(B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(via): repealed, on 2 November 2012, by [section 178](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985982) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 33A(1)(b)(vib): inserted, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 90(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)(b)(vib): amended, on 1 April 2009 (applying for 2009–10 income year and later income years), by [section 17(1)(j)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764945) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
-- Section 33A(1)(b)(vii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(b)(vii): amended, on 26 March 2003 (applying for 2004–05 and subsequent income years), by [section 90(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186703) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 33A(1)(b)(viii): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 33A(1)(b)(ixa): inserted, on 10 October 2000 (applying on and after 1 April 1999), by [section 61(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70820) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 33A(1)(b)(ixb): repealed (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(b)(ixc): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(b)(x)(B): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(b)(xi): inserted, on 1 October 2007, by [section 53](../2007/19-taxation-kiwisaver-and-company-tax-rate-amendments-act-2007.md#DLM408505) of the Taxation (KiwiSaver and Company Tax Rate Amendments) Act 2007 (2007 No 19).
-- Section 33A(1)(b)(xi): amended (with effect on 1 April 2010), on 21 December 2010 (applying for 2010–11 and later income years), by [section 146(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1)(c): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(e): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(e): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)(e): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(1)(f): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(1)(f): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)(f): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
-- Section 33A(1)(g): repealed, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
-- Section 33A(1)(h): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 33A(1)(i): repealed, on 7 March 2010, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/3-student-loan-scheme-exemptions-and-miscellaneous-provisions-amendment-act-2010.md) of the Student Loan Scheme (Exemptions and Miscellaneous Provisions) Amendment Act 2010 (2010 No 3).
-- Section 33A(1)(j): repealed (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1B): inserted (with effect on 1 April 2008), on 21 December 2010 (applying for 2008–09 and later income years), by [section 146(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(1B): amended, on 1 October 2014, by [section 154(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736240) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 33A(2): replaced, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
-- Section 33A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(2)(a): replaced (with effect on 1 April 2009), on 21 December 2010 (applying for 2009–10 and later income years), by [section 146(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353326) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 33A(2)(cb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(d): replaced (with effect on 1 April 2014), on 24 February 2016, by [section 249(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391976) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 33A(2)(dba): inserted (with effect on 1 April 2014), on 24 February 2016, by [section 249(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391976) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 33A(2)(db): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(e): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(g): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(h): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(i): replaced, on 30 June 2014, by [section 154(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736240) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 33A(2)(j): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(k): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(kb): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(l): repealed, on 17 October 2002 (applying on first day of 2002–03 income year), by [section 75(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149595) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 33A(2)(m): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 33A(2)(n): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(2)(o): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(2B): inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(4): amended, on 27 March 2001 (applying on and after 27 March 2001), by [section 47(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86445) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
-- Section 33A(5): amended, on 8 December 2009 (applying for 2009–10 and later income years), by [section 134(8)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226656) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 33A(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 33A(5): amended, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 61(2)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39078) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 33A: repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 179(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985983) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351120"></a>
 
@@ -4786,7 +4686,7 @@ A natural person who derives income in an income year for providing personal ser
 - (a) a personal service rehabilitation payment is made for the claimant and for the personal services; and
 - (b) the taxable income of the person does not exceed $14,000 for the tax year; and
 - (c) tax is withheld at the rate of 10.5% from the personal service rehabilitation payment; and
-- (d) the person is not required to furnish a return of income under [section 33A(1)](#DLM351039) for the tax year, ignoring for the purposes of that section income from providing personal services for which personal service rehabilitation payments are made.
+- (d) the person meets the requirements of [section 33AA(1)](#DLM6803656) for the tax year, ignoring for the purposes of that section income from providing personal services for which personal service rehabilitation payments are made.
 
 <details><summary>Amendment history</summary>
 
@@ -4794,6 +4694,19 @@ A natural person who derives income in an income year for providing personal ser
 - Section 33C: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 33C(b): amended, on 1 July 2008, by [section 11(1)(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 33C(c): amended (with effect on 1 April 2011), on 20 May 2010 (applying for 2011–12 income year and later income years), by [section 73(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981135) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section 33C(d): amended, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 180(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985984) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="DLM6803681"></a>
+
+#### 33D Return not required for non-resident seasonal worker
+
+A person who is a non-resident seasonal worker in an income year corresponding to a tax year is not required to furnish a return of income for the tax year and will not receive an income statement from the Commissioner for the year.
+
+<details><summary>Amendment history</summary>
+
+- Section 33D: inserted, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 181(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505214) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -5169,7 +5082,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 38 Returns to annual balance date
 
-(1) Instead of furnishing a tax year return under [section 33](#DLM351027) on the basis of a corresponding income year that ends on 31 March, a taxpayer (other than a taxpayer to whom [section 33A(1) or (5)](#DLM351039) applies) may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
+(1) Instead of furnishing a tax year return under [section 33](#DLM351027) on the basis of a corresponding income year that ends on 31 March, a taxpayer (other than a person who meets the requirements of [section 33AA(1)](#DLM6803656), or is issued an income statement or required to request or be issued an income statement,) may, with the consent of the Commissioner, elect to furnish a return based on a corresponding income year that ends with the date of the annual balance of the taxpayer's accounts.
 
 (1B) A multi-rate PIE that does not calculate and pay tax using the provisional tax calculation option under [section HM 44](../2007/97-income-tax-act-2007.md#DLM2888805) of the Income Tax Act 2007 must not make an election under subsection (1).
 
@@ -5182,6 +5095,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 <details><summary>Amendment history</summary>
 
 - Section 38(1): replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38(1): amended, on 1 April 2016, by [section 183](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505216) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 38(1B): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 622(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 38(2): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -5296,12 +5210,13 @@ An employer that is not required to furnish an employer monthly schedule electro
 - (a) for the whole or part of the tax year the person is issued with a family notice of entitlement under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007; or
 - (b) after the end of the income year, the person applies to the Commissioner for a family assistance credit or a minimum family tax credit for that tax year.
 
-(4) A person must furnish a return to the Commissioner for the tax year whether or not the person derived income in the tax year, together with—
+(4) Whether or not the person derived income in the tax year, the person must furnish to the Commissioner a return for the tax year, in the form prescribed by the Commissioner, providing—
 
-- (a) *\[Repealed\]*
-- (b) such other details as may be prescribed or required by the Commissioner.
+- (a) details of each family assistance credit paid to the person in the tax year; and
+- (b) the information relevant to the calculation of the person's family scheme income for the tax year; and
+- (c) other information required by the Commissioner.
 
-(5) The provisions of this Act, so far as they are applicable and with any necessary modifications, apply to every return furnished or required to be furnished under subsection (4) as if the return were furnished or required to be furnished under [section 33](#DLM351027).
+(5) *\[Repealed\]*
 
 (6) A person who is eligible for a tax credit under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 in an income year, or would be eligible if their spouse, civil union partner, or de facto partner were not a transitional resident, and who would otherwise be a transitional resident in an income year may apply not to be a transitional resident under [section HR 8(4)](../2007/97-income-tax-act-2007.md#DLM1517674) of that Act.
 
@@ -5326,8 +5241,8 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 41(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(3)(b): amended (with effect on 1 April 2007), on 19 December 2007 (applying for 2007–08 and later income years), by [section 202(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172165) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 41(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 41(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 41(4)(a): repealed, on 24 February 2016, by [section 250](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391977) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 41(4): replaced, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 184(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985986) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 41(5): repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 184(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985986) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 41(6): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(7): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 41(8): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -5490,15 +5405,17 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (3) Income tax assessed in respect of a deceased taxpayer, whether or not under subsection (1), is to be treated as a liability incurred by the deceased taxpayer during their lifetime, and the executor or administrator of the taxpayer is liable for the same accordingly.
 
-(4) The executor or administrator of a deceased taxpayer must request the Commissioner to issue an income statement if the taxpayer would have been a person to whom [section 33A(5)](#DLM351039) refers if the taxpayer had remained alive and the Commissioner has not issued an income statement.
+(4) The executor or administrator of a deceased taxpayer must request the Commissioner to issue an income statement if the taxpayer would have been required under [section 80D(2)](#DLM352149) to apply for an income statement if the taxpayer had remained alive and the Commissioner has not issued an income statement.
 
-(5) The executor or administrator of a deceased taxpayer may request the Commissioner to issue an income statement if the taxpayer would have been a person to whom [section 33A(1)](#DLM351039) applied if the taxpayer had remained alive.
+(5) The executor or administrator of a deceased taxpayer may request the Commissioner to issue an income statement if the taxpayer would have met the requirements of [section 33AA(1)](#DLM6803656) if the taxpayer had remained alive.
 
 <details><summary>Amendment history</summary>
 
 - Section 43: replaced, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 196(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116781) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 43(4): replaced, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 77(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43(4): amended, on 1 April 2016, by [section 185(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985987) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 43(5): inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 77(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149597) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 43(5): amended, on 1 April 2016, by [section 185(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985987) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -7377,15 +7294,20 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 
 (1) This Part applies to a natural person who derives income from employment, or receives interest and dividends, and who—
 
-- (a) is a person to whom [section 33A(5)](#DLM351039) applies; or
-- (b) is a person exempted under [section 33A](#DLM351039) from the requirement to furnish an annual return of income or to be issued an income statement and who asks the Commissioner to issue an income statement under [section 80C(4)](#DLM352140); or
-- (c) is a person exempted under [section 33A](#DLM351039) from the requirement to furnish an annual return of income and is a person to whom an income statement is not required to be issued but who has been issued an income statement under [section 80D(2)](#DLM352149).
+- (a) is a person who—
+  - (i) is not exempted under [section 33AA](#DLM6803656) from the requirement to furnish an annual return of income; and
+  - (ii) meets the requirements of [section 33AA(1)(k) to (n)](#DLM6803656); or
+- (b) is a person exempted under [section 33AA](#DLM6803656) from the requirement to furnish an annual return of income or to be issued an income statement and who asks the Commissioner to issue an income statement under [section 80C(4)](#DLM352140); or
+- (c) is a person exempted under [section 33AA](#DLM6803656) from the requirement to furnish an annual return of income and is a person to whom an income statement is not required to be issued but who has been issued an income statement under [section 80D(2)](#DLM352149).
 
 (2) This Part applies to the 1999–2000 and subsequent tax years.
 
 <details><summary>Amendment history</summary>
 
 - Section 80A: inserted, on 7 October 1998, by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80A(1)(a): replaced, on 1 April 2016, by [section 189(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505219) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 80A(1)(b): amended, on 1 April 2016, by [section 189(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505219) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 80A(1)(c): amended, on 1 April 2016, by [section 189(2)(b)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505219) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 80A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -7394,7 +7316,7 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 
 #### 80B Notification required that taxpayer not subject to this Part
 
-(1) A natural person who receives an income statement and who is not subject to this Part in a tax year because the person derived income other than from employment, interest or dividends, or who is a person to whom [section 33A(2)](#DLM351039) applies, must inform the Commissioner that the person is not (for that tax year) subject to this Part.
+(1) A natural person who receives an income statement and who is not subject to this Part in a tax year because the person does not meet the requirements of [section 33AA(1)](#DLM6803656), must inform the Commissioner that the person is not (for that tax year) subject to this Part.
 
 (2) The information required must be received by the Commissioner no later than the person's terminal tax date for the tax year to which the income statement relates.
 
@@ -7405,8 +7327,8 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 <details><summary>Amendment history</summary>
 
 - Section 80B: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80B(1): amended, on 1 April 2016, by [section 190](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505220) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 80B(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 80B(1): amended, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 65(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39083) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 - Section 80B(2): replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 102(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186720) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80B(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80B(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 102(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186720) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -7417,11 +7339,12 @@ In addition to the returns mentioned in [sections 33](#DLM351027), [41 to 44](#D
 
 #### 80C Requests for income statements
 
-A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the end of the person's tax year, request the issue of an income statement relating to that year.
+A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at any time after the end of the person's tax year, request the issue of an income statement relating to that year.
 
 <details><summary>Amendment history</summary>
 
 - Section 80C: replaced, on 8 December 2009 (applying for 2009–10 and later income years), by [section 136(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517747) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 80C: amended, on 1 April 2016, by [section 191](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505221) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -7438,8 +7361,8 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 - (b) did not derive in the tax year any income that is not referred to in paragraph (a); and
 - (c) is a person—
   - (i) *\[Repealed\]*
-  - (ii) to whom [section 33A(1)](#DLM351039) does apply and who requests the Commissioner to issue an income statement:
-  - (iii) to whom [section 33A(1)](#DLM351039) does apply and who, because the person’s employer is not required to withhold an amount of tax for a PAYE income payment to the person, is required by [section RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
+  - (ii) who meets the requirements of [section 33AA(1)](#DLM6803656) and who requests the Commissioner to issue an income statement:
+  - (iii) who meets the requirements of [section 33AA(1)](#DLM6803656) and who, because the person’s employer is not required to withhold an amount of tax for a PAYE income payment to the person, is required by [section RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 to provide to the Commissioner an employer monthly schedule relating to a PAYE income payment that the person derived in the tax year.
 
 (2) Despite subsection (1), the Commissioner may issue an income statement to a person, or require a person to apply for an income statement, at any time if the Commissioner considers the person has received income in a tax year.
 
@@ -7453,6 +7376,8 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 - Section 80D(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80D(1)(c)(i): repealed, on 8 December 2009 (applying for 2009–10 and later income years), by [section 137(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226658) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 80D(1)(c)(ii): amended, on 1 April 2016, by [section 192(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505222) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 80D(1)(c)(iii): amended, on 1 April 2016, by [section 192(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505222) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 80D(1)(c)(iii): amended (with effect on 1 April 2014), on 24 February 2016, by [section 253](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391982) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 80D(1)(c)(iii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80D(1)(c)(iii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -7519,7 +7444,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 (6A) Subsection (6) does not apply if—
 
 - (a) the taxpayer receives an income statement due to incorrect information held by the Commissioner; and
-- (b) [section 33A(1)](#DLM351039) applies to the taxpayer; and
+- (b) the taxpayer meets the requirements of [section 33AA(1)](#DLM6803656); and
 - (c) the taxpayer has not requested an income statement.
 
 (7) If the Commissioner does not accept as correct all the information given by the person under subsection (1), the Commissioner may issue to the person a further income statement or an assessment that includes those particulars in [section 80E](#DLM352158) that the Commissioner accepts as being applicable to the person.
@@ -7535,6 +7460,7 @@ A person to whom [section 33A(1)](#DLM351039) applies may, at any time after the
 - Section 80F(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80F(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80F(6A): inserted, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 68(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39086) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
+- Section 80F(6A)(b): replaced, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 193(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505223) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
 
@@ -8425,7 +8351,9 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (ii) that is communicated to that person for the purposes of [section 85K](#DLM352885):
 - (t) communicating to any person who is an employee of the Treasury (as defined in [section 2](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989), any information communicated to that person for the purposes of [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of the Income Tax Act 2007:
 - (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section:
-- (v) communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection.
+- (v) communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection:
+- (w) communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007:
+- (x) communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910), information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -8503,7 +8431,10 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(s)(ii): amended (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(t): inserted (with effect on 19 December 2007), on 6 October 2009, by [section 638(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(u): inserted, on 21 December 2010, by [section 150](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123569) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 81(4)(u): amended, on 1 April 2016, by [section 255(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)(v): inserted, on 1 October 2015, by [section 6](../2015/83-tax-administration-amendment-act-2015.md#DLM6581618) of the Tax Administration Amendment Act 2015 (2015 No 83).
+- Section 81(4)(w): inserted, on 1 April 2016, by [section 255(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 81(4)(x): inserted, on 1 April 2016, by [section 255(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -9217,22 +9148,22 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 (1) The purpose of this section is to facilitate the exchange of information between the Commissioner and the responsible department for the purposes of providing to the responsible department, applicant information that the Commissioner considers necessary to enable the responsible department to—
 
-- (a) verify an entitlement to parental leave payments:
-- (b) investigate possible overpayment of parental leave payments.
+- (a) verify an entitlement to parental leave payments or preterm baby payments:
+- (b) investigate possible overpayment of parental leave payments or preterm baby payments.
 
-(2) For the purpose of subsection (1), an employee or agent of the responsible department who is authorised to do so by the chief executive of the responsible department may from time to time supply to the Commissioner information that is held by the responsible department in relation to an applicant, or the spouse of an applicant, for a parental leave payment.
+(2) For the purpose of subsection (1), an employee or agent of the responsible department who is authorised to do so by the chief executive of the responsible department may from time to time supply to the Commissioner information that is held by the responsible department in relation to an applicant, or the spouse of an applicant, for a parental leave payment or preterm baby payment.
 
-(3) For the purpose of subsection (1), the Commissioner may compare applicant information contained in an application for payment of paid parental leave made under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987, or compare applicant information supplied under subsection (2), and information held by the Commissioner that relates to the applicant.
+(3) For the purpose of subsection (1), the Commissioner may compare applicant information contained in an application for payment of paid parental leave or for preterm baby payments made under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987, or compare applicant information supplied under subsection (2), and information held by the Commissioner that relates to the applicant.
 
 (4) Where the Commissioner has made a comparison under subsection (3), the Commissioner may communicate applicant information to the chief executive of the responsible department if the Commissioner considers the communication to be necessary for the purposes set out in subsection (1).
 
 (5) In this section and in [section 85I](#DLM352881),—
 
-**applicant** means a person who has made an application for a parental leave payment under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987
+**applicant** means a person who has made an application for a parental leave payment or preterm baby payment under [section 71I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121584) of the Parental Leave and Employment Protection Act 1987
 
 **applicant information**, for an applicant, means—
 
-- (a) information that relates to the circumstances of the applicant that are relevant to the eligibility of the applicant for parental leave payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
+- (a) information that relates to the circumstances of the applicant that are relevant to the eligibility of the applicant for parental leave payments or preterm baby payments under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987:
 - (b) the applicant's name and tax file number:
 - (c) the name and tax file number of the applicant's employer
 
@@ -9243,6 +9174,12 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 <details><summary>Amendment history</summary>
 
 - Section 85H: inserted, on 21 June 2005, by [section 135](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356057) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 85H(1)(a): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85H(1)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85H(2): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85H(3): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85H(5) **applicant**: amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85H(5) **applicant information** paragraph (a): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 
 </details>
 
@@ -9250,18 +9187,21 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 #### 85I Use of Parental Leave and Employment Protection Act 1987 and parental tax credit information to determine entitlement
 
-(1) For the purpose of [section 71G(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121572) of the Parental Leave and Employment Protection Act 1987, if the Commissioner as a delegate under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of that Act receives an application for parental leave payments in relation to a child, the Commissioner may—
+(1) For the purpose of [section 71G(1)](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121572) of the Parental Leave and Employment Protection Act 1987, if the Commissioner as a delegate under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of that Act receives an application for parental leave payments or preterm baby payments in relation to a child, the Commissioner may—
 
 - (a) compare applicant information and information held by the Commissioner:
-- (b) refuse the application for payment of parental leave if a comparison under paragraph (a) indicates that the employee or his or her spouse has received a payment of parental tax credit in respect of the child.
+- (b) refuse the application for payment of parental leave or for preterm baby payments if a comparison under paragraph (a) indicates that the employee or his or her spouse has received a payment of parental tax credit in respect of the child.
 
 (2) The Commissioner may treat information obtained while acting as a delegate of the responsible department under [section 71ZA](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121762) of the Parental Leave and Employment Protection Act 1987 as information obtained for the purposes of administering the Inland Revenue Acts.
 
-(3) The Commissioner may refuse or recover a parental tax credit under [section MD 11](../2007/97-income-tax-act-2007.md#DLM1518543) of the Income Tax Act 2007 in respect of a child if a parental leave payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
+(3) The Commissioner may refuse or recover a parental tax credit under [section MD 11](../2007/97-income-tax-act-2007.md#DLM1518543) of the Income Tax Act 2007 in respect of a child if a parental leave payment or preterm baby payment under [Part 7A](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121500) of the Parental Leave and Employment Protection Act 1987 is to be paid or has been paid to the applicant in respect of the child.
 
 <details><summary>Amendment history</summary>
 
 - Section 85I: inserted, on 21 June 2005, by [section 135](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356057) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 85I(1): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85I(1)(b): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 85I(3): amended, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 85I(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -12504,10 +12444,7 @@ The fact that there has been an application for a private ruling or a product ru
 
 (4) *\[Repealed\]*
 
-(5) This section does not apply to a taxpayer—
-
-- (a) in respect of whom a tax credit identified in [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 is calculated by the Commissioner; and
-- (b) for the tax year to which the tax credit relates.
+(5) *\[Repealed\]*
 
 (6) This section does not apply to a taxpayer—
 
@@ -12524,9 +12461,7 @@ The fact that there has been an application for a private ruling or a product ru
 - Section 92(2): replaced, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 92(3): repealed, on 1 October 2004 (applying for 2004–05 and subsequent income years), by [section 112(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326295) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 92(4): repealed, on 1 October 2005 (applying for 2005–06 and later tax years), by [section 142(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356076) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 92(5)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 92(5)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 92(5)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 92(5): repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year given by Order in Council, and later tax years), by [section 197(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505224) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 92(6)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 92(7): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -12548,13 +12483,13 @@ The fact that there has been an application for a private ruling or a product ru
 
 #### 92AA Assessment for tax credits under Part M of Income Tax Act 2007
 
-The Commissioner must make an income tax assessment for a tax year for a taxpayer who has a tax credit identified in [Part M](../2007/97-income-tax-act-2007.md#DLM1518405) of the Income Tax Act 2007 for the year.
-
 <details><summary>Amendment history</summary>
 
-- Section 92AA: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 92AA: repealed, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year given by Order in Council, and later tax years), by [section 198(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985995) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1264851"></a>
 
@@ -13754,6 +13689,7 @@ An assessment made by the Commissioner is not invalidated—
 
 Nothing in this Part applies to—
 
+- (aa) *\[Repealed\]*
 - (a) a person (other than an employer and the Commissioner) specified in [section 157A](#DLM357421) in relation to the person's obligations under a tax law specified in that section:
 - (b) a liable person in relation to child support (both as defined in the [Child Support Act 1991](../1991/142-child-support-act-1991.md#DLM253150)):
 - (bb) an employer in relation to amounts of compulsory employer contributions that must be paid under Part 3, [subpart 3A](../2006/40-kiwisaver-act-2006.md#DLM1233468) of the KiwiSaver Act 2006 to the Commissioner, including an amount of compulsory employer contributions unpaid, specified in a notice under [section 101I(5)](../2006/40-kiwisaver-act-2006.md#DLM1953601) of that Act:
@@ -13762,6 +13698,8 @@ Nothing in this Part applies to—
 <details><summary>Amendment history</summary>
 
 - Section 120B: inserted, on 26 July 1996, by [section 36(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392989) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 120B(aa): repealed, on 1 April 2016, by [section 263](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391994) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 120B(aa): inserted, on 1 April 2016, by [section 200](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505225) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 120B(bb): inserted, on 1 April 2008, by [section 19](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107182) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 120B(c): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 
@@ -15789,7 +15727,7 @@ The purposes of this Part are—
 
 #### 139B Late payment penalty
 
-(1) This section applies to a taxpayer if and to the extent that the taxpayer does not pay by the due date (the **default date**) an amount of tax (the **unpaid tax**), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
+(1) This section applies to a taxpayer if and to the extent to which the taxpayer does not pay by the due date (the **default date**) an amount of tax (the **unpaid tax**), calculated by the taxpayer as payable or for which the taxpayer is assessed, and—
 
 - (a) the unpaid tax is provisional tax or a penalty relating to a failure to pay provisional tax:
 - (b) ignoring any failure to pay for which a penalty or interest is remitted under [section 183AA](#DLM3272817), the taxpayer has failed to pay on time an amount of tax due for payment in the period—
@@ -15847,6 +15785,8 @@ The purposes of this Part are—
 
 - Section 139B: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139B(1): replaced, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 243(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172221) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139B(1): amended, on 1 April 2016, by [section 266](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391997) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 139B(1): amended, on 1 April 2016, by [section 201](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505226) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 139B(1)(b): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 139B(1)(b): amended, on 1 October 2010, by [section 55(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981098) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section 139B(1)(c): amended (with effect on 1 October 2010), on 21 December 2010, by [section 157(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425832) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -21899,6 +21839,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 245–271](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391970)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
@@ -22048,8 +21990,6 @@ Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39): [Part 2](../2
 Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34): [Part 2](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68326)
 
 Accident Insurance Amendment Act 2000 (2000 No 6): section 9(1)
-
-Taxation (Tax Rate Increase) Act 1999 (1999 No 143): [section 16](../1999/143-taxation-tax-rate-increase-act-1999.md#DLM52550)
 
 Personal Property Securities Act 1999 (1999 No 126): [section 191(1)](../1999/126-personal-property-securities-act-1999.md#DLM47639)
 
