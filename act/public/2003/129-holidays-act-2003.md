@@ -9,9 +9,9 @@ assent: "2003-12-17"
 
 # Holidays Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/129-holidays-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/129-holidays-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/129-holidays-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/129/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2016
+**Version as at:** 1 April 2016
 
 **Assent:** 17 December 2003
 
@@ -170,6 +170,18 @@ The purpose of this Act is to promote balance between work and other aspects of 
 
 </details>
 
+<a id="DLM6805602"></a>
+
+#### 5A Provisions affecting application of amendments to this Act
+
+[Schedule 1AA](#DLM6805612) contains application, savings, and transitional provisions relating to amendments made to this Act on or after 1 April 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 1 April 2016, by [section 4](../2016/10-holidays-amendment-act-2016.md#DLM6773810) of the Holidays Amendment Act 2016 (2016 No 10).
+
+</details>
+
 <a id="DLM236849"></a>
 
 #### 6 Relationship between Act and employment agreements
@@ -223,7 +235,7 @@ This Act—
 
 where—
 
-*a* is the employee’s gross earnings for—<br>- (i) the 4 calendar weeks before the end of the pay period immediately before the calculation is made; or<br>- (ii) if, the employee’s normal pay period is longer than 4 weeks, that pay period immediately before the calculation is made
+*a* is the employee’s gross earnings for—<br>- (i) the 4 calendar weeks before the end of the pay period immediately before the calculation is made; or<br>- (ii) if the employee’s normal pay period is longer than 4 weeks, that pay period immediately before the calculation is made
 
 *b* is the total amount of payments described in subsection (1)(c)(i) to (iii)
 
@@ -699,8 +711,8 @@ To avoid doubt,—
 
 (5) In this section, **entitlement year**—
 
-- (a) means a period of 12 months continuous employment beginning on the anniversary of the employee's employment; and
-- (b) includes a period of 12 months continuous employment described in [section 16(2)](#DLM236874).
+- (a) means a period of 12 months’ continuous employment beginning on the anniversary of the employee's employment; and
+- (b) includes a period of 12 months’ continuous employment described in [section 16(2)](#DLM236874).
 
 <details><summary>Amendment history</summary>
 
@@ -1762,7 +1774,7 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 #### 75 Penalty for non-compliance
 
-(1) An employer who fails to comply with any of the provisions listed in subsection (2) is liable,—
+(1) An employer who fails to comply with any of the provisions listed in subsection (2), and every person who is involved in the failure to comply, is liable,—
 
 - (a) if the employer is an individual, to a penalty not exceeding $10,000:
 - (b) if the employer is a company or other body corporate, to a penalty not exceeding $20,000.
@@ -1774,23 +1786,32 @@ An employee is not entitled to be paid for any sick leave that has not been take
 - (ba) [sections 28A](#DLM3635923) and [28B](#DLM3635924) (which relate to a request by an employee for a portion of his or her annual holidays to be paid out and payment for that portion):
 - (c) [section 46](#DLM237123), [sections 49 to 56](#DLM237127), [section 60](#DLM237148), and [section 61(3)](#DLM237149) (which relate to an employee’s entitlement to, and payment for, public holidays and alternative holidays):
 - (d) [section 63](#DLM237158), [section 65](#DLM237161), and [sections 69 to 72](#DLM237171) (which relate to an employee’s entitlement to, and payment for, sick leave and bereavement leave):
-- (e) [section 83](#DLM237192) (which relates to the failure to keep or provide access to a holiday and leave record).
+- (e) [section 81](#DLM237190) (which relates to an employer’s obligation to keep a holiday and leave record):
+- (f) [section 82](#DLM237191) (which relates to requests for access to a holiday and leave record).
+
+(3) For the purposes of subsection (1), a person is **involved in a failure to comply** if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
 
 1981 No 15 s 34(1)(a)
 
 <details><summary>Amendment history</summary>
 
+- Section 75(1): amended, on 1 April 2016, by [section 5(1)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 75(1)(a): amended, on 1 April 2011, by [section 15(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 75(1)(b): amended, on 1 April 2011, by [section 15(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 75(2)(ba): inserted, on 1 April 2011, by [section 15(3)](../2010/126-holidays-amendment-act-2010.md#DLM3172352) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 75(2)(e): replaced, on 1 April 2016, by [section 5(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 75(2)(f): inserted, on 1 April 2016, by [section 5(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 75(3): inserted, on 1 April 2016, by [section 5(3)](../2016/10-holidays-amendment-act-2016.md#DLM6773812) of the Holidays Amendment Act 2016 (2016 No 10).
 
 </details>
 
 <a id="DLM237184"></a>
 
-#### 76 Proceedings by Labour Inspector for penalty
+#### 76 Proceedings by Labour Inspector or employee concerned for penalty
 
-(1) A Labour Inspector is the only person who may bring an action in the Authority against an employer to recover a penalty under [section 75](#DLM237183).
+(1) A Labour Inspector and the employee concerned are the only persons who may bring an action in the Authority against an employer to recover a penalty under [section 75](#DLM237183).
+
+(1A) However, only a Labour Inspector may bring an action in the Authority against a person involved in a failure to comply in order to recover a penalty under [section 75](#DLM237183).
 
 (2) A claim for 2 or more penalties against the same employer may be joined in the same action.
 
@@ -1802,7 +1823,9 @@ An employee is not entitled to be paid for any sick leave that has not been take
 - (b) give judgment for an amount that is less than the amount claimed; or
 - (c) dismiss the action.
 
-(5) An action for the recovery of a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector.
+(5) An action for the recovery of a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.
+
+(5A) Despite subsection (5), if a court refuses to make a pecuniary penalty order under [section 142E](../2000/24-employment-relations-act-2000.md#DLM6803072) of the Employment Relations Act 2000, an action for the recovery of a penalty in relation to the same matter must be commenced within 3 months after the refusal.
 
 (6) A penalty that is recovered must be paid,—
 
@@ -1811,7 +1834,39 @@ An employee is not entitled to be paid for any sick leave that has not been take
 
 <details><summary>Amendment history</summary>
 
+- Section 76 heading: amended, on 1 April 2016, by [section 6(1)](../2016/10-holidays-amendment-act-2016.md#DLM6773814) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 76(1): amended, on 1 April 2016, by [section 6(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773814) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 76(1A): inserted, on 1 April 2016, by [section 6(3)](../2016/10-holidays-amendment-act-2016.md#DLM6773814) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 76(5): amended, on 1 April 2016, by [section 6(4)](../2016/10-holidays-amendment-act-2016.md#DLM6773814) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 76(5A): inserted, on 1 April 2016, by [section 6(5)](../2016/10-holidays-amendment-act-2016.md#DLM6773814) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 76(6)(b): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
+
+</details>
+
+<a id="DLM6805604"></a>
+
+#### 76A Matters Authority to have regard to in determining amount of penalty
+
+In determining an appropriate penalty under [section 76](#DLM237184), the Authority or the court (as the case may be) must have regard to all relevant matters, including—
+
+- (a) the purpose stated in [section 3](#DLM236393) and, to the extent relevant, the object stated in [section 3](../2000/24-employment-relations-act-2000.md#DLM5198917) of the Employment Relations Act 2000; and
+- (b) the matters referred to in [section 133A(b) to (g)](../2000/24-employment-relations-act-2000.md#DLM6803043) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 76A: inserted, on 1 April 2016, by [section 7](../2016/10-holidays-amendment-act-2016.md#DLM6773816) of the Holidays Amendment Act 2016 (2016 No 10).
+
+</details>
+
+<a id="DLM6805605"></a>
+
+#### 76B Chief executive or Labour Inspector may enforce payment of penalty
+
+The chief executive or a Labour Inspector may recover in a District Court as a debt due to the Crown any penalty ordered by the Authority or the court under [section 76](#DLM237184) to be paid to the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Section 76B: inserted, on 1 April 2016, by [section 7](../2016/10-holidays-amendment-act-2016.md#DLM6773816) of the Holidays Amendment Act 2016 (2016 No 10).
 
 </details>
 
@@ -1828,6 +1883,29 @@ An employee is not entitled to be paid for any sick leave that has not been take
 (4) An action initiated or taken under this Act by a Labour Inspector may be completed by another Labour Inspector.
 
 1981 No 15 s 35
+
+<a id="DLM6805606"></a>
+
+#### 77A Proceedings by Labour Inspector or employee to recover arrears of pay from person involved in failure to comply
+
+(1) A Labour Inspector or an employee may recover from a person who is not the employee’s employer any unpaid holiday pay or leave pay that the employee is entitled to if—
+
+- (a) the employee is entitled to unpaid holiday pay or leave pay under this Act; and
+- (b) the holiday pay or leave pay is unpaid due to non-compliance with this Act; and
+- (c) the person from whom the pay is sought to be recovered is a person involved in the non-compliance.
+
+(2) However, unpaid holiday pay or leave pay may be recovered under subsection (1) only,—
+
+- (a) in the case of recovery by an employee, with the prior leave of the Authority or court; and
+- (b) to the extent that the employee’s employer is unable to pay the holiday pay or leave pay.
+
+(3) For the purposes of subsection (1), a person is **involved in the non-compliance** if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 77A: inserted, on 1 April 2016, by [section 8](../2016/10-holidays-amendment-act-2016.md#DLM6773819) of the Holidays Amendment Act 2016 (2016 No 10).
+
+</details>
 
 <a id="DLM237186"></a>
 
@@ -1858,13 +1936,13 @@ Before making a determination under this Act, a Labour Inspector must—
 
 #### 81 Holiday and leave record
 
-(1) An employer must keep a holiday and leave record that complies with this section.
+(1) *\[Repealed\]*
 
-(2) The holiday and leave record must contain the following information for each employee:
+(2) An employer must at all times keep a holiday and leave record showing, in the case of each employee employed by the employer, the following information:
 
 - (a) the name of the employee:
 - (b) the date on which the employee’s employment commenced:
-- (c) the days on which the employee actually works, if the information is relevant to the calculation of entitlements or payment for entitlements under this Act:
+- (c) the number of hours worked each day in a pay period and the pay for those hours:
 - (d) the employee’s current entitlement to annual holidays:
 - (e) the date on which the employee last became entitled to annual holidays:
 - (f) the employee’s current entitlement to sick leave:
@@ -1888,6 +1966,16 @@ Before making a determination under this Act, a Labour Inspector must—
 - (a) in written form; or
 - (b) in a form or in a manner that allows the information in the record to be easily accessed and converted into written form.
 
+(3A) If an employee’s number of hours worked each day in a pay period and the pay for those hours are agreed and the employee works those hours (the **usual hours**), it is sufficient compliance with subsection (2)(c) if those usual hours and pay are stated in—
+
+- (a) the employee’s wages and time record kept under [section 130](../2000/24-employment-relations-act-2000.md#DLM60375) of the Employment Relations Act 2000; or
+- (b) the employee’s employment agreement; or
+- (c) a roster or any other document or record used in the normal course of the employee’s employment.
+
+(3B) In subsection (3A), the **usual hours** of an employee who is remunerated by way of salary include any additional hours worked by the employee in accordance with the employee’s employment agreement.
+
+(3C) Despite subsection (3B), the employer must record any additional hours worked that need to be recorded to enable the employer to comply with the employer’s general obligation under [section 4B(1)](../2000/24-employment-relations-act-2000.md#DLM6802603) of the Employment Relations Act 2000.
+
 (4) Information entered in the holiday and leave record must be kept for not less than 6 years after the date on which the information is entered.
 
 (5) The holiday and leave record may be kept so as to form part of the wages and time record required to be kept under [section 130](../2000/24-employment-relations-act-2000.md#DLM60375) of the Employment Relations Act 2000.
@@ -1896,9 +1984,15 @@ Before making a determination under this Act, a Labour Inspector must—
 
 <details><summary>Amendment history</summary>
 
+- Section 81(1): repealed, on 1 April 2016, by [section 9(1)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 81(2): amended, on 1 April 2016, by [section 9(2)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 81(2)(c): replaced, on 1 April 2016, by [section 9(3)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
 - Section 81(2)(ha): inserted, on 1 April 2011, by [section 16(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 81(2)(hb): inserted, on 1 April 2011, by [section 16(1)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
 - Section 81(2)(ja): inserted, on 1 April 2011, by [section 16(2)](../2010/126-holidays-amendment-act-2010.md#DLM3172353) of the Holidays Amendment Act 2010 (2010 No 126).
+- Section 81(3A): inserted, on 1 April 2016, by [section 9(4)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 81(3B): inserted, on 1 April 2016, by [section 9(4)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
+- Section 81(3C): inserted, on 1 April 2016, by [section 9(4)](../2016/10-holidays-amendment-act-2016.md#DLM6773822) of the Holidays Amendment Act 2016 (2016 No 10).
 
 </details>
 
@@ -1929,7 +2023,7 @@ Before making a determination under this Act, a Labour Inspector must—
 
 (2) To avoid doubt, for the purposes of subsection (1), an action before the Authority includes the determination of an objection to—
 
-- (a) an improvement notice issued under section 223D of the Employment Relations Act 2000 that relates to holiday pay; or
+- (a) an improvement notice issued under [section 223D](../2000/24-employment-relations-act-2000.md#DLM3641367) of the Employment Relations Act 2000 that relates to holiday pay; or
 - (b) a demand notice served under [section 224](../2000/24-employment-relations-act-2000.md#DLM61448) of the Employment Relations Act 2000 that relates to holiday pay.
 
 (3) If, after hearing the evidence, the Authority is satisfied that the employer failed to comply with [section 81](#DLM237190) or [section 82](#DLM237191) and that the failure prevented the claimant from bringing an accurate claim, the Authority may make a finding to that effect.
@@ -2039,6 +2133,30 @@ Any holiday to which an employee had, before the commencement of this section, b
 (1) The enactments specified in [Schedule 2](#DLM237511) are repealed.
 
 (2) The enactments specified in [Schedule 3](#DLM237523) are amended in the manner indicated in that schedule.
+
+<a id="DLM6805612"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to this Act on or after 1 April 2016
+
+[s 5A](#DLM6805602)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2016, by [section 10](../2016/10-holidays-amendment-act-2016.md#DLM6773825) of the Holidays Amendment Act 2016 (2016 No 10).
+
+</details>
+
+<a id="DLM6805610"></a>
+
+#### 1 Interpretation
+
+In this schedule, 2016 Act means the [Holidays Amendment Act 2016](../2016/10-holidays-amendment-act-2016.md#DLM6773804).
+
+<a id="DLM6805611"></a>
+
+#### 2 Application, savings, and transitional provisions arising from 2016 Act
+
+The amendments made by the 2016 Act do not apply to conduct that occurred before the commencement of that Act.
 
 <a id="DLM237503"></a>
 
@@ -2283,6 +2401,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Holidays Amendment Act 2016](../2016/10-holidays-amendment-act-2016.md#DLM6773804) (2016 No 10)
 
 Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 32(2)](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601011)
 
