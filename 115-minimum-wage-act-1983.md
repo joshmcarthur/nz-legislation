@@ -9,9 +9,9 @@ assent: "1983-12-16"
 
 # Minimum Wage Act 1983
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1983/115-minimum-wage-act-1983.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1983/115-minimum-wage-act-1983.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1983/115-minimum-wage-act-1983.md) · [Official version](https://www.legislation.govt.nz/act/public/1983/115/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2016
+**Version as at:** 1 April 2016
 
 **Assent:** 16 December 1983
 
@@ -58,6 +58,18 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 2: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+
+</details>
+
+<a id="DLM6804610"></a>
+
+#### 2A Provisions affecting application of amendments to this Act
+
+[Schedule 1AA](#DLM6804615) contains application, savings, and transitional provisions relating to amendments made to this Act on or after 1 April 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 1 April 2016, by [section 4](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773435) of the Minimum Wage Amendment Act 2016 (2016 No 11).
 
 </details>
 
@@ -251,32 +263,13 @@ Notwithstanding anything to the contrary in any enactment, award, collective agr
 
 #### 8A Wages and time records
 
-(1) Every employer who employs any worker whose wages or rates of wages are prescribed or paid pursuant to this Act shall keep a record (called the wages and time record) showing, in the case of each such worker,—
-
-- (a) the name of the worker:
-- (b) the worker's age, if under 20 years of age:
-- (c) the worker's postal address:
-- (d) the kind of work on which the worker is usually employed:
-- (e) the contract of service under which the worker is employed:
-- (f) the classification or designation of the worker according to which the worker is paid:
-- (g) the hours between which the worker is employed on each day, and the days of the worker's employment during each week:
-- (h) the wages paid to the worker each week and the method of calculation:
-- (i) such other particulars as are prescribed.
-
-(2) Every employer shall, upon request made at any reasonable time by a Labour Inspector, produce forthwith for inspection by that Labour Inspector every wages and time record that is, or at any time during the preceding 6 years was, in use under this Act in respect of any worker employed by that employer at any time in those 6 years.
-
-(3) Where an employer keeps a wages and time record in accordance with the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316), the employer is not required to keep a wages and time record under this Act in respect of the same matters.
-
 <details><summary>Amendment history</summary>
 
-- Section 8A: inserted, on 1 August 1987, by section 5 of the Minimum Wage Amendment Act 1987 (1987 No 83).
-- Section 8A(1)(e): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(1)(f): substituted, on 15 May 1991, by section 5(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(2): amended, on 15 May 1991, by section 5(2)(a) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(2): amended, on 15 May 1991, by section 5(2)(b) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 8A(3): substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 8A: repealed, on 1 April 2016, by [section 5](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773437) of the Minimum Wage Amendment Act 2016 (2016 No 11).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM74433"></a>
 
@@ -338,13 +331,23 @@ This Act shall not apply to—
 
 <a id="DLM74447"></a>
 
-#### 10 Penalties and jurisdiction
+#### 10 Penalties
 
-Every person who makes default in the full payment of any wages payable by that person under this Act and every person who fails to otherwise comply with the requirements of this Act is liable to a penalty recoverable by a Labour Inspector, and imposed by the Employment Relations Authority, under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+(1) The persons specified in subsection (2) are liable to a penalty imposed by the Employment Relations Authority under the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316).
+
+(2) The persons are—
+
+- (a) every person who makes default in the full payment of any wages payable by that person under this Act:
+- (b) every person who is involved in that default:
+- (c) every person who fails otherwise to comply with the requirements of this Act.
+
+(3) A worker or a Labour Inspector may recover a penalty under subsection (1), but the worker may recover a penalty only in relation to his or her employer.
+
+(4) For the purposes of subsection (2), a person is **involved in a default** if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: substituted, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 10: replaced, on 1 April 2016, by [section 6](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773438) of the Minimum Wage Amendment Act 2016 (2016 No 11).
 
 </details>
 
@@ -352,12 +355,46 @@ Every person who makes default in the full payment of any wages payable by that 
 
 #### 11 Recovery of wages
 
-Without affecting any other remedies for the recovery of wages or other money payable by an employer to any worker whose wages are prescribed under this Act, where there has been any default in payment of any such wages or other money or where any payment of any such wages or other money has been made at a rate lower than that prescribed under this Act or otherwise legally payable to the worker, the whole or any part, as the case may require, of any such wages or other money may be recovered by the worker or by a Labour Inspector to the use of the worker by action commenced in the Employment Relations Authority in the same manner as an action under [section 131](../2000/24-employment-relations-act-2000.md#DLM60376) of the Employment Relations Act 2000, notwithstanding the acceptance by the worker of any payment at a lower rate or any express or implied agreement to the contrary, and subsection (2) of that section shall apply accordingly.
+(1) This section applies where, in relation to wages or other money payable by an employer to a worker whose wages are prescribed under this Act,—
+
+- (a) there has been a default in payment; or
+- (b) payment has been made at a lower rate than that prescribed under this Act or otherwise legally payable to the worker.
+
+(2) The whole or any part of wages or other money referred to in subsection (1)(a) or (b) may be recovered by the worker or by a Labour Inspector on behalf of the worker by action commenced in the Employment Relations Authority in the same manner as an action under [section 131](../2000/24-employment-relations-act-2000.md#DLM60376) of the Employment Relations Act 2000, and subsection (2) of that section applies accordingly.
+
+(3) Subsection (2) applies despite—
+
+- (a) acceptance by the worker of payment at the lower rate; or
+- (b) any express or implied agreement to the contrary.
+
+(4) This section does not affect any other remedies for the recovery of wages or other money payable by an employer to any worker whose wages are prescribed under this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 11: substituted, on 15 May 1991, by section 8(1) of the Minimum Wage Amendment Act 1991 (1991 No 27).
-- Section 11: amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
+- Section 11: replaced, on 1 April 2016, by [section 7](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773441) of the Minimum Wage Amendment Act 2016 (2016 No 11).
+
+</details>
+
+<a id="DLM6804613"></a>
+
+#### 11AA Proceedings by Labour Inspector or worker to recover arrears of wages from person involved in failure to comply
+
+(1) A Labour Inspector or a worker may recover from a person who is not the worker’s employer any unpaid wages that the worker is entitled to if—
+
+- (a) the worker is entitled to the wages under this Act; and
+- (b) the wages are unpaid due to non-compliance with this Act; and
+- (c) the person from whom the wages are sought to be recovered is a person involved in the non-compliance.
+
+(2) However, unpaid wages may be recovered under subsection (1) only,—
+
+- (a) in the case of recovery by a worker, with the prior leave of the Authority or court; and
+- (b) to the extent that the worker’s employer is unable to pay the wages.
+
+(3) For the purposes of subsection (1), a person is **involved in the non-compliance** if the person would be treated as a person involved in a breach within the meaning of [section 142W](../2000/24-employment-relations-act-2000.md#DLM6803099) of the Employment Relations Act 2000.
+
+<details><summary>Amendment history</summary>
+
+- Section 11AA: inserted, on 1 April 2016, by [section 8](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773443) of the Minimum Wage Amendment Act 2016 (2016 No 11).
 
 </details>
 
@@ -407,11 +444,35 @@ Nothing in this Act reduces or authorises any employer to reduce the wages being
 
 #### 14 Repeals
 
-The enactments specified in the [Schedule](#DLM74465) are hereby repealed.
+The enactments specified in [Schedule 1](#DLM74465) are hereby repealed.
+
+<a id="DLM6804615"></a>
+
+## Schedule 1AA Application, savings, and transitional provisions relating to amendments made to this Act on or after 1 April 2016
+
+[s 2A](#DLM6804610)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 1 April 2016, by [section 9](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773446) of the Minimum Wage Amendment Act 2016 (2016 No 11).
+
+</details>
+
+<a id="DLM6804616"></a>
+
+#### 1 Interpretation
+
+In this schedule, 2016 Act means the [Minimum Wage Amendment Act 2016](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773429).
+
+<a id="DLM6804617"></a>
+
+#### 2 Application, savings, and transitional provisions arising from 2016 Act
+
+The amendments made by the 2016 Act do not apply to conduct that occurred before the commencement of that Act.
 
 <a id="DLM74465"></a>
 
-## Schedule Enactments repealed
+## Schedule 1 Enactments repealed
 
 [s 14](#DLM74464)
 
@@ -512,6 +573,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Minimum Wage Amendment Act 2016](../2016/11-minimum-wage-amendment-act-2016.md#DLM6773429) (2016 No 11)
 
 Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 30](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601008)
 
