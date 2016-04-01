@@ -10,9 +10,9 @@ gazetted: "1998-09-17"
 
 # Social Security (Exemptions under Section 105) Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2015-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/270/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 15 July 2015
+**Version as at:** 1 April 2016
 
 **Former title:** Social Security (Reciprocal Obligations: Exemptions and Deferrals) Regulations 1998
 
@@ -217,7 +217,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
   - (i) the person is actively engaged in teaching the person's dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
   - (ii) it would be unreasonable to expect the child to attend school because of the family's circumstances; or
 - (d) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
-  - (i) is aged less than 5 years; and
+  - (i) is aged less than 3 years; and
   - (ii) is not a dependent child of that person; or
 - (e) the person is—
   - (i) at least 27 weeks pregnant; or
@@ -244,7 +244,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 5(2)(a)(iii): amended, on 27 September 2010, by [regulation 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 5(2)(caa): inserted, on 15 July 2013, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 5(2)(c): substituted, on 27 September 2010, by [regulation 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
-- Regulation 5(2)(d)(i): amended, on 15 October 2012, by [regulation 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
+- Regulation 5(2)(d)(i): amended, on 1 April 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/50-social-security-exemptions-under-section-105-amendment-regulations-2016.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2016 (LI 2016/50).
 - Regulation 5(2)(d)(ii): amended, on 8 December 2003, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/311-social-security-exemptions-under-section-105-amendment-regulations-2003.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2003 (SR 2003/311).
 - Regulation 5(2)(e): substituted, on 27 September 2010, by [regulation 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
 - Regulation 5(2)(f): revoked, on 27 September 2010, by [regulation 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/260-social-security-exemptions-under-section-105-amendment-regulations-2010.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2010 (SR 2010/260).
@@ -272,7 +272,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
   - (i) the person is actively engaged in teaching the person's dependent child or foster child who is aged 5 years or is exempt from enrolment in school under an exemption granted under [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or [22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989; and
   - (ii) it would be unreasonable to expect the child to attend school because of the family's circumstances; or
 - (d) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
-  - (i) is aged less than 5 years; and
+  - (i) is aged less than 3 years; and
   - (ii) is not a dependent child of that person.
 - (e) *\[Revoked\]*
 
@@ -292,6 +292,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 6(2)(a): replaced, on 15 July 2013, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 6(2)(b): revoked, on 15 October 2012, by [regulation 8(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
 - Regulation 6(2)(d): replaced, on 15 July 2013, by [regulation 8(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
+- Regulation 6(2)(d)(i): amended, on 1 April 2016, by [regulation 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/50-social-security-exemptions-under-section-105-amendment-regulations-2016.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2016 (LI 2016/50).
 - Regulation 6(2)(e): revoked, on 15 July 2013, by [regulation 8(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 6(4): revoked, on 15 July 2014, by [regulation 8(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 
@@ -314,7 +315,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - (b) the person is engaged in study of a kind approved by the chief executive, and was so engaged when he or she became subject to the work test; or
 - (ba) the person is engaged in full-time study of a kind approved by the chief executive; or
 - (c) the person has primary responsibility for the day-to-day care of a child, other than on a temporary basis, and the child—
-  - (i) is aged less than 5 years; and
+  - (i) is aged less than 3 years; and
   - (ii) is not a dependent child of that person.
 
 <details><summary>Amendment history</summary>
@@ -328,7 +329,7 @@ Pursuant to [sections 123D](https://github.com/joshmcarthur/nz-legislation/blob/
 - Regulation 7(2)(b): amended, on 2 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105)
 - Regulation 7(2)(ba): inserted, on 15 July 2013, by [regulation 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2013 (SR 2013/250).
 - Regulation 7(2)(c): added, on 2 May 2011, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/105-social-security-exemptions-under-section-105-amendment-regulations-2011.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2011 (SR 2011/105).
-- Regulation 7(2)(c)(i): amended, on 15 October 2012, by [regulation 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/268-social-security-exemptions-under-section-105-amendment-regulations-no-2-2012.md) of the Social Security (Exemptions under Section 105) Amendment Regulations (No 2) 2012 (SR 2012/268).
+- Regulation 7(2)(c)(i): amended, on 1 April 2016, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/50-social-security-exemptions-under-section-105-amendment-regulations-2016.md) of the Social Security (Exemptions under Section 105) Amendment Regulations 2016 (LI 2016/50).
 
 </details>
 
@@ -443,6 +444,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Exemptions under Section 105) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/50-social-security-exemptions-under-section-105-amendment-regulations-2016.md) (LI 2016/50)
 
 [Social Security (Exemptions under Section 105) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/250-social-security-exemptions-under-section-105-amendment-regulations-2013.md) (SR 2013/250)
 
