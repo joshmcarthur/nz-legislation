@@ -9,15 +9,15 @@ assent: "2011-10-17"
 
 # Sleepover Wages (Settlement) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/98-sleepover-wages-settlement-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/98-sleepover-wages-settlement-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/98/en/2013-08-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/98-sleepover-wages-settlement-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/98-sleepover-wages-settlement-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/98/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 August 2013
+**Version as at:** 1 April 2016
 
 **Assent:** 17 October 2011
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -478,7 +478,13 @@ An Order in Council made under [section 24](#DLM4047707) is a legislative instru
 
 (3) Despite subsection (2)(a), [section 148A(2)](../2000/24-employment-relations-act-2000.md#DLM3640697) of the Employment Relations Act 2000 does not apply in relation to any agreed terms of settlement in which a party agrees to forgo all, or part, of that party's minimum entitlements to the extent permitted by this Act.
 
-(4) In subsection (3), **minimum entitlements** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000.
+(4) In subsection (3), **minimum entitlements** means wages or holiday pay or other money payable by the employer to the employee under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386) or the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092).
+
+<details><summary>Amendment history</summary>
+
+- Section 30(4): amended, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 <a id="DLM4047716"></a>
 
@@ -500,7 +506,18 @@ An Order in Council made under [section 24](#DLM4047707) is a legislative instru
 
 #### 32 Enforcement of orders and judgments
 
-An order made or judgment given by the Employment Relations Authority or the Employment Court under [section 31](#DLM4047716) may be filed in any District Court and is then enforceable in the same manner as an order made or judgment given by the District Court.
+(1) An order made or judgment given by the Employment Relations Authority or the Employment Court under [section 31](#DLM4047716) may be filed in any District Court and is then enforceable in the same manner as an order made or judgment given by the District Court.
+
+(2) To avoid doubt, an order imposing a fine is enforceable under [Part 3](../1957/87-summary-proceedings-act-1957.md#DLM311863) of the Summary Proceedings Act 1957.
+
+(3) In an order imposing a fine under [section 140(6)](../2000/24-employment-relations-act-2000.md#DLM60397) of the Employment Relations Act 2000, the order may direct that the whole or any part of the fine must be paid to the employee concerned.
+
+<details><summary>Amendment history</summary>
+
+- Section 32(2): inserted, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 32(3): inserted, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 ### Enforcement of obligations under Act
 
@@ -512,8 +529,14 @@ An order made or judgment given by the Employment Relations Authority or the Emp
 
 (2) For the purposes of subsection (1), the following provisions of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) apply, with any necessary modifications, in relation to a penalty imposed under that subsection:
 
-- (a) [section 135](../2000/24-employment-relations-act-2000.md#DLM60382) (which relates to the amount and recovery of penalties):
+- (a) [section 135](../2000/24-employment-relations-act-2000.md#DLM60382) (which relates to the amount and recovery of penalties) and [section 135A](../2000/24-employment-relations-act-2000.md#DLM6803048) (which relates to the Chief Executive or a Labour Inspector enforcing payment of a penalty):
 - (b) [sections 137 to 140](../2000/24-employment-relations-act-2000.md#DLM60387) (which relate to compliance orders made by the Employment Relations Authority or the Employment Court).
+
+<details><summary>Amendment history</summary>
+
+- Section 33(2)(a): amended, on 1 April 2016, by [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246) of the Employment Relations Amendment Act 2016 (2016 No 9).
+
+</details>
 
 ### Savings
 
@@ -531,12 +554,14 @@ This is a reprint of the Sleepover Wages (Settlement) Act 2011 that incorporates
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
