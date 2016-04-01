@@ -10,9 +10,9 @@ gazetted: "2002-04-18"
 
 # Parental Leave and Employment Protection Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/98/en/2015-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/98-parental-leave-and-employment-protection-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/98/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2015
+**Version as at:** 1 April 2016
 
 Sian Elias, Administrator of the Government
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Parental Leave and Employment Protection Regulations 2002: revoked, on 1 April 2016, by [regulation 19](../2016/68-parental-leave-and-employment-protection-regulations-2016.md#DLM6781040) of the Parental Leave and Employment Protection Regulations 2016 (LI 2016/68).
+
+</details>
 
 Pursuant to [section 73](../../../act/public/1987/129-parental-leave-and-employment-protection-act-1987.md#DLM121784) of the Parental Leave and Employment Protection Act 1987 and to [section 237](../../../act/public/2000/24-employment-relations-act-2000.md#DLM61481) of the Employment Relations Act 2000, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Labour (made after consultation with the persons or organisations that the Minister considered appropriate), makes the following regulations.
 
@@ -890,13 +896,15 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Parental Leave and Employment Protection Regulations 2016 (LI 2016/68): [regulation 19](../2016/68-parental-leave-and-employment-protection-regulations-2016.md#DLM6781040)
+
 Parental Leave and Employment Protection Amendment Act 2014 (2014 No 27): [section 18](../../../act/public/2014/27-parental-leave-and-employment-protection-amendment-act-2014.md#DLM6107734)
 
 [Parental Leave and Employment Protection Amendment Regulations 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/98-parental-leave-and-employment-protection-amendment-regulations-2010.md) (SR 2010/98)
 
 Income Tax Act 2007 (2007 No 97): [section ZA 2(1)](../../../act/public/2007/97-income-tax-act-2007.md#DLM1523176)
 
-Parental Leave and Employment Protection Amendment Regulations 2006 (SR 2006/131)
+[Parental Leave and Employment Protection Amendment Regulations 2006](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/131-parental-leave-and-employment-protection-amendment-regulations-2006.md) (SR 2006/131)
 
 Relationships (Statutory References) Act 2005 (2005 No 3): [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004)
 
