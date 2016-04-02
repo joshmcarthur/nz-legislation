@@ -9,15 +9,15 @@ assent: "1995-09-25"
 
 # Radio New Zealand Act 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/52-radio-new-zealand-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/52/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/52-radio-new-zealand-act-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1995/52-radio-new-zealand-act-1995.md) · [Official version](https://www.legislation.govt.nz/act/public/1995/52/en/2016-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 2 April 2016
 
 **Assent:** 25 September 1995
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -45,7 +45,7 @@ An Act to facilitate the restructuring of Radio New Zealand Limited
 
 In this Act, unless the context otherwise requires,—
 
-**Charter** means the Charter of the public radio company as expressed in [section 7](#DLM368613)
+**Charter** means the Charter of the public radio company as expressed in [section 8](#DLM368621)
 
 **constitution** means the constitution (within the meaning of the [Companies Act 1993](../1993/105-companies-act-1993.md#DLM319569)) of the public radio company
 
@@ -65,6 +65,7 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **Charter**: amended, on 2 April 2016, by [section 5(1)](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889205) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
 - Section 2 **constitution**: replaced, on 5 December 2013, by [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822) of the Companies Amendment Act 2013 (2013 No 111).
 - Section 2 **Crown entity subsidiary**: inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 2 **Crown entity subsidiary**: amended, on 18 July 2013, by [section 42](../2013/51-crown-entities-amendment-act-2013.md#DLM5326977) of the Crown Entities Amendment Act 2013 (2013 No 51).
@@ -127,63 +128,164 @@ This Act binds the Crown.
 
 <a id="DLM368613"></a>
 
-#### 7 Charter
+#### 7 Public radio company to give effect to Charter
 
-(1) The functions of the public radio company shall be to provide innovative, comprehensive, and independent broadcasting services of a high standard and, without limiting the generality of the foregoing, to provide—
-
-- (a) programmes which contribute towards intellectual, scientific, and cultural, spiritual, and ethical development, promote informed debate, and stimulate critical thought; and
-- (b) a range of New Zealand programmes, including information, special interest, and entertainment programmes, and programmes which reflect New Zealand's cultural diversity, including Maori language and culture; and
-- (c) programmes which provide for varied interests and a full range of age groups within the community, including information, educational, special interest, and entertainment programmes; and
-- (d) programmes which encourage and promote the musical, dramatic, and other performing arts, including programmes featuring New Zealand and international composers, performers, and artists; and
-- (e) a nationwide service providing programming of the highest quality to as many New Zealanders as possible, thereby engendering a sense of citizenship and national identity; and
-- (f) comprehensive, independent, impartial, and balanced national news services and current affairs, including items with a regional perspective; and
-- (g) comprehensive, independent, impartial and balanced international news services and current affairs; and
-- (ga) an international radio service to the South Pacific (**Radio New Zealand International**), which may include a range of programmes in English and Pacific languages; and
-- (h) archiving of programmes which are likely to be of historical interest in New Zealand.
-
-(2) In providing broadcasting services, the public radio company shall take account of—
-
-- (a) recognised standards of excellence; and
-- (b) its responsibility as the provider of an independent national broadcasting service to provide a balance between programmes of wide appeal and programmes of interest to minority audiences; and
-- (c) the broadcasting services provided by other broadcasters; and
-- (d) surveys, commissioned annually, of persons who are members of its current audiences to establish whether those members consider that the quality and quantity of its services are being maintained in accordance with subsection (1); and
-- (e) surveys, commissioned from time to time, of persons who are not members of its current audiences.
-
-(2A) The public radio company must, as part of its annual report, inform the shareholding Ministers of—
-
-- (a) the objectives and results of the annual surveys of its current audiences under subsection (2)(d); and
-- (b) the objectives and results of any surveys of people not in its current audiences under subsection (2)(e); and
-- (c) the measures, if any, it has taken in response to those results.
-
-(3) Subsections (1) and (2) constitute the Charter of the public radio company.
-
-(4) The Charter shall be reviewed by the House of Representatives at 5-yearly intervals.
+The public radio company must give effect to its Charter.
 
 <details><summary>Amendment history</summary>
 
-- Section 7(1)(a): amended, on 1 July 2004, by [section 3(1)](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242331) of the Radio New Zealand Amendment Act 2004 (2004 No 18).
-- Section 7(1)(c): amended, on 1 July 2004, by [section 3(2)](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242331) of the Radio New Zealand Amendment Act 2004 (2004 No 18).
-- Section 7(1)(ga): inserted, on 1 July 2004, by [section 3(3)](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242331) of the Radio New Zealand Amendment Act 2004 (2004 No 18).
-- Section 7(2)(d): substituted, on 1 July 2004, by [section 3(4)](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242331) of the Radio New Zealand Amendment Act 2004 (2004 No 18).
-- Section 7(2)(e): added, on 1 July 2004, by [section 3(4)](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242331) of the Radio New Zealand Amendment Act 2004 (2004 No 18).
-- Section 7(2A): inserted, on 1 July 2004, by [section 3(5)](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242331) of the Radio New Zealand Amendment Act 2004 (2004 No 18).
+- Section 7: replaced, on 2 April 2016, by [section 4](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889203) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
 
 </details>
 
 <a id="DLM368621"></a>
 
-#### 8 Principles of operation
+#### 8 Charter
 
-(1) The public radio company shall, in fulfilling its Charter, exhibit a sense of social responsibility by having regard to the interests of the community in which it operates and by endeavouring to accommodate or encourage those interests when able to do so.
+The Charter of the public radio company is as follows:
 
-(2) The public radio company shall, in fulfilling its Charter, operate in a financially responsible manner so that it maintains its financial viability.
+**Purpose**
 
-(3) For the purposes of subsection (2), the public radio company is financially viable if—
+(1) As an independent public service broadcaster, the public radio company's purpose is to serve the public interest.
 
-- (a) the activities of the company generate, on the basis of generally accepted accounting principles, an adequate rate of return on shareholders' funds; and
-- (b) the company is operating as a successful going concern.
+(2) Freedom of thought and expression are foundations of democratic society and the public radio company as a public service broadcaster plays an essential role in exercising these freedoms.
 
-1992 No 47 [s 5](../1992/47-crown-research-institutes-act-1992.md#DLM265144)
+(3) The public radio company fosters a sense of national identity by contributing to tolerance and understanding, reflecting and promoting ethnic, cultural, and artistic diversity and expression.
+
+(4) The public radio company provides reliable, independent, and freely accessible news and information.
+
+**Delivery**
+
+(5) In achieving its purpose, the public radio company must endeavour to provide services of the highest quality, which—
+
+- (a) are predominantly and distinctively of New Zealand:
+- (b) inform, entertain, and enlighten the people of New Zealand:
+- (c) are challenging, innovative, and engaging:
+- (d) foster critical thought, and informed and wide-ranging debate:
+- (e) stimulate, support, and reflect the diversity of cultural expression, including drama, comedy, literature, and the performing arts:
+- (f) stimulate, support, and reflect a wide range of music, including New Zealand composition and performance:
+- (g) reflect New Zealand’s cultural identity, including Māori language and culture:
+- (h) provide awareness of the world and of New Zealand’s place in it:
+- (i) provide comprehensive, independent, accurate, impartial, and balanced regional, national, and international news and current affairs:
+- (j) provide programmes which balance special interest with those of wide appeal, recognising the interests of all age groups:
+- (k) contribute towards intellectual and spiritual development:
+- (l) include an international service to the South Pacific in both English and Pacific languages:
+- (m) take account of services provided by other broadcasters:
+- (n) take advantage of the most effective means of delivery:
+- (o) preserve and archive broadcasting material of historical interest.
+
+<details><summary>Amendment history</summary>
+
+- Section 8: replaced, on 2 April 2016, by [section 4](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889203) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
+
+</details>
+
+<a id="DLM6808755"></a>
+
+#### 8A Principles of operation
+
+(1) The public radio company must, in fulfilling its Charter, exhibit a sense of social responsibility by—
+
+- (a) having regard to the interests of the community in which it operates; and
+- (b) endeavouring to accommodate or encourage those interests when able to do so.
+
+(2) The public radio company must, in fulfilling its Charter, ensure that it is not influenced by the commercial interests of other parties.
+
+(3) The public radio company must, in fulfilling its Charter, ensure that it operates in a financially responsible manner and, for this purpose, that it—
+
+- (a) prudently manages its assets and liabilities; and
+- (b) endeavours to ensure—
+  - (i) its long-term financial viability; and
+  - (ii) that it acts as a successful going concern.
+
+<details><summary>Amendment history</summary>
+
+- Section 8A: inserted, on 2 April 2016, by [section 4](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889203) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
+
+</details>
+
+<a id="DLM6808757"></a>
+
+#### 8B Commercial-free broadcasting
+
+(1) The public radio company must, in fulfilling its Charter, provide its services in a commercial-free manner.
+
+(2) Subsection (1) is subject to subsection (3).
+
+(3) The public radio company may provide 1 or more of the services specified in subsection (4), if the provision of the service or services—
+
+- (a) is consistent with its role as a public broadcaster; and
+- (b) does not impact adversely on the provision of its services under its Charter; and
+- (c) is a fair and appropriate use of public funds.
+
+(4) Subsection (3) applies to the following:
+
+- (a) providing media services to countries outside New Zealand, other than Radio New Zealand International or any radio services that might replace, in whole or in part, Radio New Zealand International:
+- (b) authorising other providers of media services (whether by sale or licensing) to broadcast or publish content that has already been broadcast or published in a commercial-free manner by the public radio company:
+- (c) arranging for providers of delivery platforms to provide access to live broadcasts of the content of the public radio company, but only if—
+  - (i) the content is free to access on the public radio company’s services; and
+  - (ii) the content is commercial-free, whether or not the delivery platforms are free to access; and
+  - (iii) any advertising or sponsorship on the delivery platforms is not expressly or impliedly presented as advertising or sponsorship carried or endorsed by the public radio company (other than announcements of the public radio company’s own services).
+
+(5) In this section,—
+
+**commercial-free**
+
+- (a) means—
+  - (i) free to access; and
+  - (ii) without advertising and sponsorship; but
+- (b) to avoid doubt, does not include announcements by the public radio company of its own services
+
+**delivery platform**—
+
+- (a) means any method of transmitting audio, visual, or audiovisual content; and
+- (b) includes (but is not limited to) Internet sites, applications, and software.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 2 April 2016, by [section 4](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889203) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
+
+</details>
+
+<a id="DLM6808771"></a>
+
+#### 8C Review of Charter
+
+(1) The House of Representatives must periodically review the Charter.
+
+(2) The first review must be undertaken and completed as soon as practicable after 5 years after the commencement of the [Radio New Zealand Amendment Act 2016](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1102000).
+
+(3) A subsequent review must be undertaken and completed as soon as practicable after the fifth anniversary of the later of the dates specified in subsection (4).
+
+(4) For the purposes of subsection (3), the dates are—
+
+- (a) the date on which the select committee that reviews the Charter presents its report to the House of Representatives:
+- (b) the date on which any subsequent legislation that amends the Charter comes into force.
+
+<details><summary>Amendment history</summary>
+
+- Section 8C: inserted, on 2 April 2016, by [section 4](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889203) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
+
+</details>
+
+<a id="DLM6808773"></a>
+
+#### 8D Reporting
+
+(1) The public radio company must include in its annual report required by [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 an assessment of the extent to which its performance fulfils its Charter.
+
+(2) In making the assessment, the public radio company must take into account—
+
+- (a) research relating to a representative selection of members of the public (including persons who are not members of its current audience); and
+- (b) the measures, if any, it has taken as a result of the research.
+
+(3) For the purposes of subsection (2)(a), the public radio company must undertake or obtain the research on a regular basis, but at least once a year.
+
+<details><summary>Amendment history</summary>
+
+- Section 8D: inserted, on 2 April 2016, by [section 4](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889203) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
+
+</details>
 
 <a id="DLM368622"></a>
 
@@ -217,7 +319,7 @@ This Act binds the Crown.
 
 (1) *\[Repealed\]*
 
-(2) The shareholding Ministers shall exercise or perform the powers, duties, and functions conferred or imposed on them with respect to the public radio company in a manner that is consistent with the Charter of the company and the principles of operation of the company (as expressed in [section 8](#DLM368621)).
+(2) The shareholding Ministers shall exercise or perform the powers, duties, and functions conferred or imposed on them with respect to the public radio company in a manner that is consistent with the Charter of the company and with [sections 8A](#DLM6808755) and [8B](#DLM6808757).
 
 (3) The shareholding Ministers may, by written notice to the board of the public radio company, determine the amount of dividend payable by the public radio company to the Crown in respect of any financial year or years.
 
@@ -231,6 +333,7 @@ This Act binds the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 11(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2): amended, on 2 April 2016, by [section 5(2)](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889205) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
 - Section 11(3): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 11(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -311,13 +414,14 @@ This Act binds the Crown.
 
 (1) *\[Repealed\]*
 
-(2) The governors of the public radio company shall exercise or perform the powers, duties, and functions conferred or imposed on them with respect to the company in a manner that is consistent with the Charter of the company and the principles of operation of the company (as expressed in [section 8](#DLM368621)).
+(2) The governors of the public radio company shall exercise or perform the powers, duties, and functions conferred or imposed on them with respect to the company in a manner that is consistent with the Charter of the company and with [sections 8A](#DLM6808755) and [8B](#DLM6808757).
 
 1992 No 47 [s 7](../1992/47-crown-research-institutes-act-1992.md#DLM265150)
 
 <details><summary>Amendment history</summary>
 
 - Section 15(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 15(2): amended, on 2 April 2016, by [section 5(2)](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1889205) of the Radio New Zealand Amendment Act 2016 (2016 No 13).
 
 </details>
 
@@ -483,13 +587,15 @@ This is a reprint of the Radio New Zealand Act 1995 that incorporates all the am
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Radio New Zealand Amendment Act 2016](../2016/13-radio-new-zealand-amendment-act-2016.md#DLM1102000) (2016 No 13)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
@@ -498,7 +604,5 @@ Crown Entities Amendment Act 2013 (2013 No 51): [section 42](../2013/51-crown-en
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
 Crown Entities Act 2004 (2004 No 115): [section 200](../2004/115-crown-entities-act-2004.md#DLM331111)
-
-[Radio New Zealand Amendment Act 2004](../2004/18-radio-new-zealand-amendment-act-2004.md#DLM242325) (2004 No 18)
 
 [Radio New Zealand Act Commencement Order 1995](../../../secondary-legislation/pco-drafted/1995/226-radio-new-zealand-act-commencement-order-1995.md#DLM207104) (SR 1995/226)
