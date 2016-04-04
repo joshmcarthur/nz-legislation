@@ -9,9 +9,9 @@ assent: "1938-03-15"
 
 # Sharemilking Agreements Act 1937
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/37-share-milking-agreements-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/37/en/2012-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1937/37-share-milking-agreements-act-1937.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1937/37-share-milking-agreements-act-1937.md) · [Official version](https://www.legislation.govt.nz/act/public/1937/37/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2012
+**Version as at:** 4 April 2016
 
 **Assent:** 15 March 1938
 
@@ -1554,7 +1554,13 @@ The sharemilker is responsible during the term of this Agreement for paying the 
 
 #### 124
 
-The farm owner and the sharemilker acknowledge that safety in the workplace is a priority to both parties and that both parties will take all practicable measures to ensure safe working conditions and to comply with the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md). To this end, the parties agree to take all practicable steps to provide a safe working environment, and act in accordance with good practice and relevant standards set by the Department of Labour. If either of the parties brings people onto the farm, that party will be responsible for those person's safety.
+The farm owner and the sharemilker acknowledge that safety in the workplace is a priority to both parties and that both parties will take all practicable measures to ensure safe working conditions and to comply with the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602). To this end, the parties agree to take all practicable steps to provide a safe working environment, and act in accordance with good practice and relevant standards set by the Department of Labour. If either of the parties brings people onto the farm, that party will be responsible for those person's safety.
+
+<details><summary>Amendment history</summary>
+
+- Schedule clause 124: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM5080841"></a>
 
@@ -2150,6 +2156,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Sharemilking Agreements Order 2011 (2011 No 295): [clause 4](../../../secondary-legislation/pco-drafted/2011/295-sharemilking-agreements-order-2011.md#DLM3947708)
 
