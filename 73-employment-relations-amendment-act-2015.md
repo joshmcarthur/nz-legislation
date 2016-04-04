@@ -9,9 +9,9 @@ assent: "2015-09-04"
 
 # Employment Relations Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/73-employment-relations-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/73/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/73-employment-relations-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/73-employment-relations-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/73/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 4 April 2016
 
 **Former title:** Health and Safety Reform Bill
 
@@ -40,6 +40,12 @@ This Act is the Employment Relations Amendment Act 2015.
 (1) This Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates and appointing different dates for different purposes.
 
 (2) Any provision that has not earlier been brought into force comes into force on 1 January 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): this Act brought into force, on 4 April 2016, by the [Employment Relations Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/11-employment-relations-amendment-act-2015-commencement-order-2016.md#DLM6727459) (LI 2016/11).
+
+</details>
 
 <a id="DLM6565306"></a>
 
@@ -159,3 +165,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
+
+[Employment Relations Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/11-employment-relations-amendment-act-2015-commencement-order-2016.md#DLM6727459) (LI 2016/11)
