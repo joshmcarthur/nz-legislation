@@ -10,9 +10,9 @@ gazetted: "1999-10-14"
 
 # Health and Safety in Employment (Pipelines) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/350/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/350/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 4 April 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -48,7 +48,7 @@ Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 In these regulations, unless the context otherwise requires,—
 
-**the Act** means the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+**Act** means the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
 **certificate of fitness** means a certificate of fitness of the kind referred to in [regulation 11](#DLM299606) and issued under these regulations by an inspection body
 
@@ -63,7 +63,7 @@ In these regulations, unless the context otherwise requires,—
 - (a) means—
   - (i) any naturally occurring gaseous hydrocarbon; or
   - (ii) any mixture of naturally occurring gaseous hydrocarbons; or
-  - (iii) any other naturally occurring substance that is in a gaseous state at a temperature of 15°C and an absolute pressure of 101.325 kP and that is recovered by mining; and
+  - (iii) any other naturally occurring substance that is in a gaseous state at a temperature of 15°C and an absolute pressure of 101.325 kPa and that is recovered by mining; and
 - (b) includes Liquified Petroleum Gas
 
 **oil** means any alcohol or hydrocarbon other than coal, natural gas, or gas as defined in the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411)
@@ -92,7 +92,7 @@ In these regulations, unless the context otherwise requires,—
   - (i) any bulk storage installation; or
   - (ii) any pipeline wholly within the boundary of the plant that the pipeline is servicing; or
   - (iii) any pipeline between a bulk storage installation and another form of transport that is not an extension of a pipeline as defined in these regulations; or
-  - (iv) any pipeline with a pressure of 2000 kP gauge or less under the control of a gas distributor and used to distribute gas from the boundary of the gasworks or gate station or outlet flange supplying gas for distribution; or
+  - (iv) any pipeline with a pressure of 2000 kPa gauge or less under the control of a gas distributor and used to distribute gas from the boundary of the gasworks or gate station or outlet flange supplying gas for distribution; or
   - (v) any pipeline or part of a pipeline offshore that forms part of an offshore petroleum operation; or
   - (vi) any pipeline 150 mm in diameter or less that is not associated with the production of electricity and that contains geothermal fluids; or
   - (vii) any pipelines solely used for the purposes of conveying water
@@ -106,6 +106,7 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **Act**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 2 **certificate of fitness**: amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 2 **certifying authority**: revoked, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 2 **inspection body**: inserted, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
@@ -119,13 +120,21 @@ In these regulations, unless the context otherwise requires,—
 
 (1) In these regulations, **employer** includes—
 
-- (a) a person who controls a place of work; and
-- (b) a principal who controls a place of work at which a contractor or subcontractor works.
+- (a) a person who controls a workplace; and
+- (b) a principal who controls a workplace at which a contractor or subcontractor works.
 
 (2) In these regulations, **employee**,—
 
-- (a) in relation to a person who controls a place of work, means a person lawfully at work in the place; and
+- (a) in relation to a person who controls a workplace, means a person lawfully at work in the place; and
 - (b) in relation to a principal, means an employee of a contractor or subcontractor or, if a contractor or subcontractor is an individual, the contractor or subcontractor, being an employee, contractor, or subcontractor doing work (other than residential work) that the contractor was engaged to do.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 3(1)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 3(2)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM298884"></a>
 
@@ -139,16 +148,24 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 5 Managers to be appointed to exercise supervision
 
-(1) An employer must take all practicable steps to ensure that a person is appointed to—
+(1) An employer must, so far as is reasonably practicable, ensure that a person is appointed to—
 
 - (a) manage the pipeline operation; and
 - (b) supervise the health and safety aspects of the pipeline operation personally on every day on which any employee is at work.
 
-(2) An employer must take all practicable steps to ensure that every manager appointed under this regulation has the experience, knowledge, and skills necessary to supervise the pipeline operation.
+(2) An employer must, so far as is reasonably practicable, ensure that every manager appointed under this regulation has the experience, knowledge, and skills necessary to supervise the pipeline operation.
 
-(3) An employer must take all practicable steps to ensure that all employees are informed of the name of the manager.
+(3) An employer must, so far as is reasonably practicable, ensure that all employees are informed of the name of the manager.
 
 (4) Employees must comply with all reasonable instructions given by the manager in order to ensure compliance with the Act and any applicable regulations made under the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 5(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 5(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### General duties
 
@@ -156,24 +173,36 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 6 Management of hazardous liquids, vapours, and gases
 
-An employer must take all practicable steps to—
+An employer must, so far as is reasonably practicable,—
 
 - (a) prevent the uncontrolled release of hazardous liquids, vapours, and gases; and
 - (b) prevent the uncontrolled accumulation of hazardous vapours and gases; and
 - (c) detect any hazardous accumulation of vapours or gases; and
 - (d) protect pipeline workers working in areas where hazardous liquids, vapours, or gases may exist, particularly in confined spaces.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 6: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM298889"></a>
 
 #### 7 Identification and location of pipelines
 
-An employer must take all practicable steps to ensure that the location of any pipeline is clearly identifiable to the controlling authorities, and to any users, of any land that the pipeline may pass through, on, or under.
+An employer must, so far as is reasonably practicable, ensure that the location of any pipeline is clearly identifiable to the controlling authorities, and to any users, of any land that the pipeline may pass through, on, or under.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM298890"></a>
 
 #### 8 Design, construction, operation, maintenance, suspension, and abandonment standards
 
-(1) Subject to subclause (2), an employer must take all practicable steps to ensure that the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with the appropriate part or parts of—
+(1) Subject to subclause (2), an employer must, so far as is reasonably practicable, ensure that the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with the appropriate part or parts of—
 
 - (a) NZS/AS 2885, Pipelines-Gas and Liquid Petroleum, comprising—
   - (i) 2885 1 Part 1: Design and Construction, 1997; and
@@ -186,7 +215,14 @@ An employer must take all practicable steps to ensure that the location of any p
   - (iii) ASME B 31.8:1995, Gas Transmission and Distribution Systems, 1989; or
 - (d) the Institute of Petroleum Pipeline Safety Code (IP Part 6), 1982.
 
-(2) If the documents referred to in subclause (1) are not applicable to any part of the pipeline operation, the employer must take all practicable steps to ensure that that part of the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with generally accepted and appropriate industry practice.
+(2) If the documents referred to in subclause (1) are not applicable to any part of the pipeline operation, the employer must, so far as is reasonably practicable, ensure that that part of the pipeline operation is designed, constructed, operated, and maintained, and suspended or abandoned (as the case may be), in accordance with generally accepted and appropriate industry practice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 8(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Provisions relating to certification
 
@@ -213,7 +249,7 @@ An employer must take all practicable steps to ensure that the location of any p
 - (a) it is appropriate to do so; or
 - (b) the inspection body no longer complies with any provision of subclause (1) or is not complying with any condition imposed by or under subclause (2).
 
-(4) Before withdrawing recognition of an inspection body, WorkSafe must put his or her concerns to the inspection body and consider the inspection body's response.
+(4) Before withdrawing recognition of an inspection body, WorkSafe must put its concerns to the inspection body and consider the inspection body's response.
 
 (5) If WorkSafe has recognised any person or organisation under this regulation, or withdrawn recognition from any person or organisation, WorkSafe must publish a notice to that effect in the *Gazette*.
 
@@ -230,6 +266,7 @@ An employer must take all practicable steps to ensure that the location of any p
 - Regulation 9(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(3): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 9(3)(b): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Regulation 9(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 9(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(4): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 9(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -260,14 +297,14 @@ An employer must take all practicable steps to ensure that the location of any p
 
 #### 11 Compliance with certificates of fitness
 
-(1) An employer must take all practicable steps to ensure that a pipeline is not operated unless there is a current certificate of fitness in respect of—
+(1) An employer must, so far as is reasonably practicable, ensure that a pipeline is not operated unless there is a current certificate of fitness in respect of—
 
 - (a) the pipeline; and
 - (b) all equipment necessary for the safe operation of the pipeline.
 
 (2) The matters referred to in subclause (1)(a) and (b) may be covered by 1 certificate, if appropriate.
 
-(3) An employer must take all practicable steps to ensure that a copy of any certificate of fitness is provided to WorkSafe before the pipeline is operated.
+(3) An employer must, so far as is reasonably practicable, ensure that a copy of any certificate of fitness is provided to WorkSafe before the pipeline is operated.
 
 (4) The pipeline or equipment no longer complies with the relevant certificate of fitness if it—
 
@@ -285,14 +322,17 @@ An employer must take all practicable steps to ensure that the location of any p
   - (i) the reason or reasons for non-compliance; and
   - (ii) any limitations and conditions imposed under this subclause.
 
-(6) An employer must take all practicable steps to ensure that every pipeline in existence at the date of commencement of these regulations complies with this regulation within 18 months after that date.
+(6) An employer must, so far as is reasonably practicable, ensure that every pipeline in existence at the date of commencement of these regulations complies with this regulation within 18 months after that date.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 11(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 11(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 11(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 11(5)(a): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 11(5)(b): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
 - Regulation 11(5)(c): amended, on 26 September 2006, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md) of the Testing Laboratory Registration Amendment Act 2006 (2006 No 45).
+- Regulation 11(6): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -309,19 +349,22 @@ An employer must take all practicable steps to ensure that the location of any p
 
 (2) The notification must contain the particulars set out in [Parts 1](#DLM299626) and [2](#DLM299638) (as appropriate) of Schedule 2.
 
-(3) An employer must take all practicable steps to ensure that WorkSafe is notified at least 20 days before the day on which the employer intends to commence the construction, operation, or abandonment of the pipeline operation.
+(3) An employer must, so far as is reasonably practicable, ensure that WorkSafe is notified at least 20 days before the day on which the employer intends to commence the construction, operation, or abandonment of the pipeline operation.
 
-(4) If any material alteration occurs in respect of the particulars supplied under subclause (2), an employer must take all practicable steps to ensure that WorkSafe is notified in writing of the alteration as soon as practicable after the date of the alteration.
+(4) If any material alteration occurs in respect of the particulars supplied under subclause (2), an employer must, so far as is reasonably practicable, ensure that WorkSafe is notified in writing of the alteration as soon as practicable after the date of the alteration.
 
-(5) An employer must take all practicable steps to ensure that the construction, operation, or abandonment of the pipeline operation is carried out in a manner that is consistent with the notification.
+(5) An employer must, so far as is reasonably practicable, ensure that the construction, operation, or abandonment of the pipeline operation is carried out in a manner that is consistent with the notification.
 
 (6) Within 6 months after a pipeline begins operating, the employer must confirm to WorkSafe the notification details supplied to WorkSafe under subclause (1), together with such additions and other amendments as may be necessary.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 12(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 12(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 12(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 12(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 12(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 12(5): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 12(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -330,13 +373,15 @@ An employer must take all practicable steps to ensure that the location of any p
 
 #### 13 Other notifications
 
-(1) If a hydrostatic test is to be carried out, an employer must take all practicable steps to ensure that WorkSafe is given at least 8 days' notice of the likely date and location of the proposed hydrostatic test.
+(1) If a hydrostatic test is to be carried out, an employer must, so far as is reasonably practicable, ensure that WorkSafe is given at least 8 days' notice of the likely date and location of the proposed hydrostatic test.
 
-(2) An employer must take all practicable steps to ensure that WorkSafe is notified as soon as practicable of any fault, damage, or incident in relation to the pipeline that has caused or might have caused serious harm to pipeline workers or to other people in the vicinity of the pipeline.
+(2) An employer must, so far as is reasonably practicable, ensure that WorkSafe is notified as soon as practicable of any fault, damage, or incident in relation to the pipeline that has caused or might have caused serious harm to pipeline workers or to other people in the vicinity of the pipeline.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 13(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 13(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 13(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 13(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -347,29 +392,41 @@ An employer must take all practicable steps to ensure that the location of any p
 
 #### 14 Abandonment of pipeline operation
 
-An employer must take all practicable steps to ensure that no hazard is created when a pipeline operation is being abandoned.
+An employer must, so far as is reasonably practicable, ensure that no hazard is created when a pipeline operation is being abandoned.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM299613"></a>
 
 #### 15 Notification to land occupiers or controlling authorities
 
-(1) An employer must take all practicable steps to notify any occupier or controlling authority of any piece of land through, on, or under which a pipeline passes, of—
+(1) An employer must, so far as is reasonably practicable, notify any occupier or controlling authority of any piece of land through, on, or under which a pipeline passes, of—
 
 - (a) the name and relevant contact details of the person who may be contacted in respect of any matter relating to the pipeline; and
 - (b) the hazards likely to be involved in respect of any work near the pipeline.
 
 (2) Notification under subclause (1) must be made as soon as practicable after any change of details in respect of the person to be notified under this regulation, and in any event at least annually.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM299614"></a>
 
 #### 16 Work which might adversely affect pipelines
 
-(1) An employer must—
+(1) An employer—
 
-- (a) take all practicable steps to ensure that any work on, in, or around a pipeline is undertaken in such a manner as to minimise any significant hazards that may arise; and
-- (b) ensure that, before work is undertaken, the manager is notified of those activities specified in subclause (4) that are likely to adversely affect the structural integrity or operation of any pipeline and create a significant hazard.
+- (a) must, so far as is reasonably practicable, ensure that any work on, in, or around a pipeline is undertaken in such a manner as to minimise any significant hazards that may arise; and
+- (b) must ensure that, before work is undertaken, the manager is notified of those activities specified in subclause (4) that are likely to adversely affect the structural integrity or operation of any pipeline and create a significant hazard.
 
-(2) A pipeline worker must take all practicable steps to ensure that any work on, in, or around a pipeline is undertaken in such a manner as to minimise any significant hazards that may arise.
+(2) A pipeline worker must, so far as is reasonably practicable, ensure that any work on, in, or around a pipeline is undertaken in such a manner as to minimise any significant hazards that may arise.
 
 (3) An employee must ensure that, before work is undertaken, the manager is notified of those activities specified in subclause (4) that are likely to adversely affect the structural integrity or operation of any pipeline and create a significant hazard.
 
@@ -382,11 +439,18 @@ An employer must take all practicable steps to ensure that no hazard is created 
 - (e) loading of the soil:
 - (f) passage of any heavy vehicles or heavy machinery.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16(1): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 16(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM299615"></a>
 
 #### 17 Emergency procedures
 
-(1) A principal, and any other person, who controls a place of work must take all practicable steps to develop procedures for dealing with emergencies that may arise while employees are at work.
+(1) A principal, and any other person, who controls a workplace must, so far as is reasonably practicable, develop procedures for dealing with emergencies that may arise while employees are at work.
 
 (2) The procedures include—
 
@@ -399,6 +463,7 @@ An employer must take all practicable steps to ensure that no hazard is created 
 
 <details><summary>Amendment history</summary>
 
+- Regulation 17(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 17(2)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 17(2)(d): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 17(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -415,19 +480,23 @@ The Petroleum Pipelines Regulations 1984 (SR 1984/114) are revoked.
 
 ### Offences
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM299620"></a>
 
 #### 19 Offences
 
-(1) The provisions to which this regulation applies are [regulations 5](#DLM298886), [6](#DLM298888), [7](#DLM298889), [8](#DLM298890), [11(1)](#DLM299606), [11(3)](#DLM299606), [11(5)](#DLM299606), [12(1)](#DLM299609), [12(3)](#DLM299609), [12(4)](#DLM299609), [12(5)](#DLM299609), [12(6)](#DLM299609), [13](#DLM299610), [14](#DLM299612), [15](#DLM299613), [16](#DLM299614), [17(1)](#DLM299615), and [17(3)](#DLM299615).
-
-(2) [Section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence and is liable on conviction to a fine) applies to the provisions of these regulations referred to in subclause (1).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 19(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 19: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM299621"></a>
 
@@ -549,8 +618,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
-WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Testing Laboratory Registration Amendment Act 2006 (2006 No 45): [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/45-testing-laboratory-registration-amendment-act-2006.md)
