@@ -9,9 +9,9 @@ assent: "2001-09-19"
 
 # Accident Compensation Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2015-09-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/49/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 September 2015
+**Version as at:** 4 April 2016
 
 **Former title:** Injury Prevention, Rehabilitation, and Compensation Act 2001
 
@@ -264,6 +264,8 @@ This Act binds the Crown.
 **full-time study** means a course of study recognised as full-time by the place of education that administers it
 
 **government agency**, for the purposes of [Part 8](#DLM103414) and [section 324(4)(b)(ii)](#DLM103487), includes a government department and a Crown entity
+
+**health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
 **health practitioner**—
 
@@ -552,6 +554,7 @@ irrespective of whether or not the particular person qualifies for New Zealand s
 - Section 6(1) **employer** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 6(1) **Employers' Account**: repealed, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 - Section 6(1) **fully funded**: repealed, on 24 September 2015, by [section 4](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474013) of the Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015 (2015 No 85).
+- Section 6(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 5](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564810) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 6(1) **health practitioner**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 6(1) **income year**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 6(1) **medical error**: repealed, on 1 July 2005, by [section 3(3)](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347056) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
@@ -4242,7 +4245,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 - (d) entitlements in respect of employers, private domestic workers, and self-employed persons that, immediately before 1 April 2007, would have been funded from the Self-Employed Work Account or the Employers' Account; and
 - (e) entitlements that, immediately before the commencement of [section 21](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417533) of the Accident Compensation Amendment Act 2010, would have been funded from the Residual Claims Account as it was immediately before that commencement; and
 - (f) administering the Account; and
-- (g) audits and assessments referred to in [section 175](#DLM102418); and
+- (g) audits and assessments referred to in [sections 174D](#DLM6807033) and [175](#DLM102418); and
 - (h) any other expenditure authorised by this Act.
 
 (4) Regulations made under this Act may prescribe, in relation to a prescribed period, a portion of the levies payable under [sections 168](#DLM101876), [168A](#DLM101878), [168B](#DLM101883), and [211](#DLM102814) to provide for or, to the extent that it is necessary, to provide separately for,—
@@ -4255,6 +4258,7 @@ An appeal under [section 149](#DLM101842) is dealt with in accordance with the D
 <details><summary>Amendment history</summary>
 
 - Section 167: substituted, on 3 March 2010, by [section 15](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417524) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 167(3)(g): replaced, on 4 April 2016, by [section 6](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564813) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 167(4)(b): amended, on 26 September 2015, by [section 336A(2)(a)](#DLM6605727).
 
 </details>
@@ -4537,6 +4541,135 @@ SR 1999/196 r 6G
 
 </details>
 
+<a id="DLM6807075"></a>
+
+#### 174A Corporation may develop and establish workplace incentive programmes
+
+(1) The Corporation may develop and establish 1 or more workplace incentive programmes to provide incentives for employers and self-employed persons to reduce the incidence, severity, and impact of work-related personal injuries.
+
+(2) A Work Account levy determined for the purposes of [section 168](#DLM101876), [168B](#DLM101883), or [211](#DLM102814) may be adjusted up or down for a particular employer or a particular self-employed person in accordance with the terms and conditions of a workplace incentive programme.
+
+(3) Regulations made under [section 333](#DLM104112) may prescribe fees and charges payable by employers and self-employed persons who participate in a workplace incentive programme, including—
+
+- (a) administration fees to meet the costs, or part of the costs, incurred in administering the programme; and
+- (b) fees or charges for audits and assessments provided for under [section 174D(3)](#DLM6807033).
+
+<details><summary>Amendment history</summary>
+
+- Section 174A: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM6807043"></a>
+
+#### 174B Process to develop workplace incentive programme
+
+(1) In developing a workplace incentive programme, the Corporation must—
+
+- (a) have regard to the following matters:
+  - (i) the extent to which the programme is likely to lead to reductions in the incidence, severity, and impact of work-related personal injuries and to improvements in rehabilitation and durable return to work; and
+  - (ii) the extent to which the programme may affect the Work Account levies payable by levy payers who are not participating in the programme; and
+  - (iii) the expected administration costs of the programme; and
+  - (iv) the impact of the programme on the administration of the accident compensation scheme as a whole and on claims management processes; and
+- (b) endeavour to ensure that programmes are available for a variety of types of employers and self-employed persons, including small and large businesses; and
+- (c) endeavour to ensure that the rates of adjustment to Work Account levies that will be available under the programme are proportionate to the expected increases or decreases in costs to the Corporation as a result of employers and self-employed persons participating in the programme.
+
+(2) In developing a workplace incentive programme, the Corporation must consult the persons or organisations it considers appropriate, having regard to—
+
+- (a) the potential participants in the programme; and
+- (b) the potential impact of the programme on the Work Account levies of non-participating levy payers.
+
+(3) Subsection (2) does not apply if the Minister determines under [section 174C](#DLM6807035) that the workplace incentive programme must be approved by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 174B: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM6807035"></a>
+
+#### 174C Minister's approval of certain workplace incentive programmes
+
+(1) The Minister may determine, in relation to any proposed workplace incentive programme, that the programme must be approved by the Minister before it is established under [section 174D](#DLM6807033).
+
+(2) In deciding whether to make a determination under subsection (1), the Minister may consider any relevant factors, including—
+
+- (a) the public interest; and
+- (b) how the proposed workplace incentive programme aligns with the Government's broader objectives; and
+- (c) the impact of the proposed workplace incentive programme on levy payers generally or on particular groups of levy payers; and
+- (d) the impact of the proposed workplace incentive programme on levy payers who, despite being eligible to participate in the proposed programme, may choose not to participate.
+
+(3) If the Minister makes a determination under subsection (1), before the Minister approves the establishment of the workplace incentive programme, the Minister must consult any persons or organisations that the Minister considers appropriate, having regard to—
+
+- (a) the potential participants in the programme; and
+- (b) the potential impact of the programme on the Work Account levies of non-participating levy payers.
+
+<details><summary>Amendment history</summary>
+
+- Section 174C: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM6807033"></a>
+
+#### 174D Establishment of workplace incentive programmes
+
+(1) The Corporation may, by notice in the *Gazette*, establish a workplace incentive programme.
+
+(2) A notice in the *Gazette* under subsection (1) must set out the terms and conditions of the workplace incentive programme, including—
+
+- (a) any criteria that must be met before an employer or a self-employed person may participate in the programme; and
+- (b) the basis and conditions on which, and periods for which, Work Account levies may be adjusted for participants in the programme; and
+- (c) the level or levels of levy adjustment that may apply to participants in the programme.
+
+(3) Without limiting subsection (2), a notice in the *Gazette* under subsection (1) may provide for audits or assessments of participants in the workplace incentive programme, including—
+
+- (a) the order in which applications for audits or assessments are to be dealt with:
+- (b) the approval of auditors and assessors:
+- (c) requirements that audits or assessments be conducted in accordance with an audit tool or audit tools developed or approved by the Corporation:
+- (d) the frequency of audits or assessments and the circumstances under which additional audits or assessments may be required.
+
+(4) A notice in the *Gazette* under subsection (1), and an audit tool developed for the purposes of subsection (3)(c), may incorporate by reference any material referred to in [section 176](#DLM102420), and that section and [section 177](#DLM102421) apply as if the notice were a regulation made for the purposes of [section 175](#DLM102418), the audit tool were an audit tool referred to in section 175(4), and the reference to the Minister in section 176(3) were a reference to the Corporation.
+
+(5) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 174D: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM6807080"></a>
+
+#### 174E Amendments to workplace incentive programme
+
+(1) A workplace incentive programme may be amended in the same manner as a workplace incentive programme is developed and established.
+
+(2) [Sections 174B to 174D](#DLM6807043) apply, with all necessary modifications, in relation to an amendment to a workplace incentive programme.
+
+(3) Despite subsection (2), [sections 174B(2)](#DLM6807043) and [174C(3)](#DLM6807035) do not apply if the amendment is a minor or technical amendment.
+
+(4) A notice in the *Gazette* under this section is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 174E: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
+<a id="DLM6807082"></a>
+
+#### 174F Corporation must report on effectiveness of workplace incentive programmes
+
+The Corporation must include in its annual report under [section 150](../2004/115-crown-entities-act-2004.md#DLM330552) of the Crown Entities Act 2004 a report on the effectiveness of workplace incentive programmes in reducing the incidence and impact of work-related personal injuries.
+
+<details><summary>Amendment history</summary>
+
+- Section 174F: inserted, on 4 April 2016, by [section 8](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564815) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
+
 <a id="DLM102418"></a>
 
 #### 175 Risk adjustment of Work Account levies
@@ -4589,12 +4722,18 @@ SR 1999/196 r 6G
 
 (1) Regulations made for the purposes of [section 175](#DLM102418) and the audit tool may incorporate by reference all or any part of any—
 
-- (a) New Zealand standard; or
+- (a) New Zealand standard, or any requirement or recommended practice of any New Zealand organisation; or
 - (b) standard, requirement, recommended practice, rule, statute, or regulation, of any foreign Government or organisation.
 
 (2) Any material incorporated in regulations by reference is to be regarded for all purposes as forming part of the regulations, but any amendment made to the material after the commencement of the regulations does not have effect until regulations have been made incorporating the amendment into the regulations.
 
 (3) Any material incorporated in the audit tool by reference is to be regarded for all purposes as forming part of the audit tool, but any amendment made to the material after the commencement of the audit tool does not have effect until the amendment has been approved for incorporation in the audit tool by the Minister.
+
+<details><summary>Amendment history</summary>
+
+- Section 176(1)(a): replaced, on 4 April 2016, by [section 10](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564823) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
 
 <a id="DLM102421"></a>
 
@@ -4832,14 +4971,14 @@ by allowing accredited employers (after consulting their employees or their empl
 
 (1) A shareholder-employee may apply to purchase from the Corporation, in accordance with subsection (2), the right to receive weekly compensation provided in an agreed manner for loss of earnings as a shareholder-employee for any personal injury for which the shareholder-employee has cover under this Act.
 
-(2) For the purposes of subsection (1), [sections 175](#DLM102418), [208(2)](#DLM102809), [209](#DLM102811), [210](#DLM102812), [211(1) and (2)](#DLM102814), and [212](#DLM102815), and any relevant regulations made under this Act, apply with necessary modifications, as if the shareholder-employee were a self-employed person.
+(2) For the purposes of subsection (1), [sections 174D](#DLM6807033), [175](#DLM102418), [208(2)](#DLM102809), [209](#DLM102811), [210](#DLM102812), [211(1) and (2)](#DLM102814), and [212](#DLM102815), and any relevant regulations made under this Act, apply with necessary modifications, as if the shareholder-employee were a self-employed person.
 
 <details><summary>Amendment history</summary>
 
 - Section 190(1): amended, on 1 July 2010, by [section 19(1)(a)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417531) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 190(1): amended, on 1 July 2010, by [section 19(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417531) of the Accident Compensation Amendment Act 2010 (2010 No 1).
+- Section 190(2): amended, on 4 April 2016, by [section 11](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564824) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 190(2): amended, on 1 July 2010, by [section 19(2)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417531) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 190(2): amended, on 1 April 2007, by [section 13(1)](../2007/8-injury-prevention-rehabilitation-and-compensation-amendment-act-2007.md#DLM405604) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act 2007 (2007 No 8).
 
 </details>
 
@@ -6386,9 +6525,18 @@ Except as otherwise specified in this Act or as required by virtue of any delega
 
 (4) The Corporation may, in its discretion, conduct, participate in, commission, or subsidise research into the reduction of the incidence and severity of accidents and other causes of personal injury that is directed at reducing the cost of compensation and rehabilitation provided under this Act.
 
-(5) The Corporation must ensure that such measures are co-ordinated with similar activities of other government agencies to contribute to the overall injury prevention objectives in an efficient and effective way.
+(5) The Corporation must ensure that any measures undertaken or funded in accordance with this section—
+
+- (a) are co-ordinated with similar activities of other government agencies to contribute to the overall injury prevention objectives in an efficient and effective way; and
+- (b) to the extent that the measures will be funded from the Work Account, take account of the Health and Safety at Work Strategy published under [section 195](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977189) of the Health and Safety at Work Act 2015.
 
 1998 No 114 s 332
+
+<details><summary>Amendment history</summary>
+
+- Section 263(5): replaced, on 4 April 2016, by [section 12](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564825) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+
+</details>
 
 <a id="DLM103144"></a>
 
@@ -6798,7 +6946,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 (1) In this section, unless the context otherwise requires, **payment** means any payment under this Act; and includes any provisions in respect of rehabilitation.
 
-(2) The purpose of this section is to facilitate the disclosure of information by the Ministry of Business, Innovation, and Employment, WorkSafe, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
+(2) The purpose of this section is to facilitate the disclosure of information by the Ministry of Business, Innovation, and Employment, health and safety regulators, the Department of Corrections, the New Zealand Customs Service, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Ministry of Health, any funder, and any district health board (in this section each called the **Department**) to the Corporation for the purpose of verifying—
 
 - (a) the entitlement or eligibility of any person to or for any payment; or
 - (b) the amount of any payment to which any person is or was entitled or for which any person is or was eligible.
@@ -6817,6 +6965,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 <details><summary>Amendment history</summary>
 
+- Section 280(2): amended, on 4 April 2016, by [section 14](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564829) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 280(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -6935,24 +7084,24 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 
 <a id="DLM103412"></a>
 
-#### 286 Corporation to provide information to Ministry of Business, Innovation, and Employment and to WorkSafe
+#### 286 Corporation to provide information to Ministry of Business, Innovation, and Employment and to health and safety regulators
 
-(1) The Corporation must provide to the chief executive of the Ministry of Business, Innovation, and Employment or to WorkSafe any information held by the Corporation under this Act that—
+(1) The Corporation must provide to the chief executive of the Ministry of Business, Innovation, and Employment or to a health and safety regulator any information held by the Corporation under this Act that—
 
 - (a) relates to—
   - (i) employers; or
   - (ii) workplaces; or
   - (iii) claims for work-related personal injury; and
-- (b) is of a type specified for the purpose of this section in an agreement between the Corporation and the chief executive of the Ministry of Business, Innovation, and Employment or WorkSafe as the case may be.
+- (b) is of a type specified for the purpose of this section in an agreement between the Corporation and the chief executive of the Ministry of Business, Innovation, and Employment or the health and safety regulator as the case may be.
 
-(2) The chief executive of the Ministry of Business, Innovation, and Employment and WorkSafe may use the information only for 1 or more of the following purposes:
+(2) The chief executive of the Ministry of Business, Innovation, and Employment and the health and safety regulator may use the information only for 1 or more of the following purposes:
 
 - (a) to support the Ministry of Business, Innovation, and Employment in its administration of any provisions of the relevant Acts:
-- (b) to support WorkSafe in carrying out its functions under any provisions of the relevant Acts:
+- (b) to support the health and safety regulator in carrying out its functions under any provisions of the relevant Acts:
 - (c) to ensure appropriate co-ordination of activities with the Corporation and other relevant agencies:
 - (d) in the case of the Ministry of Business, Innovation, and Employment, to support the Ministry’s responsibilities for workforce development and employment creation.
 
-(3) The power conferred on the chief executive of the Ministry of Business, Innovation, and Employment and on WorkSafe by subsection (2) includes (without limitation) power to provide information received under this section to any agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, but only for the purpose of supporting the agency’s functions under that Act.
+(3) The power conferred on the chief executive of the Ministry of Business, Innovation, and Employment and on health and safety regulators by subsection (2) includes (without limitation) power to provide information received under this section to any agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, but only for the purpose of supporting the agency’s functions under that Act.
 
 (4) The Corporation must provide the information in accordance with the agreement referred to in subsection (1)(b).
 
@@ -6962,7 +7111,7 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 - (b) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
 - (c) [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
 - (d) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
-- (e) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
+- (e) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
 - (f) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
 - (g) [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
 - (h) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
@@ -6975,11 +7124,18 @@ The provisions set out in [Schedule 5](#DLM106143) apply in relation to the Corp
 <details><summary>Amendment history</summary>
 
 - Section 286: substituted, on 1 July 2005, by [section 49](../2005/45-injury-prevention-rehabilitation-and-compensation-amendment-act-no-2-2005.md#DLM347239) of the Injury Prevention, Rehabilitation, and Compensation Amendment Act (No 2) 2005 (2005 No 45).
+- Section 286 heading: amended, on 4 April 2016, by [section 15(1)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286 heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 286(1): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(1): amended, on 4 April 2016, by [section 15(2)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 286(1)(b): amended, on 4 April 2016, by [section 15(3)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286(2): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(2): amended, on 4 April 2016, by [section 15(4)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
+- Section 286(2)(b): amended, on 4 April 2016, by [section 15(4)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286(3): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(3): amended, on 4 April 2016, by [section 15(5)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286(4): replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 286(5)(e): amended, on 4 April 2016, by [section 15(6)](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564830) of the Accident Compensation Amendment Act 2015 (2015 No 71).
 - Section 286(5)(g): substituted, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
 - Section 286(5)(m): inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -12974,6 +13130,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Accident Compensation (Effective Date for Repeal of Residual Levies Provisions) Notice 2015 (LI 2015/221): [clause 3](../../../secondary-legislation/pco-drafted/2015/221-accident-compensation-effective-date-for-repeal-of-residual-levies-provisions.md#DLM6606716)
 
 [Accident Compensation (Financial Responsibility and Transparency) Amendment Act 2015](../2015/85-accident-compensation-financial-responsibility-and-transparency-amendment-act.md#DLM6474002) (2015 No 85)
+
+[Accident Compensation Amendment Act 2015](../2015/71-accident-compensation-amendment-act-2015.md#DLM6564802) (2015 No 71)
 
 [Accident Compensation (Cover for Mental Injury—Indecency Offences) Amendment Act 2015](../2015/45-accident-compensation-cover-for-mental-injuryindecency-offences-amendment-act.md#DLM6433510) (2015 No 45)
 
