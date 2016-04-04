@@ -9,11 +9,19 @@ assent: "2013-11-18"
 
 # WorkSafe New Zealand Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2013-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/94-worksafe-new-zealand-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/94/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2016
 
 **Assent:** 18 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -47,24 +55,33 @@ In this Act, unless the context otherwise requires,—
 
 **employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
 
+**EPA** means the Environmental Protection Authority established by [section 7](../2011/14-environmental-protection-authority-act-2011.md#DLM3366850) of the Environmental Protection Authority Act 2011
+
 **MBIE** means the Ministry of Business, Innovation, and Employment
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-**relevant health and safety legislation** means—
+**PCBU** has the same meaning as in [section 17](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976849) of the Health and Safety at Work Act 2015
 
-- (a) the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and any regulations made under that Act:
-- (b) the [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) and any regulations made under that Act:
-- (c) any provisions of the following Acts (or any regulations made under those Acts) under which WorkSafe New Zealand has functions:
-  - (i) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857):
-  - (ii) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411):
-  - (iii) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
+**relevant health and safety legislation** has the same meaning as in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
 **transferred employee** means a person referred to in [section 11](#DLM5302058) who has been offered and has accepted employment in WorkSafe New Zealand
 
-**workplace** has the meaning given to place of work in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**worker** has the same meaning as in [section 19](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976853) of the Health and Safety at Work Act 2015
+
+**workplace** has the same meaning as in [section 20](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976855) of the Health and Safety at Work Act 2015
 
 **WorkSafe New Zealand** means the entity established by [section 5](#DLM5302049).
+
+<details><summary>Amendment history</summary>
+
+- Section 3 **EPA**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 **PCBU**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 **relevant health and safety legislation**: replaced, on 4 April 2016, by [section 4(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 **worker**: inserted, on 4 April 2016, by [section 4(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 3 **workplace**: replaced, on 4 April 2016, by [section 4(3)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565408) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
 
 <a id="DLM5302047"></a>
 
@@ -100,13 +117,21 @@ This section establishes WorkSafe New Zealand.
 
 - (a) public sector governance:
 - (b) central government processes:
-- (c) New Zealand's workplace health and safety environment, including workplace illness and occupational disease:
+- (c) New Zealand's work health and safety environment, including work illness and occupational disease:
 - (d) perspectives of workers:
-- (e) perspectives of employers:
-- (f) administration of workplace health and safety legislation and risk management frameworks:
+- (e) perspectives of PCBUs:
+- (f) administration of work health and safety legislation and risk management frameworks:
 - (g) business generally.
 
 (3) The Minister may not appoint any member of the board unless the Minister has first publicised an invitation for nominations from interested parties and considered any nominations received.
+
+<details><summary>Amendment history</summary>
+
+- Section 7(2)(c): amended, on 4 April 2016, by [section 5(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565422) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 7(2)(e): amended, on 4 April 2016, by [section 5(2)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565422) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 7(2)(f): amended, on 4 April 2016, by [section 5(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565422) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
 
 <a id="DLM5302052"></a>
 
@@ -114,12 +139,19 @@ This section establishes WorkSafe New Zealand.
 
 (1) WorkSafe New Zealand may establish an advisory group—
 
-- (a) to provide a forum for dialogue and co-operation between the Government, employers, and workers on workplace health and safety matters; and
-- (b) to provide advice to WorkSafe New Zealand that represents the views of the Government, employers, and workers on workplace health and safety matters.
+- (a) to provide a forum for dialogue and co-operation between the Government, PCBUs, and workers on work health and safety matters; and
+- (b) to provide advice to WorkSafe New Zealand that represents the views of the Government, PCBUs, and workers on work health and safety matters.
 
 (2) WorkSafe New Zealand may establish 1 or more other advisory groups to provide advice to it on matters relating to its functions.
 
 (3) An advisory group referred to in subsection (1) or (2) may (but is not required to) be established in accordance with [clause 14(1)(a)](../2004/115-crown-entities-act-2004.md#DLM331147) of Schedule 5 of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 8(1)(a): amended, on 4 April 2016, by [section 6](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565423) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 8(1)(b): amended, on 4 April 2016, by [section 6](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565423) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
 
 ### WorkSafe New Zealand's main objective and functions
 
@@ -127,9 +159,18 @@ This section establishes WorkSafe New Zealand.
 
 #### 9 WorkSafe New Zealand's main objective
 
-(1) WorkSafe New Zealand's main objective is to promote and contribute to securing the health and safety of workers and workplaces.
+(1) WorkSafe New Zealand's main objective is to promote and contribute to a balanced framework for securing the health and safety of workers and workplaces.
+
+(1A) An additional objective of WorkSafe New Zealand is to promote and contribute to the safe supply and use of electricity and gas in New Zealand.
 
 (2) When performing its functions under the relevant health and safety legislation, WorkSafe New Zealand must act in a way that furthers any relevant objectives or purposes stated in that legislation.
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): amended, on 4 April 2016, by [section 7(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565424) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 9(1A): inserted, on 4 April 2016, by [section 7(2)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565424) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
 
 <a id="DLM5302055"></a>
 
@@ -137,21 +178,43 @@ This section establishes WorkSafe New Zealand.
 
 WorkSafe New Zealand's functions are to—
 
-- (a) advise on the operation of the workplace health and safety system, including co-ordination across the different components of the system:
-- (b) make recommendations for changes to improve the effectiveness of the workplace health and safety system, including legislative changes:
+- (a) advise on the operation of the work health and safety system, including co-ordination across the different components of the system:
+- (b) make recommendations for changes to improve the effectiveness of the work health and safety system, including legislative changes:
 - (c) monitor and enforce compliance with relevant health and safety legislation:
+- (ca) publish information about—
+  - (i) its approach to enforcing compliance with relevant health and safety legislation (including where a provision of relevant health and safety legislation overlaps with a provision in another enactment); and
+  - (ii) its performance standards for completing investigations in relation to enforcing compliance with relevant health and safety legislation:
 - (d) make recommendations about the level of any funding (including fees or levies) that WorkSafe New Zealand requires to effectively carry out its functions:
 - (e) develop codes of practice:
-- (f) provide guidance, advice, and information on workplace health and safety to—
+- (ea) develop safe work instruments:
+- (f) provide guidance, advice, and information on work health and safety to—
   - (i) persons who have duties under the relevant health and safety legislation; and
   - (ii) the public:
-- (g) promote and support research, education, and training on or in workplace health and safety:
-- (h) collect, analyse, and publish statistics and other information relating to workplace health and safety:
-- (i) engage in, promote, and co-ordinate the sharing of information with other agencies and interested persons that contribute to workplace health and safety:
-- (j) foster a co-operative and consultative relationship between persons who have duties under the relevant health and safety legislation and the persons to whom they owe duties and their representatives in relation to workplace health and safety:
-- (k) promote and co-ordinate the implementation of workplace health and safety initiatives by establishing partnerships or collaborating with other agencies or interested persons in a coherent, efficient, and effective way:
+- (g) promote and support research, education, and training in work health and safety:
+- (h) collect, analyse, and publish statistics and other information relating to work health and safety:
+- (i) engage in, promote, and co-ordinate the sharing of information with other agencies and interested persons that contribute to work health and safety:
+- (j) foster a co-operative and consultative relationship between persons who have duties under the relevant health and safety legislation and the persons to whom they owe duties and their representatives in relation to work health and safety:
+- (ja) foster a co-operative and consultative relationship with the EPA when carrying out its functions, duties, and powers in respect of hazardous substances:
+- (k) promote and co-ordinate the implementation of work health and safety initiatives by establishing partnerships or collaborating with other agencies or interested persons in a coherent, efficient, and effective way:
 - (l) perform or exercise any other functions or powers conferred on WorkSafe New Zealand by or under any other enactment:
 - (m) perform any additional function that the Minister directs under [section 112](../2004/115-crown-entities-act-2004.md#DLM330360) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 10(a): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(b): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(ca): inserted, on 4 April 2016, by [section 8(2)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(ea): inserted, on 4 April 2016, by [section 8(3)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(f): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(g): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(g): amended, on 4 April 2016, by [section 8(4)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(h): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(i): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(j): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(ja): inserted, on 4 April 2016, by [section 8(5)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+- Section 10(k): amended, on 4 April 2016, by [section 8(1)](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565425) of the WorkSafe New Zealand Amendment Act 2015 (2015 No 74).
+
+</details>
 
 <a id="DLM5710301"></a>
 
@@ -343,8 +406,6 @@ In [section 6(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-a
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
 In [section 280(2)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103199), replace “Department of Labour” with “Ministry of Business, Innovation, and Employment, WorkSafe”.
 
 In the heading to [section 286(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103412), replace “**Department of Labour**” with “**Ministry of Business, Innovation, and Employment and to WorkSafe**”.
@@ -396,13 +457,9 @@ In [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543), definition o
 
 > - (d) WorkSafe New Zealand:
 
-.
-
 In [section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543), insert in its appropriate alphabetical order:
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In [section 29A(3)(b)](../1991/70-crown-minerals-act-1991.md#DLM5227553), replace “the Health and Safety Regulator” with “WorkSafe”.
 
@@ -432,25 +489,17 @@ In [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866), replace the de
 
 > **Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-.
-
 In [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866), replace the definition of **Ministry** with:
 
 > **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
-
-.
 
 In [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866), replace the definition of **Secretary** with:
 
 > **Secretary** means the chief executive of the Ministry
 
-.
-
 In [section 2(1)](../1992/122-electricity-act-1992.md#DLM281866), insert in its appropriate alphabetical order:
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In the cross-heading above [section 5](../1992/122-electricity-act-1992.md#DLM282422), after “*powers of*”, insert “*WorkSafe and*”.
 
@@ -550,8 +599,6 @@ In [section 1B](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM1660100)
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
 Repeal [section 14(1)(a)(ii)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194794).
 
 In [section 14(1)](../1989/140-ministry-of-energy-abolition-act-1989.md#DLM194794), replace “the Department of Labour” with “WorkSafe” in each place.
@@ -574,13 +621,9 @@ In [section 2(1)](../1992/124-gas-act-1992.md#DLM285420), replace the definition
 
 > **Secretary** means the chief executive of the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
-.
-
 In [section 2(1)](../1992/124-gas-act-1992.md#DLM285420), insert in its appropriate alphabetical order:
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In the cross-heading above [section 6](../1992/124-gas-act-1992.md#DLM285748), after “*powers of*”, insert “*WorkSafe and*”.
 
@@ -672,25 +715,17 @@ In [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
 
-.
-
 Replace [section 97(1)(a)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) with:
 
 > - (a) WorkSafe must ensure that the provisions of this Act are enforced in any place of work:
-
-.
 
 Replace [section 97(1)(b)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384649) with:
 
 > - (b) WorkSafe must ensure that the provisions of this Act are enforced in, on, at, or around any distribution system, gas installation, or gas appliance:
 
-.
-
 In [section 97B(3)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM384663), definition of **enforcement agency**, replace paragraph (a) with:
 
 > - (a) means WorkSafe:
-
-.
 
 <a id="DLM5302351"></a>
 
@@ -701,8 +736,6 @@ In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/
 In [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), insert in its appropriate alphabetical order:
 
 > **health and safety medical practitioner** means a person for the time being appointed under section 34(1)
-
-.
 
 In [section 19H(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), replace “the Secretary” with “WorkSafe”.
 
@@ -806,8 +839,6 @@ In [Schedule 1](../1975/9-ombudsmen-act-1975.md#DLM431204), Part 2, insert in it
 
 > WorkSafe New Zealand
 
-.
-
 <a id="DLM5302357"></a>
 
 #### [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) (1993 No 28)
@@ -816,13 +847,9 @@ In [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 
 > - (ia) WorkSafe New Zealand:
 
-.
-
 In [section 97](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), definition of **specified agency**, replace paragraph (e) with:
 
 > - (e) the Ministry of Business, Innovation, and Employment:
-
-.
 
 In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), the third column of the item relating to Motor Vehicles Register, replace the item relating to Department of Labour with:
 
@@ -831,8 +858,6 @@ In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 > | WorkSafe New Zealand (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing the health and safety in employment legislation) |
 > | Ministry of Business, Innovation, and Employment (access is limited to name and address details of persons who are or were previously registered in respect of a specified vehicle for the purposes of enforcing immigration legislation) |
 
-.
-
 <a id="DLM5649434"></a>
 
 #### [Railways Act 2005](../2005/37-railways-act-2005.md#DLM341567) (2005 No 37)
@@ -840,8 +865,6 @@ In [Schedule 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 In [section 4(1)](../2005/37-railways-act-2005.md#DLM341575), insert in its appropriate alphabetical order:
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In [section 8(2)](../2005/37-railways-act-2005.md#DLM342269), replace “the department” with “WorkSafe”.
 
@@ -902,8 +925,6 @@ In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1961/124-geother
 In [regulation 2(1)](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15790), insert in its appropriate alphabetical order:
 
 > **WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013
-
-.
 
 In [regulations 2](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM15790), [3](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16041), [4](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16047), [11](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16062), and [35](../../../secondary-legislation/pco-drafted/1961/124-geothermal-energy-regulations-1961.md#DLM16213), replace “the Secretary” with “WorkSafe” in each place.
 
@@ -1010,12 +1031,20 @@ In regulations 19, [28](../../../secondary-legislation/pco-drafted/1995/167-heal
 
 In regulations 19, [28](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202771), [29](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202772), [36](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202781), [37](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202782), [38](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202783), [39](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202784), [40](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202785), [42](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202788), [43](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM202789), and [65](../../../secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md#DLM203135), replace “the Secretary” with “WorkSafe” in each place.
 
-**Legislative history**
+**Reprints notes**
 
-2013-11-12 Divided from Health and Safety (Pike River Implementation) Bill (Bill 130–2) by committee of the whole House as Bill 130–3A
+### 1 General
 
-2013-11-14 Third reading
+This is a reprint of the WorkSafe New Zealand Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-11-18 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[WorkSafe New Zealand Amendment Act 2015](../2015/74-worksafe-new-zealand-amendment-act-2015.md#DLM6565402) (2015 No 74)
