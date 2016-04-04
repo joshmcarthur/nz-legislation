@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 24 August 2004
 
@@ -629,7 +629,7 @@ In this Act, **building** does not include—
   - (iii) is not a mast pole or a telecommunication aerial that is on, or forms part of, a building; or
 - (ab) a pylon, free-standing communication tower, power pole, or telephone pole that is a NUO system or part of a NUO system; or
 - (ac) security fences, oil interception and containment systems, wind turbines, gantries, and similar machinery and other structures (excluding dams) not intended to be occupied that are part of, or related to, a NUO system; or
-- (b) cranes (including any cranes as defined in regulations made under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)); or
+- (b) cranes (including any cranes as defined in regulations made under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)); or
 - (c) any of the following, whether or not incorporated within another structure:
   - (i) ski tows:
   - (ii) other similar stand-alone machinery systems; or
@@ -638,8 +638,8 @@ In this Act, **building** does not include—
   - (ii) regardless of what that means of propulsion is; or
 - (e) aircraft (including any machine that can derive support in the atmosphere from the reactions of the air otherwise than by the reactions of the air against the surface of the earth); or
 - (f) any offshore installation (as defined in [section 222](../1994/104-maritime-transport-act-1994.md#DLM336955) of the Maritime Transport Act 1994) to be used for petroleum mining; or
-- (g) containers as defined in [section 2(1)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381228) of the Hazardous Substances and New Organisms Act 1996; or
-- (h) magazines as defined in [section 222](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385665) of the Hazardous Substances and New Organisms Act 1996; or
+- (g) containers as defined in regulations made under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
+- (h) magazines as defined in regulations made under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
 - (i) scaffolding used in the course of the construction process; or
 - (j) falsework.
 
@@ -649,6 +649,9 @@ In this Act, **building** does not include—
 
 - Section 9(ab): inserted, on 15 March 2008, by [section 7](../2008/4-building-amendment-act-2008.md#DLM1149766) of the Building Amendment Act 2008 (2008 No 4).
 - Section 9(ac): inserted, on 13 March 2012, by [section 8](../2012/23-building-amendment-act-2012.md#DLM3387765) of the Building Amendment Act 2012 (2012 No 23).
+- Section 9(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 9(g): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 9(h): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -8759,8 +8762,6 @@ This Part protects consumers (referred to in this Part as **clients**) in relati
 
   > **building work** does not include design work, and paragraphs (c) and (e) of the definition of **building work** in section 7 do not apply to this Part
 
-  ; and
-
 - (b) second, this subsection is repealed.
 
 <details><summary>Amendment history</summary>
@@ -12285,6 +12286,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Local Government Act 2002 Amendment Act 2014 (2014 No 55): [section 78](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707315)
 
