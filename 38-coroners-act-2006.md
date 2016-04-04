@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 29 August 2006
 
@@ -233,7 +233,7 @@ In this Act, unless the context otherwise requires,—
 - (e) a district inspector as defined in [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
 - (f) the Health and Disability Commissioner appointed under [section 8](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the Health and Disability Commissioner Act 1994:
 - (g) a food safety officer as defined in [section 8(1)](../2014/32-food-act-2014.md#DLM2995824) of the Food Act 2014:
-- (h) an inspector appointed under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
+- (h) a regulator as defined in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015 or an inspector appointed under [section 163](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147) of that Act:
 - (i) the New Zealand Transport Agency established by [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003:
 - (j) a Medical Officer of Health under the [Health Act 1956](../1956/65-health-act-1956.md#DLM305839):
 - (k) the authority known as Maritime New Zealand continued by [section 429](../1994/104-maritime-transport-act-1994.md#DLM338397) of the Maritime Transport Act 1994:
@@ -270,6 +270,7 @@ In this Act, unless the context otherwise requires,—
 
 - Section 9 **body** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 9 **other investigating authority** paragraph (g): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+- Section 9 **other investigating authority** paragraph (h): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 9 **other investigating authority** paragraph (i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 **other investigating authority** paragraph (l): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 **other investigating authority** paragraph (o): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
@@ -2037,9 +2038,15 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 (2) Before acting under this section, a coroner must have regard to any relevant practice notes issued under [section 132](#DLM377887) by the chief coroner.
 
-(3) This section does not limit or affect a coroner's powers under any other enactment, for example, under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (coroner may call for report on fatal accident) of the Health and Safety in Employment Act 1992.
+(3) This section does not limit or affect a coroner's powers under any other enactment, for example, under [section 200](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977195) (coroner may call for report on fatal accident) of the Health and Safety at Work Act 2015.
 
 1988 No 111 [s 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 118(3): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM377873"></a>
 
@@ -2067,9 +2074,15 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 - (a) if given by a natural person, must be signed by the person; and
 - (b) if given by a body corporate, must be signed by an officer authorised to sign on behalf of the body corporate.
 
-(4) This section does not limit or affect a coroner's powers under any other enactment, for example, under [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (coroner may call for report on fatal accident) of the Health and Safety in Employment Act 1992.
+(4) This section does not limit or affect a coroner's powers under any other enactment, for example, under [section 200](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977195) (coroner may call for report on fatal accident) of the Health and Safety at Work Act 2015.
 
 1986 No 5 [s 98](../1986/5-commerce-act-1986.md#DLM89917); 1999 No 10 [s 7(3)](../1999/10-nuclear-test-ban-act-1999.md#DLM20108)
+
+<details><summary>Amendment history</summary>
+
+- Section 120(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM377875"></a>
 
@@ -2866,6 +2879,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
