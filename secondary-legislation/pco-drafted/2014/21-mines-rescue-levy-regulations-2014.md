@@ -10,7 +10,9 @@ gazetted: "2014-02-20"
 
 # Mines Rescue (Levy) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/21/en/2014-02-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/21/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 17th day of February 2014
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 10(1)](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709374) of the Mines Rescue Act 2013, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -68,7 +76,7 @@ In these regulations, unless the context otherwise requires,—
 - (b) an underground metalliferous mining operation with fewer than 3 mine workers who ordinarily work below ground:
 - (c) a tunnelling operation with fewer than 3 mine workers who ordinarily work below ground
 
-**opencast coal mining operation** means a mining operation (within the meaning of [section 19M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992) associated with the extraction of coal and where no person works below ground
+**opencast coal mining operation** means a mining operation (within the meaning of [clause 2](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015) associated with the extraction of coal and where no person works below ground
 
 **quarter** means a period of 3 consecutive calendar months that ends with the last day of March, June, September, or December
 
@@ -79,14 +87,24 @@ In these regulations, unless the context otherwise requires,—
 
 **suspended** means,—
 
-- (a) in relation to a mining operation, that the activities listed in [section 19M(a](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)) and (b) of the Health and Safety in Employment Act 1992 are for the time being not being carried out, but the mining operation has not been abandoned; and
+- (a) in relation to a mining operation, that the activities listed in [clause 2(a) and (b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015 are for the time being not being carried out, but the mining operation has not been abandoned; and
 - (b) in relation to a tunnelling operation, that tunnelling activities are for the time being not being carried out, but the tunnelling operation has not been abandoned
 
-**tunnelling operation** means a tunnelling operation (within the meaning of [section 19O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long
+**tunnelling operation** means a tunnelling operation (within the meaning of [clause 4](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977455) of Schedule 3 of the Health and Safety at Work Act 2015) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long
 
-**underground coal mining operation** means a mining operation (within the meaning of [section 19M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992) associated with the extraction of coal and where any person works below ground
+**underground coal mining operation** means a mining operation (within the meaning of [clause 2](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015) associated with the extraction of coal and where any person works below ground
 
-**underground metalliferous mining operation** means a mining operation (within the meaning of [section 19M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992) associated with the extraction of minerals and where any person works below ground.
+**underground metalliferous mining operation** means a mining operation (within the meaning of [clause 2](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015) associated with the extraction of minerals and where any person works below ground.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **opencast coal mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 4 **suspended** paragraph (a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 4 **tunnelling operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 4 **underground coal mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 4 **underground metalliferous mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM5918230"></a>
 
@@ -182,7 +200,13 @@ The board may, in its discretion, grant a mine operator an extension of time for
 
 (3) Every mine operator must provide the information specified in subclause (2) to the board before the end of the month following the end of the quarter.
 
-(4) In subclause (2), **mining and quarrying regulations** means the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md).
+(4) In subclause (2), **mining and quarrying regulations** means the [Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016](../2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732828).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(4): amended, on 4 April 2016, by [regulation 231(2)](../2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732818) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016 (LI 2016/17).
+
+</details>
 
 <a id="DLM5918243"></a>
 
@@ -212,30 +236,26 @@ The board may, in its discretion, grant a mine operator an extension of time for
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5918247"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 1 March 2014, impose a levy that is payable by mine operators to the Mines Rescue Trust Board (the **board**). The purpose of the levy is to enable the board to recover the direct and indirect costs that the board incurs in performing certain functions under the [Mines Rescue Act 2013](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709322) (the **Act**).
-
-The regulations have been developed following consultation with mine operators.
-
-The regulations specify a formula for the calculation of the levy payable by a mine operator. The levy payable by a mine operator has 2 components, which reflect the board’s expected costs in relation to its response readiness functions (the **response readiness costs component**) and its emergency preparedness functions (the **emergency preparedness costs component**) respectively. The amount of the board’s expected costs will be notified by the board in advance of each financial year in accordance with [section 10(5)(b)](../../../act/public/2013/96-mines-rescue-act-2013.md#DLM5709374) of the Act.
-
-*[Regulation 6](#DLM5918231)* specifies how the response readiness costs component payable by a mining operator is calculated. The amount that is payable for a mining operation depends on the risk factor that is specified for the mining operation in the *[Schedule](#DLM5918244)* and the number of mine workers at the mining operation.
-
-*[Regulation 7](#DLM5918234)* specifies how the emergency preparedness costs component payable by a mining operator is calculated. Broadly, the amount that a mining operator must pay is equal to the total amount that the board expects to incur in performing its emergency preparedness functions divided by the total number of mining operations. However, a micro-mining operation (an opencast coal mining operation with fewer than 6 mine workers, an underground metalliferous mining operation with fewer than 3 mine workers ordinarily working below ground, or a tunnelling operation with fewer than 3 mine workers ordinarily working below ground) is required to pay one-third of the emergency preparedness costs component payable by other mining operators.
-
-*[Regulation 8](#DLM5918239)* provides that the levy must be paid quarterly. *[Regulation 9](#DLM5918240)* provides that the board may grant a mine operator an extension of time for payment of the levy if the board is satisfied that an extension is desirable due to the mine operator’s financial circumstances.
-
-*[Regulation 10](#DLM5918241)* provides that mine operators must make returns to the board to enable the board to determine the amounts of levy payable and specifies the information that must be provided to the board.
-
-*[Regulation 11](#DLM5918243)* is a transitional provision. It provides for the payment of a levy by mine operators during the period between the commencement of these regulations and the start of the financial year on 1 April 2014. The levy payable during this 1-month period is equal to the amount that would have been payable in respect of a period of 1 month under the now-repealed [Mines Rescue Trust Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md).
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 February 2014.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Mines Rescue (Levy) Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016 (LI 2016/17): [regulation 231](../2016/17-health-and-safety-at-work-mining-operations-and-quarrying-operations.md#DLM6732818)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
