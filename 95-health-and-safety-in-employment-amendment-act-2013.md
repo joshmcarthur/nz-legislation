@@ -9,11 +9,25 @@ assent: "2013-11-18"
 
 # Health and Safety in Employment Amendment Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/95/en/2013-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/95/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2016
 
 **Assent:** 18 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Health and Safety in Employment Amendment Act 2013: repealed, on 4 April 2016, pursuant to [section 231(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977235) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1087,12 +1101,20 @@ In [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/pu
 > | --- | --- |
 > | Health and Safety in Employment Act 1992 | section 19ZZB |
 
-**Legislative history**
+**Reprints notes**
 
-2013-11-12 Divided from Health and Safety (Pike River Implementation) Bill (Bill 130–2) by committee of the whole House as Bill 130–3B
+### 1 General
 
-2013-11-14 Third reading
+This is a reprint of the Health and Safety in Employment Amendment Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-11-18 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 231(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977235)
