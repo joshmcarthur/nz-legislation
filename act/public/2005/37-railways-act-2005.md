@@ -9,15 +9,15 @@ assent: "2005-04-20"
 
 # Railways Act 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/37-railways-act-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2005/37-railways-act-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2005/37-railways-act-2005.md) · [Official version](https://www.legislation.govt.nz/act/public/2005/37/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 4 April 2016
 
 **Assent:** 20 April 2005
 
 **Commencement:** see section 2
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -67,6 +67,13 @@ The purpose of this Act is to—
 
 **Agency** means the New Zealand Transport Agency established under [section 93](../2003/118-land-transport-management-act-2003.md#DLM228044) of the Land Transport Management Act 2003
 
+**amusement device**—
+
+- (a) means an appliance—
+  - (i) to which the motion of a prime mover is transmitted; and
+  - (ii) that is used, or designed or intended to be used, for the amusement, recreation, or entertainment of persons being carried, raised, lowered, or moved by the appliance or any part of the appliance while it is in motion; and
+- (b) includes the prime mover, transmission machinery, supporting structure, and any equipment used or intended to be used in connection with the appliance
+
 **approved safety case** means a safety case that the Agency has approved under [section 32](#DLM342606); and includes any variation approved or confirmed under [section 35](#DLM342609)
 
 **Commission** means the Transport Accident Investigation Commission established under [section 3](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM219779) of the Transport Accident Investigation Commission Act 1990
@@ -88,6 +95,8 @@ The purpose of this Act is to—
 - (b) does not include a safety assessor
 
 **equipment** includes software
+
+**health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
 
 **incident** means an occurrence, other than an accident, that is associated with the operation of a rail vehicle or the use of railway infrastructure or railway premises that placed, or could have placed,—
 
@@ -130,6 +139,8 @@ The purpose of this Act is to—
 - (a) to gain appropriate assurances that those rail activities will continue to be conducted safely; or
 - (b) to determine the action that must be taken by the rail participant so that those assurances may be gained
 
+**prime mover** means an engine, motor, or other appliance that provides mechanical energy derived from steam, water, wind, electricity, gas, gaseous products, compressed air, the combustion of fuel, or any other source
+
 **rail activities** has the meaning specified in subsection (2)
 
 **rail document** means a document that a rail participant or any rail personnel is required to hold under this Act; and includes a licence
@@ -163,7 +174,7 @@ The purpose of this Act is to—
 
 **railway** means the railway infrastructure, rail vehicles, and other property (other than railway premises), including property specified by regulations made under [section 59(j)](#DLM342639) and vehicles prescribed under [section 59(k)](#DLM342639), that together are being used for the purpose of transporting people or goods by rail; but excludes—
 
-- (a) a railway used as an amusement device as defined in [section 21A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) of the Machinery Act 1950:
+- (a) a railway used as an amusement device:
 - (b) a railway that operates on a set of rails with a gauge of less than 550 mm between them, unless that set of rails is designated as a railway line under [section 59(l)](#DLM342639):
 - (c) a railway that operates on a railway line excluded by regulations made under [section 59(m)](#DLM342639):
 - (d) a private cable car
@@ -187,7 +198,7 @@ The purpose of this Act is to—
   - (iii) a set of rails, having a gauge of less than 550 mm between them, that is designated as a railway line in regulations made under [section 59(l)](#DLM342639); and
   - (iv) except as provided in subparagraph (ii), any area within 5 m of a single rail or within 5 m of a line drawn midway between a set of rails; but
 - (c) excludes—
-  - (i) a railway line that is part of a railway used as an amusement device as defined in [section 21A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md) of the Machinery Act 1950:
+  - (i) a railway line that is part of a railway used as an amusement device:
   - (ii) a railway line excluded by regulations made under [section 59(m)](#DLM342639):
   - (iii) a railway line that exclusively serves private cable cars
 
@@ -236,7 +247,7 @@ The purpose of this Act is to—
   - (ii) significant damage to property; and
 - (b) there is a need for an early determination of the nature and extent of the action that the Agency would require the rail participant to take to mitigate that risk
 
-**WorkSafe** means WorkSafe New Zealand established by [section 5](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
+**transmission machinery** means any shaft, wheel, drum, pulley, system of fast and loose pulleys, gearing, coupling, clutch, driving belt, chain, rope, band, or other device by which the motion of a prime mover is transmitted to or received by any machine or appliance.
 
 (2) In this Act, the **rail activities** of a rail participant, or for which a rail participant is responsible, are as follows:
 
@@ -253,33 +264,45 @@ The purpose of this Act is to—
 <details><summary>Amendment history</summary>
 
 - Section 4(1) **Agency**: inserted, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **amusement device**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **approved safety case**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **Authority**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **Director**: repealed, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **enforcement officer** paragraph (a)(i): amended, on 1 October 2008, pursuant to [section 116(a)(vii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 4(1) **enforcement officer** paragraph (a)(ii): amended, on 1 October 2008, pursuant to [section 116(d)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 4(1) **health and safety regulator**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **ordinary safety assessment**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
+- Section 4(1) **prime mover**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) **railway** paragraph (a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) **railway line** paragraph (c)(i): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 4(1) **road** paragraph (a)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **road** paragraph (b)(ii): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **special safety assessment**: amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 4(1) **special safety assessment** paragraph (b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
-- Section 4(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 4(1) **transmission machinery**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) **WorkSafe**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
 <a id="DLM342263"></a>
 
-#### 5 All practicable steps
+#### 5 Meaning of reasonably practicable
 
-(1) In this Act, **all practicable steps**, in relation to achieving any result in any circumstances, means all steps to achieve the result that it is reasonably practicable to take in the circumstances, having regard to—
+In this Act, unless the context otherwise requires, **reasonably practicable**, in relation to a duty to ensure health and safety or to protect property, means that which is, or was, at a particular time, reasonably able to be done in relation to ensuring health and safety or the protection of property, taking into account and weighing up all relevant matters, including—
 
-- (a) the nature and severity of the injury that may be suffered if the result is not achieved; and
-- (b) the current state of knowledge about the likelihood that an injury of that nature and severity will be suffered if the result is not achieved; and
-- (c) the current state of knowledge about injuries of that nature; and
-- (d) the current state of knowledge about the means available to achieve the result, and about the likely efficacy of each of those means; and
-- (e) the availability and cost of each of those means.
+- (a) the likelihood of the hazard or the risk concerned occurring; and
+- (b) the degree of harm or damage that might result from the hazard or risk; and
+- (c) what the person concerned knows, or ought reasonably to know, about—
+  - (i) the hazard or risk; and
+  - (ii) ways of eliminating or minimising the risk; and
+- (d) the availability and suitability of ways to eliminate or minimise the risk; and
+- (e) after assessing the extent of the risk and the available ways of eliminating or minimising the risk, the cost associated with available ways of eliminating or minimising the risk, including whether the cost is grossly disproportionate to the risk.
 
-(2) To avoid doubt, a person required by this Act to take all practicable steps is required to take those steps only in respect of circumstances that the person knows or ought reasonably to know about.
+<details><summary>Amendment history</summary>
+
+- Section 5: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM342265"></a>
 
@@ -299,23 +322,31 @@ This Act binds the Crown.
 
 #### 7 General safety duties of rail participants and persons working for rail participants
 
-(1) A rail participant must take all practicable steps on its part to ensure that none of the rail activities for which it is responsible causes, or is likely to cause, the death of, or serious injury to, individuals.
+(1) A rail participant must ensure, so far as is reasonably practicable, that none of the rail activities for which it is responsible causes, or is likely to cause, the death of, or serious injury to, individuals.
 
 (2) No rail personnel of a rail participant may do or omit to do anything in respect of a rail vehicle, railway infrastructure, or railway premises if he or she knows or ought reasonably to know that act or omission will cause, or will be likely to cause, the death of, or serious injury to, individuals.
 
+<details><summary>Amendment history</summary>
+
+- Section 7(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM342269"></a>
 
-#### 8 Relationship of Act with Health and Safety in Employment Act 1992
+#### 8 Relationship of Act with Health and Safety at Work Act 2015
 
-(1) Nothing in this Act limits the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(1) Nothing in this Act limits the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
-(2) Despite subsection (1), the Agency and WorkSafe must enter into a memorandum of understanding with respect to investigations conducted and prosecutions taken under this Act or the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(2) Despite subsection (1), the Agency and the health and safety regulator must enter into a memorandum of understanding with respect to investigations conducted and prosecutions taken under this Act or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 (3) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 8(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 8 heading: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 8(1): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 8(2): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 8(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 8(3): repealed, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
@@ -325,7 +356,7 @@ This Act binds the Crown.
 
 #### 9 General safety duties of other persons
 
-(1) Every person on or near a rail vehicle, railway infrastructure, or railway premises commits an offence who fails to take all practicable steps to ensure that no individual dies or is seriously injured, and that no property is significantly damaged, as a result of any act or omission of that person.
+(1) Every person on or near a rail vehicle, railway infrastructure, or railway premises commits an offence who fails to ensure, so far as is reasonably practicable, that no individual dies or is seriously injured, and that no property is significantly damaged, as a result of any act or omission of that person.
 
 (2) Every person commits an offence who, not having lawful authority to do so, knowingly—
 
@@ -344,6 +375,12 @@ This Act binds the Crown.
 - (b) any person to whom [section 7(2)](#DLM342268) applies.
 
 1992 No 111 s 24
+
+<details><summary>Amendment history</summary>
+
+- Section 9(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM342272"></a>
 
@@ -980,7 +1017,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 #### 32 Approval of safety case
 
-(1) The Agency must consider each proposed safety case and, after consulting with the chief executive of the Department of Labour, either—
+(1) The Agency must consider each proposed safety case and, after consulting with WorkSafe, either—
 
 - (a) approve the form and content of the proposed safety case; or
 - (b) refuse to do so until the Agency is satisfied under [section 31(2)](#DLM342605).
@@ -1001,6 +1038,7 @@ A licence may not be transferred or assigned to any person without the prior wri
 
 <details><summary>Amendment history</summary>
 
+- Section 32(1): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 32(1): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(1)(b): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 32(2): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
@@ -1781,8 +1819,15 @@ If an offence is committed against this Act by a person as the employee, agent, 
 
 - (a) the other person—
   - (i) knew, or could reasonably be expected to have known, that the offence was to be, or was being, committed; and
-  - (ii) failed to take all practicable steps to prevent the commission of the offence; and
-- (b) the other person failed to take all practicable steps in the circumstances to remedy the effects of the act or omission that gave rise to the offence.
+  - (ii) failed to prevent, so far as was reasonably practicable, the commission of the offence; and
+- (b) the other person failed to remedy, so far as was reasonably practicable, the effects of the act or omission that gave rise to the offence.
+
+<details><summary>Amendment history</summary>
+
+- Section 65(a)(ii): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 65(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM342647"></a>
 
@@ -1791,7 +1836,13 @@ If an offence is committed against this Act by a person as the employee, agent, 
 If a body corporate is convicted of an offence against this Act, every director of the body corporate also commits the offence and is liable to the same penalty if it is proved that—
 
 - (a) the act or omission that constituted the offence took place with his or her express or implied authority; and
-- (b) he or she failed to take all practicable steps to prevent or stop that act, or remedy that omission.
+- (b) he or she failed, so far as was reasonably practicable, to prevent or stop that act or remedy that omission.
+
+<details><summary>Amendment history</summary>
+
+- Section 66(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM342648"></a>
 
@@ -2680,7 +2731,7 @@ A proceeding commenced under a provision of the [Transport Services Licensing Ac
 
 - (a) [regulations 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) and [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if every reference to a transport service licence issued under the [Transport Services Licensing Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) were a reference to a licence to carry out rail activities issued under this Act:
 - (b) [regulation 7A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out activities as an access provider or rail operator under this Act:
-- (c) item 2 in column 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out rail service activities under this Act:
+- (c) item 2 in column 2 of [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/74-transport-services-licensing-act-1989.md) must be read as if the reference to a rail service licence were a reference to a licence to carry out rail service activities under this Act:
 - (d) in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1989/313-transport-services-licensing-regulations-1989.md), every reference to—
   - (i) a rail service licence must be read as if it were a reference to a licence to carry out activities as a rail operator under this Act:
   - (ii) a rail service vehicle or rail service vehicles must be read as if it were a reference to a rail vehicle or rail vehicles, as the case may be.
@@ -2849,13 +2900,15 @@ This is a reprint of the Railways Act 2005 that incorporates all the amendments 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
