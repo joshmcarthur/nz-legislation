@@ -10,9 +10,9 @@ gazetted: "1994-03-31"
 
 # Health and Safety in Employment (Rates of Funding Levy) Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/49/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/49-health-and-safety-in-employment-rates-of-funding-levy-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/49/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 4 April 2016
 
 Catherine A Tizard, Governor-General
 
@@ -26,7 +26,13 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These regulations are administered by the Ministry of Business, Innovation and Employment.
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Health and Safety in Employment (Rates of Funding Levy) Regulations 1994: revoked, on 4 April 2016, by [regulation 5](../2016/20-health-and-safety-at-work-rates-of-funding-levy-regulations-2016.md#DLM6725446) of the Health and Safety at Work (Rates of Funding Levy) Regulations 2016 (LI 2016/20).
+
+</details>
 
 Pursuant to [sections 21(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and [59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, Her Excellency the Governor-General, acting by and with the advice and consent of the Executive Council, hereby makes the following regulations.
 
@@ -92,6 +98,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work (Rates of Funding Levy) Regulations 2016 (LI 2016/20): [regulation 5](../2016/20-health-and-safety-at-work-rates-of-funding-levy-regulations-2016.md#DLM6725446)
 
 [Health and Safety in Employment (Rates of Funding Levy) Amendment Regulations 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/57-health-and-safety-in-employment-rates-of-funding-levy-amendment-regulations-2014.md) (LI 2014/57)
 
