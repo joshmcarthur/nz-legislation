@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Crown Minerals Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/70-crown-minerals-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/70-crown-minerals-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/70-crown-minerals-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/70/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 4 April 2016
 
 **Assent:** 22 July 1991
 
@@ -191,6 +191,8 @@ Schedule 1 contains savings and transitional provisions that affect other provis
 
 **good industry practice**, in relation to an activity, means acting in a manner that is technically competent and at a level of diligence and prudence reasonably and ordinarily exercised by experienced operators engaged in a similar activity and under similar circumstances, but (for the purposes of this Act) does not include any aspect of the activity regulated under environmental legislation
 
+**health and safety regulator** has the same meaning as regulator in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015
+
 **in**, in relation to land, means on or under the surface of land
 
 **industrial rocks and building stones** includes aggregate, basalt, diatomite, dunite, granite, limestone, marble, perlite, pumice, sandstone, serpentine, slate, sand, and gravel
@@ -361,7 +363,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 **specified Act** means the—
 
-- (a) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
+- (a) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
 - (b) [Maritime Transport Act 1994](../1994/104-maritime-transport-act-1994.md#DLM334659):
 - (c) [Resource Management Act 1991](69-resource-management-act-1991.md#DLM230264):
 - (d) [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
@@ -390,9 +392,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 
 - (a) a Saturday, a Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, and Waitangi Day; and
 - (ab) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday; and
-- (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year
-
-**WorkSafe** means WorkSafe New Zealand established by section 5 of the WorkSafe New Zealand Act 2013.
+- (b) a day in the period commencing with 20 December in any year and ending with 15 January in the following year.
 
 (2) *\[Repealed\]*
 
@@ -424,7 +424,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **exploration permit**: amended, on 28 September 1993, by section 2(2)(a) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **gold fossicking area**: amended, on 24 May 2013, by [section 9(4)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **good industry practice** inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 2(1) **Health and Safety Regulator**: repealed, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) **health and safety regulator**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **industrial rocks and building stones**: amended, on 28 September 1993, by section 2(2)(b) of the Crown Minerals Amendment Act 1993 (1993 No 139).
 - Section 2(1) **internal waters**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **local authority**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -456,6 +456,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **Secretary**: repealed, on 24 May 2013, by [section 9(15)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **special purpose mining activity**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **specified Act**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 2(1) **specified Act** paragraph (a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **speculative prospector**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 - Section 2(1) **Tier 1 permit**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
@@ -463,7 +464,7 @@ and, except in [sections 10](#DLM246310) and [11](#DLM246311), includes any petr
 - Section 2(1) **underground gas storage facility**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **work programme**: inserted, on 24 May 2013, by [section 9(1)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(1) **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
-- Section 2(1) **WorkSafe**: inserted, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) **WorkSafe**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(2): repealed, on 24 May 2013, by [section 9(16)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 2(3): repealed, on 24 May 2013, by [section 9(16)](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756127) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 
@@ -1192,7 +1193,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 (3) For the purposes of the Minister satisfying himself or herself of the matter in subsection (2)(d), the Minister—
 
 - (a) is only required to undertake a high-level preliminary assessment; and
-- (b) must seek the views of WorkSafe and may, but is not required to, obtain the views of any other regulatory agency; and
+- (b) must seek the views of the health and safety regulator and may, but is not required to, obtain the views of any other regulatory agency; and
 - (c) may, but is not required to, rely on the views of the regulatory agencies; and
 - (d) is not required to duplicate any assessment process that a regulatory agency may be required to undertake in accordance with a specified Act.
 
@@ -1206,7 +1207,7 @@ Where the Minister considers it appropriate to do so, the Minister may require t
 <details><summary>Amendment history</summary>
 
 - Section 29A: inserted, on 24 May 2013, by [section 24](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756212) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 29A(3)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 29A(3)(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -1342,7 +1343,7 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 - (a) comply with—
   - (i) the conditions of the permit; and
   - (ii) this Act and the regulations; and
-  - (iii) the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and regulations made under that Act; and
+  - (iii) the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) and regulations made under that Act; and
 - (b) perform activities under the permit in accordance with good industry practice; and
 - (c) submit royalty returns, and pay royalties; and
 - (d) keep records for at least 7 years after the year to which they relate or for at least 2 years after the permit to which they relate ceases to be in force, whichever is the longer; and
@@ -1355,51 +1356,46 @@ Every permit holder shall be the owner of all minerals lawfully obtained by or o
 <details><summary>Amendment history</summary>
 
 - Section 33: replaced, on 24 May 2013, by [section 26](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756218) of the Crown Minerals Amendment Act 2013 (2013 No 14).
+- Section 33(1)(a)(iii): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
 <a id="DLM5228911"></a>
 
-#### 33A Exercise of permit conditional on clearance from WorkSafe
+#### 33A Exercise of permit conditional on authorisation
 
-(1) Subsection (2) applies if the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), or regulations made under that Act, expressly provide that WorkSafe must give its approval or consent before an activity can be carried out and the activity is an activity of a type authorised under a permit.
+(1) This section applies if—
+
+- (a) in accordance with regulations made under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) an activity must be authorised (as defined in [section 203](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544166) of that Act); and
+- (b) the activity is an activity of a type authorised under a permit; and
+- (c) the regulations referred to in paragraph (a) specify that it is an authorisation for the purposes of this section.
 
 (2) Despite the activity being authorised under a permit, it must not be carried out until—
 
-- (a) WorkSafe has given its approval or consent (in respect of the requirements of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) or regulations made under that Act); and
-- (b) WorkSafe has advised the chief executive that it has given its approval or consent; and
-- (c) the chief executive has notified the permit holder of WorkSafe's advice.
+- (a) it has been authorised in accordance with [subpart 2](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544165) of Part 5 of the Health and Safety at Work Act 2015 or regulations made under that Act; and
+- (b) the health and safety regulator has advised the chief executive that the activity has been so authorised; and
+- (c) the chief executive has notified the permit holder of the health and safety regulator's advice.
 
 <details><summary>Amendment history</summary>
 
-- Section 33A: inserted, on 24 May 2013, by [section 26](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756218) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 33A heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 33A(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 33A(2)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 33A(2)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 33A(2)(c): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 33A: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
 <a id="DLM5228912"></a>
 
-#### 33B WorkSafe to notify chief executive of breaches of legislation
+#### 33B Health and Safety regulator to notify chief executive of breaches of legislation
 
-(1) WorkSafe must notify the chief executive if—
+(1) The health and safety regulator must notify the chief executive if—
 
-- (a) a permit holder is issued with a prohibition notice under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); or
-- (b) an enforcement action is taken against the permit holder under that Act.
+- (a) a permit holder is issued with a prohibition notice under [section 105](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977057) of the Health and Safety at Work Act 2015; or
+- (b) an enforcement action (as defined in [section 141](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977114) of that Act) is taken against the permit holder under that Act.
 
-(2) Nothing in this Act derogates from WorkSafe's responsibility for the administration and enforcement of that Act.
-
-(3) In this section, **prohibition notice** and **enforcement action** have the meanings given by [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
+(2) Nothing in this Act derogates from the health and safety regulator's responsibility for the administration and enforcement of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 <details><summary>Amendment history</summary>
 
-- Section 33B: inserted, on 24 May 2013, by [section 26](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756218) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 33B heading: amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 33B(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 33B(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 33B: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -1979,14 +1975,14 @@ and any such extension shall be only for such period as the Minister considers r
 - (a) if the Minister is satisfied that the permit holder, given the change in permit operator, is likely to—
   - (i) comply with, and give proper effect to, the work programme for the permit; and
   - (ii) comply with the relevant obligations under this Act or the regulations in respect of reporting and the payment of fees and royalties; and
-- (b) if the change of operator relates to a Tier 1 permit for exploration or mining, if WorkSafe—
-  - (i) is satisfied that any requirements of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
+- (b) if the change of operator relates to a Tier 1 permit for exploration or mining, if the health and safety regulator—
+  - (i) is satisfied that any requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), or regulations made under that Act, that the proposed operator must meet before carrying out day-to-day management of activities under the permit have been, or are likely to be, met; and
   - (ii) has advised the chief executive that it is so satisfied.
 
 <details><summary>Amendment history</summary>
 
 - Section 41C: inserted, on 24 May 2013, by [section 33](../2013/14-crown-minerals-amendment-act-2013.md#DLM4756235) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 41C(3)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 41C(3)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -3202,10 +3198,10 @@ Any person may, for the purpose of inspection, have access to any document recor
 
 #### 90E Providing information to regulatory agencies
 
-(1) The Minister, an appropriate Minister, or the chief executive may provide to WorkSafe any information, or a copy of any document, that he or she—
+(1) The Minister, an appropriate Minister, or the chief executive may provide to the health and safety regulator any information, or a copy of any document, that he or she—
 
 - (a) holds in relation to the performance or exercise of his or her functions, duties, or powers under this Act that relate to a permit or an application for a permit; and
-- (b) considers may assist WorkSafe's chief executive in the performance or exercise of his or her functions, duties, or powers under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+- (b) considers may assist the health and safety regulator in the performance or exercise of the regulator’s functions, duties, or powers under any relevant health and safety legislation (as defined in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of the Health and Safety at Work Act 2015).
 
 (2) The Minister, an appropriate Minister, or the chief executive may provide to Maritime New Zealand any information, or a copy of any document, that he or she—
 
@@ -3233,8 +3229,7 @@ Any person may, for the purpose of inspection, have access to any document recor
 <details><summary>Amendment history</summary>
 
 - Section 90E: inserted, on 24 May 2013, by [section 43](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081549) of the Crown Minerals Amendment Act 2013 (2013 No 14).
-- Section 90E(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 90E(1)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 90E(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -4826,7 +4821,7 @@ This subpart applies to existing privileges in replacement of all provisions con
 
 <a id="DLM5239337"></a>
 
-#### 15 Administration of existing privileges in respect of Resource Management Act 1991 and Health and Safety in Employment Act 1992 matters
+#### 15 Administration of existing privileges in respect of Resource Management Act 1991 and Health and Safety at Work Act 2015 matters
 
 (1) Subject to [clause 16](#DLM5239338), the functions, powers, and duties—
 
@@ -4845,21 +4840,29 @@ are exercisable or performable by the appropriate consent authority and the prov
 
 (6) A local authority has, for the purposes of exercising or performing its functions, powers, and duties in relation to an existing privilege under this section, all of the powers conferred on an enforcement officer by [section 332](69-resource-management-act-1991.md#DLM239020) of the Resource Management Act 1991.
 
-(7) Despite [clause 12(1)(d)](#DLM5239334) or [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, the functions, powers, and duties that—
+(7) Despite [clause 12(1)(d)](#DLM5239334) or [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992,—
 
-- (a) before the commencement of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), would have been exercisable or performable by any person in respect of an existing privilege; and
-- (b) concern matters that are within the functions, powers, and duties of an Inspector holding office under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992—
-
-are exercisable or performable by an Inspector in relation to the existing privilege and that Act applies accordingly with any necessary modifications.
+- (a) the health and safety regulator or an inspector may exercise or perform the functions, powers, and duties—
+  - (i) that would have been exercisable or performable by any person in respect of an existing privilege before the commencement of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); and
+  - (ii) that concern matters that are within the functions, powers, and duties of the regulator or an inspector under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or the [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001); and
+- (b) the Acts referred to in paragraph (a)(ii) apply accordingly with any necessary modifications.
 
 (8) Despite [clause 12(1)(d)](#DLM5239334), the functions, powers, and duties—
 
 - (a) that before the commencement of the principal Act would have been exercisable or performable by an Inspector and that would have arisen in respect of an existing privilege, or of any condition of an existing privilege, or of any provisions of an Act that relate to an existing privilege; and
-- (b) that concern matters that are not within the functions of a local authority under [section 30](69-resource-management-act-1991.md#DLM232560) or [31](69-resource-management-act-1991.md#DLM232574) of the Resource Management Act 1991 or an Inspector under [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992—
+- (b) that concern matters that are not within the functions of a local authority under [section 30](69-resource-management-act-1991.md#DLM232560) or [31](69-resource-management-act-1991.md#DLM232574) of the Resource Management Act 1991 or the regulator or an inspector under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or the [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001)—
 
 are exercisable or performable by the chief executive, and the provisions of the Act relating to the existing privilege apply accordingly, with any necessary modifications.
 
 (9) References in this section to the Minister include references to any statutory officer appointed under the Act under which the existing privilege was granted.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 15 heading: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 1 clause 15(7): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 1 clause 15(8)(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM5239338"></a>
 
@@ -5239,6 +5242,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
