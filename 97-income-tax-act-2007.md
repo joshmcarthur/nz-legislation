@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 1 November 2007
 
@@ -1879,7 +1879,7 @@ amount, association, income, income year, member
 
 <details><summary>Amendment history</summary>
 
-- Section CB 33(2) heading: substituted (with effect on 1 April 2008 and ), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CB 33(2) heading: substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section CB 33(2): substituted (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 5(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586200) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -4234,7 +4234,7 @@ This subsection is overridden by subsection (6).
 
 **Capital losses amount: company existing before 1 April 1988**
 
-(10) In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of —
+(10) In the case of a company that existed before 1 April 1988, the capital losses amount cannot be more than the total of—
 
 - (a) the amount of the **capital gains** item in the formula in subsection (1) to the extent derived after 31 March 1988; and
 - (b) the amount of the **capital property distributed** item, minus the amount of the **cost** item, in the formula.
@@ -11220,12 +11220,18 @@ company, employee, employer, fringe benefit, group of companies, lease
 A benefit that an employer provides to an employee is not a fringe benefit to the extent to which it—
 
 - (a) is related to the employee’s health or safety; and
-- (b) is aimed at hazard management in the workplace as contemplated in the Health and Safety in Employment Act 1992; and
+- (b) is aimed at managing risks to health and safety in the workplace as provided under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); and
 - (c) would be excluded by [section CX 23](#DLM1513380) from being a fringe benefit if provided on the employer’s premises.
 
 employee, employer, employment, fringe benefit
 
 2004 No 35 s [CX 20B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 24(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM1513384"></a>
 
@@ -23323,7 +23329,7 @@ amount, capital limitation, deduction, diminished value, general limitation, gen
 
 <a id="DLM4883374"></a>
 
-#### DZ 20 Expenditure incurred while income-earning activity interrupted by Canterbury earthquake)
+#### DZ 20 Expenditure incurred while income-earning activity interrupted by Canterbury earthquake
 
 **When this section applies**
 
@@ -51507,7 +51513,7 @@ acquire, adjusted tax value, amortising property, amount, company, consolidated 
 
 **When this section applies**
 
-(1) This section applies in an income year when 2 companies (**company A** and **company B**) are in the same consolidated group for the whole of the income year, and —
+(1) This section applies in an income year when 2 companies (**company A** and **company B**) are in the same consolidated group for the whole of the income year, and—
 
 - (a) company A transfers land to company B, and company B holds the land for the remainder of the income year; or
 - (b) company A stops carrying on a business, and company B carries on the business for the remainder of the income year.
@@ -77632,7 +77638,7 @@ credits attached − imputation debits.
 - (a) **total dividends** is the total amount of all dividends derived in the circumstances set out in subsection (2), including imputation credits and FDP credits attached to the dividends:
 - (b) **taxable income** is the taxable income of the company for the income year in which the dividends are derived:
 - (c) **tax liability** is the company’s income tax liability for the income year:
-- (d) **debits** is the imputation credits attached to the dividends that have been cancelled by an imputation debit arising during the income year under —
+- (d) **debits** is the imputation credits attached to the dividends that have been cancelled by an imputation debit arising during the income year under—
   - (i) [section OB 41](#DLM1518791) in the company’s imputation credit account; or
   - (ii) [section OP 42](#DLM1519499) in the imputation credit account of the consolidated imputation group of which the company is part.
 
@@ -86481,7 +86487,7 @@ amount of tax, employment-related loan, extra pay, income, income tax liability,
 
 <details><summary>Amendment history</summary>
 
-- Section RA 21(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 494](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178690) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 21(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 494(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178690) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
 
@@ -96205,7 +96211,7 @@ In this Act, unless the context requires otherwise,—
 - (ac) despite paragraph (a), in [sections CE 1](#DLM1512779), [CE 1B](#DLM6439711), and [CW 16B to CW 16F](#DLM6439779) (which relate to accommodation provided in connection with employment), includes an employee provided with accommodation or an accommodation payment as described in section CE 1(3)(a) (Amounts derived in connection with employment):
 - (b) in sections [CW 17](#DLM1513183), [CW 17B](#DLM2539604), [CW 17C](#DLM2539606), [CW 17CB](#DLM6440600), [CW 17CC](#DLM6191734), and [CW 18](#DLM1513185) (which relate to expenditure, reimbursement, and allowances of employees) includes a person to whom [section RD 3(2) to (4)](#DLM1519941) (PAYE income payments) applies:
 - (c) in the FBT rules, and in the definition of **shareholder-employee** (paragraph (b)), does not include a person if the only PAYE income payment received or receivable is—
-  - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c) and (7)](#DLM1519947)  (Salary or wages):
+  - (i) a payment referred to in [section RD 5(1)(b)(iii), (3), (3B), (6)(b), (bb), (bc), and (c) and (7)](#DLM1519947) (Salary or wages):
   - (ii) a schedular payment referred to in [schedule 4](#DLM1523257), parts A and I (Rates of tax for schedular payments) for which the person is liable for income tax under [section BB 1](#DLM1512320) (Imposition of income tax):
 - (d) is defined in [section DC 15](#DLM1513795) (Some definitions) for the purposes of [sections DC 12 to DC 14](#DLM1513788) (which relate to share purchase schemes):
 - (db) does not include an owner of a look-through company or a person who has a look-through interest for a look-through company, unless the owner or person is a working owner:
@@ -98178,7 +98184,7 @@ In this Act, unless the context requires otherwise,—
 
 **non-filing taxpayer** means—
 
-- (a) a person to whom [section 33A(1) or (1B)](../1994/166-tax-administration-act-1994.md#DLM351039) of the Tax Administration Act 1994 applies and to whom 1 of the following applies:
+- (a) a person who meets the requirements of [section 33AA(1)](../1994/166-tax-administration-act-1994.md#DLM6803656) or [33D](../1994/166-tax-administration-act-1994.md#DLM6803681) of the Tax Administration Act 1994 and to whom 1 of the following applies:
   - (i) they do not receive an income statement for a tax year; or
   - (ii) the Commissioner is not required to send them an income statement for a tax year; or
   - (iii) the Commissioner is prohibited from sending them an income statement for a tax year; or
@@ -100816,7 +100822,8 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(128)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-attributing Australian CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(128)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-creditable dividend**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(129)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section YA 1 **non-filing taxpayer** paragraph (a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 235(37)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **non-filing taxpayer** paragraph (a): amended, on 1 April 2016 (applying for income years beginning on or after that date), by [section 235(38)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **non-filing taxpayer** paragraph (a): amended, on 1 April 2016, by [section 154(25)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section YA 1 **non-filing taxpayer** paragraph (b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 557(130)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **non-filing taxpayer** paragraph (b): amended, on 21 December 2010, by [section 132(29)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **non-IFRS designated FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(30)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -101471,7 +101478,7 @@ associated person, company, land provisions, market value circumstance, market v
 
 **Degree of relationship**
 
-(1) Two persons are associated persons if —
+(1) Two persons are associated persons if—
 
 - (a) they are within 2 degrees of blood relationship:
 - (b) they are married, in a civil union, or in a de facto relationship:
@@ -109622,7 +109629,7 @@ After section 78: insert the following:
 >
 > #### 78C Disclosure when changes occur
 >
-> A taxpayer must provide to the Commissioner, as soon as possible, all relevant information if —
+> A taxpayer must provide to the Commissioner, as soon as possible, all relevant information if—
 >
 > - (a) an amount referred to in section LJ 6 of the Income Tax Act 2007 is changed; and
 > - (b) the change occurs after the taxpayer has made an application under section 78B.
@@ -117700,13 +117707,9 @@ Notes
 
 see section 2
 
-<a id="DLM1696088"></a>
-
 #### 1 Title
 
-This Act is the Taxation (Limited Partnerships) Act 2008.
-
-<a id="DLM1696089"></a>
+This Act is the [Taxation (Limited Partnerships) Act 2008](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185002).
 
 #### 2 Commencement
 
@@ -117714,221 +117717,103 @@ This Act comes into force on 1 April 2008.
 
 ## Part 1 Amendments to Income Tax Act 2007
 
-<a id="DLM1696091"></a>
-
-#### 4 New section CB 27B
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696097"></a>
-
 #### 5 New heading and section CB 35 added
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696301"></a>
-
-#### 6 Meaning of asset for sections CU 3 to CU 10
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696302"></a>
-
-#### 7 Amount treated as repayment for purposes of section CU 17: net income
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696303"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 8 New heading and section CW 55B added
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696307"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 9 New heading and section CX 62 added
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696311"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 10 New heading and section DV 20 added
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696315"></a>
-
-#### 11 New section DO 11B inserted
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696321"></a>
-
-#### 12 Meaning of asset for sections DU 1 to DU 7
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696322"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 13 Financial arrangements, income, and expenditure relevant to criteria
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696323"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 14 Section EX 13 repealed
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696324"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 15 Cash basis holder
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696325"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 16 Attribution rule: calculation
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696326"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 17 New heading and section GB 50 added
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696330"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 18 Section HD 20 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696335"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 19 New subpart HG
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696394"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 20 Section HR 1 repealed
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696395"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 21 New sections HZ 3 and HZ 4
 
 (1) *Amendments incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696404"></a>
+(2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 22 When unincorporated bodies hold certificates
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) For a person who is not a limited partner in a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM1696407"></a>
+(2) For a person who is not a limited partner in a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
 #### 23 Definitions
 
 (1) This section amends section YA 1.
 
-(2) *Amendment incorporated in the principal Act.*
+(2)–(14) *Amendment incorporated in the principal Act.*
 
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendment incorporated in the principal Act.*
-
-(6) *Amendment incorporated in the principal Act.*
-
-(7) *Amendment incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendment incorporated in the principal Act.*
-
-(10) *Amendment incorporated in the principal Act.*
-
-(11) *Amendments incorporated in the principal Act.*
-
-(12) *Amendment incorporated in the principal Act.*
-
-(13) *Amendments incorporated in the principal Act.*
-
-(14) *Amendment incorporated in the principal Act.*
-
-(15) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsections (2) to (14) apply for income years starting on and after 1 April 2008.
-
-<a id="DLM1696457"></a>
-
-#### 24 Partnerships: partnership and partner
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsections (1) and (2) apply for income years starting on and after 1 April 2008.
-
-<a id="DLM1696458"></a>
-
-#### 25 Partnerships: partnership and associate of partner
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsections (1) and (2) apply for income years starting on and after 1 April 2008.
-
-<a id="DLM1696459"></a>
+(15) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsections (2) to (14) apply for income years starting on and after 1 April 2008.
 
 #### 26 Classes of income treated as having New Zealand source
 
-(1) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
-(2) *Amendments incorporated in the principal Act.*
-
-(3) For a person who is not a limited partner of a limited partnership registered under the [Limited Partnerships Act 2008](../2008/1-limited-partnerships-act-2008.md#DLM1139100), subsections (1) and (2) apply for income years starting on and after 1 April 2008.
+(3) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsections (1) and (2) apply for income years starting on and after 1 April 2008.
 
 **Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008**
 
@@ -117936,53 +117821,47 @@ This Act comes into force on 1 April 2008.
 
 see section 2
 
-<a id="DLM1772401"></a>
-
 #### 1 Title
 
-This Act is the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008.
-
-<a id="DLM1772402"></a>
+This Act is the [Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328000).
 
 #### 2 Commencement
 
 (1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
 
-(2) In [Part 1](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328015), other than [sections 3](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328014), [4](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328017), [9](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328031) and [11](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033),—
+(2) In Part 1, other than sections 3, 4, 9 and 11,—
 
 - (a) the subsections (1) of the sections are treated as coming into force on 1 April 2008:
 - (b) the subsections (2) of the sections come into force on 1 April 2009:
 - (c) the subsections (3) of the sections come into force on 1 April 2010:
 - (d) the subsections (4) of the sections come into force on 1 April 2011.
 
-(3) In [Part 1](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328015), [11](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328033),—
+(3) In Part 1, 11,—
 
 - (a) subsection (1) comes into force on 1 July 2008:
 - (b) subsection (2) comes into force on 1 April 2009:
 - (c) subsection (3) comes into force on 1 April 2010:
 - (d) subsection (4) comes into force on 1 April 2011.
 
-(4) In [Part 2](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328034), other than [sections 12](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328036) and [17](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328045),—
+(4) In Part 2, other than sections 12 and 17,—
 
 - (a) the subsections (1) of the sections come into force on 1 October 2008:
 - (b) the subsections (2) of the sections come into force on 1 April 2010:
 - (c) the subsections (3) of the sections come into force on 1 April 2011.
 
-(5) In [Part 3](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328047),—
+(5) In Part 3,—
 
-- (a) [Sections 59](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328115) and [60](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328117) are treated as coming into force on 19 December 2007:
-- (b) [Sections 24](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328057), [25](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328058), [26(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059), [27](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328060), [28](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328061), [29](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328062), [30](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328063), [32](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328065), [33](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328066), [34](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328075), [35](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328076), [36](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328077), [37](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328078), [38](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328079), [43](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328084), [44](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328085), [45](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328086), [46](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328087), [48(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) and (3)(a), [49](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328101), [50](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328102), [56](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328109), and [58](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328113) are treated as coming into force on 1 April 2008:
-- (c) [Sections 20](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050), [21](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328052), [22](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328053), [23](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328054), [31](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328064), [48(4)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328093) and (5), [55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108), and [57](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328111) come into force on 1 July 2008:
-- (d) [Sections 39](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328080), [40](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328081), [41](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328082), [42](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328083), [47](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328088), [51](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328103), and [52](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328104) come into force on 1 October 2008:
-- (e) [Section 26(2)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328059) comes into force on 1 April 2009.
+- (a) Sections 59 and 60 are treated as coming into force on 19 December 2007:
+- (b) Sections 24, 25, 26(1), 27, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 43, 44, 45, 46, 48(2) and (3)(a), 49, 50, 56, and 58 are treated as coming into force on 1 April 2008:
+- (c) Sections 20, 21, 22, 23, 31, 48(4) and (5), 55, and 57 come into force on 1 July 2008:
+- (d) Sections 39, 40, 41, 42, 47, 51, and 52 come into force on 1 October 2008:
+- (e) Section 26(2) comes into force on 1 April 2009.
 
 ## Part 1 Personal tax cuts and Working for Families tax credit increase: 2008–09 start
 
-<a id="DLM1772455"></a>
-
 #### 3 Application
 
-In this Part, other than [sections 4](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328017) and [9](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328031),—
+In this Part, other than sections 4 and 9,—
 
 - (a) the subsections (1) of the sections apply for the 2008–09 income year and later income years:
 - (b) the subsections (2) of the sections apply for the 2009–10 income year and later income years:
@@ -117993,15 +117872,11 @@ In this Part, other than [sections 4](../2008/36-taxation-personal-tax-cuts-annu
 
 ### Amendments to Income Tax Act 2007
 
-<a id="DLM1772459"></a>
-
 #### 24 Heading and section LC 1 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-<a id="DLM1772461"></a>
 
 #### 25 Section LC 2 repealed
 
@@ -118009,69 +117884,11 @@ In this Part, other than [sections 4](../2008/36-taxation-personal-tax-cuts-annu
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
 
-<a id="DLM1772462"></a>
-
-#### 26 Child's income
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 income year and later income years.
-
-(4) Subsection (2) applies for the 2009–10 income year and later income years.
-
-<a id="DLM1772463"></a>
-
-#### 27 Tax credits for absentees
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-<a id="DLM1772464"></a>
-
-#### 28 Adjustment for change in return date
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-<a id="DLM1772465"></a>
-
-#### 29 Adjustment when person is non-resident for part of tax year
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-<a id="DLM1772466"></a>
-
-#### 30 Adjustment when person is non-resident
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
-
-(3) Subsections (1) and (2) apply for the 2008–09 income year and later income years.
-
-<a id="DLM1772468"></a>
-
 #### 32 Tax credits for supplementary dividends
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-<a id="DLM1772479"></a>
-
-#### 33 New sections MF 4B and MF 4C
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 income year.
-
-<a id="DLM1772489"></a>
 
 #### 34 Meaning of net family scheme income
 
@@ -118079,25 +117896,11 @@ In this Part, other than [sections 4](../2008/36-taxation-personal-tax-cuts-annu
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
 
-<a id="DLM1772491"></a>
-
-#### 36 Calculation of maximum permitted ratios
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-<a id="DLM1772493"></a>
-
 #### 37 Tax credits for non-resident investors
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
+(1), (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 income year and later income years.
-
-<a id="DLM1772496"></a>
 
 #### 38 Payment dates for terminal tax
 
@@ -118105,170 +117908,17 @@ In this Part, other than [sections 4](../2008/36-taxation-personal-tax-cuts-annu
 
 (2) Subsection (1) applies for the 2008–09 income year and later income years.
 
-<a id="DLM1772498"></a>
-
 #### 43 Calculation of all-inclusive pay
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 income year and later income years.
-
-<a id="DLM1772901"></a>
 
 #### 44 Resident passive income
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
+(1), (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 income year and later income years.
-
-<a id="DLM1800000"></a>
-
-#### 47 New sections RZ 5B and RZ 5C
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for provisional tax instalments payable on or after 1 October 2008.
-
-<a id="DLM1772904"></a>
-
-#### 48 Definitions
-
-(1) This section amends [section YA 1](#DLM1520575).
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) Subsections (2) and (3)(a) apply for the 2008–09 income year and later income years.
-
-<a id="DLM1772913"></a>
-
-#### 49 Treatment of qualifying company election tax, FBT, FDP penalty tax, imputation penalty tax, and withdrawal tax
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 income year and later income years.
-
-**Income Tax (Minimum Family Tax Credit) Order 2008**
-
-Anand Satyanand, Governor-General
-
-**Order in Council**
-
-At Wellington this 6th day of October 2008
-
-Present:<br>His Excellency the Governor-General in Council
-
-Pursuant to [section MF 7(1)(d)](#DLM1518597) of the Income Tax Act 2007, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following order.
-
-**Order**
-
-<a id="DLM1952802"></a>
-
-#### 1 Title
-
-This order is the [Income Tax (Minimum Family Tax Credit) Order 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/384-income-tax-minimum-family-tax-credit-order-2008.md).
-
-<a id="DLM1952803"></a>
-
-#### 2 Commencement
-
-This order comes into force on 1 April 2009.
-
-<a id="DLM1952804"></a>
-
-#### 3 Increase of prescribed amount in formula for minimum family tax credit
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subclause (1) applies in respect of the 2009–10 tax year and later tax years.
-
-Rebecca Kitteridge,<br>Clerk of the Executive Council.
-
-Date of notification in *Gazette*: 9 October 2008.
-
-**Taxation (Urgent Measures and Annual Rates) Act 2008**
-
-2008-12-15
-
-see section 2
-
-<a id="DLM1812790"></a>
-
-#### 1 Title
-
-This Act is the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764900).
-
-<a id="DLM1812791"></a>
-
-#### 2 Commencement
-
-(1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
-
-(2) In [Part 1](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764919), other than [sections 3](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764920), [4](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764922), and [15](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764943),—
-
-- (a) the subsections (1) of the sections come into force on 1 April 2009:
-- (b) the subsections (2) of the sections come into force on 1 April 2010:
-- (c) the subsections (3) of the sections come into force on 1 April 2011.
-
-(3) In [Part 2](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764946),—
-
-- (a) [sections 24](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764961), [27](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764965), and [28](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764967) are treated as coming into force on 19 December 2007:
-- (b) [section 19(1)(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949) and (b) is treated as coming into force on 1 April 2008:
-- (c) [sections 19(1)(c)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [21](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764957), [25](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764963), and [26](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764964) come into force on 1 April 2009:
-- (d) [sections 19(1)(d)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764949), [20(2) to (7)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950), and [22](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764958) come into force on 1 October 2009.
-
-(4) In [Part 3](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764968),—
-
-- (a) [sections 33(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979) and [40](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764988) are treated as coming into force on 1 April 2008:
-- (b) [section 41](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764990) is treated as coming into force on 29 May 2008:
-- (c) [sections 34](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764980) and [35](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764981) are treated as coming into force on 1 October 2008:
-- (d) [sections 29](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764970), [31](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764973), [33(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764979), [36(2)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764982), [37](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764984), and [39](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) come into force on 1 April 2009:
-- (e) [section 32](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764978) comes into force on 1 April 2010.
-
-(5) In [Part 4](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764991), [sections 43](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764994), [44](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764995), [45](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764996), [46](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764997), [48](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764999), [50](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765002), [52](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765005), [53](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765006), [54](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765007), [55](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765008), [56(2) and (3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765011), [57](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765014), and [58](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1765016) come into force on 1 April 2009.
-
-## Part 2 Research and development tax credits repeal
-
-### Amendments to Income Tax Act 2007
-
-<a id="DLM1814579"></a>
-
-#### 19 Subpart LH—Tax credits for expenditure on research and development
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1)(a) and (b) applies for the 2008–09 income year and later income years.
-
-(3) Subsection (1)(c) applies for the 2009–10 income year and later income years.
-
-<a id="DLM1947307"></a>
-
-#### 21 Some definitions
-
-(1) *Amendment incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2009–10 income year and later income years.
-
-## Part 3 Annual rates, independent earner tax credit, and consequential personal tax cuts amendments
-
-### Annual rates of income tax for 2009–10 tax year
-
-<a id="DLM1947310"></a>
-
-#### 29 Rates of income tax for 2009–10 tax year
-
-(1) Income tax imposed by [section BB 1](#DLM1512320) of the Income Tax Act 2007 must, for the 2009–10 tax year, be paid at the basic rates specified in [schedule 1](#DLM1523192) of that Act.
-
-(2) [Section 61](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328119) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 is repealed.
 
 **Taxation (Business Tax Measures) Act 2009**
 
@@ -118276,31 +117926,25 @@ This Act is the [Taxation (Urgent Measures and Annual Rates) Act 2008](../2008/1
 
 see section 2
 
-<a id="DLM1952900"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826000).
-
-<a id="DLM1952901"></a>
 
 #### 2 Commencement
 
 (1) This Act comes into force on the date on which it receives the Royal assent, except as provided in this section.
 
-(2) In [Part 1](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826007), the sections, other than [sections 3](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826009) and [24](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826029), come into force on 1 April 2009.
+(2) In Part 1, the sections, other than sections 3 and 24, come into force on 1 April 2009.
 
-(3) In [Part 2](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826031),—
+(3) In Part 2,—
 
-- (a) [section 32](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826038) is treated as coming into force on 19 December 2007:
-- (b) [sections 29(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034), [30(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826035), and [31(1)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826036) come into force on 1 April 2009:
-- (c) [sections 29(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826034), [30(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826035), and [31(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826036) come into force on 1 April 2010.
+- (a) section 32 is treated as coming into force on 19 December 2007:
+- (b) sections 29(1), 30(1), and 31(1) come into force on 1 April 2009:
+- (c) sections 29(2), 30(2), and 31(2) come into force on 1 April 2010.
 
 ## Part 1 Business tax measures
 
 ### Amendments to Income Tax Act 2007
-
-<a id="DLM1952928"></a>
 
 #### 4 New heading and new section DB 62
 
@@ -118308,17 +117952,11 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 (2) Subsection (1) applies for the 2009–10 income year and later income years.
 
-<a id="DLM1952934"></a>
-
 #### 5 Valuing closing stock under $5,000
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
+(1), (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2009–10 income year and later income years.
-
-<a id="DLM1952937"></a>
 
 #### 6 When use of spreading method not required
 
@@ -118326,25 +117964,17 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 (2) Subsection (1) applies for the 2009–10 income year and later income years.
 
-<a id="DLM1952939"></a>
-
 #### 7 Straight-line method
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2009–10 income year and later income years.
 
-<a id="DLM1952941"></a>
-
 #### 8 Consistency of use of straight-line method and market valuation method
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
+(1), (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2009–10 income year and later income years.
-
-<a id="DLM1952944"></a>
 
 #### 9 Section EW 54 replaced
 
@@ -118352,43 +117982,23 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 (2) Subsection (1) applies for the 2009–10 income year and later income years.
 
-<a id="DLM1952949"></a>
-
 #### 10 Section EW 56 repealed
 
 (1) *Amendment incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2009–10 income year and later income years.
 
-<a id="DLM1952951"></a>
-
 #### 11 Thresholds
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
-
-(3) *Amendment incorporated in the principal Act.*
-
-(4) *Amendment incorporated in the principal Act.*
+(1)–(4) *Amendment incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for the 2009–10 income year and later income years.
 
-<a id="DLM1952956"></a>
-
 #### 12 Financial arrangements, income, and expenditure relevant to criteria
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendment incorporated in the principal Act.*
 
 (5) Subsections (1) to (4) apply for the 2009–10 income year and later income years.
-
-<a id="DLM1952961"></a>
 
 #### 13 Section EW 59 replaced
 
@@ -118396,13 +118006,9 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 (2) Subsection (1) applies for the 2009–10 income year and later income years.
 
-<a id="DLM1952965"></a>
-
 #### 14 Trustee of deceased's estate
 
-(1) *Amendment incorporated in the principal Act.*
-
-(2) *Amendment incorporated in the principal Act.*
+(1), (2) *Amendment incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2009–10 income year and later income years.
 
@@ -118410,41 +118016,53 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 ### Amendments to Income Tax Act 2007
 
-<a id="DLM1952971"></a>
-
 #### 29 Employer's liability for attributed benefits
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) In [section RD 50(5)](#DLM1520086), “61.29%” is replaced by “58.73%”.
+(2) *\[Repealed\]*
 
 (3) Subsection (1) applies for the 2009–10 income year and later income years.
 
 (4) Subsection (2) applies for the 2010–11 income year and later income years.
 
-<a id="DLM1952975"></a>
+<details><summary>Amendment history</summary>
+
+- Section 29(2): repealed, on 29 May 2009, by [section 4](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095413) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 #### 30 Calculation for certain employees when information lacking
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) In [section RD 52(3)(b)](#DLM1520105), “61.29%” is replaced by “58.73%”.
+(2) *\[Repealed\]*
 
 (3) Subsection (1) applies for the 2009–10 income year and later income years.
 
 (4) Subsection (2) applies for the 2010–11 income year and later income years.
 
-<a id="DLM1952979"></a>
+<details><summary>Amendment history</summary>
+
+- Section 30(2): repealed, on 29 May 2009, by [section 4](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095413) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 #### 31 Pooling non-attributed benefits
 
 (1) *Amendment incorporated in the principal Act.*
 
-(2) In [section RD 53(4)(a)](#DLM1520107), “61%” is replaced by “59%”.
+(2) *\[Repealed\]*
 
 (3) Subsection (1) applies for the 2009–10 income year and later income years.
 
 (4) Subsection (2) applies for the 2010–11 income year and later income years.
+
+<details><summary>Amendment history</summary>
+
+- Section 31(2): repealed, on 29 May 2009, by [section 4](../2009/14-taxation-budget-tax-measures-act-2009.md#DLM2095413) of the Taxation (Budget Tax Measures) Act 2009 (2009 No 14).
+
+</details>
 
 **Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009**
 
@@ -118452,13 +118070,9 @@ This Act is the [Taxation (Business Tax Measures) Act 2009](../2009/5-taxation-b
 
 see section 2
 
-<a id="DLM2692101"></a>
-
 #### 1 Title
 
 This Act is the [Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400100).
-
-<a id="DLM2692100"></a>
 
 #### 2 Commencement
 
@@ -118529,41 +118143,21 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (32) Sections 33, 49, 55, 94, 132(1), (3), (5), and (6), 185, 186, 187, 189, 190, 193, 194, 199, 296(1), (5), and (7), 297(1), (3), and (4), 307, 310, 325, 326, 327, 372, 373, 374, 375, 380, 381(1), (3), and (5), 382, 386, 388(1), (3), and (4), 392, 396, 399(5) and (9), 400(1), (4), and (5), 402, 410, 411, 418, 420(2) and (4), 439, 445(2), (3), and (5), 447(1), (3), and (4), 449, 450, 451, 452(1), (2), (4), and (5), 454, 458, 459(2) and (4), 460(1), (5), and (6), 461(2) and (4), 467, 469(2) and (4), 483, 484, 557(6), (12), (20), (27), (33), (35), (46), (56), (65), (67), (72), (87), (90), (112), (113), (120), (122), (124), (151), (152), (153), (161), (162), (163), (168), (169), (172), (178), (189), (190), (194), (201), (205), (207), (218), and (226), 577(1) and (3), 629, and 663 come into force on 1 July 2010.
 
-<a id="DLM2692103"></a>
-
 ## Part 1 Amendments to Income Tax Act 2007
-
-<a id="DLM2692106"></a>
 
 #### 5 Withholding liabilities
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
+(1)–(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 (8) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692107"></a>
-
 #### 6 Other obligations
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692113"></a>
 
 #### 9 Section CB 27B repealed
 
@@ -118571,25 +118165,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
-<a id="DLM2692118"></a>
-
 #### 11 New section CC 8B inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692121"></a>
-
 #### 12 What is a transfer of value?
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692123"></a>
 
 #### 14 Section CD 21 repealed
 
@@ -118597,41 +118183,25 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692127"></a>
-
 #### 16 Treasury stock acquisitions
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2698800"></a>
-
 #### 17 Property made available intra-group
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2010–11 and later income years.
 
 (5) Subsection (2) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692131"></a>
-
 #### 20 Available subscribed capital (ASC) amount
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692133"></a>
 
 #### 22 Heading and sections CD 45 to CD 52 repealed
 
@@ -118639,33 +118209,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692134"></a>
-
 #### 23 Prevention of double taxation of share cancellation dividends
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692135"></a>
-
 #### 24 Amounts derived in connection with employment
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2692140"></a>
 
 #### 27 New subpart CO inserted
 
@@ -118673,33 +118227,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
-<a id="DLM2692147"></a>
-
 #### 29 When attributed CFC income arises
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) to (4) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692149"></a>
-
 #### 30 When FIF income arises
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM3121732"></a>
 
 #### 33 Sections CR 1 and CR 2 replaced
 
@@ -118709,8 +118247,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM2692158"></a>
 
 #### 34 New section CR 4 added
 
@@ -118725,89 +118261,29 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
   - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
   - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692162"></a>
-
-#### 35 Withdrawals
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2692163"></a>
-
-#### 36 Exclusions of withdrawals of various kinds
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692164"></a>
-
-#### 37 Exclusion of withdrawal on partial retirement
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692165"></a>
-
-#### 38 Exclusion of withdrawal when member ends employment
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692166"></a>
-
 #### 39 Section CV 10 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692168"></a>
-
 #### 41 Dividend derived by company from overseas
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
 (7) Subsection (4) applies for the 2010–11 and later income years.
 
-<a id="DLM2692185"></a>
-
 #### 44 Expenditure on account, and reimbursement, of employees
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) does not apply in relation to a tax position taken by a person—
 
 - (a) in the period from 1 April 2008 to the date on which this Act receives the Royal assent; and
 - (b) in relation to a deduction for an amount of depreciation loss; and
 - (c) relying on section CW 17 in the absence of the amendment made by subsection (1).
-
-<a id="DLM2692192"></a>
 
 #### 46 Section CW 37 repealed
 
@@ -118818,8 +118294,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) the final application for the large budget screen production grant is made on or after 1 October 2009; and
 - (b) the company does not incur before 1 July 2008 an amount of $3,000,000 or more in expenditure on the project to which the large budget screen production grant relates.
 
-<a id="DLM3121739"></a>
-
 #### 49 New section CW 59C inserted
 
 (1) *Amendments incorporated in the principal Act.*
@@ -118829,33 +118303,23 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692198"></a>
-
 #### 50 New section CW 62B inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
-<a id="DLM2692204"></a>
-
 #### 52 Contributions to superannuation schemes
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692206"></a>
 
 #### 54 Section CX 28 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3121743"></a>
 
 #### 55 Section CX 39 repealed
 
@@ -118866,15 +118330,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692210"></a>
-
 #### 56 Government grants to businesses
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -118883,15 +118341,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) the final application for the large budget screen production grant is made on or after 1 October 2009; and
 - (b) the company does not incur before 1 July 2008 an amount of $3,000,000 or more in expenditure on the project to which the large budget screen production grant relates.
 
-<a id="DLM2692217"></a>
-
 #### 60 New heading and section CX 48D inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2906907"></a>
 
 #### 63 Section CX 55 replaced
 
@@ -118904,23 +118358,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
   - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
   - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<details><summary>Amendment history</summary>
-
-- Section 63(2)(b)(i): amended (with effect on 7 October 2009), on 7 December 2009, by [section 166](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2517769) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-
-</details>
-
-<a id="DLM2692245"></a>
-
 #### 68 Determining tax liabilities
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692246"></a>
 
 #### 69 Interest: not capital expenditure
 
@@ -118928,15 +118370,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692247"></a>
-
 #### 70 Interest: most companies need no nexus with income
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692248"></a>
 
 #### 71 Interest: money borrowed to acquire shares in group companies
 
@@ -118944,25 +118382,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692255"></a>
-
 #### 76 Portfolio investment entities: zero-rated portfolio investors and allocated losses
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692262"></a>
-
-#### 79 Expenditure incurred in deriving exempt dividend
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692267"></a>
 
 #### 81 New section DB 60B inserted
 
@@ -118970,19 +118394,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for deductions accrued on or after 1 January 2008.
 
-<a id="DLM2692270"></a>
-
 #### 82 Contributions to employees' superannuation schemes
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2692271"></a>
 
 #### 83 Criteria for approval of share purchase schemes: before period of restriction ends
 
@@ -118990,52 +118406,32 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692275"></a>
-
 #### 87 Government grants to businesses
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for an amount derived by a company as a large budget screen production grant if—
 
 - (a) the final application for the large budget screen production grant is made on or after 1 October 2009; and
 - (b) the company does not incur before 1 July 2008 an amount of $3,000,000 or more in expenditure on the project to which the large budget screen production grant relates.
 
-<a id="DLM2692280"></a>
-
 #### 90 When attributed CFC loss arises
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (2) and (3) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692282"></a>
-
 #### 91 When FIF loss arises
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692284"></a>
 
 #### 92 Section DO 11B repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
-
-<a id="DLM3121745"></a>
 
 #### 94 Sections DR 1 to DR 3 replaced
 
@@ -119046,15 +118442,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692297"></a>
-
 #### 97 New section DT 1A inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for expenditure incurred on or after 4 March 2008.
-
-<a id="DLM2692301"></a>
 
 #### 99 Petroleum development expenditure
 
@@ -119062,115 +118454,51 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
 
-<a id="DLM2692302"></a>
-
-#### 100 Disposal of petroleum mining asset to associate
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsections (1) and (2) apply for expenditure incurred on or after 1 April 2008.
-
-<a id="DLM2692303"></a>
-
-#### 101 Amount written off by holding company
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (2) applies for the 2008–09 and later income years.
-
-<a id="DLM2692304"></a>
-
 #### 102 Transfer of expenditure to master fund
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
+(1)–(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsections (1) and (3) apply for the 2008–09 and 2009–10 income years.
 
 (8) Subsections (2) and (4) apply for the 2010–11 and later income years.
 
-<a id="DLM2692305"></a>
-
 #### 103 Carry forward of expenditure
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
 (6) Subsection (2) applies for the 2010–11 and later income years.
 
-<a id="DLM2692306"></a>
-
 #### 104 New section DV 4B inserted and replaced
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
 (4) Subsection (2) applies for the 2010–11 and later income years.
 
-<a id="DLM2692311"></a>
-
 #### 105 Investment funds: transfer of expenditure to master funds
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
 (6) Subsection (2) applies for the 2010–11 and later income years.
-
-<a id="DLM2692312"></a>
 
 #### 106 Formula for calculating maximum deduction
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
 (6) Subsection (2) applies for the 2010–11 and later income years.
-
-<a id="DLM2698804"></a>
 
 #### 107 Carry forward of expenditure
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692315"></a>
 
 #### 109 New section DW 4 added
 
@@ -119185,15 +118513,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
   - (i) on and after 1 July 2010, unless subparagraph (ii) applies:
   - (ii) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692319"></a>
-
 #### 110 Section DX 2 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692323"></a>
 
 #### 114 New heading and section EC 26B inserted
 
@@ -119201,15 +118525,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
-<a id="DLM2692337"></a>
-
 #### 117 Pool method: calculating amount of depreciation
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692343"></a>
 
 #### 120 Meaning of adjusted tax value
 
@@ -119217,17 +118537,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692344"></a>
-
 #### 121 Employer's superannuation contribution tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692350"></a>
 
 #### 127 Section EJ 12 replaced
 
@@ -119235,15 +118549,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
 
-<a id="DLM2692356"></a>
-
 #### 128 Relinquishing petroleum mining permit
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
-
-<a id="DLM2692357"></a>
 
 #### 129 New sections EJ 13B and EJ 13C inserted
 
@@ -119251,15 +118561,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
 
-<a id="DLM2692362"></a>
-
 #### 130 Disposal of petroleum mining asset
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
-
-<a id="DLM2692363"></a>
 
 #### 131 Sections EJ 19 and EJ 20 replaced
 
@@ -119267,93 +118573,41 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for expenditure incurred on or after 1 April 2008.
 
-<a id="DLM3121755"></a>
-
 #### 132 What is an excepted financial arrangement?
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) and (3) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies; or
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692370"></a>
-
 #### 135 IFRS financial reporting method
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (2) does not apply for a taxpayer and an income year if the taxpayer has,—
 
 - (a) before 30 June 2009, filed a return of income for the income year; and
 - (b) taken a tax position in the return which ignores subsection (2).
 
-<a id="DLM2692371"></a>
-
 #### 136 Determination alternatives
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (2) and (4) apply for the 2009–10 and later income years.
 
-<a id="DLM2692372"></a>
-
 #### 137 Expected value method
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (4) applies for the 2009–10 and later income years.
 
-<a id="DLM2692374"></a>
-
-#### 139 Mandatory use of some determinations
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2009–10 and later income years.
-
-<a id="DLM2692389"></a>
-
 #### 152 Associates and 10% threshold
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (2) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692390"></a>
 
 #### 153 New section EX 18A inserted
 
@@ -119361,31 +118615,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692393"></a>
-
 #### 154 Formula for calculating attributed CFC income or loss
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692394"></a>
-
 #### 155 Taxable distribution from non-complying trust
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692395"></a>
 
 #### 156 New heading and sections EX 20B to EX 20E inserted
 
@@ -119393,47 +118633,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692421"></a>
-
 #### 161 Branch equivalent income or loss: calculation rules
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
-
-(10) *Amendments incorporated in the principal Act.*
-
-(11) *Amendments incorporated in the principal Act.*
-
-(12) *Amendments incorporated in the principal Act.*
-
-(13) *Amendments incorporated in the principal Act.*
-
-(14) *Amendments incorporated in the principal Act.*
-
-(15) *Amendments incorporated in the principal Act.*
-
-(16) *Amendments incorporated in the principal Act.*
+(1)–(16) *Amendments incorporated in the principal Act.*
 
 (17) Subsections (1) to (6) and (9) to (14) apply for all income years beginning on or after 1 July 2009.
 
 (18) Subsection (8) applies for the 2010–11 and later income years.
-
-<a id="DLM2692422"></a>
 
 #### 162 New heading and sections EX 21B to EX 21E inserted
 
@@ -119441,15 +118647,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692436"></a>
-
 #### 163 Heading and section EX 22 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692441"></a>
 
 #### 164 Section EX 23 repealed
 
@@ -119457,17 +118659,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692442"></a>
-
 #### 165 Change of CFC's balance date
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692446"></a>
 
 #### 169 Exemption for Australian unit trusts with adequate turnover or distributions
 
@@ -119475,114 +118671,45 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692450"></a>
-
 #### 173 Limits on choice of calculation methods
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
-
-(10) *Amendments incorporated in the principal Act.*
-
-(11) *Amendments incorporated in the principal Act.*
-
-(12) *Amendments incorporated in the principal Act.*
-
-(13) *Amendments incorporated in the principal Act.*
+(1)–(13) *Amendments incorporated in the principal Act.*
 
 (14) Subsections (4) and (10) apply for the 2010–11 and later income years.
 
 (15) Subsection (8) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692454"></a>
-
-#### 175 Branch equivalent method
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692455"></a>
-
 #### 176 Comparative value method
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (2) applies for the 2009–10 and later income years.
 
-<a id="DLM2692464"></a>
-
 #### 180 Additional FIF income or loss if CFC owns FIF
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (2) and (3) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692465"></a>
-
 #### 181 Codes: comparative value method, deemed rate of return method, fair dividend rate method, and cost method
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Section EX 59(1C)(b) is replaced by the following:
-
-> - (b) the FIF is a foreign PIE equivalent.
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) In section EX 59, in the list of defined terms,—
-
-- (a) “foreign investment vehicle” is omitted:
-- (b) “foreign PIE equivalent” is inserted.
+(1)–(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsection (3) applies for the 2010–11 and later income years.
 
 (8) Subsection (4) applies for the 2009–10 and later income years.
 
-<a id="DLM2692467"></a>
-
 #### 183 Changes in application of FIF exemptions
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2692468"></a>
 
 #### 184 New section EX 66B inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
-
-<a id="DLM3121800"></a>
 
 #### 185 Sections EY 1 to EY 5 replaced
 
@@ -119593,8 +118720,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121812"></a>
-
 #### 186 Section EY 6 replaced
 
 (1) *Amendments incorporated in the principal Act.*
@@ -119603,8 +118728,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121816"></a>
 
 #### 187 Meaning of claim
 
@@ -119615,34 +118738,20 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692487"></a>
-
 #### 188 Superannuation schemes providing life insurance
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM3121818"></a>
-
 #### 189 Meaning of life reinsurance
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121829"></a>
 
 #### 190 Sections EY 15 to EY 47 replaced
 
@@ -119653,37 +118762,23 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121909"></a>
-
 #### 193 Non-resident life insurers with life insurance policies in New Zealand
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121910"></a>
-
 #### 194 Deductions for disposal of property: 1982–83 and 1989–90 income years
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (4) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM2692579"></a>
 
 #### 195 Section EZ 31 repealed
 
@@ -119691,15 +118786,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692581"></a>
-
 #### 197 Income and expenditure where financial arrangement redeemed or disposed of
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3121917"></a>
 
 #### 199 New headings and sections EZ 53 to EZ 62 added
 
@@ -119710,19 +118801,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2692623"></a>
-
 #### 202 New section FA 2B inserted
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies if a debt security is stapled to a share on or after 25 February 2008.
 
 (4) Subsection (2) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692632"></a>
 
 #### 203 Financial arrangements rules
 
@@ -119730,41 +118815,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692634"></a>
-
-#### 205 Property transferred to charities or to close relatives and others
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692635"></a>
-
-#### 206 What this subpart does
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692636"></a>
-
 #### 207 When this subpart applies
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692637"></a>
 
 #### 208 Section FE 3 replaced
 
@@ -119772,191 +118827,77 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692640"></a>
-
 #### 209 Some definitions
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
 (5) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2692646"></a>
-
 #### 210 Thresholds for application of interest apportionment rules
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692647"></a>
-
 #### 211 Apportionment of interest by excess debt entity
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
 (7) Subsections (1), (2), and (4) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692648"></a>
-
 #### 212 Calculation of debt percentages
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) to (4) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692649"></a>
-
-#### 213 Financial arrangements entered into with persons outside group
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) Subsection (3) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692650"></a>
 
 #### 214 Consolidation of debts and assets
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692651"></a>
 
 #### 215 Total group debt
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (2) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692652"></a>
-
 #### 216 Total group assets
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692653"></a>
-
 #### 217 Measurement of debts and assets of worldwide group
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) to (4) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692654"></a>
-
 #### 218 Banking group's New Zealand net equity
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
+(1)–(9) *Amendments incorporated in the principal Act.*
 
 (10) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
 (11) Subsections (2), (6), and (8) apply for the 2010–11 and later income years.
 
-<a id="DLM2692655"></a>
-
 #### 219 New Zealand group for excess debt entity that is a company
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692656"></a>
-
 #### 220 Identifying New Zealand parent
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
-
-(10) *Amendments incorporated in the principal Act.*
+(1)–(10) *Amendments incorporated in the principal Act.*
 
 (11) Subsections (1) to (9) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692657"></a>
 
 #### 221 Section FE 28 replaced
 
@@ -119964,39 +118905,23 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692660"></a>
-
 #### 222 Section FE 29 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692663"></a>
-
 #### 223 Ownership interests in companies outside New Zealand group
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692664"></a>
 
 #### 224 Worldwide group for corporate excess debt entity
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692665"></a>
 
 #### 225 New sections FE 31B and FE 31C inserted
 
@@ -120004,29 +118929,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692670"></a>
-
 #### 226 Section FE 32 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692673"></a>
-
 #### 227 Identifying members of New Zealand banking group
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (4) apply for the 2008–09 and later income years.
-
-<a id="DLM2692674"></a>
 
 #### 228 Subpart FF repealed
 
@@ -120034,33 +118947,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692675"></a>
-
 #### 229 Consolidation rules
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692676"></a>
-
 #### 230 Some general rules for treatment of consolidated groups
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
+(1)–(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsections (1) to (3) and (5) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692677"></a>
 
 #### 231 Heading and sections FM 24 to FM 26 repealed
 
@@ -120068,29 +118965,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692678"></a>
-
 #### 232 Eligibility rules
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2692680"></a>
-
 #### 234 Trans-Tasman imputation groups and resident imputation subgroups
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2692681"></a>
 
 #### 235 Amortising property
 
@@ -120098,29 +118983,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692683"></a>
-
 #### 237 New sections GB 15B and GB 15C inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692688"></a>
-
 #### 238 Attribution rule for income from personal services
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2008–09 and later income years.
 
 (5) Subsection (2) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692690"></a>
 
 #### 240 Section GB 39 repealed
 
@@ -120128,15 +119003,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692700"></a>
-
 #### 246 Insufficient amount receivable by person
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692701"></a>
 
 #### 247 Compensating arrangement: person receiving more than arm's length amount
 
@@ -120144,17 +119015,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692702"></a>
-
 #### 248 Requests for matching treatment
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692703"></a>
 
 #### 249 Section GC 12 replaced
 
@@ -120162,25 +119027,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692706"></a>
-
-#### 250 New section GZ 2 inserted
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692709"></a>
-
 #### 251 Shareholding requirements
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692710"></a>
 
 #### 252 New section HA 8B inserted
 
@@ -120188,15 +119039,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692713"></a>
-
 #### 253 Limit on foreign non-dividend income
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692714"></a>
 
 #### 254 When requirements no longer met
 
@@ -120204,17 +119051,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692716"></a>
-
 #### 256 Fully imputed distributions
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692717"></a>
 
 #### 257 Section HA 16 replaced
 
@@ -120222,31 +119063,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692721"></a>
-
 #### 259 Calculating qualifying company election tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692722"></a>
 
 #### 260 Corpus of trust
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692723"></a>
 
 #### 261 Trustee income
 
@@ -120254,21 +119081,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692725"></a>
-
 #### 263 Distributions from community trusts
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692726"></a>
-
 #### 264 Who is a settlor?
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies, for the purposes of—
 
@@ -120278,15 +119099,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (4) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2692727"></a>
-
 #### 265 Liability of trustee as agent
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692728"></a>
 
 #### 266 Beneficiary income of minors
 
@@ -120294,17 +119111,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692737"></a>
-
 #### 269 General provisions relating to disposals
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsections (1) and (2) apply for income years starting on and after 1 April 2008.
-
-<a id="DLM2692738"></a>
 
 #### 270 Section HG 4 replaced
 
@@ -120312,19 +119123,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
-<a id="DLM2692741"></a>
-
 #### 271 Disposal of partner's interests
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsections (1) and (2) apply for income years starting on and after 1 April 2008.
-
-<a id="DLM2692743"></a>
 
 #### 272 Disposal of trading stock
 
@@ -120332,15 +119135,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
-<a id="DLM2692744"></a>
-
 #### 273 Disposal of depreciable property
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM2692745"></a>
 
 #### 274 Disposal of financial arrangements and certain excepted financial arrangements
 
@@ -120348,19 +119147,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (1) applies for income years starting on and after 1 April 2008.
 
-<a id="DLM2692746"></a>
-
 #### 275 Disposal of short-term agreements for the sale and purchase of property or services
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) For a person who is not a limited partner of a limited partnership registered under the Limited Partnerships Act 2008, subsection (2) applies for income years starting on and after 1 April 2008.
-
-<a id="DLM2692747"></a>
 
 #### 276 Section HG 10 replaced
 
@@ -120368,79 +119159,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2009–10 and later income years.
 
-<a id="DLM2692755"></a>
-
-#### 282 Investor membership requirement
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) Subsection (2) applies for the 2009–10 and later income years.
-
-<a id="DLM2692759"></a>
-
-#### 284 Investor interest size requirement
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) Subsections (3), (5), and (7) apply for the 2009–10 and later income years.
-
-<a id="DLM2692765"></a>
-
-#### 288 Treatment of income from interest when entitlement conditional or lacking
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692768"></a>
-
-#### 290 Credits received by portfolio tax rate entity or portfolio investor proxy
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) Subsections (1) and (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2692958"></a>
-
 #### 293 Transitional residents
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) to (5) apply for the 2008–09 and later income years.
-
-<a id="DLM2692959"></a>
 
 #### 294 New heading and sections HR 9 and HR 10 added
 
@@ -120448,21 +119171,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2698807"></a>
-
 #### 296 Restrictions relating to ring-fenced tax losses
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
+(1)–(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsection (1) applies—
 
@@ -120473,15 +119184,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (9) Subsection (4) applies for the 2010–11 and later income years.
 
-<a id="DLM2692973"></a>
-
 #### 297 Restrictions relating to schedular income
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (3) apply—
 
@@ -120490,31 +119195,19 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2692974"></a>
-
 #### 298 Common ownership: group of companies
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2008–09 and 2009–10 income years.
 
 (5) Subsection (2) applies for the 2010–11 and later income years.
 
-<a id="DLM2692978"></a>
-
 #### 300 Pre-consolidation losses: use by group companies
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2692979"></a>
 
 #### 301 When this subpart applies
 
@@ -120522,19 +119215,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2692980"></a>
-
 #### 302 Ring-fencing cap on attributed CFC net losses
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
 (4) Subsection (2) applies for the 2008–09 and later income years.
-
-<a id="DLM2692981"></a>
 
 #### 303 New section IQ 2B inserted
 
@@ -120542,37 +119229,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2692992"></a>
-
 #### 304 Ring-fencing cap on FIF net losses
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2692993"></a>
-
-#### 305 Group companies using attributed CFC net losses
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2692994"></a>
-
-#### 306 Group companies using FIF net losses
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3121949"></a>
 
 #### 307 Subpart IT replaced
 
@@ -120583,8 +119244,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121956"></a>
-
 #### 310 New section LA 8B inserted
 
 (1) *Amendments incorporated in the principal Act.*
@@ -120594,29 +119253,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693006"></a>
-
 #### 311 Use of tax credits
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693011"></a>
-
 #### 314 Tax credits for families
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693012"></a>
 
 #### 315 Tax credits related to personal service rehabilitation payments: providers
 
@@ -120624,60 +119271,28 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693014"></a>
-
 #### 316 Tax credits related to personal service rehabilitation payments: payers
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693016"></a>
-
-#### 317 Tax credits for transitional circumstances
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693038"></a>
-
 #### 324 Tax credits for imputation credits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (1) applies for the 2008–09 and later income years.
 
 (7) Subsection (3) applies for the 2010–11 and later income years.
 
-<a id="DLM3121960"></a>
-
 #### 325 Use of remaining credits by companies and trustees
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) to (4) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121961"></a>
 
 #### 326 New section LE 2B inserted
 
@@ -120688,116 +119303,34 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121967"></a>
-
 #### 327 Use of remaining credits by others
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693049"></a>
-
-#### 330 Who this subpart applies to
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) Subsections (1) to (4) apply for the 2008–09 and later income years.
-
-<a id="DLM2693050"></a>
-
-#### 331 Tax credits relating to expenditure on research and development
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693051"></a>
-
-#### 332 Requirements
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693052"></a>
-
-#### 333 Adjustments to eligible expenditure
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693053"></a>
-
-#### 334 New section LH 14B inserted
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693056"></a>
-
 #### 335 What this subpart does
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693057"></a>
 
 #### 336 Tax credits for foreign income tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) and (3) apply for the 2008–09 and later income years.
 
 (7) Subsection (2) applies for the 2010–11 and later income years.
 
-<a id="DLM2693062"></a>
-
 #### 338 Calculation of New Zealand tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693065"></a>
 
 #### 339 Section LJ 7 replaced by new sections LJ 7 and LJ 8
 
@@ -120805,25 +119338,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693070"></a>
-
 #### 340 Tax credits relating to attributed CFC income
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (2) applies for all income years beginning on or after 1 July 2009.
 
 (7) Subsections (1) and (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693071"></a>
 
 #### 341 Calculation of amount of credit
 
@@ -120831,15 +119352,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693073"></a>
-
 #### 342 New section LK 5B inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693076"></a>
 
 #### 343 Subpart LL repealed
 
@@ -120847,25 +119364,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693077"></a>
-
 #### 344 Use of remaining credits
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693078"></a>
-
 #### 345 Continuity rules for carrying credits forward
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693079"></a>
 
 #### 346 Sections LQ 1 to LQ 4 repealed
 
@@ -120873,27 +119382,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693091"></a>
-
 #### 349 Meaning of full-time earner for family scheme
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693094"></a>
-
-#### 352 Family scheme income of major shareholders in close companies
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693096"></a>
 
 #### 354 Third requirement: residence
 
@@ -120901,29 +119394,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693097"></a>
-
 #### 355 When person does not qualify
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693098"></a>
-
 #### 356 Continuing requirements
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693099"></a>
 
 #### 357 Principal caregiver
 
@@ -120931,15 +119412,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693100"></a>
-
 #### 358 Second requirement: principal care
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693101"></a>
 
 #### 359 Third requirement: residence
 
@@ -120947,19 +119424,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693102"></a>
-
 #### 360 Fifth requirement: full-time earner
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693105"></a>
 
 #### 361 Calculation of in-work tax credit
 
@@ -120967,19 +119436,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693107"></a>
-
 #### 363 Meaning of net family scheme income
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693109"></a>
 
 #### 364 Recovery of overpaid tax credit
 
@@ -120987,31 +119448,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693110"></a>
-
 #### 365 Section MF 6 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693115"></a>
-
-#### 368 When short payment and unpaid compulsory employer contributions found after tax credit used
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693120"></a>
-
 #### 371 New section MZ 3 added
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3121976"></a>
 
 #### 372 Memorandum accounts
 
@@ -121022,48 +119469,32 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121978"></a>
-
 #### 373 Credits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121979"></a>
-
 #### 374 Debits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3121980"></a>
 
 #### 375 Opening balances of memorandum accounts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM2693128"></a>
 
 #### 377 Section OA 12 repealed
 
@@ -121071,37 +119502,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693129"></a>
-
 #### 378 General rules for companies with imputation credit accounts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
+(1)–(6) *Amendments incorporated in the principal Act.*
 
 (7) Subsections (1), (2), and (4) apply for the 2008–09 and later income years.
 
 (8) Subsection (3) applies for the 2010–11 and later income years.
-
-<a id="DLM2693130"></a>
-
-#### 379 Australian companies with imputation credit accounts
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3121988"></a>
 
 #### 380 New section OB 3B inserted
 
@@ -121112,15 +119519,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693134"></a>
-
 #### 381 ICA payment of tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (2) applies for the 2008–09 and later income years.
 
@@ -121129,28 +119530,20 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3121992"></a>
-
 #### 382 ICA resident withholding tax withheld
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693142"></a>
-
 #### 385 Section OB 11 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for dividends received in all income years beginning on or after 1 July 2009.
-
-<a id="DLM3121995"></a>
 
 #### 386 Section OB 17 repealed
 
@@ -121161,23 +119554,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693144"></a>
-
 #### 387 ICA transfer to master fund
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693145"></a>
-
 #### 388 ICA refund of income tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies—
 
@@ -121186,31 +119571,21 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2693146"></a>
-
 #### 389 ICA amount applied to pay other taxes
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2693147"></a>
-
 #### 390 ICA refund from tax pooling account
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for a tax position taken on or after 1 April 2008 except for a tax position taken by a company when—
 
 - (a) the company has received a refund of the type referred to in section OB 34(1); and
 - (b) the refund is received in the company's 2008–09 income year but before 2 July 2008; and
 - (c) the company has relied on section OB 34(4), as it was before the amendment made by this section, to determine the date of the debit.
-
-<a id="DLM3121997"></a>
 
 #### 392 New section OB 35B inserted
 
@@ -121221,33 +119596,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693152"></a>
-
 #### 393 ICA refund of tax credit
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693153"></a>
-
-#### 394 ICA transfer for net foreign attributed income
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693154"></a>
 
 #### 395 Section OB 39 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM3122001"></a>
 
 #### 396 Section OB 47 replaced
 
@@ -121258,41 +119617,21 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693158"></a>
-
 #### 397 ICA benchmark dividend rules
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693159"></a>
-
 #### 398 Imputation additional tax on leaving wholly-owned group
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (4) apply for the 2008–09 and later income years.
 
-<a id="DLM2693160"></a>
-
 #### 399 Table O1: imputation credits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsection (2) applies for the 2009–10 and later income years.
 
@@ -121305,17 +119644,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693163"></a>
-
 #### 400 Table O2: imputation debits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (4) apply—
 
@@ -121326,21 +119657,13 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (7) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693167"></a>
-
 #### 401 General rules for companies with FDP accounts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2010–11 and later income years.
 
 (5) Subsection (2) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM3122005"></a>
 
 #### 402 New section OC 2B inserted
 
@@ -121351,15 +119674,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693171"></a>
-
 #### 403 When company chooses to stop being FDPA company
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693172"></a>
 
 #### 404 When company emigrates
 
@@ -121367,15 +119686,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693173"></a>
-
 #### 405 Section OC 6 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for dividends received in all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693174"></a>
 
 #### 406 Section OC 8 repealed
 
@@ -121383,15 +119698,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693175"></a>
-
 #### 407 Section OC 9 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693176"></a>
 
 #### 408 Section OC 10 repealed
 
@@ -121399,17 +119710,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693177"></a>
-
 #### 409 FDPA refund of tax credit
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM3122009"></a>
 
 #### 410 Section OC 20 replaced
 
@@ -121420,8 +119725,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3122012"></a>
-
 #### 411 Section OC 23 repealed
 
 (1) *Amendments incorporated in the principal Act.*
@@ -121431,47 +119734,23 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693183"></a>
-
 #### 413 Payment of further FDP for closing debit balance
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693184"></a>
 
 #### 414 Payment of further FDP when company no longer New Zealand resident
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693185"></a>
-
 #### 415 Reduction of further FDP
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693186"></a>
 
 #### 416 Section OC 33 replaced
 
@@ -121479,15 +119758,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693189"></a>
-
 #### 417 Section OC 34 replaced
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM3122015"></a>
 
 #### 418 Heading and sections OC 35 to OC 39 repealed
 
@@ -121498,21 +119773,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693193"></a>
-
 #### 419 Table O3: FDP credits
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693194"></a>
-
 #### 420 Table O4: FDP debits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -121521,45 +119790,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693197"></a>
-
-#### 421 General rules for companies with CTR accounts
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later tax years.
-
-(4) Subsection (2) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693198"></a>
-
-#### 422 Choosing to become CTR company
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsections (1) and (2) apply for the 2008–09 and later tax years.
-
-<a id="DLM2693199"></a>
-
-#### 423 When company stops being CTR company
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693200"></a>
-
 #### 424 Section OD 5 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693201"></a>
 
 #### 425 Section OD 8 repealed
 
@@ -121567,23 +119802,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693202"></a>
-
 #### 426 Section OD 11 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693203"></a>
-
-#### 427 CTRA increase in resident shareholding
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later tax years.
-
-<a id="DLM2693204"></a>
 
 #### 428 Section OD 23 repealed
 
@@ -121591,43 +119814,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693205"></a>
-
 #### 429 Section OD 24 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693206"></a>
-
-#### 430 Table O5: conduit tax relief credits
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693207"></a>
-
-#### 431 Table O6: conduit tax relief debits
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later tax years.
-
-(4) Subsection (2) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693208"></a>
-
-#### 432 Branch equivalent tax accounts of companies
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693209"></a>
 
 #### 433 Heading and sections OE 12 and OE 13 repealed
 
@@ -121635,39 +119826,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for dividends received in all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693210"></a>
-
 #### 434 Sections OE 14 to OE 16 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693211"></a>
-
-#### 435 New heading and section OE 16B inserted
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693215"></a>
-
-#### 436 Table O7: branch equivalent tax credits
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693216"></a>
-
 #### 437 Table O8 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM3122017"></a>
 
 #### 439 Subpart OJ repealed
 
@@ -121678,15 +119847,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693219"></a>
-
 #### 440 MACA payment of tax
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693220"></a>
 
 #### 441 MACA refund of income tax
 
@@ -121694,15 +119859,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693221"></a>
-
 #### 442 MACA payment of other taxes
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693222"></a>
 
 #### 443 New section OK 14B inserted
 
@@ -121710,23 +119871,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693225"></a>
-
 #### 444 Table O18: Maori authority debits
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693227"></a>
-
 #### 445 When credits and debits arise only in consolidated imputation group accounts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -121735,27 +119888,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693228"></a>
-
 #### 446 Provisions applying to consolidated imputation groups
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2693229"></a>
-
 #### 447 Consolidated ICA payment of tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies—
 
@@ -121764,28 +119905,20 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (5) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2693230"></a>
-
 #### 448 Section OP 14 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM3122019"></a>
-
 #### 449 Consolidated ICA resident withholding tax withheld
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
-
-<a id="DLM3122020"></a>
 
 #### 450 Section OP 20 repealed
 
@@ -121796,8 +119929,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3122021"></a>
-
 #### 451 Section OP 21 repealed
 
 (1) *Amendments incorporated in the principal Act.*
@@ -121807,17 +119938,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693234"></a>
-
 #### 452 Consolidated ICA refund of income tax
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (2) apply—
 
@@ -121826,15 +119949,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
-<a id="DLM2693235"></a>
-
 #### 453 Consolidated ICA amount applied to pay other taxes
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3122026"></a>
 
 #### 454 New section OP 33B inserted
 
@@ -121845,37 +119964,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693239"></a>
-
 #### 455 Consolidated ICA refund of tax credit
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693240"></a>
 
 #### 456 Section OP 38 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693241"></a>
-
-#### 457 Consolidated ICA transfer to policyholder credit account
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM3122030"></a>
 
 #### 458 Section OP 44 replaced
 
@@ -121886,13 +119985,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693245"></a>
-
 #### 459 Table O19: imputation credits of consolidated imputation groups
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -121901,19 +119996,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693246"></a>
-
 #### 460 Table O20: imputation debits of consolidated imputation groups
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) and (5) apply—
 
@@ -121924,13 +120009,9 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (8) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693250"></a>
-
 #### 461 When credits and debits arise only in consolidated FDP group accounts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -121939,15 +120020,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693251"></a>
-
 #### 462 Section OP 56 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693252"></a>
 
 #### 463 Section OP 57 repealed
 
@@ -121955,15 +120032,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693253"></a>
-
 #### 464 Section OP 61 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693254"></a>
 
 #### 465 Section OP 62 repealed
 
@@ -121971,17 +120044,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693255"></a>
-
 #### 466 Consolidated FDPA refund of tax credit
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM3122034"></a>
 
 #### 467 Section OP 74 replaced
 
@@ -121992,21 +120059,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693259"></a>
-
 #### 468 Table O21: FDP credits of consolidated FDP groups
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693260"></a>
-
 #### 469 Table O22: FDP debits of consolidated FDP groups
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
@@ -122015,31 +120076,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693262"></a>
-
-#### 470 CTR accounts of consolidated groups
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693263"></a>
-
-#### 471 When credits and debits arise only in CTR group accounts
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693264"></a>
-
 #### 472 Section OP 81 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693265"></a>
 
 #### 473 Section OP 82 repealed
 
@@ -122047,15 +120088,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693266"></a>
-
 #### 474 Section OP 88 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693267"></a>
 
 #### 475 Section OP 95 repealed
 
@@ -122063,31 +120100,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693268"></a>
-
-#### 476 Table O23: conduit tax relief credits of consolidated groups
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693269"></a>
-
-#### 477 Table O24: conduit tax relief debits of consolidated groups
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693270"></a>
-
 #### 478 Section OP 99 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693271"></a>
 
 #### 479 Heading and sections OP 105 to OP 108 repealed
 
@@ -122095,31 +120112,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693272"></a>
-
-#### 480 New heading and section OP 108B inserted
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693276"></a>
-
-#### 481 Table O25: branch equivalent tax credits of consolidated BETA groups
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693277"></a>
-
 #### 482 Table O26 repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM3122038"></a>
 
 #### 483 Headings and sections OP 109 to OP 116 repealed
 
@@ -122130,8 +120127,6 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM3122040"></a>
-
 #### 484 Tables O27 and O28 repealed
 
 (1) *Amendments incorporated in the principal Act.*
@@ -122141,15 +120136,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693280"></a>
-
 #### 485 ASCA lost excess available subscribed capital
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693281"></a>
 
 #### 486 Modifying ratios for imputation credits and FDP credits
 
@@ -122157,71 +120148,37 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693285"></a>
-
 #### 488 What this Part does
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693286"></a>
-
 #### 489 Tax obligations for employment-related taxes
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
-<a id="DLM2693287"></a>
-
 #### 490 Withholding and payment obligations for passive income
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
 (5) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2693288"></a>
-
 #### 491 When obligations not met
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and later income years.
 
 (6) Subsection (2) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693289"></a>
-
 #### 492 Payment dates for interim and other tax payments
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and later income years. However, subsection (1) does not apply to a person in relation to a tax position taken by the person—
 
@@ -122231,19 +120188,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (6) Subsection (3) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693290"></a>
-
 #### 493 Amalgamation of companies
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693291"></a>
 
 #### 494 Regulations
 
@@ -122251,27 +120200,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693292"></a>
-
-#### 495 Application of other provisions for purposes of ESCT rules and NRWT rules
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693293"></a>
-
 #### 496 Payment of terminal tax
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693294"></a>
 
 #### 497 Schedular income tax liability for filing taxpayers for non-resident passive income
 
@@ -122279,25 +120212,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693297"></a>
-
 #### 500 Attribution rule for income from personal services
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693300"></a>
-
 #### 503 PAYE income payments
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (2) and (3) apply for the 2008–09 and later income years. However, subsections (2) and (3) do not apply to a person in relation to a tax position taken by the person—
 
@@ -122305,53 +120228,25 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (b) relating to the treatment of an amount of income; and
 - (c) relying upon section RD 3(3) and (4) as they were prior to the amendment made by subsections (2) and (3).
 
-<a id="DLM2693302"></a>
-
 #### 504 Salary or wages
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
+(1)–(8) *Amendments incorporated in the principal Act.*
 
 (9) Subsections (1), (2), and (6) apply for the 2008–09 and later income years.
 
 (10) Subsections (3) and (4) apply for the 2008–09 and later income years.
 
-<a id="DLM2693306"></a>
-
 #### 507 Reduction in certain circumstances
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693307"></a>
-
 #### 508 Multiple payments of salary or wages
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2009–10 and later income years.
-
-<a id="DLM2693308"></a>
 
 #### 509 Advance payments of salary or wages
 
@@ -122359,177 +120254,57 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693312"></a>
-
-#### 511 Payments of extra pay with other PAYE income payments
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693313"></a>
-
 #### 512 Schedular payments without notification
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693315"></a>
-
 #### 514 PAYE income payment forms for amounts of tax paid to Commissioner
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
-
-(10) *Amendments incorporated in the principal Act.*
+(1)–(10) *Amendments incorporated in the principal Act.*
 
 (11) Subsections (4) and (7) apply for the 2008–09 and later income years.
 
-<a id="DLM2693318"></a>
-
 #### 517 Close company option
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693319"></a>
 
 #### 518 Small business option
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) and (3) apply for the 2008–09 and later income years.
 
-<a id="DLM2693320"></a>
-
 #### 519 Employer's superannuation contributions
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
-
-(10) *Amendments incorporated in the principal Act.*
-
-(11) *Amendments incorporated in the principal Act.*
-
-(12) *Amendments incorporated in the principal Act.*
+(1)–(12) *Amendments incorporated in the principal Act.*
 
 (13) Subsections (1) to (6) and (8) to (11) apply for the 2008–09 and later income years.
 
-<a id="DLM2693325"></a>
-
-#### 520 Calculating amounts of tax for employer's superannuation contributions
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693326"></a>
-
 #### 521 Choosing to have amount treated as salary or wages
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693327"></a>
-
-#### 522 Choosing different rates for employer's superannuation contributions
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2693328"></a>
 
 #### 523 Calculating amounts on failure to withhold
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693329"></a>
-
 #### 524 Amounts of tax treated as paid to and received by superannuation funds
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2693330"></a>
-
 #### 525 Resident passive income
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years. However, subsections (1) and (2) do not apply to a person in relation to a tax position taken by the person—
 
@@ -122537,35 +120312,23 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (b) in relation to the payment of an amount of resident passive income to a non-resident engaged in business in New Zealand; and
 - (c) relying upon section RE 2 as it was prior to the amendment made by subsections (1) and (2).
 
-<a id="DLM2693331"></a>
-
 #### 526 Obligation to withhold RWT
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693332"></a>
-
 #### 527 Persons who have withholding obligations
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693333"></a>
 
 #### 528 Agents' or trustees' obligations in relation to certain dividends
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2693334"></a>
 
 #### 529 Notification by companies
 
@@ -122573,27 +120336,15 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693335"></a>
-
 #### 530 Interest
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693336"></a>
-
 #### 531 Non-resident passive income
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
@@ -122605,31 +120356,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (8) Subsection (3) applies for the 2010–11 and later income years.
 
-<a id="DLM2693338"></a>
-
 #### 533 When dividends fully imputed or fully credited
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693339"></a>
-
 #### 534 Non-cash dividends
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
+(1)–(5) *Amendments incorporated in the principal Act.*
 
 (6) Subsections (1) and (3) apply for the 2008–09 and later income years.
-
-<a id="DLM2693343"></a>
 
 #### 536 Section RF 12 replaced by sections RF 12 to RF 12C
 
@@ -122637,563 +120374,47 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693354"></a>
-
-#### 537 Credit balance in branch equivalent tax account
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693355"></a>
-
-#### 538 Using loss balances
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693356"></a>
-
-#### 539 Reduction of payments for conduit tax relief
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693357"></a>
-
 #### 540 Subpart RG repealed
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693360"></a>
-
 #### 543 Using refund to satisfy tax liability
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693361"></a>
-
 #### 544 Operation of PAYE intermediaries' trust accounts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
-<a id="DLM2693362"></a>
-
 #### 545 General responsibility of employers
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693364"></a>
 
 #### 547 Employer's superannuation contributions
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
+(1)–(3) *Amendments incorporated in the principal Act.*
 
 (4) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
-<a id="DLM2693365"></a>
-
 #### 548 General responsibilities of PAYE intermediaries
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693374"></a>
-
-#### 554 Standard method: 2008–09 and 2009–10 income years
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693375"></a>
-
-#### 555 GST ratio method: 2008–09 and 2009–10 income years
-
-(1) This section amends section YA 1.
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-<a id="DLM2693379"></a>
 
 #### 557 Definitions
 
 (1) This section amends section YA 1.
 
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
-
-(8) *Amendments incorporated in the principal Act.*
-
-(9) *Amendments incorporated in the principal Act.*
-
-(10) *Amendments incorporated in the principal Act.*
-
-(11) *Amendments incorporated in the principal Act.*
-
-(12) *Amendments incorporated in the principal Act.*
-
-(13) *Amendments incorporated in the principal Act.*
-
-(14) *Amendments incorporated in the principal Act.*
-
-(15) *Amendments incorporated in the principal Act.*
-
-(16) *Amendments incorporated in the principal Act.*
-
-(17) *Amendments incorporated in the principal Act.*
-
-(18) *Amendments incorporated in the principal Act.*
-
-(19) *Amendments incorporated in the principal Act.*
-
-(20) *Amendments incorporated in the principal Act.*
-
-(21) *Amendments incorporated in the principal Act.*
-
-(22) *Amendments incorporated in the principal Act.*
-
-(23) *Amendments incorporated in the principal Act.*
-
-(24) *Amendments incorporated in the principal Act.*
-
-(25) *Amendments incorporated in the principal Act.*
-
-(26) *Amendments incorporated in the principal Act.*
-
-(27) *Amendments incorporated in the principal Act.*
-
-(28) *Amendments incorporated in the principal Act.*
-
-(29) *Amendments incorporated in the principal Act.*
-
-(30) *Amendments incorporated in the principal Act.*
-
-(31) *Amendments incorporated in the principal Act.*
-
-(32) *Amendments incorporated in the principal Act.*
-
-(33) *Amendments incorporated in the principal Act.*
-
-(34) *Amendments incorporated in the principal Act.*
-
-(35) *Amendments incorporated in the principal Act.*
-
-(36) *Amendments incorporated in the principal Act.*
-
-(37) *Amendments incorporated in the principal Act.*
-
-(38) *Amendments incorporated in the principal Act.*
-
-(39) *Amendments incorporated in the principal Act.*
-
-(40) *Amendments incorporated in the principal Act.*
-
-(41) *Amendments incorporated in the principal Act.*
-
-(42) *Amendments incorporated in the principal Act.*
-
-(43) *Amendments incorporated in the principal Act.*
-
-(44) *Amendments incorporated in the principal Act.*
-
-(45) *Amendments incorporated in the principal Act.*
-
-(46) *Amendments incorporated in the principal Act.*
-
-(47) *Amendments incorporated in the principal Act.*
-
-(48) *Amendments incorporated in the principal Act.*
-
-(49) *Amendments incorporated in the principal Act.*
-
-(50) *Amendments incorporated in the principal Act.*
-
-(51) *Amendments incorporated in the principal Act.*
-
-(52) *Amendments incorporated in the principal Act.*
-
-(53) *Amendments incorporated in the principal Act.*
-
-(54) *Amendments incorporated in the principal Act.*
-
-(55) *Amendments incorporated in the principal Act.*
-
-(56) *Amendments incorporated in the principal Act.*
-
-(57) *Amendments incorporated in the principal Act.*
-
-(58) *Amendments incorporated in the principal Act.*
-
-(59) *Amendments incorporated in the principal Act.*
-
-(60) *Amendments incorporated in the principal Act.*
-
-(61) *Amendments incorporated in the principal Act.*
-
-(62) *Amendments incorporated in the principal Act.*
-
-(63) *Amendments incorporated in the principal Act.*
-
-(64) *Amendments incorporated in the principal Act.*
-
-(65) *Amendments incorporated in the principal Act.*
-
-(66) *Amendments incorporated in the principal Act.*
-
-(67) *Amendments incorporated in the principal Act.*
-
-(68) *Amendments incorporated in the principal Act.*
-
-(69) *Amendments incorporated in the principal Act.*
-
-(70) *Amendments incorporated in the principal Act.*
-
-(71) *Amendments incorporated in the principal Act.*
-
-(72) *Amendments incorporated in the principal Act.*
-
-(73) *Amendments incorporated in the principal Act.*
-
-(74) *Amendments incorporated in the principal Act.*
-
-(75) *Amendments incorporated in the principal Act.*
-
-(76) *Amendments incorporated in the principal Act.*
-
-(77) *Amendments incorporated in the principal Act.*
-
-(78) *Amendments incorporated in the principal Act.*
-
-(79) *Amendments incorporated in the principal Act.*
-
-(80) *Amendments incorporated in the principal Act.*
-
-(81) *Amendments incorporated in the principal Act.*
-
-(82) *Amendments incorporated in the principal Act.*
-
-(83) *Amendments incorporated in the principal Act.*
-
-(84) *Amendments incorporated in the principal Act.*
-
-(85) *Amendments incorporated in the principal Act.*
-
-(86) *Amendments incorporated in the principal Act.*
-
-(87) *Amendments incorporated in the principal Act.*
-
-(88) *Amendments incorporated in the principal Act.*
-
-(89) *Amendments incorporated in the principal Act.*
-
-(90) *Amendments incorporated in the principal Act.*
-
-(91) *Amendments incorporated in the principal Act.*
-
-(92) *Amendments incorporated in the principal Act.*
-
-(93) *Amendments incorporated in the principal Act.*
-
-(94) *Amendments incorporated in the principal Act.*
-
-(95) *Amendments incorporated in the principal Act.*
-
-(96) *Amendments incorporated in the principal Act.*
-
-(97) *Amendments incorporated in the principal Act.*
-
-(98) *Amendments incorporated in the principal Act.*
-
-(99) *Amendments incorporated in the principal Act.*
-
-(100) *Amendments incorporated in the principal Act.*
-
-(101) *Amendments incorporated in the principal Act.*
-
-(102) *Amendments incorporated in the principal Act.*
-
-(103) *Amendments incorporated in the principal Act.*
-
-(104) *Amendments incorporated in the principal Act.*
-
-(105) *Amendments incorporated in the principal Act.*
-
-(106) *Amendments incorporated in the principal Act.*
-
-(107) *Amendments incorporated in the principal Act.*
-
-(108) *Amendments incorporated in the principal Act.*
-
-(109) *Amendments incorporated in the principal Act.*
-
-(110) *Amendments incorporated in the principal Act.*
-
-(111) *Amendments incorporated in the principal Act.*
-
-(112) *Amendments incorporated in the principal Act.*
-
-(113) *Amendments incorporated in the principal Act.*
-
-(114) *Amendments incorporated in the principal Act.*
-
-(115) *Amendments incorporated in the principal Act.*
-
-(116) *Amendments incorporated in the principal Act.*
-
-(117) *Amendments incorporated in the principal Act.*
-
-(118) *Amendments incorporated in the principal Act.*
-
-(119) *Amendments incorporated in the principal Act.*
-
-(120) *Amendments incorporated in the principal Act.*
-
-(121) *Amendments incorporated in the principal Act.*
-
-(122) *Amendments incorporated in the principal Act.*
-
-(123) *Amendments incorporated in the principal Act.*
-
-(124) *Amendments incorporated in the principal Act.*
-
-(125) *Amendments incorporated in the principal Act.*
-
-(126) *Amendments incorporated in the principal Act.*
-
-(127) *Amendments incorporated in the principal Act.*
-
-(128) *Amendments incorporated in the principal Act.*
-
-(129) *Amendments incorporated in the principal Act.*
-
-(130) *Amendments incorporated in the principal Act.*
-
-(131) *Amendments incorporated in the principal Act.*
-
-(132) *Amendments incorporated in the principal Act.*
-
-(133) *Amendments incorporated in the principal Act.*
-
-(134) *Amendments incorporated in the principal Act.*
-
-(135) *Amendments incorporated in the principal Act.*
-
-(136) *Amendments incorporated in the principal Act.*
-
-(137) *Amendments incorporated in the principal Act.*
-
-(138) *Amendments incorporated in the principal Act.*
-
-(139) *Amendments incorporated in the principal Act.*
-
-(140) *Amendments incorporated in the principal Act.*
-
-(141) *Amendments incorporated in the principal Act.*
-
-(142) *Amendments incorporated in the principal Act.*
-
-(143) *Amendments incorporated in the principal Act.*
-
-(144) *Amendments incorporated in the principal Act.*
-
-(145) *Amendments incorporated in the principal Act.*
-
-(146) *Amendments incorporated in the principal Act.*
-
-(147) *Amendments incorporated in the principal Act.*
-
-(148) *Amendments incorporated in the principal Act.*
-
-(149) *Amendments incorporated in the principal Act.*
-
-(150) *Amendments incorporated in the principal Act.*
-
-(151) *Amendments incorporated in the principal Act.*
-
-(152) *Amendments incorporated in the principal Act.*
-
-(153) *Amendments incorporated in the principal Act.*
-
-(154) *Amendments incorporated in the principal Act.*
-
-(155) *Amendments incorporated in the principal Act.*
-
-(156) *Amendments incorporated in the principal Act.*
-
-(157) *Amendments incorporated in the principal Act.*
-
-(158) *Amendments incorporated in the principal Act.*
-
-(159) *Amendments incorporated in the principal Act.*
-
-(160) *Amendments incorporated in the principal Act.*
-
-(161) *Amendments incorporated in the principal Act.*
-
-(162) *Amendments incorporated in the principal Act.*
-
-(163) *Amendments incorporated in the principal Act.*
-
-(164) *Amendments incorporated in the principal Act.*
-
-(165) *Amendments incorporated in the principal Act.*
-
-(166) *Amendments incorporated in the principal Act.*
-
-(167) *Amendments incorporated in the principal Act.*
-
-(168) *Amendments incorporated in the principal Act.*
-
-(169) *Amendments incorporated in the principal Act.*
-
-(170) *Amendments incorporated in the principal Act.*
-
-(171) *Amendments incorporated in the principal Act.*
-
-(172) *Amendments incorporated in the principal Act.*
-
-(173) *Amendments incorporated in the principal Act.*
-
-(174) *Amendments incorporated in the principal Act.*
-
-(175) *Amendments incorporated in the principal Act.*
-
-(176) *Amendments incorporated in the principal Act.*
-
-(177) *Amendments incorporated in the principal Act.*
-
-(178) *Amendments incorporated in the principal Act.*
-
-(179) *Amendments incorporated in the principal Act.*
-
-(180) *Amendments incorporated in the principal Act.*
-
-(181) *Amendments incorporated in the principal Act.*
-
-(182) *Amendments incorporated in the principal Act.*
-
-(183) *Amendments incorporated in the principal Act.*
-
-(184) *Amendments incorporated in the principal Act.*
-
-(185) *Amendments incorporated in the principal Act.*
-
-(186) *Amendments incorporated in the principal Act.*
-
-(187) *Amendments incorporated in the principal Act.*
-
-(188) *Amendments incorporated in the principal Act.*
-
-(189) *Amendments incorporated in the principal Act.*
-
-(190) *Amendments incorporated in the principal Act.*
-
-(191) *Amendments incorporated in the principal Act.*
-
-(192) *Amendments incorporated in the principal Act.*
-
-(193) *Amendments incorporated in the principal Act.*
-
-(194) *Amendments incorporated in the principal Act.*
-
-(195) *Amendments incorporated in the principal Act.*
-
-(196) *Amendments incorporated in the principal Act.*
-
-(197) *Amendments incorporated in the principal Act.*
-
-(198) *Amendments incorporated in the principal Act.*
-
-(199) *Amendments incorporated in the principal Act.*
-
-(200) *Amendments incorporated in the principal Act.*
-
-(201) *Amendments incorporated in the principal Act.*
-
-(202) *Amendments incorporated in the principal Act.*
-
-(203) *Amendments incorporated in the principal Act.*
-
-(204) *Amendments incorporated in the principal Act.*
-
-(205) *Amendments incorporated in the principal Act.*
-
-(206) *Amendments incorporated in the principal Act.*
-
-(207) *Amendments incorporated in the principal Act.*
-
-(208) *Amendments incorporated in the principal Act.*
-
-(209) *Amendments incorporated in the principal Act.*
-
-(210) *Amendments incorporated in the principal Act.*
-
-(211) *Amendments incorporated in the principal Act.*
-
-(212) *Amendments incorporated in the principal Act.*
-
-(213) *Amendments incorporated in the principal Act.*
-
-(214) *Amendments incorporated in the principal Act.*
-
-(215) *Amendments incorporated in the principal Act.*
-
-(216) *Amendments incorporated in the principal Act.*
-
-(217) *Amendments incorporated in the principal Act.*
-
-(218) *Amendments incorporated in the principal Act.*
-
-(219) *Amendments incorporated in the principal Act.*
-
-(220) *Amendments incorporated in the principal Act.*
-
-(221) *Amendments incorporated in the principal Act.*
-
-(222) *Amendments incorporated in the principal Act.*
-
-(223) *Amendments incorporated in the principal Act.*
+(2)–(223) *Amendments incorporated in the principal Act.*
 
 (224) Subsections (7) and (141) apply—
 
@@ -123225,15 +120446,11 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (229) Subsections (8), (9), (11), (14), (16), (22), (23), (30), (34), (38), (40), (41), (43), (61), (70), (71), (74), (75), (77), (78), (79), (80), (89), (94), (96), (104), (117), (123), (128), (129), (182), (183), (185), (203), (208), (211), (212), (213), (215), and (216) apply for all income years beginning on or after 1 July 2009.
 
-<a id="DLM2693928"></a>
-
 #### 558 Meaning of income tax varied
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-<a id="DLM2906913"></a>
 
 #### 563 Table, heading, and sections YB 1 to YB 20 replaced
 
@@ -123245,29 +120462,17 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 - (b) the land provisions other than section CB 11, for land acquired on or after the date on which this Act receives the Royal assent:
 - (c) section CB 11, for land on which improvements are begun on or after the date on which this Act receives the Royal assent.
 
-<a id="DLM2693979"></a>
-
 #### 568 Disregarding certain securities
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693984"></a>
-
 #### 571 Residence of natural persons
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
+(1)–(4) *Amendments incorporated in the principal Act.*
 
 (5) Subsection (2) applies for the 2009–10 and later income years.
-
-<a id="DLM2693985"></a>
 
 #### 572 Country of residence of foreign companies
 
@@ -123275,48 +120480,26 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2693989"></a>
-
 #### 576 New section YZ 2 inserted
 
 (1) *Amendments incorporated in the principal Act.*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM3122042"></a>
-
 #### 577 Schedule 1—Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (1) applies—
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in this Act in a return of income for the tax year corresponding to the first relevant income year.
 
-<a id="DLM2693994"></a>
-
 #### 579 Schedule 4—Rates of tax for schedular payments
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) *Amendments incorporated in the principal Act.*
-
-(4) *Amendments incorporated in the principal Act.*
-
-(5) *Amendments incorporated in the principal Act.*
-
-(6) *Amendments incorporated in the principal Act.*
-
-(7) *Amendments incorporated in the principal Act.*
+(1)–(7) *Amendments incorporated in the principal Act.*
 
 (8) Subsections (3) to (7) apply for the 2008–09 and later income years.
-
-<a id="DLM2694003"></a>
 
 #### 580 Schedule 5—Fringe benefit values for motor vehicles
 
@@ -123324,53 +120507,27 @@ This Act is the [Taxation (International Taxation, Life Insurance, and Remedial 
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-<a id="DLM2694004"></a>
-
 #### 581 Schedule 13—Depreciable land improvements
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2694007"></a>
 
 #### 582 Schedule 20—Expenditure on farming, horticultural, aquacultural, and forestry improvements
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2694008"></a>
-
-#### 583 Schedule 21—Expenditure and activities related to research and development
-
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
-
-(3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-<a id="DLM2694010"></a>
 
 #### 585 Schedule 25—Foreign investment funds
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsection (2) applies for the 2008–09 and later income years.
 
-<a id="DLM2694018"></a>
-
 #### 589 Schedule 32—Recipients of charitable or other public benefit gifts
 
-(1) *Amendments incorporated in the principal Act.*
-
-(2) *Amendments incorporated in the principal Act.*
+(1), (2) *Amendments incorporated in the principal Act.*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
@@ -123430,9 +120587,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 11 Research or development
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
@@ -123454,12 +120609,6 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-#### 17 Mining exploration expenditure or mining development expenditure on acquisition of asset
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
 #### 18 Meaning of income from forestry
 
 (1) *Amendment(s) incorporated in the Act(s).*
@@ -123474,25 +120623,9 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 23 Attributable CFC amount
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
-
-#### 24 Net attributable CFC income or loss
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
-
-#### 25 Adjustment of fraction for excessively debt funded CFC
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for all income years beginning on or after 1 July 2009.
 
 #### 26 Attributable CFC amount and net attributable CFC income or loss
 
@@ -123508,11 +120641,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 28 Non-attributing active CFC: test based on accounting standard
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for all income years beginning on or after 1 July 2009.
 
@@ -123522,21 +120651,9 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
 
-#### 31 Accounting profits method
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for the 2008–09 and later income years. However, subsection (1) does not apply to a person in relation to a tax position taken by the person in a return of income filed before the date of Royal assent of this Act in relation to the calculation of an income interest in a FIF, relying on section EX 49(6) before the amendment made by this section.
-
 #### 33 Policyholder base income: profit participation policies
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
+(1)–(4) *Amendment(s) incorporated in the Act(s).*
 
 (5) Subsections (1) to (4) apply—
 
@@ -123554,11 +120671,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 36 Shareholder base income: profit participation policies
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply—
 
@@ -123576,27 +120689,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 38 Transitional adjustments: life risk
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) *Amendment(s) incorporated in the Act(s).*
-
-(8) *Amendment(s) incorporated in the Act(s).*
-
-(9) *Amendment(s) incorporated in the Act(s).*
-
-(10) *Amendment(s) incorporated in the Act(s).*
-
-(11) *Amendment(s) incorporated in the Act(s).*
+(1)–(11) *Amendment(s) incorporated in the Act(s).*
 
 (12) Subsections (1) to (11) apply—
 
@@ -123611,11 +120704,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 43 Beneficiary income
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for income years corresponding to the 2009–10 and later tax years.
 
@@ -123629,57 +120718,27 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 - (b) in relation to a payment to an employee share purchase agreement in consideration of a valid salary sacrifice made by the employee; and
 - (c) relying upon paragraph (a)(i) of the definition of **settlor** in the Income Tax Act 2004, that the term **settlor** in the trust rules, and in the definitions of **corpus**, **foreign trust**, and **settlement**, for a trust other than a unit trust, means a person who makes, or has made at any time, a disposition of property to or for the benefit of the trust or on terms of the trust for less than market value.
 
-#### 45 Unlisted company choosing to become portfolio listed company
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
 #### 54 Tax losses
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) *Amendment(s) incorporated in the Act(s).*
-
-(8) *Amendment(s) incorporated in the Act(s).*
-
-(9) *Amendment(s) incorporated in the Act(s).*
+(1)–(9) *Amendment(s) incorporated in the Act(s).*
 
 (10) Subsections (1) to (9) apply for the 2008–09 and later income years.
 
 #### 55 Using tax losses in tax year
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 56 Using loss balances carried forward to tax year
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 57 Restrictions on companies' loss balances carried forward
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
@@ -123691,55 +120750,15 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 59 Restrictions relating to ring-fenced losses
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-#### 60 General treatment
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
 
 #### 61 New section IQ 1B inserted
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-#### 62 Ring-fencing cap on attributed CFC net losses
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) Subsections (1) to (3) apply for the 2008–09 and later income years.
-
-#### 63 Ring-fencing cap on FIF net losses
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-#### 64 Group companies using attributed CFC net losses
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) Subsections (1) to (4) apply for the 2008–09 and later income years.
 
 #### 65 Pre-consolidation losses: general treatment
 
@@ -123749,65 +120768,33 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 66 When group membership lacking in loss period
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 67 When group membership lacking in tax year of use
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 68 General treatment of mining companies' tax losses
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply for the 2008–09 and later income years.
 
 #### 69 Treatment of tax losses resulting from certain expenditure
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
+(1)–(6) *Amendment(s) incorporated in the Act(s).*
 
 (7) Subsections (1) to (6) apply for the 2008–09 and later income years.
-
-#### 70 Holding companies' tax losses
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
 
 #### 71 Petroleum miners' tax losses
 
 (1) *Amendment(s) incorporated in the Act(s).*
 
 (2) Subsection (1) applies for the 2008–09 and later income years.
-
-#### 72 Life insurers' policyholder net losses
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 84 Adjustments for calculation of family scheme income
 
@@ -123823,57 +120810,31 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 87 ICA debit for loss of shareholder continuity
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 89 FDPA debit for loss of shareholder continuity
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-#### 91 BETA credit for loss of shareholder continuity
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 93 MACA debit for loss of shareholder continuity
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 95 Consolidated ICA debit for loss of shareholder continuity
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
 #### 97 Consolidated FDPA debit for loss of shareholder continuity
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) Subsections (1) and (2) apply for the 2008–09 and later income years.
-
-#### 99 Consolidated BETA credit for loss of shareholder continuity
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
@@ -123885,9 +120846,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 104 Payment of extra pay with other PAYE income payments
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -123925,9 +120884,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 112 Obligation to withhold amounts of tax for non-resident passive income
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
@@ -123947,75 +120904,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 (1) This section amends section YA 1.
 
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) *Amendment(s) incorporated in the Act(s).*
-
-(8) *Amendment(s) incorporated in the Act(s).*
-
-(9) *Amendment(s) incorporated in the Act(s).*
-
-(10) *Amendment(s) incorporated in the Act(s).*
-
-(11) *Amendment(s) incorporated in the Act(s).*
-
-(12) *Amendment(s) incorporated in the Act(s).*
-
-(13) *Amendment(s) incorporated in the Act(s).*
-
-(14) *Amendment(s) incorporated in the Act(s).*
-
-(15) *Amendment(s) incorporated in the Act(s).*
-
-(16) *Amendment(s) incorporated in the Act(s).*
-
-(17) *Amendment(s) incorporated in the Act(s).*
-
-(18) *Amendment(s) incorporated in the Act(s).*
-
-(19) *Amendment(s) incorporated in the Act(s).*
-
-(20) *Amendment(s) incorporated in the Act(s).*
-
-(21) *Amendment(s) incorporated in the Act(s).*
-
-(22) *Amendment(s) incorporated in the Act(s).*
-
-(23) *Amendment(s) incorporated in the Act(s).*
-
-(24) *Amendment(s) incorporated in the Act(s).*
-
-(25) *Amendment(s) incorporated in the Act(s).*
-
-(26) *Amendment(s) incorporated in the Act(s).*
-
-(27) *Amendment(s) incorporated in the Act(s).*
-
-(28) *Amendment(s) incorporated in the Act(s).*
-
-(29) *Amendment(s) incorporated in the Act(s).*
-
-(30) The definition of **supplementary dividend holding company** is omitted.
-
-(31) *Amendment(s) incorporated in the Act(s).*
-
-(32) *Amendment(s) incorporated in the Act(s).*
-
-(33) *Amendment(s) incorporated in the Act(s).*
-
-(34) *Amendment(s) incorporated in the Act(s).*
-
-(35) The definition of **year of payment** is omitted.
-
-(36) *Amendment(s) incorporated in the Act(s).*
+(2)–(36) *Amendment(s) incorporated in the Act(s).*
 
 (37) Subsections (2), (3), (4), (7), (8), (9), (10), (11), (12), (13), (14), (17), (27), (29), (31), (32), and (33) apply for the 2008–09 and later income years.
 
@@ -124036,17 +120925,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 122 Schedule 1—Basic tax rates: income tax, ESCT, RSCT, RWT, and attributed fringe benefits
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) In schedule 1, part D, table 3, “0.33” is replaced by “0.30” in each place where it appears.
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
+(1)–(6) *Amendment(s) incorporated in the Act(s).*
 
 (7) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -124056,11 +120935,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 123 Schedule 2—Basic tax rates for PAYE income payments
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsection (1) applies for the 2008–09 and later income years.
 
@@ -124068,9 +120943,7 @@ This Act is the [Taxation (Consequential Rate Alignment and Remedial Matters) Ac
 
 #### 125 Schedule 51—Identified changes in legislation
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
+(1), (2) *Amendment(s) incorporated in the Act(s).*
 
 (3) Subsections (1) and (2) apply for the 2008–09 and later income years.
 
@@ -124175,11 +121048,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 #### 45 Part-year tax calculations
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsections (1) to (3) apply—
 
@@ -124224,37 +121093,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 #### 50 Transitional adjustments: life risk
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) *Amendment(s) incorporated in the Act(s).*
-
-(8) *Amendment(s) incorporated in the Act(s).*
-
-(9) *Amendment(s) incorporated in the Act(s).*
-
-(10) *Amendment(s) incorporated in the Act(s).*
-
-(11) *Amendment(s) incorporated in the Act(s).*
-
-(12) *Amendment(s) incorporated in the Act(s).*
-
-(13) *Amendment(s) incorporated in the Act(s).*
-
-(14) *Amendment(s) incorporated in the Act(s).*
-
-(15) *Amendment(s) incorporated in the Act(s).*
-
-(16) *Amendment(s) incorporated in the Act(s).*
+(1)–(16) *Amendment(s) incorporated in the Act(s).*
 
 (17) Subsections (1) to (15) apply—
 
@@ -124273,90 +121112,11 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
   - (ii) relating to a disposal of trading stock; and
   - (iii) relying on section GC 1 as it was before the replacement made by subsection (1).
 
-#### 89 Limitation on deductions
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
-
-(4) Subsections (2) and (3)—
-
-- (a) apply for the 2008–09 and later income years, except if paragraph (b) applies:
-- (b) do not apply for a person and an income year after the 2007–08 income year in relation to a tax position for the income year taken by the person—
-  - (i) before 19 November 2009; and
-  - (ii) relying on the provision amended by this section as it was immediately before the amendment made by this section.
-
 #### 117 Definitions
 
 (1) This section amends section YA 1.
 
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) After the definition of **Australian approved deposit fund**, the following is inserted:
-
-> **Australian complying superannuation scheme** means an entity that is a complying superannuation fund for the purposes of Part 5, Division 2 of the Superannuation Industry (Supervision) Act 1993 (Aust) and that is regulated by the Australian Prudential Regulation Authority
-
-(4) *Amendment(s) incorporated in the Act(s).*
-
-(5) *Amendment(s) incorporated in the Act(s).*
-
-(6) *Amendment(s) incorporated in the Act(s).*
-
-(7) *Amendment(s) incorporated in the Act(s).*
-
-(8) *Amendment(s) incorporated in the Act(s).*
-
-(9) *Amendment(s) incorporated in the Act(s).*
-
-(10) *Amendment(s) incorporated in the Act(s).*
-
-(11) *Amendment(s) incorporated in the Act(s).*
-
-(12) *Amendment(s) incorporated in the Act(s).*
-
-(13) *Amendment(s) incorporated in the Act(s).*
-
-(14) *Amendment(s) incorporated in the Act(s).*
-
-(15) *Amendment(s) incorporated in the Act(s).*
-
-(16) In the definition of **member**, paragraph (b) is repealed.
-
-(17) In the definition of **member credit contribution**, after paragraph (a)(iii), the following is added:
-
-> - (iv) a superannuation contribution that was transferred from an Australian complying superannuation scheme and contributed to a KiwiSaver scheme:
-
-(18) *Amendment(s) incorporated in the Act(s).*
-
-(19) *Amendment(s) incorporated in the Act(s).*
-
-(20) *Amendment(s) incorporated in the Act(s).*
-
-(21) *Amendment(s) incorporated in the Act(s).*
-
-(22) *Amendment(s) incorporated in the Act(s).*
-
-(23) *Amendment(s) incorporated in the Act(s).*
-
-(24) *Amendment(s) incorporated in the Act(s).*
-
-(25) *Amendment(s) incorporated in the Act(s).*
-
-(26) *Amendment(s) incorporated in the Act(s).*
-
-(27) The definition of **significant financial hardship** is repealed.
-
-(28) *Amendment(s) incorporated in the Act(s).*
-
-(29) *Amendment(s) incorporated in the Act(s).*
-
-(30) In the definition of **trust rules**, paragraph (a) is repealed.
-
-(31) *Amendment(s) incorporated in the Act(s).*
-
-(32) The definition of **withdrawal** is repealed.
+(2)–(32) *Amendment(s) incorporated in the Act(s).*
 
 (33) Subsections (2), (5), (8), (23), and (28) apply for the 2008–09 and later income years.
 
@@ -124369,11 +121129,7 @@ This Act is the [Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiS
 
 #### 121 Schedule 4—Rates of tax for schedular payments
 
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) *Amendment(s) incorporated in the Act(s).*
-
-(3) *Amendment(s) incorporated in the Act(s).*
+(1)–(3) *Amendment(s) incorporated in the Act(s).*
 
 (4) Subsection (2) applies to a payment for work and services made in the 2008–09 and later income years, other than a payment—
 
@@ -124455,16 +121211,6 @@ This Act is the [Taxation (GST and Remedial Matters) Act 2010](../2010/130-taxat
 
 - (a) on and after 1 July 2010, unless paragraph (b) applies:
 - (b) for an income year that includes 1 July 2010 and later income years, if the life insurer chooses to apply the new life insurance rules in the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 in a return of income for the tax year corresponding to the first relevant income year.
-
-#### 84 New section HL 19B inserted
-
-(1) *Amendment(s) incorporated in the Act(s).*
-
-(2) Subsection (1) does not apply to a portfolio tax rate entity in relation to a tax position taken by the entity—
-
-- (a) in the period from 1 April 2008 to the date of Royal assent of this Act; and
-- (b) in relation to the attribution of income to investors in the entity and the determination of net amounts in section HL 19; and
-- (c) relying on the rules related to portfolio investment entities as they were before the amendment made by subsection (1).
 
 #### 95 New section HM 35B inserted
 
@@ -124579,29 +121325,6 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (6) Subsection (3) applies for the 2008–09 and later income years.
 
-#### 49 Further eligibility requirements relating to investments
-
-(1) After section HL 10(2)(b)(vii), the following is added:
-
-> - (viii) an amount of income under section CW 4 (Annuities under life insurance policies) or CX 40 (Superannuation fund deriving amount from life insurance policy).
-
-(2) Subsection (1) applies for the 2008–09 and later income years.
-
-#### 50 Portfolio entity tax liability and tax credits of portfolio tax rate entity for period
-
-(1) After section HL 21(12), the following is added:
-
-> **Determining investors' prescribed investor rate**
->
-> (13) For the purposes of determining the item **rate** in subsection (9), the taxable income of the investor does not include an amount that—
->
-> - (a) arises because their portfolio investor rate is lower than their prescribed investor rate; and
-> - (b) is treated as taxable income because section CX 56 (Portfolio investor allocated income and distributions of income by portfolio investment entities) does not apply.
-
-(2) In section HL 21, in the list of defined terms, “prescribed investor rate” and “taxable income” are inserted.
-
-(3) Subsection (1) applies for the 2008–09 and later income years.
-
 #### 94 Ring-fencing cap on attributed CFC net losses
 
 (1), (2) *Amendment(s) incorporated in the Act(s).*
@@ -124619,7 +121342,9 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (10) Subsections (1), (3), and (7) apply for the 2008–09 and later income years.
 
-(11), (12) *Amendment(s) incorporated in the Act(s).*
+(11) Subsections (4), (5), and (6) apply for income years beginning on or after 1 July 2009.
+
+(12) Subsection (2) applies for income years beginning on or after 1 July 2011.
 
 #### 96 Ring-fencing cap on FIF net losses
 
@@ -124631,11 +121356,13 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 
 (5) Subsections (1), (3), and (4) apply for the 2008–09 and later income years.
 
-(6) *Amendment(s) incorporated in the Act(s).*
+(6) Subsection (2) applies for income years beginning on or after 1 July 2009.
 
 #### 130 Definitions
 
-(1)–(15) *Amendment(s) incorporated in the Act(s).*
+(1) This section amends section YA 1.
+
+(2)–(15) *Amendment(s) incorporated in the Act(s).*
 
 (16) Subsection (5) does not apply in relation to a tax position taken by a person—
 
@@ -124643,7 +121370,13 @@ This Act is the [Taxation (Tax Administration and Remedial Matters) Act 2011](..
 - (b) in relation to the payment of fringe benefit tax; and
 - (c) relying on section RD 3(2) to (4) in the absence of the amendment made by subsection (5).
 
-(17)–(19) *Amendment(s) incorporated in the Act(s).*
+(17) Subsections (6) and (8) apply for income years beginning on or after 1 July 2009.
+
+(18) Subsection (9) applies for the 2010–11 and later income years.
+
+(19) Subsection (10) applies for the 2008–09 and later income years.
+
+(20) Subsection (13) applies for the 2012–13 and later income years.
 
 **Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012**
 
@@ -125066,6 +121799,8 @@ Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111): [Part 1
 [Income Tax Amendment Act 2015](../2015/104-income-tax-amendment-act-2015.md#DLM6603502) (2015 No 104)
 
 [Taxation (New Zealand Superannuation and Retirement Income) Act 2015](../2015/94-taxation-new-zealand-superannuation-and-retirement-income-act-2015.md#DLM6509500) (2015 No 94)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 [Income Tax (Maximum Pooling Value) Order 2015](../../../secondary-legislation/pco-drafted/2015/141-income-tax-maximum-pooling-value-order-2015.md#DLM6481010) (LI 2015/141)
 
