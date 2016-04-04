@@ -10,9 +10,9 @@ gazetted: "2010-04-01"
 
 # Gas (Safety and Measurement) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/76-gas-safety-and-measurement-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 4 April 2016
 
 Anand Satyanand, Governor-General
 
@@ -66,8 +66,6 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - (b) a body approved, by or under an international agreement between New Zealand and another country that does not have a national accreditation body that is a signatory to the International Accreditation Forum multilateral recognition arrangement for management systems, to assess an organisation's compliance with these regulations and safety management systems generally
 
 **Act** means the [Gas Act 1992](../../../act/public/1992/124-gas-act-1992.md#DLM285411)
-
-**all practicable steps** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act
 
 **audited safety management system** means an audited safety management system for which an audit certificate has been issued under [regulation 36](#DLM2359666) and not cancelled under [regulation 38](#DLM2359667)
 
@@ -146,11 +144,13 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 
 **point of supply** has the meaning given in [regulation 5](#DLM2359565)
 
+**reasonably practicable** has the meaning given in [section 2(1)](../../../act/public/1992/124-gas-act-1992.md#DLM285420) of the Act
+
 **reticulated gas** means piped gas that is supplied to a consumer from a distribution system
 
 **safe** has the meaning given in [regulation 4](#DLM2808921)
 
-**safety management system** means a system that is implemented and maintained by a safety management system operator for the purpose of ensuring that all practicable steps are taken to prevent the gas supply system from presenting a significant risk of—
+**safety management system** means a system that is implemented by a safety management system operator for the purpose of ensuring, so far as is reasonably practicable, that the gas supply system is prevented from presenting a significant risk of—
 
 - (a) serious harm to any member of the public; or
 - (b) significant damage to property owned by a person other than the safety management system operator
@@ -189,6 +189,7 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **all practicable steps**: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 3(1) **certificate of compliance**: replaced, on 1 July 2013, by [regulation 4(3)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **competent organisation** paragraph (a): amended, on 21 October 2015, by [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
@@ -212,6 +213,8 @@ These regulations are the Gas (Safety and Measurement) Regulations 2010.
 - Regulation 3(1) **low-risk gasfitting**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **maintenance**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 3(1) **non-reticulated gas**: substituted, on 10 November 2011, by [regulation 4(5)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981408) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 3(1) **reasonably practicable**: inserted, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 3(1) **safety management system**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 3(1) **specified caravan or boat**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751338) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
 </details>
@@ -852,18 +855,20 @@ SR 1993/76 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 #### 26 Owners and operators of distribution systems must ensure continuity of supply and safety
 
-(1) Every owner and every operator of a distribution system or of a part of a distribution system must take all practicable steps to ensure that the system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety of the distribution system.
+(1) Every owner and every operator of a distribution system or of a part of a distribution system must ensure, so far as is reasonably practicable, that the system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety of the distribution system.
 
 (2) Compliance with Part 1 (network management) of AS/NZS 4645, or compliance with Part 3 of NZS 5258, is deemed to be compliance with subclause (1).
 
 (3) Compliance with Part 2 (steel pipe systems) and Part 3 (plastic pipe systems) of AS/NZS 4645 is also deemed to be compliance with subclause (1).
 
-(4) Every person commits an offence and is liable on conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to take all practicable steps to ensure that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to ensure, so far as is reasonably practicable, that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
 
 SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 26(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 26(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 26(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Section 26(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -873,7 +878,7 @@ SR 1993/76 [r 7(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 #### 27 Duties of owners and operators of distribution systems in relation to work carried out on systems
 
-(1) Every owner and every operator of a distribution system or of a part of a distribution system who works on, or authorises work to be carried out on, that system or part must take all practicable steps to ensure that the person or persons who carry out the work are—
+(1) Every owner and every operator of a distribution system or of a part of a distribution system who works on, or authorises work to be carried out on, that system or part must ensure, so far as is reasonably practicable, that the person or persons who carry out the work are—
 
 - (a) competent to perform the tasks assigned to them; and
 - (b) competent to ensure that the work carried out will be consistent with the ongoing safe operation of the distribution system.
@@ -888,6 +893,7 @@ SR 1993/76 [r 7(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 <details><summary>Amendment history</summary>
 
+- Regulation 27(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 27(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 27(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -931,7 +937,7 @@ SR 1997/60 [rr 60(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 29 Overview
 
-Under section 46A of the Act, every person who owns or operates a gas supply system must implement and maintain safety management systems. Owners or operators of other distribution systems may choose to implement and maintain safety management systems as an alternative to complying with [regulations 25 to 28](#DLM2359673). [Regulations 30 to 40](#DLM2359660) set out requirements and other matters relating to safety management systems.
+Under [section 46A](../../../act/public/1992/124-gas-act-1992.md#DLM2942835) of the Act, every person who owns or operates a gas supply system must implement and maintain safety management systems. Owners or operators of other distribution systems may choose to implement and maintain safety management systems as an alternative to complying with [regulations 25 to 28](#DLM2359673). [Regulations 30 to 40](#DLM2359660) set out requirements and other matters relating to safety management systems.
 
 <a id="DLM2359660"></a>
 
@@ -1010,7 +1016,7 @@ Every safety management system must provide for the following:
 
 - (a) the safety management system complies with NZS 7901 or [regulations 33](#DLM2359663) and [34](#DLM2359664), as appropriate; and
 - (b) the safety management system operator is implementing and maintaining the safety management system as written; and
-- (c) the effect of the safety management system is that all practicable steps are taken to prevent the gas supply system from presenting a significant risk of—
+- (c) the effect of the safety management system is to prevent, so far as is reasonably practicable, the gas supply system from presenting a significant risk of—
   - (i) serious harm to any member of the public; or
   - (ii) significant damage to property owned by a person other than the safety management system operator.
 
@@ -1019,6 +1025,12 @@ Every safety management system must provide for the following:
 (3) The first audit under this regulation of a safety management system must take place before 4 May 2013, and thereafter at intervals determined by the auditor but at least once every 5 years.
 
 (4) However, the first audit under this regulation of a safety management system for a gas supply system that does not exist on 4 May 2010 may be deferred until 1 year after the date that the gas supply system becomes operational.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 35(1)(c): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM2359666"></a>
 
@@ -1750,7 +1762,7 @@ For the purpose of identifying on a certified design, certificate of compliance,
 
 (1) Every gas appliance and all fittings, whether new or used, that are sold or offered for sale must be safe.
 
-(2) Every person who manufactures, imports, sells or offers to sell, hires or leases out, or installs a gas appliance or fittings must take all practicable steps to ensure that the gas appliance or fittings are safe.
+(2) Every person who manufactures, imports, sells or offers to sell, hires or leases out, or installs a gas appliance or fittings must ensure, so far as is reasonably practicable, that the gas appliance or fittings are safe.
 
 (3) In subclause (2), a **gas appliance or fittings** includes a gas appliance and fittings that are imported as part of an installation (for example, as part of an imported caravan).
 
@@ -1759,6 +1771,7 @@ For the purpose of identifying on a certified design, certificate of compliance,
 <details><summary>Amendment history</summary>
 
 - Regulation 53: substituted, on 10 November 2011, by [regulation 14](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981426) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
+- Regulation 53(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 53(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 53(4): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2388,7 +2401,7 @@ SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 74 Repairs, modifications, and adjustments to gas appliances and fittings
 
-(1) Every person who repairs, modifies, or makes adjustments to a gas appliance or fittings must take all practicable steps to ensure that—
+(1) Every person who repairs, modifies, or makes adjustments to a gas appliance or fittings must ensure, so far as is reasonably practicable, that—
 
 - (a) the appliance or fittings are safe in all reasonably foreseeable circumstances before the appliance or fittings are returned to service; and
 - (b) the appliance complies with the technical requirements of NZS 5266.
@@ -2402,14 +2415,16 @@ SR 1993/76 [r 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (3) Despite subclause (2)(a), minute leakages from some fittings are permissible under relevant testing procedures.
 
-(4) Every person commits an offence and is liable on conviction to a level 1 penalty who, having repaired, modified, or made adjustments to a gas appliance or fittings, returns that gas appliance or fittings to service before taking all practicable steps to ensure that the gas appliance or fittings are safe (including complying with subclause (1)(b)) in all reasonably foreseeable circumstances in accordance with this regulation.
+(4) Every person commits an offence and is liable on conviction to a level 1 penalty who, having repaired, modified, or made adjustments to a gas appliance or fittings, returns that gas appliance or fittings to service before ensuring, so far as is reasonably practicable, that the gas appliance or fittings are safe (including complying with subclause (1)(b)) in all reasonably foreseeable circumstances in accordance with this regulation.
 
 SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1993/76-gas-regulations-1993.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 74(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 74(1)(b): amended, on 10 November 2011, by [regulation 23(1)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
 - Regulation 74(1A): inserted, on 31 July 2014, by [regulation 24](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6154614) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 74(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 74(4): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 74(4): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 - Regulation 74(4): amended, on 10 November 2011, by [regulation 23(2)](../2011/371-gas-safety-and-measurement-amendment-regulations-2011.md#DLM3981441) of the Gas (Safety and Measurement) Amendment Regulations 2011 (SR 2011/371).
@@ -2420,10 +2435,10 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 75 Responsibilities of persons hiring or leasing out gas appliances, fittings, or gas installations or property or premises containing them
 
-(1) Every person who hires or leases out any gas appliance, fittings, or gas installation or any property or premises containing a gas appliance, fittings, or gas installation must—
+(1) Every person who hires or leases out, or who offers to hire or lease out, any gas appliance, fittings, or gas installation or any property or premises containing a gas appliance, fittings, or gas installation must ensure, so far as is reasonably practicable,—
 
-- (a) take all practicable steps to ensure that the gas appliance, fittings, or gas installation is safe at the commencement of the hire or lease; and
-- (b) ensure that the gas appliance, fittings, or gas installation is accompanied by instructions for its safe use, including information on any maintenance or ongoing safety inspections that are required.
+- (a) that before hiring, leasing, or offering to hire or lease, the gas appliance, fittings, or gas installation is safe; and
+- (b) that the gas appliance, fittings, or gas installation is accompanied by instructions for its safe use, including information on any maintenance or ongoing safety inspections that are required.
 
 (2) For the purpose of subclause (1)(a),—
 
@@ -2437,6 +2452,7 @@ SR 1993/76 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 <details><summary>Amendment history</summary>
 
 - Regulation 75: replaced, on 31 July 2014, by [regulation 25](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153586) of the Gas (Safety and Measurement) Amendment Regulations 2014 (LI 2014/205).
+- Regulation 75(1): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -2539,7 +2555,7 @@ SR 1993/76 [r 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (1) This regulation applies to every person who owns or installs a CNG station.
 
-(2) Every person to whom this regulation applies must take all practicable steps to ensure that the CNG station is designed and installed in a manner that ensures that the station is safe in all reasonably foreseeable circumstances.
+(2) Every person to whom this regulation applies must ensure, so far as is reasonably practicable, that the CNG station is designed and installed in a manner that ensures that the station is safe in all reasonably foreseeable circumstances.
 
 (3) Without limiting subclause (2), a CNG station is not safe if—
 
@@ -2561,6 +2577,7 @@ SR 1993/76 [r 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <details><summary>Amendment history</summary>
 
+- Regulation 78(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 78(8): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 78(8): amended, on 1 July 2013, by [regulation 8(2)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -2595,7 +2612,7 @@ SR 1993/76 [r 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 80 Maintenance and operation of CNG stations
 
-(1) Every owner and every operator of a CNG station must take all practicable steps to ensure that the CNG station is—
+(1) Every owner and every operator of a CNG station must ensure, so far as is reasonably practicable, that the CNG station is—
 
 - (a) maintained in a safe condition; and
 - (b) operated safely.
@@ -2608,6 +2625,7 @@ SR 1993/76 [r 19A](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 <details><summary>Amendment history</summary>
 
+- Regulation 80(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 80(3): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 80(3): amended, on 1 July 2013, by [regulation 8(1)](../2012/280-gas-safety-and-measurement-amendment-regulations-2012.md#DLM4751383) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).
 
@@ -3911,6 +3929,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 [Gas (Safety and Measurement) Amendment Regulations 2014](../2014/205-gas-safety-and-measurement-amendment-regulations-2014.md#DLM6153592) (LI 2014/205)
 
