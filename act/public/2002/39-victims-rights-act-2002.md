@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Victims' Rights Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/39-victims-rights-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/39-victims-rights-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/39-victims-rights-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/39/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2014
+**Version as at:** 4 April 2016
 
 **Assent:** 17 October 2002
 
@@ -1452,7 +1452,7 @@ A victim to whom this section applies may make submissions to the Minister of Im
 
 - (a) the Crown Law Office:
 - (b) the Department of Corrections:
-- (c) the Department of Labour:
+- (c) the Ministry of Business, Innovation, and Employment:
 - (d) the Ministry of Justice:
 - (e) the Ministry of Social Development:
 - (f) the New Zealand Police.
@@ -1460,6 +1460,7 @@ A victim to whom this section applies may make submissions to the Minister of Im
 <details><summary>Amendment history</summary>
 
 - Section 50A: inserted, on 6 December 2014, by [section 28](../2014/35-victims-rights-amendment-act-2014.md#DLM3942689) of the Victims’ Rights Amendment Act 2014 (2014 No 35).
+- Section 50A(2)(c): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -1702,6 +1703,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 [Victims’ Rights Amendment Act 2014](../2014/35-victims-rights-amendment-act-2014.md#DLM3942602) (2014 No 35)
 
