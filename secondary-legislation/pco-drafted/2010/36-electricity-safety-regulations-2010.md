@@ -10,9 +10,9 @@ gazetted: "2010-03-04"
 
 # Electricity (Safety) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/36-electricity-safety-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 August 2014
+**Version as at:** 4 April 2016
 
 Anand Satyanand, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [sections 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361), [169A](../../../act/public/1992/122-electricity-act-1992.md#DLM283367), and [169B](../../../act/public/1992/122-electricity-act-1992.md#DLM283370) of the Electricity Act 1992, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 169](../../../act/public/1992/122-electricity-act-1992.md#DLM283361), [169A](../../../act/public/1992/122-electricity-act-1992.md#DLM283367), and [169B](../../../act/public/1992/122-electricity-act-1992.md#DLM283370) of the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -97,9 +97,9 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **Act** means the [Electricity Act 1992](../../../act/public/1992/122-electricity-act-1992.md#DLM281857)
 
-**alluvial mine operator** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**alluvial mine operator** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
-**alluvial mining operation** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**alluvial mining operation** has the meaning given to it in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **appliance** means an electrical appliance as defined in [section 2(1)](../../../act/public/1992/122-electricity-act-1992.md#DLM281866) of the Act
 
@@ -142,15 +142,15 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) the incoming terminals of another building, enclosure, or other structure; or
 - (b) an appliance, in any case where the appliance is supplied with electricity other than from a terminal in a building, enclosure, or other structure
 
-**electrical medical device** means a medical device (as defined in section 3A of the Medicines Act 1981), other than an implant, that is supplied with electricity
+**electrical medical device** means a medical device (as defined in [section 3A](../../../act/public/1981/118-medicines-act-1981.md#DLM6186051) of the Medicines Act 1981), other than an implant, that is supplied with electricity
 
 **electrical safety certificate** means a certificate, issued under [regulation 74A](#DLM5341136), regarding the electrical safety of an installation or part installation that is connected to a power supply
 
 **electrically safe** and **electrically unsafe** have the meanings set out in [regulation 5](#DLM2763615)
 
-**ERZ0** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**ERZ0** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
-**ERZ1** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**ERZ1** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
 **extra-low voltage** means any voltage normally not exceeding 50 volts AC or 120 volts ripple-free DC
 
@@ -238,14 +238,14 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (b) at points on the supply system; and
 - (c) at every installation connected to that system
 
-**mine operator** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**mine operator** has the meaning given to it in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **mining electrical equipment** means fittings and appliances (including cables) used or installed at an alluvial mining operation, a mining operation, or a quarrying operation in connection with—
 
-- (a) any activity described in [section 19M(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), [19N(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), or [19O(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
+- (a) any activity described in [clause 2(a) and (b)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451), [3(1)(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977453), or [4(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977455) of Schedule 3 of the Health and Safety at Work Act 2015:
 - (b) the extraction of gold or ironsand
 
-**mining operation** has the meaning given to it in [section 19M](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**mining operation** has the meaning given to it in [clause 2](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **mobile medical facility** means a vehicle or relocatable building containing 1 or more connectable installations that are used for patient treatment
 
@@ -254,7 +254,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (a) means mining electrical equipment that is designed to be moved while it is connected to or powered by an electricity supply (whether or not the equipment needs or uses electricity in order to move); and
 - (b) may include hand-held equipment
 
-**opencast mining operation** means an opencast coal mining operation or an opencast metalliferous mining operation as those terms are defined in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**opencast mining operation** means an opencast coal mining operation or an opencast metalliferous mining operation as those terms are defined in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
 **patient treatment** means the diagnosis, treatment, prevention, monitoring, or alleviation of a medical or dental condition, or of a disability, in humans
 
@@ -264,9 +264,9 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **prescribed electrical work** has the meaning given in [regulation 6](#DLM2763620) (which refers to the detailed description in [Schedule 1](#DLM2763779))
 
-**quarry operator** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**quarry operator** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
-**quarrying operation** has the meaning given to it in [section 19N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**quarrying operation** has the meaning given to it in [clause 3](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977453) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **RCD**, or **residual current device**, means a device for isolating supply to protected circuits, socket-outlets, or appliances in the event of a current flow to earth that exceeds a predetermined level
 
@@ -299,7 +299,7 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - (c) gas monitors:
 - (d) equipment designed or used for rescue and emergency purposes
 
-**safety management system** means a system that is implemented by a safety management system operator for the purpose of ensuring that all practicable steps are taken to prevent an electricity supply system (as defined in [section 61A(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act) or other works from presenting a significant risk of—
+**safety management system** means a system that is implemented by a safety management system operator for the purpose of ensuring, so far as is reasonably practicable, that an electricity supply system (as defined in [section 61A(2)](../../../act/public/1992/122-electricity-act-1992.md#DLM2858170) of the Act) or other works is prevented from presenting a significant risk of—
 
 - (a) serious harm to any member of the public; or
 - (b) significant damage to property owned by a person other than the safety management system operator
@@ -327,11 +327,11 @@ SR 1997/60 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 **telecommunications network voltage**, in relation to telecommunications lines or equipment, means a voltage that is not greater than the limits specified in AS/NZS 60950
 
-**tourist mining operation** has the meaning given to it in [section 19L](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**tourist mining operation** has the meaning given to it in [clause 1](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Health and Safety at Work Act 2015
 
-**tunnelling operation** has the meaning given to it in [section 19O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992
+**tunnelling operation** has the meaning given to it in [clause 4](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977455) of Schedule 3 of the Health and Safety at Work Act 2015
 
-**underground mining operation** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013.
+**underground mining operation** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 (2) A term used in connection with a particular standard has the meaning used in that standard, unless the term is defined in the Act or these regulations, in which case it has that meaning.
 
@@ -346,9 +346,11 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 <details><summary>Amendment history</summary>
 
-- Regulation 4(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **accredited auditor**: substituted, on 10 November 2011, by [regulation 4(1)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070407) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 4(1) **alluvial mine operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **alluvial mine operator**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **alluvial mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **alluvial mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **certificate of compliance**: replaced, on 1 July 2013, by [regulation 4(3)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **certified design**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **declaration of conformity**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
@@ -357,7 +359,9 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 4(1) **electrical medical device**: amended, on 1 July 2014, by [section 48](../../../act/public/2013/141-medicines-amendment-act-2013.md#DLM4096216) of the Medicines Amendment Act 2013 (2013 No 141).
 - Regulation 4(1) **electrical safety certificate**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **ERZ0**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **ERZ0**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **ERZ1**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **ERZ1**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **general body concentration**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **general prescribed electrical work**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **grade A offence**: revoked, on 1 July 2013, by [regulation 4(2)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
@@ -373,28 +377,38 @@ SR 1997/60 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 - Regulation 4(1) **low voltage**: replaced, on 31 December 2013, by [regulation 5(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **low voltage works**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **main earthing system** paragraph (b): replaced, on 1 July 2013, by [regulation 4(6)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
-- Regulation 4(1) **mains work**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **mains work**: substituted, on 10 November 2011, by [regulation 4(4)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070407) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 4(1) **mains work** paragraph (b)(ii): amended, on 1 July 2013, by [regulation 4(7)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **mains work** paragraph (b)(iii): inserted, on 1 July 2013, by [regulation 4(8)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **maintenance**: inserted, on 1 July 2013, by [regulation 4(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747009) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 - Regulation 4(1) **mine operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **mine operator**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **mining electrical equipment** paragraph (a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **mobile mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **opencast mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **opencast mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **plug**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **quarry operator**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **quarry operator**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **quarrying operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **quarrying operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **reduced low-voltage system**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **registered EESS product**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **registered EESS supplier**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **relocatable mining electrical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 4(1) **safety-critical equipment**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
-- Regulation 4(1) **supplier declaration of conformity**: amended, on 10 November 2011, by [regulation 4(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
-- Regulation 4(1) **SWER system**: inserted, on 10 November 2011, by [regulation 4(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070400) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **safety management system**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 4(1) **supplier declaration of conformity**: amended, on 10 November 2011, by [regulation 4(5)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070407) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 4(1) **SWER system**: inserted, on 10 November 2011, by [regulation 4(6)](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070407) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
 - Regulation 4(1) **tourist mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **tourist mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **tunnelling operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **tunnelling operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 4(1) **underground mining operation**: inserted, on 31 December 2013, by [regulation 5(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806010) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 4(1) **underground mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -610,7 +624,7 @@ In New Zealand, the ambient temperature is deemed to be—
 - (a) the resulting fittings or appliances are electrically safe; and
 - (b) in the case of mining electrical equipment or conductors supplying that equipment, the resulting equipment and conductors comply with the applicable requirements of [Part 5A](#DLM5877044) and [Schedule 8](#DLM5879507).
 
-(3) A person who does work on any works, installations, fittings, or appliances must, while doing the work, take all practicable steps to ensure that people and property are protected from dangers arising from the work.
+(3) A person who does work on any works, installations, fittings, or appliances must, while doing the work, ensure, so far as is reasonably practicable, that people and property are protected from dangers arising from the work.
 
 (4) In this regulation, **work** includes doing, or supervising the doing of, any of the following:
 
@@ -623,15 +637,17 @@ In New Zealand, the ambient temperature is deemed to be—
 
 - (a) does work on any works or installation and fails to comply with subclause (1); or
 - (b) does work on any fittings or appliances and fails to comply with subclause (2); or
-- (c) while doing work on any works, installations, fittings, or appliances, fails to take all practicable steps to ensure that people and property are protected from dangers arising from the work, where the person doing the work knows, or can reasonably be expected to know, of the dangers that may arise from the work.
+- (c) while doing work on any works, installations, fittings, or appliances, fails to ensure, so far as is reasonably practicable, that people and property are protected from dangers arising from the work, where the person doing the work knows, or can reasonably be expected to know, of the dangers that may arise from the work.
 
 SR 1997/60 [r 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 13(2): replaced, on 31 December 2013, by [regulation 8](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806070) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 13(3): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 13(5): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 13(5): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
+- Regulation 13(5)(c): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -734,7 +750,7 @@ SR 1997/60 [rr 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 #### 16 Minimising risk of contact with live conductive parts
 
-(1) A person who has control of works, installations, fittings, appliances, or associated equipment must take all practicable steps to minimise the risk of injury to persons or damage to property from dangers arising from direct or indirect contact between—
+(1) A person who has control of works, installations, fittings, appliances, or associated equipment must minimise, so far as is reasonably practicable, the risk of injury to persons or damage to property from dangers arising from direct or indirect contact between—
 
 - (a) any live exposed conductive parts of the works, installations, fittings, appliances, or associated equipment; and
 - (b) any person or animal, or any thing being worn or carried by a person or animal.
@@ -745,6 +761,7 @@ SR 1997/60 [r 94(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 <details><summary>Amendment history</summary>
 
+- Regulation 16(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 16(2): amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 16(2): amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -1048,11 +1065,12 @@ Safety-critical equipment used or installed in an ERZ0 or ERZ1 is deemed to be e
 - (a) that is performed on mining electrical equipment in an ERZ0 or ERZ1 in a way that compromises the explosion protection properties of that mining electrical equipment:
 - (b) that involves the use of testing equipment that is not certified, in accordance with [clause 37](#DLM5879575) of Schedule 8, for use in the ERZ0 or ERZ1 where the equipment is used or is intended to be used.
 
-(2) Electrical work to which this regulation applies is deemed to be electrically unsafe unless it is carried out under an approval system for live electrical work established as part of the electrical engineering control plan for the mining operation required by the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md).
+(2) Electrical work to which this regulation applies is deemed to be electrically unsafe unless it is carried out under an approval system for live electrical work established as part of the electrical engineering control plan for the mining operation required by the regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24B: inserted, on 31 December 2013, by [regulation 11](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806073) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 24B(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -1450,7 +1468,7 @@ If low voltage works are constructed that comply with the requirements of a low 
 
 #### 38 Testing works before connecting to supply
 
-(1) This section applies if prescribed electrical work has been done on any works.
+(1) This regulation applies if prescribed electrical work has been done on any works.
 
 (2) Before connecting new works to a power supply, the person doing the connection must—
 
@@ -1720,13 +1738,19 @@ Every safety management system must provide for the following:
 
 - (a) the safety management system complies with NZS 7901 or [regulations 49](#DLM2763679) and [50](#DLM2763680), as appropriate; and
 - (b) the safety management system operator is implementing and maintaining the safety management system as written; and
-- (c) the effect of the safety management system is that all practicable steps are taken to prevent the works from presenting a significant risk of—
+- (c) the effect of the safety management system is to prevent, so far as is reasonably practicable, the works from presenting a significant risk of—
   - (i) serious harm to any member of the public; or
   - (ii) significant damage to property owned by a person other than the safety management system operator.
 
 (2) Every audit must be conducted by an accredited auditor.
 
 (3) The first audit under this regulation of a safety management system must take place within 2 years after the date on which this regulation comes into force, and thereafter at intervals determined by the auditor but at least once every 5 years.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 51(1)(c): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM2763682"></a>
 
@@ -2119,7 +2143,7 @@ An accredited auditor commits an offence and is liable on conviction to a level 
 
 (5) A person issuing a certificate of compliance for prescribed electrical work done on an installation or part installation, or an electrical safety certificate for an installation or part installation, is, if he or she is acting in good faith, entitled to rely on the veracity of any certificates of compliance issued within the previous 6 months in respect of prescribed electrical work done on the installation or any part of the installation.
 
-(6) Despite anything in this regulation, and although the certification, inspection, and supervision of prescribed electrical work is itself prescribed electrical work (by virtue of clause (1)(f) to (h) of [Schedule 1](#DLM2763779)), nothing in this clause requires a certificate of compliance to be issued for those kinds of prescribed electrical work.
+(6) Despite anything in this regulation, and although the certification, inspection, and supervision of prescribed electrical work is itself prescribed electrical work (by virtue of clause 1(1)(f) to (h) of [Schedule 1](#DLM2763779)), nothing in this clause requires a certificate of compliance to be issued for those kinds of prescribed electrical work.
 
 (7) Subclauses (1), (3), and (4) do not apply in relation to general or high-risk prescribed electrical work done on an installation or part installation if—
 
@@ -3556,7 +3580,7 @@ SR 1997/60 [r 101(2)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/
 
 (5) A notice given under subclause (4) takes effect on the seventh day after the date of notification.
 
-1997/60 [r 101(6)(b), (7)(b), (8), (9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+SR 1997/60 [r 101(6)(b), (7)(b), (8), (9), (10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
@@ -3917,21 +3941,27 @@ SR 1997/60 [r 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 100 Safety responsibilities of person who carries out work
 
-(1) A person who carries out any prescribed electrical work, or any work referred to in clause (2)(e) to (h) of [Schedule 1](#DLM2763779), must take all practicable steps,—
+(1) A person who carries out any prescribed electrical work, or any work referred to in clause 2(e) to (h) of [Schedule 1](#DLM2763779), must, so far as is reasonably practicable,—
 
-- (a) before beginning the work, to check that any associated equipment and personal protective equipment to be used by that person is in good order and condition, and is safe for its intended use; and
-- (b) to follow the procedures approved by the employer (if any) for the work to be carried out; and
-- (c) to use the associated equipment and the personal protective equipment provided in a competent manner; and
-- (d) to comply with AS/NZS 4836 or the certified design for all electrical work carried out on electrical equipment operating at low or extra-low voltage.
+- (a) before beginning the work, check that any associated equipment and personal protective equipment to be used by that person is in good order and condition, and is safe for its intended use; and
+- (b) follow the procedures approved by the employer (if any) for the work to be carried out; and
+- (c) use the associated equipment and the personal protective equipment provided in a competent manner; and
+- (d) comply with AS/NZS 4836 or the certified design for all electrical work carried out on electrical equipment operating at low or extra-low voltage.
 
-(2) The responsibilities set out in this regulation of a person carrying out work are in addition to, and do not limit, the responsibilities of that person under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(2) The responsibilities set out in this regulation of a person carrying out work are in addition to, and do not limit, the responsibilities of that person under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 SR 1997/60 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 100(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 100(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 100(1)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 100(1)(c): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 100(1)(c): amended, on 31 December 2013, by [regulation 28(1)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806119) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
 - Regulation 100(1)(d): inserted, on 31 December 2013, by [regulation 28(2)](../2013/494-electricity-safety-amendment-regulations-2013.md#DLM5806119) of the Electricity (Safety) Amendment Regulations 2013 (SR 2013/494).
+- Regulation 100(1)(d): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 100(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -3939,14 +3969,14 @@ SR 1997/60 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 101 Responsibility of employers for safety of employees
 
-(1) An employer who employs a person to carry out any prescribed electrical work, or any work referred to in clause (2)(e) to (h) of [Schedule 1](#DLM2763779), must take all practicable steps to ensure the safety of the employee while carrying out the work, and must take the steps described in subclauses (2) and (3) in particular.
+(1) An employer who employs a person to carry out any prescribed electrical work, or any work referred to in [clause 2(e) to (h)](#DLM2763781) of Schedule 1, must ensure, so far as is reasonably practicable, the safety of the employee while carrying out the work and must take the steps described in subclauses (2) and (3) in particular.
 
-(2) The employer must take all practicable steps to—
+(2) The employer must, so far as is reasonably practicable,—
 
 - (a) provide safe working procedures for employees to follow when carrying out the work; and
 - (b) ensure that any associated equipment and personal protective equipment used by an employee is arranged, designed, made, tested, inspected, and maintained so that it is safe for the employee to use.
 
-(3) The employer must take all practicable steps to ensure that the employee who carries out the work—
+(3) The employer must ensure, so far as is reasonably practicable, that the employee who carries out the work—
 
 - (a) has adequate knowledge and experience of the type of work being carried out; and
 - (b) has been adequately trained in the safe use of the associated equipment, the personal protective equipment, and the procedures for carrying out the work; and
@@ -3955,9 +3985,18 @@ SR 1997/60 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 (4) Subclause (3)(a) does not apply if the employee is in training and the employer ensures that the employee is adequately supervised to ensure the safety of the employee.
 
-(5) The responsibilities of the employer set out in this regulation are in addition to, and do not limit, the responsibilities of the employer under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(5) The responsibilities of the employer set out in this regulation are in addition to, and do not limit, the responsibilities of the employer under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 SR 1997/60 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 101(1): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 101(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 101(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 101(5): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM2763751"></a>
 
@@ -4016,13 +4055,14 @@ Every alluvial mine operator, mine operator, and quarry operator must ensure tha
 
 (5) A temporary earthing device applied to a fitting must be adequate to carry any short circuit current that may flow.
 
-(6) A person may remove an earthing device to test a fitting, but must take all practicable steps to ensure his or her own safety and the safety of others in the vicinity.
+(6) A person may remove an earthing device to test a fitting, but must ensure, so far as is reasonably practicable, his or her own safety and the safety of others in the vicinity.
 
 SR 1997/60 [r 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
 - Regulation 104: substituted, on 10 November 2011, by [regulation 39](../2011/370-electricity-safety-amendment-regulations-2011.md#DLM4070474) of the Electricity (Safety) Amendment Regulations 2011 (SR 2011/370).
+- Regulation 104(6): replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -4069,12 +4109,13 @@ SR 1997/60 [r 34(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/gu
 
 #### 107 Offences relating to Part 8
 
-A person commits an offence and is liable on conviction to a level 2 penalty if he or she fails to take all practicable steps to comply with the requirements of any of [regulations 100 to 106](#DLM2763749).
+A person commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply, so far as is reasonably practicable, with the requirements of any of [regulations 100 to 106](#DLM2763749).
 
 SR 1997/60 [r 51(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
+- Regulation 107: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 107: amended, on 4 October 2013, by [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/409-criminal-procedure-consequential-amendments-regulations-2013.md) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).
 - Regulation 107: amended, on 1 July 2013, by [regulation 7(1)](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747050) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).
 
@@ -4177,7 +4218,7 @@ SR 1997/60 [r 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (5) A person who fails to comply with an instruction, order, or requirement issued under this regulation commits an offence and is liable on conviction to a level 2 penalty.
 
-1997/60 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+SR 1997/60 [r 105](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4279,7 +4320,7 @@ A person commits an offence and is liable on conviction to a level 2 penalty if 
 
 (3) The full written report may be sent to WorkSafe by post, fax, email, or any other electronic means.
 
-1997/60 [r 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
+SR 1997/60 [r 106](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md)
 
 <details><summary>Amendment history</summary>
 
@@ -4385,7 +4426,7 @@ SR 1997/60 [r 68](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 #### 116 Secretary's exemptions
 
-An exemption given by the Secretary under [regulation 103](#DLM2763752) of the Electricity Regulations 1997, and still in force immediately before these regulations come into force, continues in force after these regulations come into force as if it had been given under [regulation 109](#DLM2763760) of these regulations on the date on which it was given.
+An exemption given by the Secretary under [regulation 103](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1997/60-electricity-regulations-1997.md) of the Electricity Regulations 1997, and still in force immediately before these regulations come into force, continues in force after these regulations come into force as if it had been given under [regulation 109](#DLM2763760) of these regulations on the date on which it was given.
 
 <a id="DLM2763771"></a>
 
@@ -5703,9 +5744,9 @@ In this schedule,—
 
 **intrinsically safe**, in relation to equipment, means designed and built in such a manner that is not capable of creating a charge sufficient to ignite flammable gas
 
-**NERZ** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**NERZ** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
-**operator,**—
+**operator**,—
 
 - (a) in relation to an alluvial mining operation, means the alluvial mine operator:
 - (b) in relation to a mining operation, means the mine operator:
@@ -5721,9 +5762,17 @@ In this schedule,—
 - (a) used or placed in position for conveying electricity to mobile mining electrical equipment; and
 - (b) designed to be moved with the mobile mining electrical equipment
 
-**underground coal mining operation** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013
+**underground coal mining operation** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
-**underground metalliferous mining operation** has the meaning given to it in [regulation 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013.
+**underground metalliferous mining operation** has the meaning given to it in regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 1 **NERZ**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 8 clause 1 **underground coal mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 8 clause 1 **underground metalliferous mining operation**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM5879527"></a>
 
@@ -6340,7 +6389,7 @@ If a variable-speed drive is used in the underground parts of an underground coa
   - (ii) certified as complying with AS/NZS 1299:
 - (e) in the case of all other mining electrical equipment, certified EPL Ma or Mb.
 
-(3) Despite subclauses (1) and (2), testing equipment that is not certified (in accordance with those subclauses) may be used in an ERZ0 or ERZ1 if it is used in accordance with an approval system for live electrical work established as part of the electrical engineering control plan required for the mining operation by the [Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md).
+(3) Despite subclauses (1) and (2), testing equipment that is not certified (in accordance with those subclauses) may be used in an ERZ0 or ERZ1 if it is used in accordance with an approval system for live electrical work established as part of the electrical engineering control plan required for the mining operation by regulations made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 (4) In this clause,—
 
@@ -6355,6 +6404,12 @@ If a variable-speed drive is used in the underground parts of an underground coa
 **certified EPL Mb**, in relation to mining electrical equipment, means certified to the relevant standard for EPL Mb for that fitting or appliance as prescribed in AS/NZS 60079.0 or IEC 60079-0
 
 **special protection “s”** means special protection “s” for Group I as defined in AS/NZS 1826 or IEC 60079-33.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 37(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM5879584"></a>
 
@@ -6415,19 +6470,27 @@ Pursuant to section 169 of the Electricity Act 1992, His Excellency the Governor
 
 **Regulations**
 
+<a id="LMS108817"></a>
+
 #### 1 Title
 
 These regulations are the [Electricity (Safety) Amendment Regulations 2012](../2012/279-electricity-safety-amendment-regulations-2012.md#DLM4747000).
 
+<a id="LMS108818"></a>
+
 #### 2 Commencement
 
 These regulations come into force on 1 July 2013.
+
+<a id="LMS108820"></a>
 
 #### 3 Principal regulations
 
 These regulations amend the Electricity (Safety) Regulations 2010 (the **principal regulations**).
 
 ### Transitional provisions
+
+<a id="LMS108824"></a>
 
 #### 17 Application of amendments made by these regulations
 
@@ -6465,6 +6528,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 [Electricity (Safety) Amendment Regulations 2014](../2014/253-electricity-safety-amendment-regulations-2014.md#DLM6204600) (LI 2014/253)
 
