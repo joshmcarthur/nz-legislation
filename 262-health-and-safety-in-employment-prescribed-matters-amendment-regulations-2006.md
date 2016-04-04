@@ -2,6 +2,7 @@
 title: "Health and Safety in Employment (Prescribed Matters) Amendment Regulations 2006"
 work: "secondary-legislation/pco-drafted/2006/262"
 number: "SR 2006/262"
+made: "2006-08-28"
 gazetted: "2006-08-31"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2006-08-31"
 
 # Health and Safety in Employment (Prescribed Matters) Amendment Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/262/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/262-health-and-safety-in-employment-prescribed-matters-amendment-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/262/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered by the Department of Labour.
+**Version as at:** 4 April 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Health and Safety in Employment (Prescribed Matters) Amendment Regulations 2006: revoked, on 4 April 2016, pursuant to [section 231(3)(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977235) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM406622"></a>
 
@@ -43,9 +54,9 @@ These regulations amend the [Health and Safety in Employment (Prescribed Matters
 
 #### 4 Schedule amended
 
-(1) Forms 3 and 4 of the Schedule are amended by omitting “\[*name and postal address of defendant*\]” and substituting in each case “\[*defendant's full name or (if not a natural person) full legal name, and defendant's postal address*\]”.
+(1) [Forms 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/90-health-and-safety-in-employment-prescribed-matters-regulations-2003.md) and [4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/90-health-and-safety-in-employment-prescribed-matters-regulations-2003.md) of the Schedule are amended by omitting “\[*name and postal address of defendant*\]” and substituting in each case “\[*defendant's full name or (if not a natural person) full legal name, and defendant's postal address*\]”.
 
-(2) The section headed “**Details of service**” in form 4 of the Schedule is amended—
+(2) The section headed “**Details of service**” in [form 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/90-health-and-safety-in-employment-prescribed-matters-regulations-2003.md) of the Schedule is amended—
 
 - (a) by omitting “\[*To be completed by enforcement authority on copy to be filed in Court only.*\]” and substituting “\[*To be provided for filing in Court.*\]”; and
 - (b) by inserting “at \[*address*\*\*\]” after “Served by personal service\*/postal service\*” in the second place where it appears; and
@@ -63,11 +74,25 @@ Clerk of the Executive Council.
 
 These regulations amend the [Health and Safety in Employment (Prescribed Matters) Regulations 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2003/90-health-and-safety-in-employment-prescribed-matters-regulations-2003.md) to—
 
-- • clarify name requirements in the infringement notice and the reminder notice prescribed by those regulations; and
-- • reflect changes (made by the [Summary Proceedings Amendment Act 2006](../../../act/public/2006/13-summary-proceedings-amendment-act-2006.md#DLM372252)) to the summary procedure for infringement offences in section [21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742).
+- clarify name requirements in the infringement notice and the reminder notice prescribed by those regulations; and
+- reflect changes (made by the [Summary Proceedings Amendment Act 2006](../../../act/public/2006/13-summary-proceedings-amendment-act-2006.md#DLM372252)) to the summary procedure for infringement offences in section [21](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM311346) of the [Summary Proceedings Act 1957](../../../act/public/1957/87-summary-proceedings-act-1957.md#DLM310742).
 
 These regulations come into force on 10 October 2006.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 August 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Health and Safety in Employment (Prescribed Matters) Amendment Regulations 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 231(3)(a)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977235)
