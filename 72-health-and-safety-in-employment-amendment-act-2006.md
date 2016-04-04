@@ -9,11 +9,21 @@ assent: "2006-12-04"
 
 # Health and Safety in Employment Amendment Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/72/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/72-health-and-safety-in-employment-amendment-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/72/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2016
 
 **Assent:** 4 December 2006
 
-This Act is administered by the Department of Labour.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Health and Safety in Employment Amendment Act 2006: repealed, on 4 April 2016, pursuant to [section 231(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977235) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -59,8 +69,16 @@ The following section is inserted after section [25](https://github.com/joshmcar
 > - (a) the person who must be notified of the particulars of an accident under section 17(3) of the Gas Act 1992 if the Secretary is of the opinion that section 17 of that Act applies to the accident; and
 > - (b) the person who must be notified of the particulars of an accident under section 16(3) of the Electricity Act 1992 if the Secretary is of the opinion that section 16 of that Act applies to the accident.
 
-**Legislative history**
+**Eprint notes**
 
-21 November 2006 Divided from Energy Safety Review Bill (Bill 269-2) as Bill 269-3D
+### 1 General
 
-23 November 2006 Third reading
+This is an eprint of the Health and Safety in Employment Amendment Act 2006 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 231(1)](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977235)
