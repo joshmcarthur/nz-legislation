@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 19 August 2000
 
@@ -297,8 +297,8 @@ In this Act, unless the context otherwise requires,—
 **minimum entitlement provisions** means—
 
 - (a) the minimum entitlements and payment for those under the [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386); and
-- (b) the minimum entitlements under the [Minimum Wage Act 1983](../2003/129-holidays-act-2003.md#DLM236386); and
-- (c) the provisions of the [Wages Protection Act 1983](../2003/129-holidays-act-2003.md#DLM236386)
+- (b) the minimum entitlements under the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092); and
+- (c) the provisions of the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807)
 
 **Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of that provision
 
@@ -2237,7 +2237,7 @@ The object of this Part is—
 
 (2) An employee whose employment agreement is terminated in accordance with subsection (1) may not bring a personal grievance or legal proceedings in respect of the dismissal.
 
-(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (g)](#DLM60322).
+(3) Neither this section nor a trial provision prevents an employee from bringing a personal grievance or legal proceedings on any of the grounds specified in [section 103(1)(b) to (h)](#DLM60322).
 
 (4) An employee whose employment agreement contains a trial provision is, in all other respects (including access to mediation services), to be treated no differently from an employee whose employment agreement contains no trial provision or contains a trial provision that has ceased to have effect.
 
@@ -2249,6 +2249,7 @@ The object of this Part is—
 <details><summary>Amendment history</summary>
 
 - Section 67B: inserted, on 1 March 2009, by [section 7](../2008/106-employment-relations-amendment-act-2008.md#DLM1765617) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 67B(3): amended, on 4 April 2016, by [section 4](../2015/73-employment-relations-amendment-act-2015.md#DLM6565308) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
 
@@ -5780,6 +5781,9 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (g) that the employee's employer has failed to comply with a requirement of [Part 6A](#DLM59172); or
 - (h) that the employee has been disadvantaged by the employee’s employment agreement not being in accordance with [section 67C](#DLM6803000), [67D](#DLM6803002), [67G](#DLM6803008), or [67H](#DLM6803010); or
 - (i) that the employee’s employer has contravened [section 67F](#DLM6803005) or [67G(4)](#DLM6803008).
+- (j) that the employee’s employer has, in relation to the employee,—
+  - (i) engaged in adverse conduct for a prohibited health and safety reason; or
+  - (ii) contravened [section 92](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977030) of the Health and Safety at Work Act 2015 (which prohibits coercion or inducement).
 
 (2) For the purposes of this Part, a **representative**, in relation to an employer and in relation to an alleged personal grievance, means a person—
 
@@ -5799,6 +5803,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 - Section 103(1)(g): amended, on 10 September 2008, by [section 7(1)](../2008/58-employment-relations-breaks-infant-feeding-and-other-matters-amendment-act-2008.md#DLM1574602) of the Employment Relations (Breaks, Infant Feeding, and Other Matters) Amendment Act 2008 (2008 No 58).
 - Section 103(1)(h): replaced, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
 - Section 103(1)(i): inserted, on 1 April 2016, by [section 10](../2016/9-employment-relations-amendment-act-2016.md#DLM6774138) of the Employment Relations Amendment Act 2016 (2016 No 9).
+- Section 103(1)(j): inserted, on 4 April 2016, by [section 5](../2015/73-employment-relations-amendment-act-2015.md#DLM6565309) of the Employment Relations Amendment Act 2015 (2015 No 73) (as amended by the Employment Relations Amendment Act 2016 (2016 No 9)).
 
 </details>
 
@@ -5834,7 +5839,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 #### 104 Discrimination
 
-(1) For the purposes of [section 103(1)(c)](#DLM60322), an employee is **discriminated against in that employee's employment** if the employee's employer or a representative of that employer, by reason directly or indirectly of any of the prohibited grounds of discrimination specified in [section 105](#DLM60332), or by reason directly or indirectly of that employee's refusal to do work under [section 28A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, or involvement in the activities of a union in terms of [section 107](#DLM60337),—
+(1) For the purposes of [section 103(1)(c)](#DLM60322), an employee is **discriminated against in that employee's employment** if the employee's employer or a representative of that employer, by reason directly or indirectly of any of the prohibited grounds of discrimination specified in [section 105](#DLM60332), or involvement in the activities of a union in terms of [section 107](#DLM60337),—
 
 - (a) refuses or omits to offer or afford to that employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available for other employees of the same or substantially similar qualifications, experience, or skills employed in the same or substantially similar circumstances; or
 - (b) dismisses that employee or subjects that employee to any detriment, in circumstances in which other employees employed by that employer on work of that description are not or would not be dismissed or subjected to such detriment; or
@@ -5848,6 +5853,7 @@ An employee who believes that he or she has a personal grievance may pursue that
 
 <details><summary>Amendment history</summary>
 
+- Section 104(1): amended, on 4 April 2016, by [section 6](../2015/73-employment-relations-amendment-act-2015.md#DLM6565310) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 104(1): amended, on 5 May 2003, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 
 </details>
@@ -5931,14 +5937,14 @@ An employee who believes that he or she has a personal grievance may pursue that
 - (f) had been allocated, had applied to take, or had taken any employment relations education leave under this Act; or
 - (g) was a delegate of other employees in dealing with the employer on matters relating to the employment of those employees.
 
-(2) An employee who is representing employees under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), whether as a health and safety representative or a site health and safety representative (as those terms are defined in that Act) or otherwise, is to be treated as if he or she were a delegate of other employees for the purposes of subsection (1)(g).
+(2) *\[Repealed\]*
 
 1991 No 22 s 28(2)
 
 <details><summary>Amendment history</summary>
 
 - Section 107(1)(ba): inserted, on 1 December 2004, by [section 40](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316437) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
-- Section 107(2): replaced, on 16 December 2013, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md) of the Health and Safety in Employment Amendment Act 2013 (2013 No 95).
+- Section 107(2): repealed, on 4 April 2016, by [section 7](../2015/73-employment-relations-amendment-act-2015.md#DLM6565311) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
 
@@ -5996,23 +6002,52 @@ For the purposes of [sections 103(1)(e)](#DLM60322) and [123(d)](#DLM60364), an 
 
 <a id="DLM1602758"></a>
 
-#### 110A Membership of KiwiSaver scheme or complying superannuation fund
+#### 110A Adverse conduct for prohibited health and safety reason
+
+(1) For the purposes of this Part, an employer engages in **adverse conduct for a prohibited health and safety reason** if the employer or a representative of the employer, for a prohibited health and safety reason,—
+
+- (a) dismisses an employee; or
+- (b) refuses or omits to offer or afford to the employee the same terms of employment, conditions of work, fringe benefits, or opportunities for training, promotion, and transfer as are made available to other employees of the same or substantially similar qualifications, experience, or skills employed in the same or substantially similar circumstances; or
+- (c) subjects the employee to any detriment in circumstances in which other employees employed by the employer in work of that description are not or would not be subjected to such detriment; or
+- (d) retires the employee, or requires or causes the employee to retire or resign.
+
+(2) For the purposes of subsection (1), conduct described in that section is engaged in for a prohibited health and safety reason if it is engaged in for a reason described in [section 89](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977026) of the Health and Safety at Work Act 2015.
+
+(3) An employer may be found to have engaged in adverse conduct for a prohibited health and safety reason only if the prohibited health and safety reason was a substantial reason for the conduct.
+
+(4) For the purposes of subsection (3), a prohibited health and safety reason is presumed to be a substantial reason for the conduct unless the employer proves, on the balance of probabilities, that the reason was not a substantial reason for the conduct.
+
+(5) It is a defence to an action for a personal grievance under [section 103(1)(h)(i)](#DLM60322) if the employer proves that—
+
+- (a) the conduct was reasonable in the circumstances; and
+- (b) a substantial reason for the conduct was to comply with the requirements of the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) or other relevant health and safety legislation (as defined in [section 16](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976687) of that Act).
+
+(6) For the purposes of this section,—
+
+- (a) an employer also engages in adverse conduct if the employer or a representative of the employer, in relation to the employee,—
+  - (i) organises to take any action referred to in subsection (1) or threatens to organise or take that action; or
+  - (ii) requests, instructs, induces, encourages, authorises, or assists another person to engage in adverse conduct for a prohibited health and safety reason:
+- (b) **detriment** includes anything that has a detrimental effect on the employee’s employment, job performance, or job satisfaction.
 
 <details><summary>Amendment history</summary>
 
-- Section 110A: repealed, on 16 December 2008, by [section 9](../2008/106-employment-relations-amendment-act-2008.md#DLM1765624) of the Employment Relations Amendment Act 2008 (2008 No 106).
+- Section 110A: replaced, on 4 April 2016, by [section 8](../2015/73-employment-relations-amendment-act-2015.md#DLM6565312) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
-
-*\[Repealed\]*
 
 <a id="DLM60344"></a>
 
 #### 111 Definitions relating to personal grievances
 
-Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **racial harassment**, and **duress** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [109](#DLM60341), and [110](#DLM60342) unless the employment agreement gives an extended meaning to the term.
+Each of the terms **personal grievance**, **discrimination**, **sexual harassment**, **racial harassment**, **duress**, and **adverse conduct for prohibited health and safety reason** have in any employment agreement the meanings given to those terms by [sections 103](#DLM60322), [104](#DLM60329), [105](#DLM60332), [106](#DLM60333), [107](#DLM60337), [108](#DLM60340), [109](#DLM60341), [110](#DLM60342), and [110A](#DLM1602758) unless the employment agreement gives an extended meaning to the term.
 
 1991 No 22 s 31
+
+<details><summary>Amendment history</summary>
+
+- Section 111: amended, on 4 April 2016, by [section 9](../2015/73-employment-relations-amendment-act-2015.md#DLM6565316) of the Employment Relations Amendment Act 2015 (2015 No 73).
+
+</details>
 
 <a id="DLM60350"></a>
 
@@ -6532,7 +6567,7 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
   - (viii) [clauses 5](../1989/25-broadcasting-act-1989.md#DLM158958) and [6](../1989/25-broadcasting-act-1989.md#DLM158960) of Schedule 1 of the Broadcasting Act 1989; or
   - (ix) [sections 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), [83A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md), and [83B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/42-fire-service-act-1975.md) of the Fire Service Act 1975; or
   - (x) [clauses 18](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106182), [19](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106184), and [21](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM106188) of Schedule 5 of the Accident Compensation Act 2001; or
-  - (xi) [Part 2A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) (other than [section 19G](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)) and [Schedule 1A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992; or
+  - (xi) *\[Repealed\]*
 - (b) any order, determination, direction, or requirement made or given under this Act by the Authority or a member or officer of the Authority.
 
 (2) Where this section applies, the Authority may, in addition to any other power it may exercise, by order require, in or in conjunction with any matter before the Authority under this Act to which that person is a party or in respect of which that person is a witness, that person to do any specified thing or to cease any specified activity, for the purpose of preventing further non-observance of or non-compliance with that provision, order, determination, direction, or requirement.
@@ -6541,8 +6576,8 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
 
 (4) The following persons may take action against another person by applying to the Authority for an order of the kind described in subsection (2):
 
-- (a) any person (being an employee, employer, union, or employer organisation) who alleges that that person has been affected by non-observance or non-compliance of the kind described in subsection (1):
-- (b) a health and safety inspector appointed under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992 who alleges that there has been non-observance or non-compliance of the kind described in subsection (1)(a)(xi).
+- (a) any person (being an employee, employer, union, or employer organisation) who alleges that that person has been affected by non-observance or non-compliance of the kind described in subsection (1).
+- (b) *\[Repealed\]*
 
 1991 No 22 s 55(1), (2)
 
@@ -6554,9 +6589,9 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
 - Section 137(1)(a)(iiib): inserted, on 1 April 2011, by [section 19](../2010/125-employment-relations-amendment-act-2010.md#DLM3172537) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 137(1)(a)(x): substituted, on 1 April 2002, by [section 337(1)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104117) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 137(1)(a)(x): amended on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
-- Section 137(1)(a)(xi): added, on 5 May 2003, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 137(1)(a)(xi): amended, on 1 December 2004, by [section 45](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316442) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
+- Section 137(1)(a)(xi): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 137(4): substituted, on 5 May 2003, by [section 33(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
+- Section 137(4)(b): repealed, on 4 April 2016, by [section 10](../2015/73-employment-relations-amendment-act-2015.md#DLM6565319) of the Employment Relations Amendment Act 2015 (2015 No 73).
 
 </details>
 
@@ -6569,7 +6604,7 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
 - (a) of its own motion; or
 - (b) on the application of—
   - (i) any party to the matter; or
-  - (ii) in the case of [section 137(4)(b)](#DLM60387), a health and safety inspector, or
+  - (ii) *\[Repealed\]*
   - (iii) in the case of [sections 223C](#DLM3641391), [223D(6)](#DLM3641367), and [225(4)(c)](#DLM61450), a Labour Inspector.
 
 (2) Before exercising its power under [section 137(2)](#DLM60387) in relation to a person who is not a party to the matter, the Authority must give that person an opportunity to appear or be represented before the Authority.
@@ -6592,7 +6627,7 @@ The chief executive or a Labour Inspector may recover in a District Court as a d
 <details><summary>Amendment history</summary>
 
 - Section 138(1)(b): substituted, on 5 May 2003, by [section 33(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
-- Section 138(1)(b)(ii): amended, on 1 April 2011, by [section 20](../2010/125-employment-relations-amendment-act-2010.md#DLM3172538) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 138(1)(b)(ii): repealed, on 4 April 2016, by [section 11](../2015/73-employment-relations-amendment-act-2015.md#DLM6565320) of the Employment Relations Amendment Act 2015 (2015 No 73).
 - Section 138(1)(b)(iii): added, on 1 April 2011, by [section 20](../2010/125-employment-relations-amendment-act-2010.md#DLM3172538) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 138(4A): inserted, on 1 December 2004, by [section 46](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316443) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 
@@ -7964,7 +7999,7 @@ If a matter before the Authority relates principally to an alleged breach of emp
 - (q) actions of the type referred to in [section 228(1)](#DLM61454):
 - (qa) disputes about an invention made by an employee (either alone or jointly with any other person) or any patent granted, or to be granted, in respect of that invention:
 - (qb) reviews under [section 30](../2013/68-patents-act-2013.md#DLM1419254) of the Patents Act 2013:
-- (qc) determining whether an employer has complied with section 30D of the Parental Leave and Employment Protection Act 1987:
+- (qc) determining whether an employer has complied with [section 30D](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6808508) of the Parental Leave and Employment Protection Act 1987:
 - (r) any other action (being an action that is not directly within the jurisdiction of the court) arising from or related to the employment relationship or related to the interpretation of this Act (other than an action founded on tort):
 - (s) determinations under such other powers and functions as are conferred on it by this or any other Act.
 
@@ -8569,7 +8604,7 @@ The Authority is to have a seal, which is to be judicially noticed by all courts
 
 #### 179C Limitations on consideration by Employment Court of matters arising under section 30D of Parental Leave and Employment Protection Act 1987
 
-(1) This section applies to a reference to the Authority under section 30I of the Parental Leave and Employment Protection Act 1987 for a determination as to whether the employer has complied with section 30D of that Act.
+(1) This section applies to a reference to the Authority under [section 30I](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6812579) of the Parental Leave and Employment Protection Act 1987 for a determination as to whether the employer has complied with [section 30D](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM6808508) of that Act.
 
 (2) The Authority may not refer a question of law to the court under [section 177](#DLM60963) if the question of law arises during an investigation of the Authority into a reference referred to in subsection (1).
 
@@ -10642,7 +10677,13 @@ Employees who provide the following services in the specified sectors, facilitie
 - (c) cleaning services, food catering services, orderly services, or laundry services in the age-related residential care sector:
 - (d) cleaning services or food catering services in the public service (as defined in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988) or local government sector:
 - (e) cleaning services or food catering services in relation to any airport facility or for the aviation sector:
-- (f) cleaning services or food catering services in relation to any other place of work (within the meaning of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)).
+- (f) cleaning services or food catering services in relation to any other workplace.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A paragraph (f): amended, on 4 April 2016, by [section 12](../2015/73-employment-relations-amendment-act-2015.md#DLM6565321) of the Employment Relations Amendment Act 2015 (2015 No 73).
+
+</details>
 
 <a id="DLM61726"></a>
 
@@ -12534,9 +12575,9 @@ Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [sectio
 
 Home and Community Support (Payment for Travel Between Clients) Settlement Act 2016 (2016 No 2): [section 31](../2016/2-home-and-community-support-payment-for-travel-between-clients-settlement-act.md#DLM6601009)
 
-[Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201) (2014 No 61)
+[Employment Relations Amendment Act 2015](../2015/73-employment-relations-amendment-act-2015.md#DLM6565302) (2015 No 73)
 
-Health and Safety in Employment Amendment Act 2013 (2013 No 95): [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/95-health-and-safety-in-employment-amendment-act-2013.md)
+[Employment Relations Amendment Act 2014](../2014/61-employment-relations-amendment-act-2014.md#DLM5160201) (2014 No 61)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
