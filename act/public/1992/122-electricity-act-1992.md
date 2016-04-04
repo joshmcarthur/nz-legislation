@@ -9,9 +9,9 @@ assent: "1992-12-17"
 
 # Electricity Act 1992
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/122-electricity-act-1992.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1992/122-electricity-act-1992.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1992/122-electricity-act-1992.md) · [Official version](https://www.legislation.govt.nz/act/public/1992/122/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 17 December 1992
 
@@ -70,14 +70,6 @@ The purposes of this Act are—
 #### 2 Interpretation
 
 (1) In this Act, unless the context otherwise requires,—
-
-**all practicable steps**, in relation to achieving any result in any circumstances, means all steps to achieve the result that it is reasonably practicable to take in the circumstances, having regard to—
-
-- (a) the nature and severity of the serious harm or significant property damage that may be suffered if the result is not achieved; and
-- (b) the current state of knowledge about the likelihood that harm or damage of that nature and severity will be suffered if the result is not achieved; and
-- (c) the current state of knowledge about harm or damage of that nature; and
-- (d) the current state of knowledge about the means available to achieve the result, and about the likely efficacy of each of those means; and
-- (e) the availability and cost of each of those means
 
 **applicable minimum standards for registration** means the minimum standards for registration that—
 
@@ -174,7 +166,7 @@ The purposes of this Act are—
 
 **maintain** includes to repair; and **maintenance** has a corresponding meaning
 
-**Minister** means the Minister of the Crown who, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+**Minister**, in any provision of this Act, means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is responsible for the administration of that provision
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -217,6 +209,16 @@ The purposes of this Act are—
 
 **provisional licence** means a provisional licence issued under [section 93](#DLM2859613)
 
+**reasonably practicable**, in relation to a duty to ensure health and safety or to protect property, means that which is, or was, at a particular time, reasonably able to be done in relation to ensuring health and safety or protecting property, taking into account and weighing up all relevant matters, including—
+
+- (a) the likelihood of the hazard or the risk concerned occurring; and
+- (b) the degree of harm or damage that might result from the hazard or risk; and
+- (c) what the person concerned knows, or ought reasonably to know, about—
+  - (i) the hazard or risk; and
+  - (ii) ways of eliminating or minimising the risk; and
+- (d) the availability and suitability of ways to eliminate or minimise the risk; and
+- (e) after assessing the extent of the risk and the available ways of eliminating or minimising the risk, the cost associated with available ways of eliminating or minimising the risk, including whether the cost is grossly disproportionate to the risk
+
 **register** means the register kept under [Part 10](#DLM283106)
 
 **registered person** means a person who, for the time being,—
@@ -243,9 +245,7 @@ The purposes of this Act are—
 
 - (a) death; or
 - (b) injury that consists of or includes loss of consciousness; or
-- (c) injury that necessitates the person suffering the injury—
-  - (i) being admitted to hospital; or
-  - (ii) receiving medical treatment from a health practitioner who is, or is deemed to be, registered with an authority established or continued by [section 114](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of a particular health profession
+- (c) a notifiable injury or illness as defined in [section 23](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976868) of the Health and Safety at Work Act 2015
 
 **supervision**, in relation to any work, means that the work is undertaken under such control and direction of a person authorised under this Act to do the work or, in the case of [section 76](#DLM282869), a person authorised to supervise work under that section as is sufficient to ensure—
 
@@ -321,7 +321,7 @@ and, in this definition,—
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1) **all practicable steps**: inserted, on 5 December 2006, by [section 6(1)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) **all practicable steps**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **applicable minimum standards for registration**: inserted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **Commission**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **Commission's board** or **board**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
@@ -353,7 +353,7 @@ and, in this definition,—
 - Section 2(1) **level crossing**: substituted, on 20 July 2005, by [section 103(3)](../2005/37-railways-act-2005.md#DLM343101) of the Railways Act 2005 (2005 No 37).
 - Section 2(1) **lines**: inserted, on 18 October 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/80-electricity-amendment-act-2004.md) of the Electricity Amendment Act 2004 (2004 No 80).
 - Section 2(1) **local authority**: substituted, on 1 July 2003, by [section 262](../2002/84-local-government-act-2002.md#DLM174088) of the Local Government Act 2002 (2002 No 84).
-- Section 2(1) **Minister**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 2(1) **Minister**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **Ministry**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) **national grid**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **official standard** paragraph (a): amended, on 1 March 2016, by [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001) of the Standards and Accreditation Act 2015 (2015 No 91).
@@ -369,6 +369,7 @@ and, in this definition,—
 - Section 2(1) **publicise**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **qualified engineer**: repealed, on 1 April 2010, by [section 6(4)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **qualifying experience**: repealed, on 1 April 2010, by [section 6(4)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) **reasonably practicable**: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **recognised certificate**: repealed, on 1 April 2010, by [section 6(4)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **register**: substituted, on 1 April 2010, by [section 6(5)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **registered**: repealed, on 1 April 2010, by [section 6(4)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -385,6 +386,7 @@ and, in this definition,—
 - Section 2(1) **Rulings Panel**: repealed, on 1 November 2010, by [section 164(1)](../2010/116-electricity-industry-act-2010.md#DLM2634611) of the Electricity Industry Act 2010 (2010 No 116).
 - Section 2(1) **Secretary**: replaced, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 2(1) **serious harm**: inserted, on 5 December 2006, by [section 6(1)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 2(1) **serious harm** paragraph (c): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **subsidiary**: repealed, on 28 September 1993, by section 2(1) of the Electricity Amendment Act 1993 (1993 No 143).
 - Section 2(1) **supervision**: amended, on 1 April 2010, by [section 6(8)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 2(1) **supervisor of electrical work**: repealed, on 1 April 2010, by [section 6(4)](../2006/70-electricity-amendment-act-2006.md#DLM394651) of the Electricity Amendment Act 2006 (2006 No 70).
@@ -778,7 +780,7 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 (6) Notification of an accident in accordance with either or both of the following provisions is compliance with subsection (3):
 
 - (a) [section 17(3)](124-gas-act-1992.md#DLM285763) of the Gas Act 1992:
-- (b) [section 25(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992.
+- (b) [section 56](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544144) of the Health and Safety at Work Act 2015.
 
 1982 No 27 s 14(1)–(3)
 
@@ -790,6 +792,7 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 - Section 16(3): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 16(4)(b): substituted, on 1 April 2010, by [section 9(3)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 16(6): added, on 5 December 2006, by [section 9(4)](../2006/70-electricity-amendment-act-2006.md#DLM394690) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 16(6)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -817,7 +820,7 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 
 (2) Where any person does interfere in any way with the scene of any accident to which [section 16](#DLM282438) applies, the person shall as soon as practicable notify WorkSafe of the action the person has taken.
 
-(3) Nothing in subsection (1) applies in respect of any person who is investigating the accident pursuant to the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(3) Nothing in subsection (1) applies in respect of any person who is investigating the accident pursuant to the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
 
 1982 No 27 s 14(4), (5)
 
@@ -826,6 +829,7 @@ Subject to [section 13](#DLM282431), where a notice of objection is lodged under
 - Section 17(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 17(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 17(2): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 17(3): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -1521,8 +1525,8 @@ In any regulations made under [section 169](#DLM283361), any electrical code of 
 
 (3) In any proceedings for an offence against this Act or against any regulations made under [section 169](#DLM283361),—
 
-- (a) any requirement or standard prescribed in an electrical code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of that official standard certified to be correct by WorkSafe:
-- (b) judicial notice shall be taken of the signature of WorkSafe.
+- (a) any requirement or standard prescribed in an electrical code of practice by reference to any official standard (not being a New Zealand Standard) may be proved by the production of a copy of that official standard certified to be correct by the chairperson of WorkSafe:
+- (b) judicial notice shall be taken of a signature purporting to be the signature of the chairperson of WorkSafe.
 
 1968 No 125 s 24F; 1983 No 123 s 6
 
@@ -1530,7 +1534,8 @@ In any regulations made under [section 169](#DLM283361), any electrical code of 
 
 - Section 42(1): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Section 42(2)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Section 42(3)(a): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 42(3)(a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 42(3)(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 42(3)(b): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -1778,7 +1783,9 @@ All works, electrical installations, and electrical appliances shall be of such 
 
 #### 61A Electricity generators and electricity distributors must have safety management systems
 
-(1) Every electricity generator and every electricity distributor that owns or operates an electricity supply system must implement and maintain, in accordance with regulations made under [section 169](#DLM283361), a safety management system that requires all practicable steps to be taken to prevent the electricity supply system from presenting a significant risk of—
+(1) Every electricity generator and every electricity distributor that owns or operates an electricity supply system must implement and maintain, in accordance with regulations made under [section 169](#DLM283361), a safety management system.
+
+(1A) The safety management system must prevent, so far as is reasonably practicable, the electricity supply system from presenting a significant risk of—
 
 - (a) serious harm to any member of the public; or
 - (b) significant damage to property owned by a person other than the electricity generator or electricity distributor.
@@ -1796,6 +1803,8 @@ All works, electrical installations, and electrical appliances shall be of such 
 <details><summary>Amendment history</summary>
 
 - Section 61A: inserted, on 1 April 2010, by [section 12](../2006/70-electricity-amendment-act-2006.md#DLM394694) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 61A(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 61A(1A): inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -5111,7 +5120,7 @@ The provisions set out in [Schedule 2](#DLM284158) apply to the Board.
 - (a) entry to the land or premises shall only be made by the person specified in the relevant provision or any other person that the person so specified authorises in writing, either specifically or as a member of a class so authorised:
 - (b) reasonable notice of the intention to enter shall be given unless the giving of the notice would defeat the purpose of the entry:
 - (c) entry shall be made at reasonable times:
-- (d) the person entering shall carry a warrant of authority or be working under the immediate control of a person holding such authority, which shall be produced on intitial entry and, if requested, at any subsequent time:
+- (d) the person entering shall carry a warrant of authority or be working under the immediate control of a person holding such authority, which shall be produced on initial entry and, if requested, at any subsequent time:
 - (e) entry into a dwellinghouse must be authorised by a warrant issued by an issuing officer (within the meaning of [section 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136542) of the Search and Surveillance Act 2012) on an application made in the manner provided for an application for a search warrant in [subpart 3](../2012/24-search-and-surveillance-act-2012.md#DLM2136781) of Part 4 of the Search and Surveillance Act 2012.
 
 (2) The conditions specified in subsection (1) shall not apply where the entry is necessary in circumstances of probable danger to life or property or where entry is necessary to maintain the continuity or safety of the supply and distribution of electricity.
@@ -5237,13 +5246,13 @@ Every person who, being an electricity generator or an electricity distributor, 
 
 - (a) the person takes an action knowing that the action is reasonably likely to cause serious harm to any person or significant property damage; and
 - (b) the action is contrary to a provision of this Act; and
-- (c) the person fails to take all practicable steps to prevent the serious harm or significant property damage.
+- (c) the person fails to prevent, so far as is reasonably practicable, the serious harm or significant property damage.
 
 (2) Every person commits an offence if—
 
 - (a) the person fails to take an action knowing that the failure to take the action is reasonably likely to cause serious harm to any person or significant property damage; and
 - (b) the person is required by this Act to take the action; and
-- (c) the person fails to take all practicable steps to prevent the serious harm or significant property damage.
+- (c) the person fails to prevent, so far as is reasonably practicable, the serious harm or significant property damage.
 
 (3) Every person who commits an offence under this section is liable on conviction to—
 
@@ -5253,7 +5262,7 @@ Every person who, being an electricity generator or an electricity distributor, 
 
 (4) A person charged with an offence under this section may be convicted of an offence under any other section in this Act as if the person had been charged under that section.
 
-(5) To avoid doubt, a person required by this section to take all practicable steps is required to take those steps only in respect of circumstances that the person knows, or ought reasonably to know, about.
+(5) To avoid doubt, a person required by this section to prevent, so far as is reasonably practicable, serious harm or significant property damage is required to take action only in respect of circumstances that the person knows, or ought reasonably to know, about.
 
 (6) Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-act-2011.md#DLM3360067) of the Criminal Procedure Act 2011 a charging document may be filed at any time in respect of an offence under this section.
 
@@ -5262,7 +5271,10 @@ Every person who, being an electricity generator or an electricity distributor, 
 <details><summary>Amendment history</summary>
 
 - Section 163C: inserted, on 1 April 2010, by [section 22](../2006/70-electricity-amendment-act-2006.md#DLM396251) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 163C(1)(c): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 163C(2)(c): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 163C(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 163C(5): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 163C(6): inserted, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -5604,7 +5616,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 - (b) provide that proof of compliance with—
   - (i) any electrical code of practice, or any part of such a code; or
   - (ia) any official standard, or any part of an official standard; or
-  - (ii) any approved code of practice for the time being in force pursuant to [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, or any part of any such approved code of practice,—
+  - (ii) any approved code of practice for the time being in force pursuant to [section 222](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977223) of the Health and Safety at Work Act 2015, or any part of any such approved code of practice,—
 
   shall be proof of compliance with such provisions of the regulations as are specified in the regulations.
 
@@ -5671,7 +5683,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 - Section 169(1)(31): amended, on 1 April 2010, by [section 26(8)](../2006/70-electricity-amendment-act-2006.md#DLM396271) of the Electricity Amendment Act 2006 (2006 No 70).
 - Section 169(2)(a): amended, on 27 September 2001, by [section 4(1)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2)(b)(ia): inserted, on 27 September 2001, by [section 4(2)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
-- Section 169(2)(b)(ii): amended, on 16 December 2013, by [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Section 169(2)(b)(ii): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 169(2A): inserted, on 27 September 2001, by [section 4(3)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2B): inserted, on 27 September 2001, by [section 4(3)](../2001/64-electricity-amendment-act-no-2-2001.md#DLM112167) of the Electricity Amendment Act (No 2) 2001 (2001 No 64).
 - Section 169(2C): inserted, on 29 July 2008, by [section 7(6)](../2008/53-electricity-amendment-act-2008.md#DLM1448025) of the Electricity Amendment Act 2008 (2008 No 53).
@@ -5690,7 +5702,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 - (a) the systematic identification of—
   - (i) existing hazards; and
   - (ii) new hazards (if possible before, and otherwise as, they arise); and
-- (b) the taking of all practicable steps to eliminate, isolate, or minimise those hazards; and
+- (b) the elimination, isolation, or minimisation of those hazards, so far as is reasonably practicable; and
 - (c) the regular assessment of each hazard identified; and
 - (d) the documentation of the safety management system; and
 - (e) the audit of the safety management system.
@@ -5724,6 +5736,7 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 <details><summary>Amendment history</summary>
 
 - Section 169A: inserted, on 5 December 2006, by [section 27](../2006/70-electricity-amendment-act-2006.md#DLM396272) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169A(1)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -5731,13 +5744,39 @@ WorkSafe and the Registrar must pay all infringement fees received into a Crown 
 
 #### 169B Miscellaneous provisions relating to regulations that prescribe requirements for safety management systems
 
-(1) To avoid doubt, a person required by a safety management system to take all practicable steps is required to take those steps only in respect of circumstances that the person knows, or ought reasonably to know, about.
+(1) To avoid doubt, a person required by a safety management system to eliminate, isolate, or minimise hazards so far as is reasonably practicable is required to take action only in respect of circumstances that the person knows, or ought reasonably to know, about.
 
 (2) Different requirements may be prescribed under [section 169(1)(3A)](#DLM283361) in respect of different classes of electricity generators or electricity distributors.
 
 <details><summary>Amendment history</summary>
 
 - Section 169B: inserted, on 5 December 2006, by [section 27](../2006/70-electricity-amendment-act-2006.md#DLM396272) of the Electricity Amendment Act 2006 (2006 No 70).
+- Section 169B(1): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
+### Safe work instruments—Legal effect
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
+<a id="DLM6815627"></a>
+
+#### 169C Legal effect of safe work instruments
+
+(1) For the purposes of this Act, a safe work instrument made under [section 227](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977229) of the Health and Safety at Work Act 2015 has legal effect only to the extent that any regulations made under this Act refer to it.
+
+(2) For the purposes of subsection (1), regulations may refer to—
+
+- (a) a particular safe work instrument as amended or replaced from time to time; or
+- (b) any safe work instrument that may be made for the purposes of regulations (even if the instrument is not or has not been made at the time the regulations are made).
+
+<details><summary>Amendment history</summary>
+
+- Section 169C: inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -8017,6 +8056,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
