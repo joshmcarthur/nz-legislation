@@ -10,9 +10,9 @@ gazetted: "1999-05-27"
 
 # Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2015-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/128-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/128/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 October 2015
+**Version as at:** 4 April 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -50,7 +50,13 @@ In these regulations, unless the context otherwise requires, the terms defined i
 
 #### 3 Meaning of controller
 
-In these regulations, the term **controller** means a person who is the owner, lessee, sublessee, or bailee of equipment in a place of work (not being a home occupied by the person).
+In these regulations, the term **controller** means a person who is the owner, lessee, sublessee, or bailee of equipment in a workplace (not being a home occupied by the person).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM284459"></a>
 
@@ -157,12 +163,12 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 8 Information to be held by controller
 
-(1) Every controller must take all practicable steps in relation to equipment, to ensure that the following information is obtained from the designer, manufacturer, or supplier:
+(1) Every controller must, so far as is reasonably practicable, in relation to equipment, ensure that the following information is obtained from the designer, manufacturer, or supplier:
 
 - (a) information necessary to ensure that every activity involving the equipment can be carried out safely; and
 - (b) information establishing compliance with the requirements of these regulations relating to design, design verification, equipment inspection, installation, and manufacture.
 
-(2) Every controller must take all practicable steps to ensure that, if the information described in subclause (1) is not available from the designer, manufacturer, or supplier,—
+(2) Every controller must, so far as is reasonably practicable, ensure that, if the information described in subclause (1) is not available from the designer, manufacturer, or supplier,—
 
 - (a) information to the same effect is obtained from another source; and
 - (b) information obtained under paragraph (a) is confirmed as adequate and appropriate under the controller's quality management system, if the controller has a quality management system in relation to equipment, or, if the controller does not have such a system, by an inspection body.
@@ -178,17 +184,25 @@ A person on whom a duty is imposed by these regulations in relation to a particu
   - (iii) every report associated with those certificates; and
   - (iv) any other information that the controller has affecting the safety of the equipment.
 
-(5) The place must be in the place of work where the equipment is located, and it must be readily accessible by any person in that place of work, including an inspector, who wants to examine the information.
+(5) The place must be in the workplace where the equipment is located, and it must be readily accessible by any person in that workplace, including an inspector, who wants to examine the information.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 8(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 8(5): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM284468"></a>
 
 #### 9 Accident notification
 
-(1) Every controller must take all practicable steps to ensure that, if an event of the kind described in subclause (2) occurs, the actions described in subclause (3) are carried out.
+(1) Every controller must, so far as is reasonably practicable, take steps to ensure that, if an event of the kind described in subclause (2) occurs, the actions described in subclause (3) are carried out.
 
 (2) The event is one that—
 
-- (a) occurs in a place of work; and
+- (a) occurs in a workplace; and
 - (b) causes—
   - (i) damage that affects the operational safety of equipment; or
   - (ii) damage to other property that may affect the safety of equipment; and
@@ -201,6 +215,8 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 <details><summary>Amendment history</summary>
 
+- Regulation 9(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 9(2)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 9(3)(a): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(3)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 9(3)(b): amended, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
@@ -213,27 +229,31 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 10 Duties in relation to operation
 
-(1) Every controller must take all practicable steps to ensure that equipment—
+(1) Every controller must, so far as is reasonably practicable, ensure that equipment—
 
 - (a) is safe; and
 - (b) is operated safely; and
 - (c) is operated within the limits that it was designed to operate within; and
 - (d) is maintained in a safe condition.
 
-(2) Every controller must take all practicable steps to ensure that no equipment is operated unless it has a current certificate of inspection.
+(2) Every controller must, so far as is reasonably practicable, ensure that no equipment is operated unless it has a current certificate of inspection.
 
-(3) Every controller must take all practicable steps to ensure that the following equipment is not operated until a new certificate of inspection has been issued:
+(3) Every controller must, so far as is reasonably practicable, ensure that the following equipment is not operated until a new certificate of inspection has been issued:
 
 - (a) equipment to which [regulation 11(c)](#DLM284473) applies:
 - (b) equipment to which [regulation 13(3)(e)](#DLM284476) applies.
 
 (4) Every controller of a limited attendance boiler or an unattended boiler must notify WorkSafe before operating the boiler for the first time.
 
-(5) Every controller of a limited attendance boiler or an unattended boiler must take all practicable steps to ensure that no such boiler is operated unless a quality management system relating to it is in place.
+(5) Every controller of a limited attendance boiler or an unattended boiler must, so far as is reasonably practicable, ensure that no such boiler is operated unless a quality management system relating to it is in place.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 10(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 10(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 10(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 10(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 10(5): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -243,11 +263,17 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 11 Duties in relation to repairs or alterations
 
-Every controller must take all practicable steps to ensure, in relation to a repair or alteration affecting the operational safety of the equipment repaired or altered or any other equipment, that—
+Every controller must, so far as is reasonably practicable, ensure, in relation to a repair or alteration affecting the operational safety of the equipment repaired or altered or any other equipment, that—
 
 - (a) the repair or alteration is designed in accordance with these regulations; and
 - (b) design verification requirements for the design specified by the designer are complied with; and
 - (c) the repaired or altered equipment is subject to equipment inspection in accordance with these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM284474"></a>
 
@@ -257,7 +283,13 @@ Every controller must take all practicable steps to ensure, in relation to a rep
 
 #### 12 Employee's duty
 
-Every employee of a controller who believes that an activity or equipment is unsafe must, as soon as practicable, take all practicable steps to ensure that the controller is notified to that effect.
+Every employee of a controller who believes that an activity or equipment is unsafe must, so far as is reasonably practicable, ensure that the controller is notified to that effect.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM284476"></a>
 
@@ -265,13 +297,13 @@ Every employee of a controller who believes that an activity or equipment is uns
 
 (1) Subclause (2) applies when a controller becomes aware that equipment may be unsafe.
 
-(2) The controller must take all practicable steps to ensure that the equipment is investigated in a manner and to an extent that is appropriate, having regard to, in particular,—
+(2) The controller must, so far as is reasonably practicable, ensure that the equipment is investigated in a manner and to an extent that is appropriate, having regard to, in particular,—
 
 - (a) the nature of the problem with the equipment; and
 - (b) the degree of expertise likely to be required to deal with the problem; and
 - (c) the degree of harm likely to arise from the problem.
 
-(3) If the investigation determines that the equipment is unsafe, the controller must take all practicable steps to ensure that—
+(3) If the investigation determines that the equipment is unsafe, the controller must, so far as is reasonably practicable, ensure that—
 
 - (a) the equipment is withdrawn from service and rendered inoperable; and
 - (b) the equipment is clearly marked as withdrawn from service; and
@@ -280,11 +312,24 @@ Every employee of a controller who believes that an activity or equipment is uns
 - (e) the adjusted, altered, or repaired equipment is subject to equipment inspection in accordance with these regulations, if equipment inspection is necessary to ensure operational safety; and
 - (f) a record is kept of the testing carried out on the equipment to confirm that the maintenance, adjustment, alteration, or repair is satisfactory.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 13(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 13(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM284477"></a>
 
 #### 14 Notification of type fault
 
-Every controller must take all practicable steps to ensure that, if the controller believes equipment to have a type fault, the manufacturer and supplier are given a detailed written notice to that effect as soon as practicable.
+Every controller must, so far as is reasonably practicable, ensure that, if the controller believes equipment to have a type fault, the manufacturer and supplier are given a detailed written notice to that effect as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM284478"></a>
 
@@ -304,13 +349,14 @@ Every controller must take all practicable steps to ensure that, if the controll
   - (i) no more equipment with that type fault is manufactured or supplied; and
   - (ii) equipment with that type fault that has been manufactured or supplied is, at the manufacturer's or supplier's expense, recalled or withdrawn and, as the case requires, adjusted, altered, repaired, or replaced.
 
-(3) Every manufacturer or supplier who determines that equipment has a type fault must take all practicable steps to notify WorkSafe—
+(3) Every manufacturer or supplier who determines that equipment has a type fault must, so far as is reasonably practicable, notify WorkSafe—
 
 - (a) what the fault is; and
 - (b) what measures the manufacturer or supplier is taking to correct it.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 15(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 15(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -354,7 +400,7 @@ The duties imposed on designers, manufacturers, and suppliers under this Part co
 
 (5) In the absence of evidence to the contrary, a document is the subject of a current recognition under subclause (1) if its title is specified in a *Gazette* notice published under subclause (3) and no *Gazette* notice notifying the withdrawal of that recognition has been published under subclause (4).
 
-(6) It is, for all purposes, sufficient compliance with [regulation 18](#DLM284484) or [regulation 19](#DLM284486) or [regulation 20](#DLM284488) if a designer, manufacturer, or supplier takes all practicable steps to do any thing described in whichever of those regulations applies to the designer, manufacturer, or supplier in accordance with the standards in a document that—
+(6) It is, for all purposes, sufficient compliance with [regulation 18](#DLM284484) or [regulation 19](#DLM284486) or [regulation 20](#DLM284488) if a designer, manufacturer, or supplier takes steps, so far as is reasonably practicable, to do any thing described in whichever of those regulations applies to the designer, manufacturer, or supplier in accordance with the standards in a document that—
 
 - (a) contains standards relating to the doing of that thing; and
 - (b) is the subject of a current recognition under subclause (1).
@@ -365,6 +411,7 @@ The duties imposed on designers, manufacturers, and suppliers under this Part co
 - Regulation 17(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 17(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 17(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 17(6): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -374,7 +421,7 @@ The duties imposed on designers, manufacturers, and suppliers under this Part co
 
 #### 18 Duties relating to design and design verification
 
-Every designer must take all practicable steps to do the following in accordance with standards of generally accepted design practice:
+Every designer must, so far as is reasonably practicable, do the following in accordance with standards of generally accepted design practice:
 
 - (a) design equipment in such a way that it is safe when operated for its intended purpose; and
 - (b) determine, and specify in the design, its hazard level; and
@@ -382,29 +429,44 @@ Every designer must take all practicable steps to do the following in accordance
 - (d) determine, and specify in the design, its design verification requirements, manufacturing requirements, and fabrication inspection requirements; and
 - (e) take into account, in the design and design verification requirements, the nature of the New Zealand seismic environment.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 ### Manufacturers
 
 <a id="DLM284486"></a>
 
 #### 19 Duties relating to manufacture and fabrication inspection
 
-(1) Every manufacturer must take all practicable steps, in relation to equipment, to ensure that—
+(1) Every manufacturer must, so far as is reasonably practicable, in relation to equipment, ensure that—
 
 - (a) if the equipment was designed in New Zealand, the designer complied with [regulation 18](#DLM284484); and
 - (b) the equipment is manufactured according to the verified design and any manufacturing requirements specified in the design are complied with; and
 - (c) before an alteration affecting the structural strength or safety of equipment is made to the design in the course of manufacture, it is approved by the designer and, if required, verified by a design verifier holding an appropriate qualification.
 
-(2) Every manufacturer must take all practicable steps to ensure that, if fabrication inspection requirements are specified in the design, that inspection is carried out—
+(2) Every manufacturer must, so far as is reasonably practicable, ensure that, if fabrication inspection requirements are specified in the design, that inspection is carried out—
 
 - (a) by an equipment inspector holding an appropriate qualification; and
 - (b) at the inspection points, if any, specified by the designer of the equipment under [regulation 18(d)](#DLM284484).
 
-(3) Every manufacturer must take all practicable steps to ensure that an equipment inspector who carries out an inspection under subclause (2)(a)—
+(3) Every manufacturer must, so far as is reasonably practicable, ensure that an equipment inspector who carries out an inspection under subclause (2)(a)—
 
 - (a) prepares a report on the inspection; and
 - (b) gives the manufacturer a copy of the report.
 
-(4) Every manufacturer, before manufacturing equipment designed in an overseas country, must take all practicable steps to ensure that the design and the design verification were done in accordance with standards that are equivalent to those imposed by [regulation 18](#DLM284484) for designs and design verification done in New Zealand.
+(4) Every manufacturer, before manufacturing equipment designed in an overseas country, must, so far as is reasonably practicable, ensure that the design and the design verification were done in accordance with standards that are equivalent to those imposed by [regulation 18](#DLM284484) for designs and design verification done in New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 19(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 19(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 19(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 19(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Suppliers
 
@@ -412,11 +474,19 @@ Every designer must take all practicable steps to do the following in accordance
 
 #### 20 Duties relating to supply
 
-(1) Every supplier must take all practicable steps to ensure, before supplying equipment manufactured in New Zealand, that the manufacturer complied with [regulation 19](#DLM284486).
+(1) Every supplier must, so far as is reasonably practicable, ensure, before supplying equipment manufactured in New Zealand, that the manufacturer complied with [regulation 19](#DLM284486).
 
-(2) Every supplier must take all practicable steps to ensure, when importing for supply equipment manufactured in an overseas country, that it has been designed, design verified, manufactured, and inspected to standards that are equivalent to those imposed, in relation to equivalent equipment, by [regulations 18](#DLM284484) and [19](#DLM284486).
+(2) Every supplier must, so far as is reasonably practicable, ensure, when importing for supply equipment manufactured in an overseas country, that it has been designed, design verified, manufactured, and inspected to standards that are equivalent to those imposed, in relation to equivalent equipment, by [regulations 18](#DLM284484) and [19](#DLM284486).
 
-(3) Every supplier must take all practicable steps to ensure, when importing for supply equipment manufactured in an overseas country, that it has not already exceeded its designated design life.
+(3) Every supplier must, so far as is reasonably practicable, ensure, when importing for supply equipment manufactured in an overseas country, that it has not already exceeded its designated design life.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 20(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 20(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 20(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Duties relating to provision of information
 
@@ -431,16 +501,25 @@ Every designer must take all practicable steps to do the following in accordance
 - (a) information necessary to ensure that every activity involving the equipment can be carried out safely; and
 - (b) information establishing compliance with the requirements of these regulations relating to design, design verification, manufacture, and fabrication inspection.
 
-(3) Every designer of equipment must take all practicable steps to ensure that every manufacturer of the equipment receives the information.
+(3) Every designer of equipment must, so far as is reasonably practicable, ensure that every manufacturer of the equipment receives the information.
 
-(4) Every manufacturer of equipment must take all practicable steps to ensure that every supplier of the equipment receives the information.
+(4) Every manufacturer of equipment must, so far as is reasonably practicable, ensure that every supplier of the equipment receives the information.
 
-(5) Every supplier of equipment must take all practicable steps to ensure that every purchaser or hirer of the equipment receives the information.
+(5) Every supplier of equipment must, so far as is reasonably practicable, ensure that every purchaser or hirer of the equipment receives the information.
 
-(6) Every manufacturer must take all practicable steps to ensure that equipment is permanently marked with—
+(6) Every manufacturer must, so far as is reasonably practicable, ensure that equipment is permanently marked with—
 
 - (a) the design details that are crucial to the safe operation of the equipment; and
 - (b) any other details that enable the safe operation of the equipment.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 21(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 21(5): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 21(6): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM284492"></a>
 
@@ -601,11 +680,12 @@ The functions of a design verifier are to—
 - (a) the controller's system is currently certified, to a recognised industry standard, by a body accredited by the Joint Accreditation System of Australia and New Zealand; and
 - (b) the controller has afforded an employee of the department nominated by WorkSafe an opportunity of participating in assessments of the system carried out by the body.
 
-(2) A controller who has a quality management system in relation to equipment must take all practicable steps to comply with it.
+(2) A controller who has a quality management system in relation to equipment must, so far as is reasonably practicable, comply with it.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28(1)(b): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 28(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -624,11 +704,12 @@ The functions of a design verifier are to—
 
 (3) A qualification issuing agency must ensure that it issues a certificate of competence only after a determination (by way of examination, assessment, or otherwise) that the person concerned has the knowledge, training, skills, and experience to perform competently every activity that a holder of the certificate of competence would be expected to perform competently.
 
-(4) WorkSafe may request a qualification issuing agency to provide him or her with the names of persons who hold a specified kind of certificate of competence.
+(4) WorkSafe may request a qualification issuing agency to provide it with the names of persons who hold a specified kind of certificate of competence.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 29(4): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 29(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 
 </details>
@@ -798,9 +879,15 @@ The functions of a design verifier are to—
 
 #### 36 Duties of controllers and inspection bodies in relation to certificates of competence
 
-(1) Every controller and every inspection body must take all practicable steps to ensure that every specified activity carried out by the controller or the inspection body, as the case may require, is carried out by the holder of a certificate of competence in relation to that specified activity.
+(1) Every controller and every inspection body must, so far as is reasonably practicable, ensure that every specified activity carried out by the controller or the inspection body, as the case may require, is carried out by the holder of a certificate of competence in relation to that specified activity.
 
 (2) Nothing in this regulation prevents a controller or inspection body training a person to become the holder of a certificate of competence from allowing that person to carry out a specified activity, so long as the person carries out the specified activity under the effective supervision of the holder of a relevant certificate of competence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 36(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Transitional arrangements
 
@@ -838,19 +925,23 @@ The functions of a design verifier are to—
 
 ## Part 6 Offences
 
+<details><summary>Amendment history</summary>
+
+- Part 6: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM284821"></a>
 
 #### 39 Offences and penalties
 
-(1) The provisions to which this regulation applies are [regulations 8 to 15](#DLM284467), [18 to 21](#DLM284484), [28(2)](#DLM284803), and [36](#DLM284816).
-
-(2) The provisions referred to in subclause (1) are provisions to which [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act applies. (Section 50 provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence and is liable on conviction to a fine.)
-
 <details><summary>Amendment history</summary>
 
-- Regulation 39(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 39: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM284822"></a>
 
@@ -860,7 +951,7 @@ The functions of a design verifier are to—
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+**Act** means the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
 **activity**, in relation to equipment, means any of the following:
 
@@ -1055,9 +1146,9 @@ In these regulations, unless the context otherwise requires,—
 
 **maintenance** includes servicing
 
-**manufacture** means to manufacture equipment that could reasonably be expected to be operated in a place of work, and **manufacture** as a noun has a corresponding meaning
+**manufacture** means to manufacture equipment that could reasonably be expected to be operated in a workplace, and **manufacture** as a noun has a corresponding meaning
 
-**manufacturer** means a manufacturer of equipment that could reasonably be expected to be operated in a place of work
+**manufacturer** means a manufacturer of equipment that could reasonably be expected to be operated in a workplace
 
 **operate**, in relation to equipment,—
 
@@ -1166,8 +1257,8 @@ and **redesign** as a noun has a corresponding meaning
 
 **supplier**—
 
-- (a) means a person who supplies or imports equipment that could reasonably be expected to be operated in a place of work; and
-- (b) includes a person who sells or hires, or offers for sale or hire, equipment that could reasonably be expected to be operated in a place of work
+- (a) means a person who supplies or imports equipment that could reasonably be expected to be operated in a workplace; and
+- (b) includes a person who sells or hires, or offers for sale or hire, equipment that could reasonably be expected to be operated in a workplace
 
 **third party inspection body** means an inspection body independent of the designer, manufacturer, or controller for whom design verification or equipment inspection is carried out
 
@@ -1182,9 +1273,14 @@ and **redesign** as a noun has a corresponding meaning
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1 **Act**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **aerosol**: inserted, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
 - Schedule 1 **aerosol dispenser**: inserted, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
 - Schedule 1 **cylinder**: inserted, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
+- Schedule 1 **manufacture**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 1 **manufacturer**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 1 **supplier** paragraph (a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Schedule 1 **supplier** paragraph (b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Schedule 1 **water capacity**: added, on 16 October 2008, by [regulation 4](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608107) of the Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008 (SR 2008/314).
 
 </details>
@@ -1296,9 +1392,9 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../../../act/public/2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
-WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
+WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 [Health and Safety in Employment (Pressure Equipment, Cranes, and Passenger Ropeways) Amendment Regulations 2008](../2008/314-health-and-safety-in-employment-pressure-equipment-cranes-and-passenger.md#DLM1608100) (SR 2008/314)
 
