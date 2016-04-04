@@ -9,9 +9,9 @@ assent: "2012-09-03"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/72/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 3 September 2012
 
@@ -1659,7 +1659,13 @@ This subpart applies only in relation to an activity described in section 20.
 
 (3) The impact assessment complies with subsection (1)(c) and (d) if the Environmental Protection Authority is satisfied that the applicant has made a reasonable effort to identify the matters described in those paragraphs.
 
-(4) The measures that must be specified under subsection (1)(h) include any measures required by another marine management regime and any measures required by or under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
+(4) The measures that must be specified under subsection (1)(h) include any measures required by another marine management regime and any measures required by or under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) that may have the effect of avoiding, remedying, or mitigating the adverse effects of the activity on the environment or existing interests.
+
+<details><summary>Amendment history</summary>
+
+- Section 39(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM3956191"></a>
 
@@ -2130,7 +2136,13 @@ In considering the effects of an activity on existing interests under [section 5
 
 (3) However, the EPA must not impose a condition on a consent if the condition would be inconsistent with this Act or any regulations.
 
-(4) To avoid doubt, the EPA may not impose a condition to deal with an effect if the condition would conflict with a measure required in relation to the activity by another marine management regime or the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+(4) To avoid doubt, the EPA may not impose a condition to deal with an effect if the condition would conflict with a measure required in relation to the activity by another marine management regime or the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602).
+
+<details><summary>Amendment history</summary>
+
+- Section 63(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM4464018"></a>
 
@@ -5054,6 +5066,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 [Exclusive Economic Zone and Continental Shelf (Environmental Effects) (Transitional Provisions) Amendment Act 2015](../2015/62-exclusive-economic-zone-and-continental-shelf-environmental-effects.md#DLM6387502) (2015 No 62)
 
