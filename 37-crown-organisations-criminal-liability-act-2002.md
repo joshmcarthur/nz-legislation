@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Crown Organisations (Criminal Liability) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/37-crown-organisations-criminal-liability-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/37/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 4 April 2016
 
 **Assent:** 17 October 2002
 
@@ -42,13 +42,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 The purpose of this Act is to—
 
 - (a) implement recommendations of the report of the Royal Commission of Inquiry into the collapse of a viewing platform at Cave Creek near Punakaiki on the West Coast (the **Noble report**):
-- (b) enable the prosecution of Crown organisations for offences under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
+- (b) enable the prosecution of Crown organisations for offences under the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), and the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (c) enable injunctions to be granted requiring Crown organisations to comply with the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
 - (d) make related amendments to other enactments.
 
 <details><summary>Amendment history</summary>
 
 - Section 3(b): substituted, on 1 October 2009, by [section 163(2)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 3(b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 3(c): amended, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
 
 </details>
@@ -66,7 +67,7 @@ In this Act, unless the context otherwise requires,—
 **Crown entity**—
 
 - (a) has the same meaning as in [section 7(1)](../2004/115-crown-entities-act-2004.md#DLM329641) of the Crown Entities Act 2004; and
-- (b) includes an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5467798), of the Public Finance Act 1989
+- (b) includes an organisation named or described in [Schedule 4](../1989/44-public-finance-act-1989.md#DLM163544), or a company named in [Schedule 4A](../1989/44-public-finance-act-1989.md#DLM5466801), of the Public Finance Act 1989
 
 **Crown organisation** means a Crown entity, government department, or government-related organisation
 
@@ -106,7 +107,7 @@ This Act binds the Crown.
 (1) A Crown organisation may be prosecuted (by the bringing of proceedings in the manner provided for in the [Criminal Procedure Act 2011](../2011/81-criminal-procedure-act-2011.md#DLM3359902)) for any of the following offences:
 
 - (a) an offence against the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035):
-- (b) an offence under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) or [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992:
+- (b) an offence under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
 - (c) an offence against the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264):
 - (d) an offence against the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410):
 - (e) an offence against [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Vulnerable Children Act 2014.
@@ -117,6 +118,7 @@ This Act binds the Crown.
 
 - Section 6(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 6(1)(a): substituted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
+- Section 6(1)(b): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 6(1)(c): added, on 1 October 2009, by [section 163(3)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 6(1)(d): inserted, on 28 June 2013, by [section 172(2)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956361) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 - Section 6(1)(e): inserted, on 1 July 2015, by [section 42(2)](../2014/40-vulnerable-children-act-2014.md#DLM5501730) of the Vulnerable Children Act 2014 (2014 No 40).
@@ -129,7 +131,7 @@ This Act binds the Crown.
 
 A Crown organisation that is not a body corporate has a separate legal personality for the purposes of—
 
-- (a) compliance with the obligations imposed by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Vulnerable Children Act 2014; and
+- (a) compliance with the obligations imposed by the [Building Act 2004](../2004/72-building-act-2004.md#DLM306035), the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410), the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264), or [Part 3](../2014/40-vulnerable-children-act-2014.md#DLM6157401) of the Vulnerable Children Act 2014; and
 - (b) the bringing, hearing, and determination of proceedings against it for an offence referred to in [section 6](#DLM156462); and
 - (c) the imposition of sentence if that organisation is convicted; and
 - (d) the enforcement of any sentence imposed on that organisation.
@@ -137,6 +139,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 <details><summary>Amendment history</summary>
 
 - Section 7(a): substituted, on 1 October 2009, by [section 163(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 7(a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 7(a): amended, on 1 July 2015, by [section 42(3)](../2014/40-vulnerable-children-act-2014.md#DLM5501730) of the Vulnerable Children Act 2014 (2014 No 40).
 - Section 7(a): amended, on 28 June 2013, by [section 172(3)](../2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3956361) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012 (2012 No 72).
 
@@ -152,14 +155,14 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 (3) A Crown organisation is liable on conviction for an offence referred to in [section 6](#DLM156462) to the same penalties that could be imposed on any body corporate convicted of the same offence.
 
-(4) Despite subsection (3), a court may not sentence a Crown organisation to pay a fine in respect of an offence referred to in [section 6](#DLM156462).
+(4) Despite subsection (3), a court may not sentence a Crown organisation to pay a fine in respect of an offence referred to in [section 6(1)(a), (c), or (d)](#DLM156462).
 
-(5) This section is subject to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, [sections 176](../2011/81-criminal-procedure-act-2011.md#DLM3360306) and [246](../2011/81-criminal-procedure-act-2011.md#DLM3360421) of the Criminal Procedure Act 2011, and [section 4(9)](../1991/69-resource-management-act-1991.md#DLM231900) of the Resource Management Act 1991.
+(5) This section is subject to [sections 176](../2011/81-criminal-procedure-act-2011.md#DLM3360306) and [246](../2011/81-criminal-procedure-act-2011.md#DLM3360421) of the Criminal Procedure Act 2011 and [section 4(9)](../1991/69-resource-management-act-1991.md#DLM231900) of the Resource Management Act 1991.
 
 <details><summary>Amendment history</summary>
 
-- Section 8(5): substituted, on 1 October 2009, by [section 163(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
-- Section 8(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 8(4): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 8(5): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -179,7 +182,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 - (a) to give any evidence or produce any thing at the hearing of proceedings against a Crown organisation for an offence referred to in [section 6](#DLM156462); or
 - (b) to supply information or make a statement in response to any request or requirement to supply information or make a statement made under—
-  - (i) [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992; or
+  - (i) [section 168](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977151) of the Health and Safety at Work Act 2015; or
   - (ii) [section 19](../1975/9-ombudsmen-act-1975.md#DLM431148) of the Ombudsmen Act 1975; or
   - (iii) [section 91](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993; or
   - (iv) section 26 of the Public Finance Act 1977; or
@@ -195,6 +198,7 @@ A Crown organisation that is not a body corporate has a separate legal personali
 
 <details><summary>Amendment history</summary>
 
+- Section 10(1)(b)(i): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 10(1)(b)(v): substituted, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
 - Section 10(1)(b)(vii): added, on 1 October 2009, by [section 163(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218817) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 
@@ -210,9 +214,15 @@ No person is immune from prosecution for an offence referred to in [section 6](#
 
 #### 12 Appropriation
 
-(1) Any reparation, compensation, or costs imposed by a court on a department or Office of Parliament as a consequence of the prosecution of that organisation for an offence referred to in [section 6](#DLM156462) may be paid by that organisation out of its funds without further appropriation than this section.
+(1) Any reparation, compensation, fine, or costs imposed by a court on a department or Office of Parliament as a consequence of the prosecution of that organisation for an offence referred to in [section 6](#DLM156462) may be paid by that organisation out of its funds without further appropriation than this section.
 
 (2) In subsection (1), **department** has the same meaning as in [section 2(1)](../1989/44-public-finance-act-1989.md#DLM160819) of the Public Finance Act 1989.
+
+<details><summary>Amendment history</summary>
+
+- Section 12(1): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM156472"></a>
 
@@ -369,6 +379,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Vulnerable Children Act 2014 (2014 No 40): [section 42](../2014/40-vulnerable-children-act-2014.md#DLM5501730)
 
