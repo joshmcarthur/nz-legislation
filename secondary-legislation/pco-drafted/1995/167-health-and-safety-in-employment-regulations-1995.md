@@ -10,9 +10,9 @@ gazetted: "1995-08-24"
 
 # Health and Safety in Employment Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-12-16/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/167-health-and-safety-in-employment-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 16 December 2013
+**Version as at:** 4 April 2016
 
 Catherine A Tizard, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 21st day of August 1995
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -46,7 +46,7 @@ Pursuant to [section 21](https://github.com/joshmcarthur/nz-legislation/blob/gui
 
 In these regulations, unless the context otherwise requires,—
 
-**Act** means the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+**Act** means the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602)
 
 **advanced scaffolding** includes—
 
@@ -142,7 +142,7 @@ In these regulations, unless the context otherwise requires,—
 
 **overhand planing machine** means a machine for planing or smoothing the surface of material by passing it over cutters
 
-**plant** means plant that is to be used or is used in a place of work
+**plant** means plant that is to be used or is used in a workplace
 
 **protective clothing** means protective clothing that is to be used or is used in a place of work
 
@@ -186,10 +186,12 @@ In these regulations, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 2 **Act**: replaced, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 2 **alluvial mining operation**: inserted, on 16 December 2013, by [regulation 235(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **mine**: revoked, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **mining operation**: inserted, on 16 December 2013, by [regulation 235(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **notifiable work** paragraph (a): amended, on 14 January 1999, by [regulation 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/443-health-and-safety-in-employment-asbestos-regulations-1998.md) of the Health and Safety in Employment (Asbestos) Regulations 1998 (SR 1998/443).
+- Regulation 2 **plant**: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 2 **quarry**: revoked, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **quarrying operation**: inserted, on 16 December 2013, by [regulation 235(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
 - Regulation 2 **registered engineer**: revoked, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
@@ -238,39 +240,25 @@ A person on whom a duty is imposed by these regulations in relation to a particu
 
 #### 5 Duties in respect of facilities at certain places of work
 
-(1) Every employer shall take all practicable steps to ensure—
+<details><summary>Amendment history</summary>
 
-- (a) that facilities of any of the kinds described in subclause (2) are provided for employees at every place of work under the control of that employer where the work is of such a nature that those facilities are required; and
-- (b) that any such facilities are suitable for the purpose for which they are to be used; and
-- (c) that any such facilities are provided in sufficient numbers; and
-- (d) that any such facilities are maintained in good order and condition; and
-- (e) that all employees have access to any such facilities in a way that is convenient to them.
+- Regulation 5: revoked, on 4 April 2016, by [regulation 54](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727617) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) The facilities referred to in subclause (1) are,—
+</details>
 
-- (a) where the work is of such a nature that employees are reasonably likely to need facilities for washing the body, such facilities:
-- (b) where the work is of such a nature that employees' clothing is reasonably likely to become contaminated or wet, a place in which to change clothes:
-- (c) where the work is of such a nature that it is reasonably likely that employees will bring to the place of work clothes that will not be used at work, facilities for keeping such clothes clean and dry:
-- (d) where the work is of such a nature that it is reasonable for employees to perform it while seated, facilities for sitting:
-- (e) where the work is of such a nature that it is not reasonable for employees to perform it while seated, facilities for sitting that enable employees to take any reasonable opportunity for rest that may occur in the course of the work:
-- (f) where the work is of such a nature that it is reasonably likely that any floor will become wet, facilities that prevent employees from becoming wet, whether by way of drainage of any such floor or otherwise.
+*\[Revoked\]*
 
 <a id="DLM202727"></a>
 
 #### 6 Duty in respect of indisposed employees
 
-(1) Every employer shall take all practicable steps to ensure that any employee who, at any place of work under the control of that employer, feels indisposed may—
+<details><summary>Amendment history</summary>
 
-- (a) rest in facilities provided at the place of work, if the employer decides that that is the appropriate course of action in the circumstances; or
-- (b) leave the place of work, if the employer decides that that is the appropriate course of action in the circumstances.
+- Regulation 6: revoked, on 4 April 2016, by [regulation 54](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727617) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Every employer shall take all practicable steps to ensure—
+</details>
 
-- (a) that any facilities provided under subclause (1)(a) are—
-  - (i) suitable for the purpose for which they are to be used; and
-  - (ii) provided in sufficient numbers; and
-  - (iii) maintained in good order and condition; and
-- (b) that all employees have access to any such facilities in a way that is convenient to them.
+*\[Revoked\]*
 
 <a id="DLM202728"></a>
 
@@ -319,19 +307,27 @@ Every employer shall take all practicable steps to ensure that every place of wo
 
 (1) In [regulation 11](#DLM202736), the term **employer** includes—
 
-- (a) a person who controls a place of work; and
-- (b) a principal who controls the place of work at which a contractor or subcontractor works.
+- (a) a person who controls a workplace; and
+- (b) a principal who controls the workplace at which a contractor or subcontractor works.
 
 (2) In [regulation 11](#DLM202736), the term **employee**,—
 
-- (a) in relation to a person who controls a place of work, means a person working in the place of work; and
+- (a) in relation to a person who controls a workplace, means a person working in the workplace; and
 - (b) in relation to a principal, means an employee of a contractor or subcontractor or, if a contractor or subcontractor is an individual, the contractor or subcontractor, being an employee, contractor, or subcontractor doing any work (other than residential work) that the contractor was engaged to do.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 10(1)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 10(2)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM202736"></a>
 
 #### 11 Noise
 
-(1) Every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer, that no employee is exposed to noise above the following levels:
+(1) Every employer must, so far as is reasonably practicable, ensure, in relation to every workplace under the control of that employer, that no employee is exposed to noise above the following levels:
 
 - (a) a noise exposure level, L<sub>Aeq,8h</sub>, of 85 dB(A); and
 - (b) a peak noise level, L<sub>peak</sub>, of 140 dB,—
@@ -341,14 +337,23 @@ whether or not the employee is wearing a personal hearing protection device.
 (2) For the purposes of subclause (1),—
 
 - (a) the noise exposure level, L<sub>Aeq,8h</sub>, is the level of the daily noise exposure normalised to a nominal 8-hour day, in dB(A) referenced to 20 micropascals; that is to say, it is the steady noise level that would, in the course of an 8-hour period, cause the same A-frequency-weighted sound energy as that due to the actual noise over the actual working day; and
-- (b) the peak noise level, L<sub>peak</sub>, is the highest frequency-unweighted peak sound pressure level in the place of work in decibels referenced to 20 micropascals, measured using sound measuring equipment with “P” time-weighting, as specified in the Australian Standard numbered AS 1259.1–1990 and entitled “Sound level meters Part 1: Non-integrating”; and
+- (b) the peak noise level, L<sub>peak</sub>, is the highest frequency-unweighted peak sound pressure level in the workplace in decibels referenced to 20 micropascals, measured using sound measuring equipment with “P” time-weighting, as specified in the Australian Standard numbered AS 1259.1–1990 and entitled “Sound level meters Part 1: Non-integrating”; and
 - (c) the levels of noise referred to in subclause (1) shall be measured and assessed in accordance with the Australian Standard numbered AS 1269–1989 and entitled “Acoustics—Hearing conservation”.
 
-(3) Where an employer has taken all practicable steps to ensure that no employee at any place of work under the control of that employer is exposed to noise above the levels specified in subclause (1) but has not eliminated the risk that any employee may be exposed to noise above those levels, the employer shall communicate clearly, by way of signs, labelling of machinery, or other appropriate means—
+(3) Where an employer has, so far as is reasonably practicable, taken steps to ensure that no employee at any workplace under the control of that employer is exposed to noise above the levels specified in subclause (1) but has not eliminated the risk that any employee may be exposed to noise above those levels, the employer shall communicate clearly, by way of signs, labelling of machinery, or other appropriate means—
 
-- (a) the fact that noise levels at the place of work are or are likely to be hazardous; and
+- (a) the fact that noise levels at the workplace are or are likely to be hazardous; and
 - (b) the sort of personal hearing protection device that is suitable to protect against the noise levels; and
 - (c) where such a device may be obtained.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 11(2)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 11(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 11(3)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Duties of all employers in relation to some hazards at any workplace
 
@@ -356,9 +361,16 @@ whether or not the employee is wearing a personal hearing protection device.
 
 #### 12 Application of regulations 13 to 21
 
-(1) In [regulations 13 to 21](#DLM202741), the term **employer** includes a person who controls a place of work.
+(1) In [regulations 13 to 21](#DLM202741), the term **employer** includes a person who controls a workplace.
 
-(2) In [regulations 13 to 17](#DLM202741) and [19 to 21](#DLM202749), the term **employee**, in relation to a person who controls a place of work, means a person working in the place of work.
+(2) In [regulations 13 to 17](#DLM202741) and [19 to 21](#DLM202749), the term **employee**, in relation to a person who controls a workplace, means a person working in the workplace.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 12(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM202741"></a>
 
@@ -378,35 +390,25 @@ whether or not the employee is wearing a personal hearing protection device.
 
 #### 14 Containers of liquids
 
-(1) In this regulation, the term **hazardous container**—
+<details><summary>Amendment history</summary>
 
-- (a) means any enclosure, fixed vessel, pit, structure, sump, vat, or other container of a similar kind—
-  - (i) that contains any liquid; and
-  - (ii) the edge of which is not at least 1 metre above the adjoining floor, ground, or platform; but
-- (b) does not include any drinking trough for animals or any system of water collection, disposal, distribution, or storage.
+- Regulation 14: revoked, on 4 April 2016, by [regulation 55](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727618) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer, that, where there is any hazardous container at that place of work, either—
+</details>
 
-- (a) the hazardous container is securely covered; or
-- (b) there is placed around the hazardous container a secure fence that—
-  - (i) extends at least 1 metre above the adjoining floor, ground, or platform; and
-  - (ii) is in a position that will provide adequate protection for any employee near the hazardous container.
+*\[Revoked\]*
 
 <a id="DLM202744"></a>
 
 #### 15 Loose but enclosed materials
 
-(1) In this regulation, the term **material** means material—
+<details><summary>Amendment history</summary>
 
-- (a) that consists of or includes solid material in such a form or state, or in pieces or particles so small, that it is capable of subsiding or flowing in such a manner as to trap or engulf any person; and
-- (b) that is enclosed inside a structure.
+- Regulation 15: revoked, on 4 April 2016, by [regulation 55](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727618) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer, that, where any employee may be trapped or engulfed by material, there is provided a safety-belt or safety harness that is—
+</details>
 
-- (a) suitable for the purpose for which it is to be used; and
-- (b) attached to a lifeline or other device; and
-- (c) securely fastened at its extremity; and
-- (d) attended by another employee who is competent, equipped, and stationed to effect an immediate rescue, if any employee is so trapped or engulfed.
+*\[Revoked\]*
 
 <a id="DLM202746"></a>
 
@@ -418,12 +420,12 @@ Every employer shall take all practicable steps to ensure, in relation to every 
 
 #### 17 Cleaning, maintenance, or repair of machinery
 
-(1) Subject to subclause (2), every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer, that, where the cleaning, maintenance, or repair of any machinery while the whole or a part of the machinery is moving may cause harm to any employee, the machinery is not cleaned, maintained, or repaired—
+(1) Subject to subclause (2), every employer must, so far as is reasonably practicable, ensure, in relation to every workplace under the control of that employer, that, where the cleaning, maintenance, or repair of any machinery while the whole or a part of the machinery is moving may cause harm to any employee, the machinery is not cleaned, maintained, or repaired—
 
 - (a) until every part of the machinery, including any extension or attachment, has been secured against movement, including inadvertent movement; and
 - (b) until every control device has been secured in the inoperative position by the use of locks or lock-out procedures or other equally effective means.
 
-(2) Every employer shall take all practicable steps to ensure, in relation to any machinery to which subclause (1) applies, that, where it is essential to the process that the machinery performs, or to the procedure for cleaning, maintaining, or repairing the machinery, that the whole or a part of the machinery remains in motion during cleaning, maintenance, or repair,—
+(2) Every employer must, so far as is reasonably practicable, ensure, in relation to any machinery to which subclause (1) applies, that, where it is essential to the process that the machinery performs, or to the procedure for cleaning, maintaining, or repairing the machinery, that the whole or a part of the machinery remains in motion during cleaning, maintenance, or repair,—
 
 - (a) a procedure is established for the carrying out of the cleaning, maintenance, or repair in a safe manner; and
 - (b) the procedure contains at least the following features:
@@ -431,14 +433,27 @@ Every employer shall take all practicable steps to ensure, in relation to every 
   - (ii) where it is essential that a part of the machinery remains moving, only that part shall be set in motion; and
 - (c) the procedure is followed on every occasion to which it applies.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 17(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM202748"></a>
 
 #### 18 Woodworking and abrasive grinding machinery
 
-Where any machinery of a kind listed in column 1 of [Schedule 1](#DLM203145) is used in a place of work under the control of any employer, that employer shall take all practicable steps to ensure that the machinery is provided with a protective device or apparatus—
+Where any machinery of a kind listed in column 1 of [Schedule 1](#DLM203145) is used in a workplace under the control of any employer, that employer must, so far as is reasonably practicable, ensure that the machinery is provided with a protective device or apparatus—
 
 - (a) of the kind or kinds listed, opposite the name of that machinery, in column 2 of that schedule; and
 - (b) that is suitable for the purpose for which it is to be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM202749"></a>
 
@@ -446,7 +461,7 @@ Where any machinery of a kind listed in column 1 of [Schedule 1](#DLM203145) is 
 
 (1) Subject to subclauses (2) to (6), [regulation 20](#DLM202750) applies to every self-propelled mobile mechanical plant—
 
-- (a) upon which any employee rides at a place of work under the control of an employer; and
+- (a) upon which any employee rides at a workplace under the control of an employer; and
 - (b) that is provided by that employer.
 
 (2) [Regulation 20](#DLM202750) does not apply to the following:
@@ -466,7 +481,7 @@ Where any machinery of a kind listed in column 1 of [Schedule 1](#DLM203145) is 
 - (m) any machinery that has a mass of 700 kilograms or less:
 - (n) any machinery used in an alluvial mining operation, a mining operation, or a quarrying operation.
 
-(3) [Regulation 20](#DLM202750) does not apply to any self-propelled mobile mechanical plant that has been designed to be used on level ground at all times, if the employer takes all practicable steps to ensure that every employee at every place of work under the control of that employer so uses the self-propelled mobile mechanical plant.
+(3) [Regulation 20](#DLM202750) does not apply to any self-propelled mobile mechanical plant that has been designed to be used on level ground at all times, if the employer has, so far as is reasonably practicable, taken steps to ensure that every employee at every workplace under the control of that employer so uses the self-propelled mobile mechanical plant.
 
 (4) WorkSafe may, by certificate in writing, subject to such conditions, if any, as may be specified in the certificate, exempt from any or all of the provisions of [regulation 20](#DLM202750)—
 
@@ -485,7 +500,9 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
 
 <details><summary>Amendment history</summary>
 
+- Regulation 19(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 19(2)(n): replaced, on 16 December 2013, by [regulation 235(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md) of the Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483).
+- Regulation 19(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 19(4): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 19(5): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
 - Regulation 19(6): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
@@ -496,9 +513,9 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
 
 #### 20 Self-propelled mobile mechanical plant
 
-(1) Every employer shall take all practicable steps to ensure that every self-propelled mobile mechanical plant to which this regulation applies is fitted with a roll-over protective structure and a seat belt.
+(1) Every employer must, so far as is reasonably practicable, ensure that every self-propelled mobile mechanical plant to which this regulation applies is fitted with a roll-over protective structure and a seat belt.
 
-(2) Every employer shall take all practicable steps to ensure—
+(2) Every employer must, so far as is reasonably practicable, ensure—
 
 - (a) that every roll-over protective structure fitted to a self-propelled mobile mechanical plant pursuant to subclause (1) is suitable for the purpose for which it is to be used; and
 - (b) that every seat belt fitted to a self-propelled mobile mechanical plant pursuant to subclause (1) is of a kind, and fitted in a manner, that is suitable for the purpose for which it is to be used; and
@@ -508,6 +525,8 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
 
 <details><summary>Amendment history</summary>
 
+- Regulation 20(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 20(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 20(2)(c)(ii): amended, on 1 January 2004, by [section 76](../../../act/public/2002/17-chartered-professional-engineers-of-new-zealand-act-2002.md#DLM145126) of the Chartered Professional Engineers of New Zealand Act 2002 (2002 No 17).
 
 </details>
@@ -518,12 +537,19 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
 
 #### 21 Heights of more than 3 metres
 
-(1) In this regulation, the term **employer** does not include any employer who employs any employee to carry out any agricultural work in a place of work under the control of that employer.
+(1) In this regulation, the term **employer** does not include any employer who employs any employee to carry out any agricultural work in a workplace under the control of that employer.
 
-(2) Every employer shall take all practicable steps to ensure, in relation to every place of work under the control of that employer, that, where any employee may fall more than 3 metres,—
+(2) Every employer must, so far as is reasonably practicable, ensure, in relation to every workplace under the control of that employer, that, where any employee may fall more than 3 metres,—
 
 - (a) means are provided to prevent the employee from falling; and
 - (b) any means so provided are suitable for the purpose for which they are to be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 21(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Duty in relation to scaffolding in construction work
 
@@ -533,10 +559,10 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
 
 (1) In this regulation, the term **employer** means—
 
-- (a) every employer, in relation to every place of work under the control of that employer in which any construction work is carried out; and
-- (b) every person who controls a place of work in which any construction work is carried out.
+- (a) every employer, in relation to every workplace under the control of that employer in which any construction work is carried out; and
+- (b) every person who controls a workplace in which any construction work is carried out.
 
-(2) Every employer shall take all practicable steps to ensure that, where any construction work cannot be carried out safely without the use of scaffolding,—
+(2) Every employer must, so far as is reasonably practicable, ensure that, where any construction work cannot be carried out safely without the use of scaffolding,—
 
 - (a) scaffolding is provided; and
 - (b) the scaffolding so provided is—
@@ -544,6 +570,14 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
   - (ii) properly constructed of sound material; and
   - (iii) constructed with a sufficient reserve of strength having regard to the loads and stresses to which it may be subjected; and
   - (iv) sufficient in amount for the purpose for which it is to be used.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 22(1)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 22(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Duties in relation to excavations in construction work
 
@@ -553,39 +587,55 @@ if satisfied that, having regard to any conditions imposed, the provision or pro
 
 (1) In [regulations 24](#DLM202762) and [25](#DLM202763), the term **employer** means—
 
-- (a) every employer, in relation to every place of work under the control of that employer in which any construction work is carried out; and
-- (b) every person who controls a place of work in which any construction work is carried out.
+- (a) every employer, in relation to every workplace under the control of that employer in which any construction work is carried out; and
+- (b) every person who controls a workplace in which any construction work is carried out.
 
 (2) In [regulations 24](#DLM202762) and [25](#DLM202763), the term **employee**,—
 
 - (a) in relation to an employer of the kind described in subclause (1)(a), means an employee of that employer; and
-- (b) in relation to a person of the kind described in subclause (1)(b), means a person working in the place of work.
+- (b) in relation to a person of the kind described in subclause (1)(b), means a person working in the workplace.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 23(1)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 23(2)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM202762"></a>
 
 #### 24 Excavations with face more than 1.5 metres high
 
-(1) Subject to subclause (2), every employer shall take all practicable steps to ensure that, where any face of any excavation is more than 1.5 metres high, that face is shored.
+(1) Subject to subclause (2), every employer must, so far as is reasonably practicable, ensure that, where any face of any excavation is more than 1.5 metres high, that face is shored.
 
 (2) Subclause (1) does not apply where—
 
 - (a) the face is cut back to a safe slope; or
 - (b) the material in the face is of proven good standing quality under all reasonably foreseeable conditions of work and weather; or
 - (c) by reason of the nature of the work and the position of any employee in the vicinity, there is no danger to any employee; or
-- (d) the provision of shoring is impracticable or unreasonable by reason of the nature of the work and the employer takes all practicable steps to ensure that other precautions are taken to make the face as safe as possible in the circumstances.
+- (d) the provision of shoring is impracticable or unreasonable by reason of the nature of the work and the employer has, so far as is reasonably practicable, taken steps to ensure that other precautions are taken to make the face as safe as possible in the circumstances.
 
-(3) Every employer shall take all practicable steps to ensure that any shoring used in any excavation at the place of work—
+(3) Every employer must, so far as is reasonably practicable, ensure that any shoring used in any excavation at the workplace—
 
 - (a) consists of materials that are suitable for the purpose for which they are to be used, of sound quality, and adequate in strength for the particular use; and
 - (b) has bracings, jacks, and struts that are securely held to prevent accidental displacement, and packings and wedges that are held by nails or spikes; and
 - (c) is placed in a proper manner by an experienced person under competent supervision; and
 - (d) is not altered, dismantled, or interfered with except on the instructions of the employer or a representative of the employer.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 24(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 24(2)(d): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 24(3): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM202763"></a>
 
 #### 25 Excavations of hazardous depth
 
-Every employer shall take all practicable steps to ensure, where any excavation is—
+Every employer must, so far as is reasonably practicable, ensure, where any excavation is—
 
 - (a) readily accessible to any person; and
 - (b) likely to collect or retain water of such a depth as to constitute a danger to any person,—
@@ -595,15 +645,21 @@ that—
 - (c) any such excavation is covered or fenced, when no employee is in the immediate vicinity to prevent access to it by any person; and
 - (d) any such excavation created in the course of the work is covered, fenced, or filled at the completion of the work.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 25: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 ### Notification of particular hazardous work
 
 <a id="DLM202765"></a>
 
 #### 26 Notification
 
-(1) In this regulation, the term **employer** includes a person who controls a place of work.
+(1) In this regulation, the term **employer** includes a person who controls a workplace.
 
-(2) Subject to subclause (4), every employer who intends to commence any notifiable work or any work that will at any time include any notifiable work shall take all practicable steps to lodge notice of that intention in accordance with this regulation.
+(2) Subject to subclause (4), every employer who intends to commence any notifiable work or any work that will at any time include any notifiable work must, so far as is reasonably practicable, take steps to lodge notice of that intention in accordance with this regulation.
 
 (3) A notice required to be lodged under subclause (2) shall—
 
@@ -621,6 +677,13 @@ that—
 - (a) damage caused by any earthquake, explosion, fire, flood, lightning, rain, slip, storm, or washout; or
 - (b) the blockage or breakdown of any drain or sewer; or
 - (c) the blockage or breakdown of any distribution system or network for electricity, gas, telecommunications, or water.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 26(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 26(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM202767"></a>
 
@@ -998,23 +1061,42 @@ and the provisions of these regulations shall apply accordingly.
 
 #### 47 Application of regulations 48 and 49
 
-(1) In [regulations 48](#DLM203100) and [49](#DLM203101), the term **employer** includes a person who controls a place of work.
+(1) In [regulations 48](#DLM203100) and [49](#DLM203101), the term **employer** includes a person who controls a workplace.
 
-(2) In [regulations 48](#DLM203100) and [49](#DLM203101), the term **employee** in relation to a person who controls a place of work, means a person working in the place of work.
+(2) In [regulations 48](#DLM203100) and [49](#DLM203101), the term **employee** in relation to a person who controls a workplace, means a person working in the workplace.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 47(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 47(2): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM203100"></a>
 
 #### 48 Diver
 
-(1) Every employer shall take all practicable steps to ensure that every employee who dives in the course of that employee's work is the holder of a current certificate of competence as a diver, being a certificate that authorises the holder to dive in the category of diving in which the employee is diving.
+(1) Every employer must, so far as is reasonably practicable, ensure that every employee who dives in the course of that employee's work is the holder of a current certificate of competence as a diver, being a certificate that authorises the holder to dive in the category of diving in which the employee is diving.
 
 (2) Nothing in this regulation prevents an employee training to become the holder of a certificate of competence as a diver from diving, in the course of that employee's work, under the direct supervision of the holder of such a certificate, being a current certificate that authorises the holder to dive in the category of diving in which the employee is diving.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM203101"></a>
 
 #### 49 Duty in respect of medical fitness of diver
 
-Notwithstanding anything in [regulation 48](#DLM203100), every employer shall take all practicable steps to ensure that every employee who dives in the course of that employee's work is, at the time of so diving, medically fit for diving.
+Notwithstanding anything in [regulation 48](#DLM203100), every employer must, so far as is reasonably practicable, ensure that every employee who dives in the course of that employee's work is, at the time of so diving, medically fit for diving.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 49: amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 ### Duties of employers in relation to construction work
 
@@ -1024,19 +1106,22 @@ Notwithstanding anything in [regulation 48](#DLM203100), every employer shall ta
 
 (1) In [regulations 52](#DLM203110) and [53](#DLM203111), the term **employer** means—
 
-- (a) every employer, in relation to every place of work under the control of that employer in which any construction work is carried out; and
-- (b) every person who controls a place of work in which any construction work is carried out, including, in relation to [regulation 52](#DLM203110), every person who owns any powder-actuated tool operated in any place of work in the course of construction work.
+- (a) every employer, in relation to every workplace under the control of that employer in which any construction work is carried out; and
+- (b) every person who controls a workplace in which any construction work is carried out, including, in relation to [regulation 52](#DLM203110), every person who owns any powder-actuated tool operated in any workplace in the course of construction work.
 
 (2) In [regulations 52](#DLM203110) and [53](#DLM203111), the term **employee**,—
 
 - (a) in relation to an employer of the kind described in subclause (1)(a), means an employee of that employer; and
-- (b) in relation to a person of the kind described in subclause (1)(b), means a person working in the place of work.
+- (b) in relation to a person of the kind described in subclause (1)(b), means a person working in the workplace.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 50 heading: amended, on 16 October 2003, by [regulation 6(1)](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212575) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
 - Regulation 50(1): amended, on 16 October 2003, by [regulation 6(2)](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212575) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
+- Regulation 50(1)(a): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Regulation 50(1)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Regulation 50(2): amended, on 16 October 2003, by [regulation 6(2)](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212575) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
+- Regulation 50(2)(b): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -1056,15 +1141,21 @@ Notwithstanding anything in [regulation 48](#DLM203100), every employer shall ta
 
 #### 52 Powder-actuated tool operator
 
-(1) Every employer shall take all practicable steps to ensure that every employee who, in the course of carrying out construction work, operates a powder-actuated tool is the holder of a current certificate of competence as a powder-actuated tool operator, being a certificate that authorises the employee to operate the kind of tool being operated in the kind of work being carried out.
+(1) Every employer must, so far as is reasonably practicable, ensure that every employee who, in the course of carrying out construction work, operates a powder-actuated tool is the holder of a current certificate of competence as a powder-actuated tool operator, being a certificate that authorises the employee to operate the kind of tool being operated in the kind of work being carried out.
 
 (2) Nothing in this regulation prevents an employee training to become the holder of a certificate of competence as a powder-actuated tool operator from operating, in the course of carrying out construction work, a powder-actuated tool under the direct supervision of a holder of such a certificate, being a current certificate that authorises the holder to operate the kind of tool being operated by the employee in the kind of work being carried out by the employee.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM203111"></a>
 
 #### 53 Scaffolder
 
-(1) Every employer shall take all practicable steps to ensure that every employee who, in the course of carrying out construction work, erects, maintains, repairs, or dismantles scaffolding (being scaffolding any part of which is 5 metres or more above the ground) is the holder of a current certificate of competence with respect to—
+(1) Every employer must, so far as is reasonably practicable, ensure that every employee who, in the course of carrying out construction work, erects, maintains, repairs, or dismantles scaffolding (being scaffolding any part of which is 5 metres or more above the ground) is the holder of a current certificate of competence with respect to—
 
 - (a) basic scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is basic scaffolding; or
 - (b) advanced scaffolding, where the scaffolding being erected, maintained, repaired, or dismantled is advanced scaffolding; or
@@ -1072,70 +1163,95 @@ Notwithstanding anything in [regulation 48](#DLM203100), every employer shall ta
 
 (2) Nothing in this regulation prevents an employee training to become the holder of a certificate of competence as a scaffolder from erecting, maintaining, repairing, or dismantling scaffolding (being scaffolding any part of which is 5 metres or more above the ground), in the course of carrying out construction work, under the direct supervision of the holder of such a certificate, being a current certificate that authorises the holder to erect, maintain, repair, or dismantle scaffolding of the type that the employee is erecting, maintaining, repairing, or dismantling.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1): amended, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM203112"></a>
 
 ## Part 5 Duties in relation to young persons
 
+<details><summary>Amendment history</summary>
+
+- Part 5: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
 ### Duties of employers to young persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
 
 <a id="DLM203114"></a>
 
 #### 54 Employment of young persons
 
-(1) Subject to subclause (2), every employer shall take all practicable steps to ensure that no employee under the age of 15 years works in any area at a place of work under the control of that employer—
+<details><summary>Amendment history</summary>
 
-- (a) at any time when goods are being prepared or manufactured for trade or sale in that area:
-- (b) at any time when any construction work is being carried out in that area:
-- (c) at any time when any logging operation or tree-felling operation is being carried out in that area:
-- (d) at any time when any work is being carried out in that area that is likely to cause harm to the health and safety of a person under the age of 15 years.
+- Regulation 54: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Subclause (1) does not apply to any area if an employee under the age of 15 years works at all times—
+</details>
 
-- (a) in any office in that area; or
-- (b) in any part of that area used only for selling goods or services.
+*\[Revoked\]*
 
 <a id="DLM203115"></a>
 
 #### 55 Injurious tasks
 
-Every employer shall take all practicable steps to ensure that no employee under the age of 15 years is required to lift any weight or to perform any task at any place of work under the control of that employer, where lifting the weight or performing the task would be likely to be injurious to the employee's health.
+<details><summary>Amendment history</summary>
+
+- Regulation 55: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM203116"></a>
 
 #### 56 Machinery
 
-Every employer shall take all practicable steps to ensure that no employee under the age of 15 years, at any place of work under the control of that employer,—
+<details><summary>Amendment history</summary>
 
-- (a) works at or with any machinery; or
-- (b) assists with work at or with any machinery.
+- Regulation 56: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM203117"></a>
 
 #### 57 Tractors and self-propelled mobile mechanical plant
 
-(1) In this regulation, the term **vehicle** means—
+<details><summary>Amendment history</summary>
 
-- (a) any tractor; and
-- (b) any self-propelled mobile mechanical plant, other than a car, a truck, a motorcycle, or machinery that has a mass of 700 kilograms or less.
+- Regulation 57: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Every employer shall take all practicable steps to ensure that no employee under the age of 15 years, while in any place of work under the control of that employer,—
+</details>
 
-- (a) drives any vehicle; or
-- (b) rides upon any vehicle while it is drawing any implement; or
-- (c) rides upon any vehicle while any implement is attached to it; or
-- (d) rides upon any implement (not being a sled or trailer designed or adapted exclusively or principally for the carriage of passengers or of goods) drawn by or attached to any vehicle.
+*\[Revoked\]*
 
 <a id="DLM203119"></a>
 
 #### 58 Night employment
 
-Every employer shall take all practicable steps to ensure that no employee under the age of 16 years works, at any place of work under the control of that employer, between the hours of 10 pm on any day and 6 am on the next day, unless the employee's employment is in all respects in accordance with an approved code of practice relating to the employment of people under the age of 16 years between those hours in work of the kind the employee is doing.
+<details><summary>Amendment history</summary>
+
+- Regulation 58: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
+*\[Revoked\]*
 
 ### Duties of principals to young persons
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Heading: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
 
@@ -1143,147 +1259,111 @@ Every employer shall take all practicable steps to ensure that no employee under
 
 #### 58A Application of regulations 58B to 58F
 
-(1) [Regulations 58B to 58E](#DLM1940606) apply to a principal who engages a person under the age of 15 years as a contractor to do any work (except residential work).
-
-(2) [Regulation 58F](#DLM1940611) applies to a principal who engages a person under the age of 16 years as a contractor to do any work (except residential work).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58A: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 58A: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1940606"></a>
 
 #### 58B Engaging young persons as contractors
 
-(1) A principal to whom this regulation applies must take all practicable steps to ensure that the contractor does not work in any area at a place of work that is under the control of that principal—
-
-- (a) at any time when goods are being prepared or manufactured for trade or sale in that area:
-- (b) at any time when construction work is being carried out in that area:
-- (c) at any time when any logging operation or tree-felling operation is being carried out in that area:
-- (d) at any time when work is being carried out in that area that is likely to cause harm to the health and safety of a person under the age of 15 years.
-
-(2) However, subclause (1) does not apply to any area if the contractor works at all times—
-
-- (a) in an office in that area; or
-- (b) in any part of that area used only for selling goods or services.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58B: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 58B: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1940607"></a>
 
 #### 58C Injurious tasks
 
-A principal to whom this regulation applies must take all practicable steps to ensure that the contractor is not required to lift any weight or to perform any task at any place of work under the control of that principal, if lifting the weight or performing the task would be likely to be injurious to the contractor's health.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58C: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 58C: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1940608"></a>
 
 #### 58D Machinery
 
-A principal to whom this regulation applies must take all practicable steps to ensure that the contractor does not, at any place of work under the control of that principal,—
-
-- (a) work at or with any machinery; or
-- (b) assist with work at or with any machinery.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58D: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 58D: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1940609"></a>
 
 #### 58E Tractors and self-propelled mobile mechanical plant
 
-(1) A principal to whom this regulation applies must take all practicable steps to ensure that the contractor does not, while in any place of work under the control of that principal,—
-
-- (a) drive any vehicle; or
-- (b) ride upon any vehicle while it is drawing any implement; or
-- (c) ride upon any vehicle while any implement is attached to it; or
-- (d) ride upon any implement (other than a sled or trailer designed or adapted exclusively or principally for the carriage of passengers or of goods) drawn by or attached to any vehicle.
-
-(2) This regulation is subject to [regulation 61](#DLM203127).
-
-(3) In this regulation, **vehicle** means—
-
-- (a) any tractor; and
-- (b) any self-propelled mobile mechanical plant, other than a car, a truck, a motorcycle, or machinery that has a mass of 700 kilograms or less.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58E: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 58E: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM1940611"></a>
 
 #### 58F Night work
 
-A principal to whom this regulation applies must take all practicable steps to ensure that the contractor does not work, at any place of work under the control of that principal, between the hours of 10 pm on any day and 6 am on the next day, unless the contractor's work accords in all respects with an approved code of practice relating to the engagement of people under the age of 16 years between those hours in work of the kind the contractor is doing.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 58F: inserted, on 1 April 2009, by [regulation 4](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658407) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 58F: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
 
+*\[Revoked\]*
+
 ### Duties of other persons to young persons
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
 
 <a id="DLM203121"></a>
 
 #### 59 Presence of young persons
 
-(1) Subject to subclause (2), every person who controls a place of work shall take all practicable steps to ensure, in relation to every place of work under the control of that person, that no person under the age of 15 years is present in any area at the place of work—
+<details><summary>Amendment history</summary>
 
-- (a) at any time when goods are being prepared or manufactured for trade or sale in that area:
-- (b) at any time when any construction work is being carried out in that area:
-- (c) at any time when any logging operation or tree-felling operation is being carried out in that area:
-- (d) at any time when any work is being carried out in that area that is likely to cause harm to the health and safety of a person under the age of 15 years.
+- Regulation 59: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Subclause (1) does not apply to any area if any person under the age of 15 years is at all times—
+</details>
 
-- (a) in any part of that area to which the public generally has access; or
-- (b) under the direct supervision of an adult in that area; or
-- (c) on a guided tour of that area; or
-- (d) in any office in that area; or
-- (e) in any part of that area used only for selling goods or services.
+*\[Revoked\]*
 
 <a id="DLM203122"></a>
 
 #### 60 Tractors and self-propelled mobile mechanical plant
 
-(1) In this regulation,—
+<details><summary>Amendment history</summary>
 
-**vehicle** means—
+- Regulation 60: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-- (a) any tractor; and
-- (b) any self-propelled mobile mechanical plant, other than a car, a truck, a motorcycle, or machinery that has a mass of 700 kilograms or less
+</details>
 
-**youth** means a person under the age of 15 years.
-
-(2) Subject to [regulation 61](#DLM203127), every person in control of a place of work shall take all practicable steps to ensure that no youth, while in any place of work under the control of that person,—
-
-- (a) drives any vehicle; or
-- (b) rides upon any vehicle while it is drawing any implement; or
-- (c) rides upon any vehicle while any implement is attached to it; or
-- (d) rides upon any implement (not being a sled or trailer designed or adapted exclusively or principally for the carriage of passengers or of goods) drawn by or attached to any vehicle.
+*\[Revoked\]*
 
 ### Exception from certain duties relating to tractors
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 1 April 2009, by [regulation 5](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658416) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Heading: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
 
@@ -1291,252 +1371,167 @@ A principal to whom this regulation applies must take all practicable steps to e
 
 #### 61 Exception for tractors
 
-[Regulations 58E(1)](#DLM1940609) and [60(2)](#DLM203122) do not apply where—
-
-- (a) the youth is over the age of 12 years; and
-- (b) a tractor is being used in connection with agricultural work; and
-- (c) the youth—
-  - (i) has been fully trained in the safe operation of the tractor and the safe use of any implement that is being drawn by or is attached to the tractor; or
-  - (ii) is being trained in the safe operation of the tractor or the safe use of any implement that is being drawn by or is attached to the tractor.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 61: amended, on 1 April 2009, by [regulation 6](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658418) of the Health and Safety in Employment Amendment Regulations 2008 (SR 2008/376).
+- Regulation 61: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM203128"></a>
 
 ## Part 6 Duties in relation to agricultural employees' accommodation
 
+<details><summary>Amendment history</summary>
+
+- Part 6: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
 <a id="DLM203129"></a>
 
 #### 62 Application of this Part
 
-(1) In this Part, the term **employer** includes—
+<details><summary>Amendment history</summary>
 
-- (a) a person who controls a place of work; and
-- (b) a principal who controls the place of work at which a contractor or subcontractor works.
+- Regulation 62: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) In this Part, the term **employee** includes,—
+</details>
 
-- (a) in relation to a person who controls a place of work, a person working in the place of work; and
-- (b) in relation to a principal, an employee of a contractor or subcontractor or, if a contractor or subcontractor is an individual, the contractor or subcontractor, being an employee, contractor, or subcontractor doing any work (other than residential work) that the contractor was engaged to do.
+*\[Revoked\]*
 
 <a id="DLM203132"></a>
 
 #### 63 Accommodation and general facilities for agricultural employees
 
-(1) The facilities to which this regulation applies are—
+<details><summary>Amendment history</summary>
 
-- (a) toilets:
-- (b) washing facilities:
-- (c) sleeping facilities:
-- (d) lighting in all rooms:
-- (e) ventilation in all rooms:
-- (f) heating facilities:
-- (g) refrigeration facilities:
-- (h) rubbish disposal facilities:
-- (i) laundry facilities:
-- (j) furniture:
-- (k) drinking water.
+- Regulation 63: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-(2) Every employer who employs any employee to carry out any agricultural work shall take all practicable steps—
+</details>
 
-- (a) to ensure that any such employee lives in accommodation—
-  - (i) that is made of permanent materials; and
-  - (ii) that is maintained in good order and condition; and
-  - (iii) that contains or has access to facilities of the kinds to which this regulation applies; and
-- (b) to ensure that any facilities of the kinds referred to in paragraphs (a) to (j) of subclause (1), in the accommodation or to which the accommodation has access, are—
-  - (i) suitable for the purposes for which they are to be used; and
-  - (ii) sufficient in number or amount; and
-  - (iii) maintained in good order and condition; and
-- (c) to ensure that any drinking water, in the accommodation or to which the accommodation has access, is—
-  - (i) wholesome; and
-  - (ii) sufficient in amount.
-
-(3) An employer's duty under subclause (2) applies to any accommodation, whether provided by the employer or the employee, and to any facilities, whether in accommodation provided by the employer or in accommodation provided by the employee.
+*\[Revoked\]*
 
 <a id="DLM203133"></a>
 
 #### 64 Cooking facilities or meals for agricultural employees
 
-Every employer who employs any employee to carry out any agricultural work and who provides accommodation for that employee shall take all practicable steps—
+<details><summary>Amendment history</summary>
 
-- (a) either—
-  - (i) to provide all meals to that employee; or
-  - (ii) to provide cooking and eating facilities in the accommodation provided; and
-- (b) to ensure that any facilities provided under paragraph (a)(ii) are—
-  - (i) suitable for the purposes for which they are to be used; and
-  - (ii) sufficient in number or amount; and
-- (c) to maintain any facilities provided under paragraph (a)(ii) in good order and condition.
+- Regulation 64: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM203134"></a>
 
 ## Part 7 Duties of designers, manufacturers, and suppliers
 
+<details><summary>Amendment history</summary>
+
+- Part 7: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
+
 <a id="DLM203135"></a>
 
 #### 65 Sufficient compliance with certain duties in this Part
 
-(1) WorkSafe may, from time to time, grant recognition to any document containing requirements relating to the duties imposed by any of the following provisions of these regulations:
-
-- (a) [regulation 66(1)](#DLM203137):
-- (b) [regulation 67(1) or (2)](#DLM203138):
-- (c) [regulation 68(1)](#DLM203140):
-- (d) [regulation 69(1), (2), or (3)](#DLM203141).
-
-(2) On granting recognition to a document under subclause (1), WorkSafe shall publish a notice in the *Gazette*—
-
-- (a) specifying the title of the document and the provision or provisions to which the requirements in the document relate; and
-- (b) stating that the document has been granted recognition under subclause (1).
-
-(3) WorkSafe may, at any time, withdraw a recognition granted under subclause (1) and, on doing so, shall publish a notice in the *Gazette* to that effect.
-
-(4) It shall, for all purposes, be sufficient compliance with a provision to which subclause (1) refers if the designer, manufacturer, or supplier, as the case may be, takes all practicable steps to comply with the requirements in a document—
-
-- (a) that contains requirements relating to the duties imposed by that provision; and
-- (b) that is the subject of a current recognition granted under subclause (1).
-
-(5) For the purposes of subclause (4)(b), a document shall be deemed, in the absence of evidence to the contrary, to be the subject of a current recognition granted under subclause (1) if its title is specified in a *Gazette* notice published under subclause (2) and no *Gazette* notice notifying the withdrawal of that recognition has been published under subclause (3).
-
 <details><summary>Amendment history</summary>
 
-- Regulation 65(1): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 65(2): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
-- Regulation 65(3): amended, on 16 December 2013, by [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071) of the WorkSafe New Zealand Act 2013 (2013 No 94).
+- Regulation 65: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
 </details>
 
+*\[Revoked\]*
+
 ### Plant
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
 
 <a id="DLM203137"></a>
 
 #### 66 Duties of designers of plant
 
-(1) Every designer of plant shall take all practicable steps—
+<details><summary>Amendment history</summary>
 
-- (a) to design any plant in accordance with applicable ergonomic principles, including (without limitation) any such principles in relation to the placement of any power control; and
-- (b) to design any plant in such a way that, if the plant is—
-  - (i) manufactured in accordance with the design; and
-  - (ii) used for the purpose for which it was designed; and
-  - (iii) installed, adjusted, used, cleaned, maintained, repaired, and dismantled in accordance with the designer's instructions,—
+- Regulation 66: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-there is no likelihood that the plant will be a cause or source of harm to any person, or the likelihood that the plant will be such a cause or source of harm is minimised as far as is practicable.
+</details>
 
-(2) Every designer of plant shall take all practicable steps to ensure that every manufacturer of the plant receives comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the plant has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the plant in accordance with the designer's instructions; and
-- (c) any other matters about which the manufacturer needs information from the designer in order to be able to carry out the manufacturer's duties under [regulation 67](#DLM203138).
+*\[Revoked\]*
 
 <a id="DLM203138"></a>
 
 #### 67 Duties of manufacturers and suppliers of plant
 
-(1) Every manufacturer and supplier of plant shall take all practicable steps to ensure that any plant manufactured by that manufacturer or supplied by that supplier is so designed that, if the plant is—
+<details><summary>Amendment history</summary>
 
-- (a) manufactured in accordance with the design; and
-- (b) used for the purpose for which it was designed; and
-- (c) installed, adjusted, used, cleaned, maintained, repaired, and dismantled in accordance with the designer's instructions,—
+- Regulation 67: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-there is no likelihood that the plant will be a cause or source of harm to any person, or the likelihood that the plant will be such a cause or source of harm is minimised as far as is practicable.
+</details>
 
-(2) Every manufacturer and supplier of plant shall take all practicable steps to ensure that any plant manufactured by that manufacturer or supplied by that supplier is so manufactured and tested that, if the plant is—
-
-- (a) used for the purpose for which it was designed; and
-- (b) installed, adjusted, used, cleaned, maintained, repaired, and dismantled in accordance with the designer's instructions,—
-
-there is no likelihood that the plant will be a cause or source of harm to any person, or the likelihood that the plant will be such a cause or source of harm is minimised as far as is practicable.
-
-(3) Every manufacturer of plant shall take all practicable steps to ensure that every supplier of the plant receives comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the plant has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the plant in accordance with the designer's instructions; and
-- (c) any other matters about which the supplier needs information from the manufacturer in order to be able to carry out any duty of the supplier under this regulation.
-
-(4) Every supplier of plant shall take all practicable steps to ensure that every purchaser or hirer of the plant receives comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the plant has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the plant in accordance with the designer's instructions; and
-- (c) any other matters about which the purchaser or hirer needs information from the supplier in order to be able to carry out any duty of the purchaser or hirer under the Act or these regulations.
+*\[Revoked\]*
 
 ### Protective clothing and protective equipment
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
+
+</details>
 
 <a id="DLM203140"></a>
 
 #### 68 Duties of designers of protective clothing and protective equipment
 
-(1) Every designer of protective clothing or protective equipment shall take all practicable steps—
+<details><summary>Amendment history</summary>
 
-- (a) to design any protective clothing or protective equipment in accordance with applicable ergonomic principles; and
-- (b) to design any protective clothing or protective equipment in such a way that, if the clothing or equipment is—
-  - (i) manufactured in accordance with the design; and
-  - (ii) used for the purpose for which it was designed; and
-  - (iii) installed, adjusted, used, cleaned, maintained, repaired, and dismantled in accordance with the designer's instructions,—
+- Regulation 68: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-  it will give adequate protection from the harm against which it is intended to protect.
+</details>
 
-(2) Every designer of protective clothing or protective equipment shall take all practicable steps to ensure that every manufacturer of the protective clothing or equipment receives comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the clothing or equipment has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the clothing or equipment in accordance with the designer's instructions; and
-- (c) any other matters about which the manufacturer needs information from the designer in order to be able to carry out the manufacturer's duties under [regulation 69](#DLM203141).
+*\[Revoked\]*
 
 <a id="DLM203141"></a>
 
 #### 69 Duties of manufacturers and suppliers of protective clothing and protective equipment
 
-(1) Every manufacturer and supplier of protective clothing or protective equipment shall take all practicable steps to ensure that any such clothing and equipment manufactured by that manufacturer or supplied by that supplier is designed in such a way that, if the clothing or equipment is—
+<details><summary>Amendment history</summary>
 
-- (a) manufactured in accordance with the design; and
-- (b) used for the purpose for which it was designed; and
-- (c) installed, adjusted, used, cleaned, maintained, repaired, and dismantled in accordance with the designer's instructions,—
+- Regulation 69: revoked, on 4 April 2016, by [regulation 56](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727619) of the Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13).
 
-it will give adequate protection from the harm against which it is intended to protect.
+</details>
 
-(2) Every manufacturer and supplier of protective clothing or protective equipment shall take all practicable steps to ensure that any such clothing or equipment manufactured by that manufacturer or supplied by that supplier is so manufactured and tested that, if the clothing or equipment is—
-
-- (a) used for the purpose for which it was designed; and
-- (b) installed, adjusted, used, cleaned, maintained, repaired, and dismantled in accordance with the designer's instructions,—
-
-it will give adequate protection from the harm against which it is intended to protect.
-
-(3) Every manufacturer and supplier of protective clothing or protective equipment shall take all practicable steps to ensure that any such clothing or equipment manufactured by that manufacturer or supplied by that supplier is, to the extent that is practicable, permanently marked with comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the clothing or equipment has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the clothing or equipment in accordance with the designer's instructions.
-
-(4) Every manufacturer of protective clothing or equipment shall take all practicable steps to ensure that every supplier of any such clothing or equipment receives comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the clothing or equipment has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the clothing or equipment in accordance with the designer's instructions; and
-- (c) any other matters about which the supplier needs information from the manufacturer in order to be able to carry out any duty of the supplier under this regulation.
-
-(5) Every supplier of protective clothing or protective equipment shall take all practicable steps to ensure that every purchaser or hirer of any such clothing or equipment receives comprehensive and comprehensible information, including, where relevant, detailed instructions, about—
-
-- (a) the use for which the clothing or equipment has been designed; and
-- (b) how to install, adjust, use, clean, maintain, repair, and dismantle the clothing or equipment in accordance with the designer's instructions; and
-- (c) any other matters about which the purchaser or hirer needs information from the supplier in order to be able to carry out any duty of the purchaser or hirer under the Act or these regulations.
+*\[Revoked\]*
 
 <a id="DLM203142"></a>
 
 ## Part 8 Offences
 
+<details><summary>Amendment history</summary>
+
+- Part 8: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
+
 <a id="DLM203143"></a>
 
 #### 70 Offences
 
-(1) The provisions to which this regulation applies are [regulations 4(1)](#DLM202725), [5(1)](#DLM202726), [6](#DLM202727), [8](#DLM202729), [9](#DLM202730), [11(1)](#DLM202736), 11(3), [13(1)](#DLM202741), [14(2)](#DLM202742), [15(2)](#DLM202744), [16 to 18](#DLM202746), [20](#DLM202750), [21(2)](#DLM202753), [22(2)](#DLM202756), [24(1)](#DLM202762), 24(3), [25](#DLM202763), [26(2)](#DLM202765), [48(1)](#DLM203100), [49](#DLM203101), [52(1)](#DLM203110), [53(1)](#DLM203111), [54(1)](#DLM203114), [55](#DLM203115), [56](#DLM203116), [57(2)](#DLM203117), [58](#DLM203119), [59(1)](#DLM203121), [60(2)](#DLM203122), [63(2)](#DLM203132), [64](#DLM203133), and [66 to 69](#DLM203137).
-
-(2) The provisions referred to in subclause (1) are hereby declared to be provisions to which [section 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Act (which provides that every person who fails to comply with a provision to which that section is declared to apply commits an offence, and is liable on conviction to a fine) applies.
-
 <details><summary>Amendment history</summary>
 
-- Regulation 70(1): amended, on 16 October 2003, by [regulation 8](../2003/257-health-and-safety-in-employment-amendment-regulations-2003.md#DLM212577) of the Health and Safety in Employment Amendment Regulations 2003 (SR 2003/257).
-- Regulation 70(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 70: revoked, on 4 April 2016, by [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
+
+*\[Revoked\]*
 
 <a id="DLM203145"></a>
 
@@ -1606,7 +1601,7 @@ This is a reprint of the Health and Safety in Employment Regulations 1995 that i
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
@@ -1614,13 +1609,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Health and Safety at Work (General Risk and Workplace Management) Regulations 2016 (LI 2016/13): [Part 6](../2016/13-health-and-safety-at-work-general-risk-and-workplace-management-regulations-2016.md#DLM6727523)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
+
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../../../act/public/2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
 Health and Safety in Employment (Mining Operations and Quarrying Operations) Regulations 2013 (SR 2013/483): [regulation 235](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/483-health-and-safety-in-employment-mining-operations-and-quarrying-operations.md)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
-
-[Health and Safety in Employment Amendment Regulations 2008](../2008/376-health-and-safety-in-employment-amendment-regulations-2008.md#DLM1658400) (SR 2008/376)
 
 Health (Drinking Water) Amendment Act 2007 (2007 No 92): [section 19](../../../act/public/2007/92-health-drinking-water-amendment-act-2007.md#DLM970058)
 
