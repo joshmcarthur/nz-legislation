@@ -9,11 +9,19 @@ assent: "2013-11-18"
 
 # Mines Rescue Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/96-mines-rescue-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/96-mines-rescue-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/96-mines-rescue-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/96/en/2013-11-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/96-mines-rescue-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/96-mines-rescue-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/96-mines-rescue-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/96/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2016
 
 **Assent:** 18 November 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -49,7 +57,7 @@ This Act comes into force on 16 December 2013.
 
 **chief executive** means the chief executive of the department
 
-**coal** has the same meaning as in section 19L of the Health and Safety in Employment Act 1992
+**coal** has the same meaning as in [clause 1](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **department** means the department of State that, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -77,7 +85,7 @@ This Act comes into force on 16 December 2013.
 
 **mine worker** means a person who works in a mining operation, either as an employee or as a self-employed person
 
-**mineral** has the same meaning as in section 19L of the Health and Safety in Employment Act 1992
+**mineral** has the same meaning as in [clause 1](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **mines rescue brigade** means a group of persons organised by the board to provide rescue services during emergencies at mining operations
 
@@ -88,7 +96,7 @@ This Act comes into force on 16 December 2013.
 - (a) means a site that serves as an operational base for the functions specified in [section 8(a) to (c)](#DLM5709371); and
 - (b) includes a site for the management and administration of the board
 
-**tourist mining operation** has the same meaning as in section 19L of the Health and Safety in Employment Act 1992
+**tourist mining operation** has the same meaning as in [clause 1](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977420) of Schedule 3 of the Health and Safety at Work Act 2015
 
 **WorkSafe** means WorkSafe New Zealand established by [section 5](94-worksafe-new-zealand-act-2013.md#DLM5302049) of the WorkSafe New Zealand Act 2013.
 
@@ -96,10 +104,10 @@ This Act comes into force on 16 December 2013.
 
 **mining operation**—
 
-- (a) means a mining operation (within the meaning of section 19M of the Health and Safety in Employment Act 1992) but only to the extent that the mining operation is—
+- (a) means a mining operation (within the meaning of [clause 2](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015) but only to the extent that the mining operation is—
   - (i) associated with the extraction of coal; or
   - (ii) associated with the extraction of minerals and where any person works below ground; but
-- (b) only includes a tunnelling operation (within the meaning of section 19O of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
+- (b) only includes a tunnelling operation (within the meaning of [clause 4](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977455) of Schedule 3 of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
 - (c) does not include a tourist mining operation.
 
 (3) In [Part 2](#DLM5709387),—
@@ -108,9 +116,21 @@ This Act comes into force on 16 December 2013.
 
 **mining operation**—
 
-- (a) means a mining operation (within the meaning of section 19M of the Health and Safety in Employment Act 1992) where any person works below ground; but
-- (b) only includes a tunnelling operation (within the meaning of section 19O of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
+- (a) means a mining operation (within the meaning of [clause 2](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977451) of Schedule 3 of the Health and Safety at Work Act 2015) where any person works below ground; but
+- (b) only includes a tunnelling operation (within the meaning of [clause 4](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977455) of Schedule 3 of that Act) to the extent that the tunnelling operation relates to a tunnel or shaft that is, or is intended to be, at least 150 metres long; and
 - (c) does not include a tourist mining operation.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(1) **coal**: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) **mineral**: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(1) **tourist mining operation**: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(2) **mining operation** paragraph (a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(2) **mining operation** paragraph (b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(3) **mining operation** paragraph (a): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+- Section 4(3) **mining operation** paragraph (b): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM5709365"></a>
 
@@ -500,12 +520,20 @@ In this schedule, unless the context otherwise requires,—
 
 (3) Despite the repeal of the [Mines Rescue Trust Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md), the Trust Board must, within three months of the appointed day, give the chief executive independently audited accounts of the Trust Board's income and expenditure under [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/97-mines-rescue-trust-act-1992.md) of the Mines Rescue Trust Act 1992 for the period beginning on the occurrence of 1 April immediately preceding the repeal of that Act and ending at the close of the day before the appointed day.
 
-**Legislative history**
+**Reprints notes**
 
-2013-11-12 Divided from Health and Safety (Pike River Implementation) Bill (Bill 130–2) by committee of the whole House as Bill 130–3C
+### 1 General
 
-2013-11-14 Third reading
+This is a reprint of the Mines Rescue Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2013-11-18 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
