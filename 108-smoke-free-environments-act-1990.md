@@ -9,15 +9,15 @@ assent: "1990-08-28"
 
 # Smoke-free Environments Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/108-smoke-free-environments-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/108-smoke-free-environments-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/108/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 4 April 2016
 
 **Assent:** 28 August 1990
 
 **Commencement:** see section 1
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -183,8 +183,6 @@ Title
 - (a) means a checkout where tobacco products may be bought; and
 - (b) includes a till or cashbox, where tobacco products may be bought, even if it is not at or part of a checkout
 
-**prescribed petroleum operations** means petroleum operations prescribed for the purposes of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) by regulations made under that Act
-
 **publish** means—
 
 - (a) insert in any newspaper or other periodical publication printed, published, or distributed in New Zealand; or
@@ -348,7 +346,7 @@ and **advertise** has a corresponding meaning
 - Section 2(1) **permitted smoking area**: repealed, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **point of sale**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
 - Section 2(1) **pouch pack**: repealed, on 23 July 2012, by [section 7(1)](../2011/53-smoke-free-environments-controls-and-enforcement-amendment-act-2011.md#DLM3418518) of the Smoke-free Environments (Controls and Enforcement) Amendment Act 2011 (2011 No 53).
-- Section 2(1) **prescribed petroleum operations**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 2(1) **prescribed petroleum operations**: repealed, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **prison**: repealed, on 5 March 2013, by [section 48(2)](../2013/5-corrections-amendment-act-2013.md#DLM5016205) of the Corrections Amendment Act 2013 (2013 No 5).
 - Section 2(1) **publish** paragraph (ha): inserted, on 29 July 1997, by [section 2(2)](../1997/32-smoke-free-environments-amendment-act-1997.md#DLM409915) of the Smoke-free Environments Amendment Act 1997 (1997 No 32).
 - Section 2(1) **registered school**: inserted, on 11 December 2003, by [section 3(1)](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM234946) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
@@ -603,11 +601,12 @@ This Act applies to a ship if, and only if, it is—
 - (b) a foreign ship that—
   - (i) is a ship on demise charter to a New Zealand-based operator; and
   - (ii) is carrying coastal cargo within New Zealand; or
-- (c) a foreign ship that is carrying out prescribed petroleum operations in New Zealand continental waters.
+- (c) a foreign ship that is carrying out mining operations within the meaning of the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535).
 
 <details><summary>Amendment history</summary>
 
 - Section 10: substituted, on 10 December 2004, by [section 8](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235543) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 10(c): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -703,7 +702,7 @@ This Act applies to a ship if, and only if, it is—
 - (a) employees of the Ministry of Health, a local authority under the [Local Government Act 1974](../1974/66-local-government-act-1974.md#DLM415531), or a District Health Board under the [New Zealand Public Health and Disability Act 2000](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md); or
 - (b) employees or officers of some other person or body; or
 - (c) officers designated under [section 7A](../1956/65-health-act-1956.md#DLM306518) of the Health Act 1956; or
-- (d) inspectors appointed under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md).
+- (d) inspectors appointed under [section 163](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977147) of the Health and Safety at Work Act 2015.
 
 (2) A person may be appointed by name, or as the holder for the time being of a particular position.
 
@@ -735,6 +734,7 @@ This Act applies to a ship if, and only if, it is—
 <details><summary>Amendment history</summary>
 
 - Section 14: substituted, on 10 March 2004, by [section 9](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235550) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 14(1)(d): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -897,16 +897,16 @@ Nothing in this Part shall limit or affect the powers of a local authority under
 
 <a id="DLM223980"></a>
 
-#### 20A Health and Safety in Employment Act 1992 not affected
+#### 20A Health and Safety at Work Act 2015 not affected
 
 Nothing in this Part, and no steps taken in compliance or purported compliance with this Part, limits or affects—
 
-- (a) the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md); or
+- (a) the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602); or
 - (b) the obligations of any person under that Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 20A: inserted, on 11 December 2003, by [section 13](../2003/127-smoke-free-environments-amendment-act-2003.md#DLM235558) of the Smoke-free Environments Amendment Act 2003 (2003 No 127).
+- Section 20A: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -2613,13 +2613,15 @@ This is a reprint of the Smoke-free Environments Act 1990 that incorporates all 
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
