@@ -9,9 +9,9 @@ assent: "1994-11-17"
 
 # Maritime Transport Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/104-maritime-transport-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/104-maritime-transport-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/104-maritime-transport-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/104/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 17 November 1994
 
@@ -292,10 +292,7 @@ and includes a consular officer of New Zealand in any other country
 **serious harm** means—
 
 - (a) death; or
-- (b) harm of a kind or description referred to in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992; or
-- (c) harm of a kind or description declared by the Governor-General by Order in Council to be serious for the purposes of the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md);—
-
-and **seriously harmed** has a corresponding meaning
+- (b) a notifiable injury or illness as defined in [section 23](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976868) of the Health and Safety at Work Act 2015
 
 **ship** means every description of boat or craft used in navigation, whether or not it has any means of propulsion; and includes—
 
@@ -350,6 +347,7 @@ and **seriously harmed** has a corresponding meaning
 - Section 2(1) **port**: replaced, on 23 October 2013, by [section 5(3)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **reward** paragraph (b): replaced, on 23 October 2013, by [section 5(4)](../2013/84-maritime-transport-amendment-act-2013.md#DLM4698460) of the Maritime Transport Amendment Act 2013 (2013 No 84).
 - Section 2(1) **Secretary**: inserted, on 1 December 2004, by [section 3(2)](../2004/98-maritime-transport-amendment-act-2004.md#DLM322183) of the Maritime Transport Amendment Act 2004 (2004 No 98).
+- Section 2(1) **serious harm**: replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 2(1) **significant hazard**: repealed, on 5 May 2003, by [section 35(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/86-health-and-safety-in-employment-amendment-act-2002.md) of the Health and Safety in Employment Amendment Act 2002 (2002 No 86).
 - Section 2(1) **territorial sea of New Zealand** or **territorial sea**: amended, on 1 August 1996, pursuant to section 5(4) of the Territorial Sea and Exclusive Economic Zone Amendment Act 1996 (1996 No 74).
 
@@ -3226,13 +3224,19 @@ to undergo or carry out such inspections and such audits as the Director conside
   - (i) the Transport Accident Investigation Commission:
   - (ii) the New Zealand Defence Force:
   - (iii) a visiting force:
-  - (iv) an inspector or other person under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md),—
+  - (iv) the regulator, an inspector, or any other person under the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602),—
 
 the Director and the other persons investigating the accident, incident, or mishap shall take all reasonable measures to ensure that the investigations are co-ordinated.
 
 (7) This section is subject to [section 14](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221842) of the Transport Accident Investigation Commission Act 1990.
 
 1990 No 99 [s 14](../1990/99-transport-accident-investigation-commission-act-1990.md#DLM221842)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(6)(b)(iv): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM335738"></a>
 
@@ -4421,7 +4425,7 @@ In this Part, unless the context otherwise requires,—
 
 *\[Repealed\]*
 
-### Removal of wrecked ships and aircraft
+### Removal of hazards to navigation
 
 <a id="DLM336291"></a>
 
@@ -6224,7 +6228,7 @@ then, in any proceedings, the certificate shall, in the absence of proof to the 
 
 (1) Notwithstanding [section 212(1)](#DLM336933), the Sea Carriage of Goods Act 1940, as in force immediately before the commencement of that section, shall be deemed to continue to apply to a contract of carriage of goods by sea after that commencement if—
 
-- (a) the contract was made before that commencement, and
+- (a) the contract was made before that commencement; and
 - (b) that Act would have applied but for the operation of [section 212(1)](#DLM336933).
 
 (2) Notwithstanding [section 212(2)](#DLM336933), [section 5(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/43-carriage-of-goods-act-1979.md) of the Carriage of Goods Act 1979, as in force immediately before the commencement of that section, shall be deemed to continue to apply to a contract of carriage of goods by sea between any place in New Zealand and any place in the Cook Islands or in Niue or in Tokelau after the commencement if—
@@ -7157,7 +7161,7 @@ In this Part, unless the context otherwise requires,—
 - (a) issue any instructions to the owner of the structure with respect to the structure:
 - (b) take any measure with respect to the structure.
 
-(2) Subsection (1), includes power to take or require to be taken either or both of the following measures:
+(2) Subsection (1) includes power to take or require to be taken either or both of the following measures:
 
 - (a) the removal to another place of the structure:
 - (b) the sinking or destruction of the structure.
@@ -8200,7 +8204,7 @@ Every regional council shall review its regional marine oil spill contingency pl
 - (a) the draft plan is consistent with the New Zealand marine oil spill response strategy and the national marine oil spill contingency plan; and
 - (b) the draft plan complies with any relevant requirements of the marine protection rules.
 
-(2) In preparing under [section 289](#DLM337671) or reviewing under [section 290](#DLM337672), its draft regional marine oil spill contingency plan, a regional council shall consider the following matters:
+(2) In preparing, under [section 289](#DLM337671), or reviewing, under [section 290](#DLM337672), its draft regional marine oil spill contingency plan, a regional council shall consider the following matters:
 
 - (a) the regional marine oil spill contingency plans of regional councils with adjacent regions:
 - (b) such other marine oil spill contingency plans as it considers appropriate:
@@ -8210,7 +8214,7 @@ Every regional council shall review its regional marine oil spill contingency pl
 - (f) the substances that are suitable to contain and clean up marine oil spills:
 - (g) such other matters as it considers appropriate.
 
-(3) In preparing under [section 289](#DLM337671) or reviewing under [section 290](#DLM337672), its draft regional marine oil spill contingency plan, a regional council shall consult—
+(3) In preparing, under [section 289](#DLM337671), or reviewing, under [section 290](#DLM337672), its draft regional marine oil spill contingency plan, a regional council shall consult—
 
 - (a) the Department of Conservation; and
 - (b) representatives of the tangata whenua within its region; and
@@ -8299,7 +8303,7 @@ By a date specified by the Minister for the purpose by notice in the *Gazette*, 
 
 #### 300 Function of regional on-scene commanders after notification
 
-(1) Subject to [section 313](#DLM337800), if a regional on-scene commander is notified or otherwise becomes aware, of a marine oil spill within the region of the council by whom that on-scene commander is appointed, he or she shall decide whether or not it is appropriate for any action to be taken in response to that marine oil spill, including the taking of any measures under the regional marine oil spill contingency plan or the exercise of any powers under this Act.
+(1) Subject to [section 313](#DLM337800), if a regional on-scene commander is notified, or otherwise becomes aware, of a marine oil spill within the region of the council by whom that on-scene commander is appointed, he or she shall decide whether or not it is appropriate for any action to be taken in response to that marine oil spill, including the taking of any measures under the regional marine oil spill contingency plan or the exercise of any powers under this Act.
 
 (2) Subject to [section 313](#DLM337800), if, in the opinion of any regional on-scene commander, containing and cleaning up any marine oil spill within the region of that regional council is or may be beyond the capacity of the resources available to that regional council, that regional on-scene commander shall forthwith notify the Director that assistance is or may be sought from the Authority.
 
@@ -9767,7 +9771,7 @@ Where proceedings are brought against the International Oil Pollution Fund under
 
 #### 383 Rights of subrogation of International Oil Pollution Fund
 
-Where any person has received compensation from the International Oil Pollution Fund under [section 372](#DLM338301), then the International Oil Pollution Fund shall (up to the amount of compensation paid) be subrogated to the rights and remedies of that person against,—
+Where any person has received compensation from the International Oil Pollution Fund under [section 372](#DLM338301), then the International Oil Pollution Fund shall (up to the amount of compensation paid) be subrogated to the rights and remedies of that person against—
 
 - (a) the owner of any CLC ship, or the owner’s insurer, in respect of the liability incurred by that owner or that owner’s insurer under [section 345](#DLM338112) or [section 366](#DLM338165):
 - (b) any other person in respect of the pollution damage for which compensation has been paid and the rights of the International Oil Pollution Fund against any person referred to in this paragraph shall be as favourable as any right or remedy that the insurer of any person referred to in paragraph (a) would have by way of subrogation.
@@ -11297,7 +11301,7 @@ whether the direction has been given or the appointment has been made before the
 
 (5) Subject to any general or special directions given or conditions imposed by the Minister, the Authority may exercise any functions or powers so delegated to the Authority in the same manner and with the same effect as if they had been conferred on the Authority directly by this section and not by delegation.
 
-(6) Where the Authority purports to act pursuant to any delegation under this section, the Authority, shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
+(6) Where the Authority purports to act pursuant to any delegation under this section, the Authority shall, in the absence of proof to the contrary, be presumed to be acting in accordance with the terms of the delegation.
 
 (7) No such delegation shall affect or prevent the performance of any function or the exercise of any power by the Minister, nor shall any such delegation affect the responsibility of the appropriate Minister for the actions of any person acting under the delegation.
 
@@ -11669,7 +11673,7 @@ may at any reasonable time go on board any ship, or enter any building or place,
 - (a) shall not enter the dwellinghouse, marae, or building associated with a marae, specified in the warrant otherwise than in accordance with the conditions; and
 - (b) shall in all other respects comply with the conditions.
 
-(5) Subject to subsection (4), a duly authorised person exercising the powers of inspection conferred by subsection (1) may use such force in going on, into, or under, the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
+(5) Subject to subsection (4), a duly authorised person exercising the powers of inspection conferred by subsection (1) may use such force in going on, into, or under the place concerned (whether by breaking down a door or otherwise), or in breaking open anything in the place, as is reasonable in the circumstances.
 
 1957 No 87 [s 198(3)](../1957/87-summary-proceedings-act-1957.md#DLM314010); 1990 No 98 [s 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md)
 
@@ -12943,7 +12947,7 @@ The applicant shall be entitled to appear before the Maritime Appeal Authority i
 
 #### 13
 
-Except as otherwise provided by this section, the Maritime Appeal Authority may determine the Authority’s own procedure, but shall follow the rules of natural justice.
+Except as otherwise provided by this clause, the Maritime Appeal Authority may determine the Authority’s own procedure, but shall follow the rules of natural justice.
 
 <a id="DLM339545"></a>
 
@@ -13071,7 +13075,7 @@ Notwithstanding [clause 16](#DLM339547), any money received under that clause by
 
 <a id="DLM2334152"></a>
 
-#### Shipping and Seamen Amendment Act 1970 (1970 No 141) (RS Vol 4, p 828)
+#### Shipping and Seamen Amendment Act 1970 (1970 No 4) (RS Vol 4, p 828)
 
 <a id="DLM2334153"></a>
 
@@ -14674,6 +14678,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 [Maritime Transport (Limitation of Liability for Maritime Claims) Order 2015](../../../secondary-legislation/pco-drafted/2015/111-maritime-transport-limitation-of-liability-for-maritime-claims-order-2015.md#DLM6475001) (LI 2015/111)
 
