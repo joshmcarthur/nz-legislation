@@ -9,13 +9,21 @@ assent: "2015-09-04"
 
 # WorkSafe New Zealand Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/74/en/2015-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/74-worksafe-new-zealand-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/74/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 4 April 2016
 
 **Former title:** Health and Safety Reform Bill
 
 **Assent:** 4 September 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -33,6 +41,12 @@ This Act is the WorkSafe New Zealand Amendment Act 2015.
 
 (2) Any provision that has not earlier been brought into force comes into force on 1 January 2018.
 
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 4(1), (3), and (4), and 5–8 brought in force, on 4 April 2016, by the [WorkSafe New Zealand Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/12-worksafe-new-zealand-amendment-act-2015-commencement-order-2016.md#DLM6727445) (LI 2016/12).
+
+</details>
+
 <a id="DLM6565406"></a>
 
 #### 3 Principal Act
@@ -45,11 +59,11 @@ OIC LI 2016/12 2016-04-04
 
 Sections 4(1), (3), (4), and 5–8
 
-OIC 2018-01-01
+OIC LI 2017/130 2017-12-01
 
 [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001)
 
-This Act comes into force by OIC and 1 or more OICs may be made bringing different provisions into force on different dates and appointing different dates for different purposes. Any provision that has not earlier been brought into force comes into force on 1 January 2018.
+Sections 4(2), 9 & 10, Schedule
 
 <a id="DLM6565408"></a>
 
@@ -213,12 +227,20 @@ After the [Schedule](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302295), in
 >
 > (2) The transfer of information from the EPA to WorkSafe New Zealand under subclause (1) does not constitute an action that is an interference with the privacy of an individual under section 66 of the Privacy Act 1993.
 
-**Legislative history**
+**Reprints notes**
 
-2015-08-25 Divided from Health and Safety Reform Bill (Bill 192–2) as Bill 192–3E
+### 1 General
 
-2015-08-27 Third reading
+This is a reprint of the WorkSafe New Zealand Amendment Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-09-04 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[WorkSafe New Zealand Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/12-worksafe-new-zealand-amendment-act-2015-commencement-order-2016.md#DLM6727445) (LI 2016/12)
