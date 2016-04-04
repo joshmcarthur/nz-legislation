@@ -9,15 +9,15 @@ assent: "1996-07-01"
 
 # Inspector-General of Intelligence and Security Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2013-12-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/47-inspector-general-of-intelligence-and-security-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/47/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 December 2013
+**Version as at:** 4 April 2016
 
 **Assent:** 1 July 1996
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -234,6 +234,7 @@ The Inspector-General shall give written notice to the Prime Minister of all int
   that that person has or may have been adversely affected by any act, omission, practice, policy, or procedure of an intelligence and security agency:
 
 - (ba) to inquire into any complaint made by the Speaker of the House of Representatives on behalf of 1 or more members of Parliament:
+- (bb) to inquire into a request by a worker who is an employee of the New Zealand Security Intelligence Service or the Government Communications Security Bureau for a determination under [section 8(7)](../2015/70-health-and-safety-at-work-act-2015.md#DLM6544104) of the Health and Safety at Work Act 2015:
 - (c) to inquire at the request of the Minister or the Prime Minister or of the Inspector-General's own motion into any matter where it appears that a New Zealand person has been or may be adversely affected by any act, omission, practice, policy, or procedure of an intelligence and security agency:
 - (ca) to inquire at the request of the Minister or the Prime Minister or of the Inspector-General's own motion into the propriety of particular activities of an intelligence and security agency:
 - (d) without limiting paragraph (a), to review at intervals of not more than 12 months—
@@ -263,6 +264,7 @@ The Inspector-General shall give written notice to the Prime Minister of all int
 <details><summary>Amendment history</summary>
 
 - Section 11(1)(ba): inserted, on 26 September 2013, by [section 7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
+- Section 11(1)(bb): inserted, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 11(1)(c): replaced, on 26 September 2013, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 11(1)(ca): inserted, on 26 September 2013, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
 - Section 11(1)(d): replaced, on 26 September 2013, by [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/58-inspector-general-of-intelligence-and-security-amendment-act-2013.md) of the Inspector-General of Intelligence and Security Amendment Act 2013 (2013 No 58).
@@ -844,13 +846,15 @@ This is a reprint of the Inspector-General of Intelligence and Security Act 1996
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
