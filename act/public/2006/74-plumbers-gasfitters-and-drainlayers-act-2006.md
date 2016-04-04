@@ -9,9 +9,9 @@ assent: "2006-12-04"
 
 # Plumbers, Gasfitters, and Drainlayers Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2014-04-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/74-plumbers-gasfitters-and-drainlayers-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/74/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 April 2014
+**Version as at:** 4 April 2016
 
 **Assent:** 4 December 2006
 
@@ -176,7 +176,7 @@ In this Act, unless the context otherwise requires,—
 - (a) death; or
 - (b) harm that incapacitates, or is likely to incapacitate, the person suffering harm for 48 hours or more; or
 - (c) harm that incapacitates, or is likely to incapacitate, the person suffering harm due to the inhalation of carbon monoxide; or
-- (d) harm of the kinds and descriptions that are serious harm under the [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md)
+- (d) a notifiable injury or illness as defined in [section 23](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976868) of the Health and Safety at Work Act 2015
 
 **supervision**, in relation to any work, means that the work is undertaken under the control and direction of a person authorised under this Act to do the work or, in the case of [sections 19](#DLM397093), [21](#DLM397096), [22](#DLM397097), and [25](#DLM397101), a person authorised to supervise work under those sections as is sufficient to ensure—
 
@@ -188,6 +188,12 @@ In this Act, unless the context otherwise requires,—
   - (iii) in the case of gasfitting, regulations under the [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411).
 
 1976 No 69 [s 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/69-plumbers-gasfitters-and-drainlayers-act-1976.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 4 **serious harm** paragraph (d): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
+
+</details>
 
 <a id="DLM397067"></a>
 
@@ -201,7 +207,7 @@ In this Act, unless the context otherwise requires,—
   - (iii) the work of ensuring that there is adequate ventilation in relation to any gas installation:
   - (iv) the work of commissioning any gas installation and ensuring its safe operation (including, for example, the testing, setting, checking, and adjusting of safety devices, combustion conditions, and controls associated with the gas installation):
   - (v) the work of setting safety devices, combustion conditions, and controls in connection with any gas installation that are not designed to be adjusted by a consumer or gas refueller:
-  - (vi) the work of re-commissioning any gas installation if alteration or repair work has been done on the gas installation or its associated fittings to ensure its safe operation (including, for example, the testing, setting, checking, and adjusting of safety devices, combustion conditions, and controls associated with the gas installation):
+  - (vi) the work of recommissioning any gas installation if alteration or repair work has been done on the gas installation or its associated fittings to ensure its safe operation (including, for example, the testing, setting, checking, and adjusting of safety devices, combustion conditions, and controls associated with the gas installation):
 - (b) the work of fixing or unfixing any gas installation that is attached to, and forms part of, any ship, boat, caravan, vehicle, or train.
 
 (2) Despite subsection (1), **gasfitting** does not include—
@@ -1116,7 +1122,7 @@ A registered person is entitled to be issued with a practising licence under thi
 
 - (a) a person’s registration—
   - (i) in accordance with [section 60](#DLM397147) (which concerns the cancellation or suspension of an overseas qualification, certificate, registration, or licence); or
-  - (ii) in accordance with [Part 3](#DLM397181) which concerns disciplinary proceedings):
+  - (ii) in accordance with [Part 3](#DLM397181) (which concerns disciplinary proceedings):
 - (b) a person’s practising licence or provisional licence—
   - (i) in accordance with [section 56](#DLM397142) (which concerns competence); or
   - (ii) in accordance with [section 60](#DLM397147) (which concerns the cancellation or suspension of an overseas qualification, certificate, registration, or licence); or
@@ -3594,13 +3600,9 @@ Definition of **gasfitting** in [section 2(1)](../1992/124-gas-act-1992.md#DLM28
 
 > **gasfitting** has the same meaning as in section 4 of the Plumbers, Gasfitters, and Drainlayers Act 2006
 
-.
-
 [Section 17(4)(b)](../1992/124-gas-act-1992.md#DLM285763): repeal and substitute:
 
 > - (b) if the accident is discovered by any person who is authorised to do gasfitting under Part 2 of the Plumbers, Gasfitters, and Drainlayers Act 2006, that person:
-
-.
 
 [Section 54(1)(e)](../1992/124-gas-act-1992.md#DLM286529): omit “provided that nothing in this paragraph shall authorise the making of any regulation in contradiction to the provisions of the Plumbers, Gasfitters, and Drainlayers Act 1976 or any regulations made under that Act:”.
 
@@ -3644,8 +3646,6 @@ Definition of **infringement notice** in [section 2(1)](../1957/87-summary-proce
 
 > - (da) section 129 of the Plumbers, Gasfitters, and Drainlayers Act 2006; or
 
-.
-
 **Reprints notes**
 
 ### 1 General
@@ -3661,6 +3661,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Industry Training and Apprenticeships Amendment Act 2014 (2014 No 16): [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/16-industry-training-and-apprenticeships-amendment-act-2014.md)
 
