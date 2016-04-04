@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 4 December 1964
 
@@ -10967,25 +10967,27 @@ Where under [section 60H](#DLM362182) or [section 117](#DLM365398) the payment o
 
 <a id="DLM365462"></a>
 
-#### 123C Application of Health and Safety in Employment Act 1992 and Human Rights Act 1993
+#### 123C Application of Health and Safety at Work Act 2015 and Human Rights Act 1993
 
 (1) In this section, **person A** is a person—
 
 - (a) who, in accordance with his or her work test obligations or under [section 122](#DLM365432) or [section 123B](#DLM365457), is doing work as part of a job search activity; or
 - (b) who is a beneficiary and, in accordance with an employment plan or otherwise, is doing work as part of an employment-related activity or activity in the community arranged by the department.
 
-(2) The [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) apply to person A and the person providing the work that person A is doing, as if person A were the employee of the person providing the work.
+(2) The [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) and the [Human Rights Act 1993](../1993/82-human-rights-act-1993.md#DLM304211) apply to person A and the person providing the work that person A is doing, as if person A were the employee of the person providing the work.
 
 (3) Except as provided in subsection (2), nothing in this Part creates or implies an employment relationship between person A and the person providing the work.
 
 <details><summary>Amendment history</summary>
 
 - Section 123C: replaced, on 1 July 2001, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/1-social-security-amendment-act-2001.md) of the Social Security Amendment Act 2001 (2001 No 1).
+- Section 123C heading: amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 123C(1): replaced, on 26 September 2002, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/28-social-security-personal-development-and-employment-amendment-act-2002.md) of the Social Security (Personal Development and Employment) Amendment Act 2002 (2002 No 28).
 - Section 123C(1)(a): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
 - Section 123C(1)(a): amended, on 2 July 2007, by [section 14(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 123C(1)(b): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123C(1)(b): amended, on 27 September 2010, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/105-social-security-new-work-tests-incentives-and-obligations-amendment-act-2010.md) of the Social Security (New Work Tests, Incentives, and Obligations) Amendment Act 2010 (2010 No 105).
+- Section 123C(2): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 
 </details>
 
@@ -17117,6 +17119,8 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 [Social Security (Commencement of Benefits) Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/113-social-security-commencement-of-benefits-amendment-act-2015.md) (2015 No 113)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Social Assistance (Portability to Cook Islands, Niue, and Tokelau) Act 2015 (2015 No 61): Part 2 [subpart 3](../2015/61-social-assistance-portability-to-cook-islands-niue-and-tokelau-act-2015.md#DLM6222926)
 
