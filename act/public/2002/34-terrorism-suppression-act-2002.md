@@ -9,9 +9,9 @@ assent: "2002-10-17"
 
 # Terrorism Suppression Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2016-03-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/34-terrorism-suppression-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/34-terrorism-suppression-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/34/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 March 2016
+**Version as at:** 4 April 2016
 
 **Assent:** 17 October 2002
 
@@ -593,7 +593,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 - (a) possesses, uses, or manufactures unmarked plastic explosives, knowing they are unmarked; or
 - (b) imports or exports unmarked plastic explosives to or from New Zealand, knowing they are unmarked.
 
-(2) Subsection (1) does not apply in respect of unmarked plastic explosives (not being explosives to which subsection (3) applies) that were lawfully manufactured in, or imported into New Zealand before the commencement of this section and that may, subject to the [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221), be transported or possessed by—
+(2) Subsection (1) does not apply in respect of unmarked plastic explosives (not being explosives to which subsection (3) applies) that were lawfully manufactured in, or imported into New Zealand before the commencement of this section and that may, subject to the [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602), be transported or possessed by—
 
 - (a) a person who performs military or Police functions during the period that begins with the entry into force of this section and ends 15 years later; or
 - (b) any other person during the period that begins with the entry into force of this section and ends 3 years later.
@@ -610,6 +610,7 @@ SR 2001/26 [rr 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 - Section 13B: inserted, on 17 February 2004, by [section 5](../2003/106-terrorism-suppression-amendment-act-2003.md#DLM219459) of the Terrorism Suppression Amendment Act 2003 (2003 No 106).
 - Section 13B(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 13B(2): amended, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 13B(3)(a): amended, on 1 July 2011, by [section 53(1)](../2011/14-environmental-protection-authority-act-2011.md#DLM3366997) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -2108,13 +2109,13 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 #### 79 Schedule amended to refer to Bombings Convention
 
-*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275013)*.
+*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275002)*.
 
 <a id="DLM2456110"></a>
 
 #### 80 Schedule amended to refer to Financing Convention
 
-*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275013)*.
+*Amendment(s) incorporated in the [Act(s)](../1992/86-mutual-assistance-in-criminal-matters-act-1992.md#DLM275002)*.
 
 ### Amendment to Proceeds of Crime Act 1991
 
@@ -4194,6 +4195,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Radiation Safety Act 2016 (2016 No 6): [section 98](../2016/6-radiation-safety-act-2016.md#DLM6339758)
+
+Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
 
