@@ -9,9 +9,9 @@ assent: "2012-12-18"
 
 # Sale and Supply of Alcohol Act 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2012/120-sale-and-supply-of-alcohol-act-2012.md) · [Official version](https://www.legislation.govt.nz/act/public/2012/120/en/2016-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 14 April 2016
 
 **Assent:** 18 December 2012
 
@@ -295,7 +295,8 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 **permitted trading hours**, in relation to any licensed premises,—
 
 - (a) while a special licence applies to the premises, means the hours stated in the licence; and
-- (b) in any other case, means the trading hours permitted for the premises that are stated in [section 44](#DLM3339515) or [45](#DLM3339516)
+- (b) in any other case, means the trading hours permitted for the premises that are stated in [section 44](#DLM3339515) or [45](#DLM3339516); and
+- (c) in the case of an RNZRSA club to which [section 47A](#DLM6819518) applies, includes the hours specified in section 47A(2)
 
 **Police** means the New Zealand Police
 
@@ -336,6 +337,10 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 
 - (a) means an area that is designated (under [section 119](#DLM3339594) or a corresponding provision of a former licensing Act) as an area to which minors must not be admitted; and
 - (b) in relation to any licensed premises or the licensee or a manager of any licensed premises, means an area of those premises that is designated (under this Act or a former licensing Act) as an area to which minors must not be admitted
+
+**RNZRSA** means the Royal New Zealand Returned and Services’ Association that is incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md) and is registered as a charity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367)
+
+**RNZRSA club** means a club that is a member or an affiliate of RNZRSA
 
 **secretary**, in relation to a licensing trust or a community trust, means the secretary of the trust
 
@@ -384,6 +389,10 @@ This Act is the Sale and Supply of Alcohol Act 2012.
 
 - Section 5(1) **approved financial reporting standard**: repealed, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 5(1) **generally accepted accounting practice**: replaced, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
+- Section 5(1) **permitted trading hours** paragraph (b): amended, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) **permitted trading hours** paragraph (c): inserted, on 14 April 2016, by [section 4(2)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) **RNZRSA**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+- Section 5(1) **RNZRSA club**: inserted, on 14 April 2016, by [section 4(1)](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808906) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 
 </details>
 
@@ -928,11 +937,12 @@ A special licence must not be issued in circumstances where (in the opinion of t
 - (a) the premises are situated in a district where there is not in force a local alcohol policy containing an element that has the effect of stating maximum trading hours for the premises; but
 - (b) the licence has been issued subject to a condition or conditions to the effect that some more restrictive maximum trading hours must be observed.
 
-(3) This section is overridden by [sections 45A to 45G](#DLM6572701) (Rugby World Cup 2015 extended trading hours).
+(3) This section is overridden by [sections 45A to 45G](#DLM6572701) (Rugby World Cup 2015 extended trading hours) and [section 47A](#DLM6819518) (Anzac Day trading hours for licensed RNZRSA clubs).
 
 <details><summary>Amendment history</summary>
 
 - Section 44(3): inserted, on 1 September 2015, by [section 8](../2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md#DLM6569223) of the Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015 (2015 No 69).
+- Section 44(3): amended, on 14 April 2016, by [section 5](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808908) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 
 </details>
 
@@ -950,11 +960,12 @@ A special licence must not be issued in circumstances where (in the opinion of t
 - (a) the premises are situated in a district where there is in force a local alcohol policy containing an element that has the effect of stating maximum trading hours for the premises; but
 - (b) the licence has been issued subject to a condition or conditions to the effect that some more restrictive maximum trading hours must be observed.
 
-(3) This section is overridden by [sections 45A to 45G](#DLM6572701) (Rugby World Cup 2015 extended trading hours).
+(3) This section is overridden by [sections 45A to 45G](#DLM6572701) (Rugby World Cup 2015 extended trading hours) and [section 47A](#DLM6819518) (Anzac Day trading hours for licensed RNZRSA clubs).
 
 <details><summary>Amendment history</summary>
 
 - Section 45(3): inserted, on 1 September 2015, by [section 9](../2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md#DLM6569224) of the Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015 (2015 No 69).
+- Section 45(3): amended, on 14 April 2016, by [section 6](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808909) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
 
 </details>
 
@@ -1251,6 +1262,30 @@ The premises are on-licence premises used mainly or only for the sale, supply, o
   - (ii) more than an hour after he or she finishes eating a meal.
 
 (4) Subsection (1) is subject to [section 173](../2003/51-gambling-act-2003.md#DLM209352) of the Gambling Act 2003.
+
+<a id="DLM6819518"></a>
+
+#### 47A Anzac Day trading hours for licensed RNZRSA clubs
+
+(1) This section applies to licensed premises if—
+
+- (a) the premises houses an RNZRSA club; and
+- (b) the club holds a club licence for the premises.
+
+(2) Despite anything in [section 44](#DLM3339515) or [45](#DLM3339516), the permitted trading hours for any licensed premises to which this section applies include the hours from 4 am to 1 pm on Anzac Day.
+
+(3) Any one-way door restriction applicable to the premises does not operate during the hours specified in subsection (2).
+
+(4) An RNZRSA club’s use of land at its licensed premises during the hours specified in subsection (2) must be treated as not contravening [section 9](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 if—
+
+- (a) this section applies to the premises; and
+- (b) the use would comply with [section 9](../1991/69-resource-management-act-1991.md#DLM231918) of the Resource Management Act 1991 if it occurred during any other permitted trading hours.
+
+<details><summary>Amendment history</summary>
+
+- Section 47A: inserted, on 14 April 2016, by [section 7](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6808910) of the Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016 (2016 No 15).
+
+</details>
 
 <a id="DLM3339520"></a>
 
@@ -7643,6 +7678,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Sale and Supply of Alcohol (Anzac Day Trading Hours for Licensed RNZRSA Clubs) Amendment Act 2016](../2016/15-sale-and-supply-of-alcohol-anzac-day-trading-hours-for-licensed-rnzrsa-clubs.md#DLM6681611) (2016 No 15)
 
 [Sale and Supply of Alcohol (Rugby World Cup 2015 Extended Trading Hours) Amendment Act 2015](../2015/69-sale-and-supply-of-alcohol-rugby-world-cup-2015-extended-trading-hours.md#DLM6559200) (2015 No 69)
 
