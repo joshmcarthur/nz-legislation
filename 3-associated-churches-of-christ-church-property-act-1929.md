@@ -9,9 +9,19 @@ assent: "1929-09-28"
 
 # Associated Churches of Christ Church Property Act 1929
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/private/1929/3/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/private/1929/3-associated-churches-of-christ-church-property-act-1929.md) · [Official version](https://www.legislation.govt.nz/act/private/1929/3/en/2016-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 14 April 2016
 
 **Assent:** 28 September 1929
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+<details><summary>Amendment history</summary>
+
+- Associated Churches of Christ Church Property Act 1929: repealed, on 14 April 2016, by [section 10](../2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md#DLM6547227) of the Christian Churches New Zealand Property Trust Board Empowering Act 2016 (2016 No 1 (P)).
+
+</details>
 
 An Act to vest in the Board of Trustees hereinafter mentioned the Freehold and Leasehold Lands belonging to certain of the Churches known as the Associated Churches of Christ in New Zealand, the said Lands and the Churches to which they belong being set forth and described in Schedule [1](#DLM96045) hereto; to vest in the said Board the Church Property described in Schedule [2](#DLM96047) hereto, and to provide a Simple Form of Procedure whereby any others of the said Associated Churches of Christ may vest their Freehold or Leasehold Properties in the said Board, subject to the Trusts, Powers, and Authorities hereinafter defined and set forth; also to rescind all other Trusts existing in respect of or relating to the Property of any of the said Associated Churches of Christ now or hereafter vested in the said Board, and to set forth the Trusts, Powers, and Authorities upon and subject to which all Church Properties hereby or hereafter to be vested in the said Board shall be held and managed; also to define and set forth the Powers and Authorities of the said Board with relation to certain Funds of the said Associated Churches of Christ now or hereafter vested in the said Board and the Trusts relating thereto, and also to validate the Transfer or Conveyance to the said Board of all Properties hitherto transferred or conveyed to the same.
 
@@ -315,10 +325,24 @@ Nothing in this Act shall be taken to affect any lien or mortgage, or any convey
 
 ### 1
 
-![Image](3-associated-churches-of-christ-church-property-act-1929/act_nzl_pri.1929_003_end_sch.third_frm.1_gph.22_v1.jpg) In the matter of the Associated Churches of Christ Church Property Act 1929. I, A B, of , in the Dominion of New Zealand, do hereby solemnly and sincerely declare as follows:— 1. At a meeting of the members of the Church of Christ at in the said Dominion, duly convened in accordance with section 5 of the above-mentioned Act, I was elected Chairman of such meeting. 2. At the said meeting the following motion was duly proposed and seconded respectively by two of the members present:— That the real property belonging to this Church be vested in the Associated Churches of Christ Church Extension and Property Trust Board under the provisions of the above-mentioned Act. 3.That the said motion was put by me to the vote of the members of the said Church present at the said meeting, and was carried by the vote of not less than two-thirds of the members present and voting at the said meeting. 4. That the real property affected by the aforesaid resolution is as follows:— Nature of Tenure (Fee-simple, Leasehold, &c)AreaSituationDescription (Section Numbers, &c )Title ReferenceEncumbrances (Leases, if any) And I make this solemn declaration conscientiously believing the same to be true, and by virtue of the Justices of the Peace Act 1927. Declared at , this day of , 19 , before me—
+![form 1](3-associated-churches-of-christ-church-property-act-1929/act_nzl_pri.1929_003_end_sch.third_frm.1_gph.22_v1.jpg) In the matter of the Associated Churches of Christ Church Property Act 1929. I, A B, of , in the Dominion of New Zealand, do hereby solemnly and sincerely declare as follows:— 1. At a meeting of the members of the Church of Christ at in the said Dominion, duly convened in accordance with section 5 of the above-mentioned Act, I was elected Chairman of such meeting. 2. At the said meeting the following motion was duly proposed and seconded respectively by two of the members present:— That the real property belonging to this Church be vested in the Associated Churches of Christ Church Extension and Property Trust Board under the provisions of the above-mentioned Act. 3.That the said motion was put by me to the vote of the members of the said Church present at the said meeting, and was carried by the vote of not less than two-thirds of the members present and voting at the said meeting. 4. That the real property affected by the aforesaid resolution is as follows:— Nature of Tenure (Fee-simple, Leasehold, &c)AreaSituationDescription (Section Numbers, &c )Title ReferenceEncumbrances (Leases, if any) And I make this solemn declaration conscientiously believing the same to be true, and by virtue of the Justices of the Peace Act 1927. Declared at , this day of , 19 , before me—
 
 <a id="DLM96052"></a>
 
 ### 2
 
-![Image](3-associated-churches-of-christ-church-property-act-1929/act_nzl_pri.1929_003_end_sch.third_frm.2_gph.25_v1.jpg) In the matter of the Associated Churches of Christ Church Property Act 1929. I HEREBY certify that the Church of Christ at has applied to the Associated Churches of Christ Church Extension and Property Trust Board to accept the trusteeship of the undermentioned lands, and that at a meeting of the said Board held at on the day of it was decided to accept the trusteeship thereof under the provisions of the above-mentioned Act. I have therefore to request you to take the necessary steps to vest the said lands in the said Board as provided by the said Act. Nature of Tenure (Fee-simple, Leasehold, &c)AreaSituationDescription (Section Numbers, &c )Title ReferenceEncumbrances (Leases, if any)
+![form 2](3-associated-churches-of-christ-church-property-act-1929/act_nzl_pri.1929_003_end_sch.third_frm.2_gph.25_v1.jpg) In the matter of the Associated Churches of Christ Church Property Act 1929. I HEREBY certify that the Church of Christ at has applied to the Associated Churches of Christ Church Extension and Property Trust Board to accept the trusteeship of the undermentioned lands, and that at a meeting of the said Board held at on the day of it was decided to accept the trusteeship thereof under the provisions of the above-mentioned Act. I have therefore to request you to take the necessary steps to vest the said lands in the said Board as provided by the said Act. Nature of Tenure (Fee-simple, Leasehold, &c)AreaSituationDescription (Section Numbers, &c )Title ReferenceEncumbrances (Leases, if any)
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Associated Churches of Christ Church Property Act 1929 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Christian Churches New Zealand Property Trust Board Empowering Act 2016 (2016 No 1 (P)): [section 10](../2016/1-christian-churches-new-zealand-property-trust-board-empowering-act-2016.md#DLM6547227)
