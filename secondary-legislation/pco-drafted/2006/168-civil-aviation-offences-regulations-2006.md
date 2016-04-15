@@ -10,9 +10,9 @@ gazetted: "2006-06-29"
 
 # Civil Aviation (Offences) Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2016-02-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/168-civil-aviation-offences-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/168/en/2016-04-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 February 2016
+**Version as at:** 15 April 2016
 
 Dame Sian Elias, Administrator of the Government
 
@@ -283,61 +283,68 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | **Part 61** | **Pilot licences and ratings** |  |  |  |  |
 | Rule 61.5(a) | Pilot of New Zealand registered aircraft operating in New Zealand must hold prescribed pilot licence. | 10,000 |  | 2,000 |  |
 | Rule 61.5(b) | Pilot of New Zealand registered aircraft operating outside New Zealand must hold prescribed pilot licence. | 10,000 |  | 2,000 |  |
-| Rule 61.5(c) | Pilot of foreign registered aircraft operating in New Zealand must hold prescribed pilot licence. | 10,000 |  | 2,000 |  |
-| Rule 61.5(d) | Pilot of New Zealand registered aircraft, or foreign registered aircraft operating in New Zealand, must hold prescribed current type rating for the aircraft. | 5,000 |  | 1,000 |  |
-| Rule 61.5(j) | Pilot of New Zealand registered aircraft, or foreign registered aircraft in New Zealand, operating under IFR, must hold prescribed current instrument rating. | 5,000 |  | 1,000 |  |
+| Rule 61.5(c) | Pilot of foreign aircraft operating in New Zealand must hold prescribed pilot licence. | 10,000 |  | 2,000 |  |
+| Rule 61.5(d) | Pilot of New Zealand registered aircraft, or foreign aircraft operating in New Zealand, must hold prescribed current type rating for aircraft. | 5,000 |  | 1,000 |  |
+| Rule 61.5(j) | Pilot of New Zealand registered aircraft, or foreign aircraft in New Zealand, operating under IFR, must hold prescribed current instrument rating. | 5,000 |  | 1,000 |  |
 | Rule 61.5(k) | Person exercising privileges of flight instructor must hold appropriate current flight instructor rating. | 5,000 |  | 1,000 |  |
 | Rule 61.5(1) | Person exercising privileges of flight examiner must hold appropriate current flight examiner rating. | 5,000 |  | 1,000 |  |
-| Rule 61.19(a) | Person may not perform a prescribed act of unauthorised conduct in relation to a written examination. | 5,000 |  | 1,000 |  |
+| Rule 61.19(a) | Person must not perform prescribed act of unauthorised conduct in relation to written examination. | 5,000 |  | 1,000 |  |
 | Rule 61.25(b) | Dual flight instruction or flight testing must be carried out in aircraft equipped with prescribed controls, instruments, safety harness, and equipment. | 5,000 | 30,000 | 1,000 | 6,000 |
 | Rule 61.25(c) | Responsibilities of pilot when accumulating instrument flight experience in VMC toward required instrument flight time. | 5,000 |  | 1,000 |  |
 | Rule 61.25(d) | Responsibilities of pilot when accumulating instrument flight experience in IMC toward required instrument flight time. | 5,000 |  | 1,000 |  |
 | Rule 61.27 | Responsibility of flight examiner to be pilot-in-command in prescribed circumstances. | 2,500 |  | 1,000 |  |
-| Rule 61.29 | Responsibility of pilot to maintain accurate logbook with the prescribed information and in the prescribed manner. | 2,500 |  | 500 |  |
-| Rule 61.35(a) | Person may not exercise privileges of pilot licence unless person holds prescribed medical certificate and complies with conditions, restrictions, and endorsements on medical certificate. | 5,000 |  | 1,000 |  |
-| Rule 61.35(b) | Person may not exercise privileges of validation permit unless person holds prescribed medical certificate and complies with conditions, restrictions, and limitations on medical certificate. | 5,000 |  | 1,000 |  |
+| Rule 61.29 | Responsibility of pilot to maintain accurate logbook with prescribed information and in prescribed manner. | 2,500 |  | 500 |  |
+| Rule 61.35(a) | Person must not exercise privileges of pilot licence other than recreational pilot licence unless person holds prescribed medical certificate and complies with conditions, restrictions, and endorsements on medical certificate. | 5,000 |  | 1,000 |  |
+| Rule 61.35(b) | Person must not exercise privileges of recreational pilot licence unless person holds prescribed medical certificate and complies with conditions, restrictions, and endorsements on medical certificate. | 5,000 |  | 1,000 |  |
+| Rule 61.35(c) | Person must not exercise privileges of validation permit unless person holds prescribed medical certificate and complies with conditions, restrictions, and endorsements on medical certificate. | 5,000 |  | 1,000 |  |
 | Rule 61.37(a) | Recent flight experience requirements for airline transport pilot. | 5,000 |  | 1,000 |  |
-| Rule 61.37(b) | Recent flight experience requirements for senior commercial pilot, commercial pilot, private pilot—day flight. | 5,000 |  | 1,000 |  |
-| Rule 61.37(c) | Recent flight experience requirements for senior commercial pilot, commercial pilot, private pilot—night flight. | 5,000 |  | 1,000 |  |
+| Rule 61.37(b) | Recent flight experience requirements for commercial pilot (aeroplane or helicopter), recreational pilot, private pilot—day flight. | 5,000 |  | 1,000 |  |
+| Rule 61.37(c) | Recent flight experience requirements for commercial pilot, private pilot—night flight. | 5,000 |  | 1,000 |  |
+| Rule 61.37(ca) | Recent flight experience requirements for commercial pilot (balloon). | 5,000 |  | 1,000 |  |
 | Rule 61.37(h) | Flight instructor must meet recent flight experience requirements before giving flight instructions. | 5,000 |  | 1,000 |  |
 | Rule 61.37(i) | Prescribed requirements for pilot who has not met biennial flight review requirements for 5 years or more. | 5,000 |  | 1,000 |  |
-| Rule 61.39(a) | Pilot may not exercise privileges of licence without biennial flight review. | 10,000 |  | 2,000 |  |
+| Rule 61.39(a) | Pilot must not exercise privileges of licence without biennial flight review. | 10,000 |  | 2,000 |  |
 | Rule 61.43(c) | Holder of licence or rating must take prescribed examination or test when required by Director. | 2,500 |  | 500 |  |
-| Rule 61.103(a) | Person who does not hold a current pilot licence may not manipulate the controls of an aircraft unless prescribed requirements are met. | 10,000 |  | 2,000 |  |
-| Rule 61.105 | Person who does not hold current pilot licence may not fly aircraft solo unless prescribed requirements are met. | 10,000 |  | 2,000 |  |
-| Rule 61.105(b) | Responsibilities of flight instructor who authorises a pilot for solo flight. | 5,000 |  | 1,000 |  |
-| Rule 61.107 | Person who does not hold a current pilot licence may not act as pilot-in-command of an aircraft in prescribed circumstances. | 10,000 |  | 2,000 |  |
-| Rule 61.155(b) | Holder of private pilot licence may not act as pilot-in-command or co-pilot in prescribed circumstances. | 5,000 |  | 1,000 |  |
+| Rule 61.103(a) | Person who does not hold current pilot licence must not manipulate controls of an aircraft unless prescribed requirements are met. | 10,000 |  | 2,000 |  |
+| Rule 61.105(a) | Person who does not hold current pilot licence must not fly aircraft solo unless prescribed requirements are met. | 10,000 |  | 2,000 |  |
+| Rule 61.105(b) | Flight instructor who authorises pilot for solo flight must monitor actions of pilot during solo flight. | 5,000 |  | 1,000 |  |
+| Rule 61.107(a) | Person who does not hold current pilot licence must not act as pilot-in-command of aircraft in prescribed circumstances. | 10,000 |  | 2,000 |  |
+| Rule 61.107(b) | Person who holds medical certificate under rule 61.105(a)(2)(ii) must not act as pilot-in-command of aircraft in prescribed circumstances. | 10,000 |  | 2,000 |  |
+| Rule 61.155(b) | Holder of private pilot licence must not act as pilot-in-command or co-pilot in prescribed circumstances. | 5,000 |  | 1,000 |  |
 | Rule 61.157 | Responsibilities of private pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
-| Rule 61.205(b) | Holder of commercial or senior commercial pilot licence may not act as pilot-in-command or co-pilot of aircraft at night unless prescribed requirements have been met. | 5,000 |  | 1,000 |  |
-| Rule 61.207 | Responsibilities of commercial and senior commercial pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
+| Rule 61.205(b) | Holder of commercial pilot licence must not act as pilot-in-command or co-pilot of aircraft at night unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.207 | Responsibilities of commercial pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
 | Rule 61.257 | Responsibilities of airline transport pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
-| Rule 61.305(c) | Holder of Category E flight instructor rating may not instruct in top-dressing or spraying unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(f) | Holder of Category D flight instructor rating may not give instrument flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(g) | Holder of Category D flight instructor rating may not instruct at night, in multi-engined aircraft, or in instrument flight unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(j) | Holder of Category C flight instructor rating may not exercise Category C flight instructor privileges for first 6 months or 100 hours of instructional flying unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(k) | Holder of Category C flight instructor rating may not give instrument flight instruction under prescribed conditions unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(l) | Holder of Category C flight instructor rating may not instruct at night, in multi-engined aircraft, or in aeroplane spinning or aerobatics unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(p) | Holder of Category B flight instructor rating may not instruct at night, in multi-engined aircraft, or in aeroplane spinning or aerobatics unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(s) | Holder of Category A flight instructor rating may not give instrument flight instruction under prescribed conditions unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.305(t) | Holder of Category A flight instructor rating may not instruct in multi-engined aircraft unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.307(a) | Holder of Category E flight instructor rating may not give agricultural flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.307(b) | Holder of Category D flight instructor rating may not give instrument flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.307(c) | Holder of Category D, C, B or A flight instructor rating may not give IFR cross-country navigation instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.307(d) | Holder of Category C or B flight instructor rating may not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.307(e) | Holder of Category A flight instructor rating may not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.357(b) | Holder of a recreational pilot licence may not act as pilot-in-command or co-pilot in prescribed circumstances. | 5,000 |  | 1,000 |  |
-| Rule 61.359 | Holder of recreational pilot licence must not exercise privileges of licence if licence holder is aware of or suspects change in medical condition. | 5,000 |  | 1,000 |  |
+| Rule 61.305(b) | Holder of Category E flight instructor rating must not exercise specified privileges unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(f) | Holder of Category D flight instructor rating must not give instrument flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(g) | Holder of Category D flight instructor rating must not instruct at night, in multi-engined aircraft, or in instrument flight unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(j) | Holder of Category C flight instructor rating must not exercise Category C flight instructor privileges for first 6 months or 100 hours of instructional flying unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(k) | Holder of Category C flight instructor rating must not give instrument flight instruction under prescribed conditions unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(l) | Holder of Category C flight instructor rating must not instruct at night, in multi-engined aircraft, or in aeroplane spinning or aerobatics unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(p) | Holder of Category B flight instructor rating must not instruct at night, in multi-engined aircraft, or in aeroplane spinning or aerobatics unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(s) | Holder of Category A flight instructor rating must not give instrument flight instruction under prescribed conditions unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.305(t) | Holder of Category A flight instructor rating must not instruct in multi-engined aircraft unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.307(a) | Holder of Category E flight instructor rating must not give agricultural flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.307(b) | Holder of Category D flight instructor rating must not give instrument flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.307(c) | Holder of Category A, B, C, or D flight instructor rating must not give IFR cross-country navigation instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.307(d) | Holder of Category B or C flight instructor rating must not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.307(e) | Holder of Category A or E flight instructor rating must not give flight instruction unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.357(b) | Holder of recreational pilot licence must not act as pilot-in-command or co-pilot in prescribed circumstances. | 5,000 |  | 1,000 |  |
+| Rule 61.359 | Holder of recreational pilot licence must not exercise privileges of licence if licence holder is aware of or has reasonable grounds to suspect change in medical condition. | 5,000 |  | 1,000 |  |
 | Rule 61.361 | Responsibility of recreational pilot licence holder: complying with prescribed currency requirements. | 5,000 |  | 1,000 |  |
-| Rule 61.557(a) | Holder of aerobatic flight rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.607(a) | Holder of glider tow rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.657(a) | Holder of parachute drop rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.705(b) | Holder of Grade 2 agricultural rating may not act as pilot-in-command of aircraft on agricultural aircraft operations that create hazard to third parties. | 5,000 |  | 1,000 |  |
-| Rule 61.707(a) | Holder of agricultural rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.707(c) | Holder of Grade 1 agricultural rating may not act as pilot-in-command of aircraft on agricultural aircraft operations that create hazard to third parties unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.757(a) | Holder of pilot chemical rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.807(a) | Holder of instrument rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
-| Rule 61.907(a) | Holder of flight examiner rating may not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.557(a) | Holder of aerobatic flight rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.607(a) | Holder of glider tow rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.657(a) | Holder of parachute-drop rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.705(b) | Holder of Grade 2 agricultural rating must not act as pilot-in-command of aircraft performing agricultural aircraft operation if, under Part 137, there is third party risk. | 5,000 |  | 1,000 |  |
+| Rule 61.707(a) | Holder of agricultural rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.707(c) | Holder of Grade 1 agricultural rating must not act as pilot-in-command of aircraft performing agricultural aircraft operation if, under Part 137, there is third party risk, unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.707(d) | Holder of an agricultural rating must not dispense an agricultural chemical without meeting prescribed requirements. | 5,000 |  | 1,000 |  |
+| Rule 61.717(a) | Holder of an aerial topdressing rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.727(a) | Holder of an aerial spraying rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.737(a) | Holder of an aerial Vertebrate Toxic Agent (VTA) rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.757(a) | Holder of pilot chemical rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.807(a) | Holder of instrument rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
+| Rule 61.907(a) | Holder of flight examiner rating must not exercise privileges of that rating unless prescribed requirements are met. | 5,000 |  | 1,000 |  |
 | **Part 63** | **Flight engineer licences and ratings** |  |  |  |  |
 | Rule 63.3(a), (b), and (c) | Person acting as flight engineer must hold prescribed licence. | 5,000 |  |  |  |
 | Rule 63.3(d) | Person acting as flight engineer must hold prescribed aircraft type rating. | 2,500 |  | 1,000 |  |
@@ -522,7 +529,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 91.413(c) | Responsibilities of pilot-in-command of aircraft operating under IFR: limitations on aircraft operating below DA, DH, or MDA. | 5,000 |  |  |  |
 | Rule 91.413(d) | Pilot-in-command of aircraft operating under IFR may not land aircraft when flight visibility less than prescribed. | 5,000 |  |  |  |
 | Rule 91.413(e) | Responsibilities of pilot-in-command of aircraft operating under IFR: circumstances when missed approach procedures must be executed. | 5,000 |  |  |  |
-| Rule 91.413(f) | Pilot-in-command may not take off under IFR unless weather conditions at or above prescribed minima. | 5,000 |  |  |  |
+| Rule 91.413(f) | Pilot-in-command may not take-off under IFR unless weather conditions at or above prescribed minima. | 5,000 |  |  |  |
 | Rule 91.415(a) | Responsibilities of aircraft operator: flight crew and instrumentation for Category 2 or 3 precision approach. | 5,000 | 30,000 |  |  |
 | Rule 91.415(b) | Responsibilities of aircraft operator: equipment installation for Category 2 or 3 precision approach. | 5,000 | 30,000 |  |  |
 | Rule 91.415(d) | Responsibilities of pilot performing Category 2 or 3 precision approach requiring use of a DH. | 5,000 |  | 2,000 |  |
@@ -789,7 +796,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 105.109(b) | Person authorised to supervise descent of student parachutist must inspect equipment worn by student in prescribed manner. | 5,000 |  | 2,000 |  |
 | Rule 105.109(c) | Tandem master must inspect equipment worn by tandem rider in prescribed manner. | 5,000 |  | 2,000 |  |
 | Rule 105.111(a) | Responsibilities of owner of emergency or reserve parachute assembly to maintain assembly packing record card. | 1,250 | 7,500 | 500 | 3,000 |
-| Rule 105.111(b) | Responsibilities of owner of student parachutist or tandem parachute assembly to maintain permanent record of assembly in specified format. | 1,250 | 7,500 | 500 | 3,000 |
+| Rule 105.111(b) | Responsibilities of owner of student parachutist parachute or tandem parachute assembly to maintain permanent record of assembly in specified format. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 105.111(c) | Responsibilities of owner or user of emergency or reserve parachute assembly to make prescribed records available to Director. | 1,250 | 7,500 | 500 | 3,000 |
 | **Part 106** | **Hang gliders—operating rules** |  |  |  |  |
 | Rule 106.5 | Responsibilities of hang glider pilot to comply with hang glider pilot requirements. | 2,500 |  | 1,000 |  |
@@ -847,7 +854,7 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 115.215 | Holder of an adventure aviation operator certificate must ensure that a person does not manipulate the flight controls of an aircraft performing an adventure aviation operation except as prescribed. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.217(a) | Person performing an adventure aviation operation must not operate an aircraft over water if flight distance to shore is more than the gliding distance for the aircraft. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.217(b) | Person performing an adventure aviation operation in a hot air balloon must not plan to operate the balloon over any lake or sea and must equip the balloon with prescribed safety equipment in prescribed circumstances. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 115.217(c) | Person performing an adventure aviation operation in an amphibious aircraft must not take off from, or land on, water unless aircraft is equipped with prescribed safety equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
+| Rule 115.217(c) | Person performing an adventure aviation operation in an amphibious aircraft must not take-off from, or land on, water unless aircraft is equipped with prescribed safety equipment. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.219(a) | Holder of an adventure aviation operator certificate must not conduct an adventure aviation operation using an aerodrome, landing area, or launch site unless prescribed requirements are met. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.219(b) | Holder of an adventure aviation operator certificate must ensure that any heliport used in its adventure aviation operations meets applicable prescribed requirements. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 115.219(c) | Holder of an adventure aviation operator certificate (except a person performing an aviation adventure operation in a hot air balloon) must maintain a register containing prescribed information if an aircraft is operated from an aerodrome, landing area, or launch site that is not promulgated in AIPNZ. | 2,500 | 15,000 | 1,000 | 6,000 |
@@ -958,7 +965,6 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 | Rule 119.165(a)(3) | Responsibilities of air operator certificate holder to provide Director with copy of amendments to exposition. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 119.165(a)(4) | Responsibilities of air operator certificate holder to amend exposition as Director considers necessary. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 119.165(b) | Certificate holder must obtain approval of Director to specified changes in organisation. | 5,000 | 30,000 | 2,000 | 12,000 |
-| Rule 119.165(c) | Responsibilities of general aviation air operator certificate holder: changes requiring organisational management system. | 2,500 | 15,000 | 1,000 | 6,000 |
 | Rule 119.165(e) | Responsibilities of air operator certificate holder to comply with prescribed conditions relating to changes to organisation. | 5,000 | 30,000 | 2,000 | 12,000 |
 | Rule 119.165(f) | Holder of air operator certificate must forward certificate to Director for amendment when required. | 1,250 | 7,500 | 500 | 3,000 |
 | Rule 119.167 | Holder of air operator certificate must make revisions to maintenance programme when requested by Director. | 5,000 | 30,000 |  |  |
@@ -1845,6 +1851,8 @@ The Civil Aviation (Offences) Regulations 1997 (SR 1997/56) are revoked.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 15 April 2016, by [regulation 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/46-civil-aviation-offences-amendment-regulations-2016.md) of the Civil Aviation (Offences) Amendment Regulations 2016 (LI 2016/46).
+- Schedule 1: amended, on 15 April 2016, by [regulation 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/46-civil-aviation-offences-amendment-regulations-2016.md) of the Civil Aviation (Offences) Amendment Regulations 2016 (LI 2016/46).
 - Schedule 1: amended, on 1 February 2016, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/308-civil-aviation-offences-amendment-regulations-no-2-2015.md) of the Civil Aviation (Offences) Amendment Regulations (No 2) 2015 (LI 2015/308).
 - Schedule 1: amended, on 10 December 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/258-civil-aviation-offences-amendment-regulations-2015.md) of the Civil Aviation (Offences) Amendment Regulations 2015 (LI 2015/258).
 - Schedule 1: amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -2140,6 +2148,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Civil Aviation (Offences) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/46-civil-aviation-offences-amendment-regulations-2016.md) (LI 2016/46)
 
 [Civil Aviation (Offences) Amendment Regulations (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/308-civil-aviation-offences-amendment-regulations-no-2-2015.md) (LI 2015/308)
 
