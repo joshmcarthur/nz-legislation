@@ -10,7 +10,9 @@ gazetted: "2013-09-26"
 
 # Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/396/en/2013-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/396/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,18 @@ Jerry Mateparae, Governor-General
 At Wellington this 23rd day of September 2013
 
 Present:<br>Hon Bill English presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by Land Information New Zealand.
+
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013: revoked, on 19 April 2016, by [section 146(2)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -147,8 +161,6 @@ While this order is in force, [section 14(2)](../../../act/public/1998/69-rating
 
 > - (aa) must be assessed using the modified method; and
 
-.
-
 <a id="DLM5608446"></a>
 
 #### 8 Modification of section 16 of Act
@@ -156,8 +168,6 @@ While this order is in force, [section 14(2)](../../../act/public/1998/69-rating
 (1) While this order is in force, [section 16(3)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427631) of the Act applies as if the following were inserted after paragraph (a):
 
 > - (aa) must be assessed using the modified method; and
-
-.
 
 (2) While this order is in force, for any financial year for which the Christchurch City Council has decided to apply option 2 in [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) of the Canterbury Earthquake (Rating) Order 2012, [section 16(5)](../../../act/public/1998/69-rating-valuations-act-1998.md#DLM427631) of the Act applies as if “financial year” were replaced by “month”.
 
@@ -197,8 +207,6 @@ While this order is in force, [regulation 3](../1998/177-rating-valuations-regul
 
 > - (e) a guideline to the objection rights and procedures under sections 32 to 36 of the Act and these regulations, as modified by the Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013:
 
-.
-
 <a id="DLM5608452"></a>
 
 #### 13 Modification of regulation 7 of regulations
@@ -206,8 +214,6 @@ While this order is in force, [regulation 3](../1998/177-rating-valuations-regul
 While this order is in force, [regulation 7](../1998/177-rating-valuations-regulations-1998.md#DLM251956) of the regulations applies as if paragraph (c) were replaced by the following:
 
 > - (c) the reason for the objection, which must be a reason other than that the value was assessed in accordance with the modified method:
-
-.
 
 <a id="DLM5608453"></a>
 
@@ -381,7 +387,7 @@ While this order is in force, Appendix G.4 applies as if it were replaced by the
 > - (ii) must take reasonable steps to validate the basis on which such inferences are made by further analysis and inquiry:
 > - (iii) need do no more analysis or inquiry than would be done in an unmodified valuation in establishing how items such as chattels, plant, machinery, or shares are included in a sale price.
 >
-> ![Image](396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013/cerachartv3.jpg)
+> ![flowchart](396-canterbury-earthquake-rating-valuations-actchristchurch-city-council-order-2013/cerachartv3.jpg)
 
 <a id="DLM5608479"></a>
 
@@ -402,12 +408,6 @@ The [Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) O
 #### 27 Revocation of this order
 
 This order is revoked on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
-
-2016-04-20
-
-[Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013](#DLM5608400)
-
-refer to section 93(2) of the Canterbury Earthquake Recovery Act 2011
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -506,4 +506,20 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 
 Date of notification in *Gazette*: 26 September 2013.
 
-This order is administered by Land Information New Zealand.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Rating Valuations Act—Christchurch City Council) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 146(2)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355)
