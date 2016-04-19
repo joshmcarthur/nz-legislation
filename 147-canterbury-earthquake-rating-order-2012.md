@@ -10,9 +10,9 @@ gazetted: "2012-06-21"
 
 # Canterbury Earthquake (Rating) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/147/en/2016-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/147-canterbury-earthquake-rating-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/147/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2016
+**Version as at:** 19 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -30,7 +30,7 @@ This order is administered by the Department of Internal Affairs.
 
 <details><summary>Amendment history</summary>
 
-- Canterbury Earthquake (Rating) Order 2012: revoked, on 31 March 2016, by [clause 3](#DLM4502949), and continued, on and from 19 April 2016, by [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Canterbury Earthquake (Rating) Order 2012: revoked, on 31 March 2016, by clause 3, and continued, on and from 19 April 2016, by [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
 
 </details>
 
@@ -55,13 +55,19 @@ This order comes into force on 1 July 2012.
 
 <a id="DLM4502949"></a>
 
-#### 3 Expiry
+#### 3 Revocation of this order
 
-This order expires, and is revoked, on 31 March 2016.
+This order is revoked on 1 July 2018.
 
-2016-03-31
+2018-07-01
 
 [Canterbury Earthquake (Rating) Order 2012](#DLM4502943)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 19 April 2016, by [section 147(1)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 <a id="DLM4502950"></a>
 
@@ -167,18 +173,6 @@ The [2011 order](https://github.com/joshmcarthur/nz-legislation/blob/guide/secon
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM4502970"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order allows the Christchurch City Council to reassess rates during the year rather than only at the start of the year. The reason is to allow rates in Christchurch city to reflect building, demolition, and subdivision since the Canterbury earthquakes.
-
-The order comes into force on 1 July 2012.
-
-The order is expressed to expire on 31 March 2016.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 June 2012.
@@ -201,4 +195,4 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
 
-Canterbury Earthquake (Rating) Order 2012 (SR 2012/147): [clause 3](#DLM4502949)
+Canterbury Earthquake (Rating) Order 2012 (SR 2012/147): clause 3
