@@ -10,7 +10,9 @@ gazetted: "2013-03-07"
 
 # Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/33/en/2013-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/33-canterbury-earthquake-local-government-act-2002retaining-walls-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/33/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 4th day of March 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Department of Internal Affairs.
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -41,15 +49,21 @@ This order comes into force on the 28th day after the date of its notification i
 
 <a id="DLM5031906"></a>
 
-#### 3 Expiry
+#### 3 Revocation of this order
 
-This order expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+This order is revoked on the close of 30 June 2021.
 
-2016-04-20
+2021-07-01
 
 [Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013](#DLM5031900)
 
-See section 93 of the Canterbury Earthquake Recovery Act 2011, Expiry and revocations (PCO No 15060)
+clause 3 replaced and amends note changed to reflect new date
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 <a id="DLM5031907"></a>
 
@@ -71,7 +85,11 @@ In this order, unless the context otherwise requires, **Act** means the [Local G
 
 > (1A) The Christchurch City Council may construct works on or under private land or under a building on private land that it considers necessary for the support and stability of public land or public infrastructure by means of retaining walls.
 >
-> (1B) In subsection (1A),—
+> (1B) In this subsection and in subsections (1A) and (4A),—
+>
+> **greater Christchurch** has the same meaning as in section 4 of the Greater Christchurch Regeneration Act 2016
+>
+> **private land** means private land situated within greater Christchurch
 >
 > **public infrastructure** means community infrastructure or network infrastructure
 >
@@ -90,28 +108,32 @@ In this order, unless the context otherwise requires, **Act** means the [Local G
 
 (4) While this order is in force, [section 181(5)](../../../act/public/2002/84-local-government-act-2002.md#DLM173463) of the Act must be read as if “or subsection (4A)” were inserted after “subsection (4)”.
 
+<details><summary>Amendment history</summary>
+
+- Clause 6(1): amended, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
+
 Michael Webster, <br>for Clerk of the Executive Council.
 
-<a id="DLM5031916"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This Order in Council, which comes into force on the 28th day after the date of its notification in the *Gazette* and expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), modifies the operation of [section 181](../../../act/public/2002/84-local-government-act-2002.md#DLM173463) of the Local Government Act 2002 (the **Act**).
-
-The modifications relate to retaining walls. The Canterbury earthquakes caused extensive damage to many of the estimated 2 596 retaining walls owned or constructed by the Christchurch City Council. Some of the damaged retaining walls have moved or blocked underground services such as wastewater and water supply. Others have impeded vehicle access or access to private properties. There are ongoing risks to public safety until repair or replacement of the damaged retaining walls is carried out.
-
-[Section 181](../../../act/public/2002/84-local-government-act-2002.md#DLM173463) of the Act allows a local authority or territorial authority to construct works on or under private land or under a building on private land that it considers necessary for various purposes (for example, the supply of water and trade wastes disposal). The exercise of the power is subject to certain requirements under [Schedule 12](../../../act/public/2002/84-local-government-act-2002.md#DLM176085) of the Act if the owner of the land does not consent. Schedule 12 provides for the giving of notice of the proposed works, a process under which an occupier or owner may object to the proposed works, and a right to appeal to a District Court against a determination to proceed with the works.
-
-The first effect of this Order in Council is to extend [section 181](../../../act/public/2002/84-local-government-act-2002.md#DLM173463) so that it allows the Christchurch City Council (the **council**) to construct works on or under private land or under a building on private land that it considers necessary for the support and stability of public land or public infrastructure by means of retaining walls.
-
-[Section 181](../../../act/public/2002/84-local-government-act-2002.md#DLM173463) of the Act also allows a local authority to enter the land to inspect, alter, renew, repair, or clean any work constructed under the section or a corresponding provision of a former Act. This power is subject to giving reasonable notice of the intention to enter the land to the owner and occupier (if any). The second effect of this Order in Council is to extend this power to allow the council to enter private land to inspect, alter, renew, repair, or clean any retaining walls owned or constructed by the council (regardless of whether or not those walls were constructed under section 181 or before or after the commencement of this Order in Council).
-
-This Order in Council is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 March 2013.
 
-This order is administered by the Department of Internal Affairs.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Local Government Act 2002—Retaining Walls) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
