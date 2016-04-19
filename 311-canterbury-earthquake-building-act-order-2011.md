@@ -10,9 +10,9 @@ gazetted: "2011-09-08"
 
 # Canterbury Earthquake (Building Act) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/311/en/2013-09-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/311-canterbury-earthquake-building-act-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/311/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 September 2013
+**Version as at:** 19 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -22,7 +22,7 @@ At Christchurch this 5th day of September 2011
 
 Present:<br>The Right Hon John Key presiding in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -30,7 +30,7 @@ This order is administered by the Ministry of Business, Innovation, and Employme
 
 <details><summary>Amendment history</summary>
 
-- Canterbury Earthquake (Building Act) Order 2011: expired, on 17 September 2013, by [clause 3](#DLM3983612).
+- Canterbury Earthquake (Building Act) Order 2011: revoked (after expiring on the close of 16 September 2013), on 19 April 2016, by [section 146(2)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
 
 </details>
 
@@ -248,18 +248,16 @@ The definition of **authorised officer** in [section 222(4)](../../../act/public
 
 #### 19 Modifications to Schedule 1 of Act
 
-(1) [Clause 1](../../../act/public/2004/72-building-act-2004.md#DLM309339) of Schedule 1 of the Act is modified so that the provisions in paragraph (a)(iv) relating to water storage heaters are disapplied.
+(1) [Clause 1](../../../act/public/2004/72-building-act-2004.md#DLM5770966) of Schedule 1 of the Act is modified so that the provisions in paragraph (a)(iv) relating to water storage heaters are disapplied.
 
-(2) [Clause 1](../../../act/public/2004/72-building-act-2004.md#DLM309339) of Schedule 1 of the Act is extended by inserting the following paragraph after paragraph (a):
+(2) [Clause 1](../../../act/public/2004/72-building-act-2004.md#DLM5770966) of Schedule 1 of the Act is extended by inserting the following paragraph after paragraph (a):
 
 > - (aab) the replacement or repositioning of water heaters carried out in accordance with the Plumbers, Gasfitters, and Drainlayers Act 2006, except for systems that—
 >   - (i) are not open-vented; or
 >   - (ii) have an uncontrolled heat source; or
 >   - (iii) have a controlled heat source other than gas or electricity:
 
-.
-
-(3) In the event of any inconsistency between this clause and any provision of [Schedule 1](../../../act/public/2004/72-building-act-2004.md#DLM309339) of the Act, this clause prevails.
+(3) In the event of any inconsistency between this clause and any provision of [Schedule 1](../../../act/public/2004/72-building-act-2004.md#DLM5770963) of the Act, this clause prevails.
 
 <a id="DLM3983637"></a>
 
@@ -292,7 +290,7 @@ This order, which comes into force on 17 September 2011 and expires on the close
 
 This Order in Council is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 September 2011.
 
@@ -304,12 +302,14 @@ This is a reprint of the Canterbury Earthquake (Building Act) Order 2011 that in
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 146(2)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355)
 
 Canterbury Earthquake (Building Act) Order 2011 (SR 2011/311): [clause 3](#DLM3983612)
