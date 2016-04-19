@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/148/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/148-canterbury-earthquake-resource-management-act-port-of-lyttelton-recovery-order.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/148/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 19 April 2016
 
 Anand Satyanand, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011: revoked, on 19 April 2016, by [section 146(2)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -52,12 +58,6 @@ This order comes into force on 27 May 2011.
 #### 3 Expiry
 
 This order expires on the expiry of the Canterbury Earthquake Recovery Act 2011.
-
-2016-04-20
-
-[Canterbury Earthquake (Resource Management Act Port of Lyttelton Recovery) Order 2011](#DLM3736200)
-
-See section 93 of the Canterbury Earthquake Recovery Act 2011
 
 <a id="DLM3736207"></a>
 
@@ -277,5 +277,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 146(2)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
