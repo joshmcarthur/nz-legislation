@@ -9,9 +9,9 @@ assent: "2011-04-18"
 
 # Canterbury Earthquake Recovery Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/12/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 19 April 2016
 
 **Assent:** 18 April 2011
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Canterbury Earthquake Recovery Authority.
+
+<details><summary>Amendment history</summary>
+
+- Canterbury Earthquake Recovery Act 2011: repealed, on 19 April 2016, by [section 146(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1520,7 +1526,7 @@ The Orders in Council specified in [Schedule 2](#DLM3653682) are amended in the 
 
 2016-04-20
 
-[Canterbury Earthquake Recovery Act 2011](#DLM3653503) [Canterbury Earthquake (Canterbury DHB Land Exchange) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/107-canterbury-earthquake-canterbury-dhb-land-exchange-order-2014.md) [Canterbury Earthquake (Social Security Act) Order (No 2) 2010 Amendment Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/108-canterbury-earthquake-social-security-act-order-no-2-2010-amendment-order-2014.md) [Canterbury Earthquake (Christchurch Replacement District Plan) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/228-canterbury-earthquake-christchurch-replacement-district-plan-order-2014.md)
+[Canterbury Earthquake Recovery Act 2011](#DLM3653503) [Canterbury Earthquake (Canterbury DHB Land Exchange) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/107-canterbury-earthquake-canterbury-dhb-land-exchange-order-2014.md)
 
 Also, see 93(2) for Order in Council made
 
@@ -1633,6 +1639,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 146(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579355)
 
 Parliamentary Privilege Act 2014 (2014 No 58): [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/58-parliamentary-privilege-act-2014.md)
 
