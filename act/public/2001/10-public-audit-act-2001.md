@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 19 April 2016
 
 **Assent:** 6 April 2001
 
@@ -1089,6 +1089,8 @@ Poutama Trust
 
 Queen Elizabeth the Second National Trust
 
+Regenerate Christchurch
+
 Reserve Bank of New Zealand
 
 Riccarton Bush Trustees
@@ -1099,13 +1101,13 @@ Taranaki Scholarships Trust Board
 
 Taratahi Training Centre (Wairarapa) Trust Board
 
+Te Urewera Board as defined in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
+
 The board established under [Part 7](../2009/32-local-government-auckland-council-act-2009.md#DLM3338662) of the Local Government (Auckland Council) Act 2009
 
 The New Zealand Police
 
 Tokelau Administration
-
-Te Urewera Board as defined in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
 
 Valuers Registration Board
 
@@ -1119,8 +1121,6 @@ Winston Churchill Memorial Trust
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
-- Schedule 2: amended, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Schedule 2 Architects Education and Registration Board: repealed, on 1 July 2006, by [section 85(c)](../2005/38-registered-architects-act-2005.md#DLM344301) of the Registered Architects Act 2005 (2005 No 38).
 - Schedule 2 Arts boards: repealed, on 30 April 2014, by [section 27](../2014/1-arts-council-of-new-zealand-toi-aotearoa-act-2014.md#DLM3007375) of the Arts Council of New Zealand Toi Aotearoa Act 2014 (2014 No 1).
 - Schedule 2 Building Practitioners Board: inserted, on 31 March 2005, by [section 414](../2004/72-building-act-2004.md#DLM309090) of the Building Act 2004 (2004 No 72).
@@ -1138,10 +1138,14 @@ Winston Churchill Memorial Trust
 - Schedule 2 Otago Power Limited: repealed, on 8 August 2001, by [section 22(2)(b)](40-electricity-amendment-act-2001.md#DLM97748) of the Electricity Amendment Act 2001 (2001 No 40).
 - Schedule 2 Overseas Investment Commission: repealed, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
 - Schedule 2 Patriotic and Canteen Funds Board: repealed, on 17 May 2005, by [section 22](../2005/65-patriotic-and-canteen-funds-amendment-act-2005.md#DLM348934) of the Patriotic and Canteen Funds Amendment Act 2005 (2005 No 65).
+- Schedule 2 Regenerate Christchurch: inserted, on 19 April 2016, by [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
 - Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
-- Schedule 2 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
 - Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
+- Schedule 2 The board established under Part 7 of the Local Government (Auckland Council) Act 2009: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
+- Schedule 2 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
+- Schedule 2 Veterans’ Medical Research Trust Fund: inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Schedule 2 War Pensions Advisory Board: repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Schedule 2 West Coast Development Trust: inserted, on 21 March 2002, by [clause 3](../../../secondary-legislation/pco-drafted/2002/17-public-audit-west-coast-development-trust-order-2002.md#DLM109398) of the Public Audit (West Coast Development Trust) Order 2002 (SR 2002/17).
 
 </details>
@@ -1922,6 +1926,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
