@@ -10,7 +10,9 @@ gazetted: "2012-04-05"
 
 # Canterbury Earthquake (Earthquake Commission Act) Order 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/63/en/2012-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/63-canterbury-earthquake-earthquake-commission-act-order-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/63/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 2nd day of April 2012
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Treasury.
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -41,13 +49,19 @@ This order is deemed to have come into force on 4 September 2011.
 
 <a id="DLM4365606"></a>
 
-#### 3 Expiry
+#### 3 Revocation of this order
 
-This order expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+This order is revoked on the close of 30 June 2021.
 
-2016-04-20
+2021-07-01
 
 [Canterbury Earthquake (Earthquake Commission Act) Order 2012](#DLM4365600)
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 <a id="DLM4365607"></a>
 
@@ -65,20 +79,19 @@ This order expires on the expiry of the [Canterbury Earthquake Recovery Act 2011
 
 #### 5 Purposes of order
 
-This order is made for the purposes stated in [section 3(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and (f) of the Canterbury Earthquake Recovery Act 2011.
+This order is made for the purposes stated in [section 3(d) and (f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)of the Canterbury Earthquake Recovery Act 2011.
 
 <a id="DLM4365613"></a>
 
 #### 6 Exemption from 1-year time limit in Act if settling claims by reinstatement
 
-(1) This clause applies if the Commission decides to settle by reinstatement a claim relating to a residential building or residential land affected by the Canterbury earthquakes.
+<details><summary>Amendment history</summary>
 
-(2) The Commission is exempted from [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act to the extent that the provision requires that any payments or expenditure for which the Commission may be liable under section 29 of the Act must be made not later than 1 year after the amount of the damage has been duly determined.
+- Clause 6: revoked, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
 
-(3) To avoid doubt, this clause does not exempt the Commission from the requirements that—
+</details>
 
-- (a) the Commission must determine the amount of the damage as soon as reasonably practicable; and
-- (b) the Commission must make any payments or expenditure for which the Commission may be liable under [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Act as soon as reasonably practicable.
+*\[Revoked\]*
 
 <a id="DLM4365614"></a>
 
@@ -101,31 +114,24 @@ This order does not limit the Commission's discretion under the [Act](https://gi
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM4365618"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order supports the Earthquake Commission's policy, in some cases, of reinstating residential buildings or residential land affected by the Canterbury earthquakes rather than making payments. This policy contributes to the managed rebuilding of communities affected by the Canterbury earthquakes.
-
-The order—
-
-- exempts the Earthquake Commission from the 1-year settlement deadline in [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) of the Earthquake Commission Act 1993 (while retaining the requirement that the claims be settled as soon as reasonably practicable). The 1-year deadline is not reasonably capable of being complied with, or complied with fully, owing to the circumstances resulting from the Canterbury earthquakes:
-- authorises the Commission to enter into agreements with, or invoice, claimants to recover excesses due to the Commission (for the purpose of ensuring the co-ordinated repair and rebuilding of residential buildings and residential land affected by the Canterbury earthquakes, and to ensure that the quality of the housing stock in greater Christchurch is maintained).
-
-This order is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (the **Act**) and its effect is temporary. It is deemed to have come into force on 4 September 2011 and expires on the expiry of the Act.
-
-This order is made for the following purposes in accordance with the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md):
-
-- to facilitate the rebuilding and recovery of communities affected by the Canterbury earthquakes, including the repair and rebuilding of property:
-- to enable a focused, timely, and expedited recovery of greater Christchurch:
-- to enable the relaxation or suspension of provisions in the [Earthquake Commission Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/84-earthquake-commission-act-1993.md) that—
-  - may divert resources away from the effort to efficiently respond to the damage caused by the Canterbury earthquakes; or
-  - may not be reasonably capable of being complied with, or complied with fully, owing to the circumstances resulting from the Canterbury earthquakes.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 April 2012.
 
-This order is administered by the Treasury.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Earthquake Commission Act) Order 2012 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
