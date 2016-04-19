@@ -10,7 +10,9 @@ gazetted: "2011-07-21"
 
 # Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/254/en/2011-07-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/254-canterbury-earthquake-resource-management-actburwood-resource-recovery-park.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/254/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 April 2016
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 18th day of July 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for the Environment.
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -41,15 +49,19 @@ This order comes into force on the day after the date of its notification in the
 
 <a id="DLM3887061"></a>
 
-#### 3 Expiry
+#### 3 Revocation of this order
 
-This order expires on the expiry of the Canterbury Earthquake Recovery Act 2011.
+This order is revoked on the close of 30 June 2021.
 
-2016-04-20
+2021-07-01
 
 [Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011](#DLM3887055)
 
-See section 93 of the Canterbury Earthquake Recovery Act 2011
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 <a id="DLM3887031"></a>
 
@@ -154,12 +166,12 @@ A consent authority must not extend a time period under [section 37(1)(a)](../..
 
 #### 8 Applications to be determined on non-notified basis
 
-(1) Applications lodged under clause 5—
+(1) Applications lodged under [clause 5](#DLM3887011)—
 
 - (a) must not be publicly notified or given limited notification; but
 - (b) must be determined in accordance with [Part 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM233845) of the Act, unless otherwise specified by this order.
 
-(2) Subclause (1) applies instead of [sections 95](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326) to 99A of the Act.
+(2) Subclause (1) applies instead of [sections 95 to 99A](../../../act/public/1991/69-resource-management-act-1991.md#DLM234326)of the Act.
 
 <a id="DLM3887022"></a>
 
@@ -259,36 +271,24 @@ Reserve 2342 and Reserve 2343, being 149.5086 ha, more or less, comprised in the
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3887075"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-The purpose of this order is to permit the storage, sorting, and processing (including recycling) of Canterbury earthquake waste at the Burwood Resource Recovery Park to proceed without being unduly impeded by certain processes of the Resource Management Act 1991. The order comes into force on the day after the date of its notification in the *Gazette*, and expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
-
-*[Clause 4](#DLM3887031)* defines certain terms used in the order.
-
-*[Clause 5](#DLM3887011)* limits the scope of the order to certain applications lodged with the Christchurch City Council or the Canterbury Regional Council. The applications are applications for resource consents to undertake earthquake waste processing activities at the Burwood Resource Recovery Park and applications to change or cancel any conditions of a resource consent granted for that purpose.
-
-*[Clause 6](#DLM3887036)* prevents a consent authority from granting an extension of time unless an applicant agrees.
-
-*[Clause 7](#DLM3887038)* provides that earthquake processing activities for which an application for a resource consent is made are controlled activities, and provides that those activities for which an application is to change or cancel a condition of such a resource consent are discretionary activities. The clause also specifies the matters in respect of which conditions may be imposed in a resource consent granted under the order.
-
-*[Clause 8](#DLM3887040)* provides that the applications lodged under the order must not be publicly notified or given limited notification, but must be determined under [Part 6](../../../act/public/1991/69-resource-management-act-1991.md#DLM233845) of the Resource Management Act 1991.
-
-*[Clause 9](#DLM3887022)* requires a consent authority to notify certain persons and organisations that an application has been lodged and to invite written comments from those persons and organisations.
-
-*[Clause 10](#DLM3887043)* requires a summary of written comments to be prepared and considered before a consent authority makes a decision on an application. This clause also requires the summary of written comments and the consent authority's response to the issues raised in them to be included in the notification of the consent authority's decision.
-
-*[Clause 11](#DLM3887045)* provides that the period during which comments are sought under *[clause 9](#DLM3887022)* is excluded from the time limits specified in [section 115](../../../act/public/1991/69-resource-management-act-1991.md#DLM234861) of the Resource Management Act 1991 for notifying a decision on an application for a resource consent.
-
-*[Clause 12](#DLM3887048)* limits who may take enforcement proceedings in relation to a resource consent granted under the order to certain local authorities and Ministers of the Crown.
-
-This Order in Council is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 21 July 2011.
 
-This order is administered by the Ministry for the Environment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Resource Management Act—Burwood Resource Recovery Park) Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
