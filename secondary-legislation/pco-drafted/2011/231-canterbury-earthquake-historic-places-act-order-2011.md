@@ -10,7 +10,9 @@ gazetted: "2011-06-30"
 
 # Canterbury Earthquake (Historic Places Act) Order 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/231/en/2011-06-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/231-canterbury-earthquake-historic-places-act-order-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/231/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 April 2016
 
 Anand Satyanand, Governor-General
 
@@ -19,6 +21,12 @@ Anand Satyanand, Governor-General
 At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry for Culture and Heritage.
 
 Pursuant to [section 71](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, His Excellency the Governor-General makes the following order, acting—
 
@@ -41,15 +49,21 @@ This order comes into force on 1 July 2011.
 
 <a id="DLM3831677"></a>
 
-#### 3 Expiry
+#### 3 Revocation of this order
 
-This order expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+This order is revoked on the close of 30 June 2021.
 
-2016-04-20
+2021-07-01
 
 [Canterbury Earthquake (Historic Places Act) Order 2011](#DLM3832408)
 
-The above date is the date that the Act is set to expire. Note that the date in the Explanatory Note of this order is incorrect for the Act.
+This amends note replaces an earlier amends note whereby this order would be expired with the expiry of the Canterbury Earthquake Recovery Act 2011.
+
+<details><summary>Amendment history</summary>
+
+- Clause 3: replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 <a id="DLM3831680"></a>
 
@@ -67,23 +81,25 @@ This order applies only within greater Christchurch.
 
 **applicant** means a person or body applying under this order for an emergency authority or a general emergency authority
 
+**building** has the meaning given in [section 6](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005423) of the Heritage New Zealand Pouhere Taonga Act 2014
+
 **Canterbury archaeological officer** and **archaeological officer** mean a person appointed under [clause 6](#DLM3831603) to carry out the functions of the archaeological officer
 
 **emergency application** means an application made under [clause 8](#DLM3831605) for an emergency authority
 
-**emergency authority** means an authority that may be granted under [clause 10](#DLM3831607) to do anything that—
+**emergency authority** means an authority that may be granted under [clause 10](#DLM3831607) to do anything in relation to an archaeological site that—
 
-- (a) would, but for this order, require an authority under [section 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act; and
+- (a) would, but for this order, require an authority under [section 42](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5283428) of the Heritage New Zealand Pouhere Taonga Act 2014; and
 - (b) is, directly or indirectly, necessary or desirable to promote any of the purposes of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
 **general emergency application** means an application made under [clause 9](#DLM3831612) for a general emergency authority
 
-**general emergency authority** means an authority that may be granted under [clause 10](#DLM3831607) to do anything that—
+**general emergency authority** means an authority that may be granted under [clause 10](#DLM3831607) to do anything in relation to archaeological sites within a specified area that—
 
-- (a) would, but for this order, require an authority under [section 12(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act; and
+- (a) would, but for this order, require an authority under [section 42](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5283428) of the Heritage New Zealand Pouhere Taonga Act 2014; and
 - (b) is, directly or indirectly, necessary or desirable to promote any of the purposes of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md)
 
-**greater Christchurch** has the meaning given in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011
+**greater Christchurch** has the meaning given in [section 4](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579209) of the Greater Christchurch Regeneration Act 2016
 
 **territorial authority** has the meaning given in [section 5(1)](../../../act/public/2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
@@ -91,49 +107,89 @@ This order applies only within greater Christchurch.
 
 (3) The terms **authority** and **general authority** mean the same in this order as they do in [sections 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md), respectively, of the Act.
 
+(4) To avoid doubt, a reference to the purposes of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) applies, despite the repeal of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Clause 5(1) **building**: inserted, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 5(1) **emergency authority**: replaced, on 19 April 2016, by [section section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 5(1) **general emergency authority**: replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 5(1) **greater Christchurch**: amended, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 5(4): inserted, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
+
 ### Canterbury archaeological officer
 
 <a id="DLM3831603"></a>
 
 #### 6 Appointment and functions of Canterbury archaeological officer
 
-(1) Without limiting the powers of the Trust under [section 54(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act, the Trust may appoint 1 or more of its employees to be an archaeological officer.
+(1) Without limiting the powers of Heritage New Zealand Pouhere Taonga under [section 14](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005512) of the Heritage New Zealand Pouhere Taonga Act 2014, Heritage New Zealand Pouhere Taonga may appoint 1 or more of its employees to be an archaeological officer.
 
 (2) The purpose of an appointment is to assist with any action required to assist in the recovery from the Canterbury earthquakes.
 
 (3) The functions of an archaeological officer are—
 
 - (a) to receive emergency applications under [clause 8](#DLM3831605) and general emergency applications under [clause 9](#DLM3831612); and
-- (b) to receive applications made to the Trust under [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) or [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act for an authority or a general authority (including applications made on or after 4 September 2010) if, and to the extent that, those applications—
-  - (i) relate to an archaeological site within greater Christchurch; and
-  - (ii) require an emergency authority or a general emergency authority to do something that is, directly or indirectly, necessary or desirable to promote any of the purposes of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md); and
+- (b) *\[Revoked\]*
 - (c) to determine—
   - (i) whether to grant an emergency authority or a general emergency authority; and
-  - (ii) if so, any conditions that are to apply to the authority.
+  - (ii) require an emergency authority or a general emergency authority to do something that is, directly or indirectly, necessary or desirable to promote any of the purposes of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md); and
 
 (4) A person appointed under subclause (1)—
 
 - (a) must be suitably qualified to carry out the functions of an archaeological officer; and
 - (b) must discharge—
   - (i) the functions conferred on that officer by this order; and
-  - (ii) any functions that the Trust delegates to the officer under the Act.
+  - (ii) any functions that Heritage New Zealand Pouhere Taonga delegates to the officer under the [Heritage New Zealand Pouhere Taonga Act 2014](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005402).
 
-(5) The Trust must forward to an archaeological officer without delay any applications to which subclause (3)(b) refers.
+(5) *\[Revoked\]*
 
 (6) An archaeological officer must make any decisions under this order having regard to any of the purposes of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md).
+
+<details><summary>Amendment history</summary>
+
+- Clause 6(1): replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 6(3)(b): revoked, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 6(4)(b)(ii): replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+- Clause 6(5): revoked, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 ### Prohibition
 
 <a id="DLM3831668"></a>
 
-#### 7 Archaeological sites not to be destroyed, damaged, or modified
+#### 7 Archaeological sites not to be modified or destroyed
 
-(1) This clause applies instead of [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act in relation to archaeological sites within greater Christchurch.
+(1) This clause applies instead of [section 42(1)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM5283428) of the Heritage New Zealand Pouhere Taonga Act 2014 in relation to archaeological sites within greater Christchurch.
 
-(2) No person may destroy, damage, or modify the whole or any part of an archaeological site knowing, or having reasonable cause to suspect, that it is an archaeological site, unless either—
+(2) No person may modify or destroy, or cause to be modified or destroyed, the whole or any part of an archaeological site if that person knows, or ought reasonably to have suspected, that the site is an archaeological site, unless—
 
-- (a) an authority to do so has been granted under [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act; or
-- (b) an emergency authority or a general emergency authority has been granted under this order.
+- (a) an authority has been granted under [section 48](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005568), [56(1)(b)](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005580), or [62](../../../act/public/2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005588) of the Heritage New Zealand Pouhere Taonga Act 2014 in respect of that site; or
+- (b) an emergency authority or general emergency authority has been granted under this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7: replaced, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
+
+<a id="DLM6824348"></a>
+
+#### 7A Application of Historic Places Act 1993
+
+The [Historic Places Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) applies to archaeological sites within greater Christchurch only to the extent necessary for the purposes of—
+
+- (a) emergency authorities and general emergency authorities granted under this order; and
+- (b) [clauses 8 to 16](#DLM3831605) of this order.
+
+<details><summary>Amendment history</summary>
+
+- Clause 7A: inserted, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 ### Applications for emergency authorities and general emergency authorities
 
@@ -153,6 +209,14 @@ This order applies only within greater Christchurch.
 - (a) an assessment of any Māori values associated with the relevant archaeological site; and
 - (b) a statement as to whether consultation on that assessment has taken place with tangata whenua.
 
+(4) Despite subclause (1), an emergency authority is not required to permit work on a building that is an archaeological site unless the work will result in the demolition of the whole of the building.
+
+<details><summary>Amendment history</summary>
+
+- Clause 8(4): inserted, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
+
 <a id="DLM3831612"></a>
 
 #### 9 Applications for general emergency authorities relating to archaeological sites
@@ -170,6 +234,14 @@ This order applies only within greater Christchurch.
 - (b) provide all the information that the archaeological officer considers reasonable in the circumstances of the application, which must not, in any case, be more than would be required under [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act.
 
 (4) [Clause 8(3)](#DLM3831605) applies to an application under this clause, with the necessary modifications.
+
+(5) Despite subclause (1), a general emergency authority is not required to permit work on a building that is an archaeological site unless the work will result in the demolition of the whole of the building.
+
+<details><summary>Amendment history</summary>
+
+- Clause 9(5): inserted, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 ### Determination of applications
 
@@ -192,7 +264,7 @@ This order applies only within greater Christchurch.
 (4) The archaeological officer must reject any application made under [clause 8](#DLM3831605) or [9](#DLM3831612) if the applicant—
 
 - (a) has not included the statement required by [clause 8(3)(b)](#DLM3831605); or
-- (b) has not provided any other information required by [clause 8(2)(b)](#DLM3831605), 8(3), [9(3)(b)](#DLM3831612), or 9(4), as the case requires.
+- (b) has not provided any other information required by [clause 8(2)(b), 8(3)](#DLM3831605), [9(3)(b), or 9(4)](#DLM3831612), as the case requires.
 
 <a id="DLM3831662"></a>
 
@@ -228,7 +300,13 @@ This order applies only within greater Christchurch.
 - (a) commences, despite [section 20A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Act,—
   - (i) on the day after the last date by which any appeal must be lodged and served in accordance with [clause 15(3)](#DLM3831648); or
   - (ii) on the day after the determination of an appeal, if successful; and
-- (b) expires on the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), unless an earlier date is specified by the authority.
+- (b) expires on the close of 30 June 2021, unless an earlier date is specified by the authority.
+
+<details><summary>Amendment history</summary>
+
+- Clause 12(2)(b): amended, on 19 April 2016, by [section 147(1)(b)](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
+
+</details>
 
 <a id="DLM3831670"></a>
 
@@ -323,47 +401,24 @@ The [Canterbury Earthquake (Historic Places Act) Order 2010](https://github.com/
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM3832445"></a>
-
-## Explanatory note
-
-*This note is not part of the order, but is intended to indicate its general effect.*
-
-This order comes into force on 1 July 2011, after its gazettal. It replaces the orders made under the [Canterbury Earthquake Response and Recovery Act 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/114-canterbury-earthquake-response-and-recovery-act-2010.md), namely the [Canterbury Earthquake (Historic Places Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/333-canterbury-earthquake-historic-places-act-order-2010.md) as amended by the [Canterbury Earthquake (Historic Places Act) Amendment Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/76-canterbury-earthquake-historic-places-act-amendment-order-2011.md).
-
-*[Clause 3](#DLM3831677)* provides for expiry of this order on the date of the expiry of the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) (the **CERA**) on 18 April 2016.
-
-*[Clause 4](#DLM3831680)* provides for the order to apply to the area defined in the CERA as greater Christchurch, namely the districts of the Christchurch City Council, the Selwyn District Council, and the Waimakariri District Council, and including the coastal marine area adjacent to those districts.
-
-*[Clause 5](#DLM3831682)* sets out the meanings of certain key terms.
-
-*[Clause 6](#DLM3831603)* provides a power for the New Zealand Historic Places Trust to appoint 1 or more Canterbury archaeological officers to assist with the recovery from the Canterbury earthquakes, setting out the functions of the officer and the qualifications required for any appointee.
-
-*[Clause 7](#DLM3831668)* expresses the prohibition applying instead of [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Historic Places Act 1993 (the **Act**) against knowingly destroying, damaging, or modifying the whole or any part of an archaeological site unless an authority has been granted under the Act or an emergency authority or a general emergency authority has been granted under this order.
-
-*[Clauses 8](#DLM3831605) and [9](#DLM3831612)* provide for applications to be made for emergency authorities or general emergency authorities, setting out the information required with those applications.
-
-*[Clauses 10](#DLM3831607) and [11](#DLM3831662)* provide for the determination of applications, instead of the provisions of the Act. Consistency with the purposes of the CERA is required and consultation may be dispensed with, but applications that do not satisfy the information requirements must be rejected. Strict time limits are imposed on the decision maker.
-
-*[Clause 12](#DLM3831654)* clarifies the continuing applicability of duties and responsibilities under other enactments and provides for the commencement of an emergency authority or a general emergency authority on the day after the period for lodging and serving an appeal has expired, or after the determination of an appeal, if successful. An authority expires upon the expiry of the CERA unless an earlier expiry date is specified in the authority.
-
-*[Clause 13](#DLM3831670)* applies instead of [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act to provide for conditions that may be imposed on the granting of emergency authorities or general emergency authorities.
-
-*[Clause 14](#DLM3831694)* sets out the rights and obligations applying to a holder of an emergency authority or a general emergency authority instead of the provisions of [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md) of the Act.
-
-*[Clause 15](#DLM3831648)* provides for a limited right of appeal for—
-
-- an applicant for an emergency authority or a general emergency authority whose application is declined, in whole or in part; and
-- for tangata whenua, on matters of culture or tradition in relation to a site of interest to Māori, against a decision of an archaeological officer or the conditions that are imposed in relation to a site of interest to Māori.
-
-*[Clause 16](#DLM3831699)* provides that the relevant offence and penalty provisions of the Act apply to breaches of *[clause 7](#DLM3831668) or [13](#DLM3831670)* of the order.
-
-*[Clause 17](#DLM3832403)* revokes the [Canterbury Earthquake (Historic Places Act) Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md).
-
-This order is made under the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) and its effect is temporary.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 June 2011.
 
-This order is administered by the Ministry for Culture and Heritage.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Canterbury Earthquake (Historic Places Act) Order 2011 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 147](../../../act/public/2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579356)
