@@ -10,7 +10,9 @@ gazetted: "2014-07-31"
 
 # Psychoactive Substances Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/243/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/243-psychoactive-substances-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/243/en/2016-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 21 April 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 28th day of July 2014
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Health.
 
 Pursuant to [section 101](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5043134) of the Psychoactive Substances Act 2013, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Health made after complying with section 101(2) of that Act, makes the following regulations.
 
@@ -66,9 +74,48 @@ These regulations come into force on 3 November 2014.
 
 **tamper-evident**, in relation to a container, means a container that can be reasonably expected to provide visual evidence that tampering has occurred
 
+**URL** means a World Wide Web uniform resource locator
+
 **wholesaler** means a person who holds a licence to sell approved products by wholesale granted under the Act.
 
 (2) Terms or expressions that are defined in the Act and used, but not defined, in these regulations have the same meaning as they have in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **URL**: inserted, on 21 April 2016, by [regulation 4](../2016/63-psychoactive-substances-amendment-regulations-2016.md#DLM6778318) of the Psychoactive Substances Amendment Regulations 2016 (LI 2016/63).
+
+</details>
+
+### Application for licence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 April 2016, by [regulation 5](../2016/63-psychoactive-substances-amendment-regulations-2016.md#DLM6778321) of the Psychoactive Substances Amendment Regulations 2016 (LI 2016/63).
+
+</details>
+
+<a id="DLM6825324"></a>
+
+#### 3A Application for licence to sell approved products
+
+An application for a licence to sell an approved product made under [section 13(1)(e) or (f)](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5043014) of the Act must include the following information:
+
+- (a) the full name and date of birth of the applicant; and
+- (b) the address and other contact details of the applicant; and
+- (c) the address of all premises from which the approved products may be sold (unless products are to be sold from those premises only by Internet sale); and
+- (d) the URL of any Internet site from which the approved products may be offered by Internet sale; and
+- (e) evidence of the applicant’s identity; and
+- (f) written consent allowing a Police vet of—
+  - (i) the applicant (unless subparagraph (ii) or (iii) applies); or
+  - (ii) if the application is being made by a body corporate, the directors of the body corporate; or
+  - (iii) if the application is being made in respect of a trust, the trustees of the trust; and
+- (g) a statutory declaration that the applicant meets all of the requirements of the Act and these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 21 April 2016, by [regulation 5](../2016/63-psychoactive-substances-amendment-regulations-2016.md#DLM6778321) of the Psychoactive Substances Amendment Regulations 2016 (LI 2016/63).
+
+</details>
 
 ### Approved products
 
@@ -123,6 +170,29 @@ An approved product must not be sold from—
 - (a) any residential premises; or
 - (b) an automatic vending machine; or
 - (c) any place that, by its nature, is likely to be frequented by minors (for example, recreational facilities or sports facilities).
+
+<a id="DLM6825326"></a>
+
+#### 7A Internet sale of approved products
+
+Any retailer who offers approved products by Internet sale must, on the Internet site from which the offer is made,—
+
+- (a) display, in a prominent place,—
+  - (i) the licence holder’s name; and
+  - (ii) the licence number; and
+  - (iii) the date on which the licence expires; and
+  - (iv) either a legible image of the licence or a clearly identified link to such an image; and
+- (b) require any prospective purchaser to declare, by ticking an on-screen box, that he or she is 18 years of age or over; and
+- (c) if the prospective purchaser is purchasing an approved product for the purpose of providing the approved product to another person (**person B**), require the prospective purchaser to declare, by ticking an on-screen box, that person B is 18 years of age or over; and
+- (d) require the prospective purchaser to make the declarations required by paragraphs (b) and (c)—
+  - (i) when the prospective purchaser first enters the Internet site; and
+  - (ii) immediately before the sale of any approved substance is completed.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 7A: inserted, on 21 April 2016, by [regulation 6](../2016/63-psychoactive-substances-amendment-regulations-2016.md#DLM6778324) of the Psychoactive Substances Amendment Regulations 2016 (LI 2016/63).
+
+</details>
 
 ### Labelling of approved products
 
@@ -264,45 +334,24 @@ A retailer or wholesaler who displays approved products at any premises for the 
 
 Michael Webster,<br>Clerk of the Executive Council.
 
-<a id="DLM6203177"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 3 November 2014, prescribe certain prohibitions, restrictions, and requirements under the [Psychoactive Substances Act 2013](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5042900) (the **Act**).
-
-*[Regulation 3](#DLM6203119)* defines terms used in the regulations.
-
-*[Regulation 4](#DLM6203121)* specifies the information that must accompany an application for approval of a psychoactive product made under [section 33](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5043046) of the Act.
-
-*[Regulation 5](#DLM6203123)* prohibits the Psychoactive Substances Regulatory Authority (the **Authority**) from approving psychoactive products that are intended to be injected, that are liquids or powders, or that are, or resemble, food. It also restricts the Authority from approving psychoactive products in containers if the product in the container would be easily subdividable.
-
-*[Regulation 6](#DLM6203125)* restricts a retailer of approved products from selling, or offering to sell, to any person more than 2 products at any one time and prevents the retailer from serving the same person consecutively for the purposes of circumventing the restriction.
-
-*[Regulation 7](#DLM6203127)* prescribes places of sale from which the sale of approved products is prohibited that are additional to those set out in [section 52(1)(a) to (g)](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278436) of the Act. It provides that approved products must not be sold from any residential premises, an automatic vending machine, or any place that, by its nature, is likely to be frequented by minors.
-
-*[Regulation 8](#DLM6203129)* specifies requirements relating to the labelling of approved products that are additional to those set out in [section 58(2)(a) to (d)](../../../act/public/2013/53-psychoactive-substances-act-2013.md#DLM5278440) of the Act.
-
-*[Regulation 9](#DLM6203131)* specifies requirements relating to the packaging of approved products. It provides that approved products must be packaged in containers that are tamper-evident and reasonably resistant to attempts by young children to open them.
-
-*[Regulation 10](#DLM6203133)* requires a retailer or wholesaler of approved products to take all reasonable steps to securely store approved products while they are in the retailer’s or wholesaler’s possession.
-
-*[Regulation 11](#DLM6203135)* restricts the display of approved products for sale at retail premises. It provides that the approved products must be displayed inside the premises and not be visible from outside the premises.
-
-*[Regulations 12 to 16](#DLM6203115)* specify record-keeping requirements that apply to various persons who hold a licence granted under the Act.
-
-**Regulatory impact statement**
-
-The Ministry of Health produced a regulatory impact statement on 25 June 2014 to help inform the decisions taken by the Government relating to the content of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.health.govt.nz/system/files/documents/pages/regulatory-impact-statement-psychoactive-substances-regulation\_0.docx
-- http://www.treasury.govt.nz/publications/informationreleases/ris
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 31 July 2014.
 
-These regulations are administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Psychoactive Substances Regulations 2014 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Psychoactive Substances Amendment Regulations 2016](../2016/63-psychoactive-substances-amendment-regulations-2016.md#DLM6778310) (LI 2016/63)
