@@ -9,7 +9,7 @@ assent: "2016-04-29"
 
 # Te Ture mō Te Reo Māori 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2016-04-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/17-te-ture-mo-te-reo-maori-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/17/en/2016-04-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Other title:** Māori Language Act 2016
 
@@ -33,7 +33,7 @@ Ko tēnei te Ture mō Te Reo Māori 2016.
 
 #### 2 Te tīmatanga
 
-(1) Ka mana te [wehenga 39](#DLM6747207) (e whakatau ana i te whakakorenga o Te Pūtahi Paoho) hei te rā tōmua ake o ngā rā e whai ake nei:
+(1) Ka mana ngā [wehenga 18(d)](#DLM6747174), te [19(1)(g) ki te (j)](#DLM6747176), te [39](#DLM6747207), te [43](#DLM6747214), te [49](#DLM6747226), me te [Āpitihanga 7](#DLM6747363) hei te rā tōmua ake o ēnei rā e whai ake nei:
 
 - (a) ko tētahi rā ka whakaritea e te Kāwana-Tianara mā te Ōta Kaunihera;
 - (b) ko te 30 o Poutū-te-rangi 2017 hoki.
@@ -93,7 +93,7 @@ He reo whai mana ā-ture nō Niu Tireni te reo Māori.
 
 (1) Ka whakaū te Karauna i ngā pānga kino o āna kaupapa here o mua, o āna mahi hoki o mua, i roto i ngā whakatipuranga, kāore i āta whai kia tiakina, kia tokona ake hoki te reo Māori, kāore hoki i ākina kia whakapuakina te reo e ngā iwi me ngāi Māori, otirā ko ngā take—
 
-- (a) kua kapohia i roto i ngā taunakitanga ki Te Rōpū Whakamana i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834);
+- (a) kua kapohia i roto i ngā taunakitanga ki Te Rōpū Whakamana i Te Tiriti o Waitangi;
 - (b) hoki kua whakaūngia e te Karauna i roto i ngā whakaaetanga whakataunga me ngā iwi hei whakatau i ā rātou kerēme i raro i [Te Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
 (2) Ka whakapuaki te Karauna i tōna ū kia mahi tahi me ngā iwi me ngāi Māori ki te āta whai tonu kia tiakina, kia tokona ake hoki tēnei taonga, ko te reo Māori, mō ngā whakatipuranga e haere ake nei.
@@ -841,7 +841,7 @@ This Act is the Māori Language Act 2016.
 
 #### 2 Commencement
 
-(1) [Section 39](#DLM6174588) (which provides for the disestablishment of Te Pūtahi Paoho) comes into force on the earlier of the following dates:
+(1) [Sections 18(d)](#DLM6174570), [19(1)(g) to (j)](#DLM6174572), [39](#DLM6174588), [43](#DLM6747271), [49](#DLM6174612), and [Schedule 7](#DLM6174663) come into force on the earlier of the following dates:
 
 - (a) a date set by the Governor-General by Order in Council; and
 - (b) 30 March 2017.
@@ -902,7 +902,7 @@ The Māori language is an official language of New Zealand.
 (1) The Crown acknowledges the detrimental effects of its past policies and practices that have, over the generations, failed actively to protect and promote the Māori language and encourage its use by iwi and Māori, matters that—
 
 - (a) have been recorded in evidence given to the Waitangi Tribunal; and
-- (b) the Crown has acknowledged in deeds of settlement entered into with iwi to settle their claims under the Treaty of Waitangi.
+- (b) the Crown has acknowledged in deeds of settlement entered into with iwi to settle their claims under the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834).
 
 (2) The Crown expresses its commitment to work in partnership with iwi and Māori to continue actively to protect and promote this taonga, the Māori language, for future generations.
 
@@ -1633,9 +1633,11 @@ The [Māori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/bl
 
 The [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM193695) is consequentially amended in the manner shown in [Schedule 7](#DLM6174663).
 
-2016-04-30
+OIC 2017-03-30
 
 [Māori Television Service (Te Aratuku Whakaata Irirangi Māori) Act 2003](../2003/21-maori-television-service-te-aratuku-whakaata-irirangi-maori-act-2003.md#DLM193695)
+
+As per s 2 as amended under LA2012 reprints powers
 
 <a id="DLM6174613"></a>
 
@@ -1741,7 +1743,7 @@ Te Kōti Pīra Māori
 
 ### Te Wāhanga B Ngā Taraipiunara
 
-Te Rōpū Whakamana i te [Tiriti o Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834)
+Te Rōpū Whakamana i te Tiriti o Waitangi
 
 Te Ratonga Hononga Taimahi
 
