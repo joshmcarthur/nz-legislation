@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 30 April 2016
 
 **Assent:** 4 December 1964
 
@@ -5938,10 +5938,7 @@ This order deemed revoked, or taken to have been invalid for past operation, at 
 
 (2) The rates of benefits set out in [Schedules 3](#DLM366364), [3A](#DLM5494605), [4](#DLM366390), [6](#DLM366525), [9](#DLM366597), [16](#DLM366671), and [26](#DLM367410) (other than any rate of incentive payment), and in clause 1 of [Schedule 22](#DLM367163) must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
-(2A) Despite subsection (2), if any rate of benefit referred to in that subsection is increased on 1 April 2016 by the [Social Security Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md),—
-
-- (a) the adjustment to that rate of benefit as at 1 April 2016 required by subsection (2) is to that rate as at 31 March 2016; and
-- (b) the amount by which the rate was increased by the [Social Security Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) on 1 April 2016 is additional to the adjustment referred to in paragraph (a).
+(2A) *\[Repealed\]*
 
 (3) The adjustments (by any percentage movement upwards in the CPI) required under subsection (2) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (1) and (2), be calculated,—
 
@@ -5954,7 +5951,7 @@ This order deemed revoked, or taken to have been invalid for past operation, at 
 
 (6) [Section 61H(2) and (5)](#DLM362960) applies to every Order in Council made under subsection (2) as if that order were made under that section.
 
-(7) Subsection (2A) is repealed on 30 April 2016, and this subsection is repealed immediately after.
+(7) *\[Repealed\]*
 
 2016-04-30
 
@@ -5968,10 +5965,10 @@ Sections 61HA(2A) and (7) repealed; see subs (7)
 - Section 61HA(2): amended, on 15 July 2013, by [section 81(4)](#DLM364431) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 15 July 2013, by [section 95(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 61HA(2): amended, on 20 August 2012, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 61HA(2A): inserted, on 1 April 2016, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
+- Section 61HA(2A): repealed, on 30 April 2016, by section 61HA(7).
 - Section 61HA(3): amended, on 24 October 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/82-social-security-indexationbudget-measures-amendment-act-2012.md) of the Social Security (Indexation—Budget Measures) Amendment Act 2012 (2012 No 82).
 - Section 61HA(6): amended, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
-- Section 61HA(7): inserted, on 1 April 2016, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
+- Section 61HA(7): repealed, on 30 April 2016, by section 61HA(7).
 
 </details>
 
@@ -17409,3 +17406,5 @@ Social Security Amendment Act 1969 (1969 No 46)
 Land and Income Tax Amendment Act (No 3) 1968 (1968 No 49): section 3(3)
 
 Social Security Amendment Act 1967 (1967 No 4)
+
+Social Security Act 1964 (1964 No 136): [section 61HA(7)](#DLM3267056)
