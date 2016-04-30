@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 30 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 13th day of December 2012
 
 Present:<br>Hon Gerry Brownlee presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -183,7 +183,7 @@ The objective of these rules is to—
 
 #### 1.9 Speaking in Māori or using New Zealand Sign Language
 
-(1) Any person entitled to speak Māori under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 or to use New Zealand Sign Language under [section 7(1)](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372783) of the New Zealand Sign Language Act 2006 who intends to do so in any proceeding under the Act must either—
+(1) Any person entitled to speak Māori under [section 7(1)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174519) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 or to use New Zealand Sign Language under [section 7(1)](../../../act/public/2006/18-new-zealand-sign-language-act-2006.md#DLM372783) of the New Zealand Sign Language Act 2006 who intends to do so in any proceeding under the Act must either—
 
 - (a) file a notice under this rule of the person’s intention to speak Māori or use New Zealand Sign Language; or
 - (b) include notice of the person’s intention to speak Māori or use New Zealand Sign Language in the case management memorandum or trial callover memorandum.
@@ -198,6 +198,12 @@ The objective of these rules is to—
 - (b) be served not later than 10 working days before the hearing at which the person intends to speak Māori or use New Zealand Sign Language.
 
 (5) Failure to serve or give notice in accordance with this rule does not prevent a person from speaking Māori or using New Zealand Sign Language in a proceeding, but the proceeding may be adjourned for the purpose of arranging for a competent interpreter to be present.
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.9(1): amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM4914751"></a>
 
@@ -215,8 +221,14 @@ The objective of these rules is to—
 
 (6) Any translation to which this rule applies—
 
-- (a) must be certified correct by a person holding a certificate of competency endorsed under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987; and
+- (a) must be certified correct by a person holding a certificate of competency endorsed under [clause 4](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174655) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016; and
 - (b) must be served by a Registrar on the applicant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.10(6)(a): amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM4914188"></a>
 
@@ -545,7 +557,7 @@ In addition to the information required by [sections 16](../../../act/public/201
 - (b) the maximum penalty for the offence charged; and
 - (c) the date on which the defendant is to appear in court; and
 - (d) the prosecutor's address for service; and
-- (e) the court in which, in accordance with section 14(1) or (2) of the Act, the charging document is to be filed; and
+- (e) the court in which, in accordance with [section 14(1) or (2)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Act, the charging document is to be filed; and
 - (f) whether the charge is to be dealt with by the Youth Court in accordance with the [Children, Young Persons, and Their Families Act 1989](../../../act/public/1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087).
 
 <a id="DLM4914761"></a>
@@ -1569,53 +1581,26 @@ Before, when, or soon after you first appear in court, the prosecution must give
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 December 2012.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Criminal Procedure Rules 2012. The reprint incorporates all the amendments to the rules as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Criminal Procedure Rules 2012 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 [Criminal Procedure Act Commencement Order 2013](../2013/162-criminal-procedure-act-commencement-order-2013.md#DLM5194836) (SR 2013/162)
