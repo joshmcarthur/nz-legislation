@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2014-12-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 December 2014
+**Version as at:** 30 April 2016
 
 **Assent:** 27 May 1989
 
@@ -467,7 +467,13 @@ it is the duty of that court or, as the case requires, that person to ensure tha
 
   the services of an interpreter are provided for that parent or guardian or that other person.
 
-(3) Nothing in this section limits or affects the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md).
+(3) Nothing in this section limits or affects [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502).
+
+<details><summary>Amendment history</summary>
+
+- Section 9(3): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM149449"></a>
 
@@ -12048,6 +12054,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 KiwiSaver (Vulnerable Children) Amendment Act 2014 (2014 No 42): [section 6](../2014/42-kiwisaver-vulnerable-children-amendment-act-2014.md#DLM6110706)
 
