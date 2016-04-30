@@ -9,9 +9,9 @@ assent: "1993-03-21"
 
 # Te Ture Whenua Maori Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/4-te-ture-whenua-maori-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/4/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 April 2016
 
 **Other title:** Maori Land Act 1993
 
@@ -724,7 +724,7 @@ The court, in its proceedings, has the same powers to award interest on any debt
 
 <details><summary>Amendment history</summary>
 
-- Section 24B: inserted, on 16 September 2011, by [section 4](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009807) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 24B: inserted, on 16 September 2011, by [section 4](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009807) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -1448,7 +1448,7 @@ If additional members are appointed under [section 26S(4)](#DLM290730) or [secti
 
 <details><summary>Amendment history</summary>
 
-- Heading: inserted, on 16 September 2011, by [section 5](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009809) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Heading: inserted, on 16 September 2011, by [section 5](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009809) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -1725,7 +1725,7 @@ The intent of [section 30](#DLM290757) and [sections 30B to 30I](#DLM290764) is�
 <details><summary>Amendment history</summary>
 
 - Section 30I: inserted, on 1 July 2002, by [section 11](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143861) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 30I(6): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 30I(6): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -2350,9 +2350,15 @@ The provisions of this Part apply in respect of the Maori Land Court and the Mao
 
 #### 68 Parties and witnesses may use Maori language
 
-Without limiting anything in the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md), any party or witness in any proceedings before the court may give evidence or address the court in Maori.
+Without limiting anything in [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502), any party or witness in any proceedings before the court may give evidence or address the court in Maori.
 
 1975 No 147 Schedule 2 cl 6
+
+<details><summary>Amendment history</summary>
+
+- Section 68: amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM290957"></a>
 
@@ -2547,7 +2553,7 @@ Every order of the court affecting the title to Maori land or any interest in an
 
 <details><summary>Amendment history</summary>
 
-- Section 81(2): amended, on 16 September 2011, by [section 6](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009811) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 81(2): amended, on 16 September 2011, by [section 6](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009811) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -2828,7 +2834,7 @@ The principal function of the Rules Committee shall be to review and keep under 
 <details><summary>Amendment history</summary>
 
 - Section 95(3)(b): substituted, on 25 November 2004, by [section 103(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 (2004 No 93).
-- Section 95(3)(b): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 95(3)(b): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 95(3)(m): amended, on 20 May 1999, by [section 7](../1999/61-stamp-duty-abolition-act-1999.md#DLM29377) of the Stamp Duty Abolition Act 1999 (1999 No 61).
 
 </details>
@@ -3070,8 +3076,8 @@ The High Court may, in respect of any estate of which a grant of administration 
 
 <details><summary>Amendment history</summary>
 
-- Section 106(1): amended, on 16 September 2011, by [section 7](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009812) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 106(2): amended, on 16 September 2011, by [section 7](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009812) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 106(1): amended, on 16 September 2011, by [section 7](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009812) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 106(2): amended, on 16 September 2011, by [section 7](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009812) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -4033,10 +4039,10 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 <details><summary>Amendment history</summary>
 
 - Section 150A: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 150A(3)(b): amended, on 16 September 2011, by [section 8(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150A(3)(b)(i): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150A(3)(b)(ii): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150A(4): added, on 16 September 2011, by [section 8(3)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(3)(b): amended, on 16 September 2011, by [section 8(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(3)(b)(i): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(3)(b)(ii): added, on 16 September 2011, by [section 8(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150A(4): added, on 16 September 2011, by [section 8(3)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009813) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -4063,10 +4069,10 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 <details><summary>Amendment history</summary>
 
 - Section 150B: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 150B(3)(b): amended, on 16 September 2011, by [section 9(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150B(3)(b)(i): added, on 16 September 2011, by [section 9(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150B(3)(b)(ii): added, on 16 September 2011, by [section 9(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150B(4): added, on 16 September 2011, by [section 9(3)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(3)(b): amended, on 16 September 2011, by [section 9(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(3)(b)(i): added, on 16 September 2011, by [section 9(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(3)(b)(ii): added, on 16 September 2011, by [section 9(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150B(4): added, on 16 September 2011, by [section 9(3)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009814) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -4101,8 +4107,8 @@ In the case of any Maori freehold land that is vested in a trustee, every person
 <details><summary>Amendment history</summary>
 
 - Section 150C: inserted, on 1 July 2002, by [section 24](../2002/16-te-ture-whenua-maori-amendment-act-2002.md#DLM143894) of Te Ture Whenua Maori Amendment Act 2002 (2002 No 16).
-- Section 150C(3)(b): amended, on 16 September 2011, by [section 10(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009815) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 150C(4): added, on 16 September 2011, by [section 10(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009815) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150C(3)(b): amended, on 16 September 2011, by [section 10(1)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009815) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 150C(4): added, on 16 September 2011, by [section 10(2)](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009815) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -4941,7 +4947,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 193: substituted, on 24 June 1996, by section 6(1) of Te Ture Whenua Maori Amendment Act 1996 (1996 No 35).
 - Section 193(2): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
-- Section 193(2)(a): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 193(2)(a): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 - Section 193(2)(a): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 193(2)(b): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 193(2)(c): amended, on 1 July 2009, by [section 30(1)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
@@ -5117,7 +5123,7 @@ to execute an instrument of renewal in accordance with the terms of the lease.
 - Section 201(2A): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(2B): inserted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
 - Section 201(3): substituted, on 1 July 1998, by [section 54(1)](../1998/69-rating-valuations-act-1998.md#DLM427717) of the Rating Valuations Act 1998 (1998 No 69).
-- Section 201 compare note: substituted, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 201 compare note: substituted, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -5691,7 +5697,7 @@ In this Part, unless the context otherwise requires,—
 
 - Section 222(1)(d): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
 - Section 222(1)(e): substituted, on 1 March 2002, by [section 170(1)](../2001/100-public-trust-act-2001.md#DLM124529) of the Public Trust Act 2001 (2001 No 100).
-- Section 222(1)(e): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 222(1)(e): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -6148,7 +6154,7 @@ In this Part, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 249(3): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 249(3): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -6511,8 +6517,8 @@ No shareholder in a Maori incorporation shall have any personal liability, wheth
 <details><summary>Amendment history</summary>
 
 - Section 268: substituted, on 1 July 1994, by [section 17](../1994/69-te-ture-whenua-maori-amendment-act-1994.md#DLM332856) of Te Ture Whenua Maori Amendment Act 1994 (1994 No 69).
-- Section 268(3): amended, on 16 September 2011, by [section 11](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009816) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
-- Section 268(5): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 268(3): amended, on 16 September 2011, by [section 11](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009816) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 268(5): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -7226,7 +7232,7 @@ If, on the partition of any land, the share or interest of any person in the lan
 
 <details><summary>Amendment history</summary>
 
-- Section 295(2): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 295(2): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -7631,7 +7637,7 @@ the court may not exercise the power conferred on the court by subsection (5) un
 
 <details><summary>Amendment history</summary>
 
-- Section 313(1): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of the Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
+- Section 313(1): amended, on 16 September 2011, by [section 12](../2011/76-te-ture-whenua-maori-amendment-act-2011.md#DLM4009817) of Te Ture Whenua Maori Amendment Act 2011 (2011 No 76).
 
 </details>
 
@@ -8972,7 +8978,7 @@ Except as provided in subsection (4) of [section 10](../1955/38-maori-reserved-l
 
 *Amendment(s) incorporated in the Act(s)*.
 
-**Te Ture Whenua Maori Amendment Act 2006<br>Maori Land Amendment Act 2006**
+**Te Ture Whenua Maori Amendment Act 2006 Maori Land Amendment Act 2006**
 
 2006-12-12
 
@@ -9036,7 +9042,7 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 ### 1 General
 
-This is a reprint of the Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of Te Ture Whenua Maori Act 1993 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -9047,6 +9053,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 Companies Amendment Act 2013 (2013 No 111): [section 14](../2013/111-companies-amendment-act-2013.md#DLM5620822)
 
