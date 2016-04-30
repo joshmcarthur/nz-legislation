@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Courts Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 30 April 2016
 
 Jerry Mateparae, Governor-General
 
@@ -333,7 +333,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 #### 1.15 Speaking in Māori
 
-(1) This rule applies to a person entitled under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 to speak Māori in a proceeding (including at the hearing of an interlocutory application or at a conference).
+(1) This rule applies to a person entitled under [section 7(1)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174519) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 to speak Māori in a proceeding (including at the hearing of an interlocutory application or at a conference).
 
 (2) If a person to whom this rule applies wishes to speak Māori in a proceeding or at the hearing of an interlocutory application, that person, or if the person is a witness, the party intending to call that person, must file and serve on every other party to the proceeding a notice of his or her intention to speak Māori.
 
@@ -353,6 +353,12 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 [HCR 1.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 1.15(1): amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
+
 <a id="DLM4891461"></a>
 
 #### 1.16 Translation of documents into te reo Māori
@@ -365,7 +371,7 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 (2) The Registrar must require that translation to be prepared by the party or person on whose behalf the document was served.
 
-(3) The translation must be certified correct by a person holding an endorsed certificate of competency under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987.
+(3) The translation must be certified correct by a person holding an endorsed certificate of competency under [clause 4](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174655) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016.
 
 (4) The translation may be served—
 
@@ -385,16 +391,28 @@ If, in any civil proceeding, any question arises as to the application of any pr
 
 [HCR 1.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
 
+<details><summary>Amendment history</summary>
+
+- Rule 1.16(3): amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
+
 <a id="DLM4891462"></a>
 
 #### 1.17 Failure to give notice
 
 A failure to comply with [rule 1.15](#DLM4891271) does not prevent a person speaking Māori at a conference or hearing, but—
 
-- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [section 15(2)(a) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987, or some other person competent to interpret Māori, to be available at the adjourned conference or hearing:
+- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [clause 1(2)(a) or (c)](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174652) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016, or some other person competent to interpret Māori, to be available at the adjourned conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
 
 [HCR 1.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md); SR 2009/257 [r 3.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 1.17(a): amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM4891463"></a>
 
@@ -3503,7 +3521,7 @@ This subpart (which contains rules on service out of New Zealand) does not apply
 <details><summary>Amendment history</summary>
 
 - Rule 7.2(1): replaced, on 1 January 2015, by [rule 6](347-district-courts-amendment-rules-2014.md#DLM6312388) of the District Courts Amendment Rules 2014 (LI 2014/347).
-- Rule 7.2(7): inserted, on 1 July 2015, by [rule 5](../2015/103-district-courts-amendment-rules-2015.md#DLM6464453) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+- Rule 7.2(7): inserted, on 1 July 2015, by [rule 5](../2015/103-district-courts-amendment-rules-2015.md#DLM6464453) of the District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -6368,7 +6386,7 @@ If it appears to the taker that the person making the affidavit is wholly or par
 
 <details><summary>Amendment history</summary>
 
-- Rule 9.75(4)(aa): inserted, on 1 July 2015, by [rule 7](../2015/103-district-courts-amendment-rules-2015.md#DLM6464455) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+- Rule 9.75(4)(aa): inserted, on 1 July 2015, by [rule 7](../2015/103-district-courts-amendment-rules-2015.md#DLM6464455) of the District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -7898,7 +7916,7 @@ The plaintiff may proceed against any 1 or more defendants under [rule 15.7](#DL
 
 <details><summary>Amendment history</summary>
 
-- Rule 15.7(5)(ab): inserted, on 1 July 2015, by [rule 8](../2015/103-district-courts-amendment-rules-2015.md#DLM6464456) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+- Rule 15.7(5)(ab): inserted, on 1 July 2015, by [rule 8](../2015/103-district-courts-amendment-rules-2015.md#DLM6464456) of the District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -12765,13 +12783,19 @@ Signature:
 
 ###### Notes
 
-- (1) The [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
+- (1) [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
 - (2) If a person intends to speak Māori at all case management conferences and hearings relating to a proceeding or application, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (3) If a person intends to speak Māori at all case management conferences and hearings after a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing at which the person intends to speak Māori, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (4) If a person intends to speak Māori at a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (5) Failure to give notice of intention to speak Māori does not prevent a person speaking Māori at a case management conference or hearing, but the court may—
   - (a) adjourn the conference or hearing to enable the Registrar to arrange for an interpreter to be available at the adjourned case management conference or hearing; and
   - (b) treat the failure to give notice as a relevant consideration in an award of costs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form 4: amended, on 30 April 2016, by [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM6117389"></a>
 
@@ -18654,7 +18678,7 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 4 item 24A: replaced, on 1 July 2015, by [rule 11](../2015/103-district-courts-amendment-rules-2015.md#DLM6464459) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+- Schedule 4 item 24A: replaced, on 1 July 2015, by [rule 11](../2015/103-district-courts-amendment-rules-2015.md#DLM6464459) of the District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -18666,7 +18690,7 @@ A joint memorandum or separate memoranda must be filed and served in accordance 
 
 <details><summary>Amendment history</summary>
 
-- Schedule 5: replaced, on 1 July 2015, by [rule 12](../2015/103-district-courts-amendment-rules-2015.md#DLM6464460) of the  District Courts Amendment Rules 2015 (LI 2015/103).
+- Schedule 5: replaced, on 1 July 2015, by [rule 12](../2015/103-district-courts-amendment-rules-2015.md#DLM6464460) of the District Courts Amendment Rules 2015 (LI 2015/103).
 
 </details>
 
@@ -18699,6 +18723,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 [District Courts Amendment Rules 2015](../2015/103-district-courts-amendment-rules-2015.md#DLM6464445) (LI 2015/103)
 
