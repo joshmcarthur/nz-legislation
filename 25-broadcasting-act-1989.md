@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Broadcasting Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/25-broadcasting-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/25-broadcasting-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/25-broadcasting-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/25/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 April 2016
 
 **Assent:** 27 May 1989
 
@@ -1340,11 +1340,14 @@ The provisions set out in [Schedule 1](#DLM158948) shall apply in respect of the
 
 - (a) transmitting on demand; and
 - (b) producing content for transmitting on demand; and
-- (c) archiving content.
+- (c) archiving content; and
+- (d) other activities to promote the Māori language and Māori culture.
 
 <details><summary>Amendment history</summary>
 
 - Section 53B: substituted, on 14 March 2008, by [section 10](../2008/3-broadcasting-amendment-act-2008.md#DLM1123222) of the Broadcasting Amendment Act 2008 (2008 No 3).
+- Section 53B(2)(c): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+- Section 53B(2)(d): inserted, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 </details>
 
@@ -1443,11 +1446,12 @@ In making funds available under [section 53B](#DLM158060), Te Reo Whakapuaki Iri
 
 #### 53I Membership of Te Reo Whakapuaki Irirangi
 
-The board of Te Reo Whakapuaki Irirangi consists of not more than 7 members.
+The board of Te Reo Whakapuaki Irirangi consists of not more than 5 members appointed by the Minister for Māori Development in accordance with [section 42](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747270) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016.
 
 <details><summary>Amendment history</summary>
 
 - Section 53I: substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 53I: amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 </details>
 
@@ -1879,7 +1883,7 @@ The income of Te Reo Whakapuaki Irirangi shall be exempt from income tax.
 
 (2A) Nothing in subsection (1) restricts the amount of money that a political party or group of related political parties may spend on the production costs of an election programme.
 
-(2B) Nothing in this Act derogates from [section 214B](../1993/87-electoral-act-1993.md#DLM6013344) of the Electoral Act 1993.
+(2B) Nothing in this Act derogates from [section 206C](../1993/87-electoral-act-1993.md#DLM1867468) of the Electoral Act 1993.
 
 (3) Nothing in subsection (1) restricts the broadcasting, in relation to an election, of news or of comments or of current affairs programmes.
 
@@ -3128,6 +3132,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665)
 
