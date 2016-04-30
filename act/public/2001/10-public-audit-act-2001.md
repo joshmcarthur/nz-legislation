@@ -9,9 +9,9 @@ assent: "2001-04-06"
 
 # Public Audit Act 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2016-04-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/10-public-audit-act-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2001/10-public-audit-act-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2001/10-public-audit-act-2001.md) · [Official version](https://www.legislation.govt.nz/act/public/2001/10/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 April 2016
+**Version as at:** 30 April 2016
 
 **Assent:** 6 April 2001
 
@@ -1101,6 +1101,8 @@ Taranaki Scholarships Trust Board
 
 Taratahi Training Centre (Wairarapa) Trust Board
 
+Te Mātāwai
+
 Te Urewera Board as defined in [section 7](../2014/51-te-urewera-act-2014.md#DLM6183614) of the Te Urewera Act 2014
 
 The board established under [Part 7](../2009/32-local-government-auckland-council-act-2009.md#DLM3338662) of the Local Government (Auckland Council) Act 2009
@@ -1141,6 +1143,7 @@ Winston Churchill Memorial Trust
 - Schedule 2 Regenerate Christchurch: inserted, on 19 April 2016, by [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365) of the Greater Christchurch Regeneration Act 2016 (2016 No 14).
 - Schedule 2 Royal New Zealand Foundation for the Blind: repealed, on 30 April 2003, by [section 28(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
 - Schedule 2 Survey Board of New Zealand: repealed, on 1 June 2002, by [section 68(1)](../2002/12-cadastral-survey-act-2002.md#DLM142638) of the Cadastral Survey Act 2002 (2002 No 12).
+- Schedule 2 Te Mātāwai: inserted, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 - Schedule 2 Te Urewera Board: inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Schedule 2 The board established under Part 7 of the Local Government (Auckland Council) Act 2009: inserted, on 1 November 2010, by [section 113(1)](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM3016880) of the Local Government (Auckland Transitional Provisions) Act 2010 (2010 No 37).
 - Schedule 2 Treaty of Waitangi Fisheries Commission: repealed, on 29 November 2004, by [section 214](../2004/78-maori-fisheries-act-2004.md#DLM313622) of the Maori Fisheries Act 2004 (2004 No 78).
@@ -1926,6 +1929,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 Greater Christchurch Regeneration Act 2016 (2016 No 14): [section 152(1)](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579365)
 
