@@ -9,9 +9,9 @@ assent: "2000-12-14"
 
 # New Zealand Public Health and Disability Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2015-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/91-new-zealand-public-health-and-disability-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/91/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2015
+**Version as at:** 30 April 2016
 
 **Assent:** 14 December 2000
 
@@ -2207,13 +2207,19 @@ The instructions referred to in [section 75(3)(b)](#DLM81272) are—
 - (c) that the inquiry board avoid unnecessary formality:
 - (d) that, to the extent reasonably possible, costs of the inquiry be kept within reasonable bounds:
 - (e) that the inquiry board recognise tikanga Maori where appropriate:
-- (f) that the inquiry board receive any evidence written or spoken in Maori (but the fact that this instruction has, or has not, been given to the inquiry board is not to affect the application (if any) of the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) in proceedings before the inquiry board):
+- (f) that the inquiry board receive any evidence written or spoken in Maori (but the fact that this instruction has, or has not, been given to the inquiry board is not to affect the application (if any) of [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) in proceedings before the inquiry board):
 - (g) that the questioning of witnesses (other than by the inquiry board or its support personnel) be available only if—
   - (i) a person's interests may be adversely affected by evidence or a statement of a witness or, and in exceptional circumstances only, a refusal to allow questioning would otherwise contravene natural justice; and
   - (ii) no other procedure would protect adequately the person's interests or avoid the other contravention of natural justice:
 - (h) that the inquiry board hold public hearings in places specified by the Minister, subject to the inquiry board's powers under [section 79](#DLM81276) to hold hearings in private and prohibit publication or disclosure of proceedings:
 - (i) that witnesses who give information in a hearing be given a transcript of the hearing relating to the information and a reasonable chance to clarify the information or to provide any relevant further information:
 - (j) that the inquiry board have the powers under [section 82](#DLM81279) to investigate and the power under [section 83](#DLM81280) to summon witnesses.
+
+<details><summary>Amendment history</summary>
+
+- Section 77(f): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM81275"></a>
 
@@ -2797,7 +2803,7 @@ In [section 105](#DLM81635), **final report**, in relation to a dissolved entity
 - (a) hold any shares or interests in a body corporate or in a partnership, joint venture, or other association of persons if those shares or interests were vested in the organisation by this Act; and
 - (b) be the trustee of a trust if the office as trustee was vested in the organisation by this Act.
 
-(6) On the expiry of the period referred to subsection (5), no organisation may continue to hold such shares or interests or be such a trustee without the consent of the Minister, given in accordance with [section 28](#DLM80822) or [section 63](#DLM81231), as the case may require.
+(6) On the expiry of the period referred to in subsection (5), no organisation may continue to hold such shares or interests or be such a trustee without the consent of the Minister, given in accordance with [section 28](#DLM80822) or [section 63](#DLM81231), as the case may require.
 
 ### Appropriations for purposes of Act
 
@@ -6016,8 +6022,8 @@ This Act is the [New Zealand Public Health and Disability Amendment Act 2010](ht
 
 <details><summary>Amendment history</summary>
 
-- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010 (SR 2010/390).
-- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by the New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011 (SR 2011/7).
+- Section 2(1): sections 1 to 3, 4(2), 5(2) and (3), 8(1), 9, 17 to 20, 24 to 26, and 28 to 30 brought into force, on 9 November 2010, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2010](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/390-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2010/390).
+- Section 2(1): sections 4(1), 5(1), 8(2) and (3), 10 to 15, 22, 23, and 27 brought into force, on 24 February 2011, by the [New Zealand Public Health and Disability Amendment Act 2010 Commencement Order 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/7-new-zealand-public-health-and-disability-amendment-act-2010-commencement-order.md) (SR 2011/7).
 
 </details>
 
@@ -6237,6 +6243,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 [Health and Disability (Geographical Areas of DHBs) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/133-health-and-disability-geographical-areas-of-dhbs-order-2015.md) (LI 2015/133)
 
