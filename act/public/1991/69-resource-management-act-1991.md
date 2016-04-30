@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2015
+**Version as at:** 30 April 2016
 
 **Assent:** 22 July 1991
 
@@ -2895,7 +2895,7 @@ the authority shall hold the hearing in public (unless permitted to do otherwise
 (2) In determining an appropriate procedure for the purposes of subsection (1), the authority shall—
 
 - (a) avoid unnecessary formality; and
-- (b) recognise tikanga Maori where appropriate, and receive evidence written or spoken in Maori and the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) shall apply accordingly; and
+- (b) recognise tikanga Maori where appropriate, and receive evidence written or spoken in Maori and [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) shall apply accordingly; and
 - (c) not permit any person other than the chairperson or other member of the hearing body to question any party or witness; and
 - (d) not permit cross-examination.
 
@@ -2912,6 +2912,7 @@ the authority shall hold the hearing in public (unless permitted to do otherwise
 - Section 39(1)(d): amended, on 1 October 2009, by [section 36(4)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(e): replaced, on 1 October 2009, by [section 36(5)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
 - Section 39(1)(fa): inserted, on 1 October 2009, by [section 36(6)](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2285930) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 39(2)(b): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 - Section 39(3): inserted, on 4 September 2013, by [section 9](../2013/63-resource-management-amendment-act-2013.md#DLM5463508) of the Resource Management Amendment Act 2013 (2013 No 63).
 
 </details>
@@ -16241,13 +16242,14 @@ A person who has a right to appear or is allowed to appear before the Environmen
 
 (2) The Environment Court is not bound by the rules of law about evidence that apply to judicial proceedings.
 
-(3) The Environment Court may receive evidence written or spoken in Maori and the [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) shall apply accordingly.
+(3) The Environment Court may receive evidence written or spoken in Maori and [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) shall apply accordingly.
 
 <details><summary>Amendment history</summary>
 
 - Section 276(1): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 - Section 276(1A): inserted, on 10 August 2005, by [section 100](../2005/87-resource-management-amendment-act-2005.md#DLM360188) of the Resource Management Amendment Act 2005 (2005 No 87).
 - Section 276(2): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
+- Section 276(3): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 - Section 276(3): amended, on 2 September 1996, pursuant to [section 6(2)(a)](../1996/160-resource-management-amendment-act-1996.md#DLM407465) of the Resource Management Amendment Act 1996 (1996 No 160).
 
 </details>
@@ -25034,6 +25036,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 Te Rarawa Claims Settlement Act 2015 (2015 No 79): [section 135](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577847)
 
