@@ -9,9 +9,9 @@ assent: "1987-07-20"
 
 # Māori Language Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/176-maori-language-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/176-maori-language-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/176/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/176-maori-language-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/176-maori-language-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/176/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 30 April 2016
 
 **Assent:** 20 July 1987
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by Te Puni Kōkiri.
+
+<details><summary>Amendment history</summary>
+
+- Māori Language Act 1987: repealed, on 30 April 2016, by [section 48](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174610) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 An Act to declare the Māori language to be an official language of New Zealand, to confer the right to speak Māori in certain legal proceedings, and to establish Te Taura Whiri i te Reo Māori and define its functions and powers
 
@@ -709,6 +715,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 48](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174610)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
