@@ -9,9 +9,9 @@ assent: "2010-06-14"
 
 # Local Government (Auckland Transitional Provisions) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2015-11-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/37-local-government-auckland-transitional-provisions-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/37/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 November 2015
+**Version as at:** 30 April 2016
 
 **Assent:** 14 June 2010
 
@@ -1991,7 +1991,7 @@ Anything done before the commencement of this Part that would have complied with
 - (c) in the case of employees who are being offered positions with a new employer, notify each employee concerned—
   - (i) of who the new employer is; and
   - (ii) whether the employee is being offered the same or a substantially similar position with the new employer; and
-  - (iii) if the employee is being offered a position that is not the same or a substantially similar position, the terms and conditions of employment of the position being offered; and
+  - (iii) if the employee is being offered a position that is not the same or a substantially similar position, of the terms and conditions of employment of the position being offered; and
   - (iv) of the date by which the employee is to notify the chief executive as to whether the employee accepts or declines the offer.
 
 <a id="DLM3016855"></a>
@@ -2875,7 +2875,7 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 
 - (a) may permit a party to question any other party or witness; and
 - (b) may permit cross-examination; and
-- (c) must receive evidence written or spoken in Māori, in which case the [Māori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) applies as if the hearing session were legal proceedings before a tribunal named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of that Act.
+- (c) must receive evidence written or spoken in Māori, in which case [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) applies as if the hearing session were legal proceedings before a tribunal named in [Schedule 2](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174626) of that Act.
 
 (4) Otherwise, the Hearings Panel must establish a procedure for hearing sessions that—
 
@@ -2889,6 +2889,7 @@ The Hearings Panel must give no less than 10 working days' notice of the dates, 
 
 - Section 136: inserted, on 4 September 2013, by [section 6](../2013/64-local-government-auckland-transitional-provisions-amendment-act-2013.md#DLM5464013) of the Local Government (Auckland Transitional Provisions) Amendment Act 2013 (2013 No 64).
 - Section 136(1): amended, on 24 November 2015, by [section 4](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614817) of the Local Government (Auckland Transitional Provisions) Amendment Act 2015 (2015 No 114).
+- Section 136(3)(c): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
 
 </details>
 
@@ -5429,6 +5430,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 [Local Government (Auckland Transitional Provisions) Amendment Act 2015](../2015/114-local-government-auckland-transitional-provisions-amendment-act-2015.md#DLM6614801) (2015 No 114)
 
