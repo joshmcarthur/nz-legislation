@@ -9,9 +9,9 @@ assent: "1908-08-04"
 
 # Judicature Act 1908
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1908/89-judicature-act-1908.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1908/89-judicature-act-1908.md) · [Official version](https://www.legislation.govt.nz/act/public/1908/89/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 30 April 2016
 
 **Assent:** 4 August 1908
 
@@ -444,7 +444,7 @@ No person shall be appointed a Judge unless he has held a practising certificate
 
 #### 11B Certificate by Chief Justice and Chief High Court Judge
 
-No appointment may be made under [section 11](#DLM145594) or [section 11A](#DLM145701) except on a certificate signed by the Chief Justice and the Chief High Court Judge to the effect that, in their opinion, it is necessary for the due conduct of the court's business that 1 or more temporary Judges, or (as the case may require) for 1 or more acting Judges, to be appointed.
+No appointment may be made under [section 11](#DLM145594) or [section 11A](#DLM145701) except on a certificate signed by the Chief Justice and the Chief High Court Judge to the effect that, in their opinion, it is necessary for the due conduct of the court's business that 1 or more temporary Judges, or (as the case may require) 1 or more acting Judges, be appointed.
 
 <details><summary>Amendment history</summary>
 
@@ -2337,7 +2337,7 @@ Nothing in the [Courts (Remote Participation) Act 2010](../2010/94-courts-remote
 
 #### 56F Australian counsel entitled to practise in High Court
 
-A person who is entitled to practise as a barrister, or solicitor, or both, in the Federal Court is entitled to practise as a barrister, or solicitor, or both in relation to—
+A person who is entitled to practise as a barrister, or solicitor, or both, in the Federal Court is entitled to practise as a barrister, or solicitor, or both, in relation to—
 
 - (a) a New Zealand proceeding before the High Court sitting in Australia:
 - (b) the examination, cross-examination, or re-examination of a witness in Australia whose evidence is being taken by video link or telephone conference in a New Zealand proceeding before the High Court in New Zealand:
@@ -4224,7 +4224,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 #### 1.11 Speaking in Māori
 
-(1) This rule applies to a person entitled under [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 to speak Māori in a proceeding or at the hearing of an interlocutory application.
+(1) This rule applies to a person entitled under [section 7(1)](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747108) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 to speak Māori in a proceeding or at the hearing of an interlocutory application.
 
 (2) If a person to whom this rule applies wishes to speak Māori in a proceeding or at the hearing of an interlocutory application, that person, or, if the person is a witness, the party intending to call that person, must file and serve on every other party to the proceeding a notice of his or her intention to speak Māori.
 
@@ -4244,6 +4244,12 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 1908 No 89 Schedule 2 r 65A
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 1.11(1): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
+
 <a id="DLM1818551"></a>
 
 #### 1.12 Translation of documents into te reo Māori
@@ -4256,7 +4262,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 (2) The Registrar must require that translation to be prepared by the party or person on whose behalf the document was served.
 
-(3) The translation must be certified correct by a person holding an endorsed certificate of competency under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987.
+(3) The translation must be certified correct by a person holding an endorsed certificate of competency under [clause 4](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747360) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016.
 
 (4) The translation may be served—
 
@@ -4276,16 +4282,28 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 1908 No 89 Schedule 2 rr 62–64
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 1.12(3): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
+
 <a id="DLM1818552"></a>
 
 #### 1.13 Failure to give notice
 
 A failure to comply with [rule 1.11](#DLM1818550) does not prevent a person speaking Māori at a case management conference or pre-trial conference or hearing, but—
 
-- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [section 15(2)(a) or (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) of the Maori Language Act 1987 or some other person competent to interpret Māori to be available at the adjourned case management conference or hearing:
+- (a) the court may adjourn the conference or hearing to enable the Registrar to arrange for a person who holds a certificate of competency under [clause 1(2)(a) or (c)](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6747357) of Schedule 6 of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 or some other person competent to interpret Māori to be available at the adjourned case management conference or hearing:
 - (b) the court may treat the failure to comply as a relevant consideration in an award of costs.
 
 1908 No 89 Schedule 2 r 65B
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 rule 1.13(a): amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM1818553"></a>
 
@@ -8197,7 +8215,7 @@ If either party to a proceeding to which [section 19A](#DLM145752) of the Act ap
 
 (3) The plaintiff must, as soon as practicable after being notified of the date of the case management conference, give notice of that date to everyone who has been, or is to be, served with a copy of the notice of proceeding and statement of claim.
 
-(4) The parties must, not later than 2 working days before the case management conference,––
+(4) The parties must, not later than 2 working days before the case management conference,—
 
 - (a) file a joint memorandum; or
 - (b) each file a memorandum.
@@ -12616,9 +12634,9 @@ If the documents specified in [rule 12.4(4)](#DLM1819199) have not been served w
 - (a) in the case of a defendant, setting out the defence to the cause or causes of action that are subject to the summary judgment application; or
 - (b) in the case of a plaintiff, setting out the reasons why the defendant’s defences do not succeed against the plaintiff’s cause or causes of action.
 
-(2) If an opposing party does not file and serve the documents required by subclause (1), the party may not be heard in opposition to the application without the leave of the court.
+(3) If an opposing party does not file and serve the documents required by subclause (1), the party may not be heard in opposition to the application without the leave of the court.
 
-(3) [Rule 7.24(2) and (3)](#DLM1818883) apply, with all necessary modifications, to a notice of opposition filed under subclause (1)(a).
+(4) [Rule 7.24(2) and (3)](#DLM1818883) apply, with all necessary modifications, to a notice of opposition filed under subclause (1)(a).
 
 1908 No 89 Schedule 2 r 141
 
@@ -16003,7 +16021,7 @@ In this Part,—
 
 (4) Any date fixed by the decision-maker is to be treated as a determination for the purposes of [rule 7.50](#DLM1818911).
 
-(5) The decision-maker or, as the case requires, the court may, on application, extend the period for bringing an application under this rule, if the enactment under which the appeal is sought to be brought—
+(5) The decision-maker or, as the case requires, the court, may, on application, extend the period for bringing an application under this rule, if the enactment under which the appeal is sought to be brought—
 
 - (a) permits the extension; or
 - (b) does not limit the time prescribed for making the application.
@@ -17495,6 +17513,8 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 
 </details>
 
+*\[Repealed\]*
+
 <a id="DLM1819679"></a>
 
 #### 23.27 Scope
@@ -17504,6 +17524,8 @@ The form of an enforcement process within the meaning of [rule 17.3](#DLM1819350
 - Schedule 2 rule 23.27: repealed, on 11 October 2013, by [rule 23](../../../secondary-legislation/pco-drafted/2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5502025) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM1819680"></a>
 
@@ -22880,13 +22902,19 @@ Signature:
 
 ###### Notes
 
-- (1) The [Maori Language Act 1987](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/176-maori-language-act-1987.md) entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
+- (1) [Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174502) entitles the following persons to speak Māori in legal proceedings: the parties to the proceedings, witnesses, counsel, and, with the leave of the court, other persons.
 - (2) If a person intends to speak Māori at all case management conferences and hearings relating to a proceeding or application, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (3) If a person intends to speak Māori at all case management conferences and hearings after a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the first case management conference or hearing at which the person intends to speak Māori, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (4) If a person intends to speak Māori at a particular case management conference or hearing, the person (or, if the person is a witness, the party intending to call the person as a witness) must, at least 10 working days before the case management conference or hearing, file this notice in the registry of the court and serve a copy of the notice on every other party to the proceeding or application.
 - (5) Failure to give notice of intention to speak Māori does not prevent a person speaking Māori at a case management conference or hearing, but the court may—
   - (a) adjourn the conference or hearing to enable the Registrar to arrange for an interpreter to be available at the adjourned case management conference or hearing; and
   - (b) treat the failure to give notice as a relevant consideration in an award of costs.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Schedule 1 form G 12: amended, on 30 April 2016, by [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613) of Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17).
+
+</details>
 
 <a id="DLM1817623"></a>
 
@@ -22990,7 +23018,7 @@ Signature:
 | --- |
 | \*Select one. |
 
-*Add the following notice if the defendant is to be served overseas (other than in Australia and under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010). If the defendant is to be served in Australia and under section 13 of the Trans-Tasman Proceedings Act 2010, do not use the following notice, but use instead the information that [section 15](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act requires to be served on the defendant (see [form 1](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500338) of the Schedule of the Trans-Tasman Regulations and Rules 2013).*
+*Add the following notice if the defendant is to be served overseas (other than in Australia and under [section 13](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010). If the defendant is to be served in Australia and under section 13 of the Trans-Tasman Proceedings Act 2010, do not use the following notice, but use instead the information that [section 15](../2010/108-trans-tasman-proceedings-act-2010.md#DLM2576335) of that Act requires to be served on the defendant (see [form 1](../../../secondary-legislation/pco-drafted/2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500338) of the Schedule of the Trans-Tasman Proceedings Regulations and Rules 2013).*
 
 ###### Notice to defendant served overseas
 
@@ -29980,10 +30008,6 @@ Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
-|  |
-| --- |
-| \_\_\_\_ |
-
 **Rules**
 
 #### 1 Title
@@ -30084,10 +30108,6 @@ Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
-|  |
-| --- |
-| \_\_\_\_ |
-
 **Rules**
 
 #### 1 Title
@@ -30117,10 +30137,6 @@ At Wellington this 11th day of May 2009
 Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
 
 **Rules**
 
@@ -30176,10 +30192,6 @@ At Wellington this 19th day of April 2010
 Present:<br>His Excellency the Governor-General in Council
 
 Pursuant to section 51C of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee established under section 51B of the Judicature Act 1908 (of whom at least 1 was a Judge of the High Court), makes the following rules.
-
-|  |
-| --- |
-| \_\_\_\_ |
 
 **Rules**
 
@@ -30273,6 +30285,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
 [High Court Amendment Rules 2015](../../../secondary-legislation/pco-drafted/2015/102-high-court-amendment-rules-2015.md#DLM6467600) (LI 2015/102)
 
