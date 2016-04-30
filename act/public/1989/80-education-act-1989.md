@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 30 April 2016
 
 **Assent:** 29 September 1989
 
@@ -18689,11 +18689,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (3B) The rates of student allowances set under this section (except the rates of allowances provided in respect of accommodation expenses) must be adjusted, by regulations made under subsection (1), as at 1 April each year so that in each case the new rate (after the deduction of standard tax) is the rate at that date (after the deduction of standard tax and before the adjustment under this section is made) adjusted by an amount equal to the percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
-(3BA) Despite subsection (3B), if any rate of student allowance is increased on 1 April 2016 by regulations (**regulations A**), not being the regulations required to be made under subsection (3B) that come into force on 1 April 2016 (**regulations B**), then—
-
-- (a) regulations A come into force immediately before regulations B; and
-- (b) the adjustment to the rate of the allowance required to be made by regulations B is to the rate as at 31 March 2016; and
-- (c) the amount by which the rate of allowance is increased by regulations A is added to the adjustment made by regulations B.
+(3BA) *\[Repealed\]*
 
 (3C) The adjustments (by any percentage movement upwards in the CPI) required under subsection (3B) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (3B) and (3F), be calculated,—
 
@@ -18718,7 +18714,7 @@ In this Part of this Act, unless the context otherwise requires,—
 
 (5) Until regulations under this section set out the value of allowances established by the regulations, the allowances have the annual or other value prescribed by the Minister by notice in the *Gazette*.
 
-(6) Subsection (3BA) is repealed on 30 April 2016, and this subsection is repealed immediately after.
+(6) *\[Repealed\]*
 
 1964 No 135 s 203(2)
 
@@ -18734,7 +18730,7 @@ Subsection (3BA) is repealed on 30 April 2016, and this subsection is repealed i
 - Section 303(2)(b): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 303(3A): inserted, on 17 May 2006, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 303(3B): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
-- Section 303(3BA): inserted, on 10 December 2015, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/117-education-amendment-act-no-2-2015.md) of the Education Amendment Act (No 2) 2015 (2015 No 117).
+- Section 303(3BA): repealed, on 30 April 2016, by [section 303(6)](#DLM186860).
 - Section 303(3C): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
 - Section 303(3C): amended, on 24 October 2012, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/79-education-student-allowances-indexationbudget-measures-amendment-act-2012.md) of the Education (Student Allowances Indexation—Budget Measures) Amendment Act 2012 (2012 No 79).
 - Section 303(3D): inserted, on 27 September 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/103-education-amendment-act-no-2-2010.md) of the Education Amendment Act (No 2) 2010 (2010 No 103).
@@ -18744,7 +18740,7 @@ Subsection (3BA) is repealed on 30 April 2016, and this subsection is repealed i
 - Section 303(4)(a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 303(4)(b): replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 303(5): inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
-- Section 303(6): inserted, on 10 December 2015, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/117-education-amendment-act-no-2-2015.md) of the Education Amendment Act (No 2) 2015 (2015 No 117).
+- Section 303(6): repealed, on 30 April 2016, by [section 303(6)](#DLM186860).
 
 </details>
 
@@ -25227,8 +25223,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
-[Education Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/117-education-amendment-act-no-2-2015.md) (2015 No 117)
-
 Education (Extension of Application Period) Order 2015 (LI 2015/191): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/191-education-extension-of-application-period-order-2015.md)
 
 [Education (Specified Institutions) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/78-education-specified-institutions-order-2015.md) (LI 2015/78)
@@ -25387,6 +25381,6 @@ Judicature Amendment Act 1991 (1991 No 60): [section 3(4)](https://github.com/jo
 
 [Education Amendment Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) (1989 No 156)
 
-Education Act 1989 (1989 No 80): [section 9(8)](#DLM177471)
+Education Act 1989 (1989 No 80): [sections 9(8)](#DLM177471), [303(6)](#DLM186860)
 
 Public Finance Act 1989 (1989 No 44): [section 65R(3)](44-public-finance-act-1989.md#DLM162942)
