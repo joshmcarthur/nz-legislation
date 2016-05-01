@@ -9,9 +9,9 @@ assent: "1996-08-13"
 
 # Fisheries Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/88-fisheries-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/88-fisheries-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/88-fisheries-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/88/en/2016-05-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 May 2016
 
 **Assent:** 13 August 1996
 
@@ -267,7 +267,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 
 **foreign fishing vessel** means any fishing vessel that is neither a New Zealand fishing vessel nor a New Zealand ship
 
-**foreign-owned New Zealand fishing vessel** means a fishing vessel registered with consent under [section 103(4)](#DLM396970)
+**foreign-owned New Zealand fishing vessel** means a fishing vessel registered with consent under [section 103A(4)](#DLM6831833)
 
 **foreign vessel** means any vessel that is neither a vessel registered under this Act nor a New Zealand ship
 
@@ -644,6 +644,7 @@ regardless of the scale, intensity, duration, or frequency of the effect; and al
 - Section 2(1) **fisheries services** paragraph (d): amended, on 8 August 2014, by [section 10](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794441) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) **fishing year** paragraph (a): amended, on 23 June 1998, by [section 2(1)](../1998/67-fisheries-remedial-issues-amendment-act-1998.md#DLM427235) of the Fisheries (Remedial Issues) Amendment Act 1998 (1998 No 67).
 - Section 2(1) **fishing year** paragraph(aa): inserted, on 1 July 2000, by [section 5](../2000/20-fisheries-amendment-act-2000.md#DLM56903) of the Fisheries Amendment Act 2000 (2000 No 20).
+- Section 2(1) **foreign-owned New Zealand fishing vessel**: amended, on 1 May 2016, by [section 7](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794422) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 - Section 2(1) **Foveaux Strait dredge oyster**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **Foveaux Strait dredge oyster fishery**: inserted, on 1 April 1998, by [section 3(1)](../1998/6-fisheries-foveaux-strait-dredge-oyster-fishery-amendment-act-1998.md#DLM424416) of the Fisheries (Fouveaux Strait Dredge Oyster Fishery) Amendment Act 1998 (1998 No 6).
 - Section 2(1) **fresh water eel**: inserted, on 1 October 2000, by [section 2](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41070) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
@@ -764,7 +765,7 @@ This Act shall be interpreted, and all persons exercising or performing function
 - (a) prevent a regional council from taking into account the effects of aquaculture activities on fishing or fisheries resources when carrying out its functions under [section 30(1)(d)](../1991/69-resource-management-act-1991.md#DLM232560) of the Resource Management Act 1991; or
 - (b) prevent any coastal permit authorising aquaculture activities from being granted.
 
-(3) In this section—
+(3) In this section,—
 
 **fishing sector** means—
 
@@ -805,7 +806,7 @@ This Act shall bind the Crown.
 
 (1) The purpose of this Act is to provide for the utilisation of fisheries resources while ensuring sustainability.
 
-(2) In this Act—
+(2) In this Act,—
 
 **ensuring sustainability** means—
 
@@ -1239,7 +1240,7 @@ the Minister may, by notice in the *Gazette*, impose such emergency measures in 
 
 (2) The Minister must determine to make the stock or species concerned subject to the quota management system, unless he or she determines that the purpose of this Act would be better met by setting 1 or more sustainability measures under [section 11](#DLM395397) (other than a total allowable catch set under [section 13](#DLM395507) or [section 14](#DLM395514)).
 
-(3) Before determining whether the criteria in subsection (1)(a) or (b) have been satisfied, and before making a determination under subsection (2) the Minister must consult those persons or organisations considered by the Minister to be representative of the classes of persons who have an interest in the relevant determination.
+(3) Before determining whether the criteria in subsection (1)(a) or (b) have been satisfied, and before making a determination under subsection (2), the Minister must consult those persons or organisations considered by the Minister to be representative of the classes of persons who have an interest in the relevant determination.
 
 (4) As soon as practicable after making a determination under subsection (2), the Minister must give his or her reasons for the determination in writing to any persons or organisations consulted under subsection (3).
 
@@ -1783,7 +1784,7 @@ The Minister may recommend the alteration of any quota management area under [se
 
 #### 32 Criteria of eligibility to receive provisional catch history for quota management stock
 
-(1) If a stock is declared by notice under [section 18](#DLM395538) to be subject to the quota management system a person is eligible to receive provisional catch history for the stock if the person—
+(1) If a stock is declared by notice under [section 18](#DLM395538) to be subject to the quota management system, a person is eligible to receive provisional catch history for the stock if the person—
 
 - (a) either,—
   - (i) *\[Repealed\]*
@@ -2015,7 +2016,7 @@ under this Act, may, on or before the date specified in the public notification 
 - (a) both—
   - (i) the person's right to appeal under [section 51(1)(b)](#DLM396027); and
   - (ii) that the appeal must be lodged not later than the date specified for the purpose in the notice; and
-- (b) if the chief executive considers under [section 35(1)(b)](#DLM395930) that the person is not eligible to receive quota, that unless the person lodges an appeal not later than the date specified under paragraph (a)(ii) the person may transfer the person's provisional catch history within the period of 20 working days commencing on the day after that specified date, and that, if the provisional catch history is not transferred within that period, it shall be deemed to be cancelled on the expiration of that period; and
+- (b) if the chief executive considers under [section 35(1)(b)](#DLM395930) that the person is not eligible to receive quota, that, unless the person lodges an appeal not later than the date specified under paragraph (a)(ii), the person may transfer the person's provisional catch history within the period of 20 working days commencing on the day after that specified date, and that, if the provisional catch history is not transferred within that period, it shall be deemed to be cancelled on the expiration of that period; and
 - (c) if the chief executive considers, under [section 35(1)(b)(ii)(B)](#DLM395930), that the person is not eligible to receive quota,—
   - (i) the person's right to appeal under [section 51(1)(b)](#DLM396027) and apply for a declaration under section 51(2); and
   - (ii) that any appeal to the Catch History Review Committee or application for a declaration to the High Court must be lodged not later than the date specified under paragraph (a)(ii).
@@ -3520,6 +3521,12 @@ The explanatory note of an Order in Council made under [section 74(7)](#DLM39651
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2017-07-01
+
+[Fisheries (Schedule 8) Order 2016](../../../secondary-legislation/pco-drafted/2016/145-fisheries-schedule-8-order-2016.md#DLM6872410)
+
+Order is revoked at the end of 30 June 2017, unless earlier confirmed by an Act of Parliament.
+
 <details><summary>Amendment history</summary>
 
 - Section 74A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -3829,7 +3836,7 @@ whichever happens first.
 - (b) a company of which the commercial fisher is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
 - (c) a partnership or unincorporated joint venture that would be a subsidiary of the commercial fisher, or of which the commercial fisher would be a subsidiary, if the partnership or joint venture were incorporated as a company with shareholdings corresponding to the interests, including returns, of the partners in the partnership or participants in the joint venture.
 
-(12) Despite subsection (11)—
+(12) Despite subsection (11),—
 
 - (a) Te Ohu Kai Moana Trustee Limited, a mandated iwi organisation, or members of an iwi, are not to be regarded as being included with any other person, whether or not that person is a mandated iwi organisation, merely because any of them has the status of being—
   - (i) a beneficiary or income shareholder of Aotearoa Fisheries Limited; or
@@ -3941,7 +3948,7 @@ but any delay or failure to give that notification or make that record does not 
 - (b) a company of which the commercial fisher is a subsidiary within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993; or
 - (c) a partnership or unincorporated joint venture that would be a subsidiary of the commercial fisher, or of which the commercial fisher would be a subsidiary, if the partnership or joint venture were incorporated as a company with shareholdings corresponding to the interests, including returns, of the partners in the partnership or participants in the joint venture.
 
-(6) Despite subsection (5)—
+(6) Despite subsection (5),—
 
 - (a) Te Ohu Kai Moana Trustee Limited, a mandated iwi organisation, or members of an iwi are not to be regarded as being included with another person (whether or not that person is a mandated iwi organisation), merely because any of them is—
   - (i) a beneficiary or income shareholder of Aotearoa Fisheries Limited; or
@@ -4062,7 +4069,7 @@ on the grounds that the situation relied upon under [section 79(1) and (5)](#DLM
 
 (6) Any commercial fisher who is dissatisfied with any new notification issued by the chief executive under subsection (5) may, within 20 working days after the date specified for the purpose in the notification of the decision, appeal to a District Court against the decision (which appeal may relate to any matters that were the subject of the commercial fisher's request for review) and the following provisions apply in relation to every such appeal:
 
-- (a) the appeal shall be commenced by way of an originating application under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Court Rules 1992:
+- (a) the appeal shall be commenced by way of an originating application under [Part 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992:
 - (b) the court—
   - (i) shall consider each of the matters to which the appeal relates; and
   - (ii) shall make a final determination in respect of each of those matters; and
@@ -4573,7 +4580,7 @@ under the authority of a fishing permit unless that person is the holder of that
   - (ii) during the period commencing on 1 October 1990 and ending with the close of 30 September 1992, that person lawfully took fish, aquatic life, or seaweed under the authority of the fishing permit held by that person; and
   - (iii) the chief executive is satisfied that the fish, aquatic life, or seaweed taken by that person, during that period were—
     - (A) 1 or more of the stocks named in the fishing permit held by that person; and
-    - (B) were caught as a target stock (other than bycatch); or
+    - (B) caught as a target stock (other than bycatch); or
 - (b) a fishing permit was issued to that person under [section 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/87-fisheries-amendment-act-1994.md) of the Fisheries Amendment Act 1994.
 
 (2) A fishing permit issued under subsection (1) shall not authorise a person to take a stock or species listed in [Schedule 4C](#DLM401704), unless either—
@@ -4682,7 +4689,7 @@ If any decision in respect of a fishing permit or high seas fishing permit is ma
   - (i) education; or
   - (ii) investigative research; or
   - (iii) management or eradication of unwanted aquatic life; or
-  - (iv) the carrying out of trials and experiments with fishing vessels or fishing gear or any other apparatus or technique which is capable of being used in connection with the taking of fish, aquatic life, or seaweed:
+  - (iv) the carrying out of trials and experiments with fishing vessels or fishing gear or any other apparatus or technique that is capable of being used in connection with the taking of fish, aquatic life, or seaweed:
 - (b) for the purposes of sport or recreation in the case of any disabled person within the meaning of the Disabled Persons Employment Promotion Act 1960 who, in the opinion of the chief executive, would otherwise be unable, because of the person's disability, to fish by the methods permitted by this Act:
 - (c) for any other purpose approved by the Minister after consultation with such persons and organisations as he or she considers are representative of those classes of persons having an interest in the granting of a special permit for such a purpose, including Maori, environmental, commercial, and recreational interests.
 
@@ -4817,70 +4824,87 @@ The High Seas Permit Register must contain all the particulars required by regul
 
 #### 103 Fishing vessels must be registered
 
-(1) No person shall use a fishing vessel, or any tender of that fishing vessel, to take fish, aquatic life, or seaweed for sale, in New Zealand fisheries waters, unless—
+(1) A person must not use a fishing vessel, or any tender of that fishing vessel, to take fish, aquatic life, or seaweed for sale, in New Zealand fisheries waters, unless—
 
-- (a) the vessel is registered in the Fishing Vessel Register as a fishing vessel; and
-- (b) that person is named in that register as an operator of, or a notified user in relation to, that vessel; and
+- (a) the vessel is a New Zealand ship or has been exempted under [section 103A(1)](#DLM6831833) from that requirement; and
+- (b) the vessel is registered under this section in the Fishing Vessel Register as a fishing vessel; and
 - (c) that person complies with all conditions of registration.
 
-(2) Every application to register a fishing vessel shall—
+(2) An application to register a fishing vessel must—
 
 - (a) be made by the operator of that fishing vessel; and
 - (b) be made to the chief executive in the approved form and be accompanied by the prescribed fee (if any); and
-- (c) in the case of a vessel that requires the consent of the chief executive under subsection (4) to be registered, specify the name and address of a person (other than an overseas person) to be the authorised agent (for the purpose of this Act and the purposes specified in subsection (5)) of the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel; and
-- (d) be supported by such evidence as may be specified in the approved form.
+- (c) be supported by evidence of the vessel's registration as a New Zealand ship or its exemption under [section 103A(1)](#DLM6831833), and any other evidence that may be specified in the approved form.
 
-(3) If the chief executive, having received an application made in accordance with this section, is satisfied that the vessel is eligible to be registered, he or she shall, as soon as practicable,—
+(3) Consent under [section 103A(4)](#DLM6831833) is required before a foreign-owned vessel (other than a vessel owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent) may be registered as a fishing vessel.
 
-- (a) register the fishing vessel for a specified period not exceeding 5 years; and
+(4) If the chief executive, having received an application made in accordance with this section, is satisfied that the vessel is registered as a New Zealand ship or has been exempted under [section 103A(1)](#DLM6831833) from that requirement, and is otherwise eligible to be registered under this section, he or she must, as soon as practicable,—
+
+- (a) register the fishing vessel,—
+  - (i) in the case of a New Zealand ship, for a period not exceeding 5 years; or
+  - (ii) in the case of a vessel exempted from the requirement to be a New Zealand ship, for the relevant period under [section 103A(3)](#DLM6831833):
 - (b) issue to the operator a certificate of registration in respect of that vessel.
 
-(4) No vessel owned or operated by an overseas person (other than an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent) shall be registered under this section unless the chief executive has consented, either generally or particularly, to the registration of the vessel or vessels owned or operated by that person; and any consent under this subsection may be granted subject to such conditions as the chief executive thinks fit to impose (and such conditions may include, but are not limited to, conditions that relate to fisheries management, employment, vessel safety, or compliance with maritime rules relating to pollution and the discharge of waste material from vessels).
+(5) All conditions of the chief executive's consent to the registration of a vessel in the Fishing Vessel Register are deemed for all purposes to be conditions of the registration of the vessel.
 
-(4A) The chief executive may, from time to time, by written notice to the operator of a vessel with effect from the date specified in the notice amend, add to, or revoke any conditions of the consent to the registration of the vessel.
+(6) This section does not require that a vessel be registered as a fishing vessel merely because it is used to take fish, aquatic life, or seaweed produced as part of a lawful fish farming operation.
 
-(5) If the chief executive consents under subsection (4) to the registration of any vessel, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent, the following provisions apply while the vessel is in New Zealand fisheries waters:
-
-- (a) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a temporary entry class visa with conditions that allow the person to work under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) shall be deemed to be an employee:
-- (b) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and such provisions of any other enactments as are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) shall be deemed to be,—
-  - (i) if the operator of the vessel is the employer or contractor of those persons, the operator:
-  - (ii) in any other case, the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel:
-- (c) for the purpose of determining whether the payment to any person engaged or employed to do work on any such vessel meets the requirements of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the hours of work of, the payments received by, and the entitlements to payment of that person shall be assessed in relation to the whole of each period of such engagement or employment in New Zealand fisheries waters:
-- (d) Labour Inspectors within the meaning of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) may exercise their powers under that Act and under the enactments referred to in paragraph (a) within New Zealand fisheries waters in respect of any person deemed to be an employee or employer by virtue of paragraph (a) or paragraph (b):
-- (e) if the operator of any vessel is not the employer by virtue of paragraph (b), then, notwithstanding any responsibility that may rest with the employer, the authorised agent referred to in subsection (2)(c) shall be responsible under the enactments referred to in paragraph (a) for providing any information and records to any Labour Inspector exercising powers under those Acts:
-- (f) the authorised agent referred to in subsection (2)(c) may be served with any documents requiring service under any of the enactments referred to in paragraph (a), and such service shall be deemed to be service on the employer:
-- (g) the Employment Relations Authority and the Employment Court may exercise jurisdiction in respect of any employment relationship that arises by virtue of paragraph (a) or paragraph (b) as if it were a lawful employment relationship subject to New Zealand law.
-
-(6) Without limiting anything in subsection (5), in considering whether to consent to the registration of a vessel owned or operated by an overseas person referred to in subsection (4), the chief executive shall have regard to—
-
-- (a) the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, foreign charterparty, notified user, master, or crew; and
-- (b) the nature of the charter or other agreement with the operator (if any); and
-- (ba) any risk associated with fisheries management, employment, vessel safety, or compliance with maritime rules relating to pollution and the discharge of waste material from vessels that the chief executive considers would be likely to result if the vessel were to be registered; and
-- (c) such other matters as the chief executive considers relevant.
-
-(6AA) All conditions of the chief executive's consent to the registration of a vessel in the Fishing Vessel Register are deemed for all purposes to be conditions of the registration of the vessel.
-
-(6A) This section does not require that a vessel be registered merely because it is used to take fish, aquatic life, or seaweed produced as part of a lawful fish farming operation.
-
-(7) Every person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) who contravenes subsection (1).
+(7) A person commits an offence and is liable to the penalty set out in [section 252(5)](#DLM398820) if the person contravenes subsection (1).
 
 <details><summary>Amendment history</summary>
 
-- Section 103(1)(c): replaced, on 8 August 2014, by [section 4(1)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 103(2)(b): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 103(3): amended, on 9 September 1999, pursuant to [section 90(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM41015) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 103(4): amended, on 8 August 2014, by [section 4(2)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 103(4): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 103(4A): inserted, on 8 August 2014, by [section 4(3)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 103(5): amended, on 25 August 2005, by [section 75](../2005/82-overseas-investment-act-2005.md#DLM358540) of the Overseas Investment Act 2005 (2005 No 82).
-- Section 103(5): amended, on 1 October 2001, by [section 38(1)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39956) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
-- Section 103(5)(a): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
-- Section 103(5)(d): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 103(5)(g): amended, on 2 October 2000, by [section 240](../2000/24-employment-relations-act-2000.md#DLM61487) of the Employment Relations Act 2000 (2000 No 24).
-- Section 103(6)(a): substituted, on 1 October 2001, by [section 12](../1999/103-fisheries-act-1996-amendment-no-2-1999.md#DLM41095) of the Fisheries Act 1996 Amendment Act (No 2) 1999 (1999 No 103).
-- Section 103(6)(ba): inserted, on 8 August 2014, by [section 4(4)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 103(6AA): inserted, on 8 August 2014, by [section 4(5)](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794415) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
-- Section 103(6A): inserted, on 1 October 2001, by [section 38(2)](../1999/101-fisheries-act-1996-amendment-act-1999.md#DLM39956) of the Fisheries Act 1996 Amendment Act 1999 (1999 No 101).
+- Section 103: replaced, on 1 May 2016, by [section 8](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794424) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
+
+</details>
+
+<a id="DLM6831833"></a>
+
+#### 103A Process for granting exemption from requirement to be New Zealand ship and granting consent to registration
+
+(1) The chief executive may, on application, exempt a vessel from the requirement to be a New Zealand ship if satisfied that—
+
+- (a) the vessel will be used only for carrying out fisheries-related research commissioned or approved by the chief executive; and
+- (b) the operator of the vessel or, if the operator is an overseas person, the authorised agent has made reasonable efforts to find a replacement vessel that is a New Zealand ship but was unsuccessful; and
+- (c) the exemption will be in New Zealand’s interests; and
+- (d) there will be sufficient New Zealand control of the operations of the vessel during the period for which it is exempted.
+
+(2) An application under subsection (1) must—
+
+- (a) be made by the operator of the vessel or, if the operator is an overseas person, by the authorised agent; and
+- (b) be made in the approved form; and
+- (c) be accompanied by the prescribed fee and the evidence specified in the approved form.
+
+(3) An exemption may be granted for the period specified in the special permit issued for the purposes of the fisheries-related research.
+
+(4) For the purposes of [section 103(3)](#DLM396970), the chief executive may—
+
+- (a) grant consent, either generally or particularly, to the registration of 1 or more foreign-owned vessels operated by any person; and
+- (b) grant consent under this section subject to any conditions that the chief executive thinks fit to impose (and such conditions may include, but are not limited to, conditions that relate to fisheries management, employment, vessel safety, or compliance with maritime rules relating to pollution and the discharge of waste material from vessels).
+
+(5) The chief executive must have regard to the following matters before deciding whether or not to grant consent under this section:
+
+- (a) any risk associated with fisheries management, employment, vessel safety, or compliance with maritime rules relating to pollution and the discharge of waste material from vessels that the chief executive considers would be likely to result if the vessel were to be registered; and
+- (b) the previous offending history (if any), in relation to fishing or transportation (whether within the national fisheries jurisdiction of New Zealand or another country, or on the high seas), of the vessel's owner, operator, foreign charter party, notified user, master, or crew; and
+- (c) the nature of the charter or other agreement with the operator (if any); and
+- (d) any other matters that the chief executive considers relevant.
+
+(6) The chief executive may, from time to time, by written notice to the operator of a vessel with effect from the date specified in the notice amend, add to, or revoke any conditions of the consent to the registration of the vessel.
+
+(7) If the chief executive grants an exemption under subsection (1) from the requirement to be a New Zealand ship, or if a vessel is owned or operated by an overseas person who has obtained consent under the overseas investment fishing provisions or is exempt from the requirement for that consent, the following provisions apply while the vessel is in New Zealand fisheries waters:
+
+- (a) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and any provisions of any other enactments that are necessary to give full effect to those Acts, a person engaged or employed to do work on the vessel who holds a temporary entry class visa with conditions that allow the person to work under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300) is deemed to be an employee:
+- (b) for the purposes of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807), and any provisions of any other enactments that are necessary to give full effect to those Acts, the employer of a person referred to in paragraph (a) is deemed to be,—
+  - (i) if the operator of the vessel is the employer or contractor of those persons, the operator:
+  - (ii) in any other case, the person from whom the operator has, by virtue of a lease, a sublease, a charter, a subcharter, or otherwise, for the time being obtained possession and control of the vessel:
+- (c) for the purpose of determining whether the payment to any person engaged or employed to do work on any such vessel meets the requirements of the [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092), the hours of work of, the payments received by, and the entitlements to payment of that person must be assessed in relation to the whole of each period of such engagement or employment in New Zealand fisheries waters:
+- (d) Labour Inspectors within the meaning of the [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) may exercise their powers under that Act and under the enactments referred to in paragraph (a) within New Zealand fisheries waters in respect of any person deemed to be an employee or employer by virtue of paragraph (a) or (b):
+- (e) if the operator of any vessel is not the employer by virtue of paragraph (b), then, despite any responsibility that may rest with the employer, the authorised agent referred to in subsection (2) is responsible under the enactments referred to in paragraph (a) for providing any information and records to any Labour Inspector exercising powers under those Acts:
+- (f) the authorised agent referred to in subsection (2) may be served with any documents requiring service under any of the enactments referred to in paragraph (a), and such service is deemed to be service on the employer:
+- (g) the Employment Relations Authority and the Employment Court may exercise jurisdiction in respect of any employment relationship that arises by virtue of paragraph (a) or (b) as if it were a lawful employment relationship subject to New Zealand law.
+
+<details><summary>Amendment history</summary>
+
+- Section 103A: inserted, on 1 May 2016, by [section 8](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794424) of the Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014 (2014 No 60).
 
 </details>
 
@@ -7729,7 +7753,7 @@ In this Part,—
 
 #### 186D Chief executive may seek information or consult certain persons for purposes of making aquaculture decision
 
-(1) After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under section 107F of the Resource Management Act 1991, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
+(1) After receiving a copy of an application for a coastal permit forwarded by a regional council to the chief executive under [section 107F](../1991/69-resource-management-act-1991.md#DLM4119037) of the Resource Management Act 1991, the chief executive may, for the purpose of making an aquaculture decision that may be requested under that Act seek information relevant to the application from—
 
 - (a) the applicant for or the holder of the coastal permit:
 - (b) any fisher whose interests may be affected:
@@ -7826,7 +7850,7 @@ The chief executive must not make an aquaculture decision in relation to—
 - (a) an area—
   - (i) that is or was subject to a lease, licence, marine farming permit, or spat catching permit that was deemed under [section 10](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324760), [20](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324773), or [21](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324774) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 to be a coastal permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); and
   - (ii) where, since the date on which the lease, licence, marine farming permit, or spat catching permit was deemed to be a coastal permit, aquaculture activities have been continuously authorised under that permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
-- (b) an area that is or was subject to the coastal permit referred to in section 20A of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under the permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
+- (b) an area that is or was subject to the coastal permit referred to in [section 20A](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM4121212) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004 and where, since the date the coastal permit was deemed to be granted, aquaculture activities have been continuously authorised under the permit or another permit granted under the [Resource Management Act 1991](../1991/69-resource-management-act-1991.md#DLM230264); or
 - (c) an area that is in a gazetted aquaculture area within the meaning of [section 35](../2004/109-aquaculture-reform-repeals-and-transitional-provisions-act-2004.md#DLM324791) of the Aquaculture Reform (Repeals and Transitional Provisions) Act 2004; or
 - (d) an area that is subject to a coastal permit to which [section 114(6)](../1991/69-resource-management-act-1991.md#DLM234859) of the Resource Management Act 1991 applies.
 
@@ -10487,7 +10511,7 @@ If any person is convicted of an offence against this Act, the court shall, in i
 **associated quota**, in relation to a person convicted of an offence (the **offender**), means—
 
 - (a) all quota owned by any person that is a subsidiary of the offender within the meaning of [section 5](../1993/105-companies-act-1993.md#DLM319999) of the Companies Act 1993:
-- (b) if the offender has, in the fishing year in which the offence was committed or the immediately preceeding fishing year,—
+- (b) if the offender has, in the fishing year in which the offence was committed or the immediately preceding fishing year,—
   - (i) gained any benefit from any quota of a stock (**stock A**), including annual catch entitlement generated from that quota; and
   - (ii) that quota is owned by any company of which the offender is a subsidiary (the **holding company**) or any other subsidiary of the holding company,—
 
@@ -11864,7 +11888,7 @@ The purpose of [sections 296H to 296N](#DLM399525) is to ensure that the chief e
 **intellectual property**—
 
 - (a) has the meaning provided for in Article 2 of the Convention establishing the World Intellectual Property Organisation done at Stockholm on 14 July 1967 and in the World Trade Organisation Agreement on the Trade Related Aspects of Intellectual Property Rights done at Marrakesh on 15 April 1994; and
-- (b) includes all intellectual property rights, including (without limitation) rights relating to circuit layouts and semi-conductor chip products, confidential information, copyright, geographical indications, patents, plant varieties, registered designs, registered and unregistered trade marks, and service marks
+- (b) includes all intellectual property rights, including (without limitation) rights relating to circuit layouts and semiconductor chip products, confidential information, copyright, geographical indications, patents, plant varieties, registered designs, registered and unregistered trade marks, and service marks
 
 **specified person** means a person to whom a notice is given under subsection (1)(a) or (b) or subsection (2).
 
@@ -13463,7 +13487,7 @@ A provision of any regulation made under this Act, or of any notice made under [
 then the details which formed the subject of the relevant notification under subsection (1)—
 
 - (c) shall not be reviewed under that subsection to the extent that the details relate to any period before the date specified in the notice under subsection (1)(a); and
-- (b) shall not be the subject of any review under the Fisheries (Catch Against Quota) Regulations 1993.
+- (d) shall not be the subject of any review under the Fisheries (Catch Against Quota) Regulations 1993.
 
 (5) On and from a date to be notified by the chief executive by notice in the *Gazette*, the chief executive shall refuse to receive for registration—
 
@@ -16118,7 +16142,7 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 | --- | --- |
 | Flatfishes (*Rhombosolea plebeia*; *Pelotretis flavilatus*; *Peltorhamphus novaezeelandiae*; *Rhombosolea leporina*; *Colistium guntheri*; *Colistium nudipinnis*; *Rhombosolea retiaria*; *Rhombosolea tapirina*) | All quota management areas |
 | Freshwater eel | ANG13 |
-| Red cod (*Pseudphycis bachus*) | All quota management areas |
+| Red cod (*Pseudophycis bachus*) | All quota management areas |
 | Scallop (*Pecten novaezelandiae*) | All quota management areas other than SCA7 |
 
 <details><summary>Amendment history</summary>
@@ -16280,7 +16304,7 @@ All that area of New Zealand fisheries waters lying within fishery management ar
 | limpets (*Cellana ornata*, *Cellana radians*, *Notoacmea scopulina*) |  | 1 to 10 |
 | mudsnail (*Amphibola crenata*) |  | 1 to 10 |
 | sea anemone (*Actinia* spp.) |  | 8 |
-| sponges (*Phylum Porifera*) |  | 1 to 10 |
+| sponges (Phylum Porifera) |  | 1 to 10 |
 | topshells—members of the Family Trochidae, namely: |  | 1 to 10 |
 |  | *Melagraphia aethiops* |  |
 |  | *Diloma zelandica* |  |
@@ -16991,7 +17015,7 @@ Sea moss (*Gracilaria* spp.)
 | Wells, Bernard William and Barry Alexander | 8462589 | 9.707 |
 | Whalan, Patrick Albert | 8462608 | 7.496 |
 | Whiting, George Albert | 8462625 | 3.000 |
-| Wratt, Margaret as excutrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
+| Wratt, Margaret as executrix of the Estate of Gerald Bruce Wratt | 9160096 | 3.000 |
 |  | **Total** | 505.000 |
 
 <a id="DLM3210007"></a>
@@ -18239,7 +18263,7 @@ Sea moss (*Gracilaria* spp.)
 | Gemfish | SKI | *Rexea solandri* |
 | Grey mullet | GMU | *Mugil cephalus* |
 | Jack mackerel | JMA | *Trachurus declivis* |
-| Red cod | RCO | *Psuedophycis bachus* |
+| Red cod | RCO | *Pseudophycis bachus* |
 | Red gurnard | GUR | *Chelidonichthys kumu* |
 | Rig, spotted dogfish | SPO | *Mustelus lenticulatus* |
 | School shark | SCH | *Galeorhinus galeus* |
@@ -18251,7 +18275,7 @@ Sea moss (*Gracilaria* spp.)
 
 ## Schedule 12 Enactments amended
 
-[s 304](#DLM399935)
+[s 316](#DLM399975)
 
 <a id="DLM2730456"></a>
 
@@ -18333,7 +18357,7 @@ Sea moss (*Gracilaria* spp.)
 
 <a id="DLM2730471"></a>
 
-#### Summary Proceedings Act 1957 (1957 No 9) (RS Vol 9, p 583)
+#### Summary Proceedings Act 1957 (1957 No 87) (RS Vol 9, p 583)
 
 *Amendment(s) incorporated in the [Act(s)](../1957/87-summary-proceedings-act-1957.md#DLM310742).*
 
@@ -18807,6 +18831,36 @@ This Act comes into force on the day after the date on which it receives the Roy
 #### 7 Validation of existing notified users
 
 Any recognition of a person as a notified user under section 104(2) of the principal Act before the commencement of this Act, to the extent that it did not satisfy the requirement in section 104(3)(b) of the principal Act, is validated and is to be treated as always having been lawful.
+
+**Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014**
+
+2014-08-07
+
+see section 2
+
+#### 1 Title
+
+This Act is the [Fisheries (Foreign Charter Vessels and Other Matters) Amendment Act 2014](../2014/60-fisheries-foreign-charter-vessels-and-other-matters-amendment-act-2014.md#DLM4794400).
+
+#### 2 Commencement
+
+(1) Sections 7 to 9 come into force on 1 May 2016.
+
+(2) The rest of this Act comes into force on the day after the date on which it receives the Royal assent.
+
+#### 3 Principal Act
+
+This Act amends the Fisheries Act 1996 (the **principal Act**).
+
+## Part 1 Registration of fishing vessels
+
+### Amendments taking effect on 1 May 2016
+
+#### 9 Saving and transitional provisions
+
+(1) This section applies to every fishing vessel registered under the principal Act immediately before the commencement of this section.
+
+(2) On the commencement of this section, every vessel to which this section applies that is not a New Zealand ship is deemed to be an unregistered fishing vessel under the principal Act.
 
 **Reprints notes**
 
