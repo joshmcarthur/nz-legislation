@@ -9,9 +9,9 @@ assent: "2009-11-16"
 
 # Immigration Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2015-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/51-immigration-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/51-immigration-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/51-immigration-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/51/en/2016-05-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2015
+**Version as at:** 6 May 2016
 
 **Assent:** 16 November 2009
 
@@ -284,7 +284,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the internal waters of New Zealand (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977); and
 - (b) the Ross Dependency (including any ice shelf); and
-- (c) for the purposes of [sections 21(a)](#DLM1440605), [22(1)(c)(ii)](#DLM1440613), [73(d)](#DLM1440688), [74(1)(b)(ii)](#DLM1440689), [77(4)(a)](#DLM1440694), [277](#DLM1441018), 277A, and [382(1)](#DLM1441201), the territorial sea of New Zealand; and
+- (c) for the purposes of [sections 21(a)](#DLM1440605), [22(1)(c)(ii)](#DLM1440613), [73(d)](#DLM1440688), [74(1)(b)(ii)](#DLM1440689), [77(4)(a)](#DLM1440694), [277](#DLM1441018), [277A](#DLM6835905), and [382(1)](#DLM1441201), the territorial sea of New Zealand; and
 - (d) for the purposes of [section 283(2)(a)](#DLM1441026), the area of sea adjacent to New Zealand and bounded by the outer limits of the contiguous zone of New Zealand (as defined in [section 4](../1977/28-territorial-sea-and-exclusive-economic-zone-act-1977.md#DLM442667) of the Territorial Sea, Contiguous Zone, and Exclusive Economic Zone Act 1977)
 
 **New Zealand citizen** means a person who has New Zealand citizenship as provided in the [Citizenship Act 1977](../1977/61-citizenship-act-1977.md#DLM443683) or the [Citizenship (Western Samoa) Act 1982](../1982/11-citizenship-western-samoa-act-1982.md#DLM59015)
@@ -6322,6 +6322,90 @@ The persons and bodies who may be required by certificate under [section 274](#D
 
 </details>
 
+<a id="DLM6835905"></a>
+
+#### 277A Powers of entry and search for employees on employers’ premises
+
+(1) In this section,—
+
+**premises** means any premises, including a dwellinghouse and any ship or other vessel or vehicle
+
+**specified employee** means a person who an immigration officer believes on reasonable grounds is or may be an employee of an employer who the immigration officer has good cause to suspect is committing an offence under [section 350](#DLM1441157) or [351](#DLM1441158)
+
+**specified person** means a person who an immigration officer believes on reasonable grounds is or may be a person who—
+
+- (a) is not entitled under this Act to work in New Zealand; or
+- (b) is not complying with 1 or more work-related conditions of his or her visa.
+
+(2) An immigration officer may, for any purpose listed in [section 277(1)](#DLM2391001), exercise any 1 or more of the powers in subsection (3) of this section if the officer believes on reasonable grounds that a specified person or a specified employee is at premises—
+
+- (a) that are owned, occupied, or used by an employer; and
+- (b) at which the officer believes on reasonable grounds that work is being done.
+
+(3) An immigration officer may—
+
+- (a) enter any part of the premises; and
+- (b) search for any specified person or specified employee at the premises; and
+- (c) require any specified person at the premises to answer questions put by the immigration officer in order to ascertain—
+  - (i) whether the person is entitled to work in New Zealand; and
+  - (ii) whether the person is complying with the work-related conditions of his or her visa (if any); and
+- (d) require any specified person at the premises to produce for inspection—
+  - (i) any documentary or other evidence of the person's identity; and
+  - (ii) the person's passport or certificate of identity (whether or not it also relates to any other person); and
+- (e) require anyone at the premises who has access to copying facilities to provide copies of any documents or things provided under paragraph (d); and
+- (f) require any specified employee at the premises to answer questions put by the immigration officer in order to ascertain whether the specified employee's employer is complying with the employer's obligations under this Act.
+
+(4) An immigration officer may retain any original documents or things produced under subsection (3)(d), and any copies provided under subsection (3)(e), and may check them against any wages and time records, or any other documents relating to the remuneration or employment conditions of any employees, obtained by the officer under [section 277(3)](#DLM1441018).
+
+(5) The powers in subsection (3) may be exercised at any reasonable time during which work is being carried out at the premises, or they are open for business, whether by day or by night, without a warrant or any other authority than this section.
+
+(6) Any original documents or things produced under this section may be retained and used by an immigration officer until the immigration officer has determined whether the person to whom they relate is liable for deportation or turnaround, and then,—
+
+- (a) if the person is liable for deportation or turnaround, or becomes liable for deportation following the exercise of the immigration officer's powers under this section, the documents or things may be retained and used by the Crown toward effecting the person's deportation or departure from New Zealand; or
+- (b) if the person is not liable for deportation or turnaround, and does not become liable for deportation following the exercise of the immigration officer's powers under this section, the documents or things must be returned to the person as soon as possible.
+
+<details><summary>Amendment history</summary>
+
+- Section 277A: inserted, on 6 May 2016, by [section 66](../2015/48-immigration-amendment-act-2015.md#DLM5655120) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6835936"></a>
+
+#### 277B Department must review and report on entry and search powers under section 277A
+
+(1) The Department must, not later than 3 years after the commencement of [section 277A](#DLM6835905),—
+
+- (a) review the exercise by immigration officers of the entry and search powers conferred by [section 277A(3)(a) and (b)](#DLM6835905); and
+- (b) prepare a report on the review for the Minister.
+
+(2) The report must include recommendations to the Minister on whether any amendments to the Act concerning the powers under [section 277A(3)(a) or (b)](#DLM6835905), or both, are necessary or desirable.
+
+(3) As soon as practicable after receiving the report, the Minister must present a copy of the report to the House of Representatives.
+
+<details><summary>Amendment history</summary>
+
+- Section 277B: inserted, on 6 May 2016, by [section 66](../2015/48-immigration-amendment-act-2015.md#DLM5655120) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6835938"></a>
+
+#### 277C Departmental annual report to record exercise of entry and search powers under section 277A
+
+(1) The chief executive must include in every annual report prepared by the chief executive for the purposes of [section 43](../1989/44-public-finance-act-1989.md#DLM162464) of the Public Finance Act 1989—
+
+- (a) the number of occasions during the period covered by the report on which immigration officers exercised the powers conferred by [section 277A(3)(a) or (b)](#DLM6835905), or both; and
+- (b) the number of persons charged during the period covered by the report with an offence under [section 350](#DLM1441157) or [351](#DLM1441158), if the collection of evidence relevant to the offence was significantly assisted by the exercise of the powers under [section 277A(3)(a) or (b)](#DLM6835905), or both.
+
+(2) To avoid doubt, this section does not require the chief executive to include in any annual report information about an entry or a search undertaken by consent.
+
+<details><summary>Amendment history</summary>
+
+- Section 277C: inserted, on 6 May 2016, by [section 66](../2015/48-immigration-amendment-act-2015.md#DLM5655120) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
 <a id="DLM1441019"></a>
 
 #### 278 Powers of entry and inspection relating to records of education providers
@@ -6475,7 +6559,7 @@ Where a person is liable for deportation or turnaround, an immigration officer m
 - (a) enter and search a place referred to in subsection (1)(d):
 - (b) seize any identity document that a person has been required to produce or surrender and that is found at the place.
 
-(3) However, an immigration officer must not exercise any power under this section until on or after the date on which section 285A (as inserted by the [Immigration Amendment Act 2015](../2015/48-immigration-amendment-act-2015.md#DLM5655000)) comes into force.
+(3) However, an immigration officer must not exercise any power under this section until on or after the date on which [section 285A](#DLM6835926) (as inserted by the [Immigration Amendment Act 2015](../2015/48-immigration-amendment-act-2015.md#DLM5655000)) comes into force.
 
 <details><summary>Amendment history</summary>
 
@@ -6562,6 +6646,34 @@ An immigration officer may, at any time of day or night, without a warrant or an
 - Section 285(2): amended, on 7 May 2015, by [section 70(1)](../2015/48-immigration-amendment-act-2015.md#DLM6110612) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 285(2)(a): replaced, on 7 May 2015, by [section 70(2)](../2015/48-immigration-amendment-act-2015.md#DLM6110612) of the Immigration Amendment Act 2015 (2015 No 48).
 - Section 285(2)(b): replaced, on 7 May 2015, by [section 70(2)](../2015/48-immigration-amendment-act-2015.md#DLM6110612) of the Immigration Amendment Act 2015 (2015 No 48).
+
+</details>
+
+<a id="DLM6835926"></a>
+
+#### 285A Search of persons
+
+(1) An immigration officer may search a person who arrives in New Zealand from another country if—
+
+- (a) the immigration officer has demanded, under [section 103(1)(da)](#DLM1440738), the production of the person's passport or certificate of identity and any travel tickets held by the person; and
+- (b) the person has failed to comply with that demand; and
+- (c) the immigration officer believes on reasonable grounds that the person is not a New Zealand citizen; and
+- (d) the immigration officer has reasonable cause to suspect that some or all of the required documents are hidden on or about the person or in any baggage under the immediate control of the person.
+
+(2) A search under this section may include a rub-down search (as defined in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500)), a search of the person, or both.
+
+(3) If, as a result of a search under this section, the person's passport or certificate of identity or any travel tickets are found,—
+
+- (a) the documents may be retained by the immigration officer for the purpose of administering this Act (unless the person is found to be a New Zealand citizen or a person who has a visa and entry permission); and
+- (b) the documents must be returned to the person—
+  - (i) if the person is granted a visa and entry permission; or
+  - (ii) on the person's departure from New Zealand.
+
+(4) [Sections 123 to 126](../2012/24-search-and-surveillance-act-2012.md#DLM2136822) and [subpart 7](../2012/24-search-and-surveillance-act-2012.md#DLM2136877) of Part 4 of the Search and Surveillance Act 2012 apply in respect of any immigration officer exercising a power under this section, and, if the search is a rub-down search, [sections 85 to 87](../2012/24-search-and-surveillance-act-2012.md#DLM2136765) of that Act also apply.
+
+<details><summary>Amendment history</summary>
+
+- Section 285A: inserted, on 6 May 2016, by [section 71](../2015/48-immigration-amendment-act-2015.md#DLM5655139) of the Immigration Amendment Act 2015 (2015 No 48).
 
 </details>
 
@@ -9646,9 +9758,9 @@ Any decision made, or discretion exercised, under this Act by an immigration off
 (3) An immigration officer authorised to exercise 1 or more of the following powers must be issued with a warrant of designation, signed by the chief executive, specifying which of those powers the officer may exercise:
 
 - (a) the power to deport a person under [section 178](#DLM1440872):
-- (b) the power of entry and inspection under [sections 276](#DLM1441016), [277](#DLM1441018), 277A, and [278](#DLM1441019):
+- (b) the power of entry and inspection under [sections 276](#DLM1441016), [277](#DLM1441018), [277A](#DLM6835905), and [278](#DLM1441019):
 - (c) the powers under [sections 279](#DLM1441021), [280](#DLM1441022), [281](#DLM1441023), [281A](#DLM6471311), and [281B](#DLM6471314) to require information or documents for the purpose of ensuring compliance with this Act:
-- (d) the powers under [sections 282](#DLM1441025), [283](#DLM1441026), [284](#DLM1441027), [285](#DLM1441028), and 285A at a border:
+- (d) the powers under [sections 282](#DLM1441025), [283](#DLM1441026), [284](#DLM1441027), [285](#DLM1441028), and [285A](#DLM6835926) at a border:
 - (e) the power of entry and search under [section 286](#DLM1441031):
 - (f) the power to require biometric information, special biometric information, or both under [section 288](#DLM1441033):
 - (g) the power to detain a person under [section 312](#DLM1441103).
@@ -11274,6 +11386,8 @@ The definition of **fine** in [section 141AD](https://github.com/joshmcarthur/nz
 | Entry into force: 22 April 1954, in accordance with Article 43 |
 | Text: United Nations Treaty Series No. 2545, Vol. 189, p. 137 |
 
+<a id="DLM6835942"></a>
+
 ## PREAMBLE
 
 *The High Contracting Parties*
@@ -11404,6 +11518,8 @@ Nothing in this Convention shall prevent a Contracting State, in time of war or 
 
 In the case of refugees regularly serving as crew members on board a ship flying the flag of a Contracting State, that State shall give sympathetic consideration to their establishment on its territory and the issue of travel documents to them or their temporary admission to its territory particularly with a view to facilitating their establishment in another country.
 
+<a id="DLM6835944"></a>
+
 ### CHAPTER II JURIDICAL STATUS
 
 <a id="DLM1441455"></a>
@@ -11439,6 +11555,8 @@ As regards non-political and non-profit-making associations and trade unions the
 - (2.) A refugee shall enjoy in the Contracting State in which he has his habitual residence the same treatment as a national in matters pertaining to access to the Courts, including legal assistance and exemption from *cautio judicatum solvi*.
 - (3.) A refugee shall be accorded in the matters referred to in paragraph 2 in countries other than that in which he has his habitual residence the treatment granted to a national of the country of his habitual residence.
 
+<a id="DLM6835945"></a>
+
 ### CHAPTER III GAINFUL EMPLOYMENT
 
 <a id="DLM1441461"></a>
@@ -11464,6 +11582,8 @@ The Contracting States shall accord to a refugee lawfully in their territory tre
 
 - (1.) Each Contracting State shall accord to refugees lawfully staying in their territory who hold diplomas recognized by the competent authorities of that State, and who are desirous of practising a liberal profession, treatment as favourable as possible and, in any event, not less favourable than that accorded to aliens generally in the same circumstances.
 - (2.) The Contracting States shall use their best endeavours consistently with their laws and constitutions to secure the settlement of such refugees in the territories, other than the metropolitan territory, for whose international relations they are responsible.
+
+<a id="DLM6835946"></a>
 
 ### CHAPTER IV WELFARE
 
@@ -11504,6 +11624,8 @@ The Contracting States shall accord to refugees lawfully staying in their territ
 - (2.) The right to compensation for the death of a refugee resulting from employment injury or from occupational disease shall not be affected by the fact that the residence of the beneficiary is outside the territory of the Contracting State. (footnote: On acceding to the Convention on 20 June 1960 the New Zealand Government entered a reservation to Article 24 (2) in the following terms: “the Government of New Zealand can only undertake to give effect to the provisions contained in paragraph (2) of Article 24 of the Convention so far as the law of New Zealand allows”.)
 - (3.) The Contracting States shall extend to refugees the benefits of agreements concluded between them, or which may be concluded between them in the future, concerning the maintenance of acquired rights and rights in the process of acquisition in regard to social security, subject only to the conditions which apply to nationals of the States signatory to the agreements in question.
 - (4.) The Contracting States will give sympathetic consideration to extending to refugees so far as possible the benefits of similar agreements which may at any time be in force between such Contracting States and non-contracting States.
+
+<a id="DLM6835947"></a>
 
 ### CHAPTER V ADMINISTRATIVE MEASURES
 
@@ -11578,6 +11700,8 @@ The Contracting States shall issue identity papers to any refugee in their terri
 
 The Contracting States shall as far as possible facilitate the assimilation and naturalization of refugees. They shall in particular make every effort to expedite naturalization proceedings and to reduce as far as possible the charges and costs of such proceedings.
 
+<a id="DLM6835948"></a>
+
 ### CHAPTER VI EXECUTORY AND TRANSITORY PROVISIONS
 
 <a id="DLM1441483"></a>
@@ -11601,6 +11725,8 @@ The Contracting States shall communicate to the Secretary-General of the United 
 #### Article 37 Relation to previous Conventions
 
 Without prejudice to Article 28, paragraph 2, of this Convention, this Convention replaces, as between parties to it, the Arrangements of 5 July 1922, 31 May 1924, 12 May 1926, 30 June 1928 and 30 July 1935, the Conventions of 28 October 1933 and 10 February 1938, the Protocol of 14 September 1939 and the Agreement of 15 October 1946.
+
+<a id="DLM6835949"></a>
 
 ### CHAPTER VII FINAL CLAUSES
 
@@ -11682,6 +11808,8 @@ The Secretary-General of the United Nations shall inform all Members of the Unit
 IN FAITH WHEREOF the undersigned, duly authorized, have signed this Convention on behalf of their respective Governments.
 
 DONE AT GENEVA, this twenty-eighth day of July, one thousand nine hundred and fifty-one, in a single copy, of which the English and French texts are equally authentic and which shall remain deposited in the archives of the United Nations, and certified true copies of which shall be delivered to all Members of the United Nations and to the non-member States referred to in Article 39.
+
+<a id="DLM6835950"></a>
 
 ### III PROTOCOL RELATING TO THE STATUS OF REFUGEES OF 31 JANUARY 1967 (footnote: The Protocol was signed by the President of the General Assembly and by the Secretary-General on 31 January 1967.)
 
