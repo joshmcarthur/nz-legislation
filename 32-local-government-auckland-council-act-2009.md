@@ -9,9 +9,9 @@ assent: "2009-09-22"
 
 # Local Government (Auckland Council) Act 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/32-local-government-auckland-council-act-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2009/32-local-government-auckland-council-act-2009.md) · [Official version](https://www.legislation.govt.nz/act/public/2009/32/en/2016-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 10 May 2016
 
 **Assent:** 22 September 2009
 
@@ -154,6 +154,18 @@ and **water supply or wastewater services**, **water supply services**, and **wa
 - Section 4(1) **selection body**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **substantive council-controlled organisation**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
 - Section 4(1) **water supply and wastewater services**: added, on 15 June 2010, by [section 7](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016025) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+
+</details>
+
+<a id="DLM6840245"></a>
+
+#### 4A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6840232) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 4A: inserted, on 10 May 2016, by [section 4](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696501) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
 
 </details>
 
@@ -305,7 +317,7 @@ A local board must be established for each local board area for the purposes of�
 
 (2) Members of a local board—
 
-- (a) must be elected in accordance with the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
+- (a) must be elected in accordance with this Act and the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300); and
 - (b) must elect a chairperson from among themselves using one of the systems of voting set out in [clause 25(3) and (4)](../2002/84-local-government-act-2002.md#DLM175686) of Schedule 7 of the Local Government Act 2002.
 
 (3) *\[Repealed\]*
@@ -324,10 +336,88 @@ A local board must be established for each local board area for the purposes of�
 - Section 11(1A)(b): amended, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 11(1A)(b): amended, on 5 December 2012, by [section 43](../2012/93-local-government-act-2002-amendment-act-2012.md#DLM4499305) of the Local Government Act 2002 Amendment Act 2012 (2012 No 93).
 - Section 11(2): substituted, on 1 November 2010, by [section 12(3)](../2010/36-local-government-auckland-council-amendment-act-2010.md#DLM3016046) of the Local Government (Auckland Council) Amendment Act 2010 (2010 No 36).
+- Section 11(2)(a): amended, on 10 May 2016, by [section 5](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696503) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
 - Section 11(3): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 11(4): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 11(5): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
 - Section 11(6): repealed, on 8 August 2014, by [section 77](../2014/55-local-government-act-2002-amendment-act-2014.md#DLM5707314) of the Local Government Act 2002 Amendment Act 2014 (2014 No 55).
+
+</details>
+
+<a id="DLM6840247"></a>
+
+#### 11AA Prohibition on membership of more than 1 local board
+
+No person may be a member of more than 1 local board at the same time.
+
+<details><summary>Amendment history</summary>
+
+- Section 11AA: inserted, on 10 May 2016, by [section 6](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696504) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
+
+</details>
+
+<a id="DLM6840238"></a>
+
+#### 11AAB Nominations for more than 1 local board
+
+(1) This section applies if the electoral officer has accepted a candidate’s nomination for election to a local board.
+
+(2) The electoral officer must not accept a nomination of that candidate for election to another local board unless that candidate has complied with the provisions of subsection (3).
+
+(3) The candidate must, by written notice to the electoral officer,—
+
+- (a) specify all local boards to which he or she is seeking election; and
+- (b) for the purposes of [section 11AAC(2)](#DLM6840234), rank each local board specified under paragraph (a) in order of the priority that will apply if the candidate is declared to be elected to more than 1 local board (the **rankings**).
+
+(4) If subsection (3) applies, the candidate must—
+
+- (a) submit a candidate profile statement for each local board election; and
+- (b) state in each candidate profile statement the rankings he or she had made under subsection (3).
+
+(5) The information required under subsection (4)(b) does not count for the purposes of the word limit under [section 61(2)(a)](../2001/35-local-electoral-act-2001.md#DLM94355) of the Local Electoral Act 2001.
+
+(6) In this section, **candidate profile statement** means a statement made in accordance with [section 61](../2001/35-local-electoral-act-2001.md#DLM94355) of the Local Electoral Act 2001.
+
+<details><summary>Amendment history</summary>
+
+- Section 11AAB: inserted, on 10 May 2016, by [section 6](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696504) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
+
+</details>
+
+<a id="DLM6840234"></a>
+
+#### 11AAC What happens if a person is elected to more than 1 local board
+
+(1) This section applies if—
+
+- (a) [section 11AAB(3)](#DLM6840238) applies; and
+- (b) a person is declared to be elected to more than 1 local board (and remains so elected despite any recount under [section 92](../2001/35-local-electoral-act-2001.md#DLM94729) of the Local Electoral Act 2001 or petition under [section 93](../2001/35-local-electoral-act-2001.md#DLM94731) of that Act).
+
+(2) The person declared to be elected must be treated as having vacated office as a member of any local board that is ranked lower, in the notice given under [section 11AAB(3)](#DLM6840238), than another local board to which he or she is declared elected.
+
+(3) [Sections 88B to 88E](../2001/35-local-electoral-act-2001.md#DLM94712) of the Local Electoral Act 2001 apply, with any necessary modifications, to any office treated as vacated under subsection (2) as if that office were treated as vacated under [section 88A(2)](../2001/35-local-electoral-act-2001.md#DLM94710) of that Act.
+
+2001 No 35 [s 88A](../2001/35-local-electoral-act-2001.md#DLM94710)
+
+<details><summary>Amendment history</summary>
+
+- Section 11AAC: inserted, on 10 May 2016, by [section 6](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696504) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
+
+</details>
+
+<a id="DLM6840259"></a>
+
+#### 11AAD Prohibition on candidacy for local board
+
+(1) No member of a local board (**LB1**) may be a candidate for election as a member of another local board (**LB2**).
+
+(2) Subsection (1) does not apply if a general election of members of LB1 is to be held at the same time as an election of members of LB2.
+
+2001 No 35 [s 58AA](../2001/35-local-electoral-act-2001.md#DLM6236915)
+
+<details><summary>Amendment history</summary>
+
+- Section 11AAD: inserted, on 10 May 2016, by [section 6](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696504) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
 
 </details>
 
@@ -2616,6 +2706,24 @@ Despite [section 113](../2002/84-local-government-act-2002.md#DLM172393) of the 
 
 </details>
 
+<a id="DLM6840232"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 4A](#DLM6840245)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 10 May 2016, by [section 7](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM6696513) of the Local Government (Auckland Council) Amendment Act 2016 (2016 No 19).
+
+</details>
+
+<a id="DLM6840264"></a>
+
+###### Existing membership of local boards not affected
+
+Nothing in [section 11AA](#DLM6840247) affects the current membership of any person who is a member of more than 1 local board at the commencement of the [Local Government (Auckland Council) Amendment Act 2016](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM5947600).
+
 <a id="DLM2286710"></a>
 
 ## Schedule 1 Matters to be addressed by Local Government Commission when making determination in relation to southern boundary of Auckland
@@ -2815,7 +2923,7 @@ Unless [clause 5](#DLM2286719) applies, if provision is made in the determinatio
 - (a) the Minister of Māori Affairs; and
 - (b) the Auckland Council.
 
-(4) The selection body must complete the process in this section at least 2 months before the ending of the terms of office of the members of the board.
+(4) The selection body must complete the process in this clause at least 2 months before the ending of the terms of office of the members of the board.
 
 <a id="DLM3338709"></a>
 
@@ -3234,6 +3342,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government (Auckland Council) Amendment Act 2016](../2016/19-local-government-auckland-council-amendment-act-2016.md#DLM5947600) (2016 No 19)
 
 [Local Government (Auckland Council) Amendment Act 2015](../2015/22-local-government-auckland-council-amendment-act-2015.md#DLM6403702) (2015 No 22)
 
