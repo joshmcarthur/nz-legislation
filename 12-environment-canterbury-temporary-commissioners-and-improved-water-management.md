@@ -9,17 +9,17 @@ assent: "2010-04-12"
 
 # Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2016-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 10 May 2016
 
 **Assent:** 12 April 2010
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for the Environment.
 
@@ -47,8 +47,14 @@ This Act comes into force on the day after the date on which it receives the Roy
 
 The purpose of this Act is to—
 
-- (a) provide for the replacement of the elected members of the Canterbury Regional Council with commissioners who will act as the Council's governing body until new elected members come into office following the next election; and
+- (a) provide for the replacement of the elected members of the Canterbury Regional Council with commissioners who will act as the Council's governing body until the elected members of Environment Canterbury come into office in accordance with the [Environment Canterbury (Transitional Governance Arrangements) Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) following the 2016 election; and
 - (b) provide the Council with certain powers that it does not otherwise have to address issues relevant to the efficient, effective, and sustainable management of fresh water in the Canterbury region.
+
+<details><summary>Amendment history</summary>
+
+- Section 3(a): amended, on 10 May 2016, by [section 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
 
 <a id="DLM2850320"></a>
 
@@ -56,7 +62,7 @@ The purpose of this Act is to—
 
 (1) In this Act, unless the context otherwise requires,—
 
-**2016 election** means the triennial general election of members of ECan that (subject to [section 11](../2001/35-local-electoral-act-2001.md#DLM93442) of the Local Electoral Act 2001) must be held on the second Saturday in October 2016
+**2016 election** means the triennial general election of members of local authorities required by [section 10](../2001/35-local-electoral-act-2001.md#DLM93441) of the Local Electoral Act 2001 to be held on the second Saturday in October 2016
 
 **Canterbury region** means the region of ECan
 
@@ -74,8 +80,6 @@ The purpose of this Act is to—
 
 **Minister of Local Government** means the Minister who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872)
 
-**next election** means the next general election of members of ECan held under [section 8](../2001/35-local-electoral-act-2001.md#DLM93439) of the Local Electoral Act 2001 after the commencement of this Act or the 2016 election, whichever occurs first
-
 **permit** has the meaning given in [section 33](#DLM2850402)
 
 **proposed regional policy statement or plan** has the meaning given in [section 61](#DLM2850450)
@@ -84,11 +88,11 @@ The purpose of this Act is to—
 
 **responsible Ministers** means the Minister and the Minister of Local Government
 
-**resumption day** means the day after the day on which the candidates for membership of ECan in the next election are declared to be elected or, if there is more than 1 day, the last of those days
-
 **RMA** means the Resource Management Act 1991
 
 **specified application** has the meaning given in [section 33](#DLM2850402)
+
+**transition day** means the day after the day on which the official result of the 2016 election is declared under [section 86](../2001/35-local-electoral-act-2001.md#DLM94704) of the Local Electoral Act 2001 in relation to Environment Canterbury
 
 **vision and principles of the CWMS**—
 
@@ -106,15 +110,19 @@ The purpose of this Act is to—
 
 (3) Any term or expression that is defined in the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872) and used, but not defined, in [Part 2](#DLM2850365) of this Act has the same meaning as in the Local Government Act 2002.
 
-(4) Any term or expression that is defined in the RMA and used, but not defined, in Part 3 of this Act has the same meaning as in the RMA.
+(4) Any term or expression that is defined in the RMA and used, but not defined, in [Part 3](#DLM2850395) of this Act has the same meaning as in the RMA.
 
 (5) This Act prevails where there is any inconsistency between this Act and the RMA, the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300), or the [Local Government Act 2002](../2002/84-local-government-act-2002.md#DLM170872).
 
 <details><summary>Amendment history</summary>
 
-- Section 4(1) **2016 election**: amended, on 5 March 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 4(1) **2013 election**: repealed, on 5 March 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 4(1) **2016 election**: inserted, on 5 March 2013, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 4(1) **2016 election**: amended, on 10 May 2016, by [section 33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 - Section 4(1) **Hurunui WCO application**: repealed, on 5 March 2013, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
-- Section 4(1) **next election**: amended, on 5 March 2013, by [section 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 4(1) **next election**: repealed, on 10 May 2016, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 4(1) **resumption day**: repealed, on 10 May 2016, by [section 33(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 4(1) **transition day**: inserted, on 10 May 2016, by [section 33(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
 </details>
 
@@ -126,37 +134,21 @@ This Act binds the Crown.
 
 <a id="DLM2850364"></a>
 
-#### 6 Expiry and repeal
+#### 6 Repeal
 
-(1) The following provisions expire and are repealed on the close of the day before the resumption day:
+This Act is repealed on the close of the day before the transition day.
 
-- (a) [Part 2](#DLM2850365), except [section 23](#DLM2850387); and
-- (b) [subpart 2](#DLM2850400) of Part 3, except [sections 33](#DLM2850402) and [37 to 44](#DLM2850414); and
-- (c) [subpart 3](#DLM2850425) of Part 3, except [sections 52 to 55](#DLM2850435) and [60](#DLM2850447); and
-- (d) [subpart 4](#DLM2850448) of Part 3, except [sections 64 to 69](#DLM2850456); and
-- (e) [Schedule 1](#DLM2850463).
-
-(2) [Section 23](#DLM2850387) expires and is repealed on the close of the resumption day.
-
-(3) The rest of the Act expires and is repealed on a date to be appointed by the Governor-General by Order in Council.
-
-expire and are repealed on the close of the day before the resumption day
+close of the day before the transition day 2016-10-13
 
 [Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010](#DLM2850300)
 
-Subpart 2 of Part 3 (except ss 33, 37–44); subpart 3 of Part 3 (except ss 52–55, 60); subpart 4 of Part 3 (except ss 64–69) and Schedule 1
+Stopgap date: see http://www.lgnz.co.nz/vote2016/
 
-expires and is repealed on the close of the resumption day
+<details><summary>Amendment history</summary>
 
-[Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010](#DLM2850300)
+- Section 6: replaced, on 10 May 2016, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
-Section 23
-
-OIC
-
-[Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010](#DLM2850300)
-
-See s 6(3) above
+</details>
 
 <a id="DLM2850365"></a>
 
@@ -281,7 +273,7 @@ The responsible Ministers may at any time amend the terms of reference for the c
 
 #### 17 Term of office
 
-(1) The term of office of a commissioner ends when the commissioner vacates office or on the close of the day before the resumption day, whichever occurs first.
+(1) The term of office of a commissioner ends when the commissioner vacates office or on the close of the day before the transition day, whichever occurs first.
 
 (2) A commissioner vacates office if he or she—
 
@@ -294,6 +286,12 @@ The responsible Ministers may at any time amend the terms of reference for the c
 
 - (a) notify the removal or resignation of a commissioner in the *Gazette*; and
 - (b) give a copy of the notice of removal or resignation to ECan.
+
+<details><summary>Amendment history</summary>
+
+- Section 17(1): amended, on 10 May 2016, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
 
 <a id="DLM5064011"></a>
 
@@ -377,15 +375,23 @@ The commissioners must as soon as practicable establish a process for seeking ad
 
 ### Next election
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 May 2016, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
 <a id="DLM2850387"></a>
 
 #### 23 Members of ECan elected at next election
 
-(1) The members of ECan elected at the next election come into office on the resumption day.
+<details><summary>Amendment history</summary>
 
-(2) Subsection (1) prevails over [section 115(2)](../2001/35-local-electoral-act-2001.md#DLM94769) of the Local Electoral Act 2001.
+- Section 23: repealed, on 10 May 2016, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
-(3) If the next election is an election held under [section 8](../2001/35-local-electoral-act-2001.md#DLM93439) of the Local Electoral Act 2001, the provisions of that Act that apply to a triennial general election apply also to the next election held under section 8.
+</details>
+
+*\[Repealed\]*
 
 ### Application of other enactments
 
@@ -419,9 +425,19 @@ The following provisions of the [Local Government Act 2002](../2002/84-local-gov
 (1) The following provisions of the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) do not apply to the commissioners or in respect of ECan during the commissioners' term of office:
 
 - (a) [section 19D](../2001/35-local-electoral-act-2001.md#DLM93469):
+- (ab) [sections 19I](../2001/35-local-electoral-act-2001.md#DLM93479) and [19JB](../2001/35-local-electoral-act-2001.md#DLM5313926):
+- (ac) [sections 19Z](../2001/35-local-electoral-act-2001.md#DLM93915), [19ZB](../2001/35-local-electoral-act-2001.md#DLM93922), and [19ZD](../2001/35-local-electoral-act-2001.md#DLM93930):
 - (b) any provision relating to the election or appointment of, or vacation of office by, the members of a regional council, including [sections 115(3)](../2001/35-local-electoral-act-2001.md#DLM94769), [116](../2001/35-local-electoral-act-2001.md#DLM94770), and [117](../2001/35-local-electoral-act-2001.md#DLM94773).
 
-(2) However, nothing in subsection (1) prevents any step being taken that must be taken under the [Local Electoral Act 2001](../2001/35-local-electoral-act-2001.md#DLM93300) for the purposes of the next election.
+(2) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 26(1)(ab): inserted, on 10 May 2016, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 26(1)(ac): inserted, on 10 May 2016, by [section 37(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 26(2): repealed, on 10 May 2016, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
 
 ### Saving and transitional provisions
 
@@ -435,10 +451,13 @@ Nothing in this Act affects the validity of anything done by a person in his or 
 
 #### 28 Continuation of committees and delegations
 
-Nothing in this Act affects the continuation on the replacement day of—
+<details><summary>Amendment history</summary>
 
-- (a) the business or membership of any committee or other subordinate decision-making body of ECan; or
-- (b) delegations by ECan.
+- Section 28: repealed, on 10 May 2016, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2850395"></a>
 
@@ -537,7 +556,13 @@ ECan must give public notice and notice in the *Gazette* of a moratorium, specif
 
 - (a) the area of the Canterbury region to which the moratorium applies; and
 - (b) the date on which it commences; and
-- (c) the date on which it ends (which must not be later than the day before the resumption day), unless ended sooner under [section 36](#DLM2850412).
+- (c) the date on which it ends (which must not be later than the day before the transition day), unless ended sooner under [section 36](#DLM2850412).
+
+<details><summary>Amendment history</summary>
+
+- Section 35(c): amended, on 10 May 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
 
 <a id="DLM2850412"></a>
 
@@ -566,7 +591,7 @@ ECan must give public notice and notice in the *Gazette* of a moratorium, specif
 - (a) is in force; or
 - (b) has been in force within 6 months prior to that application being made.
 
-(2) If the specified application is made while a moratorium is in force, ECan––
+(2) If the specified application is made while a moratorium is in force, ECan—
 
 - (a) must not begin to process the application; and
 - (b) must return the application and any fee accompanying it to the applicant as soon as practicable.
@@ -695,16 +720,25 @@ Nothing in [sections 76 to 82](../2002/84-local-government-act-2002.md#DLM172319
 (1) Except as expressly provided in this subpart, this subpart applies instead of [Part 9](../1991/69-resource-management-act-1991.md#DLM236751) of the RMA to every application for a Canterbury WCO—
 
 - (a) on and from the commencement day; and
-- (b) until the close of the day before the resumption day.
+- (b) until the close of the day before the transition day.
 
 (2) Subsection (1) applies whether an application is made before, on, or after the commencement day.
 
 (3) Subsection (1) does not limit or otherwise affect the application of [section 217](../1991/69-resource-management-act-1991.md#DLM236782) of the RMA to a Canterbury WCO.
 
-(4) Despite subsection (1), the following provisions continue to apply on and from the resumption day:
+(4) Despite subsection (1), the following provisions continue to apply on and from the transition day:
 
-- (a) [sections 52 to 55](#DLM2850435) (which remove the jurisdiction of the Environment Court in relation to Canterbury WCO applications and provide instead for a right of appeal to the High Court on a question of law); and
-- (b) [section 60](#DLM2850447) (which provides for the transitional arrangements set out in [Schedule 2](#DLM2850493)).
+- (a) [sections 52 to 55](#DLM2850435) (which remove the jurisdiction of the Environment Court in relation to Canterbury WCO applications and provide instead for a right of appeal to the High Court on a question of law).
+- (b) *\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Section 46(1)(b): amended, on 10 May 2016, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 46(4): amended, on 10 May 2016, by [section 40(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 46(4)(a): amended, on 10 May 2016, by [section 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+- Section 46(4)(b): repealed, on 10 May 2016, by [section 40(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
 
 ### Provisions relating to processing of applications
 
@@ -811,11 +845,11 @@ The Environment Court has no jurisdiction under this subpart and no person may m
 
 #### 55 Appeal to Court of Appeal
 
-[Subpart 8](../2011/81-criminal-procedure-act-2011.md#DLM3360482) of Part 6 of the Criminal Procedure Act 2011 applies as far as applicable with the necessary modifications to a decision of the High Court on an appeal under [section 53](#DLM2850436) as if the decision had been made under [section 294](../2011/81-criminal-procedure-act-2011.md#DLM3360480) of that Act.
+[Section 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 applies, with any necessary modifications, to a decision of the High Court on an appeal under [section 53](#DLM2850436).
 
 <details><summary>Amendment history</summary>
 
-- Section 55: replaced, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 55: replaced, on 10 May 2016, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
 </details>
 
@@ -877,22 +911,23 @@ The Environment Court has no jurisdiction under this subpart and no person may m
 
 ### Transitional matters
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 May 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
 <a id="DLM2850447"></a>
 
 #### 60 Transitional provisions
 
-(1) If an application for a Canterbury WCO is received by ECan before the resumption day and, before that day,—
-
-- (a) a hearing has not commenced, the application must be returned to the Minister and [clauses 1 to 3](#DLM2850496) of Schedule 2 apply:
-- (b) a hearing has commenced, [clauses 4](#DLM2850500) and [5](#DLM2850502) of Schedule 2  apply.
-
-(2) *\[Repealed\]*
-
 <details><summary>Amendment history</summary>
 
-- Section 60(2): repealed, on 5 March 2013, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013 (2013 No 6).
+- Section 60: repealed, on 10 May 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM2850448"></a>
 
@@ -1118,79 +1153,117 @@ The membership of the Canterbury Mayoral Forum and of the Steering Group is set 
 
 ss 46, 60
 
+<details><summary>Amendment history</summary>
+
+- Schedule 2: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
 <a id="DLM2850494"></a>
 
 ### Part 1 Transitional provisions for certain Canterbury WCO applications
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 Part 1: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
 
 <a id="DLM2850495"></a>
 
 ##### *Processing of applications if hearing not commenced*
 
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
 <a id="DLM2850496"></a>
 
 #### 1 Process applying if hearing not commenced
 
-[Clauses 2](#DLM2850317) and [3](#DLM2850319) apply if ECan,—
+<details><summary>Amendment history</summary>
 
-- (a) at any time after the commencement day, receives a WCO application from the Minister under [section 48(1)(b)(ii)](#DLM2850429); but
-- (b) by the day before the resumption day, has not commenced to hear that application under [subpart 3](#DLM2850425) of Part 3.
+- Schedule 2 clause 1: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2850497"></a>
 
 #### 2 Preliminary responsibilities of ECan and Minister
 
-(1) ECan must, as soon as practicable,—
+<details><summary>Amendment history</summary>
 
-- (a) return the application and any submissions received on it to the Minister; and
-- (b) give public notice and a notice to the applicant and any submitters that the application—
-  - (i) has been returned to the Minister; and
-  - (ii) is to be dealt with under [Part 9](../1991/69-resource-management-act-1991.md#DLM236751) of the RMA by a special tribunal.
+- Schedule 2 clause 2: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
-(2) When the Minister receives the application and any related submissions under subclause (1), the Minister must—
+</details>
 
-- (a) appoint a special tribunal under [section 202](../1991/69-resource-management-act-1991.md#DLM236756) of the RMA to hear and report on the application; and
-- (b) forward the application and copies of any submissions received from ECan to the special tribunal.
+*\[Repealed\]*
 
 <a id="DLM2850498"></a>
 
 #### 3 Role of special tribunal
 
-(1) The special tribunal must, as soon as it is appointed, notify the applicant that the applicant may—
+<details><summary>Amendment history</summary>
 
-- (a) revise the application made under [subpart 3](#DLM2850425) of Part 3 to take into account the matters that are relevant to the consideration of the application under [Part 9](../1991/69-resource-management-act-1991.md#DLM236751) of the RMA; and
-- (b) within 30 working days of the date of the notice, submit a revised application to the special tribunal.
+- Schedule 2 clause 3: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
 
-(2) At the end of the 30-working-day period, the special tribunal must—
+</details>
 
-- (a) comply with [section 204](../1991/69-resource-management-act-1991.md#DLM236758) of the RMA in relation to the application or revised application, if one is received; and
-- (b) also serve on each person who made a submission on the application under [subpart 3](#DLM2850425) of Part 3—
-  - (i) a notice that complies with [section 204(2)](../1991/69-resource-management-act-1991.md#DLM236758) of the RMA; and
-  - (ii) advice that, unless a new submission is received in accordance with that notice, the special tribunal will consider the submission as if it had been submitted under [section 205](../1991/69-resource-management-act-1991.md#DLM236759) of the RMA (as applied by [section 51](#DLM2850433)).
+*\[Repealed\]*
 
 <a id="DLM2850499"></a>
 
 ##### *Processing of applications if hearing commenced*
 
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
 <a id="DLM2850500"></a>
 
 #### 4 Process applying if hearing commenced
 
-(1) This clause applies if, on or before the resumption day, ECan has commenced a hearing on an application for a Canterbury WCO made under [subpart 3](#DLM2850425) of Part 3, but has not completed the process under those provisions.
+<details><summary>Amendment history</summary>
 
-(2) Despite the expiry and repeal of [Schedule 1](#DLM2850463) and certain provisions of [subpart 3](#DLM2850425) of Part 3 by or under [section 6](#DLM2850364), those provisions continue to apply to that application as if they were still in force.
+- Schedule 2 clause 4: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2850501"></a>
 
 ##### *Further transitional matters*
 
+*\[Repealed\]*
+
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
 <a id="DLM2850502"></a>
 
 #### 5 Committees and delegations
 
-The expiry and repeal of the provisions of [subpart 3](#DLM2850425) of Part 3 do not affect the continuation, on the resumption day, of—
+<details><summary>Amendment history</summary>
 
-- (a) the business or membership of any committee or other subordinate decision-making body of ECan appointed on or after the replacement day; or
-- (b) delegations by ECan made after the replacement day.
+- Schedule 2 clause 5: repealed, on 10 May 2016, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM2850503"></a>
 
@@ -1204,51 +1277,22 @@ The expiry and repeal of the provisions of [subpart 3](#DLM2850425) of Part 3 do
 
 *\[Repealed\]*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010. The reprint incorporates all the amendments to the Act as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
-
-Criminal Procedure Act 2011 (2011 No 81): [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714)
+Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20): Part 4 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md)
 
 [Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) (2013 No 6)
