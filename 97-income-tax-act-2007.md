@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 13 May 2016
 
 **Assent:** 1 November 2007
 
@@ -853,11 +853,11 @@ amount, business, income, personal property
 
 **Leases with perpetual right of renewal**
 
-(3) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 2 years of the grant of the leasehold estate.
+(3) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the owner of a leasehold estate with a perpetual right of renewal, is income if the bright-line date for the freehold estate is within 2 years of the grant of the leasehold estate.
 
 **Contingent interest**
 
-(4) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 2 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
+(4) Despite subsection (1), an amount that a person derives from disposing of a freehold estate in residential land, acquired as the result of the completion of a land development or subdivision, is income if the bright-line date for the freehold estate is within 2 years of the person acquiring an interest, in relation to the land, that is contingent upon the completion of the land development or subdivision.
 
 **Exception: disposal of land by executor, administrator, or beneficiary**
 
@@ -887,6 +887,8 @@ amount, bright-line date, date of acquisition, dispose, estate, income, interest
 <details><summary>Amendment history</summary>
 
 - Section CB 6A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 4(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567212) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section CB 6A(3): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 6A(4): amended (with effect on 1 October 2015), on 13 May 2016, by [section 40(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656225) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -1190,9 +1192,9 @@ amount, associated person, dispose, income, land
 
 (2) If a person, on behalf of a company to be formed, enters an agreement under which the company will have land, the company is treated, for the purposes of this subpart in relation to the land, as existing from when the person enters the agreement.
 
-**Second exception: further land from exercise of option**
+**Second exception: land from exercise of option**
 
-(3) If a person who has an estate or interest in land has subsequently, as a consequence of the person's exercise of an option, another estate or interest (the **other land interest**) in the same land, the person is treated for the purposes of this subpart as having the other land interest from the time of the exercise of the option.
+(3) A person that exercises an option to acquire land and acquires the land, is treated as acquiring the land at the time when they exercise the option.
 
 **Relationship with subparts FB and FC**
 
@@ -1204,6 +1206,8 @@ company, estate, interest, land
 
 - Section CB 15B: inserted (with effect on 22 November 2013 and applying for disposals of land occurring on or after that date), on 30 June 2014, by [section 7(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047301) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CB 15B(1): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 7(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567219) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section CB 15B(3) heading: replaced (with effect on 22 November 2013), on 13 May 2016, by [section 41](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786604) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section CB 15B(3): replaced (with effect on 22 November 2013), on 13 May 2016, by [section 41](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786604) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -47778,13 +47782,14 @@ amount, business, settlement of relationship property
 
 **Date of acquisition**
 
-(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [section CB 6A(1)(a) or (b)](#DLM6662300).
+(3) The transferee is treated as having acquired property in the residential land on the relevant date, for the transferor’s acquisition, in [section CB 6A(1) to (4)](#DLM6662300).
 
 date of transfer, dispose, residential land, settlement of relationship property
 
 <details><summary>Amendment history</summary>
 
 - Section FB 3A: inserted (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 16 November 2015, by [section 12(1)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567232) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section FB 3A(3): amended (with effect on 1 October 2015 and applying to a person’s disposal of residential land if the date that the person first acquires an estate or interest in the residential land is on or after that date), on 13 May 2016, by [section 42(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786605) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -121785,6 +121790,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 2](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656221)
 
 Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
 
