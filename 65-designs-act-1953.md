@@ -9,9 +9,9 @@ assent: "1953-11-25"
 
 # Designs Act 1953
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/65-designs-act-1953.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1953/65-designs-act-1953.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1953/65-designs-act-1953.md) · [Official version](https://www.legislation.govt.nz/act/public/1953/65/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 13 May 2016
 
 **Assent:** 26 November 1953
 
@@ -669,6 +669,22 @@ Nothing in [sections 25 to 27](#DLM281747) affects the operation of the [Persona
 
 </details>
 
+<a id="DLM6842407"></a>
+
+#### 29A Power of Commissioner to alter certain inconsistent information
+
+(1) This section applies if information in the register of designs relating to a person is inconsistent with primary business data relating to that person in the New Zealand Business Number Register.
+
+(2) If this section applies, the Commissioner may, in the prescribed manner (if any), alter the information in the register of designs so that it is consistent with the primary business data in the New Zealand Business Number Register.
+
+(3) In this section, **primary business data** has the same meaning as in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+
+</details>
+
 <a id="DLM281754"></a>
 
 #### 30 Inspection of registered designs
@@ -1229,6 +1245,7 @@ Registered Designs Act 1949 s 33 (UK)
 - (cc) for regulating the procedure to be followed in connection with a request to the Commissioner under [sections 41G to 41J](#DLM3691412) (including providing for when and how requests must be made, the period for giving notice of opposition, and the matters referred to in [section 41J(2)](#DLM3691415)):
 - (d) for regulating the procedure to be followed in connection with any application or request to the Commissioner or in connection with any proceeding before the Commissioner and for authorizing the rectification of irregularities of procedure:
 - (e) for regulating the keeping of the register of designs:
+- (ea) for regulating the manner in which the Commissioner may alter information in the register of designs under [section 29A](#DLM6842407), including prescribing procedures, requirements, and other matters in respect of an alteration:
 - (f) for authorizing the publication and sale of copies of representations of designs and other documents in the Intellectual Property Office of New Zealand:
 - (g) for prescribing classes of persons whom the Commissioner may refuse to recognize as agents in respect of proceedings under this Act:
 - (h) for prescribing matters to be published in the Journal:
@@ -1248,6 +1265,7 @@ Registered Designs Act 1949 s 33 (UK)
 - Section 46(2)(ca): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
 - Section 46(2)(cb): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
 - Section 46(2)(cc): inserted, on 20 April 2010, by [section 7](../2010/15-designs-amendment-act-2010.md#DLM2852860) of the Designs Amendment Act 2010 (2010 No 15).
+- Section 46(2)(ea): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 46(2)(f): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 46(2)(h): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 46(3): replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
@@ -1381,6 +1399,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
 Patents Act 2013 (2013 No 68): [section 249](../2013/68-patents-act-2013.md#DLM1419624)
 
