@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 13 May 2016
 
 **Assent:** 20 December 1994
 
@@ -110,7 +110,9 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (a) is defined in [section 82(9)](#DLM352455) for the purposes of that section:
 - (b) is defined in [section 83(7)](#DLM352494) for the purposes of that section:
 - (c) is defined in section 84(6) for the purposes of that section:
-- (d) is defined in section 85(6) for the purposes of that section
+- (d) is defined in section 85(6) for the purposes of that section:
+- (e) is defined in [section 81(8)(aa)](#DLM352409) for the purposes of section 81(4)(y):
+- (f) is defined in [section 82AA(3)](#DLM6842034) for the purposes of that section
 
 **authorised savings institution**, in [section 56](#DLM351588), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
@@ -815,6 +817,8 @@ under the tax law
 - Section 3(1) **assessment**: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 82(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **assessment** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **assessment** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **authorised officer** paragraph (e): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 3(1) **authorised officer** paragraph (f): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) **authorised savings institution**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **bank account**: inserted, on 1 October 2015, by [section 4(2)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **base amount**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -8353,7 +8357,10 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (u) communicating to a person's fund provider under [section 220B](../2006/40-kiwisaver-act-2006.md#DLM3478017) of the KiwiSaver Act 2006 any information specified in that section for the purposes set out in the section:
 - (v) communicating to the chief executive, or an authorised employee, of Land Information New Zealand under [section 156J](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952 any information specified in subsection (1) of that section for the purpose set out in that subsection:
 - (w) communicating to an officer, employee, or agent of Callaghan Innovation, information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007:
-- (x) communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910), information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007.
+- (x) communicating to an officer, employee, or agent of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Research, Science, and Technology Act 2010](../2010/131-research-science-and-technology-act-2010.md#DLM3166910), information for the purpose of administering [subpart MX](../2007/97-income-tax-act-2007.md#DLM6767131) of the Income Tax Act 2007:
+- (y) communicating to a person who is an authorised officer of the department for the time being responsible for the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) any information that is—
+  - (i) primary business data (as defined in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016) for inclusion in the New Zealand Business Number Register; or
+  - (ii) communicated for the purposes of [section 82AA](#DLM6842034).
 
 (5) For the purposes of this section, unless the context otherwise requires, every reference to the New Zealand Superannuation Act 1974 shall be deemed to include a reference to Part 1 of the Superannuation Schemes Act 1976, and every reference to the New Zealand Superannuation Corporation shall be deemed to include a reference to the National Provident Fund Board in relation to its functions under Part 1 of the Superannuation Schemes Act 1976.
 
@@ -8367,6 +8374,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 (8) In this section,—
 
+- (aa) in subsection (4)(y), **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section:
 - (a) **Inland Revenue officer**,—
   - (i) means a person who is employed in the service of Inland Revenue; and
   - (ii) includes—
@@ -8435,9 +8443,11 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(v): inserted, on 1 October 2015, by [section 6](../2015/83-tax-administration-amendment-act-2015.md#DLM6581618) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 81(4)(w): inserted, on 1 April 2016, by [section 255(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 81(4)(x): inserted, on 1 April 2016, by [section 255(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6569760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 81(4)(y): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 81(7): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 71](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412690) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(8)(aa): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 
 </details>
 
@@ -8619,6 +8629,22 @@ the Commissioner may take action under subsection (6).
 - Section 82(9) **earnings related compensation** paragraph (c): inserted, on 19 December 1998, by section 416 of the Accident Insurance Act 1998 (1998 No 114).
 - Section 82(9) **earnings related compensation** paragraph (c): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 82(9) **earnings related compensation** paragraph (c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
+
+</details>
+
+<a id="DLM6842034"></a>
+
+#### 82AA Disclosure to ensure correct information included in New Zealand Business Number Register
+
+(1) This section authorises the exchange of information between the Inland Revenue Department and the department for the time being responsible for the administration of the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) to ensure that the correct primary business data (as defined in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016) for businesses and New Zealand Business Numbers is provided for inclusion in the New Zealand Business Number Register.
+
+(2) For the purposes of subsection (1), the Commissioner may supply an authorised officer of the department for the time being responsible for the administration of the [New Zealand Business Number Act 2016](../2016/16-new-zealand-business-number-act-2016.md#DLM6431501) information concerning primary business data to verify the correctness of the information to be included in the New Zealand Business Number Register.
+
+(3) In this section, **authorised officer**, in relation to the responsible department, means any officer, employee, or agent of that department who is authorised by the chief executive of that department to receive information supplied by the Commissioner under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 82AA: inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 
 </details>
 
@@ -21838,6 +21864,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
 Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8): [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895)
 
