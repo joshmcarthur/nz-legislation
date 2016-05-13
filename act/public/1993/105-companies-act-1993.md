@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 13 May 2016
 
 **Assent:** 28 September 1993
 
@@ -12044,7 +12044,7 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 #### 319 Notice of intention to remove company under paragraph (aaa), (b), (ba), (bb), (bc), (bd), or (f) of section 318(1)
 
-(1) Before a company can be removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd),  or (f)](#DLM322827), the Registrar must—
+(1) Before a company can be removed from the New Zealand register under [section 318(1)(aaa), (b), (ba), (bb), (bc), (bd), or (f)](#DLM322827), the Registrar must—
 
 - (a) give notice to the company in accordance with subsection (2); and
 - (b) give notice of the matters set out in subsection (3) to any person who is entitled to a security interest in respect of which a financing statement has been registered under the [Personal Property Securities Act 1999](../1999/126-personal-property-securities-act-1999.md#DLM45599); and
@@ -12950,8 +12950,8 @@ is kept in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 360(2): repealed, on 25 February 2012, by [regulation 5](../2012/7-companies-amendment-act-2012.md#DLM4013908) of the Companies Amendment Act 2012 (2012 No 7).
-- Regulation 360(3): repealed, on 25 February 2012, by [regulation 5](../2012/7-companies-amendment-act-2012.md#DLM4013908) of the Companies Amendment Act 2012 (2012 No 7).
+- Section 360(2): repealed, on 25 February 2012, by [section 5](../2012/7-companies-amendment-act-2012.md#DLM4013908) of the Companies Amendment Act 2012 (2012 No 7).
+- Section 360(3): repealed, on 25 February 2012, by [section 5](../2012/7-companies-amendment-act-2012.md#DLM4013908) of the Companies Amendment Act 2012 (2012 No 7).
 
 </details>
 
@@ -13004,13 +13004,30 @@ is kept in New Zealand.
 
 </details>
 
+<a id="DLM6842402"></a>
+
+#### 360C Alteration of entries on New Zealand register and overseas register without application
+
+(1) This section applies if —
+
+- (a) a company has provided information about the company to the Registrar in addition to the information the company is compelled to provide under this Act or regulations made under it (regardless of whether the information was provided before or after the commencement of this section or is visible to the public on the New Zealand register); and
+- (b) that information is updated in the New Zealand Business Number Register.
+
+(2) The Registrar may update the information provided and, if applicable, the New Zealand register, so that the information is consistent with the information in the New Zealand Business Number Register.
+
+<details><summary>Amendment history</summary>
+
+- Section 360C: inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+
+</details>
+
 <a id="DLM323208"></a>
 
 #### 361 Registrar may direct transfer
 
 <details><summary>Amendment history</summary>
 
-- Regulation 361: repealed, on 25 February 2012, by [regulation 6](../2012/7-companies-amendment-act-2012.md#DLM4013909) of the Companies Amendment Act 2012 (2012 No 7).
+- Section 361: repealed, on 25 February 2012, by [section 6](../2012/7-companies-amendment-act-2012.md#DLM4013909) of the Companies Amendment Act 2012 (2012 No 7).
 
 </details>
 
@@ -15971,6 +15988,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
 Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
 
