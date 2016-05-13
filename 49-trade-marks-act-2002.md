@@ -9,9 +9,9 @@ assent: "2002-12-04"
 
 # Trade Marks Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2014-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/49-trade-marks-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/49-trade-marks-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/49-trade-marks-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/49/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 September 2014
+**Version as at:** 13 May 2016
 
 **Assent:** 4 December 2002
 
@@ -667,7 +667,7 @@ Trade Marks Act 1998 s 58 (Singapore)
 
 ## Part 3 Process for obtaining registration of trade mark and other matters
 
-![Image](49-trade-marks-act-2002/tradept3.jpg)
+![flowchart of the process for obtaining registration of trade mark and other matters](49-trade-marks-act-2002/tradept3.jpg)
 
 <a id="DLM164486"></a>
 
@@ -1315,6 +1315,22 @@ After the actual date of registration of a trade mark, the Commissioner may,—
 
 - Section 78(a): replaced, on 16 September 2011, by [section 9(1)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 78(c): replaced, on 16 September 2011, by [section 9(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290043) of the Trade Marks Amendment Act 2011 (2011 No 71).
+
+</details>
+
+<a id="DLM6842007"></a>
+
+#### 78A Alteration of register concerning certain inconsistent information
+
+(1) This section applies if information in the register relating to a person is inconsistent with primary business data of that person in the New Zealand Business Number Register.
+
+(2) If this section applies, the Commissioner may, in the prescribed manner (if any), alter the information in the register so that it is consistent with the primary business data in the New Zealand Business Number Register.
+
+(3) In this section, **primary business data** has the same meaning as in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 78A: inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 
 </details>
 
@@ -4280,6 +4296,7 @@ The Commissioner may, at the written request of the person who has made an appli
 - (g) prescribing procedures, requirements, and other matters, not inconsistent with this Act, in respect of the register and its operation, including matters relating to—
   - (i) access to the register:
   - (ii) the location of and hours of access to the register:
+- (ga) prescribing the manner in which the Commissioner may alter the register under [section 78A](#DLM6842007), including prescribing procedures, requirements, and other matters in respect of an alteration:
 
 **Fees**
 
@@ -4318,6 +4335,7 @@ The Commissioner may, at the written request of the person who has made an appli
 - Section 199(1)(c) heading: repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(1)(c): repealed, on 16 September 2011, by [section 26(2)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(1)(e)(i): replaced, on 16 September 2011, by [section 26(3)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
+- Section 199(1)(ga): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 199(1)(j): replaced, on 16 September 2011, by [section 26(4)](../2011/71-trade-marks-amendment-act-2011.md#DLM2290127) of the Trade Marks Amendment Act 2011 (2011 No 71).
 - Section 199(1)(l) heading: replaced, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
 - Section 199(1)(l): amended, on 13 September 2014, by [section 249](../2013/68-patents-act-2013.md#DLM1419624) of the Patents Act 2013 (2013 No 68).
@@ -4581,6 +4599,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
 Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10): [section 38(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md)
 
