@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2015-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 April 2015
+**Version as at:** 13 May 2016
 
 **Assent:** 29 August 2011
 
@@ -519,7 +519,7 @@ A student loan establishment fee of $60 (or any other amount prescribed by regul
 
 (1) A borrower may cancel his or her loan contract by—
 
-- (a) formally notifying the loan manager of the cancellation within 7 working days of the date on which the borrower's loan entitlement letter was issued; and
+- (a) notifying the loan manager in writing of the cancellation within 7 working days of the date on which the borrower's loan entitlement letter was issued; and
 - (b) returning any loan advance received by the borrower under the loan contract to the loan manager within a time frame set by the loan manager.
 - (c) *\[Repealed\]*
 
@@ -527,6 +527,7 @@ A student loan establishment fee of $60 (or any other amount prescribed by regul
 
 <details><summary>Amendment history</summary>
 
+- Section 15(1)(a): amended (with effect on 1 January 2012), on 13 May 2016, by [section 6](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656144) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 15(1)(b): amended, on 30 March 2013, by [section 9(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682939) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 15(1)(c): repealed, on 30 March 2013, by [section 9(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682939) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
@@ -5631,6 +5632,28 @@ Schedule 6 clause 17 is repealed on 1 April 2018 by subclause (6)
 
 </details>
 
+<a id="DLM6845035"></a>
+
+## Part 3 Transitional provision relating to Student Loan Scheme Amendment Act 2014
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 3: inserted (with effect on 1 April 2014), on 13 May 2016, by [section 35(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656204) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6845024"></a>
+
+#### 18 Savings provision for section 110
+
+(1) Section 110 and any related provisions, as in force immediately before the amendment Act came into force, apply to the repayment obligation of a borrower for any tax year ending on or before 31 March 2014.
+
+(2) In this section,—
+
+**amendment Act** means the [Student Loan Scheme Amendment Act 2014](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534903)
+
+**related provision** means a provision of the Student Loan Scheme Act 2011 that has an effect in relation to section 110 as in force immediately before the amendment Act came into force (for example, a definition).
+
 <a id="DLM3885577"></a>
 
 ## Schedule 7 Amendments to this Act
@@ -6114,6 +6137,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 1](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656118)
 
 [Student Loan Scheme Amendment Act 2014](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534903) (2014 No 6)
 
