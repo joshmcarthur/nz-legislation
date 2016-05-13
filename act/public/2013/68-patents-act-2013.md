@@ -9,11 +9,19 @@ assent: "2013-09-13"
 
 # Patents Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2013-09-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/68-patents-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/68-patents-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/68-patents-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/68/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 13 May 2016
 
 **Assent:** 13 September 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Business, Innovation, and Employment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -3406,6 +3414,22 @@ The Commissioner may make changes to the patents register in accordance with thi
 
 1953 No 64 [s 88(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
 
+<a id="DLM6842018"></a>
+
+#### 202A Commissioner may alter certain inconsistent information
+
+(1) This section applies if information in the patents register relating to a person is inconsistent with primary business data of that person in the New Zealand Business Number Register.
+
+(2) If this section applies, the Commissioner may, in the prescribed manner (if any), alter the information in the patents register so that it is consistent with the primary business data in the New Zealand Business Number Register.
+
+(3) In this section, **primary business data** has the same meaning as in [section 20(2)](../2016/16-new-zealand-business-number-act-2016.md#DLM6431573) of the New Zealand Business Number Act 2016.
+
+<details><summary>Amendment history</summary>
+
+- Section 202A: inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+
+</details>
+
 <a id="DLM1419560"></a>
 
 #### 203 Court may rectify patents register
@@ -4039,6 +4063,7 @@ Nothing in [sections 17(2)](#DLM1419234), [23](#DLM1419244), [150](#DLM2843025),
   - (i) the operation of the register:
   - (ii) access to and search of the register:
   - (iii) the location of, and hours of access to, the register:
+- (ma) regulating the manner in which the Commissioner may alter information in the patents register under [section 202A](#DLM6842018), including prescribing procedures, requirements, and other matters in respect of an alteration:
 
 **Journal**
 
@@ -4062,6 +4087,12 @@ Nothing in [sections 17(2)](#DLM1419234), [23](#DLM1419244), [150](#DLM2843025),
 - (b) recover those costs at a level that provides an appropriate incentive (having regard to the purpose of this Act set out in [section 3(a)](#DLM1419050)) for applicants to let patent applications become void or abandoned and patentees to let patents lapse if they do not receive, or will not receive, sufficient benefit from having the patent.
 
 1953 No 64, [ss 93A(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), [96(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md), [114](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 243(1)(ma): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+
+</details>
 
 <a id="DLM1419620"></a>
 
@@ -4402,8 +4433,6 @@ This section expires on close of the day that is 3 years after the commencement 
 
 > - (a) the Patents Act 2013; or
 
-.
-
 [Section 45(3)(a)](../1986/5-commerce-act-1986.md#DLM88410): omit “Patents Act 1953” and substitute “Patents Act 2013”.
 
 <a id="DLM1419683"></a>
@@ -4449,13 +4478,9 @@ Definition of **Journal** in [section 2(1)](../1953/65-designs-act-1953.md#DLM28
 
 > **Journal** means the journal published under section 206 of the Patents Act 2013
 
-.
-
 [Section 2(1)](../1953/65-designs-act-1953.md#DLM281076): insert in its appropriate alphabetical order:
 
 > **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
-
-.
 
 [Sections 3](../1953/65-designs-act-1953.md#DLM281709) and [4](../1953/65-designs-act-1953.md#DLM281712): repeal and substitute:
 
@@ -4569,8 +4594,6 @@ Definition of **intellectual property** in [section 2](../1988/110-disputes-trib
 > - (qa) disputes about an invention made by an employee (either alone or jointly with any other person) or any patent granted, or to be granted, in respect of that invention:
 > - (qb) reviews under section 30 of the Patents Act 2013:
 
-.
-
 <a id="DLM1419697"></a>
 
 #### [Flags, Emblems, and Names Protection Act 1981](../1981/47-flags-emblems-and-names-protection-act-1981.md#DLM51357) (1981 No 47)
@@ -4585,8 +4608,6 @@ Paragraph (f) of the definition of **registering authority** in [section 2](../1
 
 > - (ba) a claim in respect of an infringement after the complete specification becomes open to public inspection and before the patent is granted under the Patents Act 2013—the date on which the patent was granted; and
 
-.
-
 <a id="DLM5516619"></a>
 
 #### [Patents Act 1953](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md) (1953 No 64)
@@ -4595,13 +4616,9 @@ Paragraph (f) of the definition of **registering authority** in [section 2](../1
 
 > **IPONZ** means the Intellectual Property Office of New Zealand
 
-.
-
 [Section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1953/64-patents-act-1953.md): repeal the definition of **Journal** and substitute:
 
 > **journal** means the journal published under section 206 of the Patents Act 2013
-
-.
 
 New section 2A: insert the following section after section 2:
 
@@ -4669,8 +4686,6 @@ Part 2 of [Schedule 1](../1957/87-summary-proceedings-act-1957.md#DLM314307): in
 > After the Commissioner has approved the draft regulations, the approved regulations that govern the use of the registered certification trade mark must be deposited at the Intellectual Property Office of New Zealand for inspection.
 >
 > 1953 No 66 s 48
-
-.
 
 [Section 159(2)(a)(iii)](../2002/49-trade-marks-act-2002.md#DLM165090): omit “Patent Office” and substitute “Intellectual Property Office of New Zealand”.
 
@@ -4783,20 +4798,20 @@ Definition of **filing date** in [regulation 3](../../../secondary-legislation/p
 
 > - (a) who is suspended from practice before the Intellectual Property Office of New Zealand; or
 
-.
+**Reprints notes**
 
-**Legislative history**
+### 1 General
 
-2008-07-09 Introduction (Bill 235–1)
+This is a reprint of the Patents Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2009-05-05 First reading and referral to Commerce Committee
+### 2 Legal status
 
-2010-03-30 Reported from Commerce Committee (Bill 235–2)
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2012-09-12 Second reading
+### 3 Editorial and format changes
 
-2013-08-27 Committee of the whole House, third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-09-13 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
