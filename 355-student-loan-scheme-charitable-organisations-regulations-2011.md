@@ -10,9 +10,9 @@ gazetted: "2011-10-06"
 
 # Student Loan Scheme (Charitable Organisations) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/355/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/355/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2015
+**Version as at:** 14 May 2016
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Inland Revenue Department.
+
+<details><summary>Amendment history</summary>
+
+- Student Loan Scheme (Charitable Organisations) Regulations 2011: revoked, on 14 May 2016, by [section 36](../../../act/public/2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656220) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 Pursuant to [section 215(b)](../../../act/public/2011/62-student-loan-scheme-act-2011.md#DLM3180437) of the Student Loan Scheme Act 2011, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -245,6 +251,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [section 36](../../../act/public/2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656220)
 
 [Student Loan Scheme (Charitable Organisations) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/186-student-loan-scheme-charitable-organisations-amendment-regulations-2015.md) (LI 2015/186)
 
