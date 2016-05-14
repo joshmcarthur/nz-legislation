@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 14 May 2016
 
 **Assent:** 29 August 2011
 
@@ -104,7 +104,10 @@ where—
 
 **challenge**, for the purposes of [subpart 5 of Part 4](#DLM3180362), has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994
 
-**charity** means a charitable organisation that is specified in regulations
+**charity**—
+
+- (a) means, for the purposes of [section 25(1)(b)](#DLM3180088), an entity that is listed as a charity at the relevant time; and
+- (b) includes that entity’s international, national, and regional branches, offices, sections, organisations, affiliates, members, associations, and programmes at that relevant time
 
 **chief executive** means the chief executive of the department that is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
@@ -118,13 +121,13 @@ where—
 - (b) any unpaid amount; and
 - (c) any interest calculated and accrued under [section 135(1)](#DLM3818804)
 
-**declaration of adjusted net income** means a declaration in accordance with [section 74](#DLM3180169)
-
 **employer** has the same meaning as in paragraphs (a) and (b) of the definition of **employer** in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **employer or PAYE intermediary** means an employer or a person acting as a PAYE intermediary for the employer
 
 **end-of-year repayment obligation** means the repayment obligation of a New Zealand-based borrower for the adjusted net income the borrower derives for a tax year, assessed in accordance with [sections 76](#DLM3180171) and [76A](#DLM5120517) and calculated in accordance with [section 77](#DLM3180173) or [78](#DLM3180175)
+
+**entity** means the trustees of a trust, a society, or an institution
 
 **excess repayment** has the meaning given to it in [section 119](#DLM3885557)
 
@@ -138,11 +141,13 @@ where—
 
 **interim payment** means the amount that a borrower is obliged to pay towards the next tax year's end-of-year repayment obligation in accordance with [section 82](#DLM3885534) or [83](#DLM3885540) and [section 84](#DLM3180195) or [85](#DLM3180197)
 
-**late filing penalty** means a penalty imposed under [section 155](#DLM3180331)
+**late notification penalty** means a penalty imposed under [section 155](#DLM3180331)
 
 **late payment interest** means interest that a borrower is liable to pay under [section 139(1)](#DLM3885565)
 
 **lender** means the Crown acting by and through the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+**list** means, in relation to an entity, to include the entity as a charity in the list kept under [section 27A](#DLM6846868)
 
 **loan advance** means all—
 
@@ -169,6 +174,15 @@ where—
 **loan interest** means interest that a borrower is liable to pay under [section 134(1)](#DLM3818801)
 
 **loan manager** means any person who is appointed by the lender to make, charge, and administer loan advances under the student loan scheme
+
+**main income equalisation account** has the same meaning as in [section EH 36](../2007/97-income-tax-act-2007.md#DLM1514902) of the Income Tax Act 2007
+
+**main income equalisation deposit** means a payment made to the Commissioner on or after 1 April 2014 under [section EH 4](../2007/97-income-tax-act-2007.md#DLM1514826) of the Income Tax Act 2007, for which a deduction is allowed under [section DQ 1](../2007/97-income-tax-act-2007.md#DLM1514004) of that Act
+
+**main income equalisation refund** means a refund under [sections EH 8 to EH 26](../2007/97-income-tax-act-2007.md#DLM1514837) of the Income Tax Act 2007, to the extent to which the refund—
+
+- (a) relates to a deposit made on or after 1 April 2014; and
+- (b) is not interest payable under [section EH 6](../2007/97-income-tax-act-2007.md#DLM1514831) of the Income Tax Act 2007
 
 **new borrower**, in relation to a tax year, means—
 
@@ -236,6 +250,8 @@ where—
   - (i) a casual agricultural employee, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007; or
   - (ii) an election day worker, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**Schedule 3 adjustments** has the meaning given to it in [section 73](#DLM3180163)
+
 **secondary employment earnings** has the same meaning as in [section 3(1)](../1994/166-tax-administration-act-1994.md#DLM348353) of the Tax Administration Act 1994, except that it—
 
 - (a) includes an extra pay; but
@@ -262,6 +278,8 @@ where—
 - (c) [section 148](#DLM3180320) (special deduction rate certificate for hardship relief)
 
 **standard deduction** means a deduction from a borrower's salary or wages in accordance with [section 36(2)](#DLM3180104)
+
+**statement of adjusted net income** and **provides a statement of adjusted net income** have the meaning given to them in [section 73](#DLM3180163)
 
 **student loan** means any loan assistance provided to a borrower by means of a loan contract
 
@@ -290,12 +308,20 @@ where—
 - Section 4(1) **annual gross income**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **annual total deduction**: repealed, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 71](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683058) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **borrower deduction**: replaced (with effect on 1 April 2012), on 8 March 2014, by [section 4](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534917) of the Student Loan Scheme Amendment Act 2014 (2014 No 6).
+- Section 4(1) **charity**: replaced, on 14 May 2016, by [section 4(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **consolidated loan balance** paragraph (b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **consolidated loan balance** paragraph (c): inserted (with effect on 1 April 2012), on 12 April 2012, by [section 5(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 4(1) **declaration of adjusted net income**: amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **declaration of adjusted net income**: repealed, on 14 May 2016, by [section 4(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **end-of-year repayment obligation**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **entity**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **interim payment**: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(4)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **late filing penalty**: repealed, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **late notification penalty**: inserted, on 14 May 2016, by [section 4(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **list**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **loan balance** paragraph (a)(iva): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 4(1) **main income equalisation account**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **main income equalisation deposit**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 4(1) **main income equalisation refund**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **net income**: repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(2)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **net pre-taxed income**: repealed (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(5)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **new borrower**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -307,8 +333,10 @@ where—
 - Section 4(1) **repayment obligation** paragraph (c): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **repayment obligation** paragraph (d): replaced, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **repayment percentage**: 12% prescribed as the rate for the purposes of this Act, on 1 April 2013, by [regulation 3](../../../secondary-legislation/pco-drafted/2012/192-student-loan-scheme-repayment-percentage-regulations-2012.md#DLM4594325) of the Student Loan Scheme (Repayment Percentage) Regulations 2012 (SR 2012/192).
+- Section 4(1) **Schedule 3 adjustments**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **significant over-deduction**: amended (with effect on 1 April 2012), on 12 April 2012, by [section 5(5)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 4(1) **special deduction rate** paragraph (b): repealed (with effect on 1 April 2012), on 12 April 2012, by [section 5(6)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989016) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 4(1) **statement of adjusted net income** and **provides a statement of adjusted net income**: inserted, on 14 May 2016, by [section 4(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656120) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 4(1) **terminal payment**: inserted (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(7)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(1) **underestimation penalty**: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 54(3)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683032) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 4(2): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 6(8)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682917) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -327,7 +355,7 @@ where—
 - (d) a consolidated loan balance that is payable as a result of a demand made under a loan contract:
 - (e) any part of a loan advance or a loan balance that the Commissioner has recalled or demanded repayment of under [section 204](#DLM3526700) of this Act or [section 63N](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md) of the Student Loan Scheme Act 1992:
 - (f) an amount that must be paid by a borrower in accordance with a written notification under [section 52](#DLM3180135):
-- (g) a late filing penalty:
+- (g) a late notification penalty:
 - (h) a student loan shortfall penalty:
 - (i) an underestimation penalty.
 
@@ -358,7 +386,7 @@ where—
 - Section 5(1)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 7(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(1)(e): amended, on 1 April 2013, by [section 55(1)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(1)(f): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 5(1)(g): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 5(1)(g): replaced, on 14 May 2016, by [section 5](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656143) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(1)(h): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(1)(i): inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 55(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683037) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 - Section 5(2) **due date** paragraph (b)(ii): replaced, on 30 March 2013, by [section 7(2)](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682933) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
@@ -796,6 +824,113 @@ If the Commissioner treats a borrower as being physically in New Zealand under [
   - (ii) any conditions that must apply or be met in order for the borrower to be treated as being physically in New Zealand.
 
 1992 No 141 [ss 38AE(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AIA(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJ(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AJA(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<a id="DLM6846868"></a>
+
+#### 27A Commissioner must keep and publish list of charities
+
+(1) The Commissioner must keep a list of entities that are charities for the purposes of [section 25(1)(b)](#DLM3180088).
+
+(2) The list must specify—
+
+- (a) the date on and from which each entity’s listing as a charity applies; and
+- (b) if applicable, the date on which each entity’s listing as a charity ceases to apply.
+
+(3) The Commissioner must publish the list in a manner chosen by the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 27A: inserted, on 14 May 2016, by [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6846873"></a>
+
+#### 27B When entity qualifies to be listed as charity
+
+(1) An entity qualifies to be listed as a charity under [section 27A](#DLM6846868) if the Commissioner is satisfied that—
+
+- (a) the entity is a tax charity under [section CW 41(5)](../2007/97-income-tax-act-2007.md#DLM1513269) of the Income Tax Act 2007; or
+- (b) the entity meets the requirements of [section 13(1)(a) or (b)](../2005/39-charities-act-2005.md#DLM345023) of the Charities Act 2005 and it is otherwise appropriate for the entity to be listed as a charity for the purposes of [section 25(1)(b)](#DLM3180088).
+
+(2) In determining whether it is appropriate for the entity to be listed as a charity under subsection (1)(b), the Commissioner may have regard to—
+
+- (a) the standing of the entity as a charitable organisation; and
+- (b) the entity’s systems and processes in monitoring and evaluating its charitable work; and
+- (c) any other matters the Commissioner considers relevant.
+
+<details><summary>Amendment history</summary>
+
+- Section 27B: inserted, on 14 May 2016, by [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6846876"></a>
+
+#### 27C Application by entity to be listed as charity
+
+(1) An entity may apply to be listed as a charity by—
+
+- (a) notifying the Commissioner in writing with a completed application in the form approved by the Commissioner; and
+- (b) notifying the Commissioner in writing with any other information required by the Commissioner.
+
+(2) The Commissioner may request further information from the applicant and obtain information relating to the applicant from other persons before deciding whether or not to list the applicant.
+
+(3) The Commissioner must list an applicant as a charity (by adding the applicant’s name to the list and a date on and from which the listing applies) if the entity qualifies for listing under [section 27B](#DLM6846873).
+
+(4) The date on and from which the listing applies must not be earlier than the date of the entity’s application under this section.
+
+(5) If the Commissioner proposes to refuse to list an applicant as a charity, the Commissioner must—
+
+- (a) notify the applicant in writing of—
+  - (i) the Commissioner’s reasons for the proposed decision; and
+  - (ii) the period within which arguments against the proposed decision may be provided (which must be a period of at least 30 days after the date of the notice); and
+- (b) consider any arguments against the proposed decision that the applicant provides within that period.
+
+(6) The Commissioner must notify the applicant in writing of the final decision under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 27C: inserted, on 14 May 2016, by [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6847730"></a>
+
+#### 27D Commissioner may list tax charities even if no application made
+
+(1) The Commissioner may list an entity as a charity, even if there is no application under [section 27C](#DLM6846876), if the entity is qualified under [section 27B(1)(a)](#DLM6846873) (by adding the entity’s name to the list and a date on and from which the listing applies).
+
+(2) The date on and from which the listing applies must not be earlier than the date of the Commissioner’s decision under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 27D: inserted, on 14 May 2016, by [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6847473"></a>
+
+#### 27E Commissioner may remove entity’s listing as charity
+
+(1) The Commissioner may remove an entity’s listing as a charity (by adding to the list a date on which the entity’s listing as a charity ceases to apply) if the Commissioner determines that the entity no longer qualifies under [section 27B](#DLM6846873) to be listed.
+
+(2) The date on which the listing ceases to apply must not be earlier than the Commissioner’s final decision under this section.
+
+(3) If the Commissioner proposes to remove an entity’s listing as a charity, the Commissioner must—
+
+- (a) notify the entity in writing of—
+  - (i) the Commissioner’s reasons for the proposed decision; and
+  - (ii) the period within which arguments against the proposed decision may be provided (which must be a period of at least 30 days after the date of the notice); and
+- (b) consider any arguments against the proposed decision that the applicant provides within that period.
+
+(4) The Commissioner must notify the entity in writing of the final decision under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 27E: inserted, on 14 May 2016, by [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 ### Borrowers must notify Commissioner of absence from and return to New Zealand
 
@@ -1522,7 +1657,13 @@ A borrower may withdraw a declaration under [section 55](#DLM3180140) by—
 
 1992 No 141 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
-### Significant under-deductions and over-deductions
+### Standard deductions resulting in significant under-deductions or over-deductions
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 14 May 2016, by [section 8](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656151) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM3180150"></a>
 
@@ -1629,6 +1770,77 @@ If the Commissioner receives a request in accordance with [section 65](#DLM31801
 
 The procedures in [section 49](#DLM2494100) or [51](#DLM3180134) may be applied to a borrower if there is a significant under-deduction in relation to him or her.
 
+### Commissioner deductions resulting in over-deductions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 14 May 2016, by [section 9](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656153) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6846891"></a>
+
+#### 68A Commissioner over-deduction identified by borrower
+
+(1) If a borrower reasonably believes that a Commissioner over-deduction was made in relation to him or her, the borrower may request the Commissioner to determine whether a Commissioner over-deduction was made.
+
+(2) A request under subsection (1) must be made by notifying the Commissioner (*see* [section 211](#DLM3180429)).
+
+(3) In this section, and in [sections 68B](#DLM6846886) and [68C](#DLM6846888), **Commissioner over-deduction** means a Commissioner deduction that is made on or after the date on which—
+
+- (a) the Commissioner notifies the borrower’s employer or PAYE intermediary to stop making Commissioner deductions; or
+- (b) the Commissioner deductions equal the amount specified in the additional rate notice in accordance with [section 49(2)(b)](#DLM2494100).
+
+<details><summary>Amendment history</summary>
+
+- Section 68A: inserted, on 14 May 2016, by [section 9](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656153) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6846886"></a>
+
+#### 68B Commissioner must determine whether Commissioner over-deduction made
+
+If the Commissioner receives a request in accordance with [section 68A](#DLM6846891), the Commissioner must, as soon as practicable,—
+
+- (a) determine whether a Commissioner over-deduction was made; and
+- (b) notify the borrower in writing if the Commissioner determines that a Commissioner over-deduction was not made.
+
+<details><summary>Amendment history</summary>
+
+- Section 68B: inserted, on 14 May 2016, by [section 9](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656153) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6846888"></a>
+
+#### 68C Procedure if Commissioner over-deduction made
+
+(1) This section applies if the Commissioner—
+
+- (a) identifies that a Commissioner over-deduction was made in relation to a borrower; or
+- (b) determines (in accordance with [section 68B](#DLM6846886)) that a Commissioner over-deduction was made in relation to a borrower.
+
+(2) The Commissioner must, as soon as practicable, notify the borrower—
+
+- (a) that a Commissioner over-deduction was made in relation to the borrower; and
+- (b) of the amount of the Commissioner over-deduction; and
+- (c) that the Commissioner over-deduction has been offset against the borrower’s consolidated loan balance; and
+- (d) that the borrower may, subject to subsections (3) and (4), choose to receive a refund of the Commissioner over-deduction (*see* [sections 199](#DLM3180408) and [200](#DLM3180409)); and
+- (e) of the time frame within which the borrower must notify the Commissioner if the borrower chooses to receive a refund of the Commissioner over-deduction.
+
+(3) In any case where there is also, in relation to the borrower and any tax year, a significant under-deduction or an unpaid amount that the Commissioner has at any time identified, the significant under-deduction or unpaid amount may be offset against a Commissioner over-deduction identified or determined under subsection (1) before any refund is made.
+
+(4) To receive a refund of the Commissioner over-deduction, the borrower must notify the Commissioner in a manner acceptable to the Commissioner within 6 months after the date on which the borrower was notified in accordance with subsection (2).
+
+(5) A choice made by the borrower to receive a refund of the Commissioner over-deduction is irrevocable.
+
+<details><summary>Amendment history</summary>
+
+- Section 68C: inserted, on 14 May 2016, by [section 9](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656153) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 ### Matters of general application to salary or wage deductions
 
 <a id="DLM3180158"></a>
@@ -1685,50 +1897,69 @@ This subpart applies to the following New Zealand-based borrowers, other than ne
 
 <a id="DLM3180163"></a>
 
-#### 73 Meaning of adjusted net income
+#### 73 Meaning of adjusted net income, Schedule 3 adjustments, and related terms
 
-In this Act, **adjusted net income** means **net income**, as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007, with the adjustments set out in [Schedule 3](#DLM3180467) of this Act (including any adjustment determined by the Commissioner under [clause 15](#DLM6030556) of that schedule) and excluding salary or wages.
+(1) In this Act,—
+
+**adjusted net income**—
+
+- (a) means net income (as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007) with any Schedule 3 adjustments; but
+- (b) excludes salary and wages
+
+**Schedule 3 adjustments** means the adjustments set out in [Schedule 3](#DLM3180467) (including any adjustment determined by the Commissioner under [clause 15](#DLM6030556) of that schedule)
+
+**statement of adjusted net income** means the return of income or notification of Schedule 3 adjustments (or both) referred to in subsection (2).
+
+(2) In this Act, a borrower **provides a statement of adjusted net income** if the borrower—
+
+- (a) files a return of income only, if there are no Schedule 3 adjustments; or
+- (b) notifies Schedule 3 adjustments under [section 74](#DLM3180169) or [114](#DLM3180260) only, if the borrower is not required to file a return of income under the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342); or
+- (c) both files a return of income and notifies Schedule 3 adjustments under [section 74](#DLM3180169) or [114](#DLM3180260), in any other case.
 
 <details><summary>Amendment history</summary>
 
-- Section 73: replaced, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 72](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683062) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 73: replaced, on 14 May 2016, by [section 10](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656159) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
 <a id="DLM3180169"></a>
 
-#### 74 Declaration of adjusted net income
+#### 74 Notification of Schedule 3 adjustments
 
-(1) If this subpart applies to a borrower and the borrower is not required to file a return of his or her income for the tax year or provide details of his or her adjusted net income under [section 114](#DLM3180260), the borrower must make a declaration of the borrower's adjusted net income.
+(1) This section applies to a borrower if—
 
-(2) The declaration of adjusted net income must be made—
+- (a) this subpart applies to the borrower; and
+- (b) any Schedule 3 adjustments are applicable; and
+- (c) the borrower is not required to notify the Commissioner of the Schedule 3 adjustments under [section 114](#DLM3180260).
 
-- (a) by notifying the Commissioner in a manner acceptable to the Commissioner; and
-- (b) on or before—
-  - (i) 7 July in the tax year following the tax year in which the adjusted net income was derived; or
-  - (ii) if the borrower has received an extension of time to make the declaration in accordance with [section 75](#DLM3180170), the date on which the borrower is required to make the declaration; or
-  - (iii) if the Commissioner has granted the borrower an extension of time to make the declaration (other than in accordance with [section 75](#DLM3180170)), the date on which the borrower is required to make the declaration as specified by the Commissioner.
+(2) The borrower must notify the Commissioner of the Schedule 3 adjustments on or before—
+
+- (a) 7 July in the tax year following the tax year in which the relevant adjusted net income was derived; or
+- (b) if the borrower has received an extension of time to notify the Commissioner under [section 75](#DLM3180170), the date on which the borrower is required to notify the Commissioner; or
+- (c) if the Commissioner has granted the borrower an extension of time for the notification (other than under [section 75](#DLM3180170)), the date specified by the Commissioner.
 
 <details><summary>Amendment history</summary>
 
-- Section 74: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 74(1): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 74: replaced, on 14 May 2016, by [section 11](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656168) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
 <a id="DLM3180170"></a>
 
-#### 75 Extension of time for making declaration of adjusted net income
+#### 75 Extension of time for notification of Schedule 3 adjustments
 
-A borrower may apply to the Commissioner for an extension of time for the making of a declaration of adjusted net income in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
+A borrower may apply to the Commissioner for an extension of time for notifying the Commissioner of Schedule 3 adjustments under [section 74](#DLM3180169) in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
 
 - (a) the reference to “the due date required under this section” were a reference to “the due date required under section 74(2)(b)(i) of the Student Loan Scheme Act 2011”; and
 - (b) every reference to a taxpayer were a reference to a borrower; and
-- (c) every reference to a return or a return of income were a reference to a declaration of adjusted net income.
+- (c) every reference to a return or a return of income were a reference to a notification of Schedule 3 adjustments.
 
 <details><summary>Amendment history</summary>
 
 - Section 75: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 75 heading: replaced, on 14 May 2016, by [section 12(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656170) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 75: amended, on 14 May 2016, by [section 12(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656170) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 75(c): amended, on 14 May 2016, by [section 12(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656170) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -1736,11 +1967,7 @@ A borrower may apply to the Commissioner for an extension of time for the making
 
 #### 76 Commissioner to assess borrower's end-of-year repayment obligation
 
-(1) The Commissioner must assess the amount (if any) of a borrower's end-of-year repayment obligation for a tax year as soon as practicable after the borrower provides—
-
-- (a) his or her return of income for that tax year; or
-- (b) details of his or her adjusted net income under [section 114](#DLM3180260); or
-- (c) his or her declaration of adjusted net income.
+(1) The Commissioner must assess the amount (if any) of a borrower’s end-of-year repayment obligation for a tax year as soon as practicable after the borrower provides a statement of adjusted net income.
 
 (2) In making the assessment, the Commissioner may have regard to—
 
@@ -1762,7 +1989,7 @@ A borrower may apply to the Commissioner for an extension of time for the making
 <details><summary>Amendment history</summary>
 
 - Section 76: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 76(1)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 76(1): replaced, on 14 May 2016, by [section 13](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656171) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -1848,7 +2075,7 @@ where—
 (2) Subsection (3) applies to a borrower if—
 
 - (a) the borrower's end-of-year repayment obligation for a tax year is $1,000 or more; or
-- (b) the borrower has not made a declaration of adjusted net income for a tax year, provided a return of income, or provided details of his or her adjusted net income under [section 114](#DLM3180260) for a tax year, and the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
+- (b) the borrower has not provided a statement of adjusted net income for a tax year, and the borrower’s end-of-year repayment obligation for the immediately preceding tax year was $1,000 or more.
 
 (3) A borrower must also pay interim payments for the next tax year—
 
@@ -1860,7 +2087,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 79(2)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 79(2)(b): replaced, on 14 May 2016, by [section 14](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656172) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -1931,7 +2158,7 @@ where—
 
 - (a) means—
   - (i) the amount of the borrower's end-of-year repayment obligation for the immediately preceding tax year multiplied by 105%; or
-  - (ii) if the borrower did not make a declaration of adjusted net income for the immediately preceding tax year, the amount of the borrower's end-of-year repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
+  - (ii) if the borrower did not provide a statement of adjusted net income for the immediately preceding tax year, the amount of the borrower’s end-of-year repayment obligation for the year before the immediately preceding tax year multiplied by 110%; but
 - (b) the amount calculated in accordance with paragraph (a) must not exceed the sum of the borrower's loan balance on 1 April of the relevant tax year plus any loan advances made or charged to the borrower for that tax year after that date.
 
 (4) For the purposes of subsection (3)(b), the borrower's loan balance on 1 April of the relevant tax year must be determined by subtracting the amount of any repayment obligation or other amount that the Commissioner has, on or before that day, required the borrower to pay and that is payable on or after that day.
@@ -1941,6 +2168,7 @@ where—
 <details><summary>Amendment history</summary>
 
 - Section 82: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 82(3)(a)(ii): replaced, on 14 May 2016, by [section 15](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656173) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -1948,18 +2176,14 @@ where—
 
 #### 83 Commissioner may assess interim payments if information for preceding year not provided
 
-(1) The Commissioner may assess a borrower's interim payments for a tax year in the manner set out in [section RC 6(3)](../2007/97-income-tax-act-2007.md#DLM1519812) of the Income Tax Act 2007 if, for the immediately preceding tax year, the borrower did not provide—
-
-- (a) his or her return of income; or
-- (b) details of his or her adjusted net income under [section 114](#DLM3180260); or
-- (c) his or her declaration of adjusted net income under [section 74](#DLM3180170).
+(1) The Commissioner may assess a borrower’s interim payments for a tax year in the manner set out in [section RC 6(3)](../2007/97-income-tax-act-2007.md#DLM1519812) of the Income Tax Act 2007 if, for the immediately preceding tax year, the borrower did not provide a statement of adjusted net income.
 
 (2) [Section 82](#DLM3885534) does not apply if the Commissioner makes an assessment in accordance with subsection (1).
 
 <details><summary>Amendment history</summary>
 
 - Section 83: replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 14](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682944) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 83(1)(b): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 83(1): replaced, on 14 May 2016, by [section 16](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656174) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -2581,46 +2805,40 @@ A borrower may be liable to pay late payment interest if the borrower does not m
 
 <a id="DLM3180260"></a>
 
-#### 114 Notification of worldwide income by New Zealand-based non-resident borrowers
+#### 114 Notification of Schedule 3 adjustments by New Zealand-based non-resident borrowers
 
-(1) This section applies to a New Zealand-based borrower who is a non-resident.
+(1) This section applies to a New Zealand-based borrower who is a non-resident and who has Schedule 3 adjustments.
 
-(2) For each tax year and each part of a tax year to which this section applies to a borrower, the borrower must notify the Commissioner, in a manner acceptable to the Commissioner, of the borrower's adjusted net income.
+(2) For each tax year and each part of a tax year to which this section applies to a borrower, the borrower must notify the Commissioner of the Schedule 3 adjustments.
 
-(3) The borrower must notify the Commissioner at the time when, if the borrower were a New Zealand resident, he or she would have had to provide—
+(3) The borrower must notify the Commissioner of the Schedule 3 adjustments under this section at the time when, if the borrower were a New Zealand resident, he or she would have had to notify the Commissioner of the Schedule 3 adjustments under [section 74](#DLM3180169).
 
-- (a) a declaration of adjusted net income; or
-- (b) a return of income for a tax year.
-
-(4) The Commissioner may require the borrower to provide evidence of the borrower's adjusted net income.
-
-1992 No 141 [s 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+(4) The Commissioner may require the borrower to provide evidence of the Schedule 3 adjustments.
 
 <details><summary>Amendment history</summary>
 
-- Section 114(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 114(3)(a): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 18](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682984) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 114(4): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 114: replaced, on 14 May 2016, by [section 17](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656175) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
 <a id="DLM4425766"></a>
 
-#### 114A Extension of time for making notification of worldwide income
+#### 114A Extension of time for notification of Schedule 3 adjustments
 
 (1) This section applies if [section 114(2)](#DLM3180260) applies.
 
-(2) A borrower may apply to the Commissioner for an extension of time for the making of a notification of the borrower's adjusted net income in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
+(2) A borrower may apply to the Commissioner for an extension of time for notifying the Commissioner of the Schedule 3 adjustments under [section 114](#DLM3180260) in accordance with [section 37(3) to (5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, and those subsections apply, as far as applicable and with all necessary modifications, as if—
 
 - (a) the reference to “the due date required under this section” were a reference to “the due date required under [section 114(3)](#DLM3180260) of the Student Loan Scheme Act 2011”; and
 - (b) every reference to a taxpayer were a reference to a borrower; and
-- (c) every reference to a return or a return of income were a reference to a notification of the borrower's adjusted net income.
+- (c) every reference to a return or a return of income were a reference to a notification of the borrower's Schedule 3 adjustments.
 
 <details><summary>Amendment history</summary>
 
 - Section 114A: inserted (with effect on 1 April 2012), on 12 April 2012, by [section 34](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337315) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 114A(2): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 114A(2)(c): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 114A heading: replaced, on 14 May 2016, by [section 18(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656177) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 114A(2): amended, on 14 May 2016, by [section 18(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656177) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 114A(2)(c): amended, on 14 May 2016, by [section 18(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656177) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -3277,7 +3495,7 @@ No interest is payable on—
 (3) For the purposes of this section, **penalty**—
 
 - (a) means—
-  - (i) a late filing penalty:
+  - (i) a late notification penalty:
   - (ii) an underestimation penalty:
   - (iii) a student loan shortfall penalty; but
 - (b) despite paragraph (a)(iii), does not include a student loan shortfall penalty where, for the purposes of the application of [section 159](#DLM3180344) (as set out in [section 158](#DLM3180342)), the shortfall penalty for which the borrower was liable was imposed under [section 141D](../1994/166-tax-administration-act-1994.md#DLM356459) or [141E](../1994/166-tax-administration-act-1994.md#DLM356469) of the Tax Administration Act 1994.
@@ -3285,6 +3503,7 @@ No interest is payable on—
 <details><summary>Amendment history</summary>
 
 - Section 146A: inserted, on 1 April 2013 (applying for 2013–14 and later tax years), by [section 62](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004232) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 146A(3)(a)(i): replaced, on 14 May 2016, by [section 19](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656178) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -3433,55 +3652,44 @@ A borrower who applies for hardship relief under [section 145(1)(b)](#DLM3180316
 
 <a id="DLM3180331"></a>
 
-#### 155 Late filing penalty for certain declarations
+#### 155 Late notification penalty for Schedule 3 adjustments under section 74
 
-(1) If a borrower does not complete and provide a declaration on time, the Commissioner may—
+(1) If a borrower does not notify the Commissioner of Schedule 3 adjustments under [section 74](#DLM3180169) on time, the Commissioner may—
 
-- (a) notify the borrower in writing that a late filing penalty will be imposed if the declaration is not completed and filed within 30 days of the date of the notification; or
-- (b) give public notice that a late filing penalty will be imposed on borrowers who do not complete and file the declaration within 30 days of the date of the notice.
+- (a) notify the borrower in writing that a late notification penalty will be imposed if the borrower does not notify the Commissioner of the Schedule 3 adjustments within 30 days after the date of the Commissioner’s notification; or
+- (b) give public notice that a late notification penalty will be imposed on borrowers who do not notify the Commissioner of Schedule 3 adjustments within 30 days after the date of the Commissioner’s public notice.
 
-(2) A borrower is liable to pay a late filing penalty if—
+(2) A borrower is liable to pay a penalty under this section if—
 
 - (a) the Commissioner notified the borrower or gave public notice in accordance with subsection (1); and
-- (b) the declaration is not completed and filed within 30 days of the date of the notification or notice.
+- (b) the borrower did not notify the Commissioner of the Schedule 3 adjustments within 30 days of the date of the Commissioner’s notification or public notice.
 
-(3) The late filing penalty for a borrower with adjusted net income or net pre-taxed income—
+(3) The penalty for a borrower with adjusted net income—
 
 - (a) below $100,000 is $50:
 - (b) between $100,000 and $1,000,000 (both figures inclusive) is $250:
 - (c) above $1,000,000 is $500.
 
-(4) A borrower is not liable to pay a late filing penalty under both this section and under [section 139A](../1994/166-tax-administration-act-1994.md#DLM356114) of the Tax Administration Act 1994 for the same declaration.
-
-(5) In this section, **declaration** means a declaration of adjusted net income.
-
-1994 No 166 [s 139A](../1994/166-tax-administration-act-1994.md#DLM356114)
-
 <details><summary>Amendment history</summary>
 
-- Section 155(3): amended (with effect on 1 April 2012), on 12 April 2012, by [section 45(1)](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989072) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 155(5): replaced (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 26](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682992) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 155: replaced, on 14 May 2016, by [section 20](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656179) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
 <a id="DLM3180333"></a>
 
-#### 156 Due dates for payment of late filing penalty
+#### 156 Due dates for payment of late notification penalty
 
-A borrower who is liable to pay a late filing penalty must pay that penalty on or before the later of the following dates:
+A borrower who is liable to pay a penalty under [section 155](#DLM3180331) must pay the penalty on or before the later of—
 
-- (a) the date that is 60 days after the date of the notification or notice given to the borrower under [section 155(1)](#DLM3180331):
-- (b) if the borrower does not have an extension of time to make a declaration under [section 75](#DLM3180170), the date in column B of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date:
-- (c) if the borrower does have an extension of time to make a declaration under [section 75](#DLM3180170), the date in column F of the table in Part A of [Schedule 3](../2007/97-income-tax-act-2007.md#DLM1523249) of the Income Tax Act 2007 that corresponds to the month of the borrower's balance date.
-
-1994 No 166 [s 142](../1994/166-tax-administration-act-1994.md#DLM356638)
+- (a) the date that is 60 days after the date of the notification to the borrower or public notice given under [section 155(1)](#DLM3180331); and
+- (b) the date that is—
+  - (i) in column B of the table in [Part A](../2007/97-income-tax-act-2007.md#DLM1523250) of Schedule 3 of the Income Tax Act 2007 that corresponds to the month of the borrower’s balance date (if the borrower does not have an extension of time under [section 75](#DLM3180170) to notify the Commissioner of Schedule 3 adjustments); or
+  - (ii) in column F of the table in [Part A](../2007/97-income-tax-act-2007.md#DLM1523250) of Schedule 3 of the Income Tax Act 2007 that corresponds to the month of the borrower’s balance date (if the borrower does have an extension of time under [section 75](#DLM3180170) to notify the Commissioner of Schedule 3 adjustments).
 
 <details><summary>Amendment history</summary>
 
-- Section 156(b): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 27](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682994) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 156(b): amended (with effect on 1 April 2012), on 12 April 2012, by [section 46](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337322) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
-- Section 156(c): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 27](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4682994) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 156(c): amended (with effect on 1 April 2012), on 12 April 2012, by [section 46](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337322) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 156: replaced, on 14 May 2016, by [section 21](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656181) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -3803,13 +4011,19 @@ Despite anything to the contrary in [section 25](81-criminal-procedure-act-2011.
 
 #### 169 Power to require objection to be determined by chief executive
 
-(1) If an objection under [section 167](#DLM3180355) is not wholly allowed by the loan manager, the objector may, by formally notifying the chief executive, require that the objection be determined by the chief executive.
+(1) If an objection under [section 167](#DLM3180355) is not wholly allowed by the loan manager, the objector may, by notifying the chief executive in writing, require that the objection be determined by the chief executive.
 
 (2) A notification under subsection (1) must be given within 21 days after the date on which the loan manager notifies the objector of the decision under section [168(2)(a)](#DLM3180356).
 
 (3) However, the chief executive may extend the time allowed under subsection (2).
 
 1992 No 141 [ss 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 169(1): amended, on 14 May 2016, by [section 22](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786601) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM3180358"></a>
 
@@ -3866,9 +4080,18 @@ The loan manager must, as soon as practicable, notify the Commissioner (in the m
 
 (1) The procedures in [Part 4A](../1994/166-tax-administration-act-1994.md#DLM353135) of the Tax Administration Act 1994 apply, with all necessary modifications, to a dispute between a person and the Commissioner under this Act.
 
-(2) However, subsection (1) does not apply to an objection to the details of a loan advance made or charged to a borrower (*see* [section 167](#DLM3180355)).
+(2) However, subsection (1) does not apply to an objection to—
+
+- (a) the details of a loan advance made or charged to a borrower (*see* [section 167](#DLM3180355)); or
+- (b) a decision of the Commissioner under [sections 27C to 27E](#DLM6846876) (which relate to decisions on the listing of an entity as a charity).
 
 1992 No 141 [s 69A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 173(2): replaced, on 14 May 2016, by [section 23](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656183) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 ### Rights to challenge and challenge procedures
 
@@ -3920,6 +4143,21 @@ A borrower may challenge a decision by the Commissioner—
   - (ii) erroneous.
 
 1992 No 141 [s 65A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<a id="DLM6847755"></a>
+
+#### 176A Challenge to decision relating to listing of entity as charity
+
+An entity may challenge a decision by the Commissioner under [sections 27C to 27E](#DLM6846876) to refuse to list, or to remove the listing of, the entity as a charity, or the date or dates for which a listing applies or ceases to apply, on the ground that the decision—
+
+- (a) is not fair and reasonable; or
+- (b) is erroneous.
+
+<details><summary>Amendment history</summary>
+
+- Section 176A: inserted, on 14 May 2016, by [section 24](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656184) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM3885568"></a>
 
@@ -4010,11 +4248,15 @@ A borrower may challenge a decision by the Commissioner under [section 107B](#DL
 
 <a id="DLM3180375"></a>
 
-#### 185 Challenge to late filing penalty
+#### 185 Challenge to late notification penalty
 
-A borrower who is charged with a late filing penalty may challenge the penalty on the ground that it was imposed on the borrower in error.
+A borrower who is charged with a late notification penalty may challenge the penalty on the ground that it was imposed on the borrower in error.
 
-1992 No 141 [s 66](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+<details><summary>Amendment history</summary>
+
+- Section 185: replaced, on 14 May 2016, by [section 25](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656186) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM3180376"></a>
 
@@ -4372,20 +4614,20 @@ The Commissioner must, as soon as practicable,—
 
 #### 202 Provisions of Tax Administration Act 1994 and Income Tax Act 2007 to apply to this Act
 
-[Sections 21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), and [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
+[Sections 15B](../1994/166-tax-administration-act-1994.md#DLM350173), [21](../1994/166-tax-administration-act-1994.md#DLM350437), [24B](../1994/166-tax-administration-act-1994.md#DLM1252632), [24F](../1994/166-tax-administration-act-1994.md#DLM1253917), [24H](../1994/166-tax-administration-act-1994.md#DLM1252607), [33](../1994/166-tax-administration-act-1994.md#DLM351027), [34](../1994/166-tax-administration-act-1994.md#DLM351124), [35](../1994/166-tax-administration-act-1994.md#DLM351125), [36 to 39](../1994/166-tax-administration-act-1994.md#DLM351127), [42 to 44](../1994/166-tax-administration-act-1994.md#DLM351328), [79](../1994/166-tax-administration-act-1994.md#DLM352122), [80](../1994/166-tax-administration-act-1994.md#DLM352124), [92](../1994/166-tax-administration-act-1994.md#DLM354189), [92A](../1994/166-tax-administration-act-1994.md#DLM354426), [106 to 108](../1994/166-tax-administration-act-1994.md#DLM354673), [108B to 111](../1994/166-tax-administration-act-1994.md#DLM354915), [113](../1994/166-tax-administration-act-1994.md#DLM354948), and [114](../1994/166-tax-administration-act-1994.md#DLM354955) of the Tax Administration Act 1994 and [sections LC 10](../2007/97-income-tax-act-2007.md#DLM1517998), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), and [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), and paragraph (b) of the definition of basic tax rate in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007 apply, as far as applicable and with all necessary modifications, for the purposes of this Act as if—
 
 - (a) every reference to a taxpayer or a person were a reference to a borrower; and
 - (b) every reference to the assessment and levy of income tax or tax were a reference to the assessment and levy of a repayment obligation; and
 - (c) every reference to income tax were a reference to a repayment obligation; and
-- (d) every reference to a return were a reference to, as applicable, a declaration of adjusted net income or a notification of a borrower's adjusted net income under [section 114](#DLM3180260).
+- (d) every reference to a return were a reference to a statement of adjusted net income.
 
 1992 No 141 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 202: amended, on 14 May 2016, by [section 26(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656188) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 202: amended (with effect on 1 April 2013), on 17 July 2013, by [section 148](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166154) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
-- Section 202(d): amended, on 1 April 2014 (applying for 2014–2015 and later tax years), by [section 73](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683066) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
-- Section 202(d): amended (with effect on 1 April 2012 and applying for 2012–13 and later tax years), on 29 March 2013, by [section 44](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683016) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 202(d): replaced, on 14 May 2016, by [section 26(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656188) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -4539,6 +4781,36 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 
 1992 No 141 [s 62B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
 
+<a id="DLM6847758"></a>
+
+#### 209A Disclosure of information to Australian Taxation Office in relation to borrowers who are, or may be, overseas-based
+
+(1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Australian Taxation Office for the purposes of assisting the Commissioner to—
+
+- (a) obtain or verify contact details of borrowers who are, or may be, overseas-based; and
+- (b) administer the student loan scheme in relation to those borrowers.
+
+(2) For those purposes, the Commissioner may provide the information set out in subsection (3) to a person who is—
+
+- (a) an officer, employee, or agent of the Australian Taxation Office; and
+- (b) authorised to receive the information by the chief executive officer of the Australian Taxation Office.
+
+(3) The information is—
+
+- (a) a borrower’s name or any other name by which a borrower is known:
+- (b) a borrower’s date of birth:
+- (c) a borrower’s tax file number:
+- (d) a borrower’s last known address and contact details:
+- (e) any other information that the Commissioner considers relevant for the purposes referred to in subsection (1)(a) and (b).
+
+(4) This section applies despite any obligation as to secrecy or other restriction imposed by any enactment or otherwise on the disclosure of information.
+
+<details><summary>Amendment history</summary>
+
+- Section 209A: inserted, on 14 May 2016, by [section 27](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656189) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 ### Informing and notifying under this Act
 
 <a id="DLM3180426"></a>
@@ -4592,23 +4864,25 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 
 #### 213 Meaning of formally notify
 
-(1) A requirement in this Act for a person to **formally notify** another person or for a matter to be formally notified is satisfied by a communication that—
+<details><summary>Amendment history</summary>
 
-- (a) is printed, typewritten, or otherwise visibly represented, copied, or reproduced on paper; and
-- (b) is given by—
-  - (i) personal delivery; or
-  - (ii) post; or
-  - (iii) fax.
+- Section 213: repealed, on 14 May 2016, by [section 28](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786602) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
-(2) However, it does not include a communication by email, the Internet, or other electronic means (except a fax).
+</details>
 
-(3) A formal notification that is given by post is treated as having been given at the time the notification would have been delivered in the ordinary course of the post.
+*\[Repealed\]*
 
 <a id="DLM3180435"></a>
 
 #### 214 Notice requirements of Tax Administration Act 1994 do not apply
 
-[Sections 210 to 213](#DLM3180426) of this Act override [sections 14](../1994/166-tax-administration-act-1994.md#DLM350156) and [14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994.
+[Sections 210 to 212](#DLM3180426) of this Act override [sections 14](../1994/166-tax-administration-act-1994.md#DLM350156) and [14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994.
+
+<details><summary>Amendment history</summary>
+
+- Section 214: amended, on 14 May 2016, by [section 29](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786603) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 ### Regulations
 
@@ -4619,7 +4893,7 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 The Governor-General may, by Order in Council, make regulations for all or any of the following purposes:
 
 - (a) prescribing the amount of the annual repayment threshold, or a means by which it may be calculated or ascertained:
-- (b) specifying charitable organisations for the purposes of the definition of charity in [section 4(1)](#DLM3179936):
+- (b) *\[Repealed\]*
 - (c) prescribing the repayment percentage, or a means by which it may be calculated or ascertained:
 - (d) specifying further information requirements in accordance with [sections 10(2)(d)](#DLM3180076), [13(i)](#DLM3553400), [16(2)(a)(viii)](#DLM3180077), [16A(1)(e)](#DLM4967000), or [107A(2)(e)](#DLM4427510):
 - (e) prescribing the amount of a student loan establishment fee charged under [section 14](#DLM3553401), or a means by which it may be calculated or ascertained:
@@ -4632,6 +4906,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 <details><summary>Amendment history</summary>
 
+- Section 215(b): repealed, on 14 May 2016, by [section 30](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656191) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 215(d): replaced, on 30 March 2013, by [section 38](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM4683008) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
 
 </details>
@@ -4706,14 +4981,19 @@ see 218(2) above
 
 (2) The application, savings, and transitional provisions relating to this Act and the amendment Acts specified in the first column of the following table are set out in the Parts of [Schedule 6](#DLM3180475) specified in the second column of the table:
 
-| **Principal Act and Amendment Acts**<br>*Principal Act*<br>Principal Act as enacted | **Part of Schedule 6**<br>[Part 1](#DLM5136044) |
+| **Principal Act and Amendment Acts** | **Part of Schedule 6** |
 | --- | --- |
+| *Principal Act* |  |
+| Principal Act as enacted | [Part 1](#DLM5136044) |
 | *Amendment Acts* |  |
 | Provisions relating to Student Loan Scheme Amendment Act 2013 | [Part 2](#DLM5136045) |
+| Provisions relating to [Student Loan Scheme Amendment Act 2014](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534903) | [Part 3](#DLM6845035) |
+| Provisions relating to [Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656104) | [Part 4](#DLM6847477) |
 
 <details><summary>Amendment history</summary>
 
 - Section 220: replaced, on 30 March 2013, by [section 39](../2013/10-student-loan-scheme-amendment-act-2013.md#DLM5004211) of the Student Loan Scheme Amendment Act 2013 (2013 No 10).
+- Section 220(2) table: amended, on 14 May 2016, by [section 31](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656192) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -4819,11 +5099,20 @@ In this schedule, **NZQA** means the New Zealand Qualifications Authority establ
 - (b) work to improve the economy of a country that is on the Organisation for Economic Co-operation and Development’s list of countries receiving development assistance; or
 - (c) work to raise the educational standards of a country that is on the Organisation for Economic Co-operation and Development’s list of countries receiving development assistance.
 
-(2) The charity must be specified in regulations at the time the work described in [clause 1](#DLM3180451) is carried out.
+(2) The charity must be listed as a charity under [section 27A](#DLM6846868) either—
+
+- (a) at the time the Commissioner grants the application; or
+- (b) if the work is completed before an application is made, for the period of work to which the application relates.
 
 (3) The Commissioner may treat a borrower as being physically in New Zealand under [section 25(1)(b)](#DLM3180088) for a maximum aggregate period of up to 24 months.
 
 1992 No 141 [ss 38AE(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md), [38AEA](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 2(2): replaced, on 14 May 2016, by [section 32](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656194) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM3180454"></a>
 
@@ -5074,29 +5363,60 @@ An amount derived by the borrower is not treated as exempt income if it is—
 
 <a id="DLM6030541"></a>
 
-#### 7 Refunds from main income equalisation accounts
+#### 7 Deposits in main income equalisation accounts
 
-A refund under [sections EH 8 to EH 26](../2007/97-income-tax-act-2007.md#DLM1514837) of the Act (which relate to refunds from main income equalisation accounts) of a deposit made on or after 1 April 2014 is not included in adjusted net income of a borrower, except to the extent that the refund is interest payable to the borrower under [section EH 6](../2007/97-income-tax-act-2007.md#DLM1514831) of the Act (Interest on deposits in main income equalisation account).
+The borrower’s adjusted net income is increased by the amount of a main income equalisation deposit the borrower makes for the income year.
 
-2007 No 97 [s MB 9](../2007/97-income-tax-act-2007.md#DLM3661991)
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7: replaced, on 14 May 2016, by [section 33(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6847766"></a>
+
+#### 7A Refunds from main income equalisation accounts
+
+The borrower’s adjusted net income does not include the amount of a main income equalisation refund the borrower receives for the income year.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 7A: inserted, on 14 May 2016, by [section 33(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM6030542"></a>
 
-#### 8 Borrowers who are shareholders in close companies
+#### 8 Borrowers who are major shareholders in close companies
 
-(1) This clause applies to a borrower who is a major shareholder in a close company on the last day of the company’s income year.
+(1) This clause applies for the purpose of determining the amount that is included in the adjusted net income of a borrower for an income year when the borrower is a major shareholder in a close company (the **company**) on the last day of the company’s income year.
 
-(2) The borrower's adjusted net income for the income year includes an amount calculated using the following formula, if the amount is greater than zero,—
+(2) The amount included in the borrower’s adjusted net income is the greater of—
 
-a × (b − c)
+- (a) zero; and
+- (b) the amount calculated using the formula in subclause (3), adjusted, if applicable, by subclauses (4) and (5) for main income equalisation account amounts.
+
+(3) For the purposes of subclause (2), the relevant amount is calculated using the formula—
+
+p × (r − s)
 
 where—
 
-*a* is the voting interest (in percentage) in the company held by the borrower on the last day of the company's income year
+*p* is the percentage voting interests for the company held, on the last day of the company’s income year, by the borrower
 
-*b* is the net income of the company for the company's income year
+*r* is the net income of the company for the company’s income year
 
-*c* is the total dividends paid by the company for the company's income year.
+*s* is the total dividends paid by the company for the company’s income year.
+
+(4) For the purposes of subclause (2)(b), if the company makes a main income equalisation deposit for the company’s income year, the amount of the deposit is added to item r in the formula in subclause (3).
+
+(5) For the purposes of subclause (2)(b), if the company receives a main income equalisation refund for the company’s income year, the amount of the refund is subtracted from item r in the formula in subclause (3).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 8: replaced, on 14 May 2016, by [section 33(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM6030544"></a>
 
@@ -5136,41 +5456,57 @@ where—
 
 #### 11 Borrowers who are settlors of trusts
 
-(1) Subclause (3) applies if a borrower is the settlor of a trust (the **borrower’s trust**) at a time in the income year, other than solely as a result of providing personal services for less than market value in the administration of the trust or the maintenance of trust property.
+(1) This clause applies for the purpose of determining the amount that is included in the adjusted net income of a borrower for an income year when the borrower is the settlor of a trust (the **borrower’s trust**) at a time in the income year, other than solely as a result of providing personal services for less than market value in the administration of the trust or the maintenance of trust property.
 
-(2) However, subclause (3) does not apply if—
+(2) This clause does not apply if—
 
 - (a) the trustee of the borrower’s trust is registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367):
 - (b) the borrower’s trust is solely for the benefit of a local authority:
 - (c) interest and dividends derived by the trustee of the borrower’s trust would be exempt income of the trustee under [section CW 45](../2007/97-income-tax-act-2007.md#DLM1513277) (Funeral trusts) of the Act:
 - (d) the borrower’s trust is a superannuation fund:
-- (e) the borrower and the members of the borrower’s family are not permitted to benefit from the borrower’s trust except under an order of a court.
+- (e) the borrower is not permitted to benefit from the borrower’s trust except under an order of a court.
 
-(3) If this subclause applies, the adjusted net income of the borrower for that income year includes an amount calculated in accordance with the following formula:
+(3) The amount included in the borrower’s adjusted net income is the amount calculated using the formulas in subclauses (4) and (5), adjusted, if applicable, by subclauses (6) and (7) for main income equalisation account amounts.
 
-(a + b) ÷ d
+(4) For the purposes of subclause (3), the relevant amount is calculated using the formula—
 
-where—
-
-*a* is the net income of the trustee of the borrower's trust for the income year reduced, to not less than zero, by the amount of the trustee’s income that vests or is paid by the trustee as beneficiary income for the income year
-
-*b* is the greater of zero and the total of amounts calculated in accordance with subclause (4) for each company in which the trustee of the borrower's trust and associated persons hold voting interests of 50% or more on the last day of the company’s income year
-
-*d* is the number of settlors of the borrower’s trust who are alive at any time in the income year, including the borrower, to which this clause applies.
-
-(4) The amount referred to in item b of the formula in subclause (3) is to be calculated for each company using the following formula:
-
-x × (y − z)
+(a + b) ÷ c
 
 where—
 
-*x* is the total of the voting interests (in percentage) held by the trustee on the last day of the company’s income year
+*a* is the net income of the trustee of the borrower’s trust for the income year reduced, to not less than zero, by the amount of the trustee’s income that vests or is paid by the trustee as beneficiary income for the trustee’s income year
 
-*y* is the net income of the company for the company's income year
+*b* is the greater of zero and the amount given by totalling the amounts calculated by applying the formula in subclause (5) to each company in which the trustee of the borrower’s trust and associated persons hold, on the last day of the company’s income year, voting interests of 50% or more
 
-*z* is the total dividends paid by the company for the company's income year.
+*c* is the number of settlors of the borrower’s trust who are alive at any time in the income year, including the borrower, for which this clause applies.
 
-2007 No 97 [s MB 7](../2007/97-income-tax-act-2007.md#DLM3661986)
+(5) For the purposes of item b in the formula in subclause (4), an amount to be totalled is, for each relevant company, calculated using the formula—
+
+d × (e − f)
+
+where—
+
+*d* is the percentage voting interests for the relevant company held, on the last day of the company’s income year, by the trustee
+
+*e* is the net income of the relevant company for the company’s income year
+
+*f* is the total dividends paid by the relevant company for the company’s income year.
+
+(6) For the purposes of subclause (3), if the trustee or a company described in the definition of item b in subclause (4) makes a main income equalisation deposit for an income year, the amount of the deposit is added to—
+
+- (a) item a in the formula in subclause (4), if the trustee makes the deposit:
+- (b) item e in the formula in subclause (5), if the company makes the deposit.
+
+(7) For the purposes of subclause (3), if the trustee or a company described in the definition of item b in subclause (4) receives a main income equalisation refund for an income year, the amount of the refund is subtracted from—
+
+- (a) item a in the formula in subclause (4), if the trustee receives the refund:
+- (b) item e in the formula in subclause (5), if the company receives the refund.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3 clause 11: replaced, on 14 May 2016, by [section 33(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 <a id="DLM6030550"></a>
 
@@ -5202,14 +5538,13 @@ where—
 
 #### 13 Income from deposits in main income equalisation accounts
 
-The adjusted net income of a borrower for an income year includes the amount of a deduction under [section DQ 1](../2007/97-income-tax-act-2007.md#DLM1514004) of the Act (Main income equalisation scheme) allowed for a payment made to the Commissioner under [section EH 4](../2007/97-income-tax-act-2007.md#DLM1514826) of the Act (Main deposit) for an accounting year, corresponding to the same tax year as does the income year, and for a business of—
+<details><summary>Amendment history</summary>
 
-- (a) the borrower:
-- (b) a company that meets the requirements of [section MB 4](../2007/97-income-tax-act-2007.md#DLM1518465) of the Act for the borrower's adjusted net income to be affected by net income of the company for the accounting year:
-- (c) a trustee of a trust that meets the requirements of [section MB 7](../2007/97-income-tax-act-2007.md#DLM3661986) for the borrower's adjusted net income to be affected by net income of the trustee for the accounting year:
-- (d) a company in which a trustee referred to in paragraph (c) and associated persons hold a voting interest of 50% or more on the last day of the income year.
+- Schedule 3 clause 13: repealed, on 14 May 2016, by [section 33(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
-2007 No 97 [s MB 9](../2007/97-income-tax-act-2007.md#DLM3661991)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM6030555"></a>
 
@@ -5255,20 +5590,31 @@ If, in the income year, a borrower derives a pension or an annuity that is exemp
   - (c) every reference to residual income tax were a reference to the amount of an end-of-year repayment obligation; and
   - (d) every reference to income tax were a reference to an end-of-year repayment obligation; and
   - (e) every reference to an instalment were a reference to an interim payment; and
-  - (f) every reference to a return of income were a reference to,—
-    - (i) for a borrower who is required to make a declaration of their adjusted net income, that declaration; and
-    - (ii) for a borrower who is required to notify the Commissioner of the borrower's annual gross income and annual total deductions under [section 114](#DLM3180260) of this Act, that notification; and
+  - (f) every reference to a return of income were a reference to a statement of adjusted net income; and
   - (g) every reference to $2,500 or less (being the threshold below which a person is not required to make provisional tax payments during the year) were a reference to the $1,000 threshold in [section 79](#DLM3180178); and
   - (h) every reference to [section RC 10](../2007/97-income-tax-act-2007.md#DLM1519824) of the Income Tax Act 2007 or to an amount calculated under section RC 10 of the Income Tax Act 2007 were a reference to [section 82](#DLM3885534) of this Act or to the amount of a borrower's interim payments calculated in accordance with section 82 of this Act; and
   - (i) the reference in [section RC 9(9)](../2007/97-income-tax-act-2007.md#DLM1519822) of the Income Tax Act 2007 to interest calculated under [section 120KC](../1994/166-tax-administration-act-1994.md#DLM355313) of the Tax Administration Act 1994 were a reference to late payment interest calculated under [section 139](#DLM3885565) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 1(f): replaced, on 14 May 2016, by [section 34(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656203) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 - 2 However,—
   - (a) [sections LB 2](../2007/97-income-tax-act-2007.md#DLM1517917), [RC 3](../2007/97-income-tax-act-2007.md#DLM1519805), [RC 4](../2007/97-income-tax-act-2007.md#DLM1519807), [RC 5(6) and (8)](../2007/97-income-tax-act-2007.md#DLM1519810), [RC 7(6)](../2007/97-income-tax-act-2007.md#DLM1519814), [RC 8](../2007/97-income-tax-act-2007.md#DLM1519816), [RC 11](../2007/97-income-tax-act-2007.md#DLM1519833), [RC 15 to RC 19](../2007/97-income-tax-act-2007.md#DLM1519844), [RC 24](../2007/97-income-tax-act-2007.md#DLM1519886), [RC 28 to RC 35](../2007/97-income-tax-act-2007.md#DLM1519896), [RC 37 to RC 39](../2007/97-income-tax-act-2007.md#DLM1519920), [RZ 3](../2007/97-income-tax-act-2007.md#DLM1520553), and [RZ 5B](../2007/97-income-tax-act-2007.md#DLM1799310) of the Income Tax Act 2007, and the definition of early-payment discount in [section RC 40](../2007/97-income-tax-act-2007.md#DLM1519926) of that Act, do not apply to an interim payment; and
   - (b) [section RC 5(2)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
     - (i) applies only if the borrower's end-of-year repayment obligation for the second preceding tax year is $1,000 or more; and
     - (ii) applies as if the calculation in that section were a reference to the calculation in [section 82](#DLM3885534) of this Act; and
-  - (c) for a borrower required to either make a declaration of adjusted net income or notify the Commissioner of the borrower's annual gross income and annual total deductions under [section 114](#DLM3180260) of this Act, [section RC 5(3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
-    - (i) applies only if the borrower's end-of-year repayment obligation for the second preceding tax year is $1,000 or more; and
-    - (ii) for a declaration of adjusted net income or a notification of the borrower's annual gross income and annual total deductions under [section 114](#DLM3180260) of this Act for the immediately preceding tax year, or an estimate of the end-of-year repayment obligation, that is not filed by the due date for payment of the final interim payment, applies as if the borrower has filed a statement showing an estimate of the end-of-year repayment obligation for that tax year equal to the total amount of interim payments paid by the borrower on or before that date.
+  - (c) for a borrower required to provide a statement of adjusted net income, [section RC 5(3)](../2007/97-income-tax-act-2007.md#DLM1519810) of the Income Tax Act 2007—
+    - (i) applies only if the borrower’s end-of-year repayment obligation for the second preceding tax year is $1,000 or more; and
+    - (ii) for a statement of adjusted net income for the immediately preceding tax year, or an estimate of the end-of-year repayment obligation, that is not provided by the due date for payment of the final interim payment, applies as if the borrower has filed a statement showing an estimate of the end-of-year repayment obligation for that tax year equal to the total amount of interim payments paid by the borrower on or before that date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(c): replaced, on 14 May 2016, by [section 34(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656203) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
 
 |  |
 | --- |
@@ -5653,6 +5999,47 @@ Schedule 6 clause 17 is repealed on 1 April 2018 by subclause (6)
 **amendment Act** means the [Student Loan Scheme Amendment Act 2014](../2014/6-student-loan-scheme-amendment-act-2014.md#DLM5534903)
 
 **related provision** means a provision of the Student Loan Scheme Act 2011 that has an effect in relation to section 110 as in force immediately before the amendment Act came into force (for example, a definition).
+
+<a id="DLM6847477"></a>
+
+## Part 4 Transitional provisions relating to Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 6 Part 4: inserted, on 14 May 2016, by [section 35(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656204) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6847779"></a>
+
+#### 19 Application of specified amendments
+
+The following provisions of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 apply for the 2016–2017 and later tax years:
+
+- (a) [sections 5](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656143), [10 to 21](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656159), [25](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656186), [26](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656188), [34](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656203), and [77](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) (which relate to changes to the notification of Schedule 3 adjustments or statement of adjusted net income):
+- (b) [section 33](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656195) (which relates to deposits and refunds for main income equalisation accounts).
+
+<a id="DLM6847780"></a>
+
+#### 20 Existing charities to be listed as charities on commencement
+
+(1) On commencement,—
+
+- (a) an existing charity is treated as qualifying to be listed as a charity under [section 27B](#DLM6846873); and
+- (b) the Commissioner must—
+  - (i) list each existing charity as a charity; and
+  - (ii) specify, on the list, the date on which the existing charity was first specified in regulations made under [section 215(b)](#DLM3180437) (or any provision that section 215(b), with or without modification, replaced or corresponded to) as the date on and from which the listing applies; and
+- (c) the Commissioner may consider any application from an entity to be listed as a charity, even if the application was received before commencement.
+
+(2) Nothing in subclause (1) prevents the Commissioner from exercising the power under [section 27E](#DLM6847473) to remove the person’s listing on the ground that it does not qualify under [section 27B](#DLM6846873) to be listed.
+
+(3) In this section,—
+
+**commencement** means the date on which [section 7](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656145) comes into force
+
+**existing charity** means a person that, immediately before commencement, was specified in the existing regulations
+
+**existing regulations** means the [Student Loan Scheme (Charitable Organisations) Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/355-student-loan-scheme-charitable-organisations-regulations-2011.md) as in force immediately before commencement.
 
 <a id="DLM3885577"></a>
 
