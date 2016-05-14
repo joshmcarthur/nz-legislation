@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 14 May 2016
 
 **Assent:** 1 November 2007
 
@@ -6337,7 +6337,7 @@ FIF income, income
   - (ii) the person includes, in a return for the year, FIF income or loss from an attributing interest in a FIF:
   - (iii) the person has, in the return for 1 of the preceding 4 income years (the **earlier year**), included FIF income or loss from attributing interests in FIFs with a total cost of $50,000 or less, calculated under [section EX 68](#DLM1515735), at all times in the earlier year; and
 - (f) at any time in the year, the person is a New Zealand resident who is not a transitional resident and holds the attributing interest; and
-- (g) under the relevant calculation method chosen by the person, an income amount is calculated for the year under [sections EX 44 to EX 56](#DLM1515554)(which relate to the calculation of FIF income or loss), [EX 60](#DLM1515692) or [EX 61](#DLM1515697) (which relate to top-up FIF income).
+- (g) under the relevant calculation method chosen by the person, an income amount is calculated for the year under [sections EX 44 to EX 56](#DLM1515554) (which relate to the calculation of FIF income or loss), [EX 60](#DLM1515692) or [EX 61](#DLM1515697) (which relate to top-up FIF income).
 
 **Treatment of transaction under section EX 63, EX 65, or EX 67**
 
@@ -29216,16 +29216,16 @@ Commissioner, deduction, income year, pay
 - Section EF 5(4): repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by [section 29(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EF 5(5) heading: repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), pursuant to [section 29(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EF 5(5): repealed (with effect on 1 April 2011), on 29 August 2011 (applying for the 2011–12 and later income years), by [section 29(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **assessment**: repealed (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **Commissioner**: substituted (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **deduction**: substituted (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **income tax liability**: repealed (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **income year**: substituted (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **interest**: repealed (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **liquidation**: repealed (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **notice**: repealed (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **pay**: substituted (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section EF 5 list of defined terms **tax year**: repealed (with effect on 1 April 2011), on 29 August 2011, [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **assessment**: repealed (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **Commissioner**: substituted (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **deduction**: substituted (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **income tax liability**: repealed (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **income year**: substituted (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **interest**: repealed (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **liquidation**: repealed (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **notice**: repealed (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **pay**: substituted (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section EF 5 list of defined terms **tax year**: repealed (with effect on 1 April 2011), on 29 August 2011, by [section 29(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819618) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
 
@@ -32201,7 +32201,7 @@ amount, deduction, income year, petroleum miner, petroleum permit
 - (a) the petroleum miner has petroleum development expenditure for a well, the drilling of which stops in an income year, and, from the time of stopping, the well—
   - (i) will never produce petroleum in commercial quantities; and
   - (ii) is abandoned; and
-- (b) part of a deduction under [section DT 5](#DLM1514054)(Petroleum development expenditure) for the petroleum development expenditure described in paragraph (a) has not been allocated under [section EJ 12](#DLM1515128) or [EJ 12B.](#DLM2539827)
+- (b) part of a deduction under [section DT 5](#DLM1514054) (Petroleum development expenditure) for the petroleum development expenditure described in paragraph (a) has not been allocated under [section EJ 12](#DLM1515128) or [EJ 12B.](#DLM2539827)
 
 **Allocation**
 
@@ -33648,7 +33648,7 @@ In this subpart,—
 
 - (a) the sections in this subpart; and
 - (b) [sections CC 3](#DLM1512512) (Financial arrangements), [DB 11 to DB 15](#DLM1513598) (which relate to financial arrangements adjustments), [EZ 51](#DLM1516239) (Transitional adjustment when changing to financial arrangements rules), [FB 9](#DLM1516345) (Financial arrangements rules), [GB 21](#DLM1516953) (Dealing that defeats intention of financial arrangements rules), [RA 11](#DLM1519747) and [RA 12](#DLM1519751) (which relate to adjustments to correct errors); and
-- (c) [sections 90AA to 90AD](../1994/166-tax-administration-act-1994.md#DLM353357)of the Tax Administration Act 1994.
+- (c) [sections 90AA to 90AD](../1994/166-tax-administration-act-1994.md#DLM353357) of the Tax Administration Act 1994.
 
 **Purposes of financial arrangements rules**
 
@@ -74750,7 +74750,7 @@ amount, complying superannuation fund, employee, employer, employer contribution
 - (c) they must not be entitled under schedule 1, [clause 4(3)](../2006/40-kiwisaver-act-2006.md#DLM379491) of the KiwiSaver Act 2006 or an equivalent provision to withdraw an amount from the scheme or fund; and
 - (d) they must reside mainly in New Zealand, or otherwise they must—
   - (i) be an employee of the State services under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) serving outside New Zealand; or
-  - (ii) work overseas as a volunteer or for token payment for a charitable organisation named in regulations made under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903) and the work meets 1 or more of the requirements in clause 2(1) of [Schedule 1](../2011/62-student-loan-scheme-act-2011.md#DLM3180450) of that Act.
+  - (ii) work overseas as a volunteer or for token payment for a charity (within the meaning of [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011) and the work meets 1 or more of the requirements in schedule 1, [clause 2(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3180453) of that Act.
 
 **Evidence**
 
@@ -74766,7 +74766,7 @@ amount, complying superannuation fund, creditable membership, employee, KiwiSave
 - Section MK 2(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 367](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400906) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MK 2(1): amended, on 1 April 2008, by [section 127(1)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section MK 2(1)(b): substituted, on 1 April 2008, by [section 127(2)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
-- Section MK 2(1)(d)(ii): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
+- Section MK 2(1)(d)(ii): replaced, on 14 May 2016, by [section 45](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656230) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section MK 2 list of defined terms **creditable membership**: inserted, on 1 April 2008, by [section 127(3)](110-taxation-kiwisaver-act-2007.md#DLM1107396) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
