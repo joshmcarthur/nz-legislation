@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 14 May 2016
 
 **Assent:** 20 December 1994
 
@@ -2898,7 +2898,8 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - (ec) is a listed research provider under [section LH 15](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172720) of that Act:
 - (ed) is an employer to whom [section RD 13B](../2007/97-income-tax-act-2007.md#DLM2781804) of that Act applies in relation to the treatment of a tax credit for a payroll donation:
 - (f) is a company that is an ICA company, a FDPA company, a BETA person, a PCA company, or a PCA person:
-- (fb) is a resident foreign trustee of a foreign trust in any income year,—
+- (fb) is a resident foreign trustee of a foreign trust in any income year:
+- (fc) is a borrower under [section 4(1)](../2011/62-student-loan-scheme-act-2011.md#DLM3179936) of the Student Loan Scheme Act 2011 who has adjusted net income as defined in [section 73](../2011/62-student-loan-scheme-act-2011.md#DLM3180163) of that Act,—
 
 shall keep sufficient records to enable the ascertainment readily by the Commissioner, or any officer authorised by the Commissioner in that behalf, of—
 
@@ -2916,7 +2917,8 @@ shall keep sufficient records to enable the ascertainment readily by the Commiss
 - (l) every employer's superannuation cash contribution, and the taxable value of that contribution, made by the person to any superannuation fund, those records to include (without limiting the generality of the preceding provisions of this paragraph) details of the recipient of the employer's superannuation cash contribution, the occasion of making it, and any related tax credit under [section MK 1(2)](../2007/97-income-tax-act-2007.md#DLM1518600) of the Income Tax Act 2007; and
 - (lb) every retirement scheme contribution, and the taxable value of that contribution, made by the person to any retirement savings scheme, those records to include, without limiting the generality of the preceding provisions of this paragraph, details of the recipient of the retirement scheme contribution and the occasion of making it; and
 - (lc) the person’s compliance with [Part 11B](#DLM6191600); and
-- (m) the financial position of the foreign trust,—
+- (m) the financial position of the foreign trust; and
+- (n) adjusted net income under the [Student Loan Scheme Act 2011](../2011/62-student-loan-scheme-act-2011.md#DLM3179903),—
 
 and shall retain all such records for a period of at least 7 years after the end of the income year, or (for paragraph (k)) the tax or income year (as applicable), to which they relate.
 
@@ -3019,6 +3021,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(f): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 22(2)(f): amended, on 1 July 2012 (applying for records relating to income years beginning on or after that date), by [section 140(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324215) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section 22(2)(fb): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(fb): amended, on 14 May 2016, by [section 77(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)(fc): inserted, on 14 May 2016, by [section 77(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2)(g): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 22(2)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 22(2)(h): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 432(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -3036,6 +3040,8 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(2)(lb): inserted (with effect on 1 April 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(5)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(2)(lc): inserted, on 1 July 2014, by [section 152](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736238) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 22(2)(m): inserted (with effect on 1 April 2005), on 1 October 2006, by [section 211(2)(c)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 22(2)(m): amended, on 14 May 2016, by [section 77(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 22(2)(n): inserted, on 14 May 2016, by [section 77(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656303) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 22(2) proviso: repealed, on 2 November 2012, by [section 171(1)(e)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2BA): inserted, on 2 November 2012, by [section 171(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 22(2B): inserted (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 211(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370277) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -3197,7 +3203,13 @@ provided that this subsection shall not require retention of any records, pay sh
 
 (1) The Commissioner must not allocate a tax file number in response to an offshore person’s request unless the Commissioner first receives a current bank account number for the offshore person.
 
-(2) A person must give their current bank account number to the Commissioner immediately if—
+(1B) Subsection (1) does not apply to a person who requires a tax file number only because they are a non-resident supplier of goods and services under the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034).
+
+(1C) Subsection (1) does not apply to a person for whom a reporting entity under the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) has conducted the customer due diligence procedures required for customer due diligence under that Act and regulations made under that Act.
+
+(1D) Despite subsection (1) and [section 24B(3)](#DLM1252632), a non-resident seasonal worker under the recognised seasonal employer (RSE) instructions has a tax code of **NSW** for the first month of a period of employment in New Zealand.
+
+(2) A person to whom subsection (1) applies must give their current bank account number to the Commissioner immediately if—
 
 - (a) the person has a tax file number; and
 - (b) the person becomes, after 1 October 2015, an offshore person under paragraph (b) of the definition of **offshore person**; and
@@ -3206,6 +3218,10 @@ provided that this subsection shall not require retention of any records, pay sh
 <details><summary>Amendment history</summary>
 
 - Section 24BA: inserted, on 1 October 2015, by [section 5](../2015/83-tax-administration-amendment-act-2015.md#DLM6581615) of the Tax Administration Amendment Act 2015 (2015 No 83).
+- Section 24BA(1B): inserted, on 14 May 2016, by [section 79(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24BA(1C): inserted, on 14 May 2016, by [section 79(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24BA(1D): inserted, on 14 May 2016, by [section 79(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24BA(2): amended, on 14 May 2016, by [section 79(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656304) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -3229,7 +3245,7 @@ provided that this subsection shall not require retention of any records, pay sh
 - (b) a schedular payment:
 - (c) a payment of an income-tested benefit.
 
-(3) An employee must notify their employer that their tax code is 1 of the following:
+(3) Except as provided by [section 24BA(1D)](#DLM6616316), an employee must notify their employer that their tax code is 1 of the following:
 
 - (a) **M** for primary employment earnings when the employee is not entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
 - (ab) **ME** for primary employment earnings when the employee is entitled to a tax credit under [section LC 13](../2007/97-income-tax-act-2007.md#DLM1949201) of the Income Tax Act 2007:
@@ -3250,6 +3266,7 @@ provided that this subsection shall not require retention of any records, pay sh
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24B(3): amended, on 14 May 2016, by [section 78](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786615) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24B(3)(a): amended, on 1 April 2013 (applying for the 2013–14 and later tax years), by [section 10(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482535) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section 24B(3)(a): amended, on 1 April 2009, by [section 39(a)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(ab): inserted, on 1 April 2009, by [section 39(b)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764987) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
@@ -8319,6 +8336,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (g) communicating to an authorised person under [section 207](../2011/62-student-loan-scheme-act-2011.md#DLM3180418) of the Student Loan Scheme Act 2011 any information specified in subsection (1) or (2) of that section in accordance with subsection (1) of that section:
 - (gb) communicating to the chief executive of the New Zealand Customs Service under [section 208](../2011/62-student-loan-scheme-act-2011.md#DLM3180423) of the Student Loan Scheme Act 2011 any information specified in subsection (2) of that section for the purpose set out in subsection (1) of that section:
 - (gba) communicating to a contact person (within the meaning of [section 193A](../2011/62-student-loan-scheme-act-2011.md#DLM4428926) of the Student Loan Scheme Act 2011), for the purposes of a request under that section, any information required to be communicated by that section:
+- (gbb) communicating to a person referred to in [section 209A(2)](../2011/62-student-loan-scheme-act-2011.md#DLM6847758) of the Student Loan Scheme Act 2011 any information specified in subsection (3) of that section for the purposes set out in subsection (1) of that section:
 - (gc) communicating to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
 - (h) communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
 - (i) communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services:
@@ -8418,6 +8436,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(g): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)(gb): replaced, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(4)(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 81(4)(gbb): inserted, on 14 May 2016, by [section 81(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)(gc): inserted, on 1 December 2009, by [section 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
 - Section 81(4)(l): amended, on 29 August 2011, by [section 162(4)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 23(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431964) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
@@ -21864,6 +21883,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 4](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656301)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
