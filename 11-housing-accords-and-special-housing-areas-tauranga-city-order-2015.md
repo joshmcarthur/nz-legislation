@@ -10,7 +10,9 @@ gazetted: "2015-02-05"
 
 # Housing Accords and Special Housing Areas (Tauranga City) Order 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/11/en/2015-02-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/11/en/2016-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 20 May 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 2nd day of February 2015
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [sections 15 to 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) of the Housing Accords and Special Housing Areas Act 2013, His Excellency the Governor-General makes the following order, acting—
 
@@ -83,7 +91,7 @@ In this order,—
 
 - (a) in Golden Sands special housing area (*see* [Schedule 1](#DLM6379415)) is,—
   - (i) for Areas 1, 2, and 3, 9.5 metres:
-  - (ii) for Area 4, 17.5 metres:
+  - (ii) for Areas 1A and 4, 17.5 metres:
 - (b) in Ngā Pōtiki special housing area (*see* [Schedule 2](#DLM6379419)) is,—
   - (i) for that part of Area 1 that lies within 40 metres of the special housing area boundary, 9.5 metres:
   - (ii) for any other part of Area 1, 13 metres:
@@ -109,6 +117,12 @@ In this order,—
 
 (5) For the purposes of subclause (4)(a), if the calculation of the number of dwellings results in a fractional dwelling of one-half or more, that dwelling is counted as 1 dwelling, and any lesser fraction may be disregarded.
 
+<details><summary>Amendment history</summary>
+
+- Clause 5(3)(a)(ii): amended, on 20 May 2016, by [clause 6(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) of the Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93).
+
+</details>
+
 <a id="DLM6379415"></a>
 
 ## Schedule 1 Golden Sands special housing area
@@ -119,7 +133,7 @@ In this order,—
 
 ##### *Map of special housing area*
 
-![Golden Sands special housing area](11-housing-accords-and-special-housing-areas-tauranga-city-order-2015/housingsch1g1v2.jpg)
+![Golden Sands special housing area](11-housing-accords-and-special-housing-areas-tauranga-city-order-2015/housingsch1g1v3.jpg)
 
 <a id="DLM6379418"></a>
 
@@ -133,7 +147,9 @@ In this order,—
 | - (d) on a bearing of 49.95° for a distance of 14 metres; then<br>- (e) on a bearing of 72.72° for a distance of 34 metres; then<br>- (f) on a bearing of 138.19° for a distance of 27 metres; then<br>- (g) on a bearing of 80.77° for a distance of 17 metres; then<br>- (h) on a bearing of 167.35° for a distance of 27 metres; then |
 | - (i) on a bearing of 78.74° for a distance of 53 metres; then<br>- (j) on a bearing of 348.94° for a distance of 27 metres; then<br>- (k) on a bearing of 79.10° for a distance of 9 metres; then<br>- (l) on a bearing of 168.33° for a distance of 27 metres; then<br>- (m) on a bearing of 79.13° for a distance of 153 metres; then |
 | - (n) on a bearing of 44.78° for a distance of 61 metres; then<br>- (o) on a bearing of 30.00° for a distance of 55 metres; then<br>- (p) on a bearing of 120.00° for a distance of 15 metres; then<br>- (q) on a bearing of 30.00° for a distance of 17 metres; then<br>- (r) on a bearing of 300.00° for a distance of 15 metres; then |
-| - (s) on a bearing of 27.01° for a distance of 31 metres; then<br>- (t) on a bearing of 33.83° for a distance of 81 metres; then<br>- (u) on a bearing of 34.23° for a distance of 120 metres; then<br>- (v) on a bearing of 47.14° for a distance of 197 metres; then<br>- (w) continue along the north-eastern, eastern and south-eastern boundaries of Lot 524 DP 479762 to the southernmost corner of Lot 524 DP 479762. |
+| - (s) on a bearing of 27.01° for a distance of 31 metres; then<br>- (t) on a bearing of 33.83° for a distance of 81 metres; then<br>- (u) on a bearing of 34.23° for a distance of 120 metres; then<br>- (v) on a bearing of 47.14° for a distance of 197 metres; then<br>- (w) continue along the north-eastern, eastern and south-eastern boundaries of Lot 524 DP 479762 to the southernmost corner of Lot 524 DP 479762; but<br>- (x) excluding Area 1A. |
+| *Area 1A* |
+| That part of Lot 524 DP 479762 limited to the land parcel bounded by lines described below, starting from the point that is 234 metres in a southerly direction along the north-eastern boundary of Lot 524 DP 479762 from the north-easternmost corner of Lot 524 DP 479762 (the **commencement point**); then—<br>- (a) on a bearing of 257°32′ for a distance of 205.95 metres; then<br>- (b) on a bearing of 219°14′ for a distance of 40.24 metres; then<br>- (c) on a bearing of 200°22′ for a distance of 4.15 metres; then<br>- (d) on a bearing of 116°23′ for a distance of 140.58 metres; then<br>- (e) on a bearing of 114°36′ for a distance of 100.30 metres; then<br>- (f) on a bearing of 3°22′40″ for a distance of 184.06 metres reaching the commencement point. |
 | *Area 2* |
 | Part of Lot 524 DP 479762, located directly south-east of Lot 1 DP 470539 (61 Golden Sands Drive), Papamoa East, Tauranga, limited to the land parcel bounded by lines described below, commencing at the southernmost corner of Lot 1 DP 470539, then—<br>- (a) in a north-easterly direction along the south-eastern boundary of Lot 1 DP 470539 to the southernmost point of Lot 1 DP 455651; then<br>- (b) extending north-east along the boundary with Conservation Zone land as in the operative Tauranga City Plan being the south-eastern boundary of Lot 1 DP 455651 for a distance of 20 metres; then<br>- (c) on a bearing of 135.00° for a distance of 13 metres; then<br>- (d) on a bearing of 180.00° for a distance of 45 metres; then<br>- (e) on a bearing of 195.00° for a distance of 22 metres; then |
 | - (f) on a bearing of 210.00° for a distance of 57 metres; then<br>- (g) on a bearing of 225.00° for a distance of 50 metres; then<br>- (h) on a bearing of 265.00° for a distance of 65 metres; then<br>- (i) on a bearing of 275.00° for a distance of 55 metres; then<br>- (j) on a bearing of 293.90° for a distance of 36.6 metres to the southernmost corner of Lot 1 DP 470539. |
@@ -141,6 +157,15 @@ In this order,—
 | Lot 500 DP 460759 |
 | *Area 4* |
 | Lot 523 DP 472500 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: amended, on 20 May 2016, by [clause 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) of the Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93).
+- Schedule 1: amended, on 20 May 2016, by [clause 6(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) of the Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93).
+- Schedule 1: amended, on 20 May 2016, by [clause 6(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) of the Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93).
+- Schedule 1: amended, on 20 May 2016, by [clause 6(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md) of the Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93).
+
+</details>
 
 <a id="DLM6379419"></a>
 
@@ -321,3 +346,21 @@ Issued under the authority of the [Legislation Act 2012](https://github.com/josh
 Date of notification in *Gazette*: 5 February 2015.
 
 This order is administered by the Ministry of Business, Innovation, and Employment.
+
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Housing Accords and Special Housing Areas (Tauranga City) Order 2015 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016 (LI 2016/93): [clause 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md)
