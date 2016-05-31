@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 31 May 2016
 
 **Assent:** 27 May 1989
 
@@ -9230,7 +9230,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 
 (5) The minimum rates of payment determined under subsection (1) in respect of the board and lodgings of children and young persons must be adjusted, by Order in Council, as at 1 April each year so that in each case the new rate is the rate as at that date adjusted by any percentage movement upwards in the CPI between the CPI for the quarter ended with 31 December 1 year before the immediately preceding 31 December and the CPI for the quarter ended with the immediately preceding 31 December.
 
-(6) The adjustments (by any percentage movement upwards in the CPI) required under subsection (5) as at 1 April in any year from 2011 to 2017 (inclusive) must, despite subsections (5) and (9), be calculated,—
+(6) The adjustments (by any percentage movement upwards in the CPI) required under subsection (5) as at 1 April in any year from 2011 to 2021 (inclusive) must, despite subsections (5) and (9), be calculated,—
 
 - (a) if, and insofar as, they relate to movements during quarters that end before 29 April 2010, using index numbers for those quarters of the consumers price index-all groups published by Statistics New Zealand; and
 - (b) if, and insofar as, they relate to movements during quarters that end after 28 April 2010, using index numbers for those quarters of the consumers price index-all groups excluding cigarettes and other tobacco products published by Statistics New Zealand.
@@ -9253,6 +9253,7 @@ Subject to [sections 43](#DLM150012), [81](#DLM150076), [104](#DLM150427), and [
 - Section 363(4): inserted, on 24 August 2010, by [section 4(1)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 - Section 363(5): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 - Section 363(6): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
+- Section 363(6): amended, on 31 May 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 363(6): amended, on 24 October 2012, by [section 3](../2012/78-children-young-persons-and-their-families-indexationbudget-measures-amendment.md#DLM4766806) of the Children, Young Persons, and Their Families (Indexation—Budget Measures) Amendment Act 2012 (2012 No 78).
 - Section 363(7): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
 - Section 363(8): inserted, on 27 September 2010, by [section 4(2)](../2010/102-children-young-persons-and-their-families-amendment-act-2010.md#DLM2827316) of the Children, Young Persons, and Their Families Amendment Act 2010 (2010 No 102).
@@ -12054,6 +12055,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
