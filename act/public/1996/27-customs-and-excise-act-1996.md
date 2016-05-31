@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 31 May 2016
 
 **Assent:** 4 June 1996
 
@@ -3573,6 +3573,11 @@ where—
 
 (3A) *\[Repealed\]*
 
+(3B) If an Order in Council is made under subsection (1), changes the rates of excise duty and excise-equivalent duty for tobacco products, and comes into force on 1 January in 2017, 2018, 2019, or 2020, then despite subsections (1) to (3),—
+
+- (a) every new rate of excise duty or excise-equivalent duty that the Order in Council imposes on a tobacco product is calculated by adding 10% of the existing rate of duty on the product to the result achieved by applying the formula in subsection (3); and
+- (b) the Order in Council must be called (as the case requires) an Excise and Excise-equivalent Duties Table (Tobacco Products Indexation and Separate 10% Increase) Amendment Order 2016, 2017, 2018, or 2019.
+
 (4) In this section,—
 
 **alcoholic beverages** means goods that are—
@@ -3584,6 +3589,12 @@ where—
 
 1966 No 19 s 118CB; 1993 No 83 [s 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/83-finance-act-no-2-1993.md)
 
+2020-01-01
+
+[Customs and Excise Act 1996](#DLM377336)
+
+Applies to section 79(3B) only. Section 79(3B) of this Act (as inserted by section 4(1) of 2016 No 25) is repealed on 1 January 2020 (but without affecting any new rates imposed before or on that date by any orders to which it applies). Repeal authority comes from section 4(2) of 2016 No 25.
+
 <details><summary>Amendment history</summary>
 
 - Section 79(1): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
@@ -3592,6 +3603,7 @@ where—
 - Section 79(2)(c): amended, on 6 March 2007, by [section 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3): amended, on 6 March 2007, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/9-customs-and-excise-amendment-act-2007.md) of the Customs and Excise Amendment Act 2007 (2007 No 9).
 - Section 79(3A): repealed, on 1 January 2016, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/77-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2012.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2012 (2012 No 77).
+- Section 79(3B): inserted, on 31 May 2016, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
 - Section 79(4): substituted, on 1 January 2010, by [section 11(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2009/61-customs-and-excise-amendment-act-2009.md) of the Customs and Excise Amendment Act 2009 (2009 No 61).
 
 </details>
@@ -3631,6 +3643,32 @@ where—
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM6858303"></a>
+
+#### 79AD Rates of duties for tobacco products increased by 10% if not indexed on 1 January in 2017 to 2020
+
+(1) This section, in accordance with [section 76G(1)](#DLM2676028), amends the Excise and Excise-equivalent Duties Table.
+
+(2) A rate in that Table is amended by this section only if the rate is one that is—
+
+- (a) a rate of excise duty or excise-equivalent duty on a tobacco product (as defined in [section 79(4)](#DLM378630)); and
+- (b) in force immediately before 1 January in 2017, 2018, 2019, or 2020; and
+- (c) not changed on that date by an Order in Council made under [section 79(1) and (3B)](#DLM378630).
+
+(3) The rate is on that date replaced with a new rate calculated by adding to the rate an amount equal to 10% of the rate.
+
+2020-01-01
+
+[Customs and Excise Act 1996](#DLM377336)
+
+Applies to section 79AD only. Section 79AD of this Act (as inserted by section 5(1) of 2016 No 25) is repealed on 1 January 2020 (but without affecting any amendments it makes before or on that date). Repeal authority comes from section 5(2) of 2016 No 25.
+
+<details><summary>Amendment history</summary>
+
+- Section 79AD: inserted, on 31 May 2016, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md) of the Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25).
+
+</details>
 
 <a id="DLM378643"></a>
 
@@ -12824,6 +12862,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
