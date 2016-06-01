@@ -10,9 +10,19 @@ gazetted: "2007-12-06"
 
 # Education (Early Childhood Centres) Amendment Regulations 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/365/en/2007-12-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2007/365-education-early-childhood-centres-amendment-regulations-2007.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2007/365/en/2016-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 June 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 These regulations are administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Early Childhood Centres) Amendment Regulations 2007: revoked, on 1 June 2016, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/71-education-early-childhood-centres-regulations-revocation-order-2016.md) of the Education (Early Childhood Centres) Regulations Revocation Order 2016 (LI 2016/71).
+
+</details>
 
 <a id="DLM1061094"></a>
 
@@ -85,6 +95,20 @@ for Clerk of the Executive Council.
 
 These regulations, which come into force on 31 December 2007, introduce qualification requirements for teacher-led early childhood centres.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 6 December 2007.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Education (Early Childhood Centres) Amendment Regulations 2007 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+[Education (Early Childhood Centres) Regulations Revocation Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/71-education-early-childhood-centres-regulations-revocation-order-2016.md) (LI 2016/71)
