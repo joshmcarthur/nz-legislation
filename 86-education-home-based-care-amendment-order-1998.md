@@ -2,6 +2,7 @@
 title: "Education (Home-Based Care) Amendment Order 1998"
 work: "secondary-legislation/pco-drafted/1998/86"
 number: "SR 1998/86"
+made: "1998-05-11"
 gazetted: "1998-05-14"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "1998-05-14"
 
 # Education (Home-Based Care) Amendment Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/86-education-home-based-care-amendment-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/86-education-home-based-care-amendment-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/86-education-home-based-care-amendment-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/86/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/86-education-home-based-care-amendment-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/86-education-home-based-care-amendment-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/86-education-home-based-care-amendment-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/86/en/2016-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Ministry of Education.
+**Version as at:** 1 June 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This order is administered by the Ministry of Education.
+
+<details><summary>Amendment history</summary>
+
+- Education (Home-Based Care) Amendment Order 1998: revoked, on 1 June 2016, pursuant to [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/72-education-home-based-care-order-revocation-order-2016.md) of the Education (Home-Based Care) Order Revocation Order 2016 (LI 2016/72).
+
+</details>
 
 PURSUANT to section [314(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md), His Excellency the Administrator of the Government, acting by and with the advice and consent of the Executive Council, makes the following order.
 
@@ -110,8 +121,6 @@ Clause [5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-l
 >
 > available for inspection at reasonable times by the parents, guardians, and families of children receiving home-based care:
 
-.
-
 MARIE SHROFF,
 
 Clerk of the Executive Council.
@@ -124,6 +133,20 @@ Clerk of the Executive Council.
 
 This order, which comes into force 28 days after notification in the *Gazette*, makes miscellaneous amendments to the [Education (Home-Based Care) Order 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/238-education-home-based-care-order-1992.md).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 14 May 1998.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Education (Home-Based Care) Amendment Order 1998 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+[Education (Home-Based Care) Order Revocation Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/72-education-home-based-care-order-revocation-order-2016.md) (LI 2016/72)
