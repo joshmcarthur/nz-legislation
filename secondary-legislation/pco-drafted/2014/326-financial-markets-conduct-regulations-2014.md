@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2015
+**Version as at:** 1 June 2016
 
 Jerry Mateparae, Governor-General
 
@@ -28,7 +28,7 @@ Note 4 at the end of this reprint provides a list of the amendments incorporated
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
-Pursuant to [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9, [sections 344](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [576](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854), and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the Financial Markets Conduct Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with sections 344(3), 382(3), 448(2), [547(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808), [549](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702294), [550](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091811), 576(2), and 581(2) and clause 29(3) of Schedule 1 of that Act, makes the following regulations.
+Pursuant to [subpart 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091803) of Part 9, [sections 344](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [576](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854), and [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the Financial Markets Conduct Act 2013, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister of Commerce and Consumer Affairs made in accordance with [sections 344(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091501), [382(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091556), [448(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091658), [547(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091808), [549](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702294), [550](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091811), [576(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091849), and [581(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091854) and [clause 29(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of that Act, makes the following regulations.
 
 **Regulations**
 
@@ -129,6 +129,10 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 **borrowing group**, in relation to an NBDT, has the same meaning as in [section 4](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013
 
 **closed for applications status**, in relation to a PDS, means that the PDS has, or should have, a closed for applications status under [regulation 280](#DLM6293759)
+
+**closed to all investment status**, in relation to a specified fund, means the fund has, or should have, a closed to all investment status under [clause 51(1)(ea) and (2)](#DLM6294267) of Schedule 4
+
+**closed to new investors status**, in relation to a specified fund, means the fund has, or should have, a closed to new investors status under [clause 51(1)(ea) and (2)](#DLM6294267) of Schedule 4
 
 **continuous issue PDS** means a PDS that relates to financial products that the issuer, in the ordinary course of its business, continuously offers
 
@@ -255,6 +259,8 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 **open for applications status**, in relation to a PDS, means that the PDS has, or should have, an open for applications status under [regulation 280](#DLM6293759)
 
+**open status**, in relation to a specified fund, means the fund has, or should have, an open status under [clause 51(1)(ea) and (2)](#DLM6294267) of Schedule 4
+
 **overseas market** means a financial product market that is authorised to operate in an overseas jurisdiction
 
 **peer-to-peer lending service** has the meaning set out in [regulation 185](#DLM6293529)
@@ -358,8 +364,9 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 
 - (a) its name; and
 - (b) its legal form (for example, partnership); and
+- (ba) in the case of a trust or a partnership (other than a limited partnership), the names of the trustees or partners; and
 - (c) its balance date; and
-- (d) the jurisdiction in which it is incorporated, formed, established, or resident; and
+- (d) the jurisdiction in which it is incorporated, formed, established, or resident, and the number (if any) under which it is so incorporated, formed, or established; and
 - (e) its address for service in New Zealand
 
 **URL** means a World Wide Web uniform resource locator.
@@ -405,17 +412,22 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 <details><summary>Amendment history</summary>
 
 - Regulation 5(1) **closed for applications status**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **closed to all investment status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **closed to new investors status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **convertible**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (a): replaced, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **disclosure year** paragraph (ab): inserted, on 1 December 2015, by [regulation 4(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **existence**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **open status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure offer**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure PDS**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **specified life cycle stage**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **specified multi-fund investment option**: inserted, on 17 December 2015, by [regulation 4(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **unique identifying information** paragraph (ba): inserted, on 1 June 2016, by [regulation 4(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **unique identifying information** paragraph (d): replaced, on 1 June 2016, by [regulation 4(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(5A): inserted, on 1 December 2015, by [regulation 4(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -1483,33 +1495,72 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 
 <a id="DLM6293164"></a>
 
-#### 52 Annual confirmation notice for open PDS
+#### 52 Confirmation notice
 
-(1) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, an issuer of regulated products must, at the times referred to in subclause (3), lodge with the Registrar—
+(1) For the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act, an issuer of regulated products must, at the times referred to in [regulations 52A](#DLM6858100)and [52B](#DLM6858104), lodge with the Registrar—
 
 - (a) a confirmation notice; and
-- (b) evidence of the board's consent to the lodgement of the confirmation notice (being consent that is given no more than 5 working days before that lodgement).
+- (b) evidence of the board’s consent to the lodgement of the confirmation notice (being consent that is given no more than 5 working days before that lodgement).
 
 (2) The confirmation notice must confirm that, as at the date of the board’s consent to the lodgement of the notice, an offeror is not prohibited under [section 82(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091033) of the Act from offering, or continuing to offer, financial products under the regulated offer.
 
-(3) The confirmation notice and evidence must be lodged with the Registrar—
-
-- (a) in each year not later than 13 months after the date of the PDS or the date on which the previous confirmation notice was lodged in respect of the regulated offer; and
-- (b) in the case of subclause (4)(b), before the PDS again has an open for applications status.
-
-(4) For the purposes of subclause (3),—
-
-- (a) subclause (3)(a) applies only if, at the time that a confirmation notice would otherwise be required to be lodged, the PDS has an open for applications status:
-- (b) subclause (3)(b) applies if—
-  - (i) the PDS has a closed for applications status under [regulation 280](#DLM6293759) but the issuer intends that the PDS will again have an open for applications status; and
-  - (ii) more than 13 months have elapsed since a confirmation notice was lodged in respect of the regulated offer.
-
-(5) Evidence of the board's consent under this regulation may include a statement of the board's consent to the lodgement that is signed on behalf of the board—
+(3) Evidence of the board’s consent under this regulation may include a statement of the board’s consent to the lodgement that is signed on behalf of the board—
 
 - (a) by 2 directors of the issuer; or
 - (b) if the issuer has only 1 director, by that director.
 
-(6) Subclause (5) does not limit the form that the evidence may take.
+(4) Subclause (3) does not limit the form that the evidence may take.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52: replaced, on 1 June 2016, by [regulation 14](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649028) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6858100"></a>
+
+#### 52A Annual confirmation notice
+
+(1) A confirmation notice and evidence under [regulation 52](#DLM6293164) must be lodged with the Registrar in each year not later than 1 month after the confirmation date.
+
+(2) However, this regulation applies only if, at the confirmation date, at least 1 PDS on the register entry has an open for applications status.
+
+(3) In this regulation and [regulation 52B](#DLM6858104), **confirmation date**, in relation to an issuer and a register entry, means—
+
+- (a) the anniversary in each year of the date of lodgement of the PDS on the register entry (or, if more than 1 PDS has been lodged, the anniversary in each year of the date of lodgement of the first PDS); or
+- (b) any other date that the issuer adopts as the confirmation date (*see* subclause (4)).
+
+(4) A date that is adopted under subclause (3)(b) is effective only if—
+
+- (a) the date is notified to the Registrar; and
+- (b) in the case of a date that is adopted as the first confirmation date for the register entry, the period between the date of lodgement of the PDS referred to in subclause (3)(a) and the date that is adopted does not exceed 13 months; and
+- (c) the period between any 2 confirmation dates does not exceed 13 months.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52A: inserted, on 1 June 2016, by [regulation 14](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649028) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
+
+<a id="DLM6858104"></a>
+
+#### 52B Supplementary confirmation notice if PDS or fund opens after being closed
+
+(1) This regulation applies if—
+
+- (a) a PDS has a closed for applications status or a specified fund in a managed fund that is covered by a PDS has a closed to all investment status; and
+- (b) at the time of the most recent confirmation date, the PDS had a closed for applications status or the specified fund had a closed to all investment status.
+
+(2) A confirmation notice and evidence under [regulation 52](#DLM6293164) must be lodged with the Registrar before—
+
+- (a) the status of the PDS changes to an open for applications status; or
+- (b) the status of the specified fund changes to an open status or a closed to new investors status.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 52B: inserted, on 1 June 2016, by [regulation 14](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649028) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 ### Request disclosure
 
@@ -8135,6 +8186,19 @@ If the issuer is an NBDT, the register entry must also contain the following:
 (1) The information to be lodged with the Registrar under [regulation 51](#DLM6293163) is as follows:
 
 - (a) in the case of an NBDT, the information referred to in [clause 66(a) and (b)](#DLM6294015) as at the end of the most recently completed quarter (regardless of whether or not it is incorporated by reference in the PDS):
+- (ab) if the interest rate or rates are fixed after the date of the PDS, a statement of those rates:
+- (ac) if the basis on which or the method by which the interest rate or rates will be ascertained involves a variable and that variable is fixed after the date of the PDS, a statement of the amount at which the variable has been fixed:
+
+  **Example**
+
+  **Example**
+
+  The debt securities issued by ABC Limited have an interest rate that floats by reference to Libor (the London interbank offered rate). The interest rate is Libor plus a variable that will be fixed after the date of the PDS.
+
+  After the date of the PDS, the variable is fixed at 2%. Therefore, the interest rate is a floating rate of Libor plus 2%.
+
+  As a floating rate, the rate is not fixed as referred to in paragraph (ab). However, when the variable is fixed at 2%, ABC Limited must lodge with the Registrar a statement of the amount at which the variable has been fixed.
+
 - (b) if the debt securities are continuously offered in the ordinary course of the issuer’s business, a statement of the information referred to in the following as at the issuer’s most recent balance date or for the issuer’s most recently completed accounting period (as the case may be):
   - (i) [clause 34](#DLM6293962) (if information is incorporated by reference in the PDS under that clause):
   - (ii) [clause 46](#DLM6293985) (if information is incorporated by reference in the PDS under that clause):
@@ -8154,8 +8218,22 @@ If the issuer is an NBDT, the register entry must also contain the following:
 (2) The issuer must comply with [regulation 51](#DLM6293163),—
 
 - (a) in the case of subclause (1)(a), within 20 working days after the end of each quarter:
+- (ab) in the case of subclause (1)(ab), within 5 working days after the interest rate or rates are fixed:
+- (ac) in the case of subclause (1)(ac), within 5 working days after the variable is fixed:
 - (b) in the case of subclause (1)(b), within 4 months after each balance date of the issuer:
 - (c) in the case of subclause (1)(c), within 5 working days after the person becomes a recipient of money from a conduit issuer.
+
+(3) In this clause, **interest rate or rates** means the interest rate or rates that may be earned by holding the debt securities.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 67(1)(ab): inserted, on 1 June 2016, by [regulation 39(17)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 67(1)(ac): inserted, on 1 June 2016, by [regulation 39(17)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 67(2)(ab): inserted, on 1 June 2016, by [regulation 39(18)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 67(2)(ac): inserted, on 1 June 2016, by [regulation 39(18)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 67(3): inserted, on 1 June 2016, by [regulation 39(19)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294019"></a>
 
@@ -9261,6 +9339,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 - (b) the address for communications from the Registrar to the issuer and to each offeror:
 - (c) an identification of the main industry in which the issuer operates:
 - (d) a brief description of the equity securities:
+- (da) the fixed price of, or other fixed consideration for, the equity securities (if any), the (fixed or indicative) range within which that price or consideration may be fixed (if any), or a brief description of how the price of, or other consideration for, the equity securities will be fixed:
 - (e) if a holder of the equity securities will or may be liable to make further payments or to pay fees or charges relating to those securities, confirmation of that fact:
 - (f) if the equity securities are quoted or the issuer intends for the equity securities to be quoted,—
   - (i) confirmation of that fact; and
@@ -9285,6 +9364,7 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 52(1)(da): inserted, on 1 June 2016, by [regulation 40(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 52(1)(ha): inserted, on 1 December 2015, by [regulation 40(11)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 3 clause 52(1)(m): amended, on 1 December 2015, by [regulation 40(12)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
@@ -9409,14 +9489,19 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
   Within 4 months after each balance date, ABC Limited is required to update that financial information for the accounting period ending on that balance date.
 
+(2A) If the price of, or other consideration for, the equity securities is fixed after the date of the PDS, a statement of that price or consideration must be lodged with the Registrar under [regulation 51](#DLM6293163).
+
 (3) The issuer must comply with [regulation 51](#DLM6293163),—
 
 - (a) in the case of subclause (2)(a), on lodging each confirmation notice under [regulation 52](#DLM6294134):
-- (b) in the case of subclause (2)(b) or (c), within 4 months after each balance date of the issuer.
+- (b) in the case of subclause (2)(b) or (c), within 4 months after each balance date of the issuer:
+- (c) in the case of subclause (2A), within 5 working days after the price or other consideration is fixed.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 3 clause 55(1): amended, on 1 December 2015, by [regulation 40(19)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 55(2A): inserted, on 1 June 2016, by [regulation 40(20)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 55(3)(c): inserted, on 1 June 2016, by [regulation 40(21)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
 
@@ -10534,7 +10619,7 @@ The PDS—
 
 #### 51 General register entry information
 
-The register entry must contain the following:
+(1) The register entry must contain the following:
 
 - (a) the name of each of the following (as selected from another register kept by the Registrar) or, if the person or scheme does not have an entry on such a register, the unique identifying information of the person or scheme:
   - (i) the manager:
@@ -10548,8 +10633,13 @@ The register entry must contain the following:
   - (i) confirmation of that fact; and
   - (ii) a link to or URL for the page of the Internet site maintained by the licensed market operator that relates to the managed investment products or the manager (if a link or URL is known by the manager at the date of the PDS):
 - (e) the dates on which the offer opens and, if applicable, closes:
+- (ea) the status of each fund that is, or will be, a specified fund (*see* subclause (2)):
 - (f) if the PDS is a continuous issue PDS, confirmation of the fact that the managed investment products are continuously offered:
 - (g) if there is a minimum amount that an investor who applies for the managed investment products is required to invest, a statement of the minimum amount:
+- (ga) if the offer includes a multi-fund investment option,—
+  - (i) confirmation of that fact; and
+  - (ii) the name of the option; and
+  - (iii) a brief description of the option, including a list of the funds to which the option relates:
 - (h) if the offer includes a life cycle investment option,—
   - (i) confirmation of that fact; and
   - (ii) the name of the option; and
@@ -10557,6 +10647,24 @@ The register entry must contain the following:
 - (i) if the offer is made in reliance on an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act, confirmation of that fact and the name of the exemption notice:
 - (j) if a declaration under [subpart 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091826) of Part 9 of the Act applies to the managed investment products, confirmation of that fact:
 - (k) if the offer is made under [subpart 3](#DLM6293753) of Part 9 of these regulations (mutual recognition), confirmation of that fact.
+
+(2) For the purposes of subclause (1)(ea), the status of a fund must be described as—
+
+- (a) registered if the name of the fund has been entered on the register entry under [clause 53(1)(a)](#DLM6294273) and the offeror intends to make a regulated offer in respect of the fund but is not yet accepting contributions to, or investments in, the fund; or
+- (b) open if—
+  - (i) the offeror is accepting contributions to, or investments in, the fund; and
+  - (ii) the fund does not have a status under paragraph (c); or
+- (c) closed to new investors if the offeror is still accepting contributions to, or investments in, the fund, but only from or on behalf of existing scheme participants; or
+- (d) closed to all investment if the offeror has previously accepted contributions to, or investments in, the fund, but has ceased to accept further contributions or investments; or
+- (e) disestablished if the fund has previously had a status under any of paragraphs (a) to (d) but is no longer established as a separate fund under the scheme (for example, because the fund has been wound up).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 51(1)(ea): inserted, on 1 June 2016, by [regulation 41(14)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 51(1)(ga): inserted, on 1 June 2016, by [regulation 41(15)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 51(2): inserted, on 1 June 2016, by [regulation 41(16)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294268"></a>
 
@@ -10707,6 +10815,20 @@ where—
 
 - (a) if the relevant date is more than 60 working days after the scheme’s most recent balance date, the 12-month period ending on that balance date; or
 - (b) in any other case, the 12-month period ending on the scheme’s balance date that immediately precedes the scheme’s most recent balance date (or the 12-month period ending on the scheme’s most recent balance date).
+
+<a id="DLM6857628"></a>
+
+#### 53A Information for specified multi-fund investment option or specified life cycle stage
+
+(1) The register entry must, in respect of each specified multi-fund investment option or specified life cycle stage, contain the information specified in [clause 53](#DLM6294273) (applied with all necessary modifications as if the investment option or stage were a fund).
+
+(2) However, the information specified in [clause 53(1)(c)(vi) to (xi)](#DLM6294273) need not be provided if it is provided on a per-fund basis on the register entry (that is, on a basis relating to the funds to which the investment option or stage relates).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 53A: inserted, on 1 June 2016, by [regulation 41(17)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+
+</details>
 
 <a id="DLM6294279"></a>
 
@@ -15484,7 +15606,7 @@ A manager or supervisor to whom an application for a permitted withdrawal is mad
 
 #### 7 Permitted withdrawal on death
 
-If a scheme participant dies, the manager must,––
+If a scheme participant dies, the manager must,—
 
 - (a) on application by the scheme participant's personal representative, pay to that person the benefit or withdrawal permitted by the governing document at the date on which the application is accepted as part of the scheme participant's estate; or
 - (b) if the requirements of [section 65](../../../act/public/1969/52-administration-act-1969.md#DLM393030) of the Administration Act 1969 are met, pay to the relevant person any sum authorised by that section, subject to that Act.
@@ -18018,7 +18140,7 @@ Further details of your rights and obligations are set out in [section 21](../..
 
 ## Schedule 25 Mutual recognition of securities offerings—warning statements
 
-[r 271](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091388)
+[r 271](#DLM6293747)
 
 <a id="DLM6294951"></a>
 
