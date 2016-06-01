@@ -10,9 +10,9 @@ gazetted: "2014-03-27"
 
 # Financial Markets Conduct (Fees) Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2015-12-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/110-financial-markets-conduct-fees-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/110/en/2016-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 17 December 2015
+**Version as at:** 1 June 2016
 
 Jerry Mateparae, Governor-General
 
@@ -326,11 +326,24 @@ The FMA is authorised to require payment of costs incurred by the FMA in relatio
 
 In this schedule,—
 
+**closed to new investors status**, in relation to a fund, means that the fund has, or should have, a closed to new investors status under [clause 51(1)(ea) and (2)](326-financial-markets-conduct-regulations-2014.md#DLM6294267) of Schedule 4 of the Regulations
+
 **fund** has the meaning given to it in [regulation 5(1)](326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Regulations
 
 **managed fund** has the meaning given to it in [regulation 5(1)](326-financial-markets-conduct-regulations-2014.md#DLM6292909) of the Regulations
 
+**open status**, in relation to a fund, means that the fund has, or should have, an open status under [clause 51(1)(ea) and (2)](326-financial-markets-conduct-regulations-2014.md#DLM6294267) of Schedule 4 of the Regulations
+
+**open for applications status**, in relation to a PDS, means that the PDS has, or should have, an open for applications status under [regulation 280](326-financial-markets-conduct-regulations-2014.md#DLM6293759) of the Regulations
+
 **Regulations** means the [Financial Markets Conduct Regulations 2014](326-financial-markets-conduct-regulations-2014.md#DLM6292900).
+
+In this schedule, in relation to a confirmation notice,—
+
+- (a) a fund in a managed fund is covered by a confirmation notice under [regulation 52A](326-financial-markets-conduct-regulations-2014.md#DLM6858100) of the Regulations if the fund in the managed fund has an open status or a closed to new investors status:
+- (b) a fund in a managed fund is covered by a confirmation notice under [regulation 52B](326-financial-markets-conduct-regulations-2014.md#DLM6858104) of the Regulations if the fund is the specified fund referred to in that regulation:
+- (c) a PDS is covered by a confirmation notice under [regulation 52A](326-financial-markets-conduct-regulations-2014.md#DLM6858100) of the Regulations if the PDS has an open for applications status:
+- (d) a PDS is covered by a confirmation notice under [regulation 52B](326-financial-markets-conduct-regulations-2014.md#DLM6858104) of the Regulations if the PDS is the PDS referred to in that regulation.
 
 | **Description of fee** |  | **Time when payable** |  | **Provision of Act** | **Provision of Regulations** |  | **Amount of fees** |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -338,11 +351,21 @@ In this schedule,—
 |  | Payable on the lodgement of a PDS for a financial product (other than a managed investment product in a managed fund) |  | [s 48(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090981) |  |  | $2,700 |  |
 |  |  | Payable on the lodgement of a limited disclosure document for a managed fund |  | Sch 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | [Sch 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $600 per fund covered by the limited disclosure document |
 |  |  | Payable on the lodgement of a limited disclosure document for a financial product (other than a managed investment product in a managed fund) |  | Sch 1, [cl 26(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702406) | [Sch 8](326-financial-markets-conduct-regulations-2014.md#DLM6294561) |  | $2,700 |
-| Annual confirmation fee |  | Payable on the lodgement of an annual confirmation for a managed fund |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 52](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $600 per fund covered by the annual confirmation |
-|  |  | Payable on the lodgement of an annual confirmation for a financial product (other than a managed investment product in a managed fund) |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 52](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $2,700 |
+| Confirmation fee |  | Payable on the lodgement of a confirmation notice for managed investment products in a managed fund |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [rr 52 to 52B](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $600 per fund covered by the confirmation notice |
+|  |  | Payable on the lodgement of a confirmation notice for financial products (other than managed investment products in a managed fund) |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [rr 52 to 52B](326-financial-markets-conduct-regulations-2014.md#DLM6293164) |  | $2,700 per PDS covered by the confirmation notice |
 | Managed investment scheme annual report fee |  | Payable on the lodgement of an annual report |  | [s 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) | [r 62](326-financial-markets-conduct-regulations-2014.md#DLM6293193) |  | $275 |
 | Managed investment scheme registration fee |  | Payable on application for registration of managed investment scheme |  | [s 126](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091111) |  |  | $775 |
 |  |  | Payable on the lodgement of a governing document for a managed investment scheme |  | Sch 4, [cl 22(1)(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) |  |  | $775 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3: amended, on 1 June 2016, by [regulation 6(3)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
+- Schedule 3 **closed to new investors status**: inserted, on 1 June 2016, by [regulation 6(1)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
+- Schedule 3 **open status**: inserted, on 1 June 2016, by [regulation 6(2)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
+- Schedule 3 **open for applications status**: inserted, on 1 June 2016, by [regulation 6(2)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
+- Schedule 3 table: amended, on 1 June 2016, by [regulation 6(4)](../2015/279-financial-markets-conduct-fees-amendment-regulations-2015.md#DLM6644604) of the Financial Markets Conduct (Fees) Amendment Regulations 2015 (LI 2015/279).
+
+</details>
 
 Michael Webster,<br>Clerk of the Executive Council.
 
