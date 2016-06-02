@@ -9,9 +9,9 @@ assent: "1991-12-18"
 
 # Child Support Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/142-child-support-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/142-child-support-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/142-child-support-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/142/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 2 June 2016
 
 **Assent:** 18 December 1991
 
@@ -562,9 +562,12 @@ that person shall not be a parent of the child for the purposes of this Act.
 - (b) provides, or considers that he or she provides, at least 35% of ongoing daily care to the child; and
 - (c) is not already a receiving carer in respect of the child (but *see* subsection (4)).
 
-(2) A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child.
+(2) A person to whom this section applies must apply for a formula assessment of child support in relation to every parent of the child unless subsection (5B) applies.
 
-(3) An application for a formula assessment must be made at the same time as an application for social security benefit is made, and at any other time when the Commissioner notifies the beneficiary that an application for a formula assessment is required in relation to a qualifying child.
+(3) A social security beneficiary who is required under subsection (2) to apply for a formula assessment of child support in relation to a parent of the child, must make the application—
+
+- (a) at the same time as an application for social security benefit is made:
+- (b) at a time other than when an application for social security benefit is made, when notified by the Commissioner that an application for a formula assessment is required in relation to the qualifying child.
 
 (4) If a person who is or becomes a social security beneficiary receives child support pursuant to an order under [Part 4](#DLM254319) that relates to an overseas order (as referred to in [section 67(b)](#DLM254320)),—
 
@@ -576,14 +579,40 @@ that person shall not be a parent of the child for the purposes of this Act.
 
 (5) If the person is in receipt of an unsupported child's benefit in respect of 1 or more children, but is not in receipt of any other social security benefit, subsection (2) applies only in relation to the child or children in respect of whom the unsupported child's benefit is paid.
 
-(6) Any social security beneficiary who fails to comply with their obligations under this section is liable under [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 to have their rate of benefit reduced.
+(5B) A social security beneficiary is not required to apply for a formula assessment in relation to a parent of the child if the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) is satisfied that—
 
-(7) In order to ensure the enforcement of [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+- (a) there is insufficient evidence available to establish who in law that parent is:
+- (b) if the beneficiary made an application for a formula assessment of child support or took steps to make an application for a formula assessment of child support in relation to that parent, there would be a risk of violence—
+  - (i) to the beneficiary:
+  - (ii) if the beneficiary is a sole parent, to any of the beneficiary’s children:
+  - (iii) if the beneficiary is in receipt of an unsupported child’s benefit, to the beneficiary’s partner, the beneficiary’s children, the qualifying child, a parent of the qualifying child, or a sibling of the qualifying child:
+- (c) that parent died before the application for social security benefit was made:
+- (d) the child was conceived as a result of incest or sexual violation:
+- (e) the beneficiary cannot make an application for a formula assessment of child support in relation to that parent because of a compelling circumstance, other than a circumstance mentioned elsewhere in this subsection.
+
+(6) Unless subsection (6B) applies, a social security beneficiary who does not comply with their obligations under this section, and who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
+
+(6B) A social security beneficiary who does not apply for a formula assessment of child support in relation to a parent of a qualifying child when required by this section, and who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is not liable to have their rate of benefit reduced under that section if the chief executive of the department for the time being responsible for the administration of that Act is satisfied that the beneficiary is taking active steps to identify who in law that parent is.
+
+(7) In order to ensure the enforcement of [section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, the Commissioner may notify the chief executive of the department responsible for the administration of that Act if any social security beneficiary who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of that Act fails to comply with his or her obligations under this section, or if his or her application for a formula assessment is not properly completed.
+
+(8) In this section,—
+
+**sole parent** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964
+
+**violence** has the same meaning as in [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) of the Domestic Violence Act 1995.
 
 <details><summary>Amendment history</summary>
 
 - Section 9: replaced, on 1 April 2015, by [section 10](../2013/12-child-support-amendment-act-2013.md#DLM4071759) of the Child Support Amendment Act 2013 (2013 No 12).
 - Section 9(1)(c): amended, on 1 April 2015, by [section 207](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736328) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 9(2): amended, on 2 June 2016, by [section 220(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(3): replaced, on 2 June 2016, by [section 220(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(5B): inserted, on 2 June 2016, by [section 220(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6): replaced, on 2 June 2016, by [section 220(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(6B): inserted, on 2 June 2016, by [section 220(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(7): amended, on 2 June 2016, by [section 220(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 9(8): inserted, on 2 June 2016, by [section 220(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5666,13 +5695,14 @@ Where a court is considering an appeal under this Act against the disallowance b
 
 shall be a compellable witness for the Commissioner against the person who, in relation to that eligible applicant, is the liable parent, and for the liable parent against the Commissioner.
 
-(2) [Section 70A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964 applies to any person who fails to comply with this section.
+(2) A person who fails to comply with this section, and who is described in [section 70A(1)(a) and (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Social Security Act 1964, is liable to have their rate of benefit reduced under that section.
 
 1964 No 136 s 27R(6); 1980 No 157 s 7
 
 <details><summary>Amendment history</summary>
 
 - Section 122(1)(a): replaced, on 1 April 2015, by [section 34](../2013/12-child-support-amendment-act-2013.md#DLM4071850) of the Child Support Amendment Act 2013 (2013 No 12).
+- Section 122(2): replaced, on 2 June 2016, by [section 221](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516286) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -7151,11 +7181,14 @@ is deemed to be money that is on deposit or is deposited to the credit of the li
 
 (2) For the purposes of the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the liable person.
 
+(3) Despite subsection (1), for a notice relating to an amount of wages or salary of the liable person, the Commissioner may dispense with the requirement to send a copy of the notice to the liable person if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the liable person.
+
 <details><summary>Amendment history</summary>
 
 - Section 156 heading: amended, on 26 September 2006, by [section 36(1)](../2006/42-child-support-amendment-act-2006.md#DLM381361) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 156(2): amended, on 26 September 2006, by [section 36(2)](../2006/42-child-support-amendment-act-2006.md#DLM381361) of the Child Support Amendment Act 2006 (2006 No 42).
 - Section 156(2): amended, on 1 April 1995 (applying with respect to tax on income derived in 1995–96 and subsequent income years), by [section YB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/164-income-tax-act-1994.md) of the Income Tax Act 1994 (1994 No 164).
+- Section 156(3): inserted, on 2 June 2016, by [section 222](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516287) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -10520,6 +10553,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 220–222](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516281)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 4–55](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391516)
 
