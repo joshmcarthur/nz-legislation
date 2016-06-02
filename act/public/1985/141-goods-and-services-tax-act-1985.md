@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2016-02-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 February 2016
+**Version as at:** 2 June 2016
 
 **Assent:** 3 December 1985
 
@@ -54,6 +54,10 @@ An Act to make provision for the imposition and collection of goods and services
 (1) In this Act, other than in [section 12](#DLM83048), unless the context otherwise requires,—
 
 **adjustment period**, for a supply of goods or services to which [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3C) to (3J)](#DLM83479), and [21 to 21H](#DLM83898) apply, means a first or subsequent adjustment period referred to in [section 21G(2)](#DLM83947)
+
+**apply**, for a mode of communication, has the meaning set out in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) of the Tax Administration Act 1994
+
+**ask**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
 
 **associated supply** means—
 
@@ -156,6 +160,8 @@ as the context requires; and any variant of the word **challenge** is to have a 
 
 **income year** means an income year as defined in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**inform**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
+
 **insurance** means insurance or guarantee against loss, damage, injury, or risk of any kind whatever, whether pursuant to any contract or any enactment; and includes reinsurance; and **contract of insurance** includes a policy of insurance, an insurance cover, and a renewal of a contract of insurance:
 
 provided that nothing in this definition shall apply to any insurance specified in [section 3](#DLM81823)
@@ -220,6 +226,13 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **non-resident** means a person to the extent that the person is not resident in New Zealand
 
+**notice**, for an item of information, means the form or manner in which the item is notified or communicated, as described in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) or [14D](../1994/166-tax-administration-act-1994.md#DLM6866172) of the Tax Administration Act 1994, as appropriate
+
+**notify**—
+
+- (a) means to give notice; and
+- (b) for a mode of communication, has the meaning set out in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) or [14D](../1994/166-tax-administration-act-1994.md#DLM6866172) of the Tax Administration Act 1994, as appropriate
+
 **Office of Parliament** means the administrative and support services and staff of—
 
 - (a) the Parliamentary Commissioner for the Environment:
@@ -268,6 +281,8 @@ whether of New Zealand or any other country, but does not include a collector's 
 **registered person** means a person who is registered or is liable to be registered under this Act
 
 **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
+
+**request**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
 
 **resident** means resident as determined in accordance with [sections YD 1](../2007/97-income-tax-act-2007.md#DLM1523134) and [YD 2](../2007/97-income-tax-act-2007.md#DLM1523137) (excluding section YD 2(2)) of the Income Tax Act 2007:
 
@@ -361,6 +376,8 @@ where—
 - Section 2(1): amended, on 1 October 2000 (applying on and after 10 October 1996), by [section 82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **additional tax**: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **adjustment period**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **apply**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 2(1) **ask**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **associated persons**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **associated supply**: inserted, on 3 April 2006, by [section 283(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **balance date**: substituted, on 1 October 2007, by [section 283(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -391,6 +408,7 @@ where—
 - Section 2(1) **hospital**: substituted, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 2(1) **income year**: inserted, on 1 October 2007, by [section 283(5)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370704) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 2(1) **income year**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 2(1) **inform**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **input tax**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **land**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123437) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **land**: amended (with effect on 1 April 2011), on 2 November 2012, by [section 207(2)(a)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -410,6 +428,8 @@ where—
 - Section 2(1) **New Zealand unit**: repealed (with effect on 1 January 2009), on 6 October 2009, by [section 704(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **non-profit body** paragraph (b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 2(b)](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333514) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 2(1) **non-resident**: inserted, on 25 November 2003, by [section 140(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 2(1) **notice**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 2(1) **notify**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **Office of Parliament**: inserted, on 1 July 1991, by section 2(2) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 2(1) **Office of Parliament** paragraph (b): repealed, on 1 July 1993, by [section 129(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 (1993 No 28).
 - Section 2(1) **officer of the department**: inserted (with effect on 1 April 1995), on 2 September 1996, by [section 51(2)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407439) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -429,6 +449,7 @@ where—
 - Section 2(1) **Railways assets and liabilities, Railways assets**, and **Railways liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **refiner of fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **request**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **resident**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **resident** proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **resident** proviso: amended, on 21 December 2004, by [section 144(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326441) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -758,8 +779,8 @@ but does not include the services referred to in paragraphs (a) to (d) where tho
 
 (2) For the purposes of this Act, where any goods acquired (whether in terms of a hire purchase agreement or otherwise) or produced by a person (that person being referred to hereafter in this subsection as the **first person**) are sold, under a power exercisable by another person (that person being referred to hereafter in this subsection as the **second person**), in or towards the satisfaction of a debt owed by the first person, those goods shall be deemed to be supplied in the course or furtherance of a taxable activity carried on by the first person (being deemed a registered person), unless—
 
-- (a) the first person has furnished, to the second person, a statement in writing that the supply of those goods would not be a taxable supply if those goods were sold by the first person (notwithstanding that the first person may not be the owner of those goods), and stating fully the reasons why that supply would not be a taxable supply; or
-- (b) where the second person has been unable to obtain the written statement referred to in paragraph (a), that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
+- (a) the first person has notified the second person that the supply of those goods would not be a taxable supply if those goods were sold by the first person (notwithstanding that the first person may not be the owner of those goods), and stating fully the reasons why that supply would not be a taxable supply; or
+- (b) where the second person has not been notified as described in paragraph (a), that person may determine, in relation to any reasonable information held, that the supply of those goods would not have been a taxable supply if those goods had been sold by the first person (notwithstanding that the first person may not be the owner of those goods).
 
 (3) For the purposes of this Act, where a person ceases to be a registered person, any goods and services then forming part of the assets of a taxable activity carried on by that person shall be deemed to be supplied by that person in the course of that taxable activity at a time immediately before that person ceases to be a registered person, unless the taxable activity is carried on by another person who, pursuant to [section 58](#DLM85203), is deemed to be a registered person.
 
@@ -967,6 +988,8 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 
 - Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 5(2): amended, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
+- Section 5(2)(a): amended, on 2 June 2016, by [section 183(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516237) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 5(2)(b): amended, on 2 June 2016, by [section 183(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516237) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 5(3): amended (with effect on 3 December 1985), on 22 June 1987 (applying to supplies made on or after 3 December 1985), by section 3(3) of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
 - Section 5(3A): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 86(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70879) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 5(3B): inserted, on 1 April 2014, by [section 121(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166118) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -1138,7 +1161,7 @@ This Act shall bind the Crown.
 - (a) calculated for each of the person's taxable periods that fall in the transitional period:
 - (b) for any days in the person's taxable period that fall outside the transitional period, apportioned on a pro rata basis.
 
-(2E) If a registered person has supplied services in the transitional period by way of the facilitation of inbound tour operations and tax was paid under this section in relation to the services, the person is entitled to a refund of the amount of tax paid. They must apply for the refund in writing within the period that starts on the date of Royal assent of the [Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226500) and ends 6 months after that date.
+(2E) If a registered person has supplied services in the transitional period by way of the facilitation of inbound tour operations and tax was paid under this section in relation to the services, the person is entitled to a refund of the amount of tax paid. They must apply for the refund within the period that starts on the date of Royal assent of the [Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226500) and ends 6 months after that date.
 
 (2F) For the purposes of subsections (2B) and (2C), services that consist of the facilitation of inbound tour operations means the services that a registered person provides in packaging 1 or more domestic tourism products and services in New Zealand and selling them outside New Zealand to a non-resident person. The tourism products and services may include accommodation, meals, transport, and other activities.
 
@@ -1185,6 +1208,7 @@ This Act shall bind the Crown.
 - Section 8(2C): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(2D): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(2E): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section 8(2E): amended, on 2 June 2016, by [section 184](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516238) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(3): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(3): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -1592,7 +1616,7 @@ amounts received − prizes
   - (iii) a foreign-going ship; or
   - (iv) a pleasure craft that is a temporary import within the meaning of [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 going to a destination outside New Zealand fisheries waters; or
 - (m) the supply to a registered person of a taxable activity, or part of a taxable activity, that is a going concern at the time of the supply, if—
-  - (i) the supply is agreed by the supplier and the recipient, in writing, to be the supply of a going concern; and
+  - (i) the supplier and the recipient agree that the supply is the supply of a going concern, and their agreement is recorded in a document; and
   - (ii) the supplier and the recipient intend that the supply is of a taxable activity, or part of a taxable activity, that is capable of being carried on as a going concern by the recipient; or
 - (mb) the supply wholly or partly consists of land, being a supply—
   - (i) made by a registered person to another registered person who acquires the goods with the intention of using them for making taxable supplies; and
@@ -1612,7 +1636,7 @@ amounts received − prizes
 - (a) the registered person, or another person associated with the registered person, has deducted, under [section 20(3)](#DLM83479), input tax as defined in [section 3A(1)(c)](#DLM81865) in respect of the goods; or
 - (b) the goods have been or will be reimported into New Zealand by the supplier.
 
-(3B) Subsection (3)(a) does not apply to a supply of goods if the recipient gives the registered person at or before the time of the supply an undertaking in writing that neither the recipient nor an associated person will cause the goods to be reimported into New Zealand in a condition that is substantially the same as the condition the goods were in when the supply was charged with tax under subsection (1)(a) to (1)(l).
+(3B) Subsection (3)(a) does not apply to a supply of goods if the recipient gives the registered person at or before the time of the supply an undertaking, and records the undertaking in a document, that neither the recipient nor an associated person will cause the goods to be reimported into New Zealand in a condition that is substantially the same as the condition the goods were in when the supply was charged with tax under subsection (1)(a) to (1)(l).
 
 (3C) Despite subsection (3B), a registered person is treated as having supplied goods in the course or furtherance of a taxable activity and must be charged with tax at the rate specified in [section 8](#DLM82299) if—
 
@@ -1628,7 +1652,7 @@ amounts received − prizes
 
 (4) If subsection (1)(d), (e), or (eb) applies and the person required to export the goods does not do so within 28 days beginning on the day of the time of supply or a longer period that the Commissioner has allowed under subsection (5), the supply of the goods must be charged with tax at the rate specified in [section 8](#DLM82299) despite subsection (1)(d), (e), and (eb) but subject to subsection (1)(a), (1)(b) and subsection (5).
 
-(5) The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in [section 8](#DLM82299) if the Commissioner has determined, after the supplier has applied in writing, that—
+(5) The Commissioner may extend the 28-day period before a supply of goods is charged with tax at the rate specified in [section 8](#DLM82299) if the Commissioner has determined, after the supplier has applied, that—
 
 - (a) circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the goods within 28 days beginning on the day of the time of supply; or
 - (b) due to the nature of the supply, it is not practicable for the supplier to export the goods, or a class of the goods, within 28 days beginning on the day of the time of supply.
@@ -1643,7 +1667,7 @@ amounts received − prizes
   - (ii) limitations on dealings in and the uses to which the boat or aircraft will be put before export; and
   - (iii) the proposed and actual date of export.
 
-(8) The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the written application of the supplier, that circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the boat or aircraft within the period.
+(8) The Commissioner may extend the 60-day period if the Commissioner is satisfied, upon the application of the supplier, that circumstances beyond the control of the supplier and the recipient have prevented, or will prevent, the export of the boat or aircraft within the period.
 
 (8B) Whether a supply of goods is zero-rated under subsection (1)(mb) is determined at the time of settlement of the transaction relating to the supply.
 
@@ -1697,6 +1721,7 @@ amounts received − prizes
 - Section 11(1)(l)(i): substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(ii): substituted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(1)(l)(iib): inserted (with effect on 24 October 2001), on 19 December 2007, by [section 273(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(1)(m)(i): replaced, on 2 June 2016, by [section 185(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516239) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(1)(mb): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(1)(n): amended, on 1 January 2009 (applying to supplies made on or after 1 January 2009), by [section 79(1)](../2008/85-climate-change-response-emissions-trading-amendment-act-2008.md#DLM1585529) of the Climate Change Response (Emissions Trading) Amendment Act 2008 (2008 No 85).
 - Section 11(1)(o): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 10(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -1704,10 +1729,13 @@ amounts received − prizes
 - Section 11(1)(p): inserted, on 1 April 2014, by [section 125](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166124) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 11(1)(p)(ii): amended, on 30 June 2014, by [section 188(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736297) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 11(3B): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11(3B): amended, on 2 June 2016, by [section 185(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516239) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(3C): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(3D): inserted, on 6 October 2009, by [section 709](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by [section 273(3)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 11(4): amended (with effect on 17 May 2007), on 19 December 2007, by [section 273(3)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172271) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 11(5): amended, on 2 June 2016, by [section 185(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516239) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 11(8): amended, on 2 June 2016, by [section 185(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516239) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 11(8B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 10(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123442) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11(8C): amended (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 238(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819790) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -2044,7 +2072,7 @@ by reference to the value of the goods as determined under subsection (2).
 - (b) a supply described in paragraph (b) of the definition of associated supply:
 - (c) a supply of goods and services which (although being part of a supply of goods and services which, but for this paragraph, would be an exempt supply under subsection (1)(a)) is not in itself, as between the supplier of that first-mentioned supply and the recipient, a supply of financial services in respect of which subsection (1)(a) applies.
 
-(2) A supplier and a recipient may agree, in writing, that a supply under subsection (1)(cb) is not an exempt supply if—
+(2) A supplier and a recipient may agree, recording their agreement in a document, that a supply under subsection (1)(cb) is not an exempt supply if—
 
 - (a) the lease was entered into before 16 May 2000; and
 - (b) the supplier has, before 16 May 2000, treated a supply under the lease as being a taxable supply.
@@ -2071,6 +2099,7 @@ by reference to the value of the goods as determined under subsection (2).
 - Section 14(1)(e): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 14(1B): inserted, on 3 April 2006 (applying in relation to the insertion of section 14(1B)(b) for supplies of financial services that are made on or after 3 April 2006), by [section 289(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370728) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 14(2): added, on 10 October 2000 (applying on and after 10 October 2000), by [section 92(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71210) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 14(2): amended, on 2 June 2016, by [section 186](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516240) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 14(3): substituted, on 25 November 2003 (applying to an amount of penalty, interest, charge or fee that is imposed on or after 1 July 2003), by [section 152(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232939) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 
 </details>
@@ -2349,12 +2378,12 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
 
 (1B) Despite subsection (1), if the Commissioner registers a non-resident person under [section 54B](#DLM6032729), the person must account for tax payable on a payments basis for the purpose of [section 20](#DLM83479).
 
-(2) The Commissioner may, on application in writing in that behalf by a registered person, direct that for the purposes of [section 20](#DLM83479) the registered person account for tax payable—
+(2) The Commissioner may, on application in that behalf by a registered person, direct that for the purposes of [section 20](#DLM83479) the registered person account for tax payable—
 
 - (a) on a payments basis, if the registered person satisfies the requirements of [section 19A(1)](#DLM83449); or
 - (b) on a hybrid basis.
 
-(3) The Commissioner may, on application in writing in that behalf by a registered person who pursuant to a direction of the Commissioner accounts for tax payable on a hybrid basis or a payments basis, direct that the registered person account for tax payable—
+(3) The Commissioner may, on application in that behalf by a registered person who pursuant to a direction of the Commissioner accounts for tax payable on a hybrid basis or a payments basis, direct that the registered person account for tax payable—
 
 - (a) on an invoice basis; or
 - (b) on a hybrid basis; or
@@ -2373,6 +2402,8 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
 - Section 19: substituted, on 1 April 1991 (applying to allow changes in a registered person's accounting basis in respect of taxable periods commencing on and after 1 April 1991), by section 3(1) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 19(1): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 95(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71213) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 19(1B): inserted, on 1 April 2014, by [section 126](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166125) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 19(2): amended, on 2 June 2016, by [section 187(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516241) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 19(3): amended, on 2 June 2016, by [section 187(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516241) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 19(3B): inserted, on 2 November 2012 (applying in relation to an application for a change to a registered person's accounting basis received on or after that date), by [section 213](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986019) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -2396,7 +2427,7 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
 (2) Where the Commissioner is satisfied (whether by a notification given by the registered person under [section 53(1)(cb)](#DLM84846) or otherwise) that a registered person who has been directed to account for tax payable on a payments basis has ceased to satisfy the conditions set out in paragraphs (a) to (c) of subsection (1), the Commissioner shall either—
 
 - (a) direct that the registered person account for tax payable on an invoice basis; or
-- (b) if the registered person so requests in writing, direct that the registered person account for tax payable on a hybrid basis.
+- (b) on application by the registered person, direct that the registered person account for tax payable on a hybrid basis.
 
 (3) For the purposes of subsection (2), a registered person shall not be treated as having ceased to satisfy the conditions of subsection (1) by reason only that the total value of the registered person's taxable supplies has exceeded, or as the case may be will exceed, the amount specified by or under subsection (1)(b) solely as a consequence of—
 
@@ -2411,6 +2442,7 @@ In addition to the returns specified in [sections 16](#DLM83422), [17](#DLM83435
 - Section 19A(1)(a)(iv): inserted, on 1 April 2014, by [section 127(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166126) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 19A(1)(b)(i): amended, on 30 March 2009, by [section 26](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826030) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section 19A(2): amended, on 23 September 1997, by [section 111](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412956) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 19A(2)(b): amended, on 2 June 2016, by [section 188](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516242) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 19A(3)(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 96(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71214) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
@@ -3778,7 +3810,7 @@ provided that—
 
 the Commissioner may determine in respect of any recipient, or class or classes of recipients, that, subject to any conditions that the Commissioner may consider necessary, the supplier may issue 1 credit note or debit note to each recipient with respect to those tax invoices.
 
-(4) Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a), or has written or other notice or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
+(4) Where any recipient, being a registered person, has been issued with a credit note pursuant to subsection (3)(a), or has been notified, or otherwise knows that any tax invoice which that registered person holds is incorrect as a result of any 1 or more of the events specified in any of paragraphs (a), (aa), (ab), (b), and (c) of subsection (1), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which the credit note or that notice or other knowledge, as the case may be, relates, the amount of the excess referred to in subsection (3)(a) shall be deemed to be tax charged in relation to a taxable supply made by the recipient attributable to the taxable period in which the credit note was issued, or that notice or, as the case may be, other knowledge was received, to the extent that the input tax deducted exceeds the output tax properly charged.
 
 (5) Where any recipient, being a registered person, has been issued with a debit note pursuant to subsection (3)(b), and has made a deduction of any amount of input tax in any taxable period in respect of that supply of goods and services to which that debit note relates, the recipient shall make a deduction under [section 20(3)](#DLM83479) of the amount of the excess referred to in subsection (3)(b) in the taxable period in which the debit note is issued, to the extent that the output tax properly charged exceeds the input tax deducted.
 
@@ -3807,6 +3839,7 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 - Section 25(3B): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(7) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 25(3C): inserted, on 19 December 1989, by section 12 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 25(4): substituted (with effect on 3 December 1985), on 8 August 1986, by section 20(8) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(4): amended, on 2 June 2016, by [section 189](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516243) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 25(4): amended (with effect on 1 April 2011), on 30 June 2014, by [section 193](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM6047383) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 25(5): amended, on 25 November 2003, by [section 159(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232954) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 25(5): amended (with effect on 3 December 1985), on 8 August 1986, by section 20(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -4219,7 +4252,7 @@ but does not include money deposited in any account that is—
 
 (1C) Subsection (1B) does not apply when the joint bank account is an account of a partnership that files a return of income under [section 33(1)](../1994/166-tax-administration-act-1994.md#DLM351027) of the Tax Administration Act 1994.
 
-(2) Where any registered person has made default in the payment to the Commissioner of any tax or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), or any part of any such interest or tax or penalty, (collectively referred to in this section as **unpaid tax**), the Commissioner may from time to time by notice in writing require any person to—
+(2) Where any registered person has made default in the payment to the Commissioner of any tax or interest or late payment penalty or shortfall penalty payable by the registered person under this Act or the [Tax Administration Act 1994](../1994/166-tax-administration-act-1994.md#DLM348342), or any part of any such interest or tax or penalty, (collectively referred to in this section as **unpaid tax**), the Commissioner may from time to time by notice require any person to—
 
 - (a) deduct or extract, in one sum, from any amount that is, or becomes, an amount payable in relation to that registered person such sum as is equal to the lesser of—
   - (i) the amount that, pursuant to the notice, is required to be deducted or extracted:
@@ -4241,11 +4274,13 @@ and require that person to pay to the Commissioner, within such time as is speci
   - (ii) an amount calculated at the rate of 20% of the said wages or salary payable:
 - (b) the amount of $10 per week.
 
-(4) Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as **the debtor**), and shall be so revoked at the request of the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
+(4) Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as **the debtor**), and must be revoked by the Commissioner on application for revocation by the registered person at any time when the Commissioner is satisfied that all unpaid tax then due and payable by the registered person has been paid.
 
-(5) A copy of every notice given, under subsection (2) or subsection (4), to any person in respect of any unpaid tax shall be given forthwith by the Commissioner to the registered person; and, for the purposes of [section 17](../1994/166-tax-administration-act-1994.md#DLM350197) of the Tax Administration Act 1994, every such copy shall be deemed to be a notice required by this Act to be given by the Commissioner to the registered person.
+(5) The Commissioner must provide a copy of a notice that is given in relation to any unpaid tax to a person under subsection (2) or (4) to the registered person, and the copy must be provided at the time the notice is given.
 
-(6) Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to any registered person, that registered person shall be entitled to receive from the debtor a statement in writing of the fact of the deduction or extraction and of the purpose for which it was made.
+(5B) Despite subsection (5), for a notice relating to an amount of wages or salary described in subsection (3), the Commissioner may dispense with the requirement to send a copy of the notice to the registered person if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the registered person.
+
+(6) Whenever, pursuant to a notice under this section, any deduction or extraction is made from any amount payable to any registered person, that registered person shall be entitled to receive from the debtor notification of the fact of the deduction or extraction and of the purpose for which it was made.
 
 (7) Any person making any deduction, extraction, or payment pursuant to a notice under this section shall be deemed to have been acting under the authority of the registered person to whom the notice relates and of all other persons concerned and is hereby indemnified in respect of such deduction, extraction, or payment.
 
@@ -4267,10 +4302,14 @@ any amount is, or becomes, an amount payable in relation to the registered perso
 - Section 43(1) **bank** paragraph (c): repealed (with effect on 1 July 1994), on 14 September 1994, by [section 6](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333518) of the Goods and Services Tax Amendment Act 1994 (1994 No 77).
 - Section 43(1B): inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 43(1C): inserted, on 21 December 2010, by [section 18](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123473) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 43(2): amended, on 2 June 2016, by [section 190(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516244) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43(2): amended, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 10](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393236) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 43(2A): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 114(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 43(2B): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 114(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412959) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
-- Section 43(5): amended, on 1 April 1995 (applying with respect to the tax on income derived in 1995–96 and subsequent income years), by section YB 1 of the Income Tax Act 1994 (1994 No 164).
+- Section 43(4): amended, on 2 June 2016, by [section 190(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516244) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(5): replaced, on 2 June 2016, by [section 190(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516244) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(5B): inserted, on 2 June 2016, by [section 190(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516244) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 43(6): amended, on 2 June 2016, by [section 190(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516244) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4506,7 +4545,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 
   provided that the Commissioner may, having regard to the circumstances of the case, determine that person to be a registered person from such later date as the Commissioner considers equitable.
 
-(5) Notwithstanding anything in this Act, where any taxable activity is carried on by any non-profit body in branches or divisions, that non-profit body may apply in writing to the Commissioner for any such branch or division to be a separate person for the purposes of this section, and if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of that branch or division, each such branch or division shall be deemed to be a separate person, and not a part of the non-profit body, and, where any such branch or division is a separate person pursuant to this subsection, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the non-profit body first mentioned in this subsection.
+(5) Notwithstanding anything in this Act, where any taxable activity is carried on by any non-profit body in branches or divisions, that non-profit body may apply to the Commissioner for any such branch or division to be a separate person for the purposes of this section, and if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of that branch or division, each such branch or division shall be deemed to be a separate person, and not a part of the non-profit body, and, where any such branch or division is a separate person pursuant to this subsection, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the non-profit body first mentioned in this subsection.
 
 (5B) A unit title body corporate that is registered under this Act as a result of an application under subsection (3) made on a date (the **application date**) on or after the date of introduction of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Bill must be registered with effect from a date after the application date.
 
@@ -4526,6 +4565,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 - Section 51(1B): inserted (with effect on 1 October 1986), on 24 February 2016, by [section 281(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392014) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 51(4)(a): amended, on 1 April 2014, by [section 137](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256425) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51(4)(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
+- Section 51(5): amended, on 2 June 2016, by [section 191](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516245) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 51(5B): inserted (with effect on 26 February 2015), on 24 February 2016, by [section 281(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392014) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 51(7): added, on 19 December 1989, by section 14 of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 
@@ -4540,7 +4580,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 - (a) a person who is not otherwise a registered person but who supplies goods or services, representing that tax is charged on the supply:
 - (b) if goods are treated by [section 5(2)](#DLM81877) as being supplied by a person—
   - (i) the person selling the goods, if subparagraph (ii) does not apply; or
-  - (ii) the person whose goods are sold, if the person supplies a written statement under [section 5(2)(a)](#DLM81877) to the person selling the goods and the Commissioner considers that the written statement is incorrect:
+  - (ii) the person whose goods are sold, if the person provides a notice under [section 5(2)(a)](#DLM81877) to the person selling the goods and the Commissioner considers that the notice is incorrect:
 - (c) a person whose registration has been cancelled under [section 52(5)](#DLM84836) with effect from the original date of registration:
 - (d) a non-resident person referred to in [section 54B(2)](#DLM6032729).
 
@@ -4563,6 +4603,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 <details><summary>Amendment history</summary>
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 158(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326457) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 51B(1)(b)(ii): replaced, on 2 June 2016, by [section 192](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516246) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 51B(1)(d): inserted, on 1 April 2014, by [section 138](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256426) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -4576,9 +4617,9 @@ may apply to the Commissioner in the prescribed form for registration under this
 
 (1) Subject to this Act, every registered person who carries on any taxable activity shall cease to be liable to be registered where at any time the Commissioner is satisfied that the value of that person's taxable supplies in the period of 12 months then beginning will be not more than the amount specified for the purposes of [section 51(1)](#DLM84824).
 
-(2) Every person who, by virtue of subsection (1), ceases to be liable to be registered may request the Commissioner by notice in writing or by telephone to cancel that person's registration, and if the Commissioner is at any time satisfied, as mentioned in subsection (1), the Commissioner shall cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
+(2) Every person who, by virtue of subsection (1), ceases to be liable to be registered may request the Commissioner  to cancel that person's registration, and if the Commissioner is at any time satisfied, as mentioned in subsection (1), the Commissioner shall cancel that person's registration with effect from the last day of the taxable period during which the Commissioner was so satisfied, or from such other date as may be determined by the Commissioner, and shall notify that person of the date on which the cancellation of the registration takes effect.
 
-(3) Every registered person who ceases to carry on all taxable activities shall inform the Commissioner of that fact by notice in writing or by telephone within 21 days of the date of cessation and the Commissioner shall cancel the registration of any such person with effect from the last day of the taxable period during which all such taxable activities ceased, or from such other date as may be determined by the Commissioner:
+(3) Every registered person who ceases to carry on all taxable activities shall inform the Commissioner of that fact within 21 days of the date of cessation and the Commissioner shall cancel the registration of any such person with effect from the last day of the taxable period during which all such taxable activities ceased, or from such other date as may be determined by the Commissioner:
 
 provided that the Commissioner shall not at any time cancel the registration of any such registered person if there are reasonable grounds for believing that the registered person will carry on any taxable activity at any time within 12 months from that date of cessation.
 
@@ -4605,7 +4646,8 @@ provided that the Commissioner shall not at any time cancel the registration of 
 <details><summary>Amendment history</summary>
 
 - Section 52(1): amended, on 22 June 1987, by section 9 of the Goods and Services Tax Amendment Act 1987 (1987 No 103).
-- Section 52(2): amended, on 25 November 2003, by [section 163(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 52(2): amended, on 2 June 2016, by [section 193(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516247) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 52(3): amended, on 2 June 2016, by [section 193(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516247) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 52(3): amended, on 25 November 2003, by [section 163(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 52(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 27(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 52(4): substituted, on 25 November 2003, by [section 163(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232959) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -4623,7 +4665,7 @@ provided that the Commissioner shall not at any time cancel the registration of 
 
 #### 53 Registered person to notify change of status
 
-(1) Subject to this Act, every registered person shall within 21 days notify the Commissioner in writing of—
+(1) Subject to this Act, every registered person shall within 21 days notify the Commissioner of—
 
 - (a) any change in the name, address, constitution, or nature of the principal taxable activity or activities of that registered person:
 - (b) any change of address from which, or the name in which, any taxable activity is carried on by that registered person:
@@ -4634,13 +4676,14 @@ provided that the Commissioner shall not at any time cancel the registration of 
 
 provided that paragraphs (a) to (cb) shall not apply to the notification of any changes in the ownership of any company.
 
-(2) Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner in writing of—
+(2) Any registered person who wishes to change, or to adopt, any trading name used or to be used by the registered person for the purpose of issuing or creating tax invoices and credit and debit notes under this Act, shall notify the Commissioner of—
 
 - (a) the new trading name; and
 - (b) the date from which that new trading name is to be used by the person for the purposes of this Act.
 
 <details><summary>Amendment history</summary>
 
+- Section 53(1): amended, on 2 June 2016, by [section 194(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516248) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 53(1)(c): substituted (with effect on 17 March 1988), on 24 March 1988, by [section 2(4)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(1)(c): amended (with effect on 1 October 2007), on 17 July 2013, by [section 139](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256427) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 53(1)(c): amended, on 1 October 2007, by [section 294](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370741) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -4649,6 +4692,7 @@ provided that paragraphs (a) to (cb) shall not apply to the notification of any 
 - Section 53(1)(cb): amended, on 1 April 1991, by section 5(6) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 53(1) proviso: amended (with effect on 17 March 1988), on 24 March 1988, by [section 2(5)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
 - Section 53(2): added, on 13 March 1992, by section 9 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 53(2): amended, on 2 June 2016, by [section 194(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516248) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4756,7 +4800,7 @@ and the Commissioner shall grant the application from the beginning of such taxa
 - (a) that member or the representative member of that group of companies notifies the Commissioner of that cessation pursuant to [section 53(1)(d)](#DLM84846); or
 - (b) the Commissioner is otherwise satisfied that any member of a group of companies has ceased to be so eligible,—
 
-the Commissioner shall, by notice in writing given to that member or that representative member, terminate that membership from such date as may be specified in the notice.
+the Commissioner shall, by notice given to that member or that representative member, terminate that membership from such date as may be specified in the notice.
 
 (6) For the purposes of this Act, any notice served in accordance with this Act, which is addressed to the representative member of any group of companies shall be deemed to be served on that representative member and on all members of that group of companies.
 
@@ -4802,6 +4846,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 - Section 55(4)(d): amended, on 18 December 2006, by [section 218(6)(a)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4AA): repealed, on 18 December 2006, by [section 218(7)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401657) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 55(4A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 110(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71247) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 55(5): amended, on 2 June 2016, by [section 195](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516249) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 55(5)(a): substituted, on 23 September 1997, by [section 115](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412960) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 55(7): amended, on 1 January 2005, by [section 164(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232960) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 55(7)(b): amended, on 1 October 2007, by [section 295](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370742) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -4830,11 +4875,11 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 #### 56 Branches and divisions
 
-(1) Where a taxable activity is carried on by any registered person in branches or divisions, that registered person may apply in writing to the Commissioner for any such branch or division to be registered as a separate registered person for the purposes of this Act.
+(1) Where a taxable activity is carried on by any registered person in branches or divisions, that registered person may apply to the Commissioner for any such branch or division to be registered as a separate registered person for the purposes of this Act.
 
 (2) The Commissioner shall, upon application made pursuant to subsection (1), register any branch or division as a separate registered person if each such branch or division maintains an independent system of accounting and can be separately identified by reference to the nature of the activities carried on or the location of the branch or division, and where any such branch or division is so separately registered, any taxable activity carried on by that branch or division shall, to that extent, be deemed not to be carried on by the registered person first mentioned in subsection (1).
 
-(3) The registered person first mentioned in subsection (1) may, at any time, apply in writing to the Commissioner for any branch or division separately registered under subsection (2) to cease to be so registered, and the Commissioner shall cancel that separate registration with effect from the last day of the taxable period of the branch or division during which that application was made, and any taxable activity carried on by that branch or division shall thereafter, to that extent, be deemed to be carried on by the registered person first mentioned in subsection (1).
+(3) The registered person first mentioned in subsection (1) may, at any time, apply to the Commissioner for any branch or division separately registered under subsection (2) to cease to be so registered, and the Commissioner shall cancel that separate registration with effect from the last day of the taxable period of the branch or division during which that application was made, and any taxable activity carried on by that branch or division shall thereafter, to that extent, be deemed to be carried on by the registered person first mentioned in subsection (1).
 
 (4) The Commissioner shall cancel the separate registration of any branch or division on the cancellation of the registration of the registered person first mentioned in subsection (1).
 
@@ -4844,6 +4889,8 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 <details><summary>Amendment history</summary>
 
+- Section 56(1): amended, on 2 June 2016, by [section 196(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516250) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 56(3): amended, on 2 June 2016, by [section 196(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516250) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 56(6): amended, on 1 October 2007, by section 296(1) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 56(6): amended, on 1 April 1991, by section 5(8) of the Goods and Services Tax Amendment Act 1991 (1991 No 11).
 - Section 56(6): amended (with effect on 17 March 1988), on 24 March 1988, by [section 2(7)(b)](../1988/15-goods-and-services-tax-amendment-act-no-2-1988.md#DLM128766) of the Goods and Services Tax Amendment Act (No 2) 1988 (1988 No 15).
@@ -4891,7 +4938,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 (3A) When an individual member dies, the member's estate is severally liable in due course of administration for tax payable by the unincorporated body to the extent that it remains unpaid, whether or not the individual was a member on the date of their death.
 
-(3B) For the purpose of subsections (3) and (3A), a member does not stop being a member of the unincorporated body until the date on which the Commissioner receives written notice of a change in membership of the body.
+(3B) For the purpose of subsections (3) and (3A), a member does not stop being a member of the unincorporated body until the date on which the Commissioner is notified of a change in membership of the body.
 
 (4) For the purposes of this Act, any notice served in accordance with this Act which is addressed to an unincorporated body by the name in which it is registered pursuant to this Act, shall be deemed to be served on that body and on all members of that body.
 
@@ -4914,6 +4961,7 @@ provided that if it is done by any official or committee member, referred to in 
 - Section 57(3): substituted, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3A): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(3B): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 57(3B): amended, on 2 June 2016, by [section 197](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516251) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 57(4): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 57(6): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 111(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71249) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -4947,7 +4995,7 @@ provided that if it is done by any official or committee member, referred to in 
 
 (2) Where a mortgagee is in possession of any land or other property previously mortgaged by the mortgagor, being a registered person, the Commissioner may, from the date on which the mortgagee took possession of that land or other property, until such time as the mortgagee ceases to be in possession of that land or other property, deem the mortgagee, in any case where and to the extent that the mortgagee carries on any taxable activity of the mortgagor, to be a registered person.
 
-(3) Any person who becomes a specified agent, or who as a mortgagee in possession carries on any taxable activity of the mortgagor, shall, within 21 days of becoming a specified agent or commencing that taxable activity of the mortgagor, inform the Commissioner in writing of that fact and of the date of the death or of the liquidation or receivership or bankruptcy or mortgagee taking possession of any land or other property previously mortgaged by the mortgagor, or of the nature of the incapacity and the date on which it began.
+(3) Any person who becomes a specified agent, or who as a mortgagee in possession carries on any taxable activity of the mortgagor, shall, within 21 days of becoming a specified agent or commencing that taxable activity of the mortgagor, notify the Commissioner of that fact and of the date of the death or of the liquidation or receivership or bankruptcy or mortgagee taking possession of any land or other property previously mortgaged by the mortgagor, or of the nature of the incapacity and the date on which it began.
 
 <details><summary>Amendment history</summary>
 
@@ -4959,6 +5007,7 @@ provided that if it is done by any official or committee member, referred to in 
 - Section 58(1C): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 58(1C): amended, on 25 November 2003 (applying to deductions relating to supplies made in taxable periods beginning on or after 1 April 2002), by [section 166(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232963) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 58(1D): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 112(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71250) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 58(3): amended, on 2 June 2016, by [section 198](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516252) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 58(3): amended, on 14 December 1992, by section 11(2) of the Goods and Services Tax Amendment Act (No 2) 1992 (1992 No 116).
 
 </details>
@@ -4983,7 +5032,7 @@ provided that if it is done by any official or committee member, referred to in 
 
 provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue a tax invoice or a credit note or a debit note in relation to that supply as if that agent had made a taxable supply, and to the extent that that tax invoice or credit note or debit note relates to that supply, that principal shall not also issue, as the case may be, a tax invoice or a credit note or a debit note.
 
-(1B) Despite subsection (1), when a principal and their agent agree in writing, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply is treated for the purposes of the Act as 2 separate supplies, being—
+(1B) Despite subsection (1), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply is treated for the purposes of the Act as 2 separate supplies, being—
 
 - (a) a supply of goods and services from the principal to the agent; and
 - (b) a supply of those goods and services from the agent to the recipient, treating the agent as if they were the principal for the purpose of the supply.
@@ -5023,6 +5072,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 - Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(1B): inserted, on 17 July 2013, by [section 143](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166144) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 60(1B): amended, on 2 June 2016, by [section 199](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516253) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -5045,7 +5095,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 
 (3) If person C pays the full consideration for the supply, the supply is treated as a supply from person A to person C and the existence of person B is ignored.
 
-(4) If person B and person C each pay part of the consideration for the supply, the supply is treated as a supply from person A to person B. However, person B and person C may agree in writing that the supply is to be treated as a supply made to person C, but no such agreement can be made if person B has claimed input tax in relation to the supply.
+(4) If person B and person C each pay part of the consideration for the supply, the supply is treated as a supply from person A to person B. However, person B and person C may agree, recording their agreement in a document, that the supply is to be treated as a supply made to person C, but no such agreement can be made if person B has claimed input tax in relation to the supply.
 
 (5) *\[Repealed\]*
 
@@ -5056,6 +5106,7 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 <details><summary>Amendment history</summary>
 
 - Section 60B: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 20(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123475) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 60B(4): amended, on 2 June 2016, by [section 200](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516254) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60B(5): repealed (with effect on 1 April 2011), on 2 November 2012, by [section 224(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986030) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 60B(6): amended (with effect on 1 April 2011), on 2 November 2012, by [section 224(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986030) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -5352,15 +5403,15 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 (4) This section shall not require the retention of any records—
 
-- (a) in respect of which the Commissioner has given notice in writing that retention is not required:
+- (a) in respect of which the Commissioner has given notice that retention is not required:
 - (b) of a company which has been liquidated.
 
-(5) The Commissioner may, by notice in writing given before the expiry of the 7-year retention period specified in subsection (3), require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
+(5) The Commissioner may, by notice given before the expiry of the 7-year retention period specified in subsection (3), require a registered person to retain the records specified in that subsection for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
 - (a) the affairs of the registered person are or have been under audit or investigation by the Commissioner; or
 - (b) the Commissioner intends to conduct such an audit or investigation before the expiry of the retention period as so extended, or is actively considering any such audit or investigation.
 
-(6) The Commissioner may, upon application in writing by a registered person or another person, authorise for the purposes of subsection (3BA),—
+(6) The Commissioner may, upon application by a registered person or another person, authorise for the purposes of subsection (3BA),—
 
 - (a) a registered person to keep and retain a record or a type of record—
   - (i) in a language other than English:
@@ -5390,10 +5441,35 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 - Section 75(3D): amended (with effect on 1 April 2011), on 2 November 2012, by [section 225(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505231) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by [section 225(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505231) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 75(4)(a): amended, on 2 June 2016, by [section 201(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)(b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 9](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333521) of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
+- Section 75(5): amended, on 2 June 2016, by [section 201(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(6): inserted (with effect on 2 November 2012), on 17 July 2013, by [section 144(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 75(6): amended, on 2 June 2016, by [section 201(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(7): inserted (with effect on 2 November 2012), on 17 July 2013, by [section 144(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166145) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+
+</details>
+
+<a id="DLM6867711"></a>
+
+#### 75B General rules for giving information or communicating matters
+
+(1) [Sections 14 to 14G](../1994/166-tax-administration-act-1994.md#DLM350156) of the Tax Administration Act 1994 apply for the purposes of this Act, unless the context requires otherwise, when a person gives information to, or communicates with, another person by—
+
+- (a) asking or requesting:
+- (b) informing:
+- (c) applying:
+- (d) notifying:
+- (e) formally notifying.
+
+(2) [Section 14E](../1994/166-tax-administration-act-1994.md#DLM6866173) of that Act describes the ways in which specific provisions may override the general rules.
+
+(3) [Sections 14F](../1994/166-tax-administration-act-1994.md#DLM6866174) and [14G](../1994/166-tax-administration-act-1994.md#DLM6866175) of that Act set out the options available for communicating by personal delivery, post, fax, or electronic means.
+
+<details><summary>Amendment history</summary>
+
+- Section 75B: inserted, on 2 June 2016, by [section 202](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516256) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5622,7 +5698,7 @@ provided further that this subsection shall not apply to any fee, charge, or oth
 
 (4) Every person, whether registered or not, who is required to make a return pursuant to [section 16(4)](#DLM83422) in respect of any period in which a new rate of tax comes into force shall (except where the new rate comes into force on the first day of that period) furnish a return in 2 parts in accordance with this section, as if the period for which the return is required to be made were a taxable period.
 
-(5) Any registered person who, pursuant to a determination of the Commissioner under [section 15E](#DLM83421), has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon written notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
+(5) Any registered person who, pursuant to a determination of the Commissioner under [section 15E](#DLM83421), has a taxable period that ends within 7 days before or after the day immediately preceding the date on which a new rate of tax comes into force may, upon notification to the Commissioner, disregard that determination in relation to the 2 taxable periods that, but for that determination, would have—
 
 - (a) ended with the day immediately preceding the date on which the new rate comes into force; or
 - (b) commenced with the day on which the new tax rate comes into force;—
@@ -5638,6 +5714,7 @@ and where a person so notifies the Commissioner, that person shall accordingly f
 - Section 78A(1): amended, on 23 March 1989, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
 - Section 78A(4): amended, on 31 March 2007 (applying for taxable periods ending on or after 31 March 2007), by [section 297(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 78A(5): added, on 23 March 1989, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/13-finance-act-1989.md) of the Finance Act 1989 (1989 No 13).
+- Section 78A(5): amended, on 2 June 2016, by [section 203](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516258) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 78A(5): amended, on 1 April 2008, by [section 297(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370744) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -5792,7 +5869,7 @@ that registered person shall, in the taxable period in which the debit note or c
 - (b) any registered person (being a recipient) has made an adjustment pursuant to [section 78B](#DLM85512) in respect of any qualifying supply received by that person; and
 - (c) that registered person has subsequently, in respect of any qualifying supply,—
   - (i) been issued with a debit note or credit note; or
-  - (ii) received written or other notice, or otherwise knows that any tax invoice held is incorrect,—
+  - (ii) received notice, or otherwise knows that any tax invoice held is incorrect,—
 
   for which payment has not been made as at the time of the receipt of that debit note or credit note, or other notice, or knowledge,—
 
@@ -5816,6 +5893,7 @@ that registered person shall, in the taxable period in which the debit note or c
 <details><summary>Amendment history</summary>
 
 - Section 78BA: inserted (with effect on 1 July 1989), on 19 December 1989, by section 17(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
+- Section 78BA(2)(c)(ii): amended, on 2 June 2016, by [section 204](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516259) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5879,7 +5957,7 @@ Except as otherwise expressly provided in any enactment, the repeal or amendment
 
 Where—
 
-- (a) a supplier and a recipient have agreed in writing that a supply is the supply of a going concern, and the supplier has accordingly treated the supply as being chargeable with tax at the rate of 0% under [section 11(1)(m)](#DLM82734); and
+- (a) a supplier and a recipient agreed, having recorded their agreement in a document, that a supply is the supply of a going concern, and the supplier has accordingly treated the supply as being chargeable with tax at the rate of 0% under [section 11(1)(m)](#DLM82734); and
 - (b) the contract or agreement for the supply contains no provision for an increase to the agreed price arising in the event that the supply is not a supply that comes within the provisions of [section 11(1)(m)](#DLM82734), or does not otherwise contemplate or provide for the consequences if tax is not chargeable at the rate of 0%; and
 - (c) the supply does not come within the provisions of [section 11(1)(m)](#DLM82734),—
 
@@ -5888,6 +5966,7 @@ the supplier may increase the consideration for the supply by an amount equal to
 <details><summary>Amendment history</summary>
 
 - Section 78E: substituted, on 12 December 1995 (applying with respect to supplies made under a contract or agreement entered into on or after 10 April 1995), by [section 6(1)](../1995/75-goods-and-services-tax-amendment-act-no-2-1995.md#DLM371280) of the Goods and Services Tax Amendment Act (No 2) 1995 (1995 No 75).
+- Section 78E(a): amended, on 2 June 2016, by [section 205](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516260) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 78E(a): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 78E(b): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 78E(c): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 119(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71266) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -5900,7 +5979,7 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 (1) This section applies in relation to a supply that wholly or partly consists of land.
 
-(2) At or before settlement of the transaction relating to the supply, the recipient is required to provide a statement in writing to the supplier as to whether, at the date of settlement,—
+(2) At or before settlement of the transaction relating to the supply, the recipient is required to notify the supplier as to whether, at the date of settlement,—
 
 - (a) they are, or expect to be, a registered person; and
 - (b) they are acquiring the goods with the intention of using them for making taxable supplies; and
@@ -5910,14 +5989,14 @@ the supplier may increase the consideration for the supply by an amount equal to
 
 (3) The supplier may rely on the information provided as required by subsection (2) in determining the tax treatment of the supply.
 
-(4) For the purposes of [section 5(2)](#DLM81877), the statement referred to in subsection (2) must be provided to the second person referred to in section 5(2).
+(4) For the purposes of [section 5(2)](#DLM81877), the notice referred to in subsection (2) must be provided to the second person referred to in section 5(2).
 
 (5) For the purposes of [section 60B](#DLM3645112) and a contract for a supply that wholly or partly consists of land, when the person who enters the contract (**person B**) nominates another person (**person C**) to receive the supply, the requirements of subsection (2) are met if—
 
 - (a) person B provides the required information as it relates to their expectation of the circumstances of person C:
 - (b) person C provides the required information.
 
-(6) When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the requirements of subsection (2) are met if the agent provides a statement in writing to the supplier as to whether, at the date of settlement, the principal as recipient—
+(6) When a supply is made to a person who is, for the purposes of the supply, an agent acting on behalf of an undisclosed principal, the requirements of subsection (2) are met if the agent notifies the supplier as to whether, at the date of settlement, the principal as recipient—
 
 - (a) is, or expects to be, a registered person; and
 - (b) is acquiring the goods or services with the intention of using them for making taxable supplies; and
@@ -5928,10 +6007,13 @@ the supplier may increase the consideration for the supply by an amount equal to
 <details><summary>Amendment history</summary>
 
 - Section 78F: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 24(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123478) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 78F(2): amended, on 2 June 2016, by [section 206(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516261) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 78F(2B): inserted, on 29 August 2011, by [section 244(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819803) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 78F(3): amended (with effect on 1 April 2011), on 2 November 2012, by [section 226(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986031) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 78F(4): amended, on 2 June 2016, by [section 206(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516261) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 78F(5): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 226(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986031) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 78F(6): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 244(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819803) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 78F(6): amended, on 2 June 2016, by [section 206(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516261) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 78F(7): added (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 244(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819803) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 78F(7): amended (with effect on 1 April 2011), on 2 November 2012, by [section 226(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986031) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
@@ -6159,7 +6241,7 @@ provided that the time when that supply is made shall be determined solely by re
 
 #### 86 Alternative method of accounting for transitional supplies
 
-(1) For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to [section 19](#DLM83446) makes application in writing, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a specified supply).
+(1) For the purposes of this Act, where any registered person who is required to account for tax payable on a payments basis pursuant to [section 19](#DLM83446) makes application, the Commissioner shall direct that the provisions of this section shall apply to that registered person in respect of any supply or class of supply determined at the discretion of the Commissioner (hereafter in this section referred to as a specified supply).
 
 (2) For the purposes of this Act, in respect of any specified supply, where the Commissioner has made a determination in accordance with subsection (1),—
 
@@ -6172,6 +6254,7 @@ provided that the time when that supply is made shall be determined solely by re
 <details><summary>Amendment history</summary>
 
 - Section 86: added (with effect on 3 December 1985), on 8 August 1986, by section 38 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 86(1): amended, on 2 June 2016, by [section 207](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516262) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -6939,6 +7022,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 182–207](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824)
 
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 273–282](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392004)
 
