@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2016
+**Version as at:** 2 June 2016
 
 **Assent:** 1 November 2007
 
@@ -580,9 +580,9 @@ A person must pay the following types of income or ancillary tax under the relev
 
 - (a) qualifying company election tax under [Part H](#DLM1517125) (Taxation of certain entities):
 - (b) income tax on taxable distributions from non-complying trusts under [Part H](#DLM1517125):
-- (c) further income tax under [Part O](#DLM1518630) (Memorandum accounts):
+- (c) further income tax under [Part O](#DLM1518630) (Memorandum accounts).
 - (d) *\[Repealed\]*
-- (e) withdrawal tax under [Part R](#DLM1519723) (General collection rules).
+- (e) *\[Repealed\]*
 
 ancillary tax, further income tax, income tax, non-complying trust, pay, qualifying company election tax, taxable distribution, withdrawal tax
 
@@ -591,6 +591,7 @@ ancillary tax, further income tax, income tax, non-complying trust, pay, qualify
 <details><summary>Amendment history</summary>
 
 - Section BF 1(d): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 6(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BF 1(e): repealed, on 2 June 2016, by [section 4](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516016) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section BF 1 list of defined terms **further FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 6(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -961,19 +962,22 @@ An amount that a person derives from disposing of land is income of the person i
 - (a) the person uses the land as a landfill before disposing of the land; and
 - (b) at the time of disposal, the land is not being used as a landfill; and
 - (c) the person acquiring the land is not an associated person; and
-- (d) the person gives written notice to the Commissioner of an election that the land be subject to this section by the day that is the later of the following:
+- (d) the person notifies the Commissioner of an election that the land be subject to this section by the day that is the later of the following:
   - (i) the day that is 12 months after the day on which the person acquires the land:
   - (ii) 24 June 2006; and
 - (e) the person makes an election under paragraph (d) for all land that the person acquires and uses as a landfill; and
 - (f) any person associated with the person makes an election under paragraph (d) for all land that the associated person acquires and uses as a landfill.
 
-associated person, Commissioner, dispose
+associated person, Commissioner, dispose, notice, notify
 
 2004 No 35 s [CB 6B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CB 8(c): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 7(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section CB 8(d): amended, on 2 June 2016, by [section 5(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516017) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CB 8 list of defined terms **notice**: inserted, on 2 June 2016, by [section 5(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516017) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CB 8 list of defined terms **notify**: inserted, on 2 June 2016, by [section 5(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516017) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -1606,7 +1610,7 @@ adverse event income equalisation scheme, income, main income equalisation schem
 
 **Income from refund**
 
-(1) A person who receives a refund for a tax year under [section EK 12](#DLM1515190) (Refund if request or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
+(1) A person who receives a refund for a tax year under [section EK 12](#DLM1515190) (Refund if application or excess balance) derives for the person’s corresponding income year an amount of income calculated using the formula—
 
 refund ÷ tax rate.
 
@@ -1649,13 +1653,15 @@ transfer ÷ tax rate.
 - (a) the total deduction under [section DB 46](#DLM1513710) for the person for the period from the grant of the resource consent to the beginning of the income year:
 - (b) the total deduction for the expenditure that the person would have had under [section DB 46](#DLM1513710) for the period referred to in paragraph (a), if the period of the resource consent at the time of the grant had been 35 years.
 
-corresponding income year, environmental restoration account, income, income tax, resource consent, taxable income, tax year
+apply, corresponding income year, environmental restoration account, income, income tax, resource consent, taxable income, tax year
 
 2004 No 35 s [CB 24B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section CB 28(1): amended, on 2 June 2016, by [section 6(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516018) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CB 28(5)(a): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section CB 28 list of defined terms **apply**: inserted, on 2 June 2016, by [section 6(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516018) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -2959,13 +2965,14 @@ total tax paid − earlier reductions.
 - (a) **total tax paid** is the total amount of income tax on income of the company that the person has paid in the country or territory by the time that the person derives the dividend:
 - (b) **earlier reductions** is the total amount of reductions under this section that, by the time that the person derives the dividend, have affected other dividends derived by the person from the company.
 
-Commissioner, company, dividend, foreign company, income, income tax, New Zealand, pay
+Commissioner, company, dividend, foreign company, income, income tax, New Zealand, pay, request
 
 2004 No 35 s [CD 10C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section CD 18(3)(a): amended, on 24 February 2016, by [section 73](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391616) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 18 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3531,7 +3538,7 @@ amount, capital limitation, Commissioner, co-operative company, dividend, income
 
 (1) This section applies to a distribution by a co-operative company, or by a company (a **subsidiary**) in which the co-operative company has a voting interest of 100%, if—
 
-- (a) the distribution is made after the Commissioner has received, from the co-operative company, an election in writing to apply this section; and
+- (a) the distribution is made after the co-operative company has notified the Commissioner that they have elected to apply this section; and
 - (b) the election has not been revoked.
 
 **General rule: co-operative company distributions not dividends**
@@ -3592,12 +3599,14 @@ amount, capital limitation, Commissioner, co-operative company, dividend, income
 - (a) the co-operative company or the subsidiary, as the case may be, has given a copy of the election described in subsection (1) to the Registrar of Companies before the relevant distributions are paid; and
 - (b) for the purposes of [section 125(1)](../1993/105-companies-act-1993.md#DLM320626) of the Companies Act 1993, the co-operative company or the subsidiary, as the case may be, fixes a date in relation to members' entitlements to receive distributions before the entitlements arise, and that date is within the year or period to which the distributions relate.
 
-Commissioner, company, co-operative company, dividend, limited non-transaction shares, projected transaction shareholding, resident in New Zealand, share, trading stock, trading transactions, transaction shares
+Commissioner, company, co-operative company, dividend, limited non-transaction shares, notify, projected transaction shareholding, resident in New Zealand, share, trading stock, trading transactions, transaction shares
 
 <details><summary>Amendment history</summary>
 
 - Section CD 34B: inserted (with effect on 1 April 2010), on 7 September 2010, by [section 9](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546313) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section CD 34B(1)(a): replaced, on 2 June 2016, by [section 7(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516019) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CD 34B(8)(a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section CD 34B list of defined terms **notify**: inserted, on 2 June 2016, by [section 7(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516019) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3860,7 +3869,7 @@ accounting period, amount, amount of tax, CFC, Commissioner, company, dividend, 
 - (a) the imputation credit account of the company; or
 - (b) if the shareholder is an imputation credit account (ICA) company or foreign dividend payment account (FDPA) company, the imputation credit account or FDP account of the shareholder.
 
-assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, notice, NRWT, NRWT rules, RWT, RWT rules, shareholder
+assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP penalty tax, FDP rules, FDPA company, ICA company, imputation credit, imputation credit account, imputation rules, income tax, notice, notify, NRWT, NRWT rules, RWT, RWT rules, shareholder
 
 2004 No 35 s [CD 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -3872,6 +3881,7 @@ assessment, Commissioner, company, dividend, FDP, FDP account, FDP credit, FDP p
 - Section CD 40(5): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms **FDP rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms **imputation rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CD 40 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CD 40 list of defined terms **NRWT rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CD 40 list of defined terms **RWT rules**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 13(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735823) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -9793,7 +9803,7 @@ amount, charitable purpose, council-controlled organisation, exempt income, inco
   - (i) the day on which the person does not comply with the person's rules contained in the register:
   - (ii) the day of final decision.
 
-amount, business, charitable purpose, council-controlled organisation, day of final decision, exempt income, income, local authority, tax charity, trustee
+amount, business, charitable purpose, council-controlled organisation, day of final decision, exempt income, income, local authority, notify, tax charity, trustee
 
 2004 No 35 s [CW 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -9807,6 +9817,7 @@ amount, business, charitable purpose, council-controlled organisation, day of fi
 - Section CW 41(5)(c): amended (with effect on 14 April 2014), on 30 June 2014, by [section 30(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41(5)(d): inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section CW 41 list of defined terms **day of final decision**: inserted (with effect on 14 April 2014 and applying for a person for the 2014–15 and subsequent income years; and for an income year before the 2014–15 income year, but only for the first income year and subsequent income years for which the person files a return of income on the basis that subsections (1), (2), and (3) of section 30 of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 apply for the relevant income year), on 30 June 2014, by [section 30(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5735895) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section CW 41 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CW 41 list of defined terms **registered as a charitable entity**: repealed, on 1 July 2008, by [section 20(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section CW 41 list of defined terms **tax charity**: inserted, on 1 July 2008, by [section 20(3)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328050) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 
@@ -11433,9 +11444,15 @@ FBT rules, fringe benefit
 - (c) the employer, their client or customer, or a member of the public requests the services; and
 - (d) except when paragraph (b)(iv) applies, the services are required to be performed between the hours of 6.00 pm and 6.00 am on days other than a Saturday, Sunday, or statutory public holiday, and at any time on other days.
 
-business, emergency call, employee, employer, employment, local authority, public authority
+business, emergency call, employee, employer, employment, local authority, public authority, request
 
 2004 No 35 s [CX 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CX 34 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1513409"></a>
 
@@ -12364,9 +12381,15 @@ amount, business, deduction, exchange variation, financial arrangement, financia
 
 (2) For the purposes of subsection (1)(b), a loan entered into on or after 29 July 1983 is treated as having been entered into before that date if an exemption of a kind referred to in that provision was authorised as a result of an application received by or posted to the government of New Zealand before 29 July 1983.
 
-amount, arrangement, debenture, exempt income, income tax, interest, local authority, money lent, New Zealand, non-resident, pay, public authority
+amount, apply, arrangement, debenture, exempt income, income tax, interest, local authority, money lent, New Zealand, non-resident, pay, public authority
 
 2004 No 35 s [CZ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section CZ 5 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1513508"></a>
 
@@ -12917,13 +12940,13 @@ associated person, employee, employer, exempt income, fringe benefit, income, PA
 
 - (a) in or before the current year, derives for buildings or land (the **affected property**), all of which is revenue account property,—
   - (i) insurance or compensation, if a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011 damages the land and damages each building, or the neighbourhood of the building, causing the building to be useless for the purpose of deriving income and consequently to be demolished or abandoned for later demolition:
-  - (ii) an amount from a purchase by the Crown from the person under [section 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), or [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011; and
+  - (ii) an amount from a purchase by the Crown from the person under [section 91](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579325), [103](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579328), or [104](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579329) of the Greater Christchurch Regeneration Act 2016; and
 - (b) in the absence of this section, would have in or before the current year a total amount of income (the **insurance income**) under [sections CB 6](#DLM1512414), [CB 7](#DLM1512416), [CB 12](#DLM1512433), [CB 13](#DLM1512435), and [CG 6](#DLM1512840) (which relate to income from certain disposals of land and from compensation for trading stock) from the consideration, compensation, or insurance for the affected property that exceeds the total amount of deductions under [sections DB 23](#DLM1513625) and [DB 27](#DLM1513637) (which relate to deductions for the cost or value of land) for the affected property; and
 - (c) plans, in the current year, to acquire property (the **replacement property**)—
   - (i) replacing affected property; and
   - (ii) meeting the requirements of subsection (4); and
   - (iii) having a cost exceeding the total amount of deductions under [sections DB 23](#DLM1513625) and [DB 27](#DLM1513637) for the affected property; and
-- (d) gives written notice to the Commissioner under subsection (6) in relation to the affected property.
+- (d) notifies the Commissioner under subsection (6) in relation to the affected property.
 
 **Suspended recovery income**
 
@@ -12955,7 +12978,7 @@ associated person, employee, employer, exempt income, fringe benefit, income, PA
 
 **Notice of election for affected property**
 
-(6) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance for affected property must give written notice to the Commissioner—
+(6) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance for affected property must notify the Commissioner—
 
 - (a) by the later of 31 January 2012 and the date on which the return of income is filed for the earliest income year (the **estimate year**) in which the amount of the insurance for the affected property can be reasonably estimated; and
 - (b) if the current year is after the estimate year,—
@@ -12975,22 +12998,25 @@ associated person, employee, employer, exempt income, fringe benefit, income, PA
 
 (8) This section overrides [section CG 6](#DLM1512840).
 
-amount, deduction, income, income year, notice, return of income
+amount, deduction, income, income year, notice, notify, return of income
 
 <details><summary>Amendment history</summary>
 
 - Section CZ 25: inserted (with effect on 4 September 2010), on 2 November 2012, by [section 19](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505101) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section CZ 25(1): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)(a)(i): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(a)(ii): amended (with effect on 19 April 2016), on 2 June 2016, by [section 10(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516020) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 25(1)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
-- Section CZ 25(1)(a)(ii): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)(b): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 28(5)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(1)(c): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 28(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(1)(d): amended, on 2 June 2016, by [section 10(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516020) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 25(2): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(7)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(3)(a): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 28(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(4)(a): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(9)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(5) heading: amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(10)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 25(5)(a): amended (with effect on 4 September 2010), on 27 February 2014, by [section 28(11)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603800) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 25(6): amended, on 2 June 2016, by [section 10(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516020) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section CZ 25 list of defined terms **notify**: inserted, on 2 June 2016, by [section 10(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516020) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12998,7 +13024,7 @@ amount, deduction, income, income year, notice, return of income
 
 #### CZ 26 Land and buildings affected by Canterbury earthquakes—sections CB 9 to CB 11 and CB 14 overridden for Crown purchases
 
-[Sections CB 9 to CB 11](#DLM1512421) and [CB 14](#DLM1512437) (which relate to disposals within 10 years of acquisition) do not apply to a person and land or buildings purchased by the Crown from the person under [section 53(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), [54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), or [55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011.
+[Sections CB 9 to CB 11](#DLM1512421) and [CB 14](#DLM1512437) (which relate to disposals within 10 years of acquisition) do not apply to a person and land or buildings purchased by the Crown from the person under [section 91](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579325), [103](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579328), or [104](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579329) of the Greater Christchurch Regeneration Act 2016.
 
 land
 
@@ -13006,6 +13032,7 @@ land
 
 - Section CZ 26: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 29(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603801) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section CZ 26 heading: amended, on 27 February 2014, by [section 29(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603801) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section CZ 26: amended (with effect on 19 April 2016), on 2 June 2016, by [section 11](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6839200) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section CZ 26: amended, on 27 February 2014, by [section 29(3)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603801) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 
 </details>
@@ -20163,7 +20190,7 @@ amount, capital limitation, deduction, deposit, general limitation, general perm
 
 (3) A person is allowed a deduction for an income year of the amount set out in [section EK 8](#DLM1515178) (Deduction for transfer) if in an income year the person receives—
 
-- (a) a transfer under [section EK 15](#DLM1515200) (Transfer on request) that is treated under section EK 15(3) as being a payment by the person:
+- (a) a transfer under [section EK 15](#DLM1515200) (Transfer on application) that is treated under section EK 15(3) as being a payment by the person:
 - (b) a transfer under [section EK 16(3)(b)](#DLM1515202) (Transfer on death, bankruptcy, or liquidation):
 - (c) a transfer under [section EK 19](#DLM1515208) (Environmental restoration account of amalgamating company).
 
@@ -20175,9 +20202,16 @@ amount, capital limitation, deduction, deposit, general limitation, general perm
 
 (5) This section supplements the general permission and overrides the capital limitation. The other general limitations still apply.
 
-capital limitation, deduction, general limitation, general permission, income year, pay, supplement
+apply, capital limitation, deduction, general limitation, general permission, income year, pay, supplement
 
 2004 No 35 s [DQ 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section DQ 4(3)(a): amended, on 2 June 2016, by [section 12(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516021) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section DQ 4 list of defined terms **apply**: inserted, on 2 June 2016, by [section 12(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516021) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514012"></a>
 
@@ -24633,7 +24667,7 @@ specified livestock
 
 (5) Restrictions apply to the use of valuation methods, as described in [sections EC 8 to EC 10](#DLM1514359).
 
-**Exception to subsection (2): express written notice required in certain cases**
+**Exception to subsection (2): express notice required in certain cases**
 
 (6) Subsection (2) does not apply to the extent to which an election requires a notice under [section EC 11](#DLM1514365).
 
@@ -24646,6 +24680,7 @@ Commissioner, cost price, herd scheme, income year, national standard cost schem
 - Section EC 7(5) heading: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7(5): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7(6) heading: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 7(6) heading: amended, on 2 June 2016, by [section 13](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516022) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EC 7(6): inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 7 list of defined terms **notice**: inserted (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 40(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165947) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
@@ -24692,7 +24727,7 @@ last year’s class amount + associated class transfers.
 
 (6) A person who values livestock of a particular type under the herd scheme must value all male breeding stock of that type under the herd scheme in an income year if, in the income year, they also value any livestock of that type under the national standard cost scheme or under the cost price method.
 
-amount, class, class closing animal balance, cost price, herd scheme, income year, national standard cost scheme
+amount, class, class closing animal balance, cost price, herd scheme, income year, national standard cost scheme, notice
 
 <details><summary>Amendment history</summary>
 
@@ -24707,6 +24742,7 @@ amount, class, class closing animal balance, cost price, herd scheme, income yea
 - Section EC 8(6): inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 8 list of defined terms **amount**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section EC 8 list of defined terms **class closing animal balance**: inserted (with effect on 28 March 2012), on 17 July 2013, by [section 41(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5165948) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EC 8 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -24737,9 +24773,15 @@ amount, class, class closing animal balance, cost price, herd scheme, income yea
 
 (5) The national standard cost scheme is not available to a person to value specified livestock in an income year if a determination made under [section EC 24](#DLM1514402) precludes the use of the national standard cost scheme for the livestock.
 
-Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, specified livestock, type
+Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, notice, profit-sharing arrangement, specified livestock, type
 
 2004 No 35 s [EC 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EC 9 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514363"></a>
 
@@ -24768,9 +24810,15 @@ Commissioner, cost price, income year, lease, long-term bailment, national stand
 
 (5) The cost price method is not available to a person to value a type of specified livestock in an income year if they have made specified livestock available to another person under a profit-sharing arrangement and, in the income year, the other person, or another person has also made livestock of the type available under the profit-sharing arrangement, values any livestock of the type under the national standard cost scheme.
 
-associated person, Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, profit-sharing arrangement, short-term bailment, specified livestock, type
+associated person, Commissioner, cost price, income year, lease, long-term bailment, national standard cost scheme, notice, profit-sharing arrangement, short-term bailment, specified livestock, type
 
 2004 No 35 s [EC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EC 10 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514365"></a>
 
@@ -25741,17 +25789,19 @@ bloodstock
 
 **Application to Commissioner**
 
-(4) The application must be made in writing with the supporting information that the Commissioner requires within 1 month after the day on which the bloodstock is first prepared for racing by the bloodstock owner or the day on which it is first raced by the bloodstock owner, whichever is earlier.
+(4) The application must be made with the supporting information that the Commissioner requires within 1 month after the day on which the bloodstock is first prepared for racing by the bloodstock owner or the day on which it is first raced by the bloodstock owner, whichever is earlier.
 
-bloodstock, business, Commissioner, income year
+apply, bloodstock, business, Commissioner, income year
 
 2004 No 35 s [EC 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section 46(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 46(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 46(3): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 46(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 46(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 46(3): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 46(4): amended, on 2 June 2016, by [section 14(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516023) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EC 46 list of defined terms **apply**: inserted, on 2 June 2016, by [section 14(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516023) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -25773,8 +25823,8 @@ bloodstock, business
 
 <details><summary>Amendment history</summary>
 
-- Section 47(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section 47(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 47(1): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 47(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
 
@@ -25826,9 +25876,9 @@ gross proceeds − value of breeding stock.
 
 **Application to Commissioner**
 
-(8) An application under subsection (2) must be made in writing within the relevant time limits described in subsections (6) and (7). The application must relate only to replacement breeding stock acquired before the application is made.
+(8) An application under subsection (2) must be made within the relevant time limits described in subsections (6) and (7). The application must relate only to replacement breeding stock acquired before the application is made.
 
-amount, bloodstock, business, Commissioner, income, income year, pay
+amount, apply, bloodstock, business, Commissioner, income, income year, pay
 
 2004 No 35 s [EC 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -25839,7 +25889,9 @@ amount, bloodstock, business, Commissioner, income, income year, pay
 - Section EC 48(1)(b)(i): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EC 48(1)(b)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EC 48(2): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 48(8): amended, on 2 June 2016, by [section 15(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516024) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EC 48(8): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section EC 48 list of defined terms **apply**: inserted, on 2 June 2016, by [section 15(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516024) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -29272,8 +29324,8 @@ Commissioner, deduction, income year, pay
 
 (4) The election applies to all the person’s foreign source income and foreign expenditure to which subsection (1) applies, except for—
 
-- (a) income or expenditure under the financial arrangements rules, unless the Commissioner agrees in writing; or
-- (b) dividends, unless the Commissioner agrees in writing and the person is not a company; or
+- (a) income or expenditure under the financial arrangements rules, unless the Commissioner notifies the person that the election can apply; or
+- (b) dividends, unless the Commissioner notifies the person that the election can apply and the person is not a company; or
 - (c) attributed controlled foreign company (CFC) income; or
 - (d) foreign investment fund (FIF) income or income derived from an attributing interest; or
 - (e) in the case of foreign expenditure, foreign expenditure that would be allowed as a deduction if the only income of the person were income to which paragraphs (a) to (d) apply.
@@ -29286,7 +29338,7 @@ Commissioner, deduction, income year, pay
 
 (6) An election made by a person under subsection (2) applies for the income year referred to in subsection (1)(c) and all later income years, unless—
 
-- (a) the Commissioner agrees in writing to allow the person to revoke the election; or
+- (a) the person seeks the Commissioner’s agreement to revoke the election, and the Commissioner notifies them that they may revoke the election; or
 - (b) the person’s net income for the relevant income year would be more than $100,000 if their only income in the income year were foreign source income.
 
 **Net income of more than $100,000**
@@ -29324,15 +29376,19 @@ Commissioner, deduction, income year, pay
 
 **foreign source income** means income that does not have a source in New Zealand and that is not exempt income.
 
-annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income tax, income year, net income, pay, resident in New Zealand, return of income, source in New Zealand, tax year
+annual income tax balance date, assessable income, attributed CFC income, attributing interest, Commissioner, company, deduction, dividend, exempt income, FIF income, financial arrangements rules, foreign expenditure, foreign source income, income, income tax, income year, net income, notify, pay, resident in New Zealand, return of income, source in New Zealand, tax year
 
 2004 No 35 s [EG 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EG 1(4)(a): amended, on 2 June 2016, by [section 16(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516025) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EG 1(4)(b): amended, on 2 June 2016, by [section 16(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516025) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EG 1(6): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 30 June 2014, by [section 69(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736057) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EG 1(6)(a): replaced, on 2 June 2016, by [section 16(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516025) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EG 1(10) **foreign source income**: amended, on 21 December 2010, by [section 55(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section EG 1 list of defined terms **derived from New Zealand**: repealed, on 21 December 2010, by [section 55(2)(a)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section EG 1 list of defined terms **notify**: inserted, on 2 June 2016, by [section 16(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516025) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EG 1 list of defined terms **source in New Zealand**: inserted, on 21 December 2010, by [section 55(2)(b)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -29683,17 +29739,24 @@ income, income year, person
 
 (2) An application for a refund must—
 
-- (a) be in writing; and
+- (a) *\[Repealed\]*
 - (b) state the grounds on which it is made; and
 - (c) state the amount applied for.
 
-amount, Commissioner, liquidation, main income equalisation account, person, trustee
+amount, apply, Commissioner, liquidation, main income equalisation account, person, trustee
 
 2004 No 35 s [EH 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EH 12(2)(a): repealed, on 2 June 2016, by [section 17(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516026) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 12 list of defined terms **apply**: inserted, on 2 June 2016, by [section 17(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516026) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1514848"></a>
 
-#### EH 13 Refund on request
+#### EH 13 Refund on application
 
 **When this section applies**
 
@@ -29703,13 +29766,20 @@ amount, Commissioner, liquidation, main income equalisation account, person, tru
 
 (2) The Commissioner must refund to the person the amount applied for, to the extent to which it can be made up of 1 or more deposits that have been in the person’s main income equalisation account for at least 1 year before the date the deposit ends. [Section EH 28](#DLM1514879) overrides this subsection.
 
-amount, Commissioner, date the deposit ends, deposit, main income equalisation account, person, year
+amount, apply, Commissioner, date the deposit ends, deposit, main income equalisation account, person, year
 
 2004 No 35 s [EH 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EH 13 heading: amended, on 2 June 2016, by [section 18(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516027) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 13 list of defined terms **apply**: inserted, on 2 June 2016, by [section 18(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516027) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1514850"></a>
 
-#### EH 14 Income when refund given on request
+#### EH 14 Income when refund given on application
 
 **Year of income**
 
@@ -29726,9 +29796,16 @@ amount, Commissioner, date the deposit ends, deposit, main income equalisation a
 
 (3) The refund is income, under [section CB 27](#DLM1512476), and is allocated to the income year to which the specified period or the longer period relates.
 
-accounting year, Commissioner, income, income year, person, specified period
+accounting year, apply, Commissioner, income, income year, person, specified period
 
 2004 No 35 s [EH 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 14 heading: amended, on 2 June 2016, by [section 19(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516028) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 14 list of defined terms **apply**: inserted, on 2 June 2016, by [section 19(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516028) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514852"></a>
 
@@ -29757,9 +29834,15 @@ accounting year, Commissioner, income, income year, person, specified period
 
 (4) If the Commissioner is satisfied that the person will use the refund for 1 or more of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account. [Section EH 28](#DLM1514879) overrides this subsection.
 
-amount, business, Commissioner, date the deposit ends, deposit, fishing business, main income equalisation account, person, self-assessed adverse event
+amount, apply, business, Commissioner, date the deposit ends, deposit, fishing business, main income equalisation account, person, self-assessed adverse event
 
 2004 No 35 s [EH 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 15 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514854"></a>
 
@@ -29780,9 +29863,15 @@ amount, business, Commissioner, date the deposit ends, deposit, fishing business
 
 (3) The refund is income, under [section CB 27](#DLM1512476), and is allocated to the income year to which the specified period or the longer period relates.
 
-accounting year, Commissioner, income, income year, person, specified period
+accounting year, apply, Commissioner, income, income year, person, specified period
 
 2004 No 35 s [EH 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 16 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514856"></a>
 
@@ -30216,9 +30305,15 @@ In the main income equalisation scheme,—
 - (a) the period of 6 months after the end of the accounting year that corresponds to the tax year; and
 - (b) the period from the end of the accounting year that corresponds to the tax year to the date 1 month after the date by which the person must, under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, file their return of income for the accounting year that corresponds to the tax year.
 
-accounting year, business, Commissioner, date the deposit ends, deposit, fishing business, interest, liquidation, main deposit, main income equalisation account, main income equalisation scheme, pay, person, return of income, specified period, tax year, year
+accounting year, apply, business, Commissioner, date the deposit ends, deposit, fishing business, interest, liquidation, main deposit, main income equalisation account, main income equalisation scheme, pay, person, return of income, specified period, tax year, year
 
 2004 No 35 s [EH 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 36 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Adverse event income equalisation scheme
 
@@ -30428,17 +30523,24 @@ excluded income
 
 (2) An application for a refund must—
 
-- (a) be in writing; and
+- (a) *\[Repealed\]*
 - (b) state the grounds on which it is made; and
 - (c) state the amount applied for.
 
-adverse event income equalisation account, amount, Commissioner, liquidation, person, trustee
+adverse event income equalisation account, amount, apply, Commissioner, liquidation, person, trustee
 
 2004 No 35 s [EH 45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EH 44(2)(a): repealed, on 2 June 2016, by [section 20(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516029) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 44 list of defined terms **apply**: inserted, on 2 June 2016, by [section 20(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516029) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1514940"></a>
 
-#### EH 45 Refund on request
+#### EH 45 Refund on application
 
 **When this section applies**
 
@@ -30448,19 +30550,33 @@ adverse event income equalisation account, amount, Commissioner, liquidation, pe
 
 (2) The Commissioner must refund to the person the amount applied for.
 
-adverse event income equalisation account, amount, Commissioner, person
+adverse event income equalisation account, amount, apply, Commissioner, person
 
 2004 No 35 s [EH 46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EH 45 heading: amended, on 2 June 2016, by [section 21(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516030) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 45 list of defined terms **apply**: inserted, on 2 June 2016, by [section 21(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516030) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1514942"></a>
 
-#### EH 46 Income when refund given on request
+#### EH 46 Income when refund given on application
 
 A refund under [section EH 45](#DLM1514940) is income, under [section CB 27](#DLM1512476) (Income equalisation schemes), derived by the person in the income year in which the Commissioner receives the application for the refund.
 
-Commissioner, income, income year, person
+apply, Commissioner, income, income year, person
 
 2004 No 35 s [EH 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 46 heading: amended, on 2 June 2016, by [section 22(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516031) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 46 list of defined terms **apply**: inserted, on 2 June 2016, by [section 22(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516031) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1514944"></a>
 
@@ -30828,9 +30944,15 @@ In the adverse event income equalisation scheme,—
 - (a) the period of 6 months after the end of the accounting year that corresponds to the tax year; and
 - (b) the period from the end of the accounting year that corresponds to the tax year to the date 1 month after the date by which the person must, under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994, file their return of income for the accounting year that corresponds to the tax year.
 
-accounting year, adverse event deposit, adverse event income equalisation account, adverse event income equalisation scheme, Commissioner, date the deposit ends, deposit, interest, liquidation, pay, person, return of income, specified period, tax year
+accounting year, adverse event deposit, adverse event income equalisation account, adverse event income equalisation scheme, apply, Commissioner, date the deposit ends, deposit, interest, liquidation, pay, person, return of income, specified period, tax year
 
 2004 No 35 s [EH 64](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 62 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Thinning operations income equalisation scheme
 
@@ -31044,17 +31166,24 @@ excluded income
 
 (2) An application for a refund must—
 
-- (a) be in writing; and
+- (a) *\[Repealed\]*
 - (b) state the grounds on which it is made; and
 - (c) state the amount applied for.
 
-amount, Commissioner, liquidation, person, thinning operations income equalisation account
+amount, apply, Commissioner, liquidation, person, thinning operations income equalisation account
 
 2004 No 35 s [EH 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EH 70(2)(a): repealed, on 2 June 2016, by [section 23(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516032) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 70 list of defined terms **apply**: inserted, on 2 June 2016, by [section 23(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516032) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1515020"></a>
 
-#### EH 71 Refund on request
+#### EH 71 Refund on application
 
 **When this section applies**
 
@@ -31064,13 +31193,20 @@ amount, Commissioner, liquidation, person, thinning operations income equalisati
 
 (2) The Commissioner must refund to the person the amount applied for, to the extent to which it can be made up of 1 or more deposits that have been in the person’s thinning operations income equalisation account for at least 1 year before the date the deposit ends.
 
-amount, Commissioner, date the deposit ends, deposit, person, thinning operations income equalisation account, year
+amount, apply, Commissioner, date the deposit ends, deposit, person, thinning operations income equalisation account, year
 
 2004 No 35 s [EH 73](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EH 71 heading: amended, on 2 June 2016, by [section 24(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516033) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 71 list of defined terms **apply**: inserted, on 2 June 2016, by [section 24(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516033) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1515022"></a>
 
-#### EH 72 Income when refund given on request
+#### EH 72 Income when refund given on application
 
 **Year of income**
 
@@ -31087,9 +31223,16 @@ amount, Commissioner, date the deposit ends, deposit, person, thinning operation
 
 (3) The refund is income under [section CB 27](#DLM1512476) in the corresponding income year to which the specified period or the longer period relates.
 
-accounting year, Commissioner, corresponding income year, income, income year, person, specified period
+accounting year, apply, Commissioner, corresponding income year, income, income year, person, specified period
 
 2004 No 35 s [EH 74](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 72 heading: amended, on 2 June 2016, by [section 25(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516034) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EH 72 list of defined terms **apply**: inserted, on 2 June 2016, by [section 25(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516034) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515024"></a>
 
@@ -31114,12 +31257,13 @@ accounting year, Commissioner, corresponding income year, income, income year, p
 
 (4) If the Commissioner is satisfied that the person will use the refund for either or both of the purposes, the Commissioner must refund to them the amount applied for, regardless of the length of time it has been in the account.
 
-amount, business, Commissioner, date the deposit ends, deposit, forestry business, person, thinning operations income equalisation account
+amount, apply, business, Commissioner, date the deposit ends, deposit, forestry business, person, thinning operations income equalisation account
 
 2004 No 35 s [EH 75](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EH 73 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EH 73 list of defined terms **forestry business**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -31143,9 +31287,15 @@ amount, business, Commissioner, date the deposit ends, deposit, forestry busines
 
 (3) The refund is income under [section CB 27](#DLM1512476) derived in the corresponding income year to which the specified period or the longer period relates.
 
-accounting year, Commissioner, corresponding income year, income, income year, person, specified period
+accounting year, apply, Commissioner, corresponding income year, income, income year, person, specified period
 
 2004 No 35 s [EH 76](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 74 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515028"></a>
 
@@ -31247,9 +31397,15 @@ In the thinning operations income equalisation scheme,—
 
 **thinning operations income equalisation account**, for a person, means the account that the Commissioner keeps in the person’s name under [section EH 65](#DLM1515004).
 
-Commissioner, date the deposit ends, interest, liquidation, pay, person, return of income, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations income equalisation scheme
+apply, Commissioner, date the deposit ends, interest, liquidation, pay, person, return of income, specified period, tax year, thinning operations, thinning operations deposit, thinning operations income equalisation account, thinning operations income equalisation scheme
 
 2004 No 35 s [EH 81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EH 79 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515054"></a>
 
@@ -31271,11 +31427,18 @@ Commissioner, date the deposit ends, interest, liquidation, pay, person, return 
 
 **Application**
 
-(3) A person who wants to make an allocation under subsection (2) must apply in writing to the Commissioner no later than 1 year after the end of the income year in which they derive the income.
+(3) A person who wants to make an allocation under subsection (2) must apply to the Commissioner no later than 1 year after the end of the income year in which they derive the income.
 
-Commissioner, income, income year, timber, year
+apply, Commissioner, income, income year, timber, year
 
 2004 No 35 s [EI 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EI 1(3): amended, on 2 June 2016, by [section 26(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516035) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EI 1 list of defined terms **apply**: inserted, on 2 June 2016, by [section 26(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516035) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Inflation-indexed instruments
 
@@ -31350,8 +31513,8 @@ amount, income year, interest, money lent, New Zealand, pay
 
 (5) The following provisions apply to an allocation for the purposes of subsections (2) and (3):
 
-- (a) for an allocation under subsection (2), the person must apply in writing to the Commissioner no later than 6 years after the end of the income year in which they receive the payment; and
-- (b) for an allocation under subsection (3), the person must apply in writing to the Commissioner no later than 8 years after the first publication of the work.
+- (a) for an allocation under subsection (2), the person must apply to the Commissioner no later than 6 years after the end of the income year in which they receive the payment; and
+- (b) for an allocation under subsection (3), the person must apply to the Commissioner no later than 8 years after the first publication of the work.
 
 **Some definitions**
 
@@ -31363,9 +31526,17 @@ amount, income year, interest, money lent, New Zealand, pay
 
 **lump sum payment** includes an advance on account of royalties.
 
-author, Commissioner, first publication, income, income year, lump sum payment, pay, royalty, tax year, year
+apply, author, Commissioner, first publication, income, income year, lump sum payment, pay, royalty, tax year, year
 
 2004 No 35 s [EI 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EI 3(5)(a): amended, on 2 June 2016, by [section 27(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516036) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EI 3(5)(b): amended, on 2 June 2016, by [section 27(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516036) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EI 3 list of defined terms **apply**: inserted, on 2 June 2016, by [section 27(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516036) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515070"></a>
 
@@ -31591,7 +31762,7 @@ amount, Commissioner, income, income year, lease, notice, pay, tax year
 
 (4) The following provisions apply to an allocation for the purposes of subsection (2):
 
-- (a) the person, or another person for them, must make a written application to the Commissioner:
+- (a) the person, or another person for them, must apply to the Commissioner:
 - (b) the application must be made within 1 year after the end of the tax year in which the person derives the income or within a longer time if the Commissioner agrees:
 - (c) the person must arrange to meet all income tax liabilities relating to the income:
 - (d) the Commissioner may cancel the allocation at any time.
@@ -31610,15 +31781,17 @@ amount, Commissioner, income, income year, lease, notice, pay, tax year
 - (a) if the period of 3 income years after the income year of derivation has expired before the start of the 2015–16 income year, allocate the remaining amount to the 2015–16 income year; or
 - (b) if the period of 3 income years after the income year of derivation has not expired before the start of the 2015–16 income year, divide the remaining amount into equal portions based on the number of income years left in the period, and allocate a portion to each of those income years falling after the end of the 2014–15 income year.
 
-amount, Commissioner, deduction, income, income tax liability, income year, tax year, year
+amount, apply, Commissioner, deduction, income, income tax liability, income year, tax year, year
 
 2004 No 35 s [EI 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section EI 8(2): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 72(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736059) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 8(4)(a): replaced, on 2 June 2016, by [section 28(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516037) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EI 8(6) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 72(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736059) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EI 8(6): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 72(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736059) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EI 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 28(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516037) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -32794,9 +32967,15 @@ amalgamating company, amount, Commissioner, environmental restoration account, i
 
 (2) The person must provide the information required by subsection (1) within 2 working days from the day of the payment.
 
-Commissioner, environmental restoration account, income year, maximum payment, pay, working day
+Commissioner, environmental restoration account, income year, maximum payment, notice, pay, working day
 
 2004 No 35 s [EK 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EK 5 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515170"></a>
 
@@ -32968,18 +33147,25 @@ excluded income
 
 (2) An application for a refund must—
 
-- (a) be in writing; and
+- (a) *\[Repealed\]*
 - (b) state the grounds on which the application is made; and
 - (c) provide evidence satisfactory to the Commissioner verifying the existence of the grounds; and
 - (d) state the amount of the refund that the applicant wants.
 
-Commissioner, environmental restoration account, income year
+apply, Commissioner, environmental restoration account, income year
 
 2004 No 35 s [EK 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EK 11(2)(a): repealed, on 2 June 2016, by [section 29(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516038) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 29(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516038) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1515190"></a>
 
-#### EK 12 Refund if request or excess balance
+#### EK 12 Refund if application or excess balance
 
 **When this section applies**
 
@@ -32988,7 +33174,7 @@ Commissioner, environmental restoration account, income year
 - (a) a person wants a refund of some or all of the amount in the person’s environmental restoration account and none of sections [EK 9](#DLM1515184), [EK 15](#DLM1515200), [EK 16](#DLM1515202), and [EK 19](#DLM1515208) applies:
 - (b) the amount in the person’s environmental restoration account is more than the maximum account balance for an income year.
 
-**Refund if request made**
+**Refund if application made**
 
 (2) The Commissioner must make a refund under this section to a person if—
 
@@ -33032,25 +33218,35 @@ amount ÷ tax rate.
 
 (7) [Section EK 17](#DLM1515204) overrides subsections (5) and (6).
 
-amount, Commissioner, environmental restoration account, income tax, income year, maximum account balance, pay, tax year, taxable income
+amount, apply, Commissioner, environmental restoration account, income tax, income year, maximum account balance, pay, tax year, taxable income
 
 2004 No 35 s [EK 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section EK 12 heading: amended, on 2 June 2016, by [section 30(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516039) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 12(2) heading: amended, on 2 June 2016, by [section 30(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516039) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EK 12(4)(b)(i): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EK 12 list of defined terms **apply**: inserted, on 2 June 2016, by [section 30(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516039) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
 <a id="DLM1515196"></a>
 
-#### EK 13 Income when refund given on request
+#### EK 13 Income when refund given on application
 
 A refund under [section EK 12](#DLM1515190) is income, of the amount given by [section CB 28](#DLM1512479) (Environmental restoration accounts), derived by the person in the income year in which the person receives the refund.
 
-Commissioner, income, income year
+apply, Commissioner, income, income year
 
 2004 No 35 s [EK 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EK 13 heading: amended, on 2 June 2016, by [section 31(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516040) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 13 list of defined terms **apply**: inserted, on 2 June 2016, by [section 31(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516040) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515198"></a>
 
@@ -33064,17 +33260,24 @@ Commissioner, income, income year
 
 (2) An application for a transfer must—
 
-- (a) be in writing; and
+- (a) *\[Repealed\]*
 - (b) state the grounds on which the application is made; and
 - (c) state the amount of the transfer that the applicant wants.
 
-Commissioner, environmental restoration account
+apply, Commissioner, environmental restoration account
 
 2004 No 35 s [EK 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
+<details><summary>Amendment history</summary>
+
+- Section EK 14(2)(a): repealed, on 2 June 2016, by [section 32(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516041) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 14 list of defined terms **apply**: inserted, on 2 June 2016, by [section 32(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516041) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1515200"></a>
 
-#### EK 15 Transfer on request
+#### EK 15 Transfer on application
 
 **When this section applies**
 
@@ -33084,7 +33287,7 @@ Commissioner, environmental restoration account
 - (b) the person has transferred to the nominated person the obligations to which the amount relates; and
 - (c) none of [sections EK 9](#DLM1515184), [EK 12](#DLM1515190), [EK 16](#DLM1515202), and [EK 19](#DLM1515208) applies.
 
-**Transfer if request made**
+**Transfer if application made**
 
 (2) The Commissioner must make a transfer under this section to an environmental restoration account of the person nominated in the application.
 
@@ -33103,9 +33306,17 @@ Commissioner, environmental restoration account
 
 (5) The transfer under subsection (4) is treated as taking place at the time of the original transfer under subsection (2).
 
-Commissioner, environmental restoration account, pay
+apply, Commissioner, environmental restoration account, pay
 
 2004 No 35 s [EK 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EK 15 heading: amended, on 2 June 2016, by [section 33(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516042) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 15(2) heading: amended, on 2 June 2016, by [section 33(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516042) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 15 list of defined terms **apply**: inserted, on 2 June 2016, by [section 33(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516042) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515202"></a>
 
@@ -33123,7 +33334,7 @@ Commissioner, environmental restoration account, pay
 
 **Transfer to other person**
 
-(2) Subsection (3) applies if the Commissioner is informed, by the administrator of the person’s estate, the Official Assignee, or the person’s liquidator, that the obligation to which the balance in the person’s environmental restoration account relates has been transferred to another person.
+(2) Subsection (3) applies if the Commissioner is notified, by the administrator of the person’s estate, the Official Assignee, or the person’s liquidator, that the obligation to which the balance in the person’s environmental restoration account relates has been transferred to another person.
 
 **Transfer by Commissioner**
 
@@ -33149,9 +33360,16 @@ Commissioner, environmental restoration account, pay
 
 (7) The amount of a transfer under this section is income, under [section CB 28](#DLM1512479) (Environmental restoration accounts), derived by the person on the day before the day on which the amount of the transfer is determined under subsection (4).
 
-amount, Commissioner, environmental restoration account, income, liquidation, pay
+amount, Commissioner, environmental restoration account, income, liquidation, notify, pay
 
 2004 No 35 s [EK 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EK 16(2): amended, on 2 June 2016, by [section 34(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516043) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EK 16 list of defined terms **notify**: inserted, on 2 June 2016, by [section 34(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516043) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515204"></a>
 
@@ -33215,9 +33433,15 @@ amalgamated company, amalgamating company, amalgamation, environmental restorati
 
 (4) If the nominated company relies on the audited consolidated financial statements for the consolidated group, the consolidated figures for the anticipated liabilities and incurred expenditure of the consolidated group are attributed to the group companies on the basis of the individual obligations of the companies to incur expenditure of a kind listed in schedule 19, [part B](#DLM1523361) (Expenditure in avoiding, remedying, or mitigating detrimental effects of discharge of contaminant) and not in schedule 19, [part C](#DLM1523369).
 
-consolidated group, environmental restoration account, nominated company, pay
+apply, consolidated group, environmental restoration account, nominated company, pay
 
 2004 No 35 s [EK 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EK 20 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515212"></a>
 
@@ -33225,9 +33449,15 @@ consolidated group, environmental restoration account, nominated company, pay
 
 The Commissioner may require a person to provide a notice under this subpart in an electronic format that the Commissioner prescribes under [section 36BC](../1994/166-tax-administration-act-1994.md#DLM351149) of the Tax Administration Act 1994.
 
-Commissioner, electronic format
+Commissioner, electronic format, notice
 
 2004 No 35 s [EK 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EK 21 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515214"></a>
 
@@ -33721,9 +33951,15 @@ bloodstock, film, film production expenditure, film right, financial arrangement
 - (a) an excepted financial arrangement that ceases to be an excepted financial arrangement through the operation of [section EW 7](#DLM1515247) is a financial arrangement:
 - (b) an excepted financial arrangement that ceases to be an excepted financial arrangement for a party through the operation of [section EW 8](#DLM1515249) is a financial arrangement for the party.
 
-consideration, excepted financial arrangement, financial arrangement, legal defeasance, money, pay
+consideration, excepted financial arrangement, financial arrangement, legal defeasance, money, notice, pay
 
 2004 No 35 s [EW 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EW 3 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515240"></a>
 
@@ -34383,7 +34619,7 @@ amount, derivative instrument, fair value method, foreign ASAP, FX hedge, IFRS, 
 
 - (a) the term **forward contract** is treated as including a conditional or unconditional agreement to pay or be paid an amount calculated by reference to the price of property or services, without the property being delivered or the services being performed:
 - (b) a requirement that all companies in a group of companies to which the person belongs choose to use the determination alternative is treated as met if—
-  - (i) all companies in the group choose *Determination G9C or G14B* in writing on or before the 63rd day after the person enters into the financial arrangement, or a later time as the Commissioner allows; and
+  - (i) all companies in the group notify the Commissioner that they choose *Determination G9C or G14B* on or before the 63rd day after the person entered into the financial arrangement, or a later time as the Commissioner allows; and
   - (ii) the financial arrangement is the first financial arrangement of the group for which *Determination G9C or G14B* may be used.
 
 **Modifications**
@@ -34397,7 +34633,7 @@ amount, derivative instrument, fair value method, foreign ASAP, FX hedge, IFRS, 
 
 (4) For the purposes of this section, the determinations set out in subsection (2)(a) to (c) include a determination that succeeds the determination.
 
-amount, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, income year, New Zealand, pay, return of income
+amount, Commissioner, company, derivative instrument, financial arrangement, financial arrangements rules, group of companies, IFRS, income year, New Zealand, notify, pay, return of income
 
 2004 No 35 [s EW 15D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -34412,10 +34648,13 @@ amount, company, derivative instrument, financial arrangement, financial arrange
 - Section EW 15E(2)(e): amended (with effect on 1 April 2009), on 7 December 2009, by [section 19(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516223) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 15E(2)(e)(ii): amended (with effect on 1 April 2009), on 7 December 2009, by [section 19(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516223) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EW 15E(2)(e)(iii): amended (with effect on 1 April 2009), on 7 December 2009, by [section 19(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516223) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EW 15E(3)(b)(i): replaced, on 2 June 2016, by [section 35(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516044) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 15E(3B) heading: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 136(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E(3B): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 136(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E list of defined terms **Commissioner**: inserted, on 2 June 2016, by [section 35(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516044) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 15E list of defined terms **derivative instrument**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 136(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 15E list of defined terms **New Zealand**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 136(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400316) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 15E list of defined terms **notify**: inserted, on 2 June 2016, by [section 35(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516044) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -35008,11 +35247,11 @@ creditor workout, fair value method, financial arrangement, IFRS, income year
 
 **Requirements for change from straight-line and market value method**
 
-(1) A person may change from the straight-line method or the market value method if they change to a method that is not a method for IFRS under [section EW 15B](#DLM1629848), and the Commissioner has given written authorisation for the change.
+(1) A person may change from the straight-line method or the market value method if they change to a method that is not a method for IFRS under [section EW 15B](#DLM1629848), and the Commissioner has authorised the change and notified the person of the authorisation.
 
 **Change of other method**
 
-(2) A person may change from any spreading method to any other method if the Commissioner's written authorisation under subsection (1) is not required for the change, and they have a sound commercial reason for the change. The advancement, deferral, or reduction of an income tax liability is not a sound commercial reason.
+(2) A person may change from any spreading method to any other method if the Commissioner's notification under subsection (1) is not required for the change, and they have a sound commercial reason for the change. The advancement, deferral, or reduction of an income tax liability is not a sound commercial reason.
 
 **Spreading method adjustment**
 
@@ -35050,7 +35289,7 @@ creditor workout, fair value method, financial arrangement, IFRS, income year
 
 (8) [Section EZ 52C](#DLM3282600) (Change of spreading method: *Determination G22* to *Determination G22A*) modifies this section.
 
-Commissioner, creditor workout, fair value method, financial arrangement, financial statements, IFRS, income, income tax liability, income year, sound commercial reason, spreading method
+Commissioner, creditor workout, fair value method, financial arrangement, financial statements, IFRS, income, income tax liability, income year, notify, sound commercial reason, spreading method
 
 2004 No 35 s [EW 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -35058,6 +35297,8 @@ Commissioner, creditor workout, fair value method, financial arrangement, financ
 
 - Section EW 26(1) heading: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 145(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400322) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 145(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400322) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EW 26(1): amended, on 2 June 2016, by [section 36(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516045) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EW 26(2): amended, on 2 June 2016, by [section 36(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516045) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 26(2): amended (with effect on 1 April 2008), on 6 October 2009, by [section 145(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400322) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EW 26(6) heading: added, on 1 April 2008, by [section 377(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26(6): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 145(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400322) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -35070,6 +35311,7 @@ Commissioner, creditor workout, fair value method, financial arrangement, financ
 - Section EW 26 list of defined terms **fair value method**: inserted, on 1 April 2008, by [section 377(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26 list of defined terms **financial statements**: inserted, on 1 April 2008, by [section 377(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section EW 26 list of defined terms **IFRS**: inserted, on 1 April 2008, by [section 377(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section EW 26 list of defined terms **notify**: inserted, on 2 June 2016, by [section 36(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516045) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 26 list of defined terms **sound commercial reason**: inserted, on 1 April 2008, by [section 377(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172492) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -35398,7 +35640,7 @@ amount, consideration, deduction, dividend, financial arrangement, IFRS, income,
 
 (8) [Sections EZ 75](#DLM6199527) and [EZ 76](#DLM6199529) (which relate to some ASAPs before the 2014–15 income year) override this section.
 
-12 month ASAP, agreement for the sale and purchase of property or services, amount, Commissioner, consideration, finance lease, financial arrangement, foreign ASAP, FX hedge, hire purchase agreement, IFRS, pay, property, right, rights date, specified option
+12 month ASAP, agreement for the sale and purchase of property or services, amount, apply, Commissioner, consideration, finance lease, financial arrangement, foreign ASAP, FX hedge, hire purchase agreement, IFRS, pay, property, right, rights date, specified option
 
 2004 No 35 s [EW 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -35417,6 +35659,7 @@ amount, consideration, deduction, dividend, financial arrangement, IFRS, income,
 - Section EW 32(8) heading: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 81(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 32(8): inserted (with effect on 1 April 2008), on 30 June 2014, by [section 81(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 32 list of defined terms **12 month ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 32 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EW 32 list of defined terms **foreign ASAP**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 32 list of defined terms **FX hedge**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section EW 32 list of defined terms **IFRS**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 81(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736065) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -35460,7 +35703,9 @@ consideration, finance lease, hire purchase agreement, hire purchase asset, pay,
 - (a) the financial arrangement is a foreign ASAP that relates to:
   - (i) property that is or will be depreciable property or revenue account property; or
   - (ii) services, the sale or purchase of which, as relevant for the person, gives rise to assessable income or deductions under this Act outside of the financial arrangements rules; and
-- (b) the person has made, at the time of filing a return of income for the income year in which they enter into the financial arrangement or at the time of filing a return of income for an earlier income year, an irrevocable election in writing to apply this section to all financial arrangements for property and services described in paragraph (a)(i) and (ii); and
+- (b) the person notifies the Commissioner that they have made an irrevocable election to apply this section to all financial arrangements for property and services described in paragraph (a)(i) and (ii), at the time of—
+  - (i) filing a return of income for the income year in which they enter into the financial arrangement; or
+  - (ii) filing a return of income for an earlier income year; and
 - (c) the person holds a non-IFRS designated FX hedge in relation to the financial arrangement.
 
 **Value: IFRS**
@@ -35477,13 +35722,16 @@ consideration, finance lease, hire purchase agreement, hire purchase asset, pay,
 
 **Relationship with subject matter**
 
-(6) Sections EZ 75 and EZ 76 (which relate to some ASAPs before the 2014–15 income year) override this section.
+(6) [Sections EZ 75](#DLM6199527) and [EZ 76](#DLM6199529) (which relate to some ASAPs before the 2014–15 income year) override this section.
 
-depreciable property, financial arrangement, foreign ASAP, IFRS, IFRS designated FX hedge, non-IFRS designated FX hedge, revenue account property, spreading method
+Commissioner, depreciable property, financial arrangement, foreign ASAP, IFRS, IFRS designated FX hedge, non-IFRS designated FX hedge, notify, revenue account property, spreading method
 
 <details><summary>Amendment history</summary>
 
 - Section EW 33B: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person: (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 82(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736066) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section EW 33B(2)(b): replaced, on 2 June 2016, by [section 37(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516046) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EW 33B list of defined terms **Commissioner**: inserted, on 2 June 2016, by [section 37(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516046) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EW 33B list of defined terms **notify**: inserted, on 2 June 2016, by [section 37(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516046) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -38040,7 +38288,7 @@ accounting period, attributable FIF income method, CFC, deductible foreign equit
 
 (35) *\[Repealed\]*
 
-absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributable FIF income method, attributed CFC income, attributed CFC loss, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument
+absolute value, accounting period, adjusted tax value, amount, annual gross income, arrangement, associated person, attributable CFC amount, attributable FIF income method, attributed CFC income, attributed CFC loss, attributing interest, branch equivalent loss, business, CFC, close of trading spot exchange rate, Commissioner, consideration, consolidation rules, deduction, depreciation loss, dividend, exempt income, FIF, FIF income, finance lease, financial arrangement, financial arrangements rules, foreign company, GST, GST payable, income, income interest, income tax, income year, input tax, lease, life insurance, life insurance rules, loss, mineral, net attributable CFC income, net attributable CFC loss, net income, net loss, New Zealand, New Zealand resident, non-attributing active CFC, non-complying trust, non-resident, output tax, pay, petroleum, request, resident in New Zealand, share, shareholder, specified lease, tax, taxable distribution, trading stock, variable principal debt instrument
 
 2004 No 35 s [EX 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -38086,6 +38334,7 @@ absolute value, accounting period, adjusted tax value, amount, annual gross inco
 - Section EX 21 list of defined terms **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 21 list of defined terms **non-attributing active CFC**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 161(16)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400359) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 21 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -39494,7 +39743,7 @@ amount, FIF income, life insurance policy, New Zealand resident, year
   - (ii) a trust with a trustee who settles property on the relevant trust, directly or through the trustees of other trusts; and
 - (b) is not the trustee of a trust.
 
-accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, share, shareholder, superannuation scheme, tax, trustee
+accounting period, accounting profits method, amount, attributable FIF income method, attributing interest, calculation method, Commissioner, company, comparative value method, complying trust, cost method, deemed rate of return method, direct income interest, exempt income, fair dividend rate method, FIF, FIF income, financial arrangement, fixed-rate foreign equity, foreign company, foreign PIE equivalent, generally accepted accounting practice, gifting settlor, grey list company, income, income year, loss, market value, PIE, portfolio investment entity, recognised exchange, request, share, shareholder, superannuation scheme, tax, trustee
 
 2004 No 35 s [EX 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -39539,6 +39788,7 @@ accounting period, accounting profits method, amount, attributable FIF income me
 - Section EX 46 list of defined terms **foreign PIE equivalent**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EX 46 list of defined terms **gifting settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section EX 46 list of defined terms **PIE**: inserted, on 1 April 2010, by [section 173(12)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400386) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EX 46 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -41537,7 +41787,7 @@ attributing interest, comparative value method, cost method, deemed rate of retu
 - (e) the actual gains or losses of the person in the period from holding or disposing of the interest:
 - (f) the change in the market value of the interest over the period.
 
-amount, assessment, attributable FIF income method, attributed CFC income, attributing interest, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, net attributable CFC income, net attributable FIF income, shareholder
+amount, assessment, attributable FIF income method, attributed CFC income, attributing interest, CFC, Commissioner, control interest, FIF, FIF income, income interest, loss, market value, net attributable CFC income, net attributable FIF income, request, shareholder
 
 2004 No 35 s [EX 60](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -41551,6 +41801,7 @@ amount, assessment, attributable FIF income method, attributed CFC income, attri
 - Section EX 72 list of defined terms **branch equivalent income**: repealed (with effect on 1 July 2011), on 7 May 2012, by [section 49(3)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72 list of defined terms **net attributable CFC income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 49(3)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section EX 72 list of defined terms **net attributable FIF income**: inserted (with effect on 1 July 2011), on 7 May 2012, by [section 49(3)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324056) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section EX 72 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -42076,7 +42327,7 @@ business, full reinsurance, income year, life insurance, life insurance policy, 
 
 **FMA approval required**
 
-(9) The trustee of the fund must have made a written application to the FMA for, and the FMA must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
+(9) The trustee of the fund must have applied to the FMA for, and the FMA must have granted, approval that the fund is for the income year one that complies with subsections (3) to (8).
 
 **Exemptions to requirements of subsection (7)**
 
@@ -42109,7 +42360,7 @@ business, full reinsurance, income year, life insurance, life insurance policy, 
 - (a) a former employee, in the case of deferred benefits relating to prior employment:
 - (b) a relative or dependent of an employee, in the case of benefits arising from the employee’s or former employee’s membership in the fund.
 
-associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee
+apply, associated, company, employee, employer, income year, life insurance, life insurance rules, related by employment, relative, superannuation contribution, superannuation fund, superannuation scheme, trustee
 
 2004 No 35 s [GD 8(1), (3)–(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -42121,6 +42372,7 @@ associated, company, employee, employer, income year, life insurance, life insur
 - Section EY 11(7) heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(7): amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section EY 11(9) heading: amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section EY 11(9): amended, on 2 June 2016, by [section 39(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516048) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 11(9): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(10)(a): amended, on 1 May 2011, by [section 85(1)](../2011/5-financial-markets-authority-act-2011.md#DLM3231795) of the Financial Markets Authority Act 2011 (2011 No 5).
 - Section EY 11(11) heading: amended (with effect on 1 April 2008), on 6 October 2009, by [section 188(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -42130,6 +42382,7 @@ associated, company, employee, employer, income year, life insurance, life insur
 - Section EY 11(13) heading: replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(13): replaced, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section EY 11(13A): inserted, on 1 December 2014, by [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
+- Section EY 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 39(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516048) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 11 list of defined terms **superannuation contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 188(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178512) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -43097,7 +43350,7 @@ premiums − total net reserving amounts − (1.2 × expected death strain).
   - (i) the employer is required to offer an employee who is a member of the relevant class the opportunity to join the life insurance policy; and
   - (ii) the life insurer and the employer have entered an agreement about who pays the premium.
 
-amount, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy
+amount, apply, Commissioner, cover review period, credit card repayment insurance, class of policies, early life regime application day, grandparenting start day, group life master policy, income year, life insurance, life insurer, life reinsurance, notice, pay, policyholder base allowable deduction, policyholder base income, shareholder base allowable deduction, shareholder base income, workplace group policy
 
 <details><summary>Amendment history</summary>
 
@@ -43148,7 +43401,9 @@ amount, Commissioner, cover review period, credit card repayment insurance, clas
 - Section EY 30(14): amended, on 1 July 2010, by [section 38(10)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15) heading: added, on 1 July 2010, by [section 38(11)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516239) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section EY 30(15): substituted (with effect on 1 July 2010), on 7 September 2010, by [section 50(15)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section EY 30 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms **employer sponsored group policy**: repealed, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EY 30 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EY 30 list of defined terms **pay**: inserted (with effect on 1 July 2010), on 7 September 2010, by [section 50(16)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955130) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section EY 30 list of defined terms **workplace group policy**: added, on 1 July 2010, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
@@ -43456,7 +43711,7 @@ business, discontinuance profit formula, income, life insurance, life insurance 
 
 (2) The life insurer applies by—
 
-- (a) completing a written application specifying the particular income year; and
+- (a) completing an application specifying the particular income year; and
 - (b) giving the application to the Commissioner not less than 20 working days before the start of the particular income year.
 
 **Commissioner may grant**
@@ -43475,9 +43730,16 @@ business, discontinuance profit formula, income, life insurance, life insurance 
 
 (6) The life insurer and the company are treated as being separate persons in relation to the life insurer’s New Zealand business.
 
-agent, amount, Commissioner, company, income year, life insurer, New Zealand business, non-resident, pay, resident in New Zealand, return of income, share, working day
+agent, amount, apply, Commissioner, company, income year, life insurer, New Zealand business, non-resident, pay, resident in New Zealand, return of income, share, working day
 
 2004 No 35 s [EY 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section EY 49(2)(a): amended, on 2 June 2016, by [section 40(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516049) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EY 49 list of defined terms **apply**: inserted, on 2 June 2016, by [section 40(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516049) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1515972"></a>
 
@@ -44290,11 +44552,11 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
   - (iii) included in an affected class that is not linked with a replacement interest under [section EZ 23BB](#DLM5988923); and
 - (b) is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, is affected by—
   - (i) damage meeting the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); or
-  - (ii) a disposal and reacquisition under [section EZ 23C](#DLM4886620) or EZ 70; and
+  - (ii) a disposal and reacquisition under [section EZ 23C](#DLM4886620) or [EZ 70](#DLM6820046); and
 - (c) would have, in the absence of this section, from the earthquake compensation for the affected property in the affected class, depreciation recovery income under [section EE 48](#DLM1514660) (Effect of disposal or event) in or before the current year; and
 - (d) has a total amount of depreciation loss under [section EE 48](#DLM1514660) for the affected property in the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the **excess recovery**); and
 - (e) plans in the current year to acquire depreciable property (the **replacement property**) meeting the requirements of subsection (7); and
-- (f) gives written notice to the Commissioner under subsection (9)—
+- (f) notifies the Commissioner under subsection (9)—
   - (i) specifying the affected property and affected class; and
   - (ii) linking, for the purposes of this section, each item of acquired replacement property with an affected class.
 
@@ -44366,7 +44628,7 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 
 **Notice of election for affected property**
 
-(9) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance or compensation for affected property must give written notice to the Commissioner—
+(9) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from the insurance or compensation for affected property must notify the Commissioner—
 
 - (a) for the earliest income year (the **estimate year**) in which the amount of the insurance or compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 - (b) if the current year is after the estimate year,—
@@ -44406,13 +44668,14 @@ Commissioner, depreciable property, diminishing value rate, economic rate, estim
 
 (12) This section overrides [subpart EE](#DLM1514489) (Depreciation).
 
-adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, pool, pool method, return of income, straight-line method
+adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable intangible property, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, notify, pool, pool method, return of income, straight-line method
 
 <details><summary>Amendment history</summary>
 
 - Section EZ 23B: inserted (with effect on 4 September 2010), on 29 August 2011, by [section 43](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945115) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section EZ 23B(1) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 64(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(1): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 64(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(1)(f): amended, on 2 June 2016, by [section 41(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516050) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23B(2) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 64(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 64(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(2B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by [section 64(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
@@ -44432,10 +44695,12 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 - Section EZ 23B(7)(b): repealed (with effect on 4 September 2010), on 27 February 2014, by [section 64(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8) heading: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 64(7)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(8): replaced (with effect on 4 September 2010), on 27 February 2014, by [section 64(7)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B(9): amended, on 2 June 2016, by [section 41(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516050) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23B(11B) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by [section 64(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11B): inserted (with effect on 4 September 2010), on 27 February 2014, by [section 64(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11C) heading: inserted (with effect on 4 September 2010), on 27 February 2014, by [section 64(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section EZ 23B(11C): inserted (with effect on 4 September 2010), on 27 February 2014, by [section 64(8)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603805) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23B list of defined terms **notify**: inserted, on 2 June 2016, by [section 41(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516050) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -44454,12 +44719,12 @@ adjusted tax value, amount, assessable income, building, commercial building, co
   - (iv) not linked with replacement property under [section EZ 23B](#DLM4002466) or has a link with replacement property that may be removed under section EZ 23B(11B); and
 - (b) is entitled to the earthquake compensation because each item of the affected property, as a result of a Canterbury earthquake as that term is defined in [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md) of the Canterbury Earthquake Recovery Act 2011, is affected by—
   - (i) damage meeting the requirements of [section EE 47(4)](#DLM1514658) (Events for purposes of [section EE 44](#DLM1514649)); or
-  - (ii) a disposal and reacquisition under [section EZ 23C](#DLM4886620) or EZ 70; and
+  - (ii) a disposal and reacquisition under [section EZ 23C](#DLM4886620) or [EZ 70](#DLM6820046); and
 - (c) would have, in the absence of this section, from the earthquake compensation for the affected class, depreciation recovery income under [section EE 48](#DLM1514660) (Effect of disposal or event) in or before the current year; and
 - (d) has a total amount of depreciation loss under [section EE 48](#DLM1514660) for the affected class that, treated as a positive amount, is less than the total amount of depreciation recovery income referred to in paragraph (c) by an amount (the **excess recovery**); and
 - (e) has in the current year an interest (a **replacement interest**) in a voting interest in a company (the **owning company**) having the purpose of acquiring depreciable property (the **replacement property**) meeting the requirements of subsection (6); and
 - (f) holds the voting interest in the owning company or is the settlor of a trust of which the trustee holds the voting interest; and
-- (g) gives written notice to the Commissioner under subsection (10).
+- (g) notifies the Commissioner under subsection (10).
 
 **Suspended recovery income**
 
@@ -44525,7 +44790,7 @@ adjusted tax value, amount, assessable income, building, commercial building, co
 
 **Notice of election for affected property**
 
-(10) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give written notice under this section, or under [section EZ 23B](#DLM4002466) for years before the current year, to the Commissioner—
+(10) A person choosing to rely on this section to suspend in a current year the recognition of suspended recovery income from earthquake compensation must give notice under this section, or under [section EZ 23B](#DLM4002466) for years before the current year, to the Commissioner—
 
 - (a) for the earliest income year (the **estimate year**) in which the amount of the earthquake compensation for the affected property can be reasonably estimated, by the later of 31 January 2012 and the date on which the return of income is filed for the estimate year; and
 - (b) if the current year is after the estimate year,—
@@ -44570,11 +44835,14 @@ person’s fractional interest × replacement expenditure.
 
 (15) This section overrides [subpart EE](#DLM1514489) (Depreciation).
 
-adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, return of income, settlor
+adjusted tax value, amount, assessable income, building, commercial building, commercial fit-out, depreciable property, depreciation loss, depreciation recovery income, grandparented structure, income year, liquidation, notice, notify, return of income, settlor
 
 <details><summary>Amendment history</summary>
 
 - Section EZ 23BB: inserted (with effect on 4 September 2010), on 27 February 2014, by [section 65](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603806) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section EZ 23BB(1)(g): amended, on 2 June 2016, by [section 42(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516051) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23BB(10): amended, on 2 June 2016, by [section 42(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516051) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 23BB list of defined terms **notify**: inserted, on 2 June 2016, by [section 42(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516051) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 23BB list of defined terms **settlor**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -45154,7 +45422,7 @@ provided that the Commissioner must accept an alternative method to the yield to
 
 - (a) the person may calculate income or expenditure for that income year in respect of those financial arrangements by using the straight-line method so as to result in the allocation to that income year and subsequent income years of amounts that are fair and reasonable in respect of those arrangements; and
 - (b) where the straight-line method is used under paragraph (a), that method must be used by the person in respect of all financial arrangements of which the person was the holder or issuer during that income year; and
-- (c) where the person has in accordance with this subsection calculated income or expenditure using the straight-line method in respect of a financial arrangement for any income year, the person must, unless otherwise authorised in writing by the Commissioner, continue to use that method in respect of that financial arrangement for any subsequent income year, until the maturity, remittance, sale, or other transfer of the arrangement, notwithstanding that the total value of all financial arrangements of which the person is holder or issuer may at any time in any such subsequent income year exceed $1,500,000 or such other amount as may be declared for the purposes of this section,—
+- (c) where the person has in accordance with this subsection calculated income or expenditure using the straight-line method in respect of a financial arrangement for any income year, the person must, unless the Commissioner notifies them that they are otherwise authorised, continue to use that method in respect of that financial arrangement for any subsequent income year, until the maturity, remittance, sale, or other transfer of the arrangement, notwithstanding that the total value of all financial arrangements of which the person is holder or issuer may at any time in any such subsequent income year exceed $1,500,000 or such other amount as may be declared for the purposes of this section,—
 
 and any amount calculated in respect of a financial arrangement in accordance with this subsection is income deemed to be derived by or expenditure deemed to be incurred by the person in respect of the financial arrangement for the relevant income year.
 
@@ -45240,6 +45508,7 @@ provided that where income or expenditure in respect of a financial arrangement 
 
 <details><summary>Amendment history</summary>
 
+- Section EZ 35(3)(c): amended, on 2 June 2016, by [section 43](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516052) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 35(9)(c)(i): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
@@ -46024,10 +46293,10 @@ where—
 - (a) for the 2009–10 income year, unless paragraph (b) or (c) applies:
 - (b) for the 2008–09 or the 2009–10 income year (a **retrospective year**) if—
   - (i) the financial arrangement is subject to a creditor workout in a retrospective year; and
-  - (ii) the person notifies the Commissioner in writing of their election to apply this section to the financial arrangement for a retrospective year:
+  - (ii) the person notifies the Commissioner of their election to apply this section to the financial arrangement for a retrospective year:
 - (c) for an income year after the 2009–10 income year, if—
   - (i) the financial arrangement is subject to a creditor workout in the relevant income year; and
-  - (ii) the person notifies the Commissioner in writing of their election to apply this section to the financial arrangement for the relevant income year before the last day for filing a return of income for that income year.
+  - (ii) the person notifies the Commissioner of their election to apply this section to the financial arrangement for the relevant income year before the last day for filing a return of income for that income year.
 
 **Exception modified**
 
@@ -46036,12 +46305,15 @@ where—
 - (a) the method they change to or from is *Determination G3* under [section EW 15E(2)(aa)](#DLM1629855) (Determination alternatives) or an alternative to *Determination G3* under [section EW 15E(2)(e)](#DLM1629855) (What is included when spreading methods used); and
 - (b) that method is available to them to use.
 
-creditor workout, financial arrangement, IFRS, income year
+creditor workout, financial arrangement, IFRS, income year, notify
 
 <details><summary>Amendment history</summary>
 
 - Section EZ 52B: added (with effect on 1 April 2008), on 6 October 2009, by [section 198](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266307) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section EZ 52B(1)(b)(ii): amended, on 2 June 2016, by [section 44(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516053) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section EZ 52B(1)(c)(ii): amended, on 2 June 2016, by [section 44(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516053) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section EZ 52B(2)(a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 40](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516243) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section EZ 52B list of defined terms **notify**: inserted, on 2 June 2016, by [section 44(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516053) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -46622,11 +46894,12 @@ In [sections EZ 64 to EZ 67](#DLM5505261),—
 
 **Railways vesting** means the vesting of the Railways assets and liabilities in KiwiRail Holdings Limited on 31 December 2012 in accordance with the [New Zealand Railways Corporation Restructuring Act 1990](../1990/105-new-zealand-railways-corporation-restructuring-act-1990.md#DLM222630).
 
-asset, land, legal and equitable rights, liabilities, New Zealand, Railways assets and liabilities, Railways vesting
+apply, asset, land, legal and equitable rights, liabilities, New Zealand, Railways assets and liabilities, Railways vesting
 
 <details><summary>Amendment history</summary>
 
 - Section EZ 68: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 54](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256335) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section EZ 68 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -49639,7 +49912,7 @@ company, excess debt entity, generally accepted accounting practice, non-residen
 
 **Commissioner’s estimate**
 
-(4) If an excess debt entity is unable to calculate the debt percentage of their worldwide group for an income year, they may ask the Commissioner to estimate the percentage under this subpart. The estimate is then treated as the percentage applying for the purposes of this subpart.
+(4) If an excess debt entity is unable to calculate the debt percentage of their worldwide group for an income year, they may apply to the Commissioner to estimate the percentage under this subpart. The estimate is then treated as the percentage applying for the purposes of this subpart.
 
 **Default percentage**
 
@@ -49654,7 +49927,7 @@ company, excess debt entity, generally accepted accounting practice, non-residen
   - (ii) the Commissioner cannot reasonably estimate the debt percentage under subsection (4):
   - (iii) no member of the entity's worldwide group, other than the entity, is not resident in New Zealand.
 
-amount, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, trustee
+amount, apply, associated person, Commissioner, deduction, excess debt entity, excess debt outbound company, financial arrangement, generally accepted accounting practice, income year, ownership interest, recognised exchange, resident in New Zealand, settlor, total group assets, total group debt, trustee
 
 2004 No 35 s [FG 5(2)–(5), (12), (13)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -49668,9 +49941,11 @@ amount, associated person, Commissioner, deduction, excess debt entity, excess d
 - Section FE 18(3B) heading: inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B): inserted, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18(3B)(b)(ii): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 174(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391760) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section FE 18(4): amended, on 2 June 2016, by [section 45(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516054) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section FE 18(4): amended (with effect on 30 June 2009), on 6 October 2009, by [section 217(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400548) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section FE 18(5): substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 90(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981171) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section FE 18(5)(a)(iii): replaced, on 1 April 2015 (applying for the 2015–16 and later income years), by [section 112(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section FE 18 list of defined terms **apply**: inserted, on 2 June 2016, by [section 45(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516054) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section FE 18 list of defined terms **associated person**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms **excess debt outbound company**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section FE 18 list of defined terms **financial arrangement**: inserted, on 1 April 2015, by [section 112(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736112) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -50721,9 +50996,15 @@ direct voting interest, New Zealand, New Zealand banking group, registered bank,
 - (a) the registered bank that first notifies the Commissioner of an election to be the reporting bank, if the Commissioner receives the notice within 6 months after the end of the income year in which the day occurs; or
 - (b) if paragraph (a) does not apply, the registered bank chosen by the Commissioner.
 
-Commissioner, fixed establishment, income year, New Zealand banking group, notice, registered bank, reporting bank
+Commissioner, fixed establishment, income year, New Zealand banking group, notice, notify, registered bank, reporting bank
 
 2004 No 35 s [FG 8D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FE 37 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Measuring ownership interests in companies
 
@@ -51134,11 +51415,11 @@ amount, assessment, company, consolidated group, corresponding income year, ESCT
 
 **Named companies bearing liability**
 
-(2) Despite [section FM 3(5)](#DLM1516630), the nominated company may ask the Commissioner for approval for 1 or more named companies in the consolidated group to bear the consolidated group’s income tax liability for the tax year.
+(2) Despite [section FM 3(5)](#DLM1516630), the nominated company may apply to the Commissioner for approval for 1 or more named companies in the consolidated group to bear the consolidated group’s income tax liability for the tax year.
 
 **Approval by Commissioner**
 
-(3) The Commissioner must approve a request under subsection (2) unless limiting the liability to the named companies will significantly prejudice the recovery, or likely recovery, of the income tax liability of the consolidated group for the tax year.
+(3) The Commissioner must approve an application under subsection (2) unless limiting the liability to the named companies will significantly prejudice the recovery, or likely recovery, of the income tax liability of the consolidated group for the tax year.
 
 **Liability limited to named companies**
 
@@ -51154,9 +51435,17 @@ amount, assessment, company, consolidated group, corresponding income year, ESCT
 - (a) a named company does not meet their income tax liability under this section; and
 - (b) the Commissioner determines that the income tax liability of the consolidated group that is attributable to the taxable income of a company other than a named company is to be recovered from the other company.
 
-assessment, Commissioner, company, consolidated group, income tax liability, nominated company, pay, provisional tax, tax year, taxable income
+apply, assessment, Commissioner, company, consolidated group, income tax liability, nominated company, pay, provisional tax, tax year, taxable income
 
 2004 No 35 s [HB 1(3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section FM 4(2): amended, on 2 June 2016, by [section 46(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516055) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section FM 4(3): amended, on 2 June 2016, by [section 46(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516055) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section FM 4 list of defined terms **apply**: inserted, on 2 June 2016, by [section 46(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516055) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1516634"></a>
 
@@ -51822,13 +52111,14 @@ amount of refund ÷ tax rate.
 
 (5) This section overrides [section RM 21](#DLM1520458) (Refunds when loss balances used to reduce net income).
 
-amount, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, income tax, income year, nominated company, pay, return of income, tax loss component, tax year
+amount, apply, Commissioner, company, consolidated group, FDP, FDP account, foreign dividend, income tax, income year, nominated company, pay, return of income, tax loss component, tax year
 
 2004 No 35 s [NH 5(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section FM 28(4)(b): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section FM 28 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -53405,11 +53695,12 @@ corresponding income year, exempt income, income, market value, New Zealand, pro
 - (a) in the form and by the means prescribed by the Commissioner; and
 - (b) no later than the later of 30 November 2012 and the day by which the person is required to make a return of income for the corresponding tax year.
 
-Commissioner, generally accepted accounting practice, income year, return of income, total group assets
+Commissioner, generally accepted accounting practice, income year, notice, return of income, total group assets
 
 <details><summary>Amendment history</summary>
 
 - Section FZ 7: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 76](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5603826) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
+- Section FZ 7 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -54702,9 +54993,15 @@ arrangement, Commissioner
 
 (4) Schedule 5, [clause 4(c)](#DLM1523325) (Fringe benefit values for motor vehicles) may apply to treat the cost of a motor vehicle as equal to its market value.
 
-arrangement, Commissioner, employee, employer, employment, FBT rules
+arrangement, Commissioner, employee, employer, employment, FBT rules, notify
 
 2004 No 35 ss [GC 16(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [GC 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section GB 31 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1516989"></a>
 
@@ -55848,14 +56145,14 @@ amount, arrangement, income tax liability, supply, tax year, transfer pricing ar
 
 <a id="DLM1517107"></a>
 
-#### GC 11 Requests for matching treatment
+#### GC 11 Applications for matching treatment
 
 **When this section applies**
 
 (1) This section applies when—
 
 - (a) an arm’s length amount of consideration is substituted under [section GC 7](#DLM1517093) or [GC 8](#DLM1517096) in relation to a transfer pricing arrangement entered into by a person (the **taxpayer**); and
-- (b) the other party to the arrangement or, if the other party is a controlled foreign company (CFC), a person with an income interest in the CFC, applies to the Commissioner in writing within 6 months after an assessment is made for the taxpayer which reflects the substitution; and
+- (b) the other party to the arrangement or, if the other party is a controlled foreign company (CFC), a person with an income interest in the CFC, applies to the Commissioner within 6 months after an assessment is made for the taxpayer which reflects the substitution; and
 - (c) the Commissioner considers it is fair and reasonable to apply subsection (2), having regard to an adjustment made under a double tax agreement or any other matter; and
 - (d) the Commissioner has notified the other party.
 
@@ -55866,17 +56163,21 @@ amount, arrangement, income tax liability, supply, tax year, transfer pricing ar
 - (a) excluding the determination of the extent to which the other party has derived or been paid a dividend; and
 - (b) including, when the other party is a CFC, the calculation of net attributable CFC income or net attributable CFC loss in relation to the other party, and the resultant calculation of the attributed CFC income or an attributed CFC loss or attributed CFC net loss of a person.
 
-amount, arrangement, assessment, attributed CFC income, attributed CFC loss, attributed CFC net loss, CFC, Commissioner, dividend, double tax agreement, income interest, net attributable CFC income, net attributable CFC loss, taxpayer, transfer pricing arrangement
+amount, apply, arrangement, assessment, attributed CFC income, attributed CFC loss, attributed CFC net loss, CFC, Commissioner, dividend, double tax agreement, income interest, net attributable CFC income, net attributable CFC loss, notify, taxpayer, transfer pricing arrangement
 
 2004 No 35 s [GD 13(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section GC 11 heading: amended, on 2 June 2016, by [section 47(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516056) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section GC 11(1)(b): amended, on 2 June 2016, by [section 47(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516056) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section GC 11(2)(b): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 248(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 47(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516056) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section GC 11 list of defined terms **branch equivalent income**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 248(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 11 list of defined terms **branch equivalent loss**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 248(2)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 11 list of defined terms **net attributable CFC income**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 248(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section GC 11 list of defined terms **net attributable CFC loss**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 248(2)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400590) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section GC 11 list of defined terms **notify**: inserted, on 2 June 2016, by [section 47(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516056) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -56418,7 +56719,7 @@ amount, foreign non-dividend income, gross, income, income year, qualifying comp
 - (b) the length of time between the date of the change in circumstances and the date when the company knew, or could reasonably be expected to have known, that the requirements were not met:
 - (c) the kinds of transactions that the company made during the periods of time described in paragraphs (a) and (b).
 
-amount, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, qualifying company, trustee
+amount, apply, beneficiary income, Commissioner, company, dividend, foreign non-dividend income, income year, qualifying company, trustee
 
 2004 No 35 ss [HG 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [HG 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 3(3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -56428,6 +56729,7 @@ amount, beneficiary income, Commissioner, company, dividend, foreign non-dividen
 - Section HA 11(4) heading: repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), pursuant to [section 59(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(4): repealed (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 59(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955145) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section HA 11(5): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 254(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178561) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HA 11 list of defined terms **LAQC**: repealed, on 17 July 2013, by [section 172](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256435) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 
 </details>
@@ -56678,13 +56980,14 @@ company, dividend, FDP account, imputation credit account, qualifying company, t
 
 (5) In addition to the information required in a shareholder dividend statement, if a shareholder asks the company to include in the statement the amount of a non-cash dividend that the company has paid them in the tax year, the company must provide the information.
 
-amount, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year
+amount, ask, assessable income, company dividend statement, dividend, exempt income, FDP account, FDP credit, fully imputed, imputation credit, imputation credit account, non-cash dividend, pay, qualifying company, shareholder, shareholder dividend statement, tax year
 
 2004 No 35 s [HG 13(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section HA 19(1): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 258(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400605) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HA 19 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HA 19 list of defined terms **fully imputed**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 258(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400605) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -56977,11 +57280,12 @@ Commissioner, company, effective interest, income year, share, shareholder
 
 (4) The revocation of the elections under subsection (3) takes effect at the beginning of the relevant income year.
 
-Commissioner, company, income year, shareholder
+Commissioner, company, income year, notice, shareholder
 
 <details><summary>Amendment history</summary>
 
 - Section HA 33B: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 76(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425572) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 33B list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -56997,9 +57301,15 @@ Commissioner, company, income year, shareholder
 
 (2) The Commissioner may extend the 12-month period referred to in subsection (1) on the application of the company, the personal representative of the deceased person, or a person who is entitled as a shareholder to make an election under [section HA 5](#DLM1517139).
 
-Commissioner, company, qualifying company, shareholder
+apply, Commissioner, company, qualifying company, shareholder
 
 2004 No 35 s [HG 6(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 34 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1517218"></a>
 
@@ -57024,9 +57334,15 @@ Commissioner, company, qualifying company, shareholder
 
 (4) In subsections (2) and (3), the Commissioner may extend the 63-day period on the application of the company or a person who is entitled to make an election under [section HA 5](#DLM1517139).
 
-Commissioner, company, notice, qualifying company, shareholder
+apply, Commissioner, company, notice, qualifying company, shareholder
 
 2004 No 35 s [HG 6(2)(a), (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 35 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1517220"></a>
 
@@ -57063,9 +57379,15 @@ company, qualifying company, shareholder
 
 (3) The Commissioner may extend the 63-day period in subsection (2) on the application of the company, the new shareholder, the existing shareholder, or a person who is entitled to make an election as shareholder under [section HA 5](#DLM1517139).
 
-Commissioner, company, qualifying company, share, shareholder
+apply, Commissioner, company, qualifying company, share, shareholder
 
 2004 No 35 s [HG 6(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section HA 37 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Elections: loss-attributing qualifying companies
 
@@ -57081,7 +57403,7 @@ Commissioner, company, qualifying company, share, shareholder
 
 <details><summary>Amendment history</summary>
 
-- Section 38: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 77(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425575) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 38: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 77(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425575) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -57093,7 +57415,7 @@ Commissioner, company, qualifying company, share, shareholder
 
 <details><summary>Amendment history</summary>
 
-- Section 39: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 77(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425575) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HA 39: repealed, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 77(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425575) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
 </details>
 
@@ -57314,13 +57636,15 @@ company, effective interest, income year, market value interest, shareholder, tr
 
 (6) Inland Revenue Act elections and methods relating to an LTC are chosen by the company ignoring subsection (4), and then subsection (4) applies so that the elections and methods are those of an owner of an effective look-through interest for the look-through company.
 
-arrangement, assessable income, Commissioner, company, effective look-through interest, ESCT rules, FBT rules, income year, look-through company, look-through interest, market value circumstance, market value interest, NRWT rules, PAYE rules, RSCT rules, RWT rules
+arrangement, assessable income, Commissioner, company, effective look-through interest, ESCT rules, FBT rules, income year, look-through company, look-through interest, market value circumstance, market value interest, notice, notify, NRWT rules, PAYE rules, RSCT rules, RWT rules
 
 <details><summary>Amendment history</summary>
 
 - Section HB 1: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by [section 78(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425576) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HB 1(6) heading: inserted (with effect on 1 April 2011), on 2 November 2012, by [section 78](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985862) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HB 1(6): inserted (with effect on 1 April 2011), on 2 November 2012, by [section 78](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985862) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HB 1 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section HB 1 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -57789,7 +58113,7 @@ amount, deduction, dividend, effective look-through interest, income year, look-
 
 **Legal incapacities**
 
-(2) If a person owns a look-through interest in the LTC, and either they are under 18 years old with a guardian or a contract they enter into could be unenforceable, cancelled, void, or voidable due to any legal incapacity other than age, the notice requirement in subsection (1)(d) is modified so as to require a guardian, person with power of attorney, or other legal representative to sign and date the written notice, instead of the person.
+(2) If a person owns a look-through interest in the LTC, and either they are under 18 years old with a guardian or a contract they enter into could be unenforceable, cancelled, void, or voidable due to any legal incapacity other than age, the notice requirement in subsection (1)(d) is modified so as to require a guardian, person with power of attorney, or other legal representative to sign and date the notice, instead of the person.
 
 **Time of receipt of LTC elections**
 
@@ -57816,6 +58140,7 @@ Commissioner, company, director, income year, look-through company, look-through
 <details><summary>Amendment history</summary>
 
 - Section HB 13: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011, and for the purposes of the Commissioner receiving LTC elections, on and after 21 December 2010), by [section 78(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425576) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HB 13(2): amended, on 2 June 2016, by [section 48](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516057) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HB 13(5): amended (with effect on 1 April 2011), on 2 November 2012, by [section 81](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985864) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -62051,7 +62376,7 @@ category B income, income, investor class, investor interest, life fund PIE, not
 
 (4) Despite subsections (2) and (3), the Commissioner may grant a further extension of time if it is reasonable in the circumstances.
 
-Commissioner, company, listed company, listed PIE, New Zealand, PIE, recognised exchange, shareholder
+apply, Commissioner, company, listed company, listed PIE, New Zealand, PIE, recognised exchange, shareholder
 
 2007 No 97 s HL 12
 
@@ -62064,6 +62389,7 @@ Commissioner, company, listed company, listed PIE, New Zealand, PIE, recognised 
 - Section HM 18(3): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 18(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 48(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516247) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 18 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -62542,7 +62868,7 @@ amount, excluded income, foreign investment PIE, income, investor, multi-rate PI
 - (f) provide the investor with a notice under [section 31C](../1994/166-tax-administration-act-1994.md#DLM2878441) of that Act; and
 - (g) provide the PIE with information about the investor and investor interest that may be relevant to any eligibility requirements of the PIE.
 
-amount, attribution period, Commissioner, foreign investment PIE, income, income tax, investor, investor interest, multi-rate PIE, notified foreign investor, notify, PIE
+amount, attribution period, Commissioner, foreign investment PIE, income, income tax, investor, investor interest, multi-rate PIE, notice, notified foreign investor, notify, PIE
 
 <details><summary>Amendment history</summary>
 
@@ -62550,6 +62876,7 @@ amount, attribution period, Commissioner, foreign investment PIE, income, income
 - Section HM 33(2)(bb): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 68(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819657) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 33(3)(db): inserted, on 29 August 2011 (applying for the 2012–13 and later income years for a foreign investment variable-rate PIE and a notified foreign investor in the PIE), by [section 68(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819657) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section HM 33 list of defined terms **foreign investment PIE**: inserted, on 29 August 2011, by [section 68(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819657) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section HM 33 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HM 33 list of defined terms **notified foreign investor**: inserted, on 29 August 2011, by [section 68(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819657) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -62572,7 +62899,7 @@ A multi-rate PIE must use 1 of the following periods for attributing an amount f
 - (b) for an entity that chooses under [section HM 44](#DLM2888805) to pay provisional tax and chooses the attribution period by notifying the Commissioner before the start of the income year or on choosing to become a PIE, a day, a month, a quarter, or an income year; or
 - (c) for an entity that does not make a choice under paragraphs (a) and (b), a day.
 
-amount, attribution period, Commissioner, income year, investor, investor class, multi-rate PIE, PIE, provisional tax, tax year
+amount, attribution period, Commissioner, income year, investor, investor class, multi-rate PIE, notify, PIE, provisional tax, tax year
 
 2007 No 97 s HL 16(2)
 
@@ -62582,6 +62909,7 @@ amount, attribution period, Commissioner, income year, investor, investor class,
 - Section HM 34: amended (with effect on 1 April 2010), on 2 November 2012 (applying for the 2010–11 and later income years), by [section 98(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985879) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 34(b): amended (with effect on 1 April 2010), on 2 November 2012 (applying for the 2010–11 and later income years), by [section 98(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985879) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HM 34 list of defined terms **income year**: inserted (with effect on 1 April 2010), on 2 November 2012, by [section 98(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985879) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HM 34 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -63011,7 +63339,7 @@ amount, Commissioner, income tax liability, income year, multi-rate PIE, notify,
 
 (5) The PIE is not required to pay provisional tax under [subpart RC](#DLM1519798) (Provisional tax) for the tax year.
 
-amount, Commissioner, exit level, exit period, income tax liability, income year, investor, multi-rate PIE, pay, PIE, provisional tax, tax year
+amount, Commissioner, exit level, exit period, income tax liability, income year, investor, multi-rate PIE, notify, pay, PIE, provisional tax, tax year
 
 2007 No 97 s HL 24(1)–(4)
 
@@ -63019,6 +63347,7 @@ amount, Commissioner, exit level, exit period, income tax liability, income year
 
 - Section HM 42: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 292(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400627) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HM 42(1): amended (with effect on 1 April 2010 and applying for the 2010–11 and later income years), on 24 February 2016, by [section 190(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391780) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section HM 42 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -63042,11 +63371,12 @@ amount, Commissioner, exit level, exit period, income tax liability, income year
 
 (4) Despite subsections (2) and (3), tax credits under [subpart LJ](#DLM1518099) (Tax credits for foreign income tax) may be used in accordance with [section HM 51](#DLM2888823) in either part-year, if they are attributable to the first part-year.
 
-deduction, income, income tax liability, income year, notified investor rate, PIE, tax credit, tax year
+deduction, income, income tax liability, income year, notice, notified investor rate, PIE, tax credit, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section HM 42B: inserted, on 1 October 2010, by [section 69](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186415) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section HM 42B list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -63336,7 +63666,7 @@ amount, attribution period, calculation period, foreign investment PIE, investor
 
 (4) On application by a multi-rate PIE, the Commissioner may extend a time limit imposed under subsection (3) if it is reasonable in the circumstances.
 
-amount, income year, investor, investor interest, multi-rate PIE, pay, PIE, provisional tax, quarter, tax year
+amount, apply, income year, investor, investor interest, multi-rate PIE, pay, PIE, provisional tax, quarter, tax year
 
 2007 No 97 s HL 7
 
@@ -63346,6 +63676,7 @@ amount, income year, investor, investor interest, multi-rate PIE, pay, PIE, prov
 - Section HM 48 heading: amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 48(1): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section HM 48(1)(a): amended (with effect on 1 April 2010), on 21 December 2010 (applying for the 2010–11 and later income years), by [section 99(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123523) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section HM 48 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HM 48 list of defined terms **prescribed investor rate**: repealed (with effect on 1 April 2010), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -64044,7 +64375,7 @@ multi-rate PIE, notified investor rate, notify
 
 (6) If an investor does not advise a multi-rate PIE of their notified investor rate, the rate applying for a period is 28%.
 
-Commissioner, excluded income, income, investor, multi-rate PIE, notified foreign investor, notified investor rate, notify, pay, PIE, prescribed investor rate, tax file number
+Commissioner, excluded income, income, investor, multi-rate PIE, notice, notified foreign investor, notified investor rate, notify, pay, PIE, prescribed investor rate, tax file number
 
 2007 No 97 [s YA 1](#DLM1520575)“portfolio investor rate”, “prescribed investor rate”
 
@@ -64071,6 +64402,7 @@ Commissioner, excluded income, income, investor, multi-rate PIE, notified foreig
 - Section HM 60(5): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(4)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section HM 60(6): amended, on 1 October 2010, by [section 9(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981024) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section HM 60(6): amended, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 50(5)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2516255) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HM 60 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HM 60 list of defined terms **notified foreign investor**: inserted, on 29 August 2011, by [section 82(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819690) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -64989,7 +65321,7 @@ airport, airport operator, airport operator’s activities
 - (a) the time within which the person's return of income must be filed under [section 37](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994; or
 - (b) if the person or their tax agent applies for it, a further time allowed by the Commissioner.
 
-foreign-sourced amount, New Zealand resident, non-resident, notice, resident in New Zealand, tax credit, transitional resident
+apply, foreign-sourced amount, New Zealand resident, non-resident, notice, resident in New Zealand, tax credit, transitional resident
 
 2004 No 35 ss [FC 22–FC 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -65006,6 +65338,7 @@ foreign-sourced amount, New Zealand resident, non-resident, notice, resident in 
 - Section HR 8(4): replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 24 February 2016, by [section 194(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391784) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HR 8(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 293(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section HR 8(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 293(5)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178600) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HR 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -65377,7 +65710,7 @@ limited partnership, partner, partnership
 - (c) all assets and liabilities, and associated rights and obligations, of the qualifying companies are moved to the partnership, excluding those that are inappropriate for a partnership; and
 - (d) each partner must have the same net position in the partnership as to relevant assets and liabilities, and associated rights and obligations, as would arise on the winding up of the qualifying company or companies at the end of the income year before the transitional income year, treating any person who dies in the transitional year as still being a partner.
 
-ASC, Commissioner, company, income year, Inland Revenue Acts, limited partnership, memorandum account, partner, partnership, QCP transitional process, qualifying company, tax situation, transfer
+ASC, Commissioner, company, income year, Inland Revenue Acts, limited partnership, memorandum account, notice, partner, partnership, QCP transitional process, qualifying company, tax situation, transfer
 
 <details><summary>Amendment history</summary>
 
@@ -65390,6 +65723,7 @@ ASC, Commissioner, company, income year, Inland Revenue Acts, limited partnershi
 - Section HZ 4B(3)(d): amended, on 24 February 2016, by [section 195(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391786) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HZ 4B(5): amended (with effect on 1 April 2011), on 2 November 2012, by [section 111(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505160) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section HZ 4B(5)(a): replaced (with effect on 1 April 2011), on 2 November 2012, by [section 111(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505160) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section HZ 4B list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section HZ 4B list of defined terms **tax position**: repealed, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section HZ 4B list of defined terms **tax situation**: inserted, on 24 February 2016, by [section 243](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391966) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -65545,11 +65879,12 @@ PIE rules, portfolio investment entity
 - (a) the new law applies to the arrangement or to the person and the arrangement; or
 - (b) this subsection applies to the arrangement or to the person and the arrangement.
 
-arrangement, binding ruling, Commissioner, PIE rules, portfolio investment entity
+apply, arrangement, binding ruling, Commissioner, PIE rules, portfolio investment entity
 
 <details><summary>Amendment history</summary>
 
 - Section HZ 6: inserted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 295(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178601) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section HZ 6 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -65581,11 +65916,12 @@ arrangement, binding ruling, Commissioner, PIE rules, portfolio investment entit
 - (a) the new law applies to the arrangement or to the person and the arrangement; or
 - (b) this subsection applies to the arrangement or to the person and the arrangement.
 
-arrangement, binding ruling, Commissioner, settlement
+apply, arrangement, binding ruling, Commissioner, settlement
 
 <details><summary>Amendment history</summary>
 
 - Section HZ 7: added (with effect on 1 April 2008), on 7 December 2009, by [section 53](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226543) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section HZ 7 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -66293,9 +66629,15 @@ amount, company, loss, net income, pay, tax loss, tax year
 
 (3) In subsections (1) and (2), **extended return date** means the 31 March that, for company A and the tax year in which the amount of the tax loss is subtracted, is the latest date to which the time for providing the return of income may be extended under [section 37(5)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994.
 
-amount, Commissioner, company, extended return date, notify, pay, return of income, tax loss, tax year
+amount, Commissioner, company, extended return date, notice, notify, pay, return of income, tax loss, tax year
 
 2004 No 35 s [IG 2(2)(g), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section IC 9 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1517742"></a>
 
@@ -67208,7 +67550,7 @@ amount, attributable FIF income method, attributed CFC income, attributed CFC ne
 - (a) by applying the close of trading spot exchange rate on the last day of the accounting period for the accounts; or
 - (b) applying the average of the close of trading spot exchange rates for the 15th day of each complete month that falls in the accounting period.
 
-accounting period, attributed CFC income, attributed CFC loss, attributable FIF income method, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies
+accounting period, attributed CFC income, attributed CFC loss, attributable FIF income method, branch equivalent income, branch equivalent loss, CFC, close of trading spot exchange rate, company, FIF net loss, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, notice, resident group member, tax year, wholly-owned group, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
@@ -67226,6 +67568,7 @@ accounting period, attributed CFC income, attributed CFC loss, attributable FIF 
 - Section IQ 2B list of defined terms **close of trading spot exchange rate**: inserted (with effect on 1 July 2009), on 7 May 2012, by [section 77(7)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324092) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section IQ 2B list of defined terms **company**: inserted (with effect on 30 June 2009), on 29 August 2011, by [section 95(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819704) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section IQ 2B list of defined terms **FIF net loss**: inserted (with effect on 30 June 2009), on 29 August 2011, by [section 95(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819704) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section IQ 2B list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section IQ 2B list of defined terms **tax loss**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 
 </details>
@@ -68975,7 +69318,7 @@ total gifts × 33⅓%.
 
 (5) A credit under this section is a refundable tax credit under [section LA 7](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives) and is excluded from the application of [sections LA 2 to LA 6](#DLM1517895) (which relate to a person’s income tax liability).
 
-amount, charitable or other public benefit gift, refundable tax credit, tax agent, tax credit, tax year
+amount, apply, charitable or other public benefit gift, refundable tax credit, tax agent, tax credit, tax year
 
 2004 No 35 s [KC 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -68986,6 +69329,7 @@ amount, charitable or other public benefit gift, refundable tax credit, tax agen
 - Section LD 1(5): amended (with effect on 1 April 2015), on 24 February 2016, by [section 200](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391793) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section LD 1(5): amended (with effect on 1 April 2008), on 6 October 2009, by [section 321](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400846) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LD 1(5): amended, on 1 April 2008, by [section 440(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172655) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LD 1 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -69223,11 +69567,12 @@ amount, amount of tax, pay period, PAYE income payment, payroll donation, tax cr
 - (a) any tax obligation they may have:
 - (b) any statutory or legal requirement they may be obliged to meet from their PAYE income payment.
 
-amount, donee organisation, pay, pay period, PAYE income payment, payroll donation
+amount, ask, donee organisation, pay, pay period, PAYE income payment, payroll donation
 
 <details><summary>Amendment history</summary>
 
 - Section LD 8: added, on 6 January 2010, by [section 323](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400848) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section LD 8 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -69858,10 +70203,10 @@ amount, dividend, excess credit amount, FDP credit, imputation credit, tax credi
 
 (5) To obtain a refund of the credit, the person must—
 
-- (a) ask the Commissioner for the refund after the 31 May that follows the end of the tax year; and
+- (a) apply to the Commissioner for the refund after the 31 May that follows the end of the tax year; and
 - (b) meet the requirements of [section 78D](../1994/166-tax-administration-act-1994.md#DLM1264654) of the Tax Administration Act 1994.
 
-amount, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year
+amount, apply, Commissioner, company, dividend, exempt income, FDP credit, non-resident, pay, resident in New Zealand, shareholder, tax credit, tax year
 
 2004 No 35 ss [LB 1(1)(d), (l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -69869,6 +70214,8 @@ amount, Commissioner, company, dividend, exempt income, FDP credit, non-resident
 
 - Section LF 8(1): substituted (with effect on 1 April 2008), on 21 December 2010 (applying for the 2008–09 and later income years), by [section 108(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123529) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section LF 8(1)(b): amended (with effect on 1 July 2011), on 2 November 2012 (applying for income years beginning on or after 1 July 2009), by [section 116(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691365) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section LF 8(5)(a): amended, on 2 June 2016, by [section 49(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516058) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section LF 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 49(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516058) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -70723,7 +71070,7 @@ amount, company, corresponding income year, tax credit, tax loss component, tax 
 
 (8) *\[Repealed\]*
 
-attributed CFC income, attributed CFC loss, CFC, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, resident group member, tax year, wholly-owned group, wholly-owned group of companies
+attributed CFC income, attributed CFC loss, CFC, group of companies, income interest, jurisdictional attributed income, jurisdictional BE income, jurisdictional income ratio, New Zealand resident, notice, resident group member, tax year, wholly-owned group, wholly-owned group of companies
 
 <details><summary>Amendment history</summary>
 
@@ -70734,6 +71081,7 @@ attributed CFC income, attributed CFC loss, CFC, group of companies, income inte
 - Section LK 5B(8): repealed (with effect on 1 July 2009 and applying for income years beginning on or after that date), on 7 May 2012, by [section 79(3)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324096) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section LK 5B list of defined terms **branch equivalent income**: repealed (with effect on 1 July 2009), on 7 May 2012, by [section 79(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324096) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section LK 5B list of defined terms **branch equivalent loss**: repealed (with effect on 1 July 2009), on 7 May 2012, by [section 79(4)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324096) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section LK 5B list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -70971,9 +71319,15 @@ amalgamated company, amalgamating company, company, resident’s restricted amal
   - (i) in the order chosen by the amalgamated company by notice to the Commissioner; or
   - (ii) otherwise, on a pro rata basis.
 
-amalgamated company, amalgamating company, amalgamation, Commissioner, income tax liability, pay, tax credit, tax year
+amalgamated company, amalgamating company, amalgamation, Commissioner, income tax liability, notice, pay, tax credit, tax year
 
 2004 No 35 ss [LC 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LC 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section LK 14 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1518187"></a>
 
@@ -71320,7 +71674,7 @@ attached imputation credit × 54 ÷ 119.
 
 (7) [Section OZ 12](#DLM1632283) (Tax credits for non-resident investors) may apply to modify subsection (2).
 
-amount, associated person, company, consolidated group, corresponding income year, direct voting interest, dividend, imputation credit, non-resident, pay, post-treaty tax rate, resident in New Zealand, supplementary dividend, tax credit, tax year
+amount, associated person, company, consolidated group, corresponding income year, direct voting interest, dividend, imputation credit, non-resident, notify, pay, post-treaty tax rate, resident in New Zealand, supplementary dividend, tax credit, tax year
 
 2004 No 35 ss [LE 2(1), (2), (2A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [LE 3(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -71345,6 +71699,7 @@ amount, associated person, company, consolidated group, corresponding income yea
 - Section LP 2(7) heading: inserted (with effect on 1 April 2008), on 17 July 2013, by [section 71](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256378) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section LP 2(7): added, on 1 April 2008, by [section 450(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172746) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LP 2 list of defined terms **direct voting interest**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section LP 2 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section LP 2 list of defined terms **post-treaty tax rate**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms **supplementary dividend holding company**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section LP 2 list of defined terms **year of payment**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -72038,73 +72393,59 @@ Commissioner, home vendor mortgage, loan, notice
 
 ### Credits for savings in special home ownership accounts
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 2 June 2016, by [section 50](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516059) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1518393"></a>
 
 #### LZ 9 Savings in special home ownership accounts
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a person operates a special home ownership account in a tax year.
+- Section LZ 9: repealed, on 2 June 2016, by [section 50](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516059) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-**Tax credit**
+</details>
 
-(2) The person is entitled to a tax credit equal to an amount calculated using the formula—
-
-increase in savings × 0.045.
-
-**Definition of item in formula**
-
-(3) In the formula, **increase in savings** is the total amount in complete dollars of the person’s increase in savings for all special accounts in the tax year.
-
-**Relationship with sections LZ 10 and LZ 11**
-
-(4) [Sections LZ 10](#DLM1518397) and [LZ 11](#DLM1518399) override this section.
-
-amount, increase in savings, special home ownership account, tax credit, tax year
-
-2004 No 35 s [KG 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518397"></a>
 
 #### LZ 10 Maximum amount for 1 special home ownership account for 1 tax year
 
-For the purpose of calculating the amount of a credit under [section LZ 9](#DLM1518393), the maximum amount of a single increase in savings for a special home ownership account for a tax year is $3,000.
+<details><summary>Amendment history</summary>
 
-amount, increase in savings, special home ownership account, tax year
+- Section LZ 10: repealed, on 2 June 2016, by [section 50](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516059) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-2004 No 35 s [KG 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) proviso
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1518399"></a>
 
 #### LZ 11 Maximum amount for all special home ownership accounts for all tax years
 
-For the purpose of calculating the amount of a credit under [section LZ 9](#DLM1518393), the maximum amount of increase in savings for all special home ownership accounts of the person for all tax years is $10,250 for a special home ownership account.
+<details><summary>Amendment history</summary>
 
-amount, increase in savings, special home ownership account, tax year
+- Section LZ 11: repealed, on 2 June 2016, by [section 50](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516059) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-2004 No 35 s [KG 1(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1518401"></a>
 
 #### LZ 12 Meaning of increase in savings
 
-**Meaning**
+<details><summary>Amendment history</summary>
 
-(1) In [sections LZ 9 to LZ 11](#DLM1518393), **increase in savings**, in relation to a special home ownership account of a person and a tax year, means the total of—
+- Section LZ 12: repealed, on 2 June 2016, by [section 50](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516059) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-- (a) the amount by which the amount standing to the credit of that special home ownership account at the end of that tax year or the date of the closure of that account, whichever is the earlier, is more than the amount standing to the credit of that account, if any, at the end of the tax year immediately before that tax year; and
-- (b) the amount of resident withholding tax (RWT) withheld during that tax year from interest paid for the account.
+</details>
 
-**Withdrawals**
-
-(2) For the purposes of the definition of **increase in savings**,—
-
-- (a) an amount withdrawn from a special home ownership account in accordance with a withdrawal certificate is treated as not having been withdrawn:
-- (b) an amount withdrawn from a special home ownership account in accordance with a withdrawal certificate, and subsequently redeposited in the account, is treated as not having been redeposited.
-
-amount, increase in savings, interest, pay, RWT, special home ownership account, tax year, withdrawal certificate
-
-2004 No 35 s [KG 1(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1518405"></a>
 
@@ -73809,7 +74150,7 @@ amount, child, civil union partner, de facto partner, entitlement period, in-wor
   - (i) the person applies to receive the parental tax credit by instalment under [section MF 1](#DLM1518577) (Application for payment of tax credit by instalment); and
   - (ii) at any time during the period of 70 days, the person and their spouse, civil union partner, or de facto partner do not receive a social assistance payment and do not have a suspended entitlement to an income-tested benefit.
 
-assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit
+apply, assessment, civil union partner, de facto partner, dependent child, income-tested benefit, parental entitlement period, parental tax credit, social assistance payment, spouse, tax credit
 
 2004 No 35 ss [KD 2AA(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [KD 2AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -73820,6 +74161,7 @@ assessment, civil union partner, de facto partner, dependent child, income-teste
 - Section MD 11(5)(b): replaced, on 1 April 2016, by [section 83](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553895) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section MD 11(6)(b): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(2)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
 - Section MD 11(6)(b)(ii): amended, on 1 April 2015 (applying for dependent children born on or after that date), by [section 6(3)](../2014/28-taxation-parental-tax-credit-act-2014.md#DLM6111212) of the Taxation (Parental Tax Credit) Act 2014 (2014 No 28).
+- Section MD 11 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -74201,13 +74543,14 @@ amount, deduction, family scheme income, full-time earner, income tax liability,
 
 (3) **Selected period** is a relationship period chosen by the person for the purposes of this section and [sections 80KA to 80KG](../1994/166-tax-administration-act-1994.md#DLM1258180) of the Tax Administration Act 1994.
 
-Commissioner, pay, principal caregiver, relationship period, selected period, tax credit, tax year
+ask, Commissioner, pay, principal caregiver, relationship period, selected period, tax credit, tax year
 
 2004 No 35 s [KD 5(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section MF 1(1)(a): amended, on 1 April 2008, by [section 483](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172812) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 1 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -74230,7 +74573,7 @@ Commissioner, pay, principal caregiver, relationship period, selected period, ta
 
 (2) The person is not entitled to apply under [section MF 1](#DLM1518577) for the payment of the tax credit by instalment for the relationship period, and [section 80KN](../1994/166-tax-administration-act-1994.md#DLM1258192) applies.
 
-abating WFF tax credit, chief executive, Commissioner, income-tested benefit, notice of entitlement, pay, relationship period, tax credit
+abating WFF tax credit, apply, ask, chief executive, Commissioner, income-tested benefit, notice of entitlement, pay, relationship period, tax credit
 
 2004 No 35 s [KD 5(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -74238,6 +74581,8 @@ abating WFF tax credit, chief executive, Commissioner, income-tested benefit, no
 
 - Section MF 2(1)(b)(i): amended, on 1 April 2008, by [section 484(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 2 list of defined terms **abating WFF tax credit**: inserted, on 1 April 2008, by [section 484(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 2 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section MF 2 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section MF 2 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 484(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172813) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -74271,7 +74616,7 @@ attributed net income × 365 ÷ days.
 - (a) **attributed net income** is equal to such amount of the family scheme income expected to be attributable to the part of the tax year that is the part (the **calculation period**) for which the Commissioner determines that a tax credit is allowable to the person:
 - (b) **days** is the number of days in the calculation period.
 
-amount, Commissioner, family scheme income, tax credit, tax year, WFF tax credit
+amount, apply, Commissioner, family scheme income, tax credit, tax year, WFF tax credit
 
 2004 No 35 s [KD 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -74279,6 +74624,7 @@ amount, Commissioner, family scheme income, tax credit, tax year, WFF tax credit
 
 - Section MF 3 heading: amended, on 1 April 2008, by [section 485(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172814) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 3(2)(c): amended, on 1 April 2008, by [section 485(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172814) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section MF 3 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section MF 3 list of defined terms **family assistance credit**: repealed, on 1 April 2008, by [section 485(2)(b)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172814) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 3 list of defined terms **WFF tax credit**: inserted, on 1 April 2008, by [section 485(2)(a)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172814) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -74552,7 +74898,7 @@ amount, child, civil union partner, de facto partner, dependent child, entitleme
 - (b) was eligible to be a transitional resident at the time of the application; and
 - (c) notified the Commissioner before 1 June 2007 that they did not wish the application to be treated under [section HR 8(5)](#DLM1517674) (Transitional residents) as an election under [section HR 8(4)](#DLM1517674).
 
-amount, civil union partner, Commissioner, de facto partner, income tax, notify, pay, shortfall penalty, spouse, tax credit, tax year, transitional resident
+amount, apply, civil union partner, Commissioner, de facto partner, income tax, notify, pay, shortfall penalty, spouse, tax credit, tax year, transitional resident
 
 2004 No 35 s [KD 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -74560,6 +74906,7 @@ amount, civil union partner, Commissioner, de facto partner, income tax, notify,
 
 - Section MF 5(1): amended, on 1 April 2008, by [section 487](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172816) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 5(2): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 364(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178669) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section MF 5 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -74589,13 +74936,14 @@ amount, civil union partner, Commissioner, de facto partner, income tax, notify,
 
 (3) For an underpayment of the entitlement, an amount equal to the shortfall is used to satisfy the person's income tax liability, and any balance remaining is treated as tax paid in excess and available for use under [section LA 7(2)](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives).
 
-amount, Commissioner, family scheme, income tax liability, notice of entitlement, pay, tax, tax credit, tax year
+amount, apply, Commissioner, family scheme, income tax liability, notice of entitlement, pay, tax, tax credit, tax year
 
 <details><summary>Amendment history</summary>
 
 - Section MF 6: substituted (with effect on 1 April 2008), on 6 October 2009, by [section 365(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178670) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section MF 6(1)(a): amended, on 1 April 2008, by [section 488](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172817) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section MF 6(3): amended, on 1 April 2016, by [section 212](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391802) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section MF 6 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -74923,7 +75271,7 @@ amount, Commissioner, fund provider, pay, tax credit
 
 (3) If the fund provider does not pay the amount under subsection (2) as soon as practicable, they are treated as having an amount of tax credit paid in excess of that properly payable.
 
-amount, Commissioner, complying superannuation fund, employee’s superannuation accumulation, fund provider, KiwiSaver scheme, New Zealand, pay, tax credit
+amount, ask, Commissioner, complying superannuation fund, employee’s superannuation accumulation, fund provider, KiwiSaver scheme, New Zealand, pay, tax credit
 
 2004 No 35 ss [KJ 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OB 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) “member credit year”
 
@@ -74935,6 +75283,7 @@ amount, Commissioner, complying superannuation fund, employee’s superannuation
 - Section MK 8(1): amended, on 1 July 2013, by [section 94(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955165) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section MK 8(1): amended, on 1 July 2013, by [section 94(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955165) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section MK 8(2)(a): amended, on 1 April 2008, by [section 131](110-taxation-kiwisaver-act-2007.md#DLM1107405) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section MK 8 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -76361,7 +76710,7 @@ imputation credit, imputation debit, life insurer, policyholder base
 
 (5) No amount may give rise to more than 1 imputation credit.
 
-amount, category A income, Commissioner, company, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee
+amount, category A income, Commissioner, company, FDP credit, further income tax, ICA company, imputation credit, imputation credit account, income, income tax, life insurer, notice, pay, provisional tax, schedular income tax liability, schedular policyholder base income, tax account with the Commissioner, tax credit, tax pooling account, tax year, trustee
 
 2004 No 35 s [ME 4(1)(a), (1C), (2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -76375,6 +76724,7 @@ amount, category A income, Commissioner, company, FDP credit, further income tax
 - Section OB 4(3)(h): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 92(1)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section OB 4(4): substituted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 112(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388851) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section OB 4 list of defined terms **branch equivalent tax account**: repealed, on 1 July 2012, by [section 92(2)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324111) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
+- Section OB 4 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section OB 4 list of defined terms **policyholder base income tax liability**: repealed, on 1 July 2010, by [section 381(3)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms **schedular income tax liability**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 4 list of defined terms **schedular policyholder base income**: inserted, on 1 July 2010, by [section 381(3)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400932) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -76494,13 +76844,14 @@ amount, ICA company, imputation credit, pay, qualifying company election tax
 
 (3) The credit date is the day the Commissioner is notified in the company's return of income of the entitlement to the credit.
 
-amount, Commissioner, ICA company, imputation credit, return of income, tax credit
+amount, Commissioner, ICA company, imputation credit, notify, return of income, tax credit
 
 2004 No 35 s [ME 4(1)(ib), (2)(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section OB 7C: inserted, on 1 April 2008, by [section 495](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172831) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section OB 7C list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -78515,7 +78866,7 @@ further income tax, imputation rules, income tax
 
 (9) An election under this section must follow the form of an election under [section OB 13(5)](#DLM1518724). However, if subsection (3) or (4) apply to transfer a debit or treat an amount of tax as having been paid, company A must also provide a notice of agreement from company B in relation to the amount of excess tax payment.
 
-amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies
+amount, Commissioner, company, excess tax payment, imputation additional tax, imputation credit account, income tax, income tax liability, notice, pay, provisional tax, tax loss, tax pooling account, tax year, ultimate owner, wholly-owned group of companies
 
 2004 No 35 s [ME 9B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -78532,6 +78883,7 @@ amount, Commissioner, company, excess tax payment, imputation additional tax, im
 - Section OB 71(5)(c): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 398(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OB 71(6): amended (with effect on 1 April 2008), on 7 September 2010, by [section 100(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186432) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section OB 71(9): amended (with effect on 1 April 2008), on 6 October 2009, by [section 398(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178681) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section OB 71 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -78903,9 +79255,16 @@ FDP credit, FDPA company, imputation credit, income year, statutory producer boa
 
 (2) A producer board must notify the Commissioner of an election referred to in subsection (1) no later than the time allowed for the statutory producer board to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
 
-Commissioner, dividend, income year, return of income, statutory producer board, tax year
+Commissioner, dividend, income year, notice, notify, return of income, statutory producer board, tax year
 
 2004 No 35 s [ME 30(3), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 77 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section OB 77 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1518932"></a>
 
@@ -79091,9 +79450,15 @@ co-operative company, FDP credit, FDPA company, imputation credit, income year
 
 (3) A co-operative company must notify the Commissioner of an election referred to in subsection (1)(a) no later than the time allowed for the company to file a return of income for the tax year corresponding to the income year in relation to which the distribution is made.
 
-Commissioner, co-operative company, income year, notify, return of income, tax year
+Commissioner, co-operative company, income year, notice, notify, return of income, tax year
 
 2004 No 35 s [ME 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OB 82 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Tables of credits and debits in memorandum accounts
 
@@ -79922,13 +80287,14 @@ amount, company, dividend, FDP, FDP account, FDP credit, FDP ratio, FDPA company
 
 (9) In the application of this section to a consolidated group, a dividend paid between group companies is disregarded.
 
-amount, arrangement, benchmark dividend, Commissioner, company, consolidated group, co-operative company, dividend, FDP, FDP debit, FDP ratio, FDPA company, pay, statutory producer board, tax advantage, tax year
+amount, arrangement, benchmark dividend, Commissioner, company, consolidated group, co-operative company, dividend, FDP, FDP debit, FDP ratio, FDPA company, notify, pay, statutory producer board, tax advantage, tax year
 
 2004 No 35 ss [MG 8(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MG 16A(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section OC 28(4): amended, on 1 October 2010, by [section 13](../2010/27-taxation-budget-measures-act-2010.md#DLM2981028) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section OC 28 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -81008,9 +81374,15 @@ BETA person, branch equivalent tax account, Commissioner, income year, notify, r
 
 (3) The person ends their status as a BETA person from the first day of the income year after the income year in which the election referred to in subsection (1) is made but only if they file an annual branch equivalent tax account return for the year of election in the time allowed by [section 78(3)](../1994/166-tax-administration-act-1994.md#DLM352108) of the Tax Administration Act 1994.
 
-annual branch equivalent tax account return, BETA person, branch equivalent tax account, income year
+annual branch equivalent tax account return, BETA person, branch equivalent tax account, income year, notice
 
 2004 No 35 s [MF 13(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section OE 18 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Branch equivalent tax credits
 
@@ -82670,7 +83042,7 @@ company, consolidated imputation group, imputation credit, imputation credit acc
 - (a) the imputation credit account of the group were the imputation credit account of the company:
 - (b) a credit in the imputation credit account for the purposes of those sections were reduced by the amount of a refund to a company that is part of the group.
 
-Commissioner, company, consolidated group, consolidated imputation group, further income tax, ICA company, imputation additional tax, imputation credit account, imputation group, imputation penalty tax, income tax, notify, pay, tax
+apply, Commissioner, company, consolidated group, consolidated imputation group, further income tax, ICA company, imputation additional tax, imputation credit account, imputation group, imputation penalty tax, income tax, notify, pay, tax
 
 2004 No 35 s [ME 14(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -82688,6 +83060,7 @@ Commissioner, company, consolidated group, consolidated imputation group, furthe
 - Section OP 6(7) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 446(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): added (with effect on 1 April 2008), on 6 October 2009, by [section 446(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6(7): amended (with effect on 1 April 2013), on 17 July 2013, by [section 83](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166030) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section OP 6 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section OP 6 list of defined terms **Commissioner**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 446(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms **consolidated group**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 446(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section OP 6 list of defined terms **ICA company**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 446(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178685) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -86201,9 +86574,15 @@ amount, Commissioner, dividend treated as interest, interest, non-resident passi
 
 (7) Despite subsections (2) and (5), if the excess amount arises from an act or omission by the payee, the payer must pay the full amount withheld to the Commissioner and is not liable to repay the excess amount to the payee or another person.
 
-amount, amount of tax, Commissioner, dividend, dividend treated as interest, interest, Maori authority, non-resident passive income, notice, NRWT, pay, resident passive income, RWT, RWT withholding certificate, shareholder dividend statement, tax year, taxable Maori authority distribution
+amount, amount of tax, apply, Commissioner, dividend, dividend treated as interest, interest, Maori authority, non-resident passive income, notice, NRWT, pay, resident passive income, RWT, RWT withholding certificate, shareholder dividend statement, tax year, taxable Maori authority distribution
 
 2004 No 35 ss [NF 6(2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 7(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 16A(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RA 12 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Payment dates
 
@@ -86238,7 +86617,7 @@ amount, amount of tax, Commissioner, dividend, dividend treated as interest, int
 
 (4) For the purposes of subsection (2)(a)(i), a return of income is linked to a tax agent if the Commissioner has been notified that the return is to be filed by the tax agent who has an extension of time under [section 37(4)](../1994/166-tax-administration-act-1994.md#DLM351161) of the Tax Administration Act 1994.
 
-Commissioner, corresponding income year, income statement, notify, pay, return of income, tax agent, tax year, terminal tax
+ask, Commissioner, corresponding income year, income statement, notify, pay, return of income, tax agent, tax year, terminal tax
 
 2004 No 35 s [MC 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -86246,6 +86625,7 @@ Commissioner, corresponding income year, income statement, notify, pay, return o
 
 - Section RA 13(1)(b): amended (with effect from 1 April 2008), on 29 May 2008, by [section 38(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328079) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RA 13(2)(a)(i): amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 112(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546348) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section RA 13 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -86486,13 +86866,14 @@ amalgamated company, amalgamating company, amalgamation, amount of tax, close co
 
 (4) When regulations referred to in subsection (3) are made, they apply to quarters starting from a date at least 1 month following the date the regulations were made. Regulations that reduce the rate of interest from the prescribed rate of interest at the time, if made at least 1 month before the quarter ends, may apply for that quarter.
 
-amount of tax, employment-related loan, extra pay, income, income tax liability, interest, notify, pay, prescribed rate of interest, quarter, salary or wages, schedular payment, tax
+amount of tax, ask, employment-related loan, extra pay, income, income tax liability, interest, notify, pay, prescribed rate of interest, quarter, salary or wages, schedular payment, tax
 
 2004 No 35 ss [NC 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md),[ND 1F](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RA 21(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 494(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178690) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 21 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -86884,7 +87265,7 @@ amount, assessment, Commissioner, consolidated group, corresponding income year,
 
 (7) *\[Repealed\]*
 
-amount, Commissioner, corresponding income year, GST ratio, instalment date, pay, provisional tax, ratio instalment date, residual income tax, tax year
+amount, Commissioner, corresponding income year, GST ratio, inform, instalment date, pay, provisional tax, ratio instalment date, residual income tax, tax year
 
 2004 No 35 s [MB 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -86894,6 +87275,7 @@ amount, Commissioner, corresponding income year, GST ratio, instalment date, pay
 - Section RC 7(6): substituted, on 1 April 2008, by [section 527](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172906) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 7(7) heading: repealed, on 6 October 2009, pursuant to [section 499(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7(7): repealed, on 6 October 2009, by [section 499(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RC 7 list of defined terms **inform**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 7 list of defined terms **qualifying event**: repealed, on 6 October 2009, by [section 499(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RC 7 list of defined terms **self-assessed adverse event**: repealed, on 6 October 2009, by [section 499(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2266313) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
@@ -86932,7 +87314,7 @@ amount, Commissioner, corresponding income year, GST ratio, instalment date, pay
 (4) The Commissioner must calculate a person’s GST ratio, informing them by—
 
 - (a) including the percentage figure on the person’s preprinted GST return form; or
-- (b) advising them in writing or by telephone; or
+- (b) *\[Repealed\]*
 - (c) some other means.
 
 **Adjustment to GST ratio**
@@ -86974,7 +87356,7 @@ amount, Commissioner, corresponding income year, GST ratio, instalment date, pay
 
 (9) [Sections RZ 4](#DLM1520555) (GST ratio method: 2010–11 to 2013–14 income years) and [RZ 5D](#DLM3547100) (Standard method or GST method: transition for Maori authorities) modify this section.
 
-amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year
+amount, assessment, base amount, Commissioner, corresponding income year, GST, GST ratio, income tax, inform, instalment date, pay, provisional tax, residual income tax, return, tax year, taxable supply, total taxable supplies, transitional year
 
 2004 No 35 s [MB 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -86982,11 +87364,13 @@ amount, assessment, base amount, Commissioner, corresponding income year, GST, G
 
 - Section RC 8(3B) heading: inserted, on 1 April 2008, by [section 528(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172907) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(3B): inserted, on 1 April 2008, by [section 528(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172907) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 8(4)(b): repealed, on 2 June 2016, by [section 51(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516060) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 8(7B) heading: inserted, on 1 April 2008, by [section 528(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172907) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(7B): inserted, on 1 April 2008, by [section 528(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172907) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 8(9): amended (with effect on 1 October 2010), on 21 December 2010, by [section 122](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425650) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section RC 8(9): amended, on 1 October 2010, by [section 26](../2010/27-taxation-budget-measures-act-2010.md#DLM2981044) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RC 8(9): amended, on 1 October 2008, by [section 40](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328081) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RC 8 list of defined terms **inform**: inserted, on 2 June 2016, by [section 51(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516060) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -87257,9 +87641,15 @@ amount, corresponding income year, first business day, GST, initial provisional 
 
 A person who meets the requirements of [section RC 16(2) and (3)](#DLM1519846) for a tax year may choose to use a GST ratio for the corresponding income year if they inform the Commissioner of their election before the start of the income year.
 
-Commissioner, corresponding income year, GST ratio, tax year
+Commissioner, corresponding income year, GST ratio, inform, tax year
 
 2004 No 35 s [MB 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RC 15 list of defined terms **inform**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1519846"></a>
 
@@ -87329,7 +87719,7 @@ amount, GST ratio, pay, provisional tax, registered person, residual income tax,
 
 (4) Despite subsections (2) and (3), a person may use a GST ratio for an instalment period referred to in subsection (3) if—
 
-- (a) they apply in writing or by telephone to the Commissioner; and
+- (a) they ask the Commissioner; and
 - (b) the Commissioner considers—
   - (i) the failure to file the return is caused by an event or circumstance beyond the person’s control; and
   - (ii) the event or circumstance provides reasonable justification or excuse for the failure; and
@@ -87347,14 +87737,16 @@ amount, GST ratio, pay, provisional tax, registered person, residual income tax,
 - (a) the person fails to file a return due after the date of the notice unless the failure is anticipated and referred to in the notice; and
 - (b) the instalment period begins on or after the due date of the return described in paragraph (a).
 
-assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notify, pay, provisional tax, residual income tax, return of income, tax year, taxable period
+ask, assessment, Commissioner, corresponding income year, GST ratio, income tax liability, notice, notify, pay, provisional tax, residual income tax, return of income, tax year, taxable period
 
 2004 No 35 s [MB 15(5)–(10)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RC 17(1)(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 222(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391838) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
-- Section RC 17(4)(a): amended, on 1 April 2008, by [section 532](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172911) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 17(4)(a): replaced, on 2 June 2016, by [section 52(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516061) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 17 list of defined terms **ask**: inserted, on 2 June 2016, by [section 52(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516061) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 17 list of defined terms **notice**: inserted, on 2 June 2016, by [section 52(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516061) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 17 list of defined terms **residual income tax**: inserted, on 1 April 2016, by [section 222(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391838) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 17 list of defined terms **return of income**: inserted, on 1 April 2016, by [section 222(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391838) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
@@ -87373,7 +87765,7 @@ assessment, Commissioner, corresponding income year, GST ratio, income tax liabi
 
 **Informing Commissioner of decision to change**
 
-(2) The person must inform the Commissioner of their decision under subsection (1)(a), and may do this either in writing or by telephone. Subsection (4) or (5) then applies for the remaining instalments of provisional tax for the tax year.
+(2) The person must inform the Commissioner of their decision under subsection (1)(a). Subsection (4) or (5) then applies for the remaining instalments of provisional tax for the tax year.
 
 **Date on which use of GST ratio stopped**
 
@@ -87391,7 +87783,7 @@ assessment, Commissioner, corresponding income year, GST ratio, income tax liabi
 
 **Changing method after instalment date**
 
-(5) If the person is unable or decides not to use the GST ratio after an instalment date, and [section RC 3(3)](#DLM1519805) does not apply, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under [section RC 5(5)](#DLM1519810) using the estimation method. For this purpose, the person may provide the estimate in writing or by telephone.
+(5) If the person is unable or decides not to use the GST ratio after an instalment date, and [section RC 3(3)](#DLM1519805) does not apply, they must determine the amount of provisional tax payable on instalment for the remainder of the income year under [section RC 5(5)](#DLM1519810) using the estimation method. The person must inform the Commissioner of the estimate.
 
 **Date of application when method changed**
 
@@ -87409,18 +87801,21 @@ assessment, Commissioner, corresponding income year, GST ratio, income tax liabi
   - (ii) their 6-month taxable period is aligned with their balance date under [section 15B](../1985/141-goods-and-services-tax-act-1985.md#DLM83418) of the Goods and Services Tax Act 1985:
 - (c) [section 120KE(5) to (7)](../1994/166-tax-administration-act-1994.md#DLM355315) of the Tax Administration Act 1994 applies in deciding whether use of money interest is payable in relation to instalments under the new method.
 
-amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, instalment date, pay, provisional tax, return of income, tax year, taxable period
+amount, assessment, balance date, Commissioner, corresponding income year, GST ratio, income tax liability, income year, inform, instalment date, pay, provisional tax, return of income, tax year, taxable period
 
 2004 No 35 s [MB 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RC 18(2): amended, on 2 June 2016, by [section 53(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516062) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 18(2): amended, on 1 April 2008, by [section 533(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172912) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RC 18(3)(bb): inserted, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 18(4): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 18(4): amended, on 1 April 2008, by [section 533(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172912) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 18(5): amended, on 2 June 2016, by [section 53(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516062) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 18(5): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RC 18(6): amended, on 1 April 2016 (applying for the 2016–17 and later income years), by [section 223(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RC 18 list of defined terms **inform**: inserted, on 2 June 2016, by [section 53(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516062) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RC 18 list of defined terms **return of income**: inserted, on 1 April 2016, by [section 223(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391839) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 
 </details>
@@ -87449,19 +87844,21 @@ Linked to GST Act 1985, as previous subsection contained references to it. Also 
 
 **Informing Commissioner**
 
-(3) For the purposes of subsection (2), the person must inform the Commissioner of both the disposal of the asset and the value of its supply, and may do this either in writing or by telephone.
+(3) For the purposes of subsection (2), the person must inform the Commissioner of both the disposal of the asset and the value of its supply.
 
 **Rounding percentages**
 
 (4) In the determination of the value of the supply of the asset under subsection (1)(b)(i), the amount must be rounded to a whole percentage number.
 
-amount, base amount, business, Commissioner, GST, GST ratio, income year, pay, provisional tax, revenue account property, taxable activity, taxable period, taxable supply, total taxable supplies
+amount, base amount, business, Commissioner, GST, GST ratio, income year, inform, pay, provisional tax, revenue account property, taxable activity, taxable period, taxable supply, total taxable supplies
 
 2004 No 35 s [MB 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RC 19(2): substituted, on 1 April 2008, by [section 534](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172913) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 19(3): amended, on 2 June 2016, by [section 54(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516063) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 19 list of defined terms **inform**: inserted, on 2 June 2016, by [section 54(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516063) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -87743,13 +88140,16 @@ amount, balance date, Commissioner, GST ratio, income year, instalment date, not
 
 (6) The amount of each instalment is calculated under [section RC 10](#DLM1519824).
 
-amount, Commissioner, corresponding income year, GST, pay, provisional tax, provisional tax rules, registered person, tax year, taxable period
+amount, apply, ask, Commissioner, corresponding income year, GST, notify, pay, provisional tax, provisional tax rules, registered person, tax year, taxable period
 
 2004 No 35 s [MB 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RC 26(5): substituted, on 1 April 2008, by [section 537](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172916) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RC 26 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 26 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RC 26 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -88100,9 +88500,15 @@ assessable income, business, early-payment discount, income year, pay, provision
 - (a) 6.7%, if no rate is set under paragraph (b):
 - (b) the rate set by the Governor-General by Order in Council.
 
-amount, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax
+amount, apply, balance date, Commissioner, corresponding income year, early-payment discount, income, income tax, income year, pay, residual income tax, return of income, small-business person, tax account with the Commissioner, tax year, terminal tax
 
 2004 No 35 s [MBB 2(1)(b), (c), (2)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RC 38 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1519924"></a>
 
@@ -88828,7 +89234,7 @@ extra pay + annualised amount + low threshold amount.
   - (iii) for secondary code SH, $48,001:
   - (iv) for secondary code ST, $70,001.
 
-amount, amount of tax, employee, extra pay, pay, PAYE income payment
+amount, amount of tax, employee, extra pay, notify, pay, PAYE income payment
 
 2004 No 35 s [NC 2(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -88844,6 +89250,7 @@ amount, amount of tax, employee, extra pay, pay, PAYE income payment
 - Section RD 17(3): substituted, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4) heading: added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RD 17(4): added, on 1 April 2010 (applying for the 2010–11 and later income years), by [section 104(2)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226578) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RD 17 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -89074,13 +89481,15 @@ amount of tax, business, Commissioner, company, employer, employer monthly sched
 
 (6) An amount paid to the Commissioner under subsection (5) is treated as the amount of tax for a PAYE income payment made on the date of the Commissioner’s notice. [Section 120U](../1994/166-tax-administration-act-1994.md#DLM355395) of the Tax Administration Act 1994 overrides this subsection.
 
-amount, amount of tax, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notify, pay, PAYE income payment, PAYE intermediary
+amount, amount of tax, apply, arrangement, Commissioner, double tax agreement, employee, employer, employer monthly schedule, exempt income, income tax, notice, notify, pay, PAYE income payment, PAYE intermediary
 
 2004 No 35 s [NC 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RD 23(4): amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RD 23 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 23 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -89100,9 +89509,15 @@ amount, amount of tax, arrangement, Commissioner, double tax agreement, employee
 
 (2) The non-resident contractor may apply to the Commissioner to provide them with an exemption certificate under [section 24M](../1994/166-tax-administration-act-1994.md#DLM1252627) of the Tax Administration Act 1994 for a contract payment made to them or another person acting on their behalf in relation to a contract activity or service set out in the certificate for which no amount of tax is to be withheld.
 
-amount, amount of tax, Commissioner, contract activity or service, contract payment, double tax agreement, exemption certificate, income, income tax, Inland Revenue Acts, non-resident contractor, pay
+amount, amount of tax, apply, Commissioner, contract activity or service, contract payment, double tax agreement, exemption certificate, income, income tax, Inland Revenue Acts, non-resident contractor, pay
 
 2004 No 35 s [NC 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), Income Tax (Withholding Payments) Regulations 1979, regulation 5(3)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 24 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Fringe benefit tax (FBT) rules and fringe benefits
 
@@ -89310,14 +89725,21 @@ amount, employee, employer, FBT, income year, motor vehicle, private use, quarte
 
 **When circumstances change**
 
-(6) An employer may ask the Commissioner to amend the starting point of the 24-hour period, or to treat the election as revoked, if the employer’s circumstances have changed in a way that—
+(6) An employer may apply to the Commissioner to amend the starting point of the 24-hour period, or to treat the election as revoked, if the employer’s circumstances have changed in a way that—
 
 - (a) is more than minor; and
 - (b) makes the starting point no longer relevant to the employer’s business.
 
-business, Commissioner, day, employer, income year, motor vehicle, notify, quarter, tax year
+apply, business, Commissioner, day, employer, income year, motor vehicle, notify, quarter, tax year
 
 2004 No 35 s [ND 1AB](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RD 30(6): amended, on 2 June 2016, by [section 58(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516069) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RD 30 list of defined terms **apply**: inserted, on 2 June 2016, by [section 58(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516069) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1520021"></a>
 
@@ -90289,13 +90711,14 @@ amount, associated person, employee, employer, FBT, fringe benefit, GST, income 
 
 (2) Despite subsection (1), an employer may ask the Commissioner to replace the FBT liability determined for the final quarter under this section with an amount calculated under [section RD 59(4)](#DLM1520127). The employer must provide the information necessary for the calculation.
 
-amount, Commissioner, employer, FBT, fringe benefit, pay, quarter, tax year
+amount, ask, Commissioner, employer, FBT, fringe benefit, pay, quarter, tax year
 
 2004 No 35 ss [ND 1(2)(b), (4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 2(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RD 58(1): substituted, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 67(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981124) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section RD 58 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -90352,7 +90775,7 @@ amount, employee, employer, FBT, fringe benefit, pay, quarter, tax year
 
 **Income year basis**
 
-(2) The employer may choose to pay their FBT liability on an income year basis, informing the Commissioner of their decision in writing or by telephone no later than—
+(2) The employer may choose to pay their FBT liability on an income year basis, informing the Commissioner of their decision no later than—
 
 - (a) the last day of the first quarter of the relevant income year; or
 - (b) the last day of the quarter in which the employer first starts employing employees, if subsection (1)(c) applies.
@@ -90376,7 +90799,7 @@ amount, employee, employer, FBT, fringe benefit, pay, quarter, tax year
 
 (6) If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under [section RA 5(1)(a) and (c)](#DLM1519735) must be aggregated.
 
-amount of tax, business, close company, Commissioner, employee, employer, employer's superannuation cash contribution, FBT, fringe benefit, gross, income year, pay, PAYE income payment, quarter, shareholder-employee, tax year
+amount of tax, ask, business, close company, Commissioner, employee, employer, employer's superannuation cash contribution, FBT, fringe benefit, gross, income year, inform, pay, PAYE income payment, quarter, shareholder-employee, tax year
 
 2004 No 35 ss [ND 1(2)(c), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 15(7), (8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -90386,13 +90809,16 @@ amount of tax, business, close company, Commissioner, employee, employer, employ
 - Section RD 60(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 517(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60(1)(a): amended (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 17 July 2013, by [section 86(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166031) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RD 60(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 517(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60(2): amended, on 2 June 2016, by [section 59(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516070) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60(2)(b): amended, on 1 April 2009, by [section 18(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825918) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section RD 60(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 69(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 60(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 69(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981126) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 60(3)(a): amended, on 1 April 2009, by [section 8(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764926) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 60(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 517(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60 list of defined terms **ask**: inserted, on 2 June 2016, by [section 59(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516070) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 60 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 517(4)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 60 list of defined terms **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 517(4)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178701) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 60 list of defined terms **inform**: inserted, on 2 June 2016, by [section 59(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516070) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -90409,7 +90835,7 @@ amount of tax, business, close company, Commissioner, employee, employer, employ
 
 **Annual basis**
 
-(2) The employer may choose to pay their FBT liability on an annual basis, informing the Commissioner of their decision in writing or by telephone no later than—
+(2) The employer may choose to pay their FBT liability on an annual basis, informing the Commissioner of their decision no later than—
 
 - (a) 30 June in the relevant tax year; or
 - (b) the last day of the quarter in which the employer first starts employing employees, if subsection (1)(b) applies.
@@ -90433,7 +90859,7 @@ amount of tax, business, close company, Commissioner, employee, employer, employ
 
 (6) If an employer ceases business and starts a new business, or operates 2 or more businesses at the same time, the total of all amounts of tax withheld under [section RA 5(1)(a) and (c)](#DLM1519735) must be aggregated.
 
-amount of tax, business, Commissioner, employee, employer, employer's superannuation cash contribution, employer’s superannuation contribution, FBT, fringe benefit, gross, pay, PAYE income payment, quarter, shareholder-employee, tax year
+amount of tax, ask, business, Commissioner, employee, employer, employer's superannuation cash contribution, employer’s superannuation contribution, FBT, fringe benefit, gross, inform, pay, PAYE income payment, quarter, shareholder-employee, tax year
 
 2004 No 35 ss [ND 1(2)(c), (4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -90442,11 +90868,14 @@ amount of tax, business, Commissioner, employee, employer, employer's superannua
 - Section RD 61(1)(a): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 518(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended (with effect on 1 April 2009), on 6 October 2009, by [section 518(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 61(1)(a): amended, on 1 April 2009, by [section 19](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825919) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section RD 61(2): amended, on 2 June 2016, by [section 60(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516071) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61(3)(a): amended, on 1 April 2011 (applying for the 2011–12 income year and later income years), by [section 70(2)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)(a): amended (with effect on 1 April 2010), on 28 May 2010 (applying for the 2010–11 income year and later income years), by [section 70(1)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981127) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
 - Section RD 61(3)(a): amended, on 1 April 2009, by [section 9(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764927) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section RD 61(6): amended (with effect on 1 April 2008), on 6 October 2009, by [section 518(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 61 list of defined terms **ask**: inserted, on 2 June 2016, by [section 60(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516071) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 61 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 518(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178702) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 61 list of defined terms **inform**: inserted, on 2 June 2016, by [section 60(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516071) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -90694,9 +91123,9 @@ amount, amount of tax, defined benefit fund, employer, employer's superannuation
 
 **Revoking election**
 
-(2) The employee's election is valid until revoked in writing.
+(2) The employee's election is valid until they notify their employer of its revocation.
 
-employee, employer, employer's superannuation cash contribution, PAYE rules, salary or wages
+employee, employer, employer's superannuation cash contribution, notify, PAYE rules, salary or wages
 
 2004 No 35 s [NE 2A(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -90706,8 +91135,10 @@ employee, employer, employer's superannuation cash contribution, PAYE rules, sal
 - Section RD 68(1): amended (with effect on 1 April 2008), on 6 October 2009, by [section 521(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 68(2) heading: added (with effect on 1 April 2008), on 6 October 2009, by [section 521(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 68(2): added (with effect on 1 April 2008), on 6 October 2009, by [section 521(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 68(2): amended, on 2 June 2016, by [section 61(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516072) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RD 68 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 521(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RD 68 list of defined terms **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 521(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178709) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RD 68 list of defined terms **notify**: inserted, on 2 June 2016, by [section 61(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516072) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -91099,9 +91530,15 @@ amount, exempt income, notify, pay, resident passive income, RWT, RWT exemption 
 - (a) person A could not reasonably be expected to be aware that the payment was resident passive income; or
 - (b) for an amount that is a redemption payment, person A could not reasonably be expected to be aware of the amount that consisted of resident passive income.
 
-amount, pay, redemption payment, resident passive income, RWT
+amount, pay, redemption payment, request, resident passive income, RWT
 
 2004 No 35 s [NF 2(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RE 6 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1520210"></a>
 
@@ -91235,11 +91672,12 @@ amount, amount of tax, interest, pay, resident passive income, RWT, RWT exemptio
 
 (4) Subsection (2) does not apply if the payer or the holder applies under [section RM 8(4) or (5)](#DLM1520428) (Overpaid RWT or NRWT), as applicable, for a refund in relation to the amount withheld before the next 31 March after the date on which the amount of tax was withheld.
 
-amount of tax, attributing interest, FIF, pay, resident passive income, RWT, tax
+amount of tax, apply, attributing interest, FIF, pay, resident passive income, RWT, tax
 
 <details><summary>Amendment history</summary>
 
 - Section RE 10B: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 107(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226584) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RE 10B list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -91634,7 +92072,7 @@ amount, inflation-indexed instrument, interest, money lent, pay
 
 (4) The rate chosen under subsection (2) or (3) applies to amounts of tax withheld from the date on which notice is given.
 
-amount of tax, company, notify, pay, replacement payment, resident passive income, share-lending arrangement, tax withheld
+amount of tax, company, notice, notify, pay, replacement payment, resident passive income, share-lending arrangement, tax withheld
 
 2004 No 35 ss [NF 2A(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 2D(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -91644,6 +92082,7 @@ amount of tax, company, notify, pay, replacement payment, resident passive incom
 - Section RE 19(2): amended (with effect from 1 April 2008), on 29 May 2008, by [section 46(a)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328087) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section RE 19(2): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RE 19(3): amended (with effect from 1 April 2008), on 29 May 2008, by [section 46(b)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328087) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section RE 19 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -91816,9 +92255,15 @@ amount, pay, resident passive income, RWT, RWT proxy
 
 (3) If the holder of an RWT exemption certificate becomes aware they no longer meet the requirements, they must notify the Commissioner under [section 32K](../1994/166-tax-administration-act-1994.md#DLM1258132) of the Tax Administration Act 1994.
 
-Commissioner, notify, RWT exemption certificate
+apply, Commissioner, notify, RWT exemption certificate
 
 2004 No 35 ss [NF 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 11(1), (2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RE 27 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1520296"></a>
 
@@ -91932,13 +92377,14 @@ Commissioner, dividend, income, interest, notice, notify, pay, RWT exemption cer
 
 **member** means a partner, joint venturer, a trustee, or a member of a body.
 
-amount, member, partner, partnership, pay, RWT, RWT exemption certificate, RWT rules, taxable activity, trustee
+amount, member, notify, partner, partnership, pay, RWT, RWT exemption certificate, RWT rules, taxable activity, trustee
 
 2004 No 35 s [NF 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RE 30(10) **partnership** and **partner**: repealed, on 1 April 2008, by [section 22(1)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185122) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
+- Section RE 30 list of defined terms **notify**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -92506,13 +92952,14 @@ amount, amount of tax, filing taxpayer, foreign withholding tax, interest, New Z
 
 (2) The rate of NRWT payable on the amount is 0%.
 
-amount, company, life insurer, New Zealand, non-resident passive income, NRWT, pay, resident in New Zealand
+amount, apply, company, life insurer, New Zealand, non-resident passive income, NRWT, pay, resident in New Zealand
 
 2004 No 35 [s NG 2(1)(b)(iii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RF 12C: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 536(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178719) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RF 12C list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -92971,7 +93418,7 @@ amount, company, foreign dividend, group investment fund, ICA company, Maori aut
 
 (2) *\[Repealed\]*
 
-amount of tax, assessment, Commissioner, pay, refundable tax credit, tax
+amount of tax, assessment, Commissioner, notice, pay, refundable tax credit, tax
 
 2004 No 35 s [MD 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -92982,6 +93429,7 @@ amount of tax, assessment, Commissioner, pay, refundable tax credit, tax
 - Section RM 2(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 2(2) heading: repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, pursuant to [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section RM 2(2): repealed (with effect on 1 April 2013 and applying to overpayments for the 2013–14 and later tax years), on 17 July 2013, by [section 87(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166032) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section RM 2 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 2 list of defined terms **refundable tax credit**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 541(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401105) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -93032,7 +93480,7 @@ amount, amount of tax, assessment, Commissioner, pay, tax year
 
 **When this section applies**
 
-(1) This section applies when an income statement has been provided to a person and the result is that an amount of tax must be refunded to the person. For the purposes of this section, the amount of tax must be more than $200.
+(1) This section applies when an income statement has been provided to a person and the result is that an amount of tax must be refunded to the person. For the purposes of this section, the amount of tax must be more than $600.
 
 **Refundable credits**
 
@@ -93052,6 +93500,7 @@ amount of tax, Commissioner, income statement, refundable tax credit
 
 <details><summary>Amendment history</summary>
 
+- Section RM 5(1): amended (with effect on 1 April 2016 and applying for income statements issued on or after that date), on 2 June 2016, by [section 62(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516073) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 5(1B) heading: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 542(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 5(1B): inserted (with effect on 1 April 2008), on 6 October 2009, by [section 542(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 5 list of defined terms **refundable tax credit**: added (with effect on 1 April 2008), on 6 October 2009, by [section 542(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401106) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -93137,7 +93586,7 @@ amount of tax, Commissioner, employer, pay, PAYE intermediary, PAYE income payme
 
 (6) An amount of a refund paid under subsection (4) or (5) may be used under [section RM 10](#DLM1520433) to satisfy a liability under the Inland Revenue Acts.
 
-amount, amount of tax, attributing interest, Commissioner, corresponding income year, FIF, Inland Revenue Acts, notify, NRWT, pay, resident passive income, RWT
+amount, amount of tax, apply, attributing interest, Commissioner, corresponding income year, FIF, Inland Revenue Acts, notify, NRWT, pay, resident passive income, RWT
 
 2004 No 35 ss [MD 1(4)(b), (c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 7(1), (2), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 16(1), (1A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -93151,6 +93600,7 @@ amount, amount of tax, attributing interest, Commissioner, corresponding income 
 - Section RM 8(5): added (with effect on 1 April 2008), on 7 December 2009, by [section 117(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226591) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(6) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 117(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226591) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8(6): added (with effect on 1 April 2008), on 7 December 2009, by [section 117(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226591) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section RM 8 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 8 list of defined terms **attributing interest**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms **corresponding income year**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section RM 8 list of defined terms **FIF**: inserted (with effect on 1 April 2008), on 7 December 2009, by [section 126](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226641) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
@@ -93198,7 +93648,7 @@ amount, Commissioner, employer, FBT, pay
 
 (4) Despite subsection (3), the Commissioner must not apply the amount of a refund under [section LA 7(1)(a)](#DLM1517905) (Remaining refundable credits: tax credits for social policy and other initiatives) or [RM 8](#DLM1520428) to satisfy a liability of the person.
 
-amount, amount of tax, Commissioner, Inland Revenue Acts, refundable tax credit
+amount, amount of tax, ask, Commissioner, Inland Revenue Acts, refundable tax credit, request
 
 2004 No 35 ss [MD 1(3), (3A)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), MD 1(4)
 
@@ -93211,7 +93661,9 @@ amount, amount of tax, Commissioner, Inland Revenue Acts, refundable tax credit
 - Section RM 10(4): amended (with effect on 1 April 2008), on 2 November 2012, by [section 153](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505167) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section RM 10(4): amended (with effect on 1 April 2008), on 6 October 2009, by [section 543(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RM 10(4): amended, on 1 April 2008, by [section 546](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172949) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RM 10 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RM 10 list of defined terms **refundable tax credit**: added (with effect on 1 April 2008), on 6 October 2009, by [section 543(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401107) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RM 10 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -93245,14 +93697,14 @@ amount, assessment, Commissioner, GST, instalment date, pay, provisional tax, ta
 
 **Reduction in amount of provisional tax payable**
 
-(2) If the person applies in writing for a refund of the amount of provisional tax already paid that is as a result of the reduction more than the amount that would have been payable in relation to earlier instalment dates for the tax year, the Commissioner must—
+(2) If the person applies for a refund of the amount of provisional tax already paid that is as a result of the reduction more than the amount that would have been payable in relation to earlier instalment dates for the tax year, the Commissioner must—
 
 - (a) apply the overpayment as the person asks under [section 173T](../1994/166-tax-administration-act-1994.md#DLM358313) of the Tax Administration Act 1994 or, if no request is made, in a way that the Commissioner determines in payment of tax or another amount that is payable by them; and
 - (b) refund any balance of the overpayment.
 
 **Reduction in assessment**
 
-(3) If the person’s residual income tax for the relevant tax year is no more than $2,500, and they apply in writing for the refund of an amount of provisional tax that has been determined under [section RC 9](#DLM1519822) (Provisional tax payable in instalments) and already paid, other than on a final instalment, the Commissioner must—
+(3) If the person’s residual income tax for the relevant tax year is no more than $2,500, and they apply for the refund of an amount of provisional tax that has been determined under [section RC 9](#DLM1519822) (Provisional tax payable in instalments) and already paid, other than on a final instalment, the Commissioner must—
 
 - (a) apply the amount as the person asks under [section 173T](../1994/166-tax-administration-act-1994.md#DLM358313) of the Tax Administration Act 1994 or, if no request is made, in a way the Commissioner determines in payment of tax or another amount that is payable by them; and
 - (b) refund any balance of the amount.
@@ -93264,9 +93716,19 @@ amount, assessment, Commissioner, GST, instalment date, pay, provisional tax, ta
 - (a) a later instalment payable under [section RC 10](#DLM1519824) or [RC 11](#DLM1519833) (which relate to the methods used to calculate the amount of an instalment), as applicable, is calculated as if the total instalments previously payable were reduced by the amount of the overpayment or amount; and
 - (b) the overpayment or amount applied or refunded is, from the date of action taken by the Commissioner, treated as not being provisional tax paid for the tax year.
 
-amount, Commissioner, instalment date, pay, provisional tax, residual income tax, tax, tax year
+amount, apply, ask, Commissioner, instalment date, pay, provisional tax, request, residual income tax, tax, tax year
 
 2004 No 35 s [MB 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RM 12(2): amended, on 2 June 2016, by [section 63(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516074) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 12(3): amended, on 2 June 2016, by [section 63(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516074) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 12 list of defined terms **apply**: inserted, on 2 June 2016, by [section 63(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516074) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 12 list of defined terms **ask**: inserted, on 2 June 2016, by [section 63(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516074) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 12 list of defined terms **request**: inserted, on 2 June 2016, by [section 63(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516074) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 ### Limits on refunds and transfers
 
@@ -93483,9 +93945,9 @@ amount, Commissioner, company, foreign dividend, FDP, income tax liability, inst
 
 (4) For this section to apply,—
 
-- (a) the company must apply to the Commissioner in writing; and
+- (a) the company must apply to the Commissioner; and
 - (b) the company must meet the return requirements of [section 71B](../1994/166-tax-administration-act-1994.md#DLM1261621) of the Tax Administration Act 1994 for the income year in which the dividend is paid; and
-- (c) if group company B’s tax loss is used, group company B must make an election to use the tax loss in writing.
+- (c) if group company B’s tax loss is used, group company B must notify the Commissioner of its election to use the tax loss.
 
 **Reduction in tax loss**
 
@@ -93504,13 +93966,17 @@ refund ÷ tax rate.
 
 (7) Group company A is entitled to a refund of a late payment penalty imposed under [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138) of the Tax Administration Act 1994 in relation to the failure to pay the amount that is refunded.
 
-amount, Commissioner, company, corresponding income year, foreign dividend, FDP, FDP account, group of companies, income tax, income year, loss balance, net income, pay, tax loss, tax year
+amount, apply, Commissioner, company, corresponding income year, foreign dividend, FDP, FDP account, group of companies, income tax, income year, loss balance, net income, notify, pay, tax loss, tax year
 
 2004 No 35 s [NH 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RM 21(2)(b): amended, on 1 April 2008, by [section 562](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1173068) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RM 21(4)(a): amended, on 2 June 2016, by [section 64(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21(4)(c): amended, on 2 June 2016, by [section 64(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21 list of defined terms **apply**: inserted, on 2 June 2016, by [section 64(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RM 21 list of defined terms **notify**: inserted, on 2 June 2016, by [section 64(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516075) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -93914,9 +94380,15 @@ amount, amount of tax, Commissioner, employee, employer, employer monthly schedu
 
 (3) Despite subsection (2), the Commissioner may choose to use the amount of an overpayment resulting from an amendment to pay a subsidy claim made after the end of the 14-day period referred to in [section 15M(3)](../1994/166-tax-administration-act-1994.md#DLM1253864) of that Act.
 
-amount, Commissioner, listed PAYE intermediary, pay, subsidy claim form
+amount, Commissioner, listed PAYE intermediary, notice, pay, subsidy claim form
 
 2004 No 35 s [NBB 5(4), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RP 5 list of defined terms **notice**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1520511"></a>
 
@@ -94186,7 +94658,7 @@ employee, employer, ESCT rules, pay period, PAYE intermediary
   - (i) is used or transferred under [section RP 17B](#DLM2630341):
   - (ii) is transferred under [section RP 19](#DLM1520541).
 
-amount, Commissioner, company, group of companies, intermediary, provisional tax, tax pooling account
+amount, ask, Commissioner, company, group of companies, intermediary, provisional tax, tax pooling account
 
 2004 No 35 s [MBA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -94198,6 +94670,7 @@ amount, Commissioner, company, group of companies, intermediary, provisional tax
 - Section RP 17(2) heading: added, on 29 August 2011, by [section 125(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17(2): added, on 29 August 2011, by [section 125(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17 list of defined terms **amount**: inserted, on 29 August 2011, by [section 125(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17 list of defined terms **ask**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17 list of defined terms **company**: inserted, on 29 August 2011, by [section 125(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17 list of defined terms **group of companies**: inserted, on 29 August 2011, by [section 125(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819726) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -94258,11 +94731,11 @@ amount, Commissioner, company, group of companies, intermediary, provisional tax
 
 **Transfer within 60 days for increased amounts and use of money interest**
 
-(5) If a person chooses to use funds in a tax pooling account to satisfy an obligation for an increased amount of tax as described in subsection (3)(a) to (ac), or for interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the increased amount of tax, the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the Commissioner issues the notice of assessment increasing the amount to transfer the amount to the person's tax account with the Commissioner.
+(5) If a person chooses to use funds in a tax pooling account to satisfy an obligation for an increased amount of tax as described in subsection (3)(a) to (ac), or for interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the increased amount of tax, the tax pooling intermediary must apply to the Commissioner within 60 days from the date on which the Commissioner issues the notice of assessment increasing the amount to transfer the amount to the person's tax account with the Commissioner.
 
 **Transfer within 60 days for deferrable tax, agreed delay tax, and use of money interest**
 
-(6) If a person chooses to use funds in a tax pooling account to satisfy an obligation for deferrable tax under subsection (3)(b), for agreed delay tax referred to in subsection (3)(bb), or for interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on deferrable tax or agreed delay tax, the tax pooling intermediary must ask the Commissioner within 60 days from the date on which the court proceedings are finally determined to transfer the amount to the person's tax account with the Commissioner. For the purposes of this subsection, court proceedings include proceedings before the Taxation Review Authority.
+(6) If a person chooses to use funds in a tax pooling account to satisfy an obligation for deferrable tax under subsection (3)(b), for agreed delay tax referred to in subsection (3)(bb), or for interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on deferrable tax or agreed delay tax, the tax pooling intermediary must apply to the Commissioner within 60 days from the date on which the court proceedings are finally determined to transfer the amount to the person's tax account with the Commissioner. For the purposes of this subsection, court proceedings include proceedings before the Taxation Review Authority.
 
 **Maximum amount of transfer**
 
@@ -94294,7 +94767,7 @@ amount, Commissioner, company, group of companies, intermediary, provisional tax
 
 **Commissioner's discretion to allow use of funds**
 
-(10) On application by the person, the Commissioner may agree in writing that the person may use funds in a tax pooling account for the increased amount of tax, or for interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on that increased amount of tax, if the Commissioner is satisfied that—
+(10) On application by the person, the Commissioner may notify the person that the person may use funds in a tax pooling account for the increased amount of tax, or for interest under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on that increased amount of tax, if the Commissioner is satisfied that—
 
 - (a) the increased amount of tax arises as a result of an event or circumstance beyond the person’s control; and
 - (b) the person has a reasonable justification or excuse for not filing the return by the required date; and
@@ -94309,7 +94782,7 @@ amount, Commissioner, company, group of companies, intermediary, provisional tax
 - (c) consider whether any amendments to the law are necessary or desirable and, in particular, whether these subsections are needed; and
 - (d) report the findings to the Minister of Revenue.
 
-amount, amount of tax, assessment, balance date, Commissioner, corresponding income year, income tax, notice, pay, provisional tax, return of income, tax account with the Commissioner, tax pooling account, terminal tax
+amount, amount of tax, apply, ask, assessment, balance date, Commissioner, corresponding income year, income tax, notice, notify, pay, provisional tax, return of income, tax account with the Commissioner, tax pooling account, terminal tax
 
 <details><summary>Amendment history</summary>
 
@@ -94324,9 +94797,11 @@ amount, amount of tax, assessment, balance date, Commissioner, corresponding inc
 - Section RP 17B(4B) heading: inserted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(4B): inserted, on 29 August 2011, by [section 126(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(5) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(5): amended, on 2 June 2016, by [section 65(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516076) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B(5): amended (with effect on 3 July 2014), on 24 February 2016, by [section 230(4)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(5): amended, on 29 August 2011, by [section 126(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(6) heading: replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(5)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(6): amended, on 2 June 2016, by [section 65(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516076) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B(6): amended (with effect on 3 July 2014), on 24 February 2016, by [section 230(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section RP 17B(7) heading: added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(7): added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -94338,11 +94813,15 @@ amount, amount of tax, assessment, balance date, Commissioner, corresponding inc
 - Section RP 17B(9): added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(10) heading: added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(10): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 230(9)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391847) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 17B(10): amended, on 2 June 2016, by [section 65(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516076) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B(11) heading: added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B(11): added, on 29 August 2011, by [section 126(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B list of defined terms **apply**: inserted, on 2 June 2016, by [section 65(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516076) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 17B list of defined terms **ask**: inserted, on 2 June 2016, by [section 65(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516076) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B list of defined terms **balance date**: inserted, on 29 August 2011, by [section 126(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B list of defined terms **corresponding income year**: inserted, on 29 August 2011, by [section 126(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 17B list of defined terms **income tax**: inserted, on 29 August 2011, by [section 126(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 17B list of defined terms **notify**: inserted, on 2 June 2016, by [section 65(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516076) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 17B list of defined terms **return of income**: inserted, on 29 August 2011, by [section 126(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388862) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -94386,7 +94865,7 @@ amount, amount of tax, assessment, balance date, Commissioner, corresponding inc
 
 (5) If the details described in subsection (3) are not provided within 5 working days after a deposit is made, the Commissioner must refund the deposit.
 
-amount, Commissioner, intermediary, notify, pay, tax account with the Commissioner, tax file number, tax pooling account, working day
+amount, Commissioner, intermediary, notify, pay, request, tax account with the Commissioner, tax file number, tax pooling account, working day
 
 2004 No 35 ss [MBA 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MBA 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [MBA 5(1)–(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -94399,6 +94878,7 @@ amount, Commissioner, intermediary, notify, pay, tax account with the Commission
 - Section RP 18(2B): inserted, on 6 October 2009, by [section 552(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(4) heading: substituted, on 6 October 2009, by [section 552(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 18(4): substituted, on 6 October 2009, by [section 552(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 18 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -94408,7 +94888,7 @@ amount, Commissioner, intermediary, notify, pay, tax account with the Commission
 
 **Transferring amounts**
 
-(1) A tax pooling intermediary may ask the Commissioner to transfer an amount in their tax pooling account to the tax account of a person who is their client or to another intermediary.
+(1) A tax pooling intermediary may apply to the Commissioner to transfer an amount in their tax pooling account to the tax account of a person who is their client or to another intermediary.
 
 **Treatment of transferred amounts**
 
@@ -94421,7 +94901,7 @@ amount, Commissioner, intermediary, notify, pay, tax account with the Commission
 
 **Credited on date of deposit or later**
 
-(2) The intermediary may ask the Commissioner that the amount of a transfer under subsection (1) is credited in the person's tax account or the account of another intermediary on the date on which the amount was deposited in the tax pooling account or on some later date.
+(2) The intermediary may apply to the Commissioner that the amount of a transfer under subsection (1) is credited in the person's tax account or the account of another intermediary on the date on which the amount was deposited in the tax pooling account or on some later date.
 
 **Credit date**
 
@@ -94429,8 +94909,8 @@ amount, Commissioner, intermediary, notify, pay, tax account with the Commission
 
 - (a) for a transfer under [section RP 17B(4)(a) or (b)](#DLM2630341), the relevant instalment date set out in schedule 3, part A (Payment of provisional tax and terminal tax):
 - (b) for a transfer under [section RP 17B(4)(c)](#DLM2630341), the date on which the person deposited the funds in a tax pooling account:
-- (c) for a request made within the 60-day period referred to in [section RP 17B(5) or (6)](#DLM2630341), a date nominated that is no earlier than the original due date for the relevant period:
-- (d) in any other case, the date on which the Commissioner receives the request for the transfer.
+- (c) for an application made within the 60-day period referred to in [section RP 17B(5) or (6)](#DLM2630341), a date nominated that is no earlier than the original due date for the relevant period:
+- (d) in any other case, the date on which the Commissioner receives the application for the transfer.
 
 **Details**
 
@@ -94444,7 +94924,7 @@ amount, Commissioner, intermediary, notify, pay, tax account with the Commission
 
 (5) When an amount is transferred, the Commissioner must provide a statement showing the effect of the transfer to both the intermediary and the person for whom the transfer is made.
 
-amount, Commissioner, income tax, intermediary, pay, provisional tax, provisional tax rules, tax file number, tax pooling account, tax year, terminal tax
+amount, apply, Commissioner, income tax, intermediary, pay, provisional tax, provisional tax rules, tax file number, tax pooling account, tax year, terminal tax
 
 2004 No 35 s [MBA 6(1)–(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -94452,11 +94932,16 @@ amount, Commissioner, income tax, intermediary, pay, provisional tax, provisiona
 
 - Section RP 19(1) heading: substituted, on 6 October 2009, by [section 553(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1): substituted, on 6 October 2009, by [section 553(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RP 19(1): amended, on 2 June 2016, by [section 66(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516077) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19(1B) heading: inserted, on 6 October 2009, by [section 553(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): inserted, on 6 October 2009, by [section 553(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(1B): amended (with effect on 3 July 2014), on 24 February 2016, by [section 231](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391848) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 19(2): amended, on 2 June 2016, by [section 66(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516077) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 19(2): amended, on 6 October 2009, by [section 553(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RP 19(3): substituted, on 29 August 2011, by [section 127](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388863) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 19(3)(c): amended, on 2 June 2016, by [section 66(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516077) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 19(3)(d): amended, on 2 June 2016, by [section 66(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516077) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 19 list of defined terms **apply**: inserted, on 2 June 2016, by [section 66(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516077) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -94495,19 +94980,22 @@ amount, Commissioner, income tax, intermediary, pay, provisional tax, provisiona
   - (i) provisional tax and terminal tax referred to in [section RP 17B(4)(a) or (b)](#DLM2630341):
   - (ii) an amount referred to in [section RP 17B(5)](#DLM2630341) consisting of an increased amount of tax and interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the increased amount of tax:
   - (iii) an amount referred to in [section RP 17B(6)](#DLM2630341) consisting of deferrable tax, or agreed delay tax, and interest payable under [Part 7](../1994/166-tax-administration-act-1994.md#DLM354985) of the Tax Administration Act 1994 on the deferrable tax or agreed delay tax:
-- (b) secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later request:
+- (b) secondly, the amount is transferred with an effective date that is no earlier than the date on which the Commissioner received the later application:
 - (c) thirdly, the amount is refunded to the person.
 
 **Relationship with section RP 17B**
 
 (6) This section overrides [section RP 17B(7)(a)](#DLM2630341).
 
-amount, Commissioner, instalment date, provisional tax, provisional tax rules, return of income, tax pooling account, tax year, terminal tax
+amount, apply, Commissioner, instalment date, provisional tax, provisional tax rules, request, return of income, tax pooling account, tax year, terminal tax
 
 <details><summary>Amendment history</summary>
 
 - Section RP 19B: inserted, on 29 August 2011, by [section 128](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388864) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 19B(5): replaced (with effect on 3 July 2014), on 24 February 2016, by [section 232](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391849) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section RP 19B(5)(b): amended, on 2 June 2016, by [section 67(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 19B list of defined terms **apply**: inserted, on 2 June 2016, by [section 67(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 19B list of defined terms **request**: inserted, on 2 June 2016, by [section 67(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516078) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -94517,18 +95005,18 @@ amount, Commissioner, instalment date, provisional tax, provisional tax rules, r
 
 **When this section applies**
 
-(1) This section applies when a tax pooling intermediary asks to transfer an amount under [section RP 19](#DLM1520541).
+(1) This section applies when a tax pooling intermediary applies to the Commissioner to transfer an amount under [section RP 19](#DLM1520541).
 
 **Tax avoidance**
 
-(2) The Commissioner may refuse to accept the request, or may reverse the transfer, if the request is made for the purpose or effect of tax avoidance.
+(2) The Commissioner may refuse to accept the application, or may reverse the transfer, if the application is made for the purpose or effect of tax avoidance.
 
 **Non-compliance**
 
-(2B) If the Commissioner considers that the request does not comply with [sections RP 17 to RP 21](#DLM1520536), the Commissioner may—
+(2B) If the Commissioner considers that the application does not comply with [sections RP 17 to RP 21](#DLM1520536), the Commissioner may—
 
-- (a) decline to process the request:
-- (b) amend the request:
+- (a) decline to process the application:
+- (b) amend the application:
 - (c) reverse the transfer.
 
 **Failure to provide details**
@@ -94538,15 +95026,21 @@ amount, Commissioner, instalment date, provisional tax, provisional tax rules, r
 - (a) it relates to a deposit for which the details have not been provided under [section RP 18(3)](#DLM1520539) and the period of 5-working days has not expired:
 - (b) the details required under [section RP 19(4)](#DLM1520541) have not been provided.
 
-amount, Commissioner, intermediary, tax avoidance, working day
+amount, apply, Commissioner, intermediary, tax avoidance, working day
 
 2004 No 35 s [MBA 6(4)–(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section RP 20 heading: substituted, on 29 August 2011, by [section 129(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819727) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 20(1): amended, on 2 June 2016, by [section 68(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516079) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 20(2): amended, on 2 June 2016, by [section 68(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516079) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section RP 20(2B) heading: inserted, on 29 August 2011, by [section 129(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819727) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RP 20(2B): inserted, on 29 August 2011, by [section 129(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819727) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section RP 20(2B): amended, on 2 June 2016, by [section 68(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516079) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 20(2B)(a): amended, on 2 June 2016, by [section 68(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516079) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 20(2B)(b): amended, on 2 June 2016, by [section 68(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516079) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 20 list of defined terms **apply**: inserted, on 2 June 2016, by [section 68(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516079) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -94554,11 +95048,18 @@ amount, Commissioner, intermediary, tax avoidance, working day
 
 #### RP 21 Refunds from tax pooling accounts
 
-A tax pooling intermediary may ask the Commissioner to refund some or all of the balance in their tax pooling account.
+A tax pooling intermediary may apply to the Commissioner to refund some or all of the balance in their tax pooling account.
 
-Commissioner, intermediary, tax pooling account
+apply, Commissioner, intermediary, tax pooling account
 
 2004 No 35 s [MBA 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section RP 21: amended, on 2 June 2016, by [section 69(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516080) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section RP 21 list of defined terms **apply**: inserted, on 2 June 2016, by [section 69(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516080) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1520547"></a>
 
@@ -94795,81 +95296,59 @@ amount, ICA company, income tax, Maori authority, PCA person, tax year
 
 ### Withdrawal income
 
+<details><summary>Amendment history</summary>
+
+- Heading: repealed, on 2 June 2016, by [section 70](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516081) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1520565"></a>
 
 #### RZ 7 Withdrawal income
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a special home ownership account is closed in a tax year, and an amount is withdrawn on the closure other than an amount withdrawn under a withdrawal certificate.
+- Section RZ 7: repealed, on 2 June 2016, by [section 70](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516081) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-**Excluded income**
+</details>
 
-(2) The amount withdrawn is treated as withdrawal income derived in the tax year by the person who operated the account and is excluded income of the person.
-
-**Amounts withdrawn under withdrawal certificates**
-
-(3) If an amount is withdrawn from a special home ownership account under a withdrawal certificate and the requirements relating to that account have not been met, the amount is treated as withdrawal income derived by the person who operated the account in the tax year in which the Commissioner is notified that the requirements were not met.
-
-**Maximum amount**
-
-(4) For the purposes of subsections (2) and (3), the amount of withdrawal income must be no more than $10,250 less the total amount withdrawn from the account under a withdrawal certificate.
-
-amount, Commissioner, excluded income, notify, special home ownership account, tax year, withdrawal certificate, withdrawal income
-
-2004 No 35 s [IZ 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1520567"></a>
 
 #### RZ 8 Payment and rate of withdrawal tax
 
-**When this section applies**
+<details><summary>Amendment history</summary>
 
-(1) This section applies when a person withdraws an amount from a special home ownership account that they have with an authorised savings institution and derives withdrawal income under [section RZ 7(2)](#DLM1520565).
+- Section RZ 8: repealed, on 2 June 2016, by [section 70](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516081) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-**Withholding withdrawal tax**
+</details>
 
-(2) The authorised savings institution must withhold the amount of withdrawal tax from the amount payable to the person.
-
-**Rate of withdrawal tax**
-
-(3) The rate of withdrawal tax on withdrawal income is 45% of the gross amount of the income.
-
-**Paying withdrawal tax**
-
-(4) The authorised savings institution must pay the amount of tax to the Commissioner no later than the 20th day of the month following the month in which it becomes liable to withhold the amount.
-
-**Institution’s payment but failure to withhold**
-
-(5) If an authorised savings institution fails to withhold and pay the amount of withdrawal tax under subsection (2), and has paid an amount to the Commissioner under subsection (3), it may recover the amount from the person.
-
-**Person paying withdrawal tax**
-
-(6) A person who derives withdrawal income under [section RZ 7(3)](#DLM1520565) must pay to the Commissioner within the time allowed the amount of withdrawal tax payable for the income.
-
-amount, amount of tax, authorised savings institution, Commissioner, gross, pay, special home ownership account, withdrawal income, withdrawal tax
-
-2004 No 35 ss [IZ 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IZ 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [IZ 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+*\[Repealed\]*
 
 <a id="DLM1520569"></a>
 
 #### RZ 9 Relief in certain cases
 
-If the Commissioner is satisfied that an amount of withdrawal tax is more than the total tax credit allowed in relation to a person’s account under [section LZ 9(2)](#DLM1518393) (Savings in special home ownership accounts), the Commissioner must reduce the amount of the withdrawal tax as is fair and reasonable in the circumstances.
+<details><summary>Amendment history</summary>
 
-amount, Commissioner, tax credit, withdrawal tax
+- Section RZ 9: repealed, on 2 June 2016, by [section 70](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516081) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-2004 No 35 s [IZ 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM1520571"></a>
 
 #### RZ 10 Recovery of amounts payable to Commissioner
 
-An amount payable to the Commissioner under [section RZ 8(3) or (5)](#DLM1520567) is recoverable as if it were income tax imposed under [section BB 1](#DLM1512320) (Imposition of income tax).
+<details><summary>Amendment history</summary>
 
-amount, Commissioner, income tax, pay
+- Section RZ 10: repealed, on 2 June 2016, by [section 70](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516081) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
-2004 No 35 s [IZ 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+</details>
+
+*\[Repealed\]*
 
 ### Refunds for life insurers
 
@@ -95172,8 +95651,8 @@ In this Act, unless the context requires otherwise,—
 - (k) ESCT:
 - (kb) RSCT:
 - (l) RWT:
-- (m) NRWT:
-- (n) withdrawal tax
+- (m) NRWT
+- (n) *\[Repealed\]*
 
 **annual branch equivalent tax account return** means the return to be filed with the Commissioner by a company under [sections 77](../1994/166-tax-administration-act-1994.md#DLM352106) and [78](../1994/166-tax-administration-act-1994.md#DLM352108) of the Tax Administration Act 1994
 
@@ -95194,6 +95673,8 @@ In this Act, unless the context requires otherwise,—
 **annual taxing Act** means the provisions of any Act by which the rates of income tax are fixed for a tax year
 
 **annual total deduction** is defined in [section BC 3](#DLM1512336) (Annual total deduction)
+
+**apply**, for a mode of communication, has the meaning set out in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) of the Tax Administration Act 1994
 
 **approved issuer** means a person for whom an approval under [section 32M](../1994/166-tax-administration-act-1994.md#DLM1264423) of the Tax Administration Act 1994 is in force
 
@@ -95216,6 +95697,8 @@ In this Act, unless the context requires otherwise,—
 **ASC debit** means a debit referred to in [section OA 6(6)](#DLM1518651) (Debits)
 
 **ASCA** means available subscribed capital account
+
+**ask**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
 
 **assessable income** is defined in [section BD 1(5)](#DLM1512361) (Income, exempt income, excluded income, non-residents’ foreign-sourced income, and assessable income)
 
@@ -95287,7 +95770,7 @@ In this Act, unless the context requires otherwise,—
 
 **author** is defined in [section EI 3(6)](#DLM1515062) (Assigning or granting copyright) for the purposes of that section
 
-**authorised savings institution** means an authorised savings institution as defined in the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md)
+**authorised savings institution**
 
 **available capital distribution amount** means the amount calculated for a share in a company under [section CD 44](#DLM1512703) (Available capital distribution amount)
 
@@ -96384,9 +96867,9 @@ In this Act, unless the context requires otherwise,—
 
 - (a) imputation penalty tax:
 - (b) FDP penalty tax:
-- (c) qualifying company election tax:
+- (c) qualifying company election tax
 - (d) *\[Repealed\]*
-- (e) withdrawal tax
+- (e) *\[Repealed\]*
 
 **excluded depreciable property** is defined in [section EE 64](#DLM1514731) (Meaning of excluded depreciable property)
 
@@ -97136,7 +97619,7 @@ In this Act, unless the context requires otherwise,—
 
 **home**
 
-**home ownership requirements** means home ownership requirements as defined in the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md)
+**home ownership requirements**
 
 **home vendor mortgage** is defined in [section LZ 8](#DLM1518389) (Meaning of home vendor mortgage) for the purposes of [sections LZ 6](#DLM1518379) and [LZ 7](#DLM1518383) (which relate to credits for interest on home vendor mortgages)
 
@@ -97254,7 +97737,7 @@ In this Act, unless the context requires otherwise,—
 - (h) young parent payment:
 - (i) youth payment
 
-**increase in savings** is defined in [section LZ 12](#DLM1518401) (Meaning of increase in savings) for the purposes of [sections LZ 9 to LZ 11](#DLM1518393) (which relate to credits for savings in special accounts)
+**increase in savings**
 
 **independent living** means occupancy of a place under an arrangement that—
 
@@ -97277,6 +97760,8 @@ In this Act, unless the context requires otherwise,—
 **industry research co-operative**
 
 **inflation-indexed instrument** means an instrument under which a person lends money and an amount payable for the money lent is determined by a fixed relationship to 1 or more indices of general price inflation in New Zealand
+
+**inform**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
 
 **initial period** is defined in [section FZ 3(4)](#DLM1516848) (Income of lessor under specified lease) for the purposes of that section
 
@@ -98303,7 +98788,10 @@ In this Act, unless the context requires otherwise,—
 - (a) meets the requirements of [sections HM 55D(3) and (4)](#DLM4025511) (Requirements for investors in foreign investment PIEs); and
 - (b) notifies the PIE under [section HM 55D(2)](#DLM4025511) that they wish to be treated as a notified foreign investor
 
-**notify** means to give notice
+**notify**—
+
+- (a) means to give notice; and
+- (b) for a mode of communication, has the meaning set out in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) or [14D](../1994/166-tax-administration-act-1994.md#DLM6866172) of the Tax Administration Act 1994, as appropriate
 
 **notional offshore investment amount**, for a reporting bank, is the amount referred to in [section FE 22(2)](#DLM1516488) (Notional offshore investment) for the purposes of [section FE 21(14)](#DLM1516473) (Banking group’s New Zealand net equity)
 
@@ -99207,6 +99695,8 @@ In this Act, unless the context requires otherwise,—
 
 **reporting standard**
 
+**request**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
+
 **required interest**
 
 **research** is defined in [section DB 35](#DLM1513662) (Some definitions) for the purposes of that section, [section DB 34](#DLM1513660), and [subpart MX](#DLM6767131) (which relate to research and development)
@@ -99638,7 +100128,7 @@ In this Act, unless the context requires otherwise,—
 
 **source in New Zealand**, for income, means a source described in [section YD 4](#DLM1523142) (Classes of income treated as having New Zealand source) and [section YZ 1](#DLM1523170) (Source rule for interest)
 
-**special account** means a special home ownership account
+**special account**
 
 **special corporate entity** means—
 
@@ -99657,7 +100147,7 @@ In this Act, unless the context requires otherwise,—
 
 **special excluded depreciable property** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
-**special home ownership account** means a special home ownership account operated by a person under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) of the Home Ownership Savings Act 1974
+**special home ownership account**
 
 **special rate** is defined in [section EE 67](#DLM1514741) (Other definitions)
 
@@ -100248,11 +100738,11 @@ In this Act, unless the context requires otherwise,—
   - (iii) that is a terminating share; and
 - (b) does not include a share in a building society that is irredeemable, or redeemable only at the society’s option, on which a dividend is declared and payable from the annual surplus revenue of the building society
 
-**withdrawal certificate**, for a special account that is a special home ownership account, means a withdrawal certificate as defined in the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md)
+**withdrawal certificate**
 
-**withdrawal income** means withdrawal income as determined under [section RZ 7](#DLM1520565) (Withdrawal income)
+**withdrawal income**
 
-**withdrawal tax** means withdrawal tax imposed by [section RZ 8](#DLM1520567) (Payment and rate of withdrawal tax)
+**withdrawal tax**
 
 **withholding tax limitation** is defined in [section DA 2(5)](#DLM1513558) (General limitations)
 
@@ -100316,7 +100806,10 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amount of tax**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **ancillary tax** paragraph (n): repealed, on 2 June 2016, by [section 71(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **ask**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **asset**: replaced, on 1 April 2014, by [section 127(2)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **asset base**: inserted, on 1 July 2010, by [section 557(12)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **asset value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -100333,6 +100826,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **Australian complying superannuation scheme**: inserted, on 1 July 2013, by [section 117(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **Australian ICA company**: replaced (with effect on 1 April 2008 and applying for the 2008–09 and later income years), on 27 February 2014, by [section 127(4)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **Australian non-attributing shares**: inserted, on 17 July 2013, by [section 98(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **authorised savings institution**: repealed, on 2 June 2016, by [section 71(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **available tax loss** paragraph (c): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **available tax loss** paragraph (d): added (with effect on 1 April 2008), on 29 August 2011, by [section 130(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **balance date**: amended, on 29 August 2011, by [section 130(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -100521,6 +101015,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **excess debt outbound company**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(61)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excess credit amount**: replaced (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(17)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **excluded ancillary tax** paragraph (d): repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(62)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **excluded ancillary tax** paragraph (e): repealed, on 2 June 2016, by [section 71(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **excluded fixed rate security**: amended, on 1 April 2015 (not applying, for an income year, to a debenture that a person is party to, if the debenture is issued under an arrangement entered into before 22 November 2013; and a binding ruling on the application of section FA 2(5) was issued to the person in relation to the arrangement; and the binding ruling would continue to apply but for the repeal of the substituting debenture rule by the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (the **Act**); and for the whole of the income year, the total amount and the term of all debentures issued under the arrangement are not more than those disclosed in the application for the binding ruling; and the person makes an irrevocable election in writing, received by the Commissioner on or before 31 July 2014, that the repeal of the substituting debenture rule in the Act does not apply to their debenture), by [section 144(13)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **excluded fixed rate security**: amended (with effect on 1 April 2008), on 6 October 2009, by [section 557(63)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **excluded preference share**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(64)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -100634,6 +101129,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **holding company** paragraph (a): substituted, on 1 April 2010, by [section 557(91)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **holding company** paragraph (b): repealed, on 1 April 2014, by [section 127(12)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **home**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(5)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
+- Section YA 1 **home ownership requirements**: repealed, on 2 June 2016, by [section 71(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **honorarium**: inserted (with effect on 1 April 2009), on 6 October 2009, by [section 557(92)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **honorarium**: amended (with effect on 1 April 2009), on 7 September 2010, by [section 117(12)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **household member**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(6)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -100660,11 +101156,13 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **income-tested benefit** paragraph (g): repealed, on 15 July 2013, by [section 86](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section YA 1 **income-tested benefit** paragraph (h): inserted, on 20 August 2012, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section YA 1 **income-tested benefit** paragraph (i): inserted, on 20 August 2012, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section YA 1 **increase in savings**: repealed, on 2 June 2016, by [section 71(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **independent living**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(21)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **indirect attributing interest**: inserted (with effect on 1 April 2014), on 24 February 2016, by [section 235(23)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **industrial artistic copyright**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(24)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **industry research co-operative**: repealed, on 1 October 2009, by [section 20(3)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764950) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section YA 1 **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 144(23)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **inform**: inserted, on 2 June 2016, by [section 71(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **initial provisional tax liability** paragraph (b)(ii): amended, on 1 April 2009, by [section 22(2)](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1826023) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
 - Section YA 1 **initial treatment**: amended, on 1 April 2014, by [section 127(15)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **institution**: repealed, on 29 May 2012 (applying for the 2012–13 and later tax years), by [section 7(9)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
@@ -100851,6 +101349,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **notified foreign investor**: inserted, on 29 August 2011, by [section 130(11)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **notified investor rate**: inserted, on 1 April 2010, by [section 557(136)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **notified investor rate**: amended, on 1 October 2010, by [section 30(4)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981054) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **notify**: replaced, on 2 June 2016, by [section 71(9)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **novelty**: inserted, on 1 April 2008, by [section 550(34)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 2**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **NZIAS 2**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
@@ -101062,6 +101561,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **replacement forest land emissions unit** paragraph (a): substituted (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(a)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **replacement forest land emissions unit** paragraph (b): amended (with effect on 1 January 2009), on 7 September 2010, by [section 117(22)(b)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **reporting standard**: repealed (with effect on 1 April 2008), on 7 December 2009, by [section 118(24)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YA 1 **request**: inserted, on 2 June 2016, by [section 71(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **required interest**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(182)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **research**: amended (with effect on 1 April 2015), on 24 February 2016, by [section 235(50)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **research**: amended, on 1 April 2008, by [section 550(54)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -101139,7 +101639,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **small partnership**: inserted, on 1 April 2008, by [section 23(13)](../2008/2-taxation-limited-partnerships-act-2008.md#DLM1185125) of the Taxation (Limited Partnerships) Act 2008 (2008 No 2).
 - Section YA 1 **sound commercial reason**: inserted, on 1 April 2008, by [section 550(61)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **source in New Zealand**: amended, on 21 December 2010, by [section 132(43)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section YA 1 **special account**: repealed, on 2 June 2016, by [section 71(11)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **special excluded depreciable property**: inserted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 96(7)](../2010/27-taxation-budget-measures-act-2010.md#DLM2981182) of the Taxation (Budget Measures) Act 2010 (2010 No 27).
+- Section YA 1 **special home ownership account**: repealed, on 2 June 2016, by [section 71(12)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **specified mineral**: repealed, on 1 April 2014, by [section 127(52)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **spouse**: amended, on 29 May 2012 (for the purposes of sections LC 4 and LC 5 and schedule 2, and of sections 24B and 24H(7) of the Tax Administration Act 1994, applying for PAYE income payments made on or after 1 April 2013), by [section 7(14)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482518) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 - Section YA 1 **stapled**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(202)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -101214,6 +101716,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **widely-held GIF**: substituted, on 1 April 2010, by [section 557(220)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **widely-held superannuation fund**: substituted, on 1 April 2010, by [section 557(221)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **withdrawal**: repealed, on 1 April 2011, by [section 117(32)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section YA 1 **withdrawal certificate**: repealed, on 2 June 2016, by [section 71(13)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **withdrawal income**: repealed, on 2 June 2016, by [section 71(14)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section YA 1 **withdrawal tax**: repealed, on 2 June 2016, by [section 71(15)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **working day** paragraph (ab): inserted, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section YA 1 **working owner**: inserted, on 1 April 2011 (applying for income years beginning on or after 1 April 2011), by [section 132(47)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **work-related relocation**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(222)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -101302,6 +101807,36 @@ after-income tax earnings, ancillary tax, BETA, double tax agreement, excluded a
 </details>
 
 *\[Repealed\]*
+
+<a id="DLM6869803"></a>
+
+#### YA 4 General rules for giving information or communicating matters
+
+**General rules**
+
+(1) [Sections 14 to 14G](../1994/166-tax-administration-act-1994.md#DLM350156) of the Tax Administration Act 1994 apply for the purposes of this Act, unless the context requires otherwise, when a person gives information to, or communicates with, another person by—
+
+- (a) asking or requesting:
+- (b) informing:
+- (c) applying:
+- (d) notifying:
+- (e) formally notifying.
+
+**Overriding provisions**
+
+(2) [Section 14E](../1994/166-tax-administration-act-1994.md#DLM6866173) of that Act sets out the ways in which specific provisions may override the general rules.
+
+**Delivery**
+
+(3) [Sections 14F](../1994/166-tax-administration-act-1994.md#DLM6866174) and [14G](../1994/166-tax-administration-act-1994.md#DLM6866175) of that Act set out the options available for communicating by personal delivery, post, fax, or electronic means.
+
+apply, ask, inform, notify, request
+
+<details><summary>Amendment history</summary>
+
+- Section YA 4: inserted, on 2 June 2016, by [section 72](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516096) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1522997"></a>
 
@@ -101888,7 +102423,7 @@ charitable organisation, lines trust, unit trust
 
 (3) A person making a nominal settlement at the request of another person is treated for the purposes of this Act as a nominee in relation to the settlement.
 
-trustee
+request, trustee
 
 2004 No 35 [ss HH 1(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [OD 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -101896,6 +102431,7 @@ trustee
 
 - Section YB 21(3) heading: added (with effect on 1 April 2008), on 7 December 2009, by [section 121(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YB 21(3): added (with effect on 1 April 2008), on 7 December 2009, by [section 121(1)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226629) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
+- Section YB 21 list of defined terms **request**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YB 21 compare note: amended (with effect on 1 April 2008), on 6 October 2009, by [section 564](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178909) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -103461,6 +103997,18 @@ deduction, income year, pay, tax position
 
 </details>
 
+<a id="DLM6869807"></a>
+
+#### YZ 4 Saving of effect of certain terms defined in Canterbury Earthquake Recovery Act 2011
+
+For the purposes of [sections CZ 23 to CZ 25](#DLM4483203), [CZ 29](#DLM6193211), [DZ 20](#DLM4883374), [EZ 23B](#DLM4002466), [EZ 23BB](#DLM5988923), [EZ 70 to EZ 74](#DLM6820046), [FZ 7](#DLM4887821), and [GZ 3](#DLM3825903) (which relate to the Canterbury earthquakes), the terms **Canterbury earthquake**, **greater Christchurch**, **rebuilding**, and **recovery** have the meanings set out in the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), which continues to apply for this purpose in the same manner as it applied immediately before the repeal of that Act by the [Greater Christchurch Regeneration Act 2016](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579200).
+
+<details><summary>Amendment history</summary>
+
+- Section YZ 4: inserted (with effect on 19 April 2016), on 2 June 2016, by [section 73](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6839201) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
 <a id="DLM1523173"></a>
 
 ## Part Z Repeals, amendments, and savings
@@ -103567,9 +104115,15 @@ taxation law
 - (a) the new law applies to the arrangement or to the person and the arrangement; or
 - (b) this subsection applies to the arrangement or to the person and the arrangement.
 
-arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
+apply, arrangement, binding ruling, commencement of this Act, Commissioner, taxation law
 
 2004 No 35 s [YA 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
+
+<details><summary>Amendment history</summary>
+
+- Section ZA 4 list of defined terms **apply**: inserted, on 2 June 2016, by [section 74](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786811) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM1523186"></a>
 
@@ -121790,6 +122344,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 1](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516014)
 
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 2](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656221)
 
