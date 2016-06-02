@@ -9,9 +9,9 @@ assent: "2011-08-29"
 
 # Student Loan Scheme Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/62-student-loan-scheme-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/62-student-loan-scheme-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/62/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2016
+**Version as at:** 2 June 2016
 
 **Assent:** 29 August 2011
 
@@ -1434,6 +1434,8 @@ The special deduction rate applies until the earlier of—
 
 (2) An additional deduction rate notice issued to an employer or a PAYE intermediary in relation to a borrower revokes an additional deduction rate notice previously issued to that employer or PAYE intermediary in relation to the borrower.
 
+(2B) Despite subsection (1)(b), the Commissioner may dispense with the requirement to send the information described in subsection (1)(b)(i) to (iii) to the borrower if the Commissioner, after making reasonable inquiries, has, or can find, no valid address for the borrower.
+
 (3) Nothing in [section 49](#DLM2494100) or this section limits the application of [sections 147 to 153](#DLM2543900) (concerning hardship relief).
 
 1992 No 141 [s 20A(3), (5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/141-student-loan-scheme-act-1992.md)
@@ -1441,6 +1443,7 @@ The special deduction rate applies until the earlier of—
 <details><summary>Amendment history</summary>
 
 - Section 50(2): replaced (with effect on 1 April 2012), on 12 April 2012, by [section 20](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM4337311) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
+- Section 50(2B): inserted, on 2 June 2016, by [section 224](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516290) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4876,10 +4879,11 @@ In accordance with, and for the purpose set out in, [section 280I](https://githu
 
 #### 214 Notice requirements of Tax Administration Act 1994 do not apply
 
-[Sections 210 to 212](#DLM3180426) of this Act override [sections 14](../1994/166-tax-administration-act-1994.md#DLM350156) and [14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994.
+[Sections 210 to 212](#DLM3180426) of this Act override [sections 14 to 14G](../1994/166-tax-administration-act-1994.md#DLM350156) of the Tax Administration Act 1994.
 
 <details><summary>Amendment history</summary>
 
+- Section 214: amended, on 2 June 2016, by [section 225](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516291) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 214: amended, on 14 May 2016, by [section 29](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786603) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
@@ -6524,6 +6528,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 224](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516290), [225](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516291)
 
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 1](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656118)
 
