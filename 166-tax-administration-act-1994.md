@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-05-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 May 2016
+**Version as at:** 2 June 2016
 
 **Assent:** 20 December 1994
 
@@ -74,11 +74,15 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 
 **acceptable tax position** means a tax position that is not an unacceptable tax position
 
+**accepted software package** means a computer program or group of computer programs that is used for business, accounting, tax, or other purposes and is accepted by the Commissioner for use in communicating information to the Commissioner and receiving information from the Commissioner
+
 **accounting period**, in [section 107](#DLM354680), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **activities undertaken as an airport operator**, in [section 42](#DLM351328), has the meaning given to airport operator activities in [section HR 7](../2007/97-income-tax-act-2007.md#DLM1517669) of the Income Tax Act 2007
 
 **amount payable** is defined in [section 157(10)](#DLM356984) for the purposes of that section
+
+**apply**, for a mode of communication, has the meaning set out in [section 14C](#DLM350165)
 
 **approved advisor group** is defined in [section 20B(5)](#DLM350419)
 
@@ -97,6 +101,8 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (a) means a contract, agreement, plan or understanding, whether enforceable or unenforceable, including all steps and transactions by which it is carried into effect:
 - (b) for the purpose of [Part 5A](#DLM353678), includes facts that the Commissioner considers are material or relevant as background or context to a private or a product ruling
 
+**ask**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
+
 **assessment** means—
 
 - (a) an assessment of tax made under a tax law by a taxpayer or by the Commissioner:
@@ -113,8 +119,6 @@ An Act to reorganise and consolidate the law relating to the Inland Revenue Depa
 - (d) is defined in section 85(6) for the purposes of that section:
 - (e) is defined in [section 81(8)(aa)](#DLM352409) for the purposes of section 81(4)(y):
 - (f) is defined in [section 82AA(3)](#DLM6842034) for the purposes of that section
-
-**authorised savings institution**, in [section 56](#DLM351588), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
 **award** is defined in [section 130(6)](#DLM355677) for the purposes of that section
 
@@ -196,8 +200,8 @@ as the context requires
 **Commissioner's official opinion**—
 
 - (a) means, for a taxpayer,—
-  - (i) an opinion of the Commissioner concerning the tax affairs of the taxpayer, given by the Commissioner, either orally or in writing, after all information relevant to forming the opinion has been provided to the Commissioner, if that information is correct:
-  - (ii) a finalised official statement of the Commissioner, in writing, if it specifically applies to the taxpayer's situation:
+  - (i) an opinion of the Commissioner concerning the tax affairs of the taxpayer communicated by the Commissioner after all information relevant to forming the opinion has been provided to the Commissioner, if that information is correct:
+  - (ii) a finalised official statement of the Commissioner notifying the taxpayer, if it specifically applies to the taxpayer's situation:
 - (b) does not include a private binding ruling
 
 **Commissioner's statement of position** means the statement of position that the Commissioner issues pursuant to a disclosure notice; and includes any additional information the Commissioner provides in respect of the statement under [section 89M(8)](#DLM353308) or [section 89M(11)](#DLM353308)
@@ -381,6 +385,8 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **inflation-indexed instrument** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**inform**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
+
 **information holder** is defined in [section 20B(1)](#DLM350419) for the purposes of [sections 20B to 20F](#DLM350419)
 
 **information requisition** is defined in [section 21(8)](#DLM350437) for the purposes of that section
@@ -440,12 +446,17 @@ before being liable to pay a penalty or (in the case of paragraph (a)) interest 
 
 **non-resident seasonal worker** has the meaning given in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**notice** means a notice to which, as appropriate, [section 14](#DLM350156) or [14B](#DLM350165) or [14C](#DLM350165) applies
+**notice**, for an item of information, means the form or manner in which the item is notified or communicated, as described in [section 14C](#DLM350165) or [14D](#DLM6866172), as appropriate
 
 **notice of proposed adjustment** means a notice of proposed adjustment in the prescribed form—
 
 - (a) issued by the Commissioner to a disputant under [section 89B](#DLM353143); or
 - (b) issued by a disputant to the Commissioner under either [section 89D](#DLM353160) or [section 89DA](#DLM353169)
+
+**notify**—
+
+- (a) means to give notice; and
+- (b) for a mode of communication, has the meaning set out in [section 14C](#DLM350165) or [14D](#DLM6866172), as appropriate
 
 **officer**, in for the purposes of [sections 89C](#DLM353145), [141F](#DLM356485), [141G](#DLM356604), [142C](#DLM356671), and [147](#DLM356923) and the definition of taxpayer in [section 157(10)](#DLM356984), in relation to a corporate body, includes—
 
@@ -574,6 +585,8 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **relinquishment**, in [section 91](#DLM353604), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
+**request**, for a mode of communication, has the meaning set out in [section 14B](#DLM350162)
+
 **resident foreign trustee** means a person who,—
 
 - (a) either alone or jointly with another person, acts as a trustee of a foreign trust that is not registered as a charitable entity under the [Charities Act 2005](../2005/39-charities-act-2005.md#DLM344367); and
@@ -586,10 +599,12 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **response period** is defined in [section 89AB](#DLM2467684)
 
-**responsible department**, in [sections 81(4)(f) and (o)](#DLM352409), [82](#DLM352455) and [85](#DLM352681), means—
+**responsible department**—
 
-- (a) in relation to a benefit that is not a student allowance, the department for the time being responsible for administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
-- (b) in relation to a student allowance, the department for the time being responsible for administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+- (a) in [sections 81(4)(f) and (o)](#DLM352409), [82](#DLM352455), and [85](#DLM352681), means—
+  - (i) in relation to a benefit that is not a student allowance, the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
+  - (ii) in relation to a student allowance, the department for the time being responsible for the administration of [Part 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (b) in [sections 24F](#DLM1253917) and [24IB](#DLM6866692), means the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
 **restricted information**, in [sections 87](#DLM353116) and [205](#DLM359057), means any information that the Commissioner has obtained under the Inland Revenue Acts, including all Acts (whether repealed or not) at any time administered by or in the department, or arising out of such other functions as may from time to time have been lawfully conferred on the Commissioner
 
@@ -620,7 +635,9 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **shortfall penalty** means a penalty imposed under any of [sections 141AA to 141K](#DLM356425) for taking an incorrect tax position or for doing or failing to do anything specified or described in those sections
 
-**special tax code certificate** means a special tax code certificate under [section 24F](#DLM1253917)
+**special tax code certificate** means a special tax code certificate under [section 24F(1B)(b)](#DLM1253917)
+
+**special tax code notification** means a special tax code notification under [section 24IB](#DLM6866692)
 
 **standard-cost household service** means a service that is a standard-cost household service under a determination that is made by the Commissioner under [section 91AA](#DLM353614)
 
@@ -747,7 +764,7 @@ for the purposes of 1 or more return periods; and, where the context permits, an
 
 **tax return**—
 
-- (a) means a form or document that a taxpayer is required to complete and return to the Commissioner, whether in electronic or written form and whether provided in relation to a period or not; and
+- (a) means a form or document that a taxpayer is required to complete and return to the Commissioner whether provided in relation to a period or not; and
 - (b) includes a tax form issued by another taxpayer that the taxpayer provides to the Commissioner; but
 - (c) does not include the prescribed form or electronic format under [section 185K](#DLM6191607)
 
@@ -792,8 +809,6 @@ whether as principal, or as an agent or employee or officer of another person, o
 
 under the tax law
 
-**withdrawal tax**, in [section 95](#DLM354464), has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007.
-
 (2) Unless the context otherwise requires, and having regard to the context where there is more than 1 definition of the same term, other terms used in this Act have the same meanings as they have in the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300).
 
 (3) *\[Repealed\]*
@@ -806,20 +821,23 @@ under the tax law
 - Section 3(1) **abusive tax position**: amended, on 17 October 2002 (applying on and after 1 December 2002), by [section 73(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **acceptable interpretation**: repealed, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **acceptable tax position**: inserted, on 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(3)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) **accepted software package**: inserted, on 2 June 2016, by [section 76(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **accounting period**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **activities as an airport operator**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **activities undertaken as an airport operator**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **activities undertaken as an airport operator**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **additional tax**: repealed, on 26 July 1997 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A), by[section 3(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 3(1) **apply**: inserted, on 2 June 2016, by [section 76(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **approved advisor group**: inserted, on 21 June 2005, by [section 120(2)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **approved organisation**: inserted, on 1 October 2006, by [section 210(3)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **arrangement**: replaced, on 26 March 2003, by [section 82(4)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 3(1) **ask**: inserted, on 2 June 2016, by [section 76(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **assessment**: inserted, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 82(5)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **assessment** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **assessment** paragraph (c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **authorised officer** paragraph (e): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
 - Section 3(1) **authorised officer** paragraph (f): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
-- Section 3(1) **authorised savings institution**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **authorised savings institution**: repealed, on 2 June 2016, by [section 76(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **bank account**: inserted, on 1 October 2015, by [section 4(2)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **base amount**: inserted, on 1 October 2007 (applying for income years corresponding to 2008–09 and subsequent tax years), by [section 210(4)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **base amount**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -848,6 +866,8 @@ under the tax law
 - Section 3(1) **commercial production**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **Commissioner-set instalment date**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **Commissioner's official opinion**: inserted, on 7 September 2010, by [section 126(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546379) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 3(1) **Commissioner’s official opinion** paragraph (a)(i): amended, on 2 June 2016, by [section 76(5)(a)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **Commissioner’s official opinion** paragraph (a)(ii): amended, on 2 June 2016, by [section 76(5)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **Commissioner's statement of position**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(7)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **company**: repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **competent authority**: replaced, on 1 July 2014, by [section 151(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -940,6 +960,7 @@ under the tax law
 - Section 3(1) **incremental late payment penalty**: amended, on 19 December 2007, by [section 188(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 3(1) **incremental tax**: repealed, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(27)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **inflation-indexed instrument**: inserted, on 30 June 2014, by [section 151(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 3(1) **inform**: inserted, on 2 June 2016, by [section 76(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **information holder**: inserted, on 21 June 2005, by [section 120(3)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **initial late payment penalty**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(28)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **initial late payment penalty**: amended, on 19 December 2007, by [section 188(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172141) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
@@ -974,10 +995,11 @@ under the tax law
 - Section 3(1) **non-qualifying objection**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(35)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **non-qualifying objection** paragraph (c): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **non-resident seasonal worker**: inserted (with effect on 1 April 2008), on 30 June 2014, by [section 151(4)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 3(1) **notice**: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 3(1) **notice**: replaced, on 2 June 2016, by [section 76(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **notice of proposed adjustment**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(36)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **notice of proposed adjustment**: amended, on 26 November 1998 (applying on and after 1 April 1999), by [section 25(1)](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433490) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 3(1) **notice of proposed adjustment** paragraph (b): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 189(4)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116772) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
+- Section 3(1) **notify**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **officer**: amended, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(37)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **offshore person**: inserted, on 1 October 2015, by [section 4(3)](../2015/83-tax-administration-amendment-act-2015.md#DLM6581608) of the Tax Administration Amendment Act 2015 (2015 No 83).
 - Section 3(1) **on time**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(38)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1032,6 +1054,7 @@ under the tax law
 - Section 3(1) **relative**: inserted, on 17 October 2002 (applying to 2002–03 and subsequent income years), by [section 73(5)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149586) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
 - Section 3(1) **relief company**: inserted, on 30 June 2014, by [section 151(5)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 3(1) **relinquishment**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **request**: inserted, on 2 June 2016, by [section 76(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **resident foreign trustee**: inserted, on 1 October 2006, by [section 210(11)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(1) **resident foreign trustee** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **residual income tax**: replaced, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(51)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1039,7 +1062,7 @@ under the tax law
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1) **residual income tax** paragraph (b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **response period**: replaced (with effect on 1 April 2008 and applying for 2008–09 and later income years), on 6 October 2009, by [section 596(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401564) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section 3(1) **responsible department**: inserted, on 21 December 2004, by [section 88(8)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326245) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 3(1) **responsible department**: replaced, on 2 June 2016, by [section 76(9)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **return date**: repealed (with effect on 1 April 2005), on 18 December 2006, by [section 169(3)(c)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401583) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 3(1) **return period**: replaced, on 20 May 1999 (applying on and after 1 April 1999), by [section 62(1)(f)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **RWT exemption certificate**: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1056,6 +1079,8 @@ under the tax law
 - Section 3(1) **shortfall penalty**: amended (with effect on 1 April 2005), on 21 June 2005, by [section 120(4)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356020) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 3(1) **special account**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **special tax code certificate**: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **special tax code certificate**: amended, on 2 June 2016, by [section 76(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 3(1) **special tax code notification**: inserted, on 2 June 2016, by [section 76(11)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **specified dividends**: repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **specified rate of additional tax**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(58)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **specified rate of interest**: repealed, on 26 July 1996 (applying on or after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(59)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
@@ -1131,6 +1156,7 @@ under the tax law
 - Section 3(1) **tax position** paragraph (o): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(1) **tax recovery agreement**: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 62(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28917) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 3(1) **tax return**: replaced, on 1 July 2014, by [section 151(6)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736227) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 3(1) **tax return** paragraph (a): amended, on 2 June 2016, by [section 76(12)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(1) **tax shortfall**: replaced (with effect on 1 April 1997), on 23 September 1997, by [section 68(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **tax to pay**: inserted, on 26 July 1996 (applying on and after 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(61)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 3(1) **taxation law**: inserted (with effect on 1 April 1995), on 10 April 1995, by section 3(8) of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -1146,7 +1172,7 @@ under the tax law
 - Section 3(1) **unacceptable tax position**: inserted, 26 March 2003 (applying to a tax position taken by a taxpayer on or after 1 April 2003), by [section 82(10)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186585) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 3(1) **underestimation penalty**: repealed, on 23 September 1997 (applying to 1998–99 and subsequent income years), by [section 68(6)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412679) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 3(1) **unpaid tax**: inserted, on 26 July 1996 (applying on and from 1 October 1996 for the purposes of Parts 4A, 8, and 8A of the Tax Administration Act 1994), by [section 3(65)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392955) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 3(1) **withdrawal tax**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 3(1) **withdrawal tax**: repealed, on 2 June 2016, by [section 76(13)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516101) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 3(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 3(3): repealed (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 3(4): repealed (with effect on 1 April 2005), on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 210(19)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370260) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
@@ -1470,129 +1496,222 @@ There shall continue to be a department of State, to be known as the Inland Reve
 
 #### 13 Proof of signature of Commissioner
 
-(1) The stamped or printed signature of the Commissioner or an officer of the department may be used on any certificate, notice, or other document in relation to the exercise of the Commissioner's or officer's powers, duties, and functions under this or any other Act.
+(1) The printed or electronic signature of the Commissioner or an officer of the department may be used on any certificate, notice, or other document in relation to the exercise of the Commissioner's or officer's powers, duties, and functions under this or any other Act.
 
-(2) Any certificate, notice, or other document purporting to bear the written, stamped, or printed signature of the Commissioner or an officer of the department shall, until the contrary is proved, be deemed to have been duly signed by the person whose signature it purports to bear.
+(2) Any certificate, notice, or other document purporting to bear the written, printed, or electronic signature of the Commissioner or an officer of the department shall, until the contrary is proved, be deemed to have been duly signed by the person whose signature it purports to bear.
 
 (3) Judicial notice shall be taken of every such signature and of the fact that the person whose signature it purports to be holds or has held office as Commissioner or other relevant officer of the department, as the case may require.
 
 <details><summary>Amendment history</summary>
 
 - Section 13: replaced, on 10 April 1995, by section 7 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 13(1): amended, on 2 June 2016, by [section 77(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516115) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 13(2): amended, on 2 June 2016, by [section 77(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516115) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM6866161"></a>
+
+#### 13B Use of electronic signatures for tax administration purposes
+
+(1) Subject to meeting the criteria and requirements set out in the guidelines referred to in subsection (2) and the provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), a person may give information to the Commissioner under an electronic signature.
+
+(2) The Commissioner must publish guidelines that set out the criteria and technical requirements for—
+
+- (a) the use of a valid electronic signature on documents provided to the Commissioner:
+- (b) the nature of, and circumstances in which, the Commissioner accepts information under an electronic signature.
+
+(3) When the Commissioner receives a document bearing the electronic signature of a person, unless there are reasonable grounds to suppose otherwise,—
+
+- (a) the document is treated as signed by the person; and
+- (b) the person is treated as complying with both the guidelines referred to in subsection (2) and [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Section 13B: inserted, on 2 June 2016, by [section 78](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516116) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
 <a id="DLM350156"></a>
 
-#### 14 Giving of notices by Commissioner
+#### 14 Modes of communication: general provisions
 
-(1) This section applies when this Act or any other Act requires the Commissioner to give a notice to a person.
+(1) [Sections 14B to 14E](#DLM350162) apply for the purposes of this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), and the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034), unless the context requires otherwise, to set out what is meant when a person (**person A**) gives information to, or communicates with, another person (**person B**) by—
 
-(2) The Commissioner must give the notice in writing.
+- (a) asking or requesting:
+- (b) informing:
+- (c) applying:
+- (d) notifying:
+- (e) formally notifying.
 
-(3) The Commissioner must give the notice to—
+(2) [Sections 14F](#DLM6866174) and [14G](#DLM6866175) set out the requirements for giving information or communicating by personal delivery, post, fax, or electronic means.
 
-- (a) the person; or
-- (b) a representative authorised to act on behalf of the person.
+(3) Despite [sections 6](#DLM350134), [14B(2)(c)](#DLM350162), and [14C(2)(a)](#DLM350165), and [sections 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) and [20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002, when there are reasonable grounds to suppose an electronic communication will be received by a person, the consent of the person is not required in order for the Commissioner to communicate in electronic form.
 
-(4) The Commissioner may use the methods set out in subsections (5) to (8) to give the notice, subject to any conditions described in the subsection.
-
-(5) The Commissioner may give the notice by personal delivery to an addressee that is not a corporate body.
-
-(6) The Commissioner may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee's office during working hours.
-
-(7) The Commissioner may give the notice to the addressee by an electronic means of communication unless there are reasonable grounds to suppose that the notice will not be received by the addressee. This subsection overrides the consent provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
-
-(8) The Commissioner may give the notice by post—
-
-- (a) to the street address of the addressee's usual or last known place of residence; or
-- (b) to the street address of any of the addressee's usual or last known places of business; or
-- (c) to any other address, if the addressee has notified the Commissioner that they accept notices at the address.
-
-(9) A notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
-
-(10) The following provisions apply if there is a conflict between this section and a provision in this or any other enactment:
-
-- (a) if the conflict is between any of subsections (2), (7), and (8)(c) and another provision, subsection (2), (7), or (8)(c) prevails; and
-- (b) if the conflict is between any of subsections (3) to (6), (8)(a) or (b), and (9) and another provision, the other provision prevails.
+(4) Despite subsection (1), [sections 14C to 14G](#DLM350165) apply when any other Act requires the Commissioner to give notice to a person, or a person to give notice to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
-- Section 14: replaced, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14(7): replaced, on 8 December 2009, by [section 129](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226649) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
-- Section 14(9): replaced (with effect on 1 April 2005), on 18 December 2006, by [section 170](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401586) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
 <a id="DLM350162"></a>
 
-#### 14B Giving of notices to Commissioner
+#### 14B Asking, requesting, or informing
 
-(1) This section applies when this Act or any other Act requires a person to give a notice to the Commissioner.
+(1) This section applies when a provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) refers to or describes person A—
 
-(2) The person must give the notice in writing.
+- (a) asking person B for something:
+- (b) requesting something from person B:
+- (c) informing person B about something.
 
-(3) The person may give the notice to any office of the department.
+(2) Person A may communicate—
 
-(4) The person may use the methods set out in subsections (5) to (7) to give the notice, subject to any conditions described in the subsection.
+- (a) by telephone; or
+- (b) orally in person in a manner acceptable to the Commissioner; or
+- (c) by electronic means, if person A complies with the provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), for an item of information delivered in a way referred to in [section 14F](#DLM6866174); or
+- (d) in print and delivered in a way referred to in [section 14F](#DLM6866174), whether the document is handwritten, typewritten, or otherwise visibly represented, and whether copied or reproduced on paper; or
+- (e) in another manner permitted by the Commissioner.
 
-(5) The person may give the notice by personal delivery, if the personal delivery is made during working hours.
+(3) However, communication under this section does not include communication on the internet or by other electronic means, if person B is not directly alerted to the communication in some manner.
 
-(6) The person may give the notice by an electronic means of communication, if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
-
-(7) The person may give the notice by post—
-
-- (a) to the street address; or
-- (b) to the post office box number.
-
-(8) A notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
-
-(9) The following provisions apply if there is a conflict between this section and a provision in this or any other enactment:
-
-- (a) if the conflict is between either of subsections (2) and (6) and another provision, subsection (2) or (6) prevails; and
-- (b) if the conflict is between any of subsections (3) to (5), (7), and (8) and another provision, the other provision prevails.
+(4) [Section 14E](#DLM6866173) may apply to override the application of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 14B: inserted, 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14B(8): replaced (with effect on 1 April 2005), on 18 December 2006, by [section 171](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401587) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14B: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
 <a id="DLM350165"></a>
 
-#### 14C Giving of notices to other persons
+#### 14C Applying or notifying
 
-(1) This section applies when this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) requires a person to give a notice to a person other than the Commissioner.
+(1) This section applies when a provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) refers to or describes person A—
 
-(2) The person must give the notice in writing.
+- (a) applying to person B for something:
+- (b) notifying person B about something.
 
-(3) The person may use the methods set out in subsections (4) to (7) to give the notice, subject to any conditions described in the subsection.
+(2) Person A may communicate—
 
-(4) The person may give the notice by personal delivery to an addressee that is not a corporate body.
+- (a) by electronic means, if person A complies with the provisions of the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md), for an item of information delivered in a way referred to in [section 14F](#DLM6866174); or
+- (b) in print and delivered in a way referred to in [section 14F](#DLM6866174), whether the document is handwritten, typewritten, or otherwise visibly represented, and whether copied or reproduced on paper; or
+- (c) in another manner permitted by the Commissioner.
 
-(5) The person may give the notice by personal delivery to an addressee that is a corporate body, if the personal delivery is made to the addressee's office during working hours.
+(3) However, communication under this section does not include communication on the internet or by other electronic means, if person B is not directly alerted to the communication in some manner.
 
-(6) The person may give the notice by an electronic means of communication to the addressee, if the person complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md).
-
-(7) The person may give the notice by post—
-
-- (a) to the street address of the addressee's usual or last known place of residence; or
-- (b) to the street address of any of the addressee's usual or last known places of business; or
-- (c) to any other address, if the addressee has notified the person that they accept notices at the address.
-
-(8) A notice given by post is treated as having been given at the time the notice would have been delivered in the ordinary course of the post.
-
-(9) The following provisions apply if there is a conflict between this section and a provision in this or any other enactment:
-
-- (a) if the conflict is between any of subsections (2), (6), and (7)(c) and another provision, subsection (2), (6), or (7)(c) prevails; and
-- (b) if the conflict is between any of subsections (3) to (5), (7)(a) or (b), and (8) and another provision, the other provision prevails.
+(4) [Section 14E](#DLM6866173) may apply to override the application of this section.
 
 <details><summary>Amendment history</summary>
 
-- Section 14C: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 14C(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 14C(8): replaced (with effect on 1 April 2005), on 18 December 2006, by [section 172](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401588) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 14C: replaced, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM6866172"></a>
+
+#### 14D Formally notifying
+
+(1) If a provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) refers to or describes person A formally notifying person B, person A may communicate only in print, delivered personally or by registered post, whether the document is typewritten, or otherwise visibly represented, and whether copied or reproduced on paper.
+
+(2) However, communication under this section does not include communication by email, the internet, or other electronic means.
+
+(3) [Section 14E](#DLM6866173) may apply to override the application of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 14D: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM6866173"></a>
+
+#### 14E Overriding provisions
+
+(1) A specific provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) may apply to override the application of [sections 14B to 14D](#DLM350162) by—
+
+- (a) specifying the way in which a person gives information or communicates a matter:
+- (b) prescribing the manner, form, or format for giving information or communicating a matter:
+- (c) providing for the Commissioner to prescribe the manner, form, or format for giving information or communicating a matter.
+
+(2) [Sections 14B to 14D](#DLM350162) apply to a provision in the Acts referred to in subsection (1) that relates to or implements a double tax agreement or other agreement described in [section BH 1](../2007/97-income-tax-act-2007.md#DLM1512385) of the Income Tax Act 2007 only to the extent to which they are not inconsistent with the application of the agreement.
+
+<details><summary>Amendment history</summary>
+
+- Section 14E: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM6866174"></a>
+
+#### 14F Giving information by personal delivery, post, fax, or electronic means
+
+(1) This section applies when a provision in this Act, the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), or the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034) requires person A to deliver information to person B.
+
+(2) When the Commissioner is person A, the Commissioner may communicate with person B—
+
+- (a) if person B is not a corporate body,—
+  - (i) by personal delivery to person B; or
+  - (ii) by personal delivery to person B’s usual or last known place of residence; or
+- (b) if person B is a corporate body, by personal delivery to person B’s office during working hours; or
+- (c) by delivery to person B’s contact address as described in [section 14G](#DLM6866175).
+
+(3) When the Commissioner is person B, person A may communicate with the Commissioner—
+
+- (a) by electronic means if, in delivering the communication, person A complies with the [Electronic Transactions Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md); or
+- (b) by fax, to a fax number that has been provided by the Commissioner; or
+- (c) by personal delivery during working hours to an office of the department that is available to accept communication of the information; or
+- (d) by post—
+  - (i) to the street address of an office of the department; or
+  - (ii) to the post office box number of the department.
+
+(4) When the Commissioner is neither person A nor person B, person A may communicate with person B—
+
+- (a) if person B is not a corporate body, by personal delivery to person B; or
+- (b) if person B is a corporate body, by personal delivery to person B’s office during working hours; or
+- (c) by delivery to person B’s contact address as described in [section 14G](#DLM6866175).
+
+(5) For the purposes of subsection (2), the Commissioner may communicate with—
+
+- (a) the person; or
+- (b) a representative authorised to act on behalf of the person in relation to the relevant matter.
+
+(6) A communication by post is treated as having been given at the time the communication would have been delivered in the ordinary course of the post.
+
+(7) [Section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/35-electronic-transactions-act-2002.md) of the Electronic Transactions Act 2002 applies to determine the time of receipt of an electronic communication.
+
+(8) For the purposes of this section and [section 14G](#DLM6866175), delivery by electronic means does not include a communication to a fax number.
+
+<details><summary>Amendment history</summary>
+
+- Section 14F: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM6866175"></a>
+
+#### 14G Contact addresses
+
+For the purposes of [section 14F(2) and (4)](#DLM6866174), a person’s contact address may be 1 of the following:
+
+- (a) for delivery by electronic means to a person who is not a corporate body,—
+  - (i) an email or other electronic address that they have provided:
+  - (ii) their last known email or other electronic address:
+  - (iii) an email or other electronic address of the person that is otherwise available, if there are reasonable grounds to suppose that the person will receive the communication:
+- (b) for delivery by electronic means to a person who is a corporate body,—
+  - (i) an email or other electronic address of the corporate body provided by a person acting for or on behalf of the corporate body in relation to the relevant matter:
+  - (ii) the last known email or other electronic address of a person acting for or on behalf of the corporate body in relation to the relevant matter:
+  - (iii) an email or other electronic address of the corporate body that is otherwise available, if there are reasonable grounds to suppose that a person acting for or on behalf of the corporate body in relation to the relevant matter will receive the communication:
+- (c) for delivery by post,—
+  - (i) the street address of their usual or last known place of residence; or
+  - (ii) the street address of any of their usual or last known places of business; or
+  - (iii) any other address of the person, if they have notified the Commissioner that they accept delivery at the address:
+- (d) for delivery by fax, a fax number that has been provided or is otherwise available.
+
+<details><summary>Amendment history</summary>
+
+- Section 14G: inserted, on 2 June 2016, by [section 79](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516118) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -1970,13 +2089,14 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 - (a) the failure of a tax pooling intermediary to deposit in a tax pooling account an amount paid to them by a taxpayer:
 - (b) the unauthorised withdrawal by a tax pooling intermediary from a tax pooling account:
-- (c) the failure of a tax pooling intermediary to ask for a transfer of funds from a tax pooling account to a taxpayer’s tax account with the Commissioner.
+- (c) the failure of a tax pooling intermediary to apply for a transfer of funds from a tax pooling account to a taxpayer’s tax account with the Commissioner.
 
 2004 No 35 [s MBA 4(5), (6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 15P: replaced, on 6 October 2009, by [section 598(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2001100) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 15P(2)(c): amended, on 2 June 2016, by [section 80](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516126) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -2268,7 +2388,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 #### 17 Information to be furnished on request of Commissioner
 
-(1) Every person (including any officer employed in or in connection with any department of the government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish in writing any information and produce for inspection any documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
+(1) Every person (including any officer employed in or in connection with any department of the government or by any public authority, and any other public officer) shall, when required by the Commissioner, furnish any information in a manner acceptable to the Commissioner, and produce for inspection any documents which the Commissioner considers necessary or relevant for any purpose relating to the administration or enforcement of any of the Inland Revenue Acts or for any purpose relating to the administration or enforcement of any matter arising from or connected with any other function lawfully conferred on the Commissioner.
 
 (1B) For the purpose of subsection (1), information or a document is treated as being in the knowledge, possession or control of a New Zealand resident if—
 
@@ -2280,7 +2400,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - (a) in determining whether a non-resident is controlled by a New Zealand resident, the New Zealand resident is treated as holding anything held by a person who is resident in New Zealand, or is a controlled foreign company, and is associated with the New Zealand resident; and
 - (b) a law of a foreign country that relates to the secrecy of information must be ignored.
 
-(1D) If information in writing is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
+(1D) If information is required, or documents must be produced, the Commissioner may require that the information be furnished, or the documents be produced, to a particular office of the department.
 
 (2) *\[Repealed\]*
 
@@ -2288,7 +2408,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 (4) Any person producing any documents which are retained by the Commissioner under subsection (3) shall, at all reasonable times and subject to such reasonable conditions as may be determined by the Commissioner, be entitled to inspect the retained documents and to obtain copies of them at the person's own expense.
 
-(5) The Commissioner may require that any written information or particulars furnished under this section shall be verified by statutory declaration or otherwise.
+(5) The Commissioner may require that any information or particulars furnished under this section shall be verified by statutory declaration or otherwise.
 
 (6) The Commissioner may, without fee or reward, make extracts from or copies of any documents produced for inspection in accordance with this section.
 
@@ -2296,6 +2416,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 
 <details><summary>Amendment history</summary>
 
+- Section 17(1): amended, on 2 June 2016, by [section 81(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17(1): amended, on 29 August 2011, by [section 146(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(1B): replaced, on 25 November 2003, by [section 105(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1B): amended, on 29 August 2011, by [section 146(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -2304,11 +2425,13 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - Section 17(1C): amended, on 25 November 2003, by [section 105(2)(a)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232672) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 17(1C)(a): replaced, on 1 April 2010, by [section 599(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401596) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 17(1D): inserted, on 26 March 2003, by [section 85](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186597) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 17(1D): amended, on 2 June 2016, by [section 81(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17(1D): amended, on 29 August 2011, by [section 146(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(2): repealed (applying for the income year after the income year in which the [Financial Reporting Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) is repealed, and later income years), on 27 February 2014, by [section 133(1)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198430) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section 17(3): amended, on 29 August 2011, by [section 146(4)(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(3): amended, on 29 August 2011, by [section 146(4)(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 17(4): amended, on 29 August 2011, by [section 146(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 17(5): amended, on 2 June 2016, by [section 81(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516127) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17(6): amended, on 29 August 2011, by [section 146(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388897) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -2322,7 +2445,7 @@ A person who meets the requirements of [section 15R](#DLM1253876) may apply unde
 - (a) failing to provide the information required under [section 17](#DLM350197); or
 - (b) failing to provide tax returns required to be provided by the tax laws.
 
-(2) If a person fails to provide information to the Commissioner as required by a written notice under [section 17](#DLM350197) and within the time limit specified in the notice, the Commissioner may apply to the District Court for an order requiring the person to produce the information for review.
+(2) If a person fails to provide information to the Commissioner as required by a notice under [section 17](#DLM350197) and within the time limit specified in the notice, the Commissioner may apply to the District Court for an order requiring the person to produce the information for review.
 
 (3) If a taxpayer does not provide a tax return on time, the Commissioner may apply to the District Court for an order requiring the taxpayer to provide the tax return.
 
@@ -2372,7 +2495,7 @@ the District Court may order the person named in the application to produce the 
 - (a) may be removed and retained by the Commissioner for so long as is necessary to undertake a full review:
 - (b) may be copied by the Commissioner, without liability for a fee or payment.
 
-(14) A person who is required to produce information for review under this section must, if the information is not kept in written form, make the necessary arrangements to ensure that the information can be viewed and copied.
+(14) A person who is required to produce information for review under this section must, if the information is not kept in a document, make the necessary arrangements to ensure that the information can be viewed and copied.
 
 (15) In this section—
 
@@ -2383,9 +2506,11 @@ the District Court may order the person named in the application to produce the 
 <details><summary>Amendment history</summary>
 
 - Section 17A: inserted, on 1 October 1996, by [section 7(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392959) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 17A(2): amended, on 2 June 2016, by [section 82(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516128) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17A(7)(b)(ii): amended, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 17A(7)(b)(iii): inserted, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 17A(7)(b)(iv): inserted, on 21 June 2005, by [section 121](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356031) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 17A(14): amended, on 2 June 2016, by [section 82(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516128) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 17A(15) **information**: amended, on 29 August 2011, by [section 147](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388898) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -2447,7 +2572,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 
 (1) Despite anything in the [Search and Surveillance Act 2012](../2012/24-search-and-surveillance-act-2012.md#DLM2136500), but subject to subsections (2) and (3), any information or document shall, for the purposes of [sections 16 to 19](#DLM350182), [143(1)(b)](#DLM356684), [143A(1)(b)](#DLM356691), [143B(1)(b)](#DLM356698), and [143F](#DLM356907), be privileged from disclosure, if—
 
-- (a) it is a confidential communication, whether oral or written, passing between—
+- (a) it is a confidential communication passing between—
   - (i) a legal practitioner in the practitioner's professional capacity and another legal practitioner in such capacity; or
   - (ii) a legal practitioner in the practitioner's professional capacity and the practitioner's client,—
 
@@ -2476,6 +2601,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20(1): amended, on 1 September 2013, by [section 302(10)](../2012/24-search-and-surveillance-act-2012.md#DLM2137078) of the Search and Surveillance Act 2012 (2012 No 24).
 - Section 20(1): amended, on 29 August 2011, by [section 149(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(1): amended, on 26 July 1996, by [section 8](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392960) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 20(1)(a): amended, on 2 June 2016, by [section 83](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516128) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20(2): amended, on 29 August 2011, by [section 149(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20(2): amended, on 1 August 2008, by [section 348](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367849) of the Lawyers and Conveyancers Act 2006 (2006 No 1).
 - Section 20(3): amended, on 29 August 2011, by [section 149(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389001) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -2548,15 +2674,15 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - (a) from the time of the request for, or discovery obligation for disclosure of, information:
 - (b) until the earlier of—
   - (i) the time by which the person is required by [section 20D](#DLM350426) to claim that the document is a tax advice document for the person:
-  - (ii) the time at which the person informs the Commissioner that the person does not claim that the document is a tax advice document for the person.
+  - (ii) the time at which the person notifies the Commissioner that the person does not claim that the document is a tax advice document for the person.
 
 (3) If the person makes a claim under [section 20D](#DLM350426) that the document is a tax advice document for the person, the document must be treated as being a tax advice document for the person from the time of the claim until—
 
 - (a) the document is ruled not to be a tax advice document for the person by—
   - (i) the District Court:
   - (ii) a court or Taxation Review Authority, if the claim is made in response to a discovery obligation in proceedings before the court or Authority:
-- (b) the person agrees in writing that the document is not eligible to be a tax advice document for the person:
-- (c) the person withdraws in writing the claim that the document is a tax advice document for the person:
+- (b) the person notifies the Commissioner that the document is not eligible to be a tax advice document for the person:
+- (c) the person notifies the Commissioner that they withdraw the claim that the document is a tax advice document for the person:
 - (d) an approved advisor group informs the Commissioner that a tax advisor is not or was not a member of the approved advisor group at a time—
   - (i) at which the tax advisor is claimed by the person or the tax advisor to be a member of the approved advisor group; and
   - (ii) at which the tax advisor would be required to be a member of an approved advisor group for the document to be a tax advice document.
@@ -2572,12 +2698,13 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20C(2): amended, on 29 August 2011, by [section 151(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(2)(a): replaced, on 6 October 2009, by [section 601(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(2)(b)(i): amended, on 29 August 2011, by [section 151(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20C(2)(b)(ii): amended, on 2 June 2016, by [section 84(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516130) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20C(2)(b)(ii): amended, on 29 August 2011, by [section 151(3)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 20C(3)(a): replaced, on 6 October 2009, by [section 601(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401598) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20C(3)(a): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(3)(b): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
-- Section 20C(3)(c): amended, on 29 August 2011, by [section 151(4)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 20C(3)(b): replaced, on 2 June 2016, by [section 84(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516130) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 20C(3)(c): replaced, on 2 June 2016, by [section 84(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516130) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20C(4): amended, on 29 August 2011, by [section 151(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389003) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -2614,7 +2741,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - (d) if the requirement to disclose information is under [section 19](#DLM350413), by the date on which the Commissioner requires the production of information:
 - (e) if the requirement to disclose information is under a discovery obligation, by the date by which the discovery obligation requires the disclosure of information.
 
-(5) If a tax advisor acting on behalf of a person claims that a document is a tax advice document for the person, the claim must include written confirmation from the tax advisor that the tax advisor is authorised to act on behalf of the person for the purposes of [sections 20C to 20G](#DLM350424).
+(5) If a tax advisor acting on behalf of a person claims that a document is a tax advice document for the person, the claim must include notification by the tax advisor that the tax advisor is authorised to act on behalf of the person for the purposes of [sections 20C to 20G](#DLM350424).
 
 <details><summary>Amendment history</summary>
 
@@ -2635,6 +2762,7 @@ provided that every person so summoned may be cross-examined by the Commissioner
 - Section 20D(4)(a): amended, on 18 December 2006, by [section 174](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401591) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 20D(4)(d): amended, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 20D(4)(e): inserted, on 6 October 2009, by [section 602(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401599) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 20D(5): amended, on 2 June 2016, by [section 85](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516131) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 20D(5): amended, on 29 August 2011, by [section 152(6)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389004) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -2768,7 +2896,7 @@ the Commissioner may wholly or partly deny, in the course of making any assessme
 
 (3) Nothing in subsection (2) shall prevent the Commissioner from adducing any evidence in any proceedings.
 
-(4) Subsection (2) shall not apply unless the Commissioner, by a separate notice issued prior to or contemporaneously with a notice of assessment, informs the taxpayer claiming a deduction in respect of any offshore payment referred to in any requisition that the Commissioner considers that,—
+(4) Subsection (2) shall not apply unless the Commissioner, by a separate notice issued prior to or contemporaneously with a notice of assessment, notifies the taxpayer claiming a deduction in respect of any offshore payment referred to in any requisition that the Commissioner considers that,—
 
 - (a) the taxpayer; or
 - (b) if the requisition was given to a person other than the taxpayer, the person to whom the requisition was given,—
@@ -2819,6 +2947,7 @@ shall be deemed to be given by the Commissioner to every partner in the partners
 - Section 21(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(2): amended, on 1 October 1996, by [section 9(2)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392961) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 21(2): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 21(4): amended, on 2 June 2016, by [section 86](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516132) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 21(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 21(4): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 21(6): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 431(4) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -2965,7 +3094,7 @@ and shall retain all such records for a period of at least 7 years after the end
     - (C) if the trust carries on a business, the charts and codes of accounts, the accounting instruction manuals, and the system and programme documentation which describes the accounting system used in each income year in the administration of the trust:
 - (e) for the purposes of subsection (2)(kc), other documents evidencing research and development activities.
 
-(8) The Commissioner may, upon application in writing by the taxpayer or person, authorise for the purposes of subsection (2BA),—
+(8) The Commissioner may, upon application by the taxpayer or person, authorise for the purposes of subsection (2BA),—
 
 - (a) a taxpayer to keep and retain a record or type of record—
   - (i) in a language other than English:
@@ -3066,6 +3195,7 @@ and shall retain all such records for a period of at least 7 years after the end
 - Section 22(7)(d)(iii)(C): amended, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(7)(e): inserted, on 19 December 2007 (applying for 2008–09 and later income years), by [section 189(6)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172146) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 22(8): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 22(8): amended, on 2 June 2016, by [section 87](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516133) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 22(9): inserted, on 2 November 2012, by [section 171(4)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985977) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 
 </details>
@@ -3256,8 +3386,17 @@ provided that this subsection shall not require retention of any records, pay sh
 - (e) **ST** for secondary employment earnings for an employee whose annual income is more than $70,000:
 - (f) **CAE** for salary or wages for employment as a casual agricultural employee:
 - (g) **EDW** for salary or wages for employment as an election day worker:
-- (gb) **NSW** for salary or wages for employment as a non-resident seasonal worker:
-- (h) **no notification** when the employee has not provided their employer with a tax code notification or a tax code certificate.
+- (gb) **NSW** for salary or wages for employment as a non-resident seasonal worker.
+- (h) *\[Repealed\]*
+
+(3B) An employee has a **no notification** tax code if—
+
+- (a) an employee does not notify their employer of their tax code under subsection (3); and
+- (b) the Commissioner has not provided the employer with a—
+  - (i) tax code notification; or
+  - (ii) tax code certificate; or
+  - (iii) special tax code notification; or
+  - (iv) special tax code certificate.
 
 (4) If another Act requires an employer to withhold the amount of tax for a PAYE income payment to an employee and pay the amount to the Commissioner, the tax code may be combined with another code applying under that Act.
 
@@ -3276,6 +3415,8 @@ provided that this subsection shall not require retention of any records, pay sh
 - Section 24B(3)(d): replaced, on 1 April 2009, by [section 16(1)](../2008/105-taxation-urgent-measures-and-annual-rates-act-2008.md#DLM1764944) of the Taxation (Urgent Measures and Annual Rates) Act 2008 (2008 No 105).
 - Section 24B(3)(e): replaced, on 1 October 2008, by [section 18(1)](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328046) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 24B(3)(gb): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by [section 607(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401604) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 24B(3)(h): repealed, on 2 June 2016, by [section 88(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516134) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24B(3B): inserted, on 2 June 2016, by [section 88(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516134) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3319,31 +3460,66 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 <a id="DLM1253917"></a>
 
-#### 24F Special tax code certificates
+#### 24F Special tax codes
 
-(1) The Commissioner may provide an employee with a special tax code certificate, whether because the employee has 2 or more employments, or is entitled to have a net loss carried forward, or wishes to have a reduction applying to the amount of tax withheld under [section 24H(1)](#DLM1252607), or for another reason.
+(1A) An employee may apply to the Commissioner for a special tax code.
+
+(1AB) When applying for a special tax code, an employee must ask the Commissioner for the special tax code to apply to either—
+
+- (a) their New Zealand superannuation income or veteran’s pension income; or
+- (b) their other employment income from 1 or more employers.
+
+(1) After an application is received under subsection (1A), the Commissioner may issue a special tax code for an employee, whether because the employee has 2 or more employments, or is entitled to have a net loss carried forward, or wishes to have a reduction applying to the amount of tax withheld, or for another reason.
+
+(1B) When a special tax code is issued for an employee under subsection (1), the Commissioner must—
+
+- (a) notify the responsible department under [section 24IB](#DLM6866692), if the employee asks under subsection (1AB)(a) for the special tax code to apply to their New Zealand superannuation income or veteran’s pension income; or
+- (b) give the employee a special tax code certificate that includes the information required under [section 24F(2) and (3)](#DLM1253917), if the employee asks under subsection (1AB)(b) for the special tax code to apply to their other employment income from 1 or more employers.
 
 (2) The special tax code may—
 
-- (a) set out a tax code to apply to a payment of salary or wages to an employee by 1 or more of their employers for a period referred to in the certificate:
+- (a) set out a tax code to apply to a payment of salary or wages to an employee by 1 or more of their employers for a period referred to in the certificate or notification:
 - (b) require that no amount of tax is withheld from, or a particular rate of tax applies to, a proportion of a PAYE income payment of the employee, as if it were the whole payment.
 
-(3) The Commissioner must calculate, for the PAYE income payments and period referred to in the certificate, and set out in the certificate, the amount of tax for the payments or the rate of tax applying to them, having regard to the amount of tax for the payments that would be required under [sections RD 9 to RD 11](../2007/97-income-tax-act-2007.md#DLM1519959) of the Income Tax Act 2007.
+(3) The Commissioner must calculate, for the PAYE income payments and period referred to in the certificate or notification, the amount of tax for the payments or the rate of tax applying to them, having regard to the amount of tax for the payments that would be required under [sections RD 9 to RD 11](../2007/97-income-tax-act-2007.md#DLM1519959) of the Income Tax Act 2007.
 
-(4) When an employee provides a special tax code certificate to their employer, the provisions of the certificate override anything in the [Income Tax Act 2004](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) and this Act other than the employee’s duties under [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007.
+(4) When an employee provides a special tax code certificate to their employer or the Commissioner provides a special tax code notification to the responsible department, the provisions of the certificate or notification override anything in this Act and the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) other than—
 
-(5) An employee’s entitlement under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 is not taken into account in setting a tax code for a special tax code certificate.
+- (a) the employee’s duties under [sections RA 8](../2007/97-income-tax-act-2007.md#DLM1519741), [RA 10](../2007/97-income-tax-act-2007.md#DLM1519745), and [RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007; and
+- (b) subsection (6) and [sections 24G](#DLM1253919) and [24H](#DLM1252607).
+
+(5) An employee’s entitlement under [subparts MA to MF](../2007/97-income-tax-act-2007.md#DLM1518406) and [MZ](../2007/97-income-tax-act-2007.md#DLM1518621) of the Income Tax Act 2007 is not taken into account in setting a special tax code.
 
 (5B) This section does not apply to an employee who is a non-resident seasonal worker.
 
-(6) The Commissioner may cancel a special tax code certificate at any time, and on notification of the cancellation, the employee must return the certificate to the Commissioner within a period of 7 days.
+(6) The Commissioner may cancel a special tax code at any time, and upon cancellation, the Commissioner must notify the cancellation to—
+
+- (a) the employee, if the employee has been given a special tax code certificate under subsection (1B)(b); or
+- (b) the employee and the responsible department, if a special tax code notification has been made under [section 24IB](#DLM6866692).
+
+(7) If the circumstances in subsection (6)(a) apply, the employee must—
+
+- (a) return the special tax code certificate to the Commissioner within 7 days; and
+- (b) notify their employer under [section 24H](#DLM1252607) that their entitlement to use the special tax code has ended.
 
 2004 No 35 [s NC 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
 - Section 24F: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24F heading: replaced, on 2 June 2016, by [section 89(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1A): inserted, on 2 June 2016, by [section 89(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1AB): inserted, on 2 June 2016, by [section 89(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1): amended, on 2 June 2016, by [section 89(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1): amended, on 2 June 2016, by [section 89(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(1B): inserted, on 2 June 2016, by [section 89(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(2)(a): amended, on 2 June 2016, by [section 89(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(3): amended, on 2 June 2016, by [section 89(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(4): replaced, on 2 June 2016, by [section 89(8)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(5): amended, on 2 June 2016, by [section 89(9)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24F(5B): inserted (with effect on 1 April 2009), on 6 October 2009 (applying for 2009–10 and later income years), by [section 608(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401605) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 24F(6): replaced, on 2 June 2016, by [section 89(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 24F(7): inserted, on 2 June 2016, by [section 89(10)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516136) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3373,7 +3549,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 (2) The tax code does not apply to a PAYE income payment made to the employee after the date on which the entitlement ends, unless the payment is salary or wages for a current pay period.
 
-(3) The employee must notify their employer that their entitlement has ended within the period of 4 days after the date on which they became aware that they are no longer entitled to use the tax code. If the employee provides the notification to the Commissioner, they must notify the Commissioner similarly.
+(3) If the circumstances in [section 24F(6)(b)](#DLM1253917) do not apply, the employee must notify their employer that their entitlement has ended within the period of 4 days after the date on which they became aware that they are no longer entitled to use the tax code. If the employee provides the notification to the Commissioner, they must notify the Commissioner similarly.
 
 (4) For the purposes of subsection (3), the employee must give the reason why the tax code no longer applies and the date on which entitlement ended.
 
@@ -3388,6 +3564,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 <details><summary>Amendment history</summary>
 
 - Section 24H: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24H(3): amended, on 2 June 2016, by [section 90](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516137) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24H(7): repealed, on 1 April 2013 (applying for the 2012–13 and later tax years), by [section 11(1)](../2012/38-taxation-budget-measures-act-2012.md#DLM4482536) of the Taxation (Budget Measures) Act 2012 (2012 No 38).
 
 </details>
@@ -3396,7 +3573,7 @@ An employee who wishes to have a tax code for their employment as a private dome
 
 #### 24I PAYE tax code notification and certificate
 
-(1) An employee who wishes to have the amount of tax for a PAYE income payment reduced may notify their employer of the applicable tax code. This subsection applies separately for each employment situation.
+(1) If [section 24IB](#DLM6866692) does not apply, an employee who wishes to have the amount of tax for a PAYE income payment reduced may notify their employer of the applicable tax code. This subsection applies separately for each employment situation.
 
 (2) If an employee finds it difficult or impractical to notify their employer as described in subsection (1), they may notify the Commissioner who must then provide a tax code certificate to the employer setting out the applicable tax code. The employee may give the certificate to their employer.
 
@@ -3416,7 +3593,29 @@ An employee who wishes to have a tax code for their employment as a private dome
 <details><summary>Amendment history</summary>
 
 - Section 24I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 24I(1): amended, on 2 June 2016, by [section 91](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516138) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 24I(4): amended, at 2 am on 29 November 2010, by [section 406(1)](../2009/51-immigration-act-2009.md#DLM1441347) of the Immigration Act 2009 (2009 No 51).
+
+</details>
+
+<a id="DLM6866692"></a>
+
+#### 24IB Special tax code notification
+
+(1) This section applies when—
+
+- (a) an employee asks under [section 24F(1AB)(a)](#DLM1253917) for a special tax code to apply to their New Zealand Superannuation income or veteran’s pension income; and
+- (b) the Commissioner issues a special tax code for the employee under [section 24F(1)](#DLM1253917).
+
+(2) The Commissioner must provide as soon as practicable a special tax code notification that includes the information required under [section 24F(2) and (3)](#DLM1253917) to an officer, employee, or agent of the responsible department whom the chief executive of the department authorises to receive the information.
+
+(3) Subject to [section 24F(4)](#DLM1253917), the responsible department must apply the special tax code notification in relation to a PAYE income payment of New Zealand superannuation income or veteran’s pension (a **payment**) made to the employee after the date the notification is provided to the responsible department.
+
+(4) If the special tax code notification is provided to the responsible department after the next payment has been calculated, the department must use the notification in relation to a payment that follows the next payment.
+
+<details><summary>Amendment history</summary>
+
+- Section 24IB: inserted, on 2 June 2016, by [section 92](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516139) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3645,7 +3844,7 @@ The Commissioner may vary the requirements set out in [sections RD 22](../2007/9
 
 and in either case shall provide the tax deduction certificate to the recipient not later than the 20 May that follows the end of the relevant year.
 
-(3) Notwithstanding subsection (2), the recipient may at any time during the relevant year request, by notice, the payer to prepare and provide an RWT withholding certificate in relation to RWT withheld during that year for resident passive income that relates to a financial arrangement, if the financial arrangement has matured, been remitted, or been disposed of by the recipient, and in such event the payer shall prepare the withholding certificate and provide it to the recipient not later than 20 working days after the receipt by the payer of the request.
+(3) Notwithstanding subsection (2), the recipient may at any time during the relevant year notify the payer that they are required to prepare and provide an RWT withholding certificate in relation to RWT withheld during that year for resident passive income that relates to a financial arrangement, if the financial arrangement has matured, been remitted, or been disposed of by the recipient, and in such event the payer shall prepare the withholding certificate and provide it to the recipient not later than 20 working days after the receipt by the payer of the notice.
 
 (4) Notwithstanding subsection (2), where any person (not being a person who continues to hold an RWT exemption certificate issued to that person notwithstanding the cessation in carrying on a taxable activity) in any month—
 
@@ -3678,19 +3877,16 @@ that person shall prepare and provide to the recipients an RWT withholding certi
 - (a) all resident passive income is interest paid by the person under a financial arrangement, and the interest is not more than $50 in that tax year; or
 - (b) the RWT withheld was from resident passive income that is interest, and the amount was required to be withheld by the person under [section RE 7](../2007/97-income-tax-act-2007.md#DLM1520210) or [RE 8](../2007/97-income-tax-act-2007.md#DLM1520214) of the Income Tax Act 2007, and the total amount of the resident passive income, being interest, paid by the person in that tax year to the recipient of the interest is no more than $50,—
 
-unless the person is requested, by notice, by the recipient of the interest for such a certificate, in which case the certificate shall be prepared and provided to the recipient not later than 20 working days after receipt of that notice.
+unless the person is notified by the recipient of the interest that they require such a certificate, in which case the certificate shall be prepared and provided to the recipient not later than 20 working days after receipt of that notice.
 
 (8) An RWT withholding certificate must be retained by the person to whom it is provided for a period of 3 years after the end of the year to which it relates, unless the Commissioner otherwise permits.
 
 (9) Where any resident passive income is paid to or derived (as applicable) by 2 or more persons jointly, any payer shall be entitled to treat those persons as 1 person and accordingly issue only 1 RWT withholding certificate in the name of any 1 or more of those persons who may be nominated by those persons for this purpose or, in the absence of any such nomination, in the name of those persons jointly.
 
-(10) For the purposes of this section, an RWT withholding certificate shall be deemed to have been provided to a recipient where the certificate—
+(10) For the purposes of this section, an RWT withholding certificate is treated as provided to a recipient if it is delivered in a way described in [section 14F(4)](#DLM6866174) to—
 
-- (a) is given to the recipient personally; or
-- (b) is sent by post addressed to the recipient at the recipient's last known place of abode or business; or
-- (c) is given personally to any other person authorised to act on behalf of the recipient; or
-- (d) is sent by post addressed to that other person at that other person's last known place of abode or business; or
-- (e) is made available electronically to the recipient or to a person authorised to act on behalf of the recipient and the recipient or the authorised person agrees to having the certificate made available in this way.
+- (a) the recipient; or
+- (b) a person authorised to act on behalf of the recipient.
 
 (11) In this section, a dividend that is resident passive income paid by an RWT proxy as described in [section RE 3(1)(c)](../2007/97-income-tax-act-2007.md#DLM1520198) of the Income Tax Act 2007 is treated as being interest.
 
@@ -3705,8 +3901,9 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 25(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(3): amended, on 2 June 2016, by [section 93(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 25(3): amended, on 2 June 2016, by [section 93(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 25(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 25(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(4)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -3719,6 +3916,7 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(6)(e): inserted, on 30 June 2014, by [section 153](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736239) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 25(6A): repealed, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(6B): inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 25(7): amended, on 2 June 2016, by [section 93(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 25(7): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 25(7)(a): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 64(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28936) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -3728,9 +3926,7 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 25(7)(b): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 25(9): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(10): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 25(10)(d): amended, on 17 October 2002 (applying to resident withholding certificates provided on and after 1 April 2002 that relate to interest or specified dividends paid in 2001–02 and subsequent income years), by [section 74(4)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149594) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
-- Section 25(10)(e): replaced (with effect on 17 October 2002), on 2 November 2012 (applying to RWT withholding certificates provided on or after 1 April 2002 that relate to interest or specified dividends paid in the 2001–02 and subsequent income years), by [section 173(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985979) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 25(10): replaced, on 2 June 2016, by [section 93(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516141) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 25(11): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -3770,7 +3966,7 @@ unless the person is requested, by notice, by the recipient of the interest for 
   - (iii) the person is a company which has been liquidated; and
 - (c) where the Commissioner so notifies the person in accordance with subsection (7), retain such of those records as may be specified by the Commissioner for such further period as the Commissioner may specify under that subsection.
 
-(6) The Commissioner may, on application made in writing in that behalf, authorise any person, by notice, to keep such records required by this section as the Commissioner determines in a language other than English.
+(6) The Commissioner may, on application made in that behalf, authorise any person, by notice, to keep such records required by this section as the Commissioner determines in a language other than English.
 
 (7) The Commissioner may, by notice given before the expiry of the 7-year retention period specified in subsection (5), require a person to retain any records specified by the Commissioner for a further period not exceeding 3 years following the expiry of the 7-year period where—
 
@@ -3794,6 +3990,7 @@ unless the person is requested, by notice, by the recipient of the interest for 
 - Section 26(3)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 26(5)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 26(5)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 26(6): amended, on 2 June 2016, by [section 94](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516142) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 26(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 26(7): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -3803,23 +4000,23 @@ unless the person is requested, by notice, by the recipient of the interest for 
 
 #### 27 Provision of tax file numbers
 
-(1) Every recipient who receives resident passive income from which RWT must be withheld and who has a tax file number shall, within 10 working days of receiving a request, by notice, from the payer, provide the payer with the recipient's tax file number.
+(1) Every recipient who receives resident passive income from which RWT must be withheld and who has a tax file number must, if notified by the payer, provide their tax file number to the payer within 10 working days of receiving the notice.
 
 (2) Every non-exempt person who—
 
 - (a) enters into any acquisition or disposition of the type specified in paragraphs (b) and (c) of [section 53(1)](#DLM351576); or
 - (b) receives a redemption payment of the type specified in paragraphs (b) and (d) of [section 53(1)](#DLM351576),—
 
-and who has a tax file number shall, within 10 working days of receiving a request, by notice, from the exempt person, provide the exempt person with the non-exempt person's tax file number.
+and who has a tax file number must, if notified by the exempt person, provide their tax file number to the exempt person within 10 working days of receiving the notice.
 
 1976 No 65 ss 327ZB(2), 327ZD(2)
 
 <details><summary>Amendment history</summary>
 
+- Section 27(1): amended, on 2 June 2016, by [section 95(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516143) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 27(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 27(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 27(1): amended, on 21 December 2004, by [section 125(b)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356045) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
-- Section 27(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 27(2): amended, on 2 June 2016, by [section 95(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516143) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3827,7 +4024,7 @@ and who has a tax file number shall, within 10 working days of receiving a reque
 
 #### 28 Recipient of resident passive income to provide tax file number when RWT not withheld
 
-A person who receives from a payment of resident passive income, that is interest, must provide their tax file number to the payer within 10 working days of receiving a request by notice from the payer, if no requirement to withhold RWT arises because—
+A person who receives a payment of resident passive income, that is interest, must provide their tax file number to the payer within 10 working days of receiving a notice from the payer, if no requirement to withhold RWT arises because—
 
 - (a) the payment was not made by the payer in the course of, or furtherance of, a taxable activity:
 - (b) [section RE 10](../2007/97-income-tax-act-2007.md#DLM1520220) of the Income Tax Act 2007 applies.
@@ -3835,6 +4032,8 @@ A person who receives from a payment of resident passive income, that is interes
 <details><summary>Amendment history</summary>
 
 - Section 28: replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 28: amended, on 2 June 2016, by [section 96(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516144) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 28: amended, on 2 June 2016, by [section 96(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516144) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3842,11 +4041,12 @@ A person who receives from a payment of resident passive income, that is interes
 
 #### 28B Notification of investors’ tax rates
 
-A New Zealand resident who is an investor in a multi-rate PIE must provide their tax file number to the PIE within 1 month of the date of a request from the PIE for the number.
+A New Zealand resident who is an investor in a multi-rate PIE must notify the PIE of their tax file number within 1 month of the date of a request from the PIE for the number.
 
 <details><summary>Amendment history</summary>
 
 - Section 28B: replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 611(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401610) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 28B: amended, on 2 June 2016, by [section 97](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516145) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -3913,13 +4113,10 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - (a) at the time of payment of the dividend, if paragraph (b) does not apply; or
 - (b) before the date that is 3 months after the time of emigration, if the company is treated under [section FL 2](../2007/97-income-tax-act-2007.md#DLM1516621) of the Income Tax Act 2007 (which relates to an emigrating company) as paying the dividend.
 
-(2) A shareholder dividend statement shall be deemed to have been given to a shareholder where the statement—
+(2) For the purposes of this section, a shareholder dividend statement is treated as given to a shareholder if it is delivered in a way described in [section 14F(4)](#DLM6866174) to—
 
-- (a) is given to the shareholder personally; or
-- (b) is sent by post addressed to the shareholder's usual or last known place of abode or business; or
-- (c) is given personally to any person authorised to act on behalf of the shareholder; or
-- (d) is sent by post addressed to that other person at that other person's last known place of abode or business; or
-- (e) is made available electronically to the shareholder or to a person authorised to act on behalf of the shareholder and the shareholder or the authorised person agrees to having the shareholder dividend statement made available in this way.
+- (a) the shareholder; or
+- (b) a person authorised to act on behalf of the shareholder.
 
 1976 No 65 s 394I
 
@@ -3942,8 +4139,7 @@ A person who gives a notice that the retirement scheme prescribed rate for the p
 - Section 29(1B): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 29(1C): inserted, on 3 April 2006 (applying for income years corresponding to 2005–06 and subsequent tax years), by [section 213(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370279) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 29(1C)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 29(2)(d): amended, on 2 November 2012, by [section 174](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505211) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 29(2)(e): inserted, on 2 November 2012, by [section 174](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505211) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 29(2): replaced, on 2 June 2016, by [section 98](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516146) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4066,13 +4262,10 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - (ee) the amount, if any, of Maori authority credit remaining after the company has used an imputation credit in satisfying a liability for RSCT:
 - (f) such other information as the Commissioner may require.
 
-(2) A notice is treated as having been given to a member if the notice is—
+(2) For the purposes of this section, a notice is treated as given to a member if it is delivered in a way described in [section 14F(4)](#DLM6866174) to—
 
-- (a) given to the member personally; or
-- (b) sent by post to the member's usual or last known place of abode or business; or
-- (c) given personally to a person authorised to act on behalf of the member; or
-- (d) sent by post to the authorised person at their last known place of abode or business; or
-- (e) made available electronically to the member or to a person authorised to act on behalf of the member and the member or the authorised person agrees to having the notice made available in this way.
+- (a) the member; or
+- (b) a person authorised to act on behalf of the member.
 
 <details><summary>Amendment history</summary>
 
@@ -4084,10 +4277,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 31(1)(ed): amended, on 1 April 2008, by [section 194(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ee): inserted (with effect on 1 April 2007), on 19 December 2007, by [section 194(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 31(1)(ee): amended, on 1 April 2008, by [section 194(3)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172153) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section 31(2)(b): amended, on 2 November 2012, by [section 175(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 31(2)(c): amended, on 2 November 2012, by [section 175(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 31(2)(d): replaced, on 2 November 2012, by [section 175(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
-- Section 31(2)(e): inserted, on 2 November 2012, by [section 175(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505212) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 31(2): replaced, on 2 June 2016, by [section 99](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516147) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4166,11 +4356,12 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 (1) All gift-exempt bodies must keep in New Zealand sufficient records in the English language to enable the Commissioner to determine both the sources of donations made to them and the application, within New Zealand or within a country or territory outside New Zealand, of their funds.
 
-(2) Notwithstanding subsection (1), the Commissioner, in writing, may authorise a gift-exempt body to keep those records in a language other than English if the gift-exempt body applies in writing to the Commissioner for the authorisation.
+(2) Despite subsection (1), on application by a gift-exempt body, the Commissioner may notify the body that they are authorised to keep the records in a language other than English.
 
 <details><summary>Amendment history</summary>
 
 - Section 32: replaced, on 2 September 1996 (applying to 1996–97 and subsequent income years), by [section 41](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407422) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
+- Section 32(2): replaced, on 2 June 2016, by [section 100](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516148) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4178,21 +4369,23 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 #### 32A Records to be provided by employer who contributes to superannuation fund
 
-(1) Upon the request of a member or a trustee of a superannuation fund acting on a member's behalf, a member's employer, or a member's past employer, must provide the member or trustee with a record of all employer's superannuation cash contributions made by the employer on the member's behalf in each of the 4 tax years before the tax year in which a withdrawal, being one to which [section CS 1](../2007/97-income-tax-act-2007.md#DLM1512902) of the Income Tax Act 2007 applies, is made.
+(1) On application of a member or a trustee of a superannuation fund acting on a member's behalf, a member's employer, or a member's past employer, must provide the member or trustee with a record of all employer's superannuation cash contributions made by the employer on the member's behalf in each of the 4 tax years before the tax year in which a withdrawal, being one to which [section CS 1](../2007/97-income-tax-act-2007.md#DLM1512902) of the Income Tax Act 2007 applies, is made.
 
-(2) A request must be made by notice.
+(2) *\[Repealed\]*
 
-(3) A person who receives a request must provide the information requested, to the extent it is held or can be accessed, no later than 20 working days after the date on which the request is made.
+(3) A person who receives an application under subsection (1) must provide the information, to the extent it is held or can be accessed, no later than 20 working days after the date on which the application is made.
 
 (4) When calculating the superannuation fund's income under [section CS 1](../2007/97-income-tax-act-2007.md#DLM1512902) of the Income Tax Act 2007, the member and the trustee are entitled to rely on information provided under this section as being correct, and the information provided is treated as being correct unless the member or the trustee has reasonable grounds for believing that the information provided is not correct.
 
 <details><summary>Amendment history</summary>
 
 - Section 32A: inserted, on 25 September 2000 (applying on and after 14 September 2000), by [section 35(1)](../2000/34-taxation-fbt-sscwt-and-remedial-matters-act-2000.md#DLM68329) of the Taxation (FBT, SSCWT and Remedial Matters) Act 2000 (2000 No 34).
+- Section 32A(1): amended, on 2 June 2016, by [section 101(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516149) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 32A(1): amended (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 614(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM2178941) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 32A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 32A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32A(2): repealed, on 2 June 2016, by [section 101(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516149) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32A(3): replaced, on 2 June 2016, by [section 101(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516149) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 32A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 32A(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -4226,11 +4419,11 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 #### 32D Disclosure requirements for purpose of continuity provisions and public unit trusts
 
-(1) Upon the request of a trustee of a public unit trust, a unit holder of the public unit trust must provide the trustee with a written statement of persons associated with the unit holder.
+(1) On application by a trustee of a public unit trust, the unit holder must provide the trustee with a statement notifying them of persons associated with the unit holder.
 
-(2) A request must be made by notice.
+(2) *\[Repealed\]*
 
-(3) A unit holder who receives a request must provide the statement no later than 20 working days after the date on which the request is made.
+(3) A unit holder who receives an application must provide the statement no later than 20 working days after the date on which the application is made.
 
 (4) The trustee is entitled to rely on the statement as being correct, and the statement is treated as being correct, unless the trustee has reasonable grounds for believing that the statement provided is not correct.
 
@@ -4238,8 +4431,10 @@ A share user under a share-lending arrangement who pays a replacement payment to
 
 - Section 32D: inserted, on 24 October 2001 (applying to 2001–02 and subsequent income years), by [section 191(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116774) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 32D heading: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 32D(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 32D(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 32D(1): replaced, on 2 June 2016, by [section 102(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516150) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32D(2): repealed, on 2 June 2016, by [section 102(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516150) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32D(3): amended, on 2 June 2016, by [section 102(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516150) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 32D(3): amended, on 2 June 2016, by [section 102(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516150) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4283,7 +4478,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - (kc) a tertiary education institution that is established under [Part 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989 and is not carried on for the private pecuniary profit of any individual:
 - (l) a person to whom [section DV 8](../2007/97-income-tax-act-2007.md#DLM1514157) of the Income Tax Act 2007 applies and who would, but for that section, have net income of an amount less than the amount set out in the section for their most recently ended accounting year.
 
-(3) The person must apply in writing to the Commissioner, and the application must—
+(3) The person must apply to the Commissioner, and the application must—
 
 - (a) state the basis of exemption under subsection (2); and
 - (b) include a declaration by the person or an officer authorised by them that they come within the basis of exemption.
@@ -4301,6 +4496,7 @@ A share user under a share-lending arrangement who pays a replacement payment to
 - Section 32E(2)(i)(ii): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 616(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401616) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 32E(2)(kb): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
 - Section 32E(2)(kc): inserted, on 1 July 2008, by [section 55](../2008/36-taxation-personal-tax-cuts-annual-rates-and-remedial-matters-act-2008.md#DLM1328108) of the Taxation (Personal Tax Cuts, Annual Rates, and Remedial Matters) Act 2008 (2008 No 36).
+- Section 32E(3): amended, on 2 June 2016, by [section 103](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516151) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4384,7 +4580,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - (a) will, or is likely to, have for the period, total deductions under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) that are not less than the total amount of assessable income of the person for the period; or
 - (b) would have, or would likely have, in a part of a tax year that falls in the period, total tax credits under [section LB 3](../2007/97-income-tax-act-2007.md#DLM1517919) of the Income Tax Act 2007 for resident passive income that are more than the income tax liability of the person for the tax year by an amount not less than $500.
 
-(2) Despite subsection (1), the Commissioner may not provide an RWT exemption certificate to a person unless they have applied in writing as described in [section 32E(3)](#DLM1258114), and include in the application a set of budgeted accounts with details, for the period, of the person’s projected—
+(2) Despite subsection (1), the Commissioner may not provide an RWT exemption certificate to a person unless they have applied as described in [section 32E(3)](#DLM1258114), and include in the application a set of budgeted accounts with details, for the period, of the person’s projected—
 
 - (a) total amount of assessable income:
 - (b) total deductions:
@@ -4402,6 +4598,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 <details><summary>Amendment history</summary>
 
 - Section 32I: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 32I(2): amended, on 2 June 2016, by [section 104](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516152) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -4515,7 +4712,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 (3) The Commissioner may revoke a person’s approved issuer status at a particular time if—
 
 - (a) the Commissioner considers that the person has been responsible for serious default or neglect in complying with their obligations under the Inland Revenue Acts in the 2-year period leading up to that time; or
-- (b) the person asks for revocation of the status.
+- (b) the person applies for revocation of the status.
 
 (4) The Commissioner must notify the person of a revocation under subsection (3).
 
@@ -4531,6 +4728,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 - Section 32M(1): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2): replaced (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(2B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 32M(3)(b): amended, on 2 June 2016, by [section 105](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516153) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 32M(4B): inserted (with effect on 1 August 2010), on 21 December 2010, by [section 145(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 32M(5): amended (with effect on 1 August 2010), on 21 December 2010, by [section 145(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123566) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 
@@ -4597,7 +4795,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 (1) A natural person is not required to furnish a return of income for a tax year if, for the corresponding income year, the person—
 
 - (a) derives no assessable income other than income meeting the requirements of subsection (2); and
-- (b) derives no income from employment for which an amount of tax that is withheld or deducted is determined under a special tax code certificate issued under [section 24F](#DLM1253917); and
+- (b) derives no income from employment for which an amount of tax that is withheld or deducted is determined under a special tax code issued under [section 24F](#DLM1253917); and
 - (c) derives from schedular payments a total amount of $200 or less, not including an amount or proportion of an amount for which the Commissioner has made a determination under [section RD 8(3)](../2007/97-income-tax-act-2007.md#DLM1519955) of the Income Tax Act 2007; and
 - (d) derives no beneficiary income or has assessable income of $200 or less; and
 - (e) derives no income for providing personal services to a claimant under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493) or meets the requirements of [section 33C](#DLM1412108); and
@@ -4660,6 +4858,7 @@ For the purposes of [section 32E(2)(i)](#DLM1258114), when the person is part of
 
 - Section 33AA: inserted, on 1 April 2016 (applying for the 2016–17 tax year, or earlier tax year set by Order in Council, and later tax years), by [section 177(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985980) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 33AA(1)(a): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 33AA(1)(b): amended (with effect on 1 April 2016 and applying for the 2016–17 and later income years), on 2 June 2016, by [section 106(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516154) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 33AA(1)(c): amended, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(2)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 33AA(1)(d): replaced, on 1 April 2016 (applying for the 2016–17 and later tax years), by [section 248(3)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391975) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 33AA(1)(lb): inserted, on 1 April 2016, by [section 155](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736241) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
@@ -4766,7 +4965,7 @@ A return purporting to be made by or on behalf of any person shall for all purpo
 - (a) the applicant is entitled to make the application; and
 - (b) listing the applicant as a tax agent would not adversely affect the integrity of the tax system.
 
-(6) An applicant is listed as a tax agent from the date given in the Commissioner's notice informing the applicant of the Commissioner's decision to list the applicant as a tax agent.
+(6) An applicant is listed as a tax agent from the date given in the Commissioner's notice advising the applicant of the Commissioner's decision to list the applicant as a tax agent.
 
 (7) The Commissioner must refuse to list an applicant as a tax agent if the Commissioner is satisfied that—
 
@@ -4786,7 +4985,7 @@ A return purporting to be made by or on behalf of any person shall for all purpo
   - (ii) allowed by the Commissioner of less than 30 days, if the Commissioner considers such a period is necessary to protect the integrity of the tax system; or
   - (iii) allowed by the Commissioner of more than 30 days, if the Commissioner considers such a period is appropriate in the circumstances.
 
-(10) A person listed as a tax agent is removed from the list on the date of the Commissioner's notice that informs the person of the Commissioner's decision to remove the person from the list.
+(10) A person listed as a tax agent is removed from the list on the date of the Commissioner's notice that advises the person of the Commissioner's decision to remove the person from the list.
 
 (11) An entity that is not a natural person must provide to the Commissioner the information described in subsection (12) if the entity—
 
@@ -4811,6 +5010,8 @@ A return purporting to be made by or on behalf of any person shall for all purpo
 
 - Section 34B: inserted, on 19 December 2007, by [section 199](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172159) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 34B(2)(b)(iii): amended, on 1 July 2009, pursuant to [section 30(2)(a)](../2009/12-maori-trustee-amendment-act-2009.md#DLM1583888) of the Māori Trustee Amendment Act 2009 (2009 No 12).
+- Section 34B(6): amended, on 2 June 2016, by [section 108(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516156) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 34B(10): amended, on 2 June 2016, by [section 108(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516156) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5109,7 +5310,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (2) *\[Repealed\]*
 
-(3) Any election made by a taxpayer for the purposes of this section shall continue in force unless and until it is altered by the taxpayer with the prior approval in writing of the Commissioner.
+(3) Any election made by a taxpayer for the purposes of this section shall continue in force unless and until it is altered by the taxpayer with the prior notified approval of the Commissioner.
 
 1976 No 65 s 15
 
@@ -5119,6 +5320,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 38(1): amended, on 1 April 2016, by [section 183](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505216) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 38(1B): replaced, on 1 April 2010 (applying for 2010–11 and later income years), by [section 622(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401623) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 38(2): repealed, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 38(3): amended, on 2 June 2016, by [section 109](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516157) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5199,22 +5401,25 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 40 General requirements for returns
 
-(1) A return required to be furnished in writing must be—
+(1) A tax return required to be furnished must be—
 
 - (a) signed; and
 - (b) contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
 
-(2) A return furnished by electronic means must be—
+(2) When a person furnishes a tax return by electronic means under [sections 14B(2)(c)](#DLM350162) and [14C(2)(a)](#DLM350165),—
 
-- (a) transmitted in an electronic format prescribed under [section 35](#DLM351125), [36](#DLM351127), [36A](#DLM351131), [36AB](#DLM351136), [36B](#DLM351137), [36BB](#DLM351145), [36BC](#DLM351149), or [36E](#DLM351159); and
-- (b) contain all the information and be accompanied by all the documents required under any of the Inland Revenue Acts.
+- (a) the return must be filed in the prescribed electronic format; and
+- (b) for the purposes of subsection (1)(a), the return may be filed under an electronic signature if the requirements of [section 13B](#DLM6866161) are met.
 
-(3) A return that is subject to this section is treated as being furnished on the date it is received at an office of the department.
+(3) A tax return that is subject to this section is treated as being furnished on the date it is received at an office of the department.
 
 <details><summary>Amendment history</summary>
 
 - Section 40: replaced, on 7 October 1998 (applying on and after 1 April 1999), by [section 16(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431945) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
-- Section 40(2)(a): amended (with effect on 1 October 2007), on 7 September 2010, by [section 135](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2955217) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 40(1): amended, on 2 June 2016, by [section 110(1)(a)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516158) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 40(1): amended, on 2 June 2016, by [section 110(1)(b)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516158) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 40(2): replaced, on 2 June 2016, by [section 110(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516158) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 40(3): amended, on 2 June 2016, by [section 110(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516158) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5345,14 +5550,14 @@ An employer that is not required to furnish an employer monthly schedule electro
   - (i) the amount of the payment that is a redundancy payment under [sections ML 1 to ML 3](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172821) of the Income Tax Act 2007; and
   - (ii) the name of the payer of the redundancy payment; and
   - (iii) the date on which the redundancy payment was made; and
-- (b) written verification of the details referred to in paragraph (a), in a document signed by the payer of the redundancy payment or other form satisfactory to the Commissioner.
+- (b) verification of the details referred to in paragraph (a), in a document signed by the payer of the redundancy payment or other form satisfactory to the Commissioner.
 
 (3) An application for a refund must be made in the period—
 
 - (a) beginning after the date of the redundancy payment; and
 - (b) ending with the day that is 4 years after the date of the redundancy payment.
 
-(4) When the Commissioner has considered an application for a refund, the Commissioner must, by notice, inform the taxpayer of the amount of the tax credit the taxpayer has under [sections ML 1 to ML 3](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172821) of the Income Tax Act 2007 and the amount of refund allowed.
+(4) When the Commissioner has considered an application for a refund, the Commissioner must notify the taxpayer of the amount of the tax credit the taxpayer has under [sections ML 1 to ML 3](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172821) of the Income Tax Act 2007 and the amount of refund allowed.
 
 (5) A refund allowed under subsection (1) must be paid as if it were tax paid in excess.
 
@@ -5368,7 +5573,9 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 41B heading: replaced (with effect on 1 April 2008), on 6 October 2009, by [section 624(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41B(1): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 624(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 41B(2)(a)(i): amended, on 1 April 2008, by [section 203(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172166) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 41B(2)(b): amended, on 2 June 2016, by [section 111(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516159) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 41B(4): replaced (with effect on 1 April 2008), on 6 October 2009, by [section 624(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401625) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 41B(4): amended, on 2 June 2016, by [section 111(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516159) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5448,7 +5655,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 - (a) is a non-active company throughout that tax year; and
 - (b) has made and furnished to the Commissioner, in a form approved by the Commissioner,—
-  - (i) a declaration that it is a non-active company, and that it will inform the Commissioner if it ceases to be a non-active company; and
+  - (i) a declaration that it is a non-active company, and that it will notify the Commissioner if it ceases to be a non-active company; and
   - (ii) a statement of such other matters as the Commissioner may require; and
 - (c) has not since the making of the declaration ceased to be a non-active company.
 
@@ -5475,7 +5682,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (6) Where at any time any paragraph of subsection (2) ceases to apply to a company that has made a declaration under this section, the company must—
 
-- (a) inform the Commissioner that it has ceased to be a non-active company; and
+- (a) notify the Commissioner that it has ceased to be a non-active company; and
 - (b) provide the Commissioner with a statement, in a form approved by the Commissioner, as to—
   - (i) whether or not the company had any loss balance to be carried forward or set off against the net income of the company or any other person, or any credit balance in its imputation credit account or FDP account, at the start of the tax year that began its period of non-activity; and
   - (ii) whether or not there has been any change of ownership in the company since that time, whether direct or indirect; and
@@ -5488,6 +5695,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 43A: inserted, on 10 April 1995, by section 8 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 43A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(1)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 43A(1)(b)(i): amended, on 2 June 2016, by [section 112(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516160) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(2)(a): replaced, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(1) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 43A(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -5506,6 +5714,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 - Section 43A(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(5): amended (with effect on 1 April 2003), on 25 November 2003, by [section 109(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232677) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 43A(6)(a): amended, on 2 June 2016, by [section 112(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516160) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 43A(6)(b)(i): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 43A(6)(b)(i): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 43A(6)(b)(i): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 441(2) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
@@ -5690,13 +5899,14 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 #### 44D Natural product dealer certificate
 
-(1) For the purposes of [Schedule 4](../2007/97-income-tax-act-2007.md#DLM1523257), Part H of the Income Tax Act 2007, the Commissioner may issue a natural product dealer certificate to a person who applies in writing.
+(1) For the purposes of [Schedule 4](../2007/97-income-tax-act-2007.md#DLM1523257), Part H of the Income Tax Act 2007, the Commissioner may issue a natural product dealer certificate to a person who applies for the certificate.
 
 (2) The certificate may be issued for any period of time, and is revoked when a notice ordering revocation is received by the Commissioner, if the person revokes the certificate, or by the person, if the Commissioner revokes the certificate.
 
 <details><summary>Amendment history</summary>
 
 - Section 44D: inserted, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 44D(1): amended, on 2 June 2016, by [section 113](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516161) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -5780,7 +5990,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 (1) The purpose of this section is to facilitate the exchange of information between the Corporation and the department for the purpose of verifying entitlement to the child tax credit.
 
-(2) For the purpose of this section, the Corporation or any authorised officer of the Corporation shall, on request, on notice, of the Commissioner, provide the following information:
+(2) For the purpose of this section, the Corporation or any authorised officer of the Corporation must, when notified by the Commissioner, provide the following information:
 
 - (a) the name and address of a person who has been in continuous receipt of weekly compensation for the continuation period or longer; and
 - (b) the tax file number of the person; and
@@ -5808,7 +6018,7 @@ An employer that is not required to furnish an employer monthly schedule electro
 
 - Section 46A: inserted, on 1 July 1996, by section 10(1) of the Tax Administration Amendment Act 1996 (1996 No 19).
 - Section 46A(1): amended, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(1)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
-- Section 46A(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 46A(2): amended, on 2 June 2016, by [section 115](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516164) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 46A(3): amended, on 1 April 2007, by [section 3(2)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 26 April 2005, by [section 3(1)](../2005/22-tax-administration-amendment-act-2005.md#DLM337734) of the Tax Administration Amendment Act 2005 (2005 No 22).
 - Section 46A(3): amended, on 24 May 1999 (applying on and after 1 October 1999), by [section 18(1)](../1999/62-taxation-parental-tax-credit-act-1999.md#DLM30021) of the Taxation (Parental Tax Credit) Act 1999 (1999 No 62).
@@ -6346,20 +6556,13 @@ that person shall, notwithstanding any other provision of the RWT rules, be reli
 
 #### 56 Returns of special accounts
 
-Every authorised savings institution shall, not later than 15 May in each year,—
-
-- (a) furnish to the Commissioner a certificate in the prescribed form in respect of each special home ownership account operated by a person under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) of the Home Ownership Savings Act 1974 operated with that institution, showing the name and address of the person operating the account, the number of the account or other particulars sufficient to identify it, the balance in that account at the end of the preceding tax year and at the end of the tax year immediately preceding that tax year, and such other information or particulars as may be prescribed in the form; and
-- (b) deliver to each person operating a special home ownership account operated by a person under [Part 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md) of the Home Ownership Savings Act 1974 with that institution a copy of the certificate referred to in paragraph (a).
-
-1976 No 65 s 430(2)
-
 <details><summary>Amendment history</summary>
 
-- Section 56(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 56(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 56(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 56: repealed, on 2 June 2016, by [section 116](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6489500) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM351590"></a>
 
@@ -6434,12 +6637,13 @@ Every authorised savings institution shall, not later than 15 May in each year,�
 
 #### 58 Returns of specified charitable, benevolent, philanthropic, or cultural bodies
 
-Every gift-exempt body shall furnish, on request, by notice, of the Commissioner, a return of its funds derived or received in any tax year and showing the source and application of those funds, together with such other particulars as may be required by the Commissioner.
+Every gift-exempt body must, when notified by the Commissioner, furnish a return of its funds derived or received in any tax year and showing the source and application of those funds, together with such other particulars as may be required by the Commissioner.
 
 1976 No 65 s 432A(3)
 
 <details><summary>Amendment history</summary>
 
+- Section 58: amended, on 2 June 2016, by [section 117](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516165) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 58: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -6583,12 +6787,13 @@ Every company or local or public authority shall from time to time, as required 
 
 #### 63 Commissioner to be notified of bonus issue
 
-Every company that makes any bonus issue in any year shall, within the time within which that company is required to furnish a return of its income for the tax year, deliver in writing to the Commissioner a statement showing particulars of every bonus issue so made in that year, together with such further particulars as may be required by the Commissioner.
+Every company that makes any bonus issue in any year shall, within the time within which that company is required to furnish a return of its income for the tax year, notify the Commissioner by providing a statement showing particulars of every bonus issue so made in that year, together with such further particulars as may be required by the Commissioner.
 
 1976 No 65 s 13A
 
 <details><summary>Amendment history</summary>
 
+- Section 63: amended, on 2 June 2016, by [section 118](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516166) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 63: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -7447,16 +7652,16 @@ A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at an
 
 #### 80F Taxpayer obligations and assessment on receipt of income statement
 
-(1) Unless subsection (4) applies, a person who receives an income statement that the person considers is incorrect must inform the Commissioner, not later than the date prescribed in subsection (2), of the reasons why the person considers the income statement is incorrect and provide the information the taxpayer considers necessary to correct the income statement.
+(1) Unless subsection (4) applies, a person who receives an income statement that the person considers is incorrect must notify the Commissioner, not later than the date prescribed in subsection (2), of the reasons why the person considers the income statement is incorrect and provide the information the taxpayer considers necessary to correct the income statement.
 
-(2) A person must inform the Commissioner by the later of—
+(2) A person must notify the Commissioner by the later of—
 
 - (a) the person's terminal tax date for the tax year to which the income statement relates; and
 - (b) the date that occurs 2 months after the date the income statement is issued.
 
 (3) *\[Repealed\]*
 
-(4) A person is not required to inform the Commissioner of an amount of annual gross income for the tax year from employment, interest, or dividends that is not included in the income statement unless the total amount is more than $200.
+(4) A person is not required to notify the Commissioner of an amount of annual gross income for the tax year from employment, interest, or dividends that is not included in the income statement unless the total amount is more than $200.
 
 (5) For the purpose of subsection (4), the amount of annual gross income for the tax year from interest must not include an amount of interest in relation to which there was no requirement to prepare a RWT withholding certificate under [section 25(7)](#DLM350728).
 
@@ -7473,10 +7678,13 @@ A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at an
 <details><summary>Amendment history</summary>
 
 - Section 80F: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80F(1): amended, on 2 June 2016, by [section 119(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516167) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 80F(1): amended, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80F(2): replaced, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80F(2): amended, on 2 June 2016, by [section 119(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516167) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 80F(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80F(3): repealed, on 26 March 2003 (applying for 2002–03 and subsequent income years), by [section 104(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186722) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 80F(4): amended, on 2 June 2016, by [section 119(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516167) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 80F(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 80F(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80F(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -7492,7 +7700,7 @@ A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at an
 (1) This section applies to a person to whom—
 
 - (a) an income statement is required to be issued and who considers that the income statement correctly summarises the particulars listed in [section 80E(2)](#DLM352158) that apply to that person:
-- (b) an income statement is issued and who does not inform the Commissioner of the reasons why the person considers that the income statement is incorrect.
+- (b) an income statement is issued and who does not notify the Commissioner of the reasons why the person considers that the income statement is incorrect.
 
 (2) Except in [section 37](#DLM351161), an income statement issued to a person to whom subsection (1) applies is deemed to be a return of income furnished by the person under [section 33](#DLM351027) and to contain a notice of assessment signed by the person.
 
@@ -7501,6 +7709,7 @@ A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at an
 <details><summary>Amendment history</summary>
 
 - Section 80G: inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 22(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431953) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 80G(1)(b): amended, on 2 June 2016, by [section 120](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516168) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 80G(2): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 199(1)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116785) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 80G(2): amended, on 8 September 1999 (applying to 1999–2000 and subsequent income years), by [section 69(1)](../1999/98-taxation-remedial-matters-act-1999.md#DLM39087) of the Taxation (Remedial Matters) Act 1999 (1999 No 98).
 
@@ -7519,8 +7728,8 @@ A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at an
 - (a) *\[Repealed\]*
 - (ab) *\[Repealed\]*
 - (b) the person's terminal tax date for the tax year to which the income statement relates; or
-- (c) the 30th day after the date of issue of an income statement if the statement shows an amount of tax is overpaid and that amount does not exceed the amount specified in [section RM 5](../2007/97-income-tax-act-2007.md#DLM1520422) of the Income Tax Act 2007; or
-- (d) the date on which the person requests a refund of tax under [section RM 5](../2007/97-income-tax-act-2007.md#DLM1520422) of the Income Tax Act 2007.
+- (c) the 15th day after the date of issue of an income statement if the statement shows an amount of tax is overpaid and that amount does not exceed the amount specified in [section RM 5](../2007/97-income-tax-act-2007.md#DLM1520422) of the Income Tax Act 2007; or
+- (d) the date on which the person confirms that the income statement is correct under [section RM 5](../2007/97-income-tax-act-2007.md#DLM1520422) of the Income Tax Act 2007.
 
 (4) An assessment under subsection (1) is treated as being made on the date that is 2 months after the date an income statement is issued if the income statement is issued not more than 2 months before the person's terminal tax date.
 
@@ -7542,7 +7751,9 @@ A person who meets the requirements of [section 33AA(1)](#DLM6803656) may, at an
 - Section 80H(3)(a): repealed, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80H(3)(ab): repealed, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80H(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 80H(3)(c): amended (with effect on 1 April 2016 and applying for income statements issued on or after that date), on 2 June 2016, by [section 121(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516169) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 80H(3)(c): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 80H(3)(d): amended, on 2 June 2016, by [section 121(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516169) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 80H(3)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 80H(4): replaced, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 80H(5): repealed, on 26 March 2003 (applying to 2002–03 and subsequent income years), by [section 105(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186723) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
@@ -8276,6 +8487,12 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (iv) the resources available to the Commissioner; and
   - (v) the public availability of the information.
 
+(1BB) An Inland Revenue officer does not breach subsection (1) in relation to a communication of a matter by an Inland Revenue officer who—
+
+- (a) makes the communication to a person (the **recipient**) who is an Inland Revenue officer or a person to whom [section 87](#DLM353116) applies; and
+- (b) makes the communication at a place, and in conditions relating to the secrecy of information, in which the Commissioner expects Inland Revenue officers to perform their duties; and
+- (c) does not intend, and takes the care that is reasonable in the place and conditions to prevent, the receipt of the communication by the recipient.
+
 (1C) For the purposes of subsection (1), the legislation is—
 
 - (a) the Inland Revenue Acts, or another Act that is or was administered by or in Inland Revenue:
@@ -8320,6 +8537,9 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (eb) communicating to a person who is an employee of the Department of Internal Affairs or the Ministry of Health information that—
   - (i) the person is authorised by the department or Ministry to receive; and
   - (ii) the Commissioner considers is not undesirable to disclose and is essential to enable the person to carry out any duty lawfully conferred on the person relating to the determination of the problem gambling levy rate:
+- (ec) communicating to a person who is an officer or employee of the Ministry of Business, Innovation and Employment, WorkSafe New Zealand, or an agency designated under [section 28B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md) of the Health and Safety in Employment Act 1992, information that—
+  - (i) the person is authorised by the Ministry, WorkSafe New Zealand, or agency, as applicable, to receive under workplace legislation; and
+  - (ii) the Commissioner considers is not undesirable to disclose and is reasonably necessary to enable the person to carry out a function, duty, or power conferred on the person under or in relation to workplace legislation:
 - (f) communicating to any person, being an officer, employee, or agent of the responsible department or of the Accident Compensation Corporation or of the Ministry of Justice, any information, being information—
   - (i) which the person is authorised by the chief executive of Social Welfare or the Managing Director or chief executive of the Accident Compensation Corporation or the chief executive of the Ministry of Justice to receive; and
   - (ii) which is communicated to that person for the purposes of [section 82](#DLM352455) or [section 83](#DLM352608) or [section 84](#DLM352639) or [section 85](#DLM352681) or [section 85A](#DLM352698) or [section 85K](#DLM352885):
@@ -8340,14 +8560,15 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (gc) communicating to any authorised person (as defined in [section 98(1)](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451274) of the Criminal Proceeds (Recovery) Act 2009) any information required for the purpose specified in subsection (2)(b) of that section:
 - (h) communicating to any officer or employee or agent of any of the State Services any information in relation to the processing of information, data, documents, or any other matter necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner:
 - (i) communicating to any person, or employee of that person, being a person engaged by the Commissioner for the performance of services necessary for the effective administration of the Inland Revenue Acts (including all Acts at any time administered by or in the department) or any other function that may from time to time be lawfully conferred on the Commissioner, such information as the Commissioner considers necessary for the performance of those services:
-- (j) communicating any information of a general nature, being information which does not reveal the identity of any taxpayer, to any person authorised by the Minister to receive it, where the Minister—
-  - (i) is satisfied that it is in the public interest to communicate that information, and that such information is readily available in the department; and
-  - (ii) considers that it is reasonable and practicable to communicate that information:
+- (j) communicating to a person information requested by the person if—
+  - (i) the information is statistical or other general information that is in the public interest to communicate; and
+  - (ii) the information does not reveal the identity of a taxpayer; and
+  - (iii) the Commissioner considers that it is reasonable to communicate the information with regard to the considerations described in subsection (1B)(b)(i) to (v):
 - (k) communicating any information to any authorised officer of the Government of any country or territory outside New Zealand where the application of a provision of any of the Inland Revenue Acts affecting the incidence of tax or duty is expressed to be conditional on the existence of a reciprocal law or concession in any such country or territory, or where under a provision in any of the Inland Revenue Acts a reciprocal arrangement has been made with the Government of any such country or territory affecting the incidence of tax or duty:
 
   provided that any such communication shall be limited to such information as is necessary to enable that Government to give effect to the reciprocal law or concession or to the reciprocal arrangement:
 
-- (l) permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in writing or in such other manner as the Commissioner prescribes in that behalf:
+- (l) permitting a copy of, or details of and from, any document or information (including details of taxes and duties paid and payable), in the possession of, or obtained by, or on behalf of, the Commissioner for the purposes of any of the Inland Revenue Acts, including all Acts (whether or not repealed) at any time administered by or in the department, or for the purpose of any other function lawfully conferred on the Commissioner, to be given to the person from whom, or on behalf of whom, or in relation to whom such document or information is held or was obtained, or to the legal personal representative of that person or to the agent of that person or of that legal personal representative authorised in a manner as the Commissioner prescribes in that behalf:
 
   provided that no information shall be given under this paragraph unless the Commissioner—
 
@@ -8357,10 +8578,19 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (lc) communicating to a taxpayer whose return of income is being or has been prepared by another person as an agent of the taxpayer—
   - (i) whether the person is listed as a tax agent:
   - (ii) any decision of the Commissioner removing the person from the list of tax agents or refusing to list the person as a tax agent:
+- (ld) communicating information relating to a person (the **software client**), who uses an accepted software package to communicate information to, and receive information from, the Commissioner,—
+  - (i) to a person, or an employee or agent of a person, who maintains the accepted software package for the software client; and
+  - (ii) as a consequence of communicating the information to the software client using the accepted software package:
 - (m) publishing a product ruling issued under [Part 5A](#DLM353678):
 - (mb) publishing a list of organisations that are approved organisations:
 - (mc) publishing the name of a company that has given the Commissioner a notice under [section EX 33B(1)(b) or (2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004:
 - (n) communicating to any Registrar, in accordance with [section 104A](../1957/87-summary-proceedings-act-1957.md#DLM312600) of the Summary Proceedings Act 1957, any information required under subsection (1) of that section:
+- (nb) communicating, to a person (the **officer**) who is an officer or employee of a public sector agency, as defined in the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), information if—
+  - (i) the officer is authorised by the public sector agency to receive the information; and
+  - (ii) the information relates to a record of the voice of a person (the **client**), used by the Commissioner to verify the identity of the client, or relates to an analysis of the record; and
+  - (iii) the information is obtained, held, and communicated by the Commissioner for a purpose relating to verifying the identity of the client; and
+  - (iv) the public sector agency is authorised by the client to receive the information; and
+  - (v) the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency:
 - (o) communicating, for the purpose of [section 82A](#DLM352494), information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
 - (p) communicating, for the purpose of [section 85F](#DLM352842), information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission:
 - (q) communicating, for the purpose of [section 85H](#DLM352871), information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and who is authorised to receive the information by the chief executive of that department:
@@ -8401,7 +8631,24 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - (b) **duty of the Commissioner** includes a power of the Commissioner and also a function of the Commissioner, as well as anything done within the law to—
   - (i) administer the tax system:
   - (ii) implement the tax system:
-  - (iii) improve, research, or reform the tax system.
+  - (iii) improve, research, or reform the tax system:
+- (c) **workplace legislation** means—
+  - (i) [Electricity Act 1992](../1992/122-electricity-act-1992.md#DLM281857):
+  - (ii) [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316):
+  - (iii) [Equal Pay Act 1972](../1972/118-equal-pay-act-1972.md#DLM407769):
+  - (iv) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411):
+  - (v) [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221):
+  - (vi) [Health and Safety in Employment Act 1992](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/96-health-and-safety-in-employment-act-1992.md):
+  - (vii) [Health and Safety at Work Act 2015](../2015/70-health-and-safety-at-work-act-2015.md#DLM5976602):
+  - (viii) [Holidays Act 2003](../2003/129-holidays-act-2003.md#DLM236386):
+  - (ix) [Machinery Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/52-machinery-act-1950.md):
+  - (x) [Minimum Wage Act 1983](../1983/115-minimum-wage-act-1983.md#DLM74092):
+  - (xi) [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103):
+  - (xii) [Volunteers Employment Protection Act 1973](../1973/25-volunteers-employment-protection-act-1973.md#DLM409765):
+  - (xiii) [Wages Protection Act 1983](../1983/143-wages-protection-act-1983.md#DLM74807):
+  - (xiv) [WorkSafe New Zealand Act 2013](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302001):
+  - (xv) an Act under or in relation to which a labour inspector or an employee of WorkSafe New Zealand or a designated agency exercise their functions:
+  - (xvi) any regulations made under the Acts listed in subparagraphs (i) to (xv).
 
 1974 No 133 ss 2, 13(1), (2A), (3), (4), (6)
 
@@ -8409,6 +8656,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 
 - Section 81(1): replaced, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1B): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 81(1BB): inserted, on 2 June 2016, by [section 122(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(1C): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1D): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(1E): inserted, on 29 August 2011, by [section 162(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -8426,6 +8674,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(c): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 81(4)(d): amended, on 15 December 1994, pursuant to [section 2(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/159-statistics-amendment-act-1994.md) of the Statistics Amendment Act 1994 (1994 No 159).
 - Section 81(4)(eb): inserted, on 25 November 2003, by [section 117(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 81(4)(ec): inserted, on 2 June 2016, by [section 122(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)(f): amended (with effect on 21 December 2004), on 3 April 2006, by [section 230(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 81(4)(f)(i): amended, on 21 December 2004, pursuant to [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -8438,15 +8687,19 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(gba): inserted (with effect on 1 April 2012), on 12 April 2012, pursuant to [section 58](../2012/32-student-loan-scheme-amendment-act-2012.md#DLM3989083) of the Student Loan Scheme Amendment Act 2012 (2012 No 32).
 - Section 81(4)(gbb): inserted, on 14 May 2016, by [section 81(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)(gc): inserted, on 1 December 2009, by [section 216](../2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451473) of the Criminal Proceeds (Recovery) Act 2009 (2009 No 8).
+- Section 81(4)(j): replaced, on 2 June 2016, by [section 122(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 81(4)(l): amended, on 2 June 2016, by [section 122(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)(l): amended, on 29 August 2011, by [section 162(4)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(4)(l): amended, on 7 October 1998 (applying on and after 1 April 1999), by [section 23(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431964) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 81(4)(lb): inserted, on 26 March 2003, by [section 106](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186724) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 81(4)(lb): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 81(4)(lc): inserted, on 19 December 2007, by [section 220(2)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172188) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 81(4)(ld): inserted, on 2 June 2016, by [section 122(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)(m): inserted, on 10 April 1995, by section 9(2) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 81(4)(mb): inserted, on 1 October 2006, by [section 230(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370405) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 81(4)(mc): inserted, on 1 April 2007, by [section 189](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401610) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 81(4)(n): inserted, on 1 November 1998, by [section 30](../1998/91-summary-proceedings-amendment-act-no-3-1998.md#DLM428872) of the Summary Proceedings Amendment Act (No 3) 1998 (1998 No 91).
+- Section 81(4)(nb): inserted, on 2 June 2016, by [section 122(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)(o): inserted, on 25 November 2003, by [section 117(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(o): amended, on 21 December 2004, by [section 91(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326263) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 81(4)(p): replaced, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -8467,6 +8720,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(7): amended, on 1 April 2012, by [section 223](../2011/62-student-loan-scheme-act-2011.md#DLM3180446) of the Student Loan Scheme Act 2011 (2011 No 62).
 - Section 81(8): inserted, on 29 August 2011, by [section 162(5)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389011) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 81(8)(aa): inserted, on 13 May 2016, by [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601) of the New Zealand Business Number Act 2016 (2016 No 16).
+- Section 81(8)(c): inserted, on 2 June 2016, by [section 122(7)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -8675,7 +8929,7 @@ the Commissioner may take action under subsection (6).
 
 (2) For the purpose of subsection (1), an authorised officer or agent of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) may give to the Commissioner any information about a beneficiary that is held by that department if the information may assist in identifying the beneficiary to the Inland Revenue Department.
 
-(3) A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) requests, orally or in writing, a beneficiary to supply the beneficiary's tax file number and the beneficiary does not provide it to the department.
+(3) A disclosure of information must not be made under subsection (2) until 10 working days after the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) requests a beneficiary to supply the beneficiary's tax file number and the beneficiary does not provide it to the department.
 
 (4) The Commissioner may compare the information referred to in subsection (2) with other information held by the Inland Revenue Department.
 
@@ -8701,6 +8955,7 @@ the Commissioner may take action under subsection (6).
 <details><summary>Amendment history</summary>
 
 - Section 82A: inserted, on 7 October 1998 (applying on 7 October 1998), by [section 24(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431965) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 82A(3): amended, on 2 June 2016, by [section 123](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516172) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 82A(5): amended (with effect on 25 November 2003), on 3 April 2006, by [section 231](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370406) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 82A(8) **beneficiary information**: repealed, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(a)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 82A(8) **information about a beneficiary**: inserted, on 20 May 1999 (applying on and after 7 October 1998), by [section 71(1)(b)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28945) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -8716,7 +8971,7 @@ the Commissioner may take action under subsection (6).
 - (a) for the purpose of enabling the chief executive of that department to issue entitlement cards; and
 - (b) for the purpose of verifying the entitlement or eligibility of any cardholder to or for an entitlement card.
 
-(2) For the purpose of subsection (1)(a), on request, by notice, from the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Commissioner may, at any time, supply to any authorised officer of the department all or any of the following information that is held by the department in relation to a WFF tax credit for the year commencing on 1 April 1990 or any subsequent year:
+(2) For the purpose of subsection (1)(a), on application by the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), the Commissioner may, at any time, supply to any authorised officer of the department all or any of the following information that is held by the department in relation to a WFF tax credit for the year commencing on 1 April 1990 or any subsequent year:
 
 - (a) the names and addresses of persons in receipt of that credit of tax; and
 - (b) the tax file number of each person in receipt of that credit of tax; and
@@ -8754,6 +9009,7 @@ the Commissioner may take action under subsection (6).
 
 - Section 83(1): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 83(1)(a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
+- Section 83(2): amended, on 2 June 2016, by [section 124](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516173) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 83(2): amended, on 1 April 2008, by [section 222](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172190) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 83(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 83(2): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -9012,11 +9268,12 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
   - (i) the purposes set out in subsections (3) and (4) of that section:
   - (ii) making an assessment of the amount of tax due by any person:
   - (iii) detecting tax fraud or tax evasion:
-- (b) may not supply that information to any other country without the prior written consent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and subject to such conditions as that chief executive sets.
+- (b) may not supply that information to any other country without the prior notified consent of the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) and subject to such conditions as that chief executive sets.
 
 <details><summary>Amendment history</summary>
 
 - Section 85C: inserted, on 23 November 2000, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
+- Section 85C(b): amended, on 2 June 2016, by [section 125](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516174) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -9038,7 +9295,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 (1) The purpose of this section is to facilitate the exchange of information between the Inland Revenue Department and the Accident Compensation Corporation for the purpose of establishing an information matching programme to enable the Corporation to assess levies for employers, self-employed persons, private domestic workers, and shareholder-employees in accordance with the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493).
 
-(2) For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on request, by notice, from the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the department:
+(2) For the purposes of subsection (1), for the year commencing on 1 April 2002 and every subsequent year, on application by the chief executive of the Corporation, the Commissioner may, at any time, supply to any authorised officer of the Corporation all of the following information that is held by the department:
 
 - (a) the names, addresses, and ACC file numbers for employers, self-employed persons, private domestic workers, and shareholder-employees:
 - (b) the time at which an employer or a private domestic worker became or ceased to become an employer or a private domestic worker:
@@ -9063,7 +9320,7 @@ Where information is supplied to the Commissioner under [section 85B(2)](#DLM352
 
 - Section 85E: inserted, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Injury Prevention, Rehabilitation, and Compensation Act 2001 (2001 No 49).
 - Section 85E(1): amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
-- Section 85E(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 85E(2): amended, on 2 June 2016, by [section 126](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516175) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 85E(2)(g): inserted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(2)(h): inserted, on 3 March 2010, by [section 49](../2010/1-accident-compensation-amendment-act-2010.md#DLM2417572) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 85E(3) **earnings as a self-employed person**: amended, on 21 December 2010, by [section 189](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123614) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -9430,6 +9687,7 @@ and who by reason of that membership, appointment, or employment, or in the cour
 - (a) acquires or has access to or is given restricted information—
   - (i) through the agency of the Commissioner under any of paragraphs (d), (e), (eb), (f), (g), (gb), (gc), (h), (i) and (q) of section 81(4); or
   - (ii) by virtue of the person's access to the information processing and storage systems of the department; or
+- (ab) being a person, other than an Inland Revenue officer, who is employed by, or provides services to, a government agency and is required by the agency to perform their duties in a place, and with facilities, shared with Inland Revenue officers who are expected by the Commissioner to perform their duties in the place and with the facilities; or
 - (b) being a person who, by the nature of his or her physical access to the premises or the information processing and storage systems of the department may or is likely to have access to restricted information, has been required by the Commissioner to certify in the manner prescribed by subsection (3); or
 - (c) accompanies the Commissioner or an authorised officer, as permitted by [section 16(2A)](#DLM350182), to a place where the person may or is likely to have access to restricted information; or
 - (d) being a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive information provided under [section 85F](#DLM352842); or
@@ -9449,6 +9707,7 @@ and who by reason of that membership, appointment, or employment, or in the cour
 - Section 87(5)(a)(i): amended, on 28 March 2007, by [section 44(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/13-student-loan-scheme-amendment-act-2007.md) of the Student Loan Scheme Amendment Act 2007 (2007 No 13).
 - Section 87(5)(a)(i): amended, on 21 June 2005, by [section 136](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356068) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 87(5)(a)(i): amended, on 21 December 2004 (applying for secrecy certificates that are signed on or after 21 December 2004), by [section 94(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326270) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 87(5)(ab): inserted, on 2 June 2016, by [section 127](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516176) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 87(5)(b): amended, on 26 March 2003, by [section 107(a)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)(c): inserted, on 26 March 2003, by [section 107(b)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186725) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 87(5)(c): amended, on 25 November 2003 (applying on and after 25 November 2003), by [section 119(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232696) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -9473,11 +9732,18 @@ Notwithstanding any obligation of secrecy imposed by any enactment, the Commissi
 
 <a id="DLM353134"></a>
 
-#### 89 Commissioner to inform Minister where funds of gift-exempt body applied for non-charitable purpose, etc
+#### 89 Commissioner to notify Minister where funds of gift-exempt body applied for non-charitable purpose, etc
 
-In any case where the Commissioner has reason to believe that the funds of any gift-exempt body might be or are being applied for a purpose that is not charitable, benevolent, philanthropic, or cultural, the Commissioner shall, notwithstanding [section 81](#DLM352409), without revealing the identity of the maker of any donation to the gift-exempt body, inform the Minister accordingly.
+In any case where the Commissioner has reason to believe that the funds of any gift-exempt body might be or are being applied for a purpose that is not charitable, benevolent, philanthropic, or cultural, the Commissioner shall, notwithstanding [section 81](#DLM352409), without revealing the identity of the maker of any donation to the gift-exempt body, notify the Minister accordingly.
 
 1976 No 65 s 432A(4)
+
+<details><summary>Amendment history</summary>
+
+- Section 89 heading: amended, on 2 June 2016, by [section 128(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516177) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89: amended, on 2 June 2016, by [section 128(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516177) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM353135"></a>
 
@@ -9748,19 +10014,21 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 (2) A notice of proposed adjustment issued by the Commissioner must—
 
 - (a) identify the adjustment or adjustments proposed to be made to the assessment; and
-- (b) provide a concise statement of the key facts and the law in sufficient detail to inform the disputant of the grounds for the Commissioner's proposed adjustment or adjustments; and
+- (b) provide a concise statement of the key facts and the law in sufficient detail to advise the disputant of the grounds for the Commissioner's proposed adjustment or adjustments; and
 - (c) state how the law applies to the facts.
 
 (3) A notice of proposed adjustment issued by a disputant must—
 
 - (a) identify the adjustment or adjustments proposed to be made to the assessment; and
-- (b) provide a statement of the facts and the law in sufficient detail to inform the Commissioner of the grounds for the disputant's proposed adjustment or adjustments; and
+- (b) provide a statement of the facts and the law in sufficient detail to advise the Commissioner of the grounds for the disputant's proposed adjustment or adjustments; and
 - (c) state how the law applies to the facts; and
 - (d) include copies of the documents of which the disputant is aware at the time that the notice is issued that are significantly relevant to the issues arising between the Commissioner and the disputant.
 
 <details><summary>Amendment history</summary>
 
 - Section 89F: replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 99(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326275) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89F(2)(b): amended, on 2 June 2016, by [section 129(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516178) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89F(3)(b): amended, on 2 June 2016, by [section 129(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516178) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -9795,8 +10063,8 @@ the taxpayer, or any other person who has the standing under a tax law to do so 
 
 (3) Where—
 
-- (a) a disputant does not, within the response period for replying to a notice from the Commissioner rejecting an adjustment proposed by the disputant, reject in writing all or part of the Commissioner's notice, the disputant is deemed to accept the matters specified in the Commissioner's notice; or
-- (b) the disputant accepts all or part of the Commissioner's notice in writing,—
+- (a) a disputant does not, within the response period for replying to a notice from the Commissioner rejecting an adjustment proposed by the disputant, notify the Commissioner that they reject all or part of the Commissioner's notice, the disputant is deemed to accept the matters specified in the Commissioner's notice; or
+- (b) the disputant notifies the Commissioner that they accept all or a part of the Commissioner’s notice,—
 
 then, in those circumstances,—
 
@@ -9808,6 +10076,8 @@ then, in those circumstances,—
 <details><summary>Amendment history</summary>
 
 - Section 89H: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89H(3)(a): amended, on 2 June 2016, by [section 130(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516179) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89H(3)(b): replaced, on 2 June 2016, by [section 130(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516179) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89H(4): inserted, on 29 August 2011, (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011) by [section 168(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819758) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -9818,7 +10088,7 @@ then, in those circumstances,—
 
 (1) A disputant may not challenge an adjustment proposed by the Commissioner if the disputant—
 
-- (a) accepts the adjustment in writing; or
+- (a) notifies the Commissioner that they accept the adjustment; or
 - (b) is deemed to accept the adjustment, and [section 89K](#DLM353191) does not apply.
 
 (2) The Commissioner must include or take account of each proposed adjustment that is accepted or deemed accepted by a disputant in a notice of assessment issued to the disputant.
@@ -9826,6 +10096,7 @@ then, in those circumstances,—
 <details><summary>Amendment history</summary>
 
 - Section 89I: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 89I(1)(a): replaced, on 2 June 2016, by [section 131](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516180) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -9986,7 +10257,7 @@ is to be treated for all purposes under this Part as if it had been given within
   - (i) a reference to [section 138G](#DLM355961); and
   - (ii) a statement as to the effect of the evidence exclusion rule.
 
-(4) The Commissioner's statement of position in the prescribed form must, with sufficient detail to fairly inform the disputant,—
+(4) The Commissioner's statement of position in the prescribed form must, with sufficient detail to fairly advise the disputant,—
 
 - (a) give an outline of the facts on which the Commissioner intends to rely; and
 - (b) give an outline of the evidence on which the Commissioner intends to rely; and
@@ -9995,7 +10266,7 @@ is to be treated for all purposes under this Part as if it had been given within
 
 (5) If the Commissioner issues a disclosure notice to a disputant, the disputant must issue the Commissioner with the disputant's statement of position within the response period for the disclosure notice.
 
-(6) A disputant's statement of position in the prescribed form must, with sufficient detail to fairly inform the Commissioner,—
+(6) A disputant's statement of position in the prescribed form must, with sufficient detail to fairly advise the Commissioner,—
 
 - (a) give an outline of the facts on which the disputant intends to rely; and
 - (b) give an outline of the evidence on which the disputant intends to rely; and
@@ -10043,6 +10314,8 @@ is to be treated for all purposes under this Part as if it had been given within
 
 - Section 89M: inserted, on 1 October 1996, by [section 11](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392963) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 89M(1): amended, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89M(4): amended, on 2 June 2016, by [section 132(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516181) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89M(6): amended, on 2 June 2016, by [section 132(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516181) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89M(6BA): replaced, on 24 February 2016, by [section 259](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391989) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section 89M(6B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 89M(7): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 102(3)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326280) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -10065,8 +10338,8 @@ is to be treated for all purposes under this Part as if it had been given within
   - (v) a person who is an associated person of the disputant and is involved in another dispute with the Commissioner involving similar issues has begun judicial review proceedings in relation to the other dispute:
   - (vi) during the disputes process, the disputant receives from the Commissioner a requirement under a statute to produce information relating to the dispute and fails to comply with the requirement within a period that is specified in the requirement:
   - (vii) *\[Repealed\]*
-  - (viii) the disputant and the Commissioner agree in writing that they have reached a position in which the dispute would be resolved more efficiently by being submitted to the court or Taxation Review Authority without completion of the disputes process:
-  - (ix) the disputant and the Commissioner agree in writing to suspend proceedings in the dispute pending a decision in a test case referred to in [section 89O](#DLM353319).
+  - (viii) the disputant and the Commissioner agree, recording their agreement in a document, that they have reached a position in which the dispute would be resolved more efficiently by being submitted to the court or Taxation Review Authority without completion of the disputes process:
+  - (ix) the disputant and the Commissioner agree, recording their agreement in a document, to suspend proceedings in the dispute pending a decision in a test case referred to in [section 89O](#DLM353319).
 
 (2) If this section applies, the Commissioner may not amend an assessment under [section 113](#DLM354948) before one of the following occurs:
 
@@ -10092,6 +10365,8 @@ is to be treated for all purposes under this Part as if it had been given within
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(a)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vi): amended, on 3 April 2006, by [section 235(1)(b)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 89N(1)(c)(vii): repealed, on 29 August 2011 (applying for a dispute or challenge, in relation to which there has been no election into the small claims jurisdiction of a Taxation Review Authority before 29 August 2011), by [section 173(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389022) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 89N(1)(c)(viii): amended, on 2 June 2016, by [section 133(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516182) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 89N(1)(c)(ix): amended, on 2 June 2016, by [section 133(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516182) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89N(5): replaced, on 3 April 2006, by [section 235(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370410) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -10105,7 +10380,7 @@ is to be treated for all purposes under this Part as if it had been given within
 - (a) a dispute between a disputant and the Commissioner has been identified; and
 - (b) the Commissioner has designated a separate challenge as a test case.
 
-(2) The disputant and the Commissioner may agree in writing to suspend the proceedings in the dispute because there is significant similarity between the facts and questions of law in the dispute and the facts and questions of law in the challenge that has been designated as a test case.
+(2) The disputant and the Commissioner may agree, recording their agreement in a document, to suspend the proceedings in the dispute because there is significant similarity between the facts and questions of law in the dispute and the facts and questions of law in the challenge that has been designated as a test case.
 
 (3) A suspension that is agreed under subsection (2) starts on the date of the agreement and ends on the earliest of—
 
@@ -10125,6 +10400,7 @@ is to be treated for all purposes under this Part as if it had been given within
 <details><summary>Amendment history</summary>
 
 - Section 89O: inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of the Tax Administration Act 1994 on or after 1 April 2005), by [section 103(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326282) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 89O(2): amended, on 2 June 2016, by [section 134](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516183) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 89O(5): replaced, on 3 April 2006, by [section 236](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370411) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 
 </details>
@@ -10313,7 +10589,8 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 (6) The Commissioner may at any time—
 
 - (a) make a determination that varies, cancels, restricts or extends in scope an earlier determination under this section:
-- (b) issue a notice that cancels a determination made under this section.
+- (b) issue a notice that cancels a determination made under this section:
+- (c) correct a typographical or minor error without cancelling the determination and making a new determination, provided that the correction does not change the meaning of the determination.
 
 <details><summary>Amendment history</summary>
 
@@ -10347,6 +10624,8 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 - Section 90AC(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 90AC(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 90AC(6): replaced, on 21 December 2004, by [section 105](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326286) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AC(6)(b): amended, on 2 June 2016, by [section 135(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516184) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 90AC(6)(c): inserted, on 2 June 2016, by [section 135(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516184) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -10382,11 +10661,12 @@ provided that the acceptance by the Commissioner of a method under the provisos 
 
 #### 90AE Four-year period in which determination not required to be applied
 
-A person who enters into a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by [section 90AC(6)](#DLM353362) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after that date of notification or publication.
+A person who enters into a financial arrangement before the date of notification or publication of a determination, or notice, that is authorised by [section 90AC(6)(a) or (b)](#DLM353362) is not required to apply the determination to the financial arrangement, or treat the notice as affecting the financial arrangement, until the date that is 4 years after that date of notification or publication.
 
 <details><summary>Amendment history</summary>
 
 - Section 90AE: replaced, on 21 December 2004, by [section 107](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326288) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 90AE: amended, on 2 June 2016, by [section 136](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516185) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -10804,7 +11084,7 @@ This subsection is overridden by subsection (4).
 
 #### 91AAG Determination on special rates and provisional rates
 
-(1) A person may apply, in writing, to the Commissioner for the issue of a determination allowing them to use for an item, for a specified income year or years,—
+(1) A person may apply to the Commissioner for the issue of a determination allowing them to use for an item, for a specified income year or years,—
 
 - (a) a special rate higher or lower than the economic rate set in a determination under [section 91AAF](#DLM353642); or
 - (b) a provisional rate when no applicable rate, other than a default rate, is set in a determination under [section 91AAF](#DLM353642).
@@ -10843,6 +11123,7 @@ This subsection is overridden by subsection (4).
 <details><summary>Amendment history</summary>
 
 - Section 91AAG: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAG(1): amended, on 2 June 2016, by [section 137](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516186) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAG(1)(b): replaced (with effect on 1 April 2005), on 6 October 2009 (applying for 2005–06 and later income years), by [section 647(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401650) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 91AAG(2): amended, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 91AAG(2)(a): repealed, on 1 October 2005 (applying for 2005–06 and subsequent income years), by [section 138(1)](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356070) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
@@ -10972,7 +11253,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAL Determination on maximum pooling value
 
-(1) A person may apply, in writing, to the Commissioner for the issue of a determination allowing them a maximum pooling value for an item of depreciable property greater than that currently available to them.
+(1) A person may apply to the Commissioner for the issue of a determination allowing them a maximum pooling value for an item of depreciable property greater than that currently available to them.
 
 (2) When determining whether or not to grant an application, the Commissioner must have regard to the following factors:
 
@@ -10987,6 +11268,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAL: inserted, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91AAL(1): amended, on 2 June 2016, by [section 138](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516187) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -11049,7 +11331,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAN Determinations on rates for diminishing value of environmental expenditure
 
-(1) A person or a group of persons may request the Commissioner in writing to set a rate or an assumed life for the purpose of [section DB 46](../2007/97-income-tax-act-2007.md#DLM1513710) of the Income Tax Act 2007.
+(1) A person or a group of persons may apply to the Commissioner to set a rate or an assumed life for the purpose of [section DB 46](../2007/97-income-tax-act-2007.md#DLM1513710) of the Income Tax Act 2007.
 
 (2) The Commissioner may determine that the person, group, or a class of persons is to use for a type of expenditure listed in [Schedule 19](../2007/97-income-tax-act-2007.md#DLM1523354), Part A of the Income Tax Act 2007 or, for expenditure that is part of such a type of expenditure, for the purposes of [section DB 46(4)(c)](../2007/97-income-tax-act-2007.md#DLM1513710) of that Act,—
 
@@ -11075,7 +11357,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 (7) A person affected by a determination made under this section may dispute or challenge the determination under [Parts 4A](#DLM353135) and [8A](#DLM355922).
 
-(8) Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who requested the determination.
+(8) Within 30 days of issuing a determination under subsection (1), the Commissioner must give notice of the determination to the person or group who applied for the determination.
 
 (9) Within 30 days of issuing a determination under subsection (1) that is expressed to apply to a class of persons, the Commissioner must publish a notice in a publication chosen by the Commissioner that—
 
@@ -11085,11 +11367,13 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAN: inserted, on 21 June 2005, by [section 140](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356072) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
+- Section 91AAN(1): amended, on 2 June 2016, by [section 139(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516188) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAN(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2)(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(2)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 91AAN(3)(b): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 91AAN(8): amended, on 2 June 2016, by [section 139(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516188) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAN(9): amended, on 7 September 2010, by [section 148](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546400) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -11165,7 +11449,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 
 #### 91AAQ Determination on insurer as non-attributing active CFC
 
-(1) A person may apply in writing to the Commissioner for a determination that, for the purposes of [section EX 21B](../2007/97-income-tax-act-2007.md#DLM2550747) of the Income Tax Act 2007,—
+(1) A person may apply to the Commissioner for a determination that, for the purposes of [section EX 21B](../2007/97-income-tax-act-2007.md#DLM2550747) of the Income Tax Act 2007,—
 
 - (a) a CFC is a non-attributing active CFC, if the CFC satisfies subsection (2); or
 - (b) the members of a group of CFCs are non-attributing active CFCs, if the members satisfy subsection (3).
@@ -11221,6 +11505,7 @@ Within 30 days of issuing or revoking a determination under [section 91AAF](#DLM
 <details><summary>Amendment history</summary>
 
 - Section 91AAQ: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 652](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401655) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 91AAQ(1): amended, on 2 June 2016, by [section 140](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516189) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91AAQ(2)(a)(i): replaced (with effect on 7 March 2012), on 2 November 2012, by [section 194(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(2)(a)(ii): replaced (with effect on 7 March 2012), on 2 November 2012, by [section 194(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 91AAQ(3)(b)(i): amended (with effect on 7 March 2012), on 2 November 2012, by [section 194(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4691379) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -11559,7 +11844,7 @@ the Commissioner must apply the taxation law in relation to the person and the a
 
 #### 91DD Extension of a public ruling
 
-(1) The Commissioner may extend the period for which a public ruling applies by publishing a notice of extension in the *Gazette*.
+(1) The Commissioner may extend the period for which a public ruling applies by publishing a notice of extension in a publication chosen by the Commissioner.
 
 (2) A notice of extension must state—
 
@@ -11570,6 +11855,7 @@ the Commissioner must apply the taxation law in relation to the person and the a
 <details><summary>Amendment history</summary>
 
 - Section 91DD: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91DD(1): amended, on 2 June 2016, by [section 141](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516190) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91DD(2)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91DD(2)(c): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
@@ -11630,7 +11916,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 
 <a id="DLM353834"></a>
 
-#### 91E Commissioner to make private rulings on request
+#### 91E Commissioner to make private rulings on application
 
 (1) Subject to [section 91EF](#DLM353877), the Commissioner must make a private ruling on how a taxation law applies, or would apply, to a person and to the arrangement, whether a single or a recurring arrangement, for which the ruling is sought.
 
@@ -11655,7 +11941,10 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - (e) a private ruling already exists on how the relevant taxation law applies to the person and the arrangement, and the proposed ruling would apply to a period or a tax year to which the existing ruling applies; or
 - (f) an assessment relating to the person, the arrangement, and a period or a tax year to which the proposed ruling would apply has been made, unless the application is received by the Commissioner before the date an assessment is made; or
 - (g) the Commissioner is auditing or investigating how the taxation law applies to the person and to the arrangement for a period or a tax year to which the proposed ruling would apply; or
-- (ga) the application is for a ruling in respect of a tax type or a separately identifiable issue, for an arrangement, that is the subject of a notice of proposed adjustment for the arrangement; or
+- (ga) a notice of proposed adjustment has been issued, and the proposed ruling would apply to the same—
+  - (i) person; and
+  - (ii) arrangement; and
+  - (iii) tax type or separately identifiable issue; or
 - (h) in the Commissioner's opinion the applicant has not provided sufficient information in relation to the application after the Commissioner has requested further information; or
 - (i) in the Commissioner's opinion it would be unreasonable to make a ruling in view of the resources available to the Commissioner; or
 - (j) the application for the ruling would require the Commissioner to form an opinion as to a generally accepted accounting practice.
@@ -11669,6 +11958,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 <details><summary>Amendment history</summary>
 
 - Section 91E: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91E heading: amended, on 2 June 2016, by [section 142(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516191) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(3)(b): amended, on 7 September 2010, by [section 154(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91E(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -11685,7 +11975,7 @@ Anything that does not contain these statements is not a notice of withdrawal of
 - Section 91E(4)(f): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91E(4)(g): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 82(7)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28963) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91E(4)(g): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 91E(4)(ga): replaced, on 7 September 2010, by [section 154(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91E(4)(ga): replaced, on 2 June 2016, by [section 142(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516191) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91E(4)(i): amended, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)(j): inserted, on 26 November 1998, by [section 29](../1998/107-taxation-tax-credits-trading-stock-and-other-remedial-matters-act-1998.md#DLM433494) of the Taxation (Tax Credits, Trading Stock, and Other Remedial Matters) Act 1998 (1998 No 107).
 - Section 91E(4)(j): amended, on 7 September 2010, by [section 154(4)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546404) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -11735,7 +12025,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 - (a) the arrangement is materially different from the arrangement identified in the ruling; or
 - (b) there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
-- (c) the Commissioner makes an assumption about a future event or another matter that is material to the ruling, and the assumption subsequently proves to be incorrect; or
+- (c) the private ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
 - (d) the Commissioner stipulates a condition that is not satisfied.
 
 <details><summary>Amendment history</summary>
@@ -11745,7 +12035,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - Section 91EB(1)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EB(2): amended, on 7 September 2010, by [section 156(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546406) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91EB(2)(c): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EB(2)(c): replaced, on 2 June 2016, by [section 143](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516192) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 84(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28965) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
@@ -11766,7 +12056,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - (a) must be made in the form prescribed by the Commissioner; and
 - (b) must comply with the disclosure requirements of [section 91ED](#DLM353872).
 
-(4) An applicant for a private ruling may at any time withdraw the application by notice in writing to the Commissioner.
+(4) An applicant for a private ruling may at any time withdraw the application by notice to the Commissioner.
 
 (5) The withdrawal of an application by a joint applicant for a private ruling shall not be treated as withdrawing the application of the other party or parties to the application unless the Commissioner considers that the withdrawal—
 
@@ -11778,6 +12068,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - Section 91EC: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EC(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 85(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EC(2): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 85(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28966) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91EC(4): amended, on 2 June 2016, by [section 144](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516193) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -11811,12 +12102,12 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 #### 91EE Commissioner may request further information
 
-The Commissioner may at any time request, by notice, further relevant information from an applicant for a private ruling.
+The Commissioner may at any time request further relevant information from an applicant for a private ruling.
 
 <details><summary>Amendment history</summary>
 
 - Section 91EE: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91EE: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EE: amended, on 2 June 2016, by [section 145](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516194) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -11844,11 +12135,12 @@ The Commissioner may at any time request, by notice, further relevant informatio
 
 #### 91EG Right to consultation
 
-Before the Commissioner makes a private ruling, the Commissioner must give the applicant a reasonable opportunity to be consulted if the content of the proposed ruling differs from that requested by the applicant.
+Before the Commissioner makes a private ruling, the Commissioner must give the applicant a reasonable opportunity to be consulted if the content of the proposed ruling differs from that applied for by the applicant.
 
 <details><summary>Amendment history</summary>
 
 - Section 91EG: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91EG: amended, on 2 June 2016, by [section 146](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516196) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -11862,7 +12154,7 @@ Before the Commissioner makes a private ruling, the Commissioner must give the a
 - (b) the identity of the person, the taxation law, and the arrangement (which may be identified by reference to the arrangement in the application) to which the ruling applies; and
 - (c) how the taxation law applies to the arrangement and to the person; and
 - (d) the period or tax year for which the ruling applies; and
-- (e) material assumptions about future events or other matters made by the Commissioner; and
+- (e) assumptions that the Commissioner has made about future events or other matters that are material to the ruling; and
 - (f) conditions stipulated by the Commissioner.
 
 Anything that does not contain these statements is not a private ruling.
@@ -11876,6 +12168,7 @@ Anything that does not contain these statements is not a private ruling.
 - Section 91EH: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 91EH(1): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 86(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28967) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EH(1)(d): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91EH(1)(e): replaced, on 2 June 2016, by [section 147](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516197) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EH(1B): inserted, on 7 September 2010, by [section 158](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546408) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
 </details>
@@ -11884,7 +12177,7 @@ Anything that does not contain these statements is not a private ruling.
 
 #### 91EI Withdrawal of a private ruling
 
-(1) The Commissioner may at any time withdraw a private ruling by notifying the person to whom the ruling applies in writing that the ruling has been withdrawn.
+(1) The Commissioner may at any time withdraw a private ruling by notifying the person to whom the ruling applies that the ruling has been withdrawn.
 
 (2) The private ruling is withdrawn from the date specified in the notice of withdrawal. That date may not be earlier than the date on which the person could reasonably be expected to receive the notice of withdrawal.
 
@@ -11899,6 +12192,7 @@ Anything that does not contain these statements is not a private ruling.
 <details><summary>Amendment history</summary>
 
 - Section 91EI: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91EI(1): amended, on 2 June 2016, by [section 148](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516198) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91EI(2A): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91EI(3)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91EI(3)(b): amended, on 20 May 1999 (applying on and after 20 May 1999), by [section 87(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28968) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
@@ -12020,7 +12314,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 - (a) the arrangement is materially different from the arrangement identified in the ruling; or
 - (b) there was a material omission or misrepresentation in, or in connection with, the application for the ruling; or
-- (c) the Commissioner makes an assumption about a future event or another matter that is material to the application of the ruling, and the assumption subsequently proves to be incorrect; or
+- (c) the product ruling states an assumption that the Commissioner made about a future event or other matter, and the assumption subsequently proves to be materially incorrect; or
 - (d) the Commissioner stipulates a condition that is not satisfied.
 
 <details><summary>Amendment history</summary>
@@ -12030,7 +12324,7 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 - Section 91FB(1)(b): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FB(1)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 91FB(2): amended, on 7 September 2010, by [section 162(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546413) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
-- Section 91FB(2)(c): replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91FB(2)(c): replaced, on 2 June 2016, by [section 149](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516200) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FB(2)(d): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 91(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28972) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 
 </details>
@@ -12095,12 +12389,12 @@ the Commissioner must apply the taxation law in relation to the person, the tax 
 
 #### 91FE Commissioner may request further information
 
-The Commissioner may at any time request, by notice, further relevant information from an applicant for a product ruling.
+The Commissioner may at any time request further relevant information from an applicant for a product ruling.
 
 <details><summary>Amendment history</summary>
 
 - Section 91FE: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
-- Section 91FE: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FE: amended, on 2 June 2016, by [section 150](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516201) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12128,11 +12422,12 @@ The Commissioner may at any time request, by notice, further relevant informatio
 
 #### 91FG Right to consultation
 
-Before the Commissioner makes a product ruling, the Commissioner must give the applicant a reasonable opportunity to be consulted if the content of the proposed ruling differs from that requested by the applicant.
+Before the Commissioner makes a product ruling, the Commissioner must give the applicant a reasonable opportunity to be consulted if the content of the proposed ruling differs from that applied for by the applicant.
 
 <details><summary>Amendment history</summary>
 
 - Section 91FG: inserted (with effect on 1 April 1995), on 10 April 1995, by section 10 of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 91FG: amended, on 2 June 2016, by [section 151](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516203) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12147,7 +12442,7 @@ Before the Commissioner makes a product ruling, the Commissioner must give the a
 - (c) the taxation law and the arrangement to which the ruling applies; and
 - (d) how the taxation law applies to the arrangement; and
 - (e) the period or tax year for which the ruling applies; and
-- (f) material assumptions about future events or other matters made by the Commissioner; and
+- (f) assumptions that the Commissioner has made about future events or other matters that are material to the application of the ruling; and
 - (g) conditions stipulated by the Commissioner.
 
 Anything that does not contain these statements is not a product ruling.
@@ -12156,9 +12451,9 @@ Anything that does not contain these statements is not a product ruling.
 
 (2) The Commissioner must send a copy of the ruling to the applicant as soon as practicable after the date on which the ruling is made.
 
-(3) Unless earlier publication is requested by the applicant in writing, the Commissioner cannot publish a product ruling until 2 months have passed after the date the ruling is made.
+(3) Unless the applicant applies for earlier publication, the Commissioner cannot publish a product ruling until 2 months have passed after the date the ruling is made.
 
-(4) If earlier publication is requested by the applicant, the Commissioner must—
+(4) If the applicant applies for earlier publication, the Commissioner must—
 
 - (a) notify the making of the product ruling by notice in a publication chosen by the Commissioner; and
 - (b) publish the product ruling in a publication of the department as soon as possible.
@@ -12174,7 +12469,10 @@ Anything that does not contain these statements is not a product ruling.
 
 - Section 91FH: replaced, on 20 May 1999 (applying on and after 20 May 1999), by [section 93(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28975) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 91FH(1)(e): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91FH(1)(f): replaced, on 2 June 2016, by [section 152(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FH(1B): inserted, on 7 September 2010, by [section 166(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 91FH(3): amended, on 2 June 2016, by [section 152(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 91FH(4): amended, on 2 June 2016, by [section 152(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516204) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 91FH(4)(a): amended, on 7 September 2010, by [section 166(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 91FH(5)(a): amended, on 7 September 2010, by [section 166(3)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546417) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 
@@ -12298,7 +12596,7 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 <a id="DLM354162"></a>
 
-#### 91GB Commissioner to make status rulings on request
+#### 91GB Commissioner to make status rulings on application
 
 (1) The Commissioner must make a status ruling on whether the amendment or repeal of a taxation law that is stated as applying in a private or a product ruling has changed the way that the law applies in the ruling.
 
@@ -12313,6 +12611,7 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 <details><summary>Amendment history</summary>
 
 - Section 91GB: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 97(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28981) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GB heading: amended, on 2 June 2016, by [section 153](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516205) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12340,12 +12639,12 @@ A binding ruling does not apply from the date a taxation law is repealed or amen
 
 #### 91GD Commissioner may request further information
 
-The Commissioner may at any time request, by notice, further relevant information from an applicant for a status ruling.
+The Commissioner may at any time request further relevant information from an applicant for a status ruling.
 
 <details><summary>Amendment history</summary>
 
 - Section 91GD: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 97(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28981) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
-- Section 91GD: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 91GD: amended, on 2 June 2016, by [section 154](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516206) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12353,11 +12652,12 @@ The Commissioner may at any time request, by notice, further relevant informatio
 
 #### 91GE Right to consultation
 
-Before the Commissioner makes a status ruling, the Commissioner must give the applicant a reasonable opportunity to be consulted if the content of the proposed ruling differs from that requested by the applicant.
+Before the Commissioner makes a status ruling, the Commissioner must give the applicant a reasonable opportunity to be consulted if the content of the proposed ruling differs from that applied for by the applicant.
 
 <details><summary>Amendment history</summary>
 
 - Section 91GE: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 97(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28981) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GE: amended, on 2 June 2016, by [section 155](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516208) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12386,14 +12686,16 @@ Anything that does not contain these statements is not a status ruling.
 
 (2) In the case of a status ruling on a product ruling, the Commissioner must also—
 
-- (a) notify the making of a status ruling by notice in the *Gazette*; and
+- (a) notify the making of a status ruling by notice in a publication chosen by the Commissioner; and
 - (b) publish the status ruling in a publication of the department.
 
-(3) The Commissioner must notify the making of and publish a status ruling as soon as possible but not before the 2-month period specified in [section 91FH(3)](#DLM354134) has passed, unless the applicant has requested earlier publication of their product ruling under that section.
+(3) The Commissioner must notify the making of and publish a status ruling as soon as possible but not before the 2-month period specified in [section 91FH(3)](#DLM354134) has passed, unless the applicant has applied for earlier publication of their product ruling under that section.
 
 <details><summary>Amendment history</summary>
 
 - Section 91GG: inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 97(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28981) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 91GG(2)(a): amended, on 2 June 2016, by [section 156(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516209) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 91GG(3): amended, on 2 June 2016, by [section 156(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516209) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -12751,29 +13053,13 @@ by the partnership or the other group of persons, as the case may be.
 
 #### 95 Assessment of withdrawal tax
 
-(1) The Commissioner may, in respect of any person who is chargeable with withdrawal tax under [section RZ 9](../2007/97-income-tax-act-2007.md#DLM1520569) of the Income Tax Act 2007, make an assessment of the amount of withdrawal tax which, in the Commissioner's judgment, ought to be imposed, and that person shall be liable to pay the tax so assessed, except so far as the person establishes in proceedings challenging the assessment that the assessment is excessive or that the person is not chargeable with withdrawal tax.
-
-(2) [Sections 109 to 111](#DLM354925), [113](#DLM354948), and [114](#DLM354955) shall apply, so far as may be, with respect to every assessment made under this section as if—
-
-- (a) the term **tax already assessed** used in [section 113](#DLM354948) included withdrawal tax already assessed under this section; and
-- (b) the term **taxpayer** used in [sections 111](#DLM354936) and [113](#DLM354948) included a person who is chargeable with withdrawal tax.
-
-(3) An assessment made under this section shall be subject to challenge in the same manner as an assessment of income tax imposed under [section BB 1](../2007/97-income-tax-act-2007.md#DLM1512320) of the Income Tax Act 2007, and [Part 8A](#DLM355922) of this Act shall apply accordingly.
-
-1976 No 65 s 334
-
 <details><summary>Amendment history</summary>
 
-- Section 95(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 95(1): amended, on 1 October 1996, by [section 18(1)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392970) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 95(1): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
-- Section 95(2)(b): amended (with effect on 1 October 1996), on 30 June 2014, by [section 161](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736248) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
-- Section 95(3): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
-- Section 95(3): amended, on 1 October 1996, by [section 18(2)(a)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392970) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 95(3): amended, on 1 October 1996, by [section 18(2)(b)](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392970) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
-- Section 95(3): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 483(3) of the Taxation (Core Provisions) Act 1996 (1996 No 67).
+- Section 95: repealed, on 2 June 2016, by [section 157](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516210) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM354475"></a>
 
@@ -13146,7 +13432,7 @@ Any assessment or determination made by the Commissioner for the purposes of any
 
 (1B) Tax assessed under subsection (1A) in respect of a person is payable by the person unless the person disputes the assessment and complies with the requirements of [section 89D](#DLM353160).
 
-(1C) Subsection (1A) applies if a person to whom an income statement is issued does not inform the Commissioner of the reasons why the person considers the income statement is incorrect and provides the information the person considers necessary to correct the income statement by the date prescribed in [section 80F](#DLM352167).
+(1C) Subsection (1A) applies if a person to whom an income statement is issued does not notify the Commissioner of the reasons why the person considers the income statement is incorrect and provide the information the person considers necessary to correct the income statement by the date prescribed in [section 80F](#DLM352167).
 
 (1D) If a person who is required to provide a GST tax return for a GST return period does not provide a GST tax return for the return period, or provides a GST tax return with which the Commissioner is not satisfied, the Commissioner may make an assessment of the GST payable by the person for the return period.
 
@@ -13163,6 +13449,8 @@ Any assessment or determination made by the Commissioner for the purposes of any
 - Section 106(1A): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 27(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431976) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
 - Section 106(1B): replaced, on 25 November 2003 (applying for 2002–03 and subsequent income years), by [section 125(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232903) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 106(1C): inserted, on 7 October 1998 (applying to 1999–2000 and subsequent income years), by [section 27(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431976) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 106(1C): amended, on 2 June 2016, by [section 158(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516211) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 106(1C): amended, on 2 June 2016, by [section 158(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516211) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 106(1D): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by [section 114(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326298) Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 106(1E): inserted, on 21 December 2004 (applying for GST return periods beginning on or after 1 April 2005), by [section 114(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326298) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 
@@ -13304,8 +13592,10 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 (1) The application of a time bar that is referred to in subsection (3) may be delayed for a taxpayer by a waiver—
 
-- (a) for not more than 12 months from the time at which the time bar would otherwise apply, by written agreement between the Commissioner and the taxpayer:
-- (b) for a further 6 months from the end of the 12-month period referred to in paragraph (a), by written notice given by the taxpayer.
+- (a) for not more than 12 months from the time at which the time bar would otherwise apply if—
+  - (i) the taxpayer and the Commissioner agree to the waiver; and
+  - (ii) their agreement is recorded in a document; and
+- (b) for a further 6 months from the end of the 12-month period referred to in paragraph (a), by notice given by the taxpayer.
 
 (1B) A waiver under subsection (1) does not affect the application of a time bar to an assessment of the taxpayer by the Commissioner on a ground that was not identified and known to the taxpayer and the Commissioner before the time at which the time bar would have applied but for subsection (1).
 
@@ -13327,6 +13617,8 @@ the Commissioner may amend the assessment at any time so as to increase its amou
 
 - Section 108B: replaced, on 20 May 1999 (applying on and after 1 October 1996, but does not apply to a waiver made under this section if the waiver was signed and delivered to the Commissioner before 17 November 1998), by [section 101(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM28995) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 108B(1): replaced, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 108B(1)(a): replaced, on 2 June 2016, by [section 159(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516212) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 108B(1)(b): amended, on 2 June 2016, by [section 159(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516212) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 108B(1B): inserted, on 21 December 2004 (applying to disputes that are commenced under Part 4A of this Act on or after 1 April 2005), by [section 116(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326400) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 108B(2): amended, on 18 December 2006, by [section 194(1)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
 - Section 108B(2B): inserted, on 18 December 2006, by [section 194(2)](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401617) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
@@ -14217,7 +14509,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 (6) A taxpayer is not entitled to use of money interest for overpaid tax under [section 120D](#DLM355139) until the later of—
 
 - (a) the day after the date—
-  - (i) on which they notify the Commissioner under [section RC 18(2)](../2007/97-income-tax-act-2007.md#DLM1519850); or
+  - (i) on which they inform the Commissioner under [section RC 18(2)](../2007/97-income-tax-act-2007.md#DLM1519850); or
   - (ii) set out in [section RC 18(3)](../2007/97-income-tax-act-2007.md#DLM1519850) (as the case may be):
 - (b) the day after their last ratio instalment date.
 
@@ -14238,6 +14530,7 @@ Estimation instalments: interest calculated on unpaid tax of:
 - Section 120KE(2): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(5): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 120KE(6): replaced (with effect on 1 October 2007), on 19 December 2007 (applying for 2008–09 and later income years), by [section 240(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172216) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 120KE(6)(a)(i): amended, on 2 June 2016, by [section 160](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516214) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 120KE(8): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
 </details>
@@ -14632,7 +14925,7 @@ If the Commissioner is required to make a refund of overpaid RWT under [section 
 - (a) every notice of assessment or reassessment issued by the Commissioner under a provision of the Inland Revenue Acts after 1 April 1995 and before 1 October 1996 for a particular item or matter, irrespective of the period to which the assessment or reassessment relates; and
 - (b) every notice of assessment issued by the Commissioner under a provision of the Inland Revenue Acts on or after 1 October 1996, if before that date, a taxpayer has made a competent objection to a notice of assessment that precedes the notice of reassessment for the same particular item or matter.
 
-(2) The Commissioner may, with the written agreement of a taxpayer, specify that a notice of assessment or reassessment—
+(2) The Commissioner may, after being notified that the taxpayer agrees, specify that a notice of assessment or reassessment—
 
 - (a) issued before 1 October 1996, is to be treated as if it had been issued on or after that date (in which case the provisions of [Parts 4A](#DLM353135) and [8A](#DLM355922) are to apply to the notice); and
 - (b) issued on or after 1 October 1996, is to be treated as if it had been issued before that date (in which case the provisions of [Part 8](#DLM355624) are to continue to apply to the notice).
@@ -14643,6 +14936,7 @@ If the Commissioner is required to make a refund of overpaid RWT under [section 
 
 - Section 124A: inserted, on 1 October 1996, by [section 37](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392990) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 124A(1): replaced, on 20 May 1999 (applying on and after 1 October 1996), by [section 104(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
+- Section 124A(2): amended, on 2 June 2016, by [section 161](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516215) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 124A(3): inserted, on 20 May 1999 (applying on and after 20 May 1999), by [section 104(2)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29300) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 124A(3): amended, on 10 October 2000 (applying on and after 20 May 1999), by [section 71(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70836) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
@@ -14715,7 +15009,7 @@ Except so far as may be expressly provided to the contrary in this Act or the [I
 
 #### 126 Procedure for objections to assessments
 
-(1) Any person who has been assessed for income tax may object to that assessment by delivering or posting to the Commissioner a notice of objection stating shortly the grounds of the person's objection, within such time as may be specified in that behalf in the notice of assessment, not being less than 14 days after the date on which that notice of assessment is given, or within such extended time as the Commissioner may allow on the application of the person made before the expiry of—
+(1) Any person who has been assessed for income tax may object to that assessment by delivering to the Commissioner a notice of objection stating shortly the grounds of the person's objection, within such time as may be specified in that behalf in the notice of assessment, not being less than 14 days after the date on which that notice of assessment is given, or within such extended time as the Commissioner may allow on the application of the person made before the expiry of—
 
 - (a) the time for objection specified in the notice of assessment; or
 - (b) any extended time for objection previously allowed by the Commissioner in respect of the assessment:
@@ -14728,6 +15022,7 @@ provided that, where the assessment is an amended assessment, the person so asse
 
 <details><summary>Amendment history</summary>
 
+- Section 126(1): amended, on 2 June 2016, by [section 162](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516216) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 126(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -14820,9 +15115,9 @@ The determination of an objection under this Part shall relate solely to the mat
 
 #### 130 Objections to allowance determinations
 
-(1) Notwithstanding anything in this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), where any person who, before 1 April 1995, was granted or was to be granted an allowance to which a determination made under subsection (2) or subsection (3) of section 73 of the Income Tax Act 1976 applies is dissatisfied with that determination, that person may object to that determination by delivering or posting to the Commissioner, within 1 month after the date on which the notice of that determination was given by the Commissioner, a notice of objection stating shortly the grounds of the objection.
+(1) Notwithstanding anything in this Act or the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300), where any person who, before 1 April 1995, was granted or was to be granted an allowance to which a determination made under subsection (2) or subsection (3) of section 73 of the Income Tax Act 1976 applies is dissatisfied with that determination, that person may object to that determination by delivering to the Commissioner, within 1 month after the date on which the notice of that determination was given by the Commissioner, a notice of objection stating shortly the grounds of the objection.
 
-(2) Notwithstanding anything in this Act or the Income Tax Act 1994, where any employer or workers' union, or the authorised representative of any employer or group of employees (referred to in this section as the **applicant**), being a party to an award, or a collective agreement, or another instrument a clause or other provision of which provides for the payment of an allowance, being an allowance paid or payable before 1 April 1995, in relation to which a determination has been made by the Commissioner under subsection (2) or subsection (3) or subsection (4) of section 73 of the Income Tax Act 1976, is dissatisfied with that determination, the applicant may, on behalf of any person who was granted or was to be granted that allowance, object to the determination by delivering or posting to the Commissioner a notice of objection stating shortly the grounds of objection within 1 month after the date on which notice of that determination was given by the Commissioner.
+(2) Notwithstanding anything in this Act or the Income Tax Act 1994, where any employer or workers' union, or the authorised representative of any employer or group of employees (referred to in this section as the **applicant**), being a party to an award, or a collective agreement, or another instrument a clause or other provision of which provides for the payment of an allowance, being an allowance paid or payable before 1 April 1995, in relation to which a determination has been made by the Commissioner under subsection (2) or subsection (3) or subsection (4) of section 73 of the Income Tax Act 1976, is dissatisfied with that determination, the applicant may, on behalf of any person who was granted or was to be granted that allowance, object to the determination by delivering to the Commissioner a notice of objection stating shortly the grounds of objection within 1 month after the date on which notice of that determination was given by the Commissioner.
 
 (3) No notice of objection given after the time specified in subsection (1) or subsection (2) shall be of any force or effect unless the Commissioner accepts the same and gives notice to the objector accordingly.
 
@@ -14836,10 +15131,12 @@ The determination of an objection under this Part shall relate solely to the mat
 
 <details><summary>Amendment history</summary>
 
+- Section 130(1): amended, on 2 June 2016, by [section 163(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516217) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 130(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 130(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 130(1): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(1)(a) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 130(1): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(1)(b) of the Tax Administration Amendment Act 1995 (1995 No 24).
+- Section 130(2): amended, on 2 June 2016, by [section 163(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516217) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 130(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 130(2): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(2)(a) of the Tax Administration Amendment Act 1995 (1995 No 24).
 - Section 130(2): amended (with effect on 1 April 1995), on 10 April 1995, by section 14(2)(b) of the Tax Administration Amendment Act 1995 (1995 No 24).
@@ -14961,7 +15258,7 @@ the objection may be referred directly to the High Court by way of case stated i
 
 the objector shall serve on the Commissioner, by delivery to the National Office of the Inland Revenue Department at Wellington or to such other address as the Commissioner has given notice of to the objector for the purpose, a notice in the prescribed form of the objector's points of objection.
 
-(6) The points of objection shall state, with sufficient particularity so as to fairly inform the Commissioner and the court,—
+(6) The points of objection shall state, with sufficient particularity so as to fairly advise the Commissioner and the court,—
 
 - (a) the facts upon which the objector relies in support of the objection; and
 - (b) the propositions of law (if any) on which the objector relies in support of the objection; and
@@ -14991,7 +15288,7 @@ provided that where the documents upon which the objector intends to rely are nu
 
 (11) A copy of the case so filed shall be served by the Commissioner on the objector either personally or by sending it to the objector by registered post addressed to the objector at the address for service specified by the objector in the points of objection, or at such other address as the objector has given notice of to the Commissioner for the purpose, and the copy so sent by registered post shall be deemed to have been received when in the ordinary course of post it would be delivered.
 
-(12) The High Court may, on the written application of the objector or the Commissioner,—
+(12) The High Court may, on the application of the objector or the Commissioner,—
 
 - (a) extend the time for service by the objector on the Commissioner of the points of objection; or
 - (b) extend the time for the filing of the case by the Commissioner—
@@ -15005,7 +15302,7 @@ provided that when application is made for an extension of time more than 2 mont
 - (a) shall make such an order accordingly, unless it is satisfied that there are reasonable grounds for the failure to file the case:
 - (b) may, where it refuses to make such an order, make such other orders as in the circumstances it thinks fit, whether relating to the filing of the case in the High Court, the remitting of the objection to a Taxation Review Authority for hearing and determination, or otherwise.
 
-(14) The contents of the case shall not be conclusive as to the matters set forth in it either against the objector or the Commissioner, except so far as agreed to in writing by or on behalf of the objector and the Commissioner.
+(14) The contents of the case shall not be conclusive as to the matters set forth in it either against the objector or the Commissioner, except so far as agreed to by or on behalf of the objector and the Commissioner, with the agreement recorded in a document.
 
 (15) At any time before the case stated is set down for hearing—
 
@@ -15042,8 +15339,11 @@ the first-mentioned notice shall have effect as if it were a notice requiring th
 - Section 136(2)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 136(3)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 136(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 136(6): amended, on 2 June 2016, by [section 164(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516218) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(5): amended, on 26 July 1996 (applying to 1997–98 and subsequent income years), by section 471 of the Taxation (Core Provisions) Act 1996 (1996 No 67).
 - Section 136(11): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 136(12): amended, on 2 June 2016, by [section 164(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516218) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 136(14): amended, on 2 June 2016, by [section 164(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516218) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 136(17)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(2)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 - Section 136(19)(a): amended, on 24 October 2001 (applying to 2002–03 and subsequent income years), by [section 236(3)](../2001/85-taxation-taxpayer-assessment-and-miscellaneous-provisions-act-2001.md#DLM116827) of the Taxation (Taxpayer Assessment and Miscellaneous Provisions) Act 2001 (2001 No 85).
 
@@ -15055,7 +15355,7 @@ the first-mentioned notice shall have effect as if it were a notice requiring th
 
 (1) Where—
 
-- (a) an objector has given notice under [section 134](#DLM355699) or [section 136(2)(a)](#DLM355905) or section 136(3)(a) requiring or requesting that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
+- (a) an objector has given notice under [section 134](#DLM355699) or [section 136(2)(a)](#DLM355905) or section 136(3)(a) requiring or seeking that an objection be heard and determined by a Taxation Review Authority, or that a case be stated for the opinion of the High Court in respect of an objection; and
 - (b) the Commissioner considers that determination of the objection, whether on a question of law only or on both a question of fact and a question of law, is likely to be determinative of all or a substantial number of the issues involved in 1 or more other objections,—
 
 the Commissioner may designate that objection as a test case, and shall notify the objector accordingly.
@@ -15091,23 +15391,20 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 - (a) for so long as an objection is stayed under this section, any time limits or periods specified in or under this Act (other than in subsections (5) to (9)) in relation to proceedings on the objection shall not apply:
 - (b) where the stay of an objection lapses under subsection (9), any time limits or periods so specified shall be treated as if they were extended by the period commencing with the date of the Commissioner's notice under subsection (3), and ending with the day on which the stay lapses under subsection (9).
 
-(11) Service of notices by the Commissioner under subsections (3) and (7) may be effected—
-
-- (a) personally; or
-- (b) by sending a copy of the notice to the objector by registered post to the objector at the objector's usual or last known place of abode or business in New Zealand, in which case it shall be deemed to have been received when in the ordinary course of post it would be delivered; or
-- (c) by service on a solicitor who accepts service in writing on behalf of the objector, which service shall be deemed for the purposes of this section to be personal service on the objector; or
-- (d) by effective delivery to an address for service supplied by the objector to the Commissioner.
+(11) The Commissioner may serve a notice under subsections (3) and (7) by formally notifying either the objector or a solicitor who is authorised to accept service on their behalf at the contact address referred to in [section 14G(c)](#DLM6866175) or by effective delivery to an address supplied by the objector.
 
 1976 No 65 s 33A
 
 <details><summary>Amendment history</summary>
 
+- Section 137(1)(a): amended, on 2 June 2016, by [section 165(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516219) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 137(3): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 137(3): amended, on 1 October 1996, by [section 41](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392994) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 137(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 137(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 137(9)(a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 137(10)(b): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 137(11): replaced, on 2 June 2016, by [section 165(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516219) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -15175,19 +15472,19 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 
 (2) A disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-- (a) the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by written notice within the applicable response period; and
+- (a) the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by notice within the applicable response period; and
 - (b) the disputant is subsequently issued with an amended assessment; and
 - (c) the disputant files the proceedings, in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), within the response period following the issue of the amended notice of assessment.
 
 (3) Subject to subsection (4), a disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-- (a) the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by written notice within the applicable response period; and
+- (a) the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by notice within the applicable response period; and
 - (b) the Commissioner has issued a challenge notice to the disputant; and
 - (c) the disputant files the proceedings, in accordance with the [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855) (or any regulations made in substitution for those regulations) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) within 2 months.
 
 (4) Despite subsection (3), the disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
-- (a) the assessment was the subject of an adjustment (the **adjustment**) notified to the Commissioner in writing specifying the adjustment and sufficient details to identify how the adjustment meets paragraph (c); and
+- (a) the assessment was the subject of an adjustment (the **adjustment**) notified to the Commissioner specifying the adjustment and sufficient details to identify how the adjustment meets paragraph (c); and
 - (b) the Commissioner has issued a challenge notice to the disputant; and
 - (c) the adjustment—
   - (i) is in relation to a matter for which the material facts and relevant law are identical to those for another assessment for the taxpayer, for another period, that is at the time of proposing the adjustment the subject of court proceedings; or
@@ -15197,8 +15494,11 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 <details><summary>Amendment history</summary>
 
 - Section 138B: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138B(2)(a): amended, on 2 June 2016, by [section 166(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516220) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 138B(3): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138B(3)(a): amended, on 2 June 2016, by [section 166(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516220) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 138B(4): inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 138B(4)(a): amended, on 2 June 2016, by [section 166(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516220) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -15580,16 +15880,12 @@ that is issued by the Commissioner in relation to an amount of tax withheld on t
 - (a) any time limits or periods specified in or under this Act (other than in this section) in relation to the challenge are not to apply; and
 - (b) where the stay of a challenge lapses, any time limits or periods so specified are to be treated as if they were extended by the period commencing with the date of the notice staying proceedings, and ending with the day on which the stay lapses.
 
-(8) The Commissioner may give notices required by this section—
-
-- (a) personally; or
-- (b) by sending a copy of the notice to the disputant by registered post to the disputant at the disputant's usual or last known place of abode or business in New Zealand, in which case it shall be deemed to have been received when in the ordinary course of post it would be delivered; or
-- (c) by service on a solicitor who accepts service in writing on behalf of the disputant, which service shall be deemed for the purposes of this section to be personal service on the disputant; or
-- (d) by effective delivery to an address for service supplied by the disputant to the Commissioner.
+(8) The Commissioner may give notices required by this section by formally notifying either the disputant or a solicitor who is authorised to accept service on their behalf at the contact address referred to in [section 14G(c)](#DLM6866175) or by effective delivery to an address supplied by the disputant.
 
 <details><summary>Amendment history</summary>
 
 - Section 138R: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138R(8): replaced, on 2 June 2016, by [section 167](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516221) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -15858,9 +16154,9 @@ The purposes of this Part are—
 
 #### 139BA Imposition of late payment penalties when financial relief sought
 
-(1) If a taxpayer has outstanding tax and contacts the Commissioner seeking financial relief before the due date, the Commissioner must impose the late payment penalty under [section 139B(2)(a)(i)](#DLM356138) on unpaid tax but must not impose the late payment penalty under section 139B(2)(a)(ii).
+(1) If a taxpayer has outstanding tax and asks for financial relief before the due date, the Commissioner must impose the late payment penalty under [section 139B(2)(a)(i)](#DLM356138) on unpaid tax but must not impose the late payment penalty under section 139B(2)(a)(ii).
 
-(2) If a taxpayer has outstanding tax and contacts the Commissioner seeking financial relief on or after the due date, the Commissioner must not impose an incremental late payment penalty on unpaid tax on and after the date of the request.
+(2) If a taxpayer has outstanding tax and asks for financial relief on or after the due date, the Commissioner must not impose an incremental late payment penalty on unpaid tax on and after the date of the request.
 
 (3) Subsections (1) and (2) apply until the earlier of—
 
@@ -15876,8 +16172,10 @@ The purposes of this Part are—
 <details><summary>Amendment history</summary>
 
 - Section 139BA: inserted, on 17 October 2002 (applying on and after 1 December 2002), by [section 89(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149713) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 139BA(1): amended, on 2 June 2016, by [section 168(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516222) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 139BA(1): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 244(1)(a)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139BA(1): amended, on 1 April 2008 (applying for unpaid tax that on or after 1 April 2008 becomes due for payment), by [section 244(1)(b)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172224) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 139BA(2): amended, on 2 June 2016, by [section 168(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516222) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 139BA(3)(b): replaced (with effect on 1 April 2008), on 6 October 2009 (applying for 2008–09 and later income years), by [section 673(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401677) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 
 </details>
@@ -16834,13 +17132,14 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 [Part 9](#DLM356110) does not apply to a person who is a non-filing taxpayer for a tax year if the person—
 
 - (a) is an employee to whom [section RD 4(2)](../2007/97-income-tax-act-2007.md#DLM1519944) of the Income Tax Act 2007 applies in the year; and
-- (b) receives an income statement that the person considers is incorrect and informs the Commissioner in the way required by [section 80F](#DLM352167).
+- (b) receives an income statement that the person considers is incorrect and notifies the Commissioner in the way required by [section 80F](#DLM352167).
 
 <details><summary>Amendment history</summary>
 
 - Section 141JA: inserted, on 27 March 2001 (applying to 1999–2000 and subsequent income years), by [section 53(1)](../2001/4-taxation-beneficiary-income-of-minors-services-related-payments-and-remedial.md#DLM86451) of the Taxation (Beneficiary Income of Minors, Services-Related Payments and Remedial Matters) Act 2001 (2001 No 4).
 - Section 141JA: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 141JA(a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
+- Section 141JA(b): amended, on 2 June 2016, by [section 169](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516223) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -16895,13 +17194,14 @@ is notified of the pending tax audit or investigation, or that the tax audit or 
 
 #### 141L Duty of Commissioner to report on application of penalties
 
-(1) The Commissioner shall, as soon as practicable after the end of each financial year, report in writing to the Minister on the manner in which the penalties provided for in [sections 141A to 141EB](#DLM356427) have been applied in that financial year.
+(1) The Commissioner shall, as soon as practicable after the end of each financial year, notify the Minister by providing a report on the manner in which the penalties provided for in [sections 141A to 141EB](#DLM356427) have been applied in that financial year.
 
 (2) The Minister shall, as soon as practicable, lay a copy of that report before the House of Representatives.
 
 <details><summary>Amendment history</summary>
 
 - Section 141L: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 141L(1): amended, on 2 June 2016, by [section 170](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516224) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 141L(1): amended, on 26 March 2003 (applying to an arrangement that a taxpayer enters into on or after 26 March 2003), by [section 136(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM186783) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 
 </details>
@@ -17671,11 +17971,12 @@ The fact that an officer of the department authorised in that behalf by the Comm
 
 #### 150D Evidence in proceedings for failure to furnish returns or information
 
-In any proceedings against a person for refusing or failing to provide a tax return or written information or to produce for inspection any documents as and when required by any Act or by the Commissioner, a certificate signed by the Commissioner, that the tax return, information, documents have not been received at the time required shall, in the absence of proof to the contrary, be sufficient evidence that the person has refused or failed to furnish the return, information, documents, as the case may be.
+In any proceedings against a person for refusing or failing to provide a tax return or information or to produce for inspection any documents as and when required by any Act or by the Commissioner, a certificate signed by the Commissioner, that the tax return, information, documents have not been received at the time required shall, in the absence of proof to the contrary, be sufficient evidence that the person has refused or failed to furnish the return, information, documents, as the case may be.
 
 <details><summary>Amendment history</summary>
 
 - Section 150D: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 150D: amended, on 2 June 2016, by [section 171](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516225) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 150D: amended, on 29 August 2011, by [section 185(a)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389033) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 150D: amended, on 29 August 2011, by [section 185(b)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389033) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
@@ -17907,9 +18208,11 @@ and require that person to pay to the Commissioner, within such time as is speci
   - (ii) an amount calculated at the rate of 20% of the wages or salary payable:
 - (b) $10 per week.
 
-(4) Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as the **debtor**), and shall be so revoked at the request, by notice, of the taxpayer (being a taxpayer who is a taxpayer otherwise than as an employer) at any time when the Commissioner is satisfied that all income tax then due and payable by the taxpayer has been paid, and that the Commissioner holds to the credit of the taxpayer an amount not less than the amount of the income tax (if any) to become due and payable by the taxpayer during the then current tax year.
+(4) Any notice under this section may be at any time revoked by the Commissioner by a subsequent notice to the person to whom the original notice was given (in this section referred to as the **debtor**), and must be revoked by the Commissioner on application for revocation by the taxpayer (being a taxpayer who is a taxpayer otherwise than as an employer) at any time when the Commissioner is satisfied that all income tax then due and payable by the taxpayer has been paid, and that the Commissioner holds to the credit of the taxpayer an amount not less than the amount of the income tax (if any) to become due and payable by the taxpayer during the then current tax year.
 
-(5) A copy of every notice given, under subsection (1) or subsection (4), to any person in respect of any taxpayer shall be given forthwith by the Commissioner to the taxpayer.
+(5) The Commissioner must provide a copy of a notice given to a person under subsection (1) or (4) to the affected taxpayer, and the copy must be provided at the time the notice is given.
+
+(5B) Despite subsection (5), for a notice relating to an amount of wages or salary described in subsection (3), the Commissioner may dispense with the requirement to send a copy of the notice to the affected taxpayer if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the affected taxpayer.
 
 (6) Whenever by virtue of a notice under this section any deduction or extraction is made from any amount payable to any taxpayer, the taxpayer shall be entitled to receive from the debtor a notice of the fact of the deduction or extraction and of the purpose for which it was made.
 
@@ -17946,7 +18249,7 @@ and includes—
 but does not include money deposited in any account that is—
 
 - (d) a Home Lay-by Account within the meaning of the Post Office Act 1959; or
-- (e) a Home Ownership Account within the meaning of the [Home Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/51-home-ownership-savings-act-1974.md); or
+- (e) *\[Repealed\]*
 - (f) a Farm Ownership Account within the meaning of the [Farm Ownership Savings Act 1974](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1974/45-farm-ownership-savings-act-1974.md); or
 - (g) a Fishing Vessel Ownership Account within the meaning of the [Fishing Vessel Ownership Savings Act 1977](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1977/62-fishing-vessel-ownership-savings-act-1977.md)
 
@@ -17989,11 +18292,14 @@ but does not include money deposited in any account that is—
 - Section 157(1)(d): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(1A): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 99(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(1B): inserted (with effect on 1 April 1997), on 23 September 1997, by [section 99(1)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 157(4): amended, on 2 June 2016, by [section 172(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516226) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(4): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
-- Section 157(5): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 157(5): replaced, on 2 June 2016, by [section 172(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516226) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 157(5B): inserted, on 2 June 2016, by [section 172(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516226) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(6): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 157(10) **amount payable** paragraph (c): amended, on 29 August 2011, by [section 186](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389034) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 157(10) **amount payable** paragraph (cb): inserted, on 29 August 2011, by [section 186](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389034) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 157(10) **amount payable** paragraph (e): repealed, on 2 June 2016, by [section 172(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516226) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 157(10) **income tax** paragraph (a): replaced (with effect on 1 April 1995), on 23 September 1997, by [section 99(2)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412933) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 157(10) **income tax** paragraph (a): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -18060,12 +18366,13 @@ In any action in the High Court for the recovery of tax from a defendant absent 
 
 #### 159 Procedure in District Court where defendant absent from New Zealand
 
-In an action in a District Court for the recovery of tax, if the defendant is absent from New Zealand or cannot after reasonable inquiry be found, service of the notice of claim may, with the leave of a District Court Judge, be effected by posting a duplicate or sealed copy of the notice of claim in a letter addressed to the defendant at the defendant's present or last known place of abode or business, whether in New Zealand or elsewhere.
+In an action in a District Court for the recovery of tax, if the defendant is absent from New Zealand or cannot after reasonable inquiry be found, service of the notice of claim may, with the leave of a District Court Judge, be effected by delivery of a duplicate or sealed copy of the notice of claim to the defendant in a way described in [section 14F(2)](#DLM6866174).
 
 1976 No 65 s 402
 
 <details><summary>Amendment history</summary>
 
+- Section 159: amended, on 2 June 2016, by [section 173](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516227) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 159: amended, on 29 August 2011, by [section 187](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819763) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 
 </details>
@@ -19100,16 +19407,16 @@ even if other GST liabilities of the person in respect of the GST return period 
 
 <a id="DLM358340"></a>
 
-#### 177 Taxpayer may apply for financial relief
+#### 177 Taxpayer may request financial relief
 
-(1) A taxpayer, or a person on a taxpayer's behalf, applies for financial relief by either—
+(1) A taxpayer, or a person on a taxpayer's behalf, requests financial relief by either—
 
 - (a) making a claim stating why recovery of the taxpayer's outstanding tax or a relief company's outstanding tax would place the taxpayer, being a natural person, in serious hardship; or
-- (b) requesting to enter into an instalment arrangement with the Commissioner by telephone or in writing.
+- (b) requesting to enter into an instalment arrangement with the Commissioner.
 
-(1B) For the purposes of this section, the Commissioner must consider the taxpayer's financial position at the date on which the application for financial relief is made.
+(1B) For the purposes of this section, the Commissioner must consider the taxpayer's financial position at the date on which the request for financial relief is made.
 
-(2) The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to apply for financial relief under subsection (1)(a) by notice.
+(2) The Commissioner may require a taxpayer, or a person on a taxpayer's behalf, to request financial relief under subsection (1)(a) by notice.
 
 (3) Upon receiving a request, the Commissioner may—
 
@@ -19125,8 +19432,13 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Section 177: replaced, on 17 October 2002, by [section 92(1)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149747) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
+- Section 177 heading: amended, on 2 June 2016, by [section 174(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516228) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 177(1): amended, on 2 June 2016, by [section 174(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516228) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 177(1)(a): amended, on 30 June 2014, by [section 178(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736267) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177(1)(b): amended, on 2 June 2016, by [section 174(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516228) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 177(1B): replaced, on 30 June 2014, by [section 178(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736267) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177(1B): amended, on 2 June 2016, by [section 174(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516228) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 177(2): amended, on 2 June 2016, by [section 174(5)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516228) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 177(2): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 
 </details>
@@ -19142,7 +19454,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 - (c) for the purposes of [section 177B](#DLM358355), an instalment arrangement entered into by a taxpayer or a relief company would place the taxpayer, being a natural person, in serious hardship:
 - (d) for the purposes of [section 177C](#DLM358357), recovery of the outstanding tax would place the taxpayer, being a natural person, in serious hardship.
 
-(2) The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the application under [section 177](#DLM358340) (the **application**), likely have significant financial difficulties because, after the application,—
+(2) The Commissioner makes a decision under this section by determining whether financial information, after allowing for payment of a relevant amount of outstanding tax, and subject to subsections (3) and (4), shows that the taxpayer would, after the request under [section 177](#DLM358340) (the **request**), likely have significant financial difficulties because, after the request,—
 
 - (a) the taxpayer or their dependant has a serious illness:
 - (b) the taxpayer would likely be unable to meet—
@@ -19158,6 +19470,7 @@ even if other GST liabilities of the person in respect of the GST return period 
 <details><summary>Amendment history</summary>
 
 - Section 177A: replaced, on 30 June 2014, by [section 179](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736268) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 177A(2): amended, on 2 June 2016, by [section 175](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516229) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -19640,7 +19953,7 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 - (a) have their liability to pay the excess interest cancelled; and
 - (b) have the excess interest, to the extent that the taxpayer has paid it, refunded.
 
-(2) A taxpayer's application must be made in writing.
+(2) *\[Repealed\]*
 
 (3) Upon receiving an application, the Commissioner must—
 
@@ -19651,6 +19964,7 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
 
 - Section 183CA: inserted, on 20 May 1999 (applying to 1997–98 income year), by [section 114(1)](../1999/59-taxation-accrual-rules-and-other-remedial-matters-act-1999.md#DLM29334) of the Taxation (Accrual Rules and Other Remedial Matters) Act 1999 (1999 No 59).
 - Section 183CA(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
+- Section 183CA(2): repealed, on 2 June 2016, by [section 176](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516230) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -19679,9 +19993,12 @@ the Commissioner shall cancel the taxpayer's liability to pay interest under [Pa
   - (i) 4 September 2011:
   - (ii) the first day on or after the due date of the instalment on which it is clear that the earner has an income tax liability.
 
+(4) For the purposes of subsection (1), the term **Canterbury earthquake** has the meaning set out in the [Canterbury Earthquake Recovery Act 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/12-canterbury-earthquake-recovery-act-2011.md), which continues to apply for this purpose in the same manner as it applied immediately before the repeal of that Act by the [Greater Christchurch Regeneration Act 2016](../2016/14-greater-christchurch-regeneration-act-2016.md#DLM6579200).
+
 <details><summary>Amendment history</summary>
 
 - Section 183CB: inserted (with effect on 4 September 2010), on 29 August 2011, by [section 188](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3945140) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
+- Section 183CB(4): inserted (with effect on 19 April 2016), on 2 June 2016, by [section 177](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6839207) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -19778,13 +20095,13 @@ the Commissioner will—
 
 A taxpayer seeking the remission of an amount or of a liability to pay an amount of interest or tax under [section 183A](#DLM358729) or [183D](#DLM358762) must—
 
-- (a) make a written request to the Commissioner, if the requested remission is of—
+- (a) apply to the Commissioner, if the remission is of—
   - (i) imputation penalty tax imposed by [section 140B](#DLM356183):
   - (ii) *\[Repealed\]*
   - (iii) Maori authority distribution penalty tax imposed by [section 140CB](#DLM356191):
   - (iv) a shortfall penalty imposed by [section 141AA](#DLM356425):
   - (v) interest under [Part 7](#DLM354985); and
-- (b) produce such information as the Commissioner requires in relation to the request.
+- (b) produce such information as the Commissioner requires in relation to the application.
 
 <details><summary>Amendment history</summary>
 
@@ -19792,7 +20109,10 @@ A taxpayer seeking the remission of an amount or of a liability to pay an amount
 - Section 183H heading: amended, on 3 April 2006 (applying for requests made after 3 April 2006), by [section 262(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370453) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 183H: amended, on 27 March 1998, by [section 48](../1998/7-taxation-remedial-provisions-act-1998.md#DLM424946) of the Taxation (Remedial Provisions) Act 1998 (1998 No 7).
 - Section 183H(a): replaced, on 3 April 2006 (applying for requests made after 3 April 2006), by [section 262(2)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370453) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
+- Section 183H(a): amended, on 2 June 2016, by [section 178(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516231) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 183H(a): amended, on 2 June 2016, by [section 178(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516231) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 183H(a)(ii): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 700(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401693) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 183H(b): amended, on 2 June 2016, by [section 178(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516231) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -19814,11 +20134,12 @@ A taxpayer seeking the remission of an amount or of a liability to pay an amount
 
 #### 184 Refund of tax paid on income subsequently exempted by Order in Council
 
-If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and written application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 5](../2007/97-income-tax-act-2007.md#DLM1520422), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
+If a double tax agreement exempts from tax any income derived before the date of the Order in Council that gives effect to the double tax agreement, and the Commissioner is satisfied tax has been paid in relation to that income, and application is made by or on behalf of the taxpayer at any time within 4 years after the date of the Order in Council, then notwithstanding anything in [sections LA 6 to LA 8](../2007/97-income-tax-act-2007.md#DLM1517903), [RM 2](../2007/97-income-tax-act-2007.md#DLM1520416), [RM 4](../2007/97-income-tax-act-2007.md#DLM1520420), [RM 5](../2007/97-income-tax-act-2007.md#DLM1520422), [RM 8](../2007/97-income-tax-act-2007.md#DLM1520428), and [RM 10](../2007/97-income-tax-act-2007.md#DLM1520433) of the Income Tax Act 2007 the Commissioner may refund the tax paid.
 
 <details><summary>Amendment history</summary>
 
 - Section 184: replaced, on 23 September 1997, by [section 107](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412948) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
+- Section 184: amended, on 2 June 2016, by [section 179](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516232) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 184: amended (with effect on 1 April 2013), on 17 July 2013, by [section 118](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166112) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 184: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 
@@ -20813,7 +21134,7 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 #### 225D Regulations: community housing trusts and companies
 
-(1) The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, amending threshold values set out in schedule 34 of the Income Tax Act 2007 relating to the income and assets of a person when the person becomes a beneficiary or client of a community housing trust or company.
+(1) The Governor-General may, from time to time, by Order in Council make regulations, on the combined recommendation of the Minister of Revenue and the Minister for Housing, amending threshold values set out in [schedule 34](../2007/97-income-tax-act-2007.md#DLM6765534) of the Income Tax Act 2007 relating to the income and assets of a person when the person becomes a beneficiary or client of a community housing trust or company.
 
 (2) *\[Repealed\]*
 
@@ -20896,13 +21217,14 @@ The Governor-General may, from time to time, by Order in Council, amend [Schedul
 
 (10) The Commissioner may make an assessment, make an amended assessment, or bring a prosecution, that would otherwise be contrary to subsection (8) or (9), if the assessment or prosecution arises from an investigation of which the person is given notice, and that the Commissioner begins, before the affected person gives the notice under subsection (5).
 
-(11) The Commissioner must report in writing to the Minister on the results of a business group amnesty in a report accompanying a report under [section 141L](#DLM356635).
+(11) The Commissioner must notify the Minister by providing a report on the results of a business group amnesty in a report accompanying a report under [section 141L](#DLM356635).
 
 (12) The Minister must lay a copy of the report before the House of Representatives at the same time as the report under [section 141L](#DLM356635).
 
 <details><summary>Amendment history</summary>
 
 - Section 226B: inserted, on 19 December 2007, by [section 268](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172260) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section 226B(11): amended, on 2 June 2016, by [section 180](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516233) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -21883,6 +22205,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 2](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516099)
 
 Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 4](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656301)
 
