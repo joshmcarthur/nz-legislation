@@ -9,9 +9,9 @@ assent: "2006-09-06"
 
 # KiwiSaver Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/40-kiwisaver-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/40-kiwisaver-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/40-kiwisaver-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/40/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 2 June 2016
 
 **Assent:** 6 September 2006
 
@@ -510,14 +510,17 @@ This Act binds the Crown.
 
 #### 10 Who automatic enrolment rules apply to
 
-The automatic enrolment rules apply to every employee who is not a secondee and—
+The automatic rules apply to an employee who—
 
 - (a) starts new employment with an employer that is not an exempt employer; and
-- (b) is aged 18 or over, but less than the New Zealand superannuation qualification age, when he or she starts that new employment.
+- (b) is not a secondee; and
+- (c) when they start the new employment, is aged—
+  - (i) 18 years or more; and
+  - (ii) less than the New Zealand superannuation qualification age.
 
 <details><summary>Amendment history</summary>
 
-- Section 10: amended, on 19 December 2007, by [section 31](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107216) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 10: replaced, on 2 June 2016, by [section 210](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -692,7 +695,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
   - (ii) the Commissioner did not send the product disclosure statement under [section 50(3)(c)](#DLM378898); or
   - (iii) the employer did not supply the product disclosure statement under [section 43](#DLM378885) (if an employer’s choice of KiwiSaver scheme is effective); or
   - (iv) events outside the control of the employee meant that the opt-out notice could not be given within the time limit and, in the opinion of the Commissioner, it is reasonable that a late opt-out notice be accepted; or
-  - (v) a mistake described in [section 59A(b)](#DLM1144698) has occurred.
+  - (v) a mistake described in [section 59A(b)(i)](#DLM379028) has occurred.
 
 (2) The Commissioner may accept the opt-out notice, if it is received by the Commissioner or the employer in the period that ends 3 months after the date on which the Commissioner receives the first contribution in respect of the employee.
 
@@ -704,6 +707,7 @@ Every employee to whom the automatic enrolment rules apply when starting new emp
 - Section 18(1)(b)(iii): amended, on 1 December 2014, by [section 79](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561375) of the Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70).
 - Section 18(1)(b)(iv): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 - Section 18(1)(b)(v): added (with effect on 1 July 2007), on 19 December 2007, by [section 35(1)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 18(1)(b)(v): amended, on 2 June 2016, by [section 211](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516269) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 18(2): amended (with effect on 1 July 2007), on 19 December 2007, by [section 35(2)](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107221) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
 
 </details>
@@ -1537,13 +1541,20 @@ The Commissioner must send to every person who is subject to an involuntary tran
 
 This subpart applies when, because of a mistake,—
 
-- (a) this Act has been applied to a person to whom, as a matter of law, this Act does not apply because the person fails to meet the requirements of [section 6](#DLM378821):
-- (b) the automatic enrolment rules have been applied to a person to whom, as a matter of law, those rules do not apply because the person fails to meet the requirements for the rules to apply:
-- (c) the rule allowing opt-in, in [section 33](#DLM378872), has been applied to a person to whom, as a matter of law, that rule does not apply because the person fails to meet the requirement of section 33(a).
+- (a) this Act has been applied to a person who does not meet the requirements of [section 6](#DLM378821):
+- (b) the automatic enrolment rules have been applied to a person who, at the time, does not meet the requirements of—
+  - (i) 1 or more of [section 10(a), (b), and (c)(ii)](#DLM378830):
+  - (ii) [section 10(c)(i)](#DLM378830):
+- (c) the rule in [section 33](#DLM378872) allowing opt-in has been applied to a person who, at the time, does not meet the requirements of section 33(a):
+- (d) the rule in [section 34](#DLM378873) allowing opt-in has been applied to a person who, at the time, does not meet the requirements of [section 10(c)(i)](#DLM378830).
 
 <details><summary>Amendment history</summary>
 
 - Section 59A: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59A(a): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59A(b): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59A(c): replaced, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59A(d): inserted, on 2 June 2016, by [section 212](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516270) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -1553,18 +1564,25 @@ This subpart applies when, because of a mistake,—
 
 (1) As soon as practicable after anyone discovers the mistake, they must notify the Commissioner or the relevant KiwiSaver scheme provider.
 
-(2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, or the requirement of [section 33(a)](#DLM378872), for a period—
+(2) The person described in [section 59A](#DLM1144698) is treated as a person who meets the requirements of [section 6](#DLM378821), the requirements for the application of the automatic enrolment rules, the age requirement for the application of the opt-in rule in [section 34](#DLM378873), or the requirement of [section 33(a)](#DLM378872), for a period—
 
 - (a) starting on the earliest day on which this Act applies, the automatic enrolment rules, or the rule allowing opt-in were applied to the person because of the mistake described in [section 59A](#DLM1144698); and
-- (b) ending on the earlier of—
+- (b) for a person referred to in [section 59A(a), (b)(i), (c), and (d)](#DLM379028), ending on the earlier of—
   - (i) 3 months after the mistake is discovered by the person’s KiwiSaver scheme provider:
   - (ii) 3 months after the mistake is notified to the provider by the Commissioner or another person:
-  - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner.
+  - (iii) the day the provider pays the amount of the member's accumulation, less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner; and
+- (c) for a person referred to in [section 59A(b)(ii)](#DLM1144698), ending on the earlier of—
+  - (i) the day the person reaches 19 years of age; and
+  - (ii) the day the provider pays the amount of the member’s accumulation less the amount that was transferred from an Australian complying superannuation scheme for the person to the Commissioner.
 
 <details><summary>Amendment history</summary>
 
 - Section 59B: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59B(2): amended, on 2 June 2016, by [section 213(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59B(2)(b): amended, on 2 June 2016, by [section 213(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59B(2)(b)(iii): amended, on 2 June 2016, by [section 213(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59B(2)(b)(iii): amended, on 1 July 2013, by [section 183](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546438) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
+- Section 59B(2)(c): inserted, on 2 June 2016, by [section 213(4)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516271) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -1575,12 +1593,15 @@ This subpart applies when, because of a mistake,—
 (1) This section applies if, during the period of initial back-dated validation under [section 59B](#DLM1144699), the person described in [section 59A](#DLM1144698)—
 
 - (a) is a person to whom this Act has been applied because of a mistake described in [section 59A(a)](#DLM1144698), and they meet the requirements of [section 6](#DLM378821) or become a person who meets the requirements of section 6:
-- (b) is a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)](#DLM1144698), and—
+- (b) is a person to whom the automatic enrolment rules were applied because of the mistake described in [section 59A(b)(i)](#DLM1144698), and—
   - (i) they meet the requirements of [section 6](#DLM378821) or become a person who meets the requirements of section 6; and
   - (ii) they are less than the New Zealand superannuation qualification age; and
   - (iii) they do not opt out.
 
-(2) The person is treated as a person in relation to whom no mistake described in [section 59A](#DLM1144698) was made, and, at that time, met the requirements of [section 6](#DLM378821) or the requirements of the automatic enrolment rules.
+(2) The person is treated as a person—
+
+- (a) in relation to whom no mistake described in [section 59A(a) and (b)(i)](#DLM1144698) was made; and
+- (b) who, at the time, met the requirements of [section 6](#DLM378821) or the requirements of the automatic enrolment rules described in [section 59A(b)(i)](#DLM1144698).
 
 (3) The Commissioner must notify the provider that this section applies.
 
@@ -1589,14 +1610,63 @@ This subpart applies when, because of a mistake,—
 <details><summary>Amendment history</summary>
 
 - Section 59C: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59C(1)(b): amended, on 2 June 2016, by [section 214(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516272) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59C(2): replaced, on 2 June 2016, by [section 214(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516272) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
+
+<a id="DLM6866927"></a>
+
+#### 59CB Confirmed back-dated validation for those under 18 years at time of enrolment or opt-in
+
+(1) This section applies when—
+
+- (a) the automatic enrolment rules were applied to a person because of the mistake described in [section 59A(b)(ii)](#DLM1144698):
+- (b) the opt-in rule in [section 34](#DLM378873) was applied to a person because of the mistake described in [section 59A(d)](#DLM1144698).
+
+(2) This section does not apply to—
+
+- (a) a person aged 16 years or under if all guardians of the person have contracted directly with a provider in the person’s name:
+- (b) a person aged 16 years or over but less than 18 years if the person and a guardian of the person have contracted directly with a provider:
+- (c) a person aged 18 years who—
+  - (i) has contracted directly with a provider:
+  - (ii) has opted in under [section 34](#DLM378873):
+  - (iii) has chosen an investment product in a default KiwiSaver scheme or transferred their funds under [section 55](#DLM379011) to another scheme.
+
+(3) The person may,—
+
+- (a) if they are aged 15 years or under, opt out with consent from a guardian:
+- (b) if they are aged 16 years or over but less than 19 years, opt out.
+
+(4) The person opts out under subsection (3) by notifying the Commissioner.
+
+(5) If the person opts out under subsection (3), the Commissioner must notify the provider and the person’s employer.
+
+(6) The person’s employer must stop making deductions from the person’s salary or wages, with effect on the next payment of salary or wages that the employer calculates after the date on which the employer receives the notice referred to in subsection (5).
+
+(7) The employer may refund any deduction to the person, rather than pay it to the Commissioner.
+
+(8) If the person does not opt out under subsection (3) before the day on which they reach the age of 19 years, the person is treated as a person—
+
+- (a) in relation to whom no mistake described in [section 59A(b)(ii) or 59A(d)](#DLM1144698) was made; and
+- (b) who, at the time, met the requirements of the automatic enrolment rules or the age requirement for the application of the opt-in rule in [section 34](#DLM378873).
+
+(9) If the person does not opt out under subsection (3), the relevant provider does not pay the member’s accumulation for the person to the Commissioner.
+
+<details><summary>Amendment history</summary>
+
+- Section 59CB: inserted, on 2 June 2016, by [section 215](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516273) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
 <a id="DLM1145301"></a>
 
-#### 59D What happens when initial back-dated validation ends, with no confirmed back-dated validation?
+#### 59D No confirmed backdated validation
 
-(1) This section applies when the period of initial back-dated validation under [section 59B](#DLM1144699) ends, and confirmed back-dated validation under [section 59C](#DLM1145300) has not occurred.
+(1) This section applies when—
+
+- (a) in relation to a person described in [section 59C(1)(a) or (b)(i)](#DLM1145300), confirmed backdated validation under section 59C does not occur in the period of initial back-dated validation under [section 59B](#DLM1144699):
+- (b) in relation to a person described in [section 59CB(1)](#DLM6866927), the person opts out under section 59CB(3).
 
 (2) The relevant provider must immediately—
 
@@ -1632,6 +1702,8 @@ This subpart applies when, because of a mistake,—
 <details><summary>Amendment history</summary>
 
 - Section 59D: inserted (with effect on 1 July 2007), on 19 December 2007, by [section 47](../2007/110-taxation-kiwisaver-act-2007.md#DLM1107235) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Section 59D heading: amended, on 2 June 2016, by [section 216(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516275) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 59D(1): replaced, on 2 June 2016, by [section 216(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516275) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 59D(2)(a)(i): amended, on 1 July 2013, by [section 184(1)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)(b): replaced, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 59D(2)(c): inserted, on 1 July 2013, by [section 184(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546439) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
@@ -5316,9 +5388,13 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 #### 217 Giving of notices by and to Commissioner
 
-(1) [Section 14](../1994/166-tax-administration-act-1994.md#DLM350156) of the Tax Administration Act 1994 applies when this Act requires the Commissioner to give a notice to a person.
+[Sections 14 to 14G](../1994/166-tax-administration-act-1994.md#DLM350156) of the Tax Administration Act 1994 apply when this Act requires either the Commissioner to give a notice to a person, or a person to give a notice to the Commissioner.
 
-(2) [Section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994 applies when this Act requires a person to give a notice to the Commissioner.
+<details><summary>Amendment history</summary>
+
+- Section 217: replaced, on 2 June 2016, by [section 217](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516276) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+
+</details>
 
 <a id="DLM379466"></a>
 
@@ -5378,11 +5454,22 @@ For the avoidance of doubt, the Crown or any other person does not perform a fin
 
 #### 220B Information sharing
 
-The Commissioner and a provider may, for the purposes of administering this Act or a KiwiSaver scheme, communicate to each other by electronic means a person's name, address, date of birth, and tax file number.
+(1) The Commissioner and a provider may, for the purposes of administering this Act or a scheme, communicate to each other by electronic means—
+
+- (a) a person’s name, date of birth, and tax file number:
+- (b) a person’s contact information including their address and phone number:
+- (c) information relating to a person’s transfer from a KiwiSaver scheme or complying superannuation fund (an **old scheme**) to a new KiwiSaver scheme (a **new scheme**) including:
+  - (i) the information mentioned in paragraphs (a) and (b):
+  - (ii) the effective date of the transfer:
+  - (iii) details of the new scheme or old scheme such as the scheme’s registered name and number, address, and tax file number:
+  - (iv) the date on which the person first became a member of a KiwiSaver scheme, if the old scheme is a KiwiSaver scheme:
+  - (v) information about claims made under [section 68C](../1994/166-tax-administration-act-1994.md#DLM351856) of the Tax Administration Act 1994 for the person.
+
+(2) Nothing in subsection (1) removes an obligation imposed on a provider under this Act to communicate information.
 
 <details><summary>Amendment history</summary>
 
-- Section 220B: inserted, on 21 December 2010, by [section 178](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123594) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 220B: replaced, on 2 June 2016, by [section 218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516277) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 
 </details>
 
@@ -6640,6 +6727,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 210–218](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516267)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
