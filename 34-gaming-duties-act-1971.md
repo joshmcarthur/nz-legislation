@@ -2,16 +2,16 @@
 title: "Gaming Duties Act 1971"
 work: "act/public/1971/34"
 number: "1971 No 34"
-assent: "1971-10-29"
+assent: "1971-10-28"
 ---
 
 <a id="DLM398477"></a>
 
 # Gaming Duties Act 1971
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1971/34-gaming-duties-act-1971.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1971/34-gaming-duties-act-1971.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1971/34-gaming-duties-act-1971.md) · [Official version](https://www.legislation.govt.nz/act/public/1971/34/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2015
+**Version as at:** 2 June 2016
 
 **Assent:** 29 October 1971
 
@@ -554,6 +554,8 @@ after the expiration of 4 years from the end of the month in which the statement
   - (ii) an amount calculated at the rate of 20% of the wages or salary:
 - (b) the amount of $10 per week.
 
+(4B) Despite subsection (2), for a notice relating to an amount of wages or salary described in subsection (4), the Commissioner may dispense with the requirement to send a copy of the notice to the defaulter if, after making reasonable inquiries, the Commissioner has, or can find, no valid address for the defaulter.
+
 (5) Any person making any deduction pursuant to a notice under this section shall be deemed to have been acting under the authority of the defaulter to whom the notice relates and of all other persons concerned, and is hereby indemnified in respect of such deduction.
 
 (6) The sum deducted from any amount pursuant to a notice under this section shall be deemed to be held in trust for the Crown, and, without prejudice to any other remedies against the person making the deduction or any other person, shall be recoverable in the same manner in all respects as if it were gaming machine duty payable by the person.
@@ -569,6 +571,7 @@ after the expiration of 4 years from the end of the month in which the statement
 - Section 12L(1B): inserted, on 23 October 1997, by [section 120(4)](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412967) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
 - Section 12L(1C): inserted, on 21 December 2010, by [section 185](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123605) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 12L(1D): inserted, on 21 December 2010, by [section 185](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123605) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 12L(4B): inserted, on 2 June 2016, by [section 226](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516293) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 12L(8): repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in respect of all races run, all lotteries drawn, all dutiable games played by means of a gaming machine, and all casino wins arising, on or after 1 April 1997), by [section 11](../1996/61-gaming-duties-amendment-act-1996.md#DLM393700) of the Gaming Duties Amendment Act 1996 (1996 No 61).
 
 </details>
@@ -988,6 +991,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [section 226](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516293)
 
 Gambling Amendment Act 2015 (2015 No 3): [section 129](../2015/3-gambling-amendment-act-2015.md#DLM1170772)
 
