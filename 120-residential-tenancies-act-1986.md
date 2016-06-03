@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2014-04-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2016-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 April 2014
+**Version as at:** 3 June 2016
 
 **Assent:** 17 December 1986
 
@@ -240,6 +240,18 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **Tenancy Officer**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **working day** paragraph (a): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (b): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
+
+</details>
+
+<a id="DLM6866535"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6866582) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 3 June 2016, by [section 5](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681421) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -1696,6 +1708,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
   at any time between 8 o'clock in the morning and 7 o'clock in the evening on any day (after the expiry of the period allowed for the work) specified in a notice given to the tenant not less than 48 hours nor more than 14 days before the intended entry; or
 
+- (ca) for the purpose of complying, or preparing to comply, with any requirements in respect of smoke alarms or insulation imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584) or [138B](#DLM6866586), at any time between 8 o’clock in the morning and 7 o’clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (d) for the purpose of carrying out necessary repairs to or necessary maintenance of, the premises, at any time between 8 o'clock in the morning and 7 o'clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (da) for the purpose of providing services agreed to under the tenancy agreement, but only if the entry complies with any conditions specified in the tenancy agreement; or
 - (e) pursuant to an order of the Tribunal.
@@ -1733,6 +1746,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 
 - Section 48(1)(a): amended, on 1 October 2010, by [section 30(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(2)(c): replaced, on 1 May 1996, by [section 21(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(2)(ca): inserted, on 3 June 2016, by [section 15(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 48(2)(d): amended, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(da): inserted, on 1 October 2010, by [section 30(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(2)(e): inserted, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -2916,6 +2930,7 @@ Residential Tenancies Act 1997 ss 136, 138 (Vic)
 - (a) to show the room to a prospective tenant:
 - (b) to show the room to a prospective buyer or lender, or to a registered valuer, real estate agent, or an expert engaged in appraising or evaluating the boarding house, if the boarding house is to be sold or used as security:
 - (c) where entry to the room is necessary to enable the landlord to fulfil his or her obligations under this Act:
+- (ca) without limiting paragraph (c), to comply, or to prepare to comply, with any requirements in respect of smoke alarms or insulation imposed, or prospectively imposed, on landlords by regulations made under [section 138A](#DLM6866584) or [138B](#DLM6866586):
 - (d) where the landlord has reasonable grounds to believe that a tenant of the room has failed to comply with his or her obligations as a tenant under this Act:
 - (e) the landlord wishes to confirm whether or not a tenant of the room has abandoned the tenancy:
 - (f) the landlord wishes to inspect the room and no entry for that purpose has been made within the last 4 weeks:
@@ -2940,6 +2955,7 @@ Residential Tenancies Act 1997 ss 137, 139 (Vic)
 <details><summary>Amendment history</summary>
 
 - Section 66S: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66S(1)(ca): inserted, on 3 June 2016, by [section 20](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809503) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -5032,6 +5048,56 @@ Despite anything to the contrary in [section 25](../2011/81-criminal-procedure-a
 
 </details>
 
+<a id="DLM6866584"></a>
+
+#### 138A Regulations in respect of smoke alarms
+
+(1) The Governor-General may, by Order in Council, make regulations imposing on landlords or tenants requirements in respect of smoke alarms for the purposes of [section 40(1)(ca)](#DLM95088), [45(1)(ba)](#DLM95099), [66I(1)(ba)](#DLM3283910), or [66K(1)(ca)](#DLM3283912).
+
+(2) Regulations under this section may do the following:
+
+- (a) impose different requirements for different descriptions of landlords or tenants, premises, areas in New Zealand, or other circumstances:
+- (b) impose requirements on all landlords or tenants or requirements that apply only for particular descriptions of landlords or tenants, premises, areas in New Zealand, or other circumstances:
+- (c) impose requirements that are subject to exceptions.
+
+(3) The requirements that may be imposed by regulations under this section include the following (for example):
+
+- (a) requirements that smoke alarms be installed at premises:
+- (b) requirements about the inspection, maintenance, or replacement of smoke alarms that are installed at premises:
+- (c) requirements about the numbers, locations, condition, types, or technical specifications of smoke alarms that are installed at premises and requirements about methods of installation.
+
+(4) However, the requirements that may be imposed on tenants by regulations under this section are limited to requirements in respect of the replacement of worn-out batteries contained in smoke alarms.
+
+<details><summary>Amendment history</summary>
+
+- Section 138A: inserted, on 3 June 2016, by [section 43](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681468) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6866586"></a>
+
+#### 138B Regulations in respect of insulation
+
+(1) The Governor-General may, by Order in Council, make regulations imposing on landlords requirements in respect of insulation for the purposes of [section 45(1)(bb) or (bc)](#DLM95099) or [66I(1)(bb)](#DLM3283910).
+
+(2) Regulations under this section may do the following:
+
+- (a) impose different requirements for different descriptions of landlords, premises, areas in New Zealand, or other circumstances:
+- (b) impose requirements on all landlords or requirements that apply only for particular descriptions of landlords, premises, areas in New Zealand, or other circumstances:
+- (c) impose requirements that are subject to exceptions.
+
+(3) The requirements that may be imposed by regulations under this section include the following (for example):
+
+- (a) requirements that insulation (or any material or other item related to insulation) be installed in connection with ceilings, floors, or walls that are at premises:
+- (b) requirements about the inspection, maintenance, or replacement of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises:
+- (c) requirements about the quantities, locations, condition, types, or technical specifications of insulation (or any material or other item related to insulation) that is installed in connection with ceilings, floors, or walls that are at premises and requirements about methods of installation.
+
+<details><summary>Amendment history</summary>
+
+- Section 138B: inserted, on 3 June 2016, by [section 44(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681470) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
 <a id="DLM96417"></a>
 
 #### 139 Regulations relating to accommodation brokers
@@ -5132,6 +5198,105 @@ Residential Tenancies Act 1978–1981 s 95 (SA)
 (2) The regulations specified in [Schedule 3](#DLM3136608) are hereby revoked.
 
 (3) The enactments specified in [Schedule 4](#DLM3136616) are hereby amended in the manner indicated in that schedule.
+
+<a id="DLM6866582"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM6866535)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 3 June 2016, by [section 45](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681473) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6866596"></a>
+
+## Part 1 Provisions relating to Residential Tenancies Amendment Act 2016
+
+<a id="DLM6866598"></a>
+
+#### 1 Interpretation
+
+In this Part,—
+
+**amendment** means an amendment to this Act made by a provision of the Amendment Act
+
+**Amendment Act** means the [Residential Tenancies Amendment Act 2016](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681403)
+
+**commencement date**, in relation to an amendment, means the date on which the provision of the Amendment Act that makes the amendment comes into force.
+
+<a id="DLM6866800"></a>
+
+#### 2 Existing tenancies, etc
+
+(1) An amendment applies to a tenancy whether the tenancy commences before, on, or after the commencement date.
+
+(2) Without limiting the generality of subclause (1), an amendment made to a provision referred to in [section 90(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991464) of the Residential Tenancies Amendment Act 2010 amends that provision as it applies in accordance with section 90(1) of that Act.
+
+(3) This clause is subject to [clause 3](#DLM6866539).
+
+<a id="DLM6866539"></a>
+
+#### 3 Application of amendments to sections 13A, 15, 16, 16A, and 43 (contents of tenancy agreement, etc)
+
+An amendment made by [section 6](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423), [7](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681424), [8](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681425), [9](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681427), or [13](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681431) of the Amendment Act applies to a tenancy only if the tenancy agreement is made on or after the commencement date.
+
+<a id="DLM6866803"></a>
+
+#### 4 Application of amendment to section 30 (landlord to keep records)
+
+The amendment made by [section 10](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681428) of the Amendment Act does not apply to records in respect of times before the commencement date.
+
+<a id="DLM6866805"></a>
+
+#### 5 Application of amendments to section 54 (Tribunal may declare retaliatory notice of no effect)
+
+An amendment made by [section 16](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681434) of the Amendment Act applies only if the notice terminating the tenancy is given on or after the commencement date.
+
+<a id="DLM6866807"></a>
+
+#### 6 Application of amendments to sections 61, 76, 78, 86, 87, 88, 91, 99, 101, and 114 and new section 91AA (abandonment applications, Tenancy Mediators, etc)
+
+An amendment made by [section 17](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681435), [23](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438), [25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439), [26](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681440), [27](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681441), [28(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442), [29](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681443), [30](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681444), [33](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681449), [34](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681450), or [37](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681453) of the Amendment Act does not apply to proceedings commenced before the Tribunal before the commencement date.
+
+<a id="DLM6866809"></a>
+
+#### 7 Application of amendments to section 108 and Schedule 1A (enforcement of work orders)
+
+An amendment made by [section 35(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681451) or [46(6)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Amendment Act applies only if the work order is made on or after the commencement date.
+
+<a id="DLM6866811"></a>
+
+#### 8 Application of new section 123A (documents to be retained by landlord and produced to chief executive if required)
+
+(1) The amendment made by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Amendment Act applies subject to subclauses (2) and (3) of this clause.
+
+(2) A landlord is not required under section 123A(1)(a) to (d) (as inserted by the amendment) to retain any of the following (or copies of any of the following):
+
+- (a) a tenancy agreement, or a variation or renewal of a tenancy agreement, made before the commencement date:
+- (b) reports of inspections carried out before the commencement date:
+- (c) records of maintenance or repair work carried out before the commencement date:
+- (d) notices given, or letters, emails, or other forms of correspondence sent, before the commencement date.
+
+(3) A notice under section 123A(2) (as inserted by the amendment) may require a landlord to produce to the chief executive any document covered by subclause (2)(b) to (d) of this clause that, at the time the landlord receives the notice, is in the landlord’s possession or under the landlord’s control.
+
+<a id="DLM6866813"></a>
+
+#### 9 Application of amendments to section 133 (Tribunal or chief executive may require terms of tenancy agreement)
+
+(1) The amendment made by [section 41(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681466) of the Amendment Act applies to a tenancy agreement, or a variation or renewal of a tenancy agreement, made before the commencement date only if, at the time the landlord receives the notice under [section 133(1)](#DLM96401), the tenancy agreement or the variation or renewal (or a copy) is in the landlord’s possession or under the landlord’s control.
+
+(2) The amendment made by [section 41(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681466) of the Amendment Act applies only to offences committed on or after the commencement date.
+
+<a id="DLM6866815"></a>
+
+#### 10 Application of amendments to Schedule 1A (amounts for unlawful acts)
+
+(1) The amendments made by [section 46(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Amendment Act in relation to [sections 30(2)](#DLM95067) and [48(4)(b)](#DLM95504) of this Act apply only to unlawful acts that occur on or after the commencement date.
+
+(2) The amendments made by [section 46(3) and (5)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Amendment Act apply only to unlawful acts that occur on or after the commencement date.
 
 <a id="DLM96428"></a>
 
@@ -5482,6 +5647,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Residential Tenancies Amendment Act 2016](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681403) (2016 No 26)
 
 Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97): [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466)
 
