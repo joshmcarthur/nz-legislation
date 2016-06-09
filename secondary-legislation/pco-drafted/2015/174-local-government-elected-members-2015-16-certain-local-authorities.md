@@ -10,9 +10,9 @@ gazetted: "2015-07-09"
 
 # Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/174/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/174-local-government-elected-members-2015-16-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/174/en/2016-06-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2016
+**Version as at:** 9 June 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -1176,6 +1176,16 @@ This determination is deemed to have come into force on 1 July 2015.
 
 |  |
 | --- |
+| **District Plan Review meetings** |
+| $170 per day |
+
+|  |
+| --- |
+| **Conditions (District Plan Review meeting fees)** |
+| Total maximum amount payable for all councillors for period beginning 16 April 2016 and ending 30 June 2016 must not exceed $3,380. |
+
+|  |
+| --- |
 | **Mayoral car** |
 | Full private use |
 
@@ -1668,7 +1678,7 @@ This determination is deemed to have come into force on 1 July 2015.
 |  |
 | --- |
 | **Conditions (District Plan Review meeting fees)** |
-| Total maximum amount payable for all councillors for period beginning 1 July 2015 and ending 30 June 2016 must not exceed $42,133. |
+| Total maximum amount payable for all councillors for period beginning 1 July 2015 and ending 30 June 2016 must not exceed $54,156. |
 
 |  |
 | --- |
@@ -1683,7 +1693,7 @@ This determination is deemed to have come into force on 1 July 2015.
 | --- | --- |
 | Mayor | 113,982 |
 | Deputy Mayor | 45,110 |
-| Standing Committee Chairperson | 45,110 |
+| Standing Committee Chairperson (2) | 45,110 |
 | Councillor | 34,700 |
 
 |  |
@@ -2806,6 +2816,7 @@ This determination is deemed to have come into force on 1 July 2015.
 - Schedule 2 Hamilton City Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Hauraki District Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(e)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Hauraki District Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(f)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
+- Schedule 2 Hurunui District Council: amended (with effect on 16 April 2016), on 9 June 2016, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/130-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination (No 2) 2016 (LI 2016/130).
 - Schedule 2 Hutt City Council: amended (with effect on 23 July 2015), on 19 November 2015, by [clause 5(g)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Hutt City Council: amended (with effect on 23 July 2015), on 19 November 2015, by [clause 5(h)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Hutt City Council: amended (with effect on 23 July 2015), on 19 November 2015, by [clause 5(i)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
@@ -2814,6 +2825,8 @@ This determination is deemed to have come into force on 1 July 2015.
 - Schedule 2 Masterton District Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(l)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Napier City Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(m)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Otorohanga District Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
+- Schedule 2 Palmerston North City Council: amended (with effect on 1 July 2015), on 9 June 2016, by [clause 4(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/130-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination (No 2) 2016 (LI 2016/130).
+- Schedule 2 Porirua City Council: amended (with effect on 15 November 2015), on 9 June 2016, by [clause 4(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/130-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination (No 2) 2016 (LI 2016/130).
 - Schedule 2 Queenstown–Lakes District Council: amended (with effect on 24 February 2016), on 24 March 2016, by [clause 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/69-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2016 (LI 2016/69).
 - Schedule 2 Rangitikei District Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
 - Schedule 2 Rangitikei District Council: amended (with effect on 1 July 2015), on 19 November 2015, by [clause 5(p)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/285-local-government-elected-members-2015-16-certain-local-authorities.md) of the Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015 (LI 2015/285).
@@ -2842,6 +2855,7 @@ A Foulkes,<br>Member.
 
 **Note: The following explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- [Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/130-local-government-elected-members-2015-16-certain-local-authorities.md)
 - Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2016
 - Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015
 
@@ -2865,6 +2879,7 @@ There have been no changes made to the levels and conditions of allowances.
 
 **Note: The preceding explanatory memorandum should be read in conjunction with the explanatory memorandum(s) appended to the:**
 
+- [Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/130-local-government-elected-members-2015-16-certain-local-authorities.md)
 - Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2016
 - Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2015
 
@@ -2887,6 +2902,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination (No 2) 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/130-local-government-elected-members-2015-16-certain-local-authorities.md) (LI 2016/130)
 
 [Local Government Elected Members (2015/16) (Certain Local Authorities) Determination 2015 Amendment Determination 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/69-local-government-elected-members-2015-16-certain-local-authorities.md) (LI 2016/69)
 
