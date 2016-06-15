@@ -9,9 +9,9 @@ assent: "1993-08-10"
 
 # Human Rights Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/82-human-rights-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/82-human-rights-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/82-human-rights-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/82/en/2016-06-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2015
+**Version as at:** 15 June 2016
 
 **Assent:** 10 August 1993
 
@@ -46,7 +46,7 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 - (a) a person who is a Fellow of the New Zealand Society of Actuaries Incorporated; or
 - (b) a person whom the Commission or the Complaints Division, as the case may be, considers to have an equivalent professional qualification
 
-**Chief Commissioner** means the Commissioner appointed as the Chief Human Rights Commissioner under [section 8(1)(a)](#DLM304289)
+**Chief Commissioner** means the Commissioner appointed as the Chief Human Rights Commissioner
 
 **Commission** means the Human Rights Commission continued by [section 4](#DLM304269) and includes the Office of Human Rights Proceedings
 
@@ -70,8 +70,6 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 
 **employment contract** has the meaning given to that term by section 2 of the Employment Contracts Act 1991
 
-**Equal Employment Opportunities Commissioner** means the Commissioner appointed as the Equal Employment Opportunities Commissioner under [section 8(1)(c)](#DLM304289)
-
 **general manager** means the general manager of the Commission appointed by the Chief Commissioner under [section 18](#DLM304420); and includes any acting general manager of the Commission
 
 **Human Rights Review Tribunal** or **Tribunal** means the Tribunal continued by [section 93](#DLM304983)
@@ -81,8 +79,6 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 **Office of Human Rights Proceedings** or **Office** means the office referred to in [section 20](#DLM304429)
 
 **prohibited ground of discrimination** has the meaning given to it by [section 21](#DLM304475)
-
-**Race Relations Commissioner** means the Commissioner appointed as the Race Relations Commissioner under [section 8(1)(b)](#DLM304289)
 
 **relative**, in relation to any person, means any other person who—
 
@@ -106,8 +102,23 @@ An Act to consolidate and amend the Race Relations Act 1971 and the Human Rights
 
 - Section 2: substituted, on 1 January 2002, by [section 3](../2001/96-human-rights-amendment-act-2001.md#DLM121292) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 2(1) **actuary**: inserted, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
+- Section 2(1) **Chief Commissioner**: amended, on 15 June 2016, by [section 5(1)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 2(1) **Commission**: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 2(1) **Equal Employment Opportunities Commissioner**: repealed, on 15 June 2016, by [section 5(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 2(1) **Race Relations Commissioner**: repealed, on 15 June 2016, by [section 5(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097513) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 2(1) **relative** paragraph (a): amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+
+</details>
+
+<a id="DLM6874700"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6874761) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 15 June 2016, by [section 4](../2016/28-human-rights-amendment-act-2016.md#DLM6069201) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
 
@@ -165,13 +176,17 @@ This Act shall bind the Crown.
 (1) The primary functions of the Commission are—
 
 - (a) to advocate and promote respect for, and an understanding and appreciation of, human rights in New Zealand society; and
-- (b) to encourage the maintenance and development of harmonious relations between individuals and among the diverse groups in New Zealand society.
+- (b) to encourage the maintenance and development of harmonious relations between individuals and among the diverse groups in New Zealand society; and
+- (c) to promote racial equality and cultural diversity; and
+- (d) to promote equal employment opportunities (including pay equity); and
+- (e) to promote and protect the full and equal enjoyment of human rights by persons with disabilities.
 
 (2) The Commission has, in order to carry out its primary functions under subsection (1), the following functions:
 
 - (a) to be an advocate for human rights and to promote and protect, by education and publicity, respect for, and observance of, human rights:
 - (b) to encourage and co-ordinate programmes and activities in the field of human rights:
-- (c) to make public statements in relation to any matter affecting human rights, including statements promoting an understanding of, and compliance with, this Act or the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) (for example, statements promoting understanding of measures to ensure equality, of indirect discrimination, or of institutions and procedures under this Act for dealing with complaints of unlawful discrimination):
+- (c) to make public statements in relation to any matter that may affect or infringe human rights (whether or not those human rights are affirmed in New Zealand domestic human rights law or international human rights law), including statements commenting on the position of the Government in relation to that matter:
+- (ca) to make public statements promoting an understanding of, and compliance with, this Act or the [New Zealand Bill of Rights Act 1990](../1990/109-new-zealand-bill-of-rights-act-1990.md#DLM224791) (for example, statements promoting understanding of measures to ensure equality, of indirect discrimination, or of institutions and procedures under this Act for dealing with complaints of unlawful discrimination):
 - (d) to promote by research, education, and discussion a better understanding of the human rights dimensions of the [Treaty of Waitangi](../1975/114-treaty-of-waitangi-act-1975.md#DLM435834) and their relationship with domestic and international human rights law:
 - (e) to prepare and publish, as the Commission considers appropriate, guidelines and voluntary codes of practice for the avoidance of acts or practices that may be inconsistent with, or contrary to, this Act:
 - (f) to receive and invite representations from members of the public on any matter affecting human rights:
@@ -182,10 +197,17 @@ This Act shall bind the Crown.
 - (k) to report to the Prime Minister on—
   - (i) any matter affecting human rights, including the desirability of legislative, administrative, or other action to give better protection to human rights and to ensure better compliance with standards laid down in international instruments on human rights:
   - (ii) the desirability of New Zealand becoming bound by any international instrument on human rights:
-  - (iii) the implications of any proposed legislation (including subordinate legislation) or proposed policy of the Government that the Commission considers may affect human rights:
+  - (iii) *\[Repealed\]*
+- (ka) to report to either or both of the Prime Minister and the Minister responsible on any existing or proposed legislation (including subordinate legislation), administrative provision, or policy of the Government that the Commission considers may affect human rights:
+- (kb) to promote the development of new international instruments on human rights:
+- (kc) to promote and monitor compliance by New Zealand with, and the reporting by New Zealand on, the implementation of international instruments on human rights ratified by New Zealand:
 - (l) to make public statements in relation to any group of persons in, or who may be coming to, New Zealand who are or may be subject to hostility, or who have been or may be brought into contempt, on the basis that that group consists of persons against whom discrimination is unlawful under this Act:
 - (m) to develop a national plan of action, in consultation with interested parties, for the promotion and protection of human rights in New Zealand:
-- (n) *\[Repealed\]*
+- (n) to exercise the following functions in relation to equal employment opportunities:
+  - (i) to evaluate, through the use of benchmarks developed by the Commission, the roles that legislation, guidelines, and voluntary codes of practice play in facilitating and promoting best practice in equal employment opportunities:
+  - (ii) to lead the development of guidelines and voluntary codes of practice to facilitate and promote best practice in equal employment opportunities (including codes that identify related rights and obligations in legislation) in accordance with paragraph (e):
+  - (iii) to monitor and analyse progress in improving equal employment opportunities in New Zealand and to report to the Minister on the results of that monitoring and analysis:
+  - (iv) to liaise with, and complement the work of, any trust or body that has as one of its purposes the promotion of equal employment opportunities:
 - (o) to exercise or perform any other functions, powers, and duties conferred or imposed on it by or under this Act or any other enactment.
 
 (3) The Commission may, in the public interest or in the interests of a person, department, or organisation, publish reports relating generally to the exercise of its functions under this Act or to a particular inquiry by it under this Act, whether or not the matters to be dealt with in a report of that kind have been the subject of a report to the Minister or the Prime Minister.
@@ -196,7 +218,17 @@ This Act shall bind the Crown.
 
 - Section 5: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 5 heading: amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 5(2)(n): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 5(1)(b): amended, on 15 June 2016, by [section 6(1)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(1)(c): inserted, on 15 June 2016, by [section 6(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(1)(d): inserted, on 15 June 2016, by [section 6(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(1)(e): inserted, on 15 June 2016, by [section 6(2)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(c): replaced, on 15 June 2016, by [section 6(3)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(ca): inserted, on 15 June 2016, by [section 6(3)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(k)(iii): repealed, on 15 June 2016, by [section 6(4)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(ka): inserted, on 15 June 2016, by [section 6(5)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(kb): inserted, on 15 June 2016, by [section 6(5)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(kc): inserted, on 15 June 2016, by [section 6(5)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 5(2)(n): inserted, on 15 June 2016, by [section 6(6)](../2016/28-human-rights-amendment-act-2016.md#DLM4097517) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
 
@@ -255,10 +287,16 @@ This Act shall bind the Crown.
 
 (1) The Commission consists of the following Human Rights Commissioners:
 
-- (a) a Commissioner appointed as the Chief Commissioner, whose office is a full-time one:
-- (b) a Commissioner appointed as the Race Relations Commissioner, whose office is also a full-time one:
-- (c) a Commissioner appointed as the Equal Employment Opportunities Commissioner, whose office is also a full-time one:
-- (d) no more than 5 other Commissioners, whose offices are each part-time ones.
+- (a) the Chief Commissioner; and
+- (b) not less than 3 and not more than 4 other Commissioners.
+
+(1A) There must be a Commissioner, other than the Chief Commissioner, appointed to lead the work of the Commission in each of the following priority areas:
+
+- (a) disability rights (the Disability Rights Commissioner):
+- (b) equal employment opportunities (including pay equity) (the Equal Employment Opportunities Commissioner):
+- (c) race relations (the Race Relations Commissioner).
+
+(1B) A Commissioner must lead the work of the Commission in any other priority area that is designated by the Chief Commissioner, and the Chief Commissioner may designate an area of work as a priority area only in accordance with the strategic direction and the general nature of activities determined by the Commission under [section 7(1)](#DLM304284) and after consultation with the Minister and the other Commissioners.
 
 (2) The Commissioners are the board for the purposes of the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
@@ -271,7 +309,9 @@ This Act shall bind the Crown.
 <details><summary>Amendment history</summary>
 
 - Section 8: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 8(1)(c): brought into force, on 1 July 2002, by [section 2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 8(1): replaced, on 15 June 2016, by [section 7](../2016/28-human-rights-amendment-act-2016.md#DLM4097518) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 8(1A): inserted, on 15 June 2016, by [section 7](../2016/28-human-rights-amendment-act-2016.md#DLM4097518) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 8(1B): inserted, on 15 June 2016, by [section 7](../2016/28-human-rights-amendment-act-2016.md#DLM4097518) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 8(2): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 8(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 8(4): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -324,9 +364,9 @@ This Act shall bind the Crown.
 
 (1) *\[Repealed\]*
 
-(2) The Race Relations Commissioner may, at any time, call a special meeting of the Commission.
+(2) *\[Repealed\]*
 
-(3) Subsection (2) applies in addition to [clause 7(2)](../2004/115-crown-entities-act-2004.md#DLM331140) of Schedule 5 of the Crown Entities Act 2004.
+(3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
@@ -344,8 +384,8 @@ This Act shall bind the Crown.
 
 - Section 10: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 10(1): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 10(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 10(3): substituted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 10(2): repealed, on 15 June 2016, by [section 8](../2016/28-human-rights-amendment-act-2016.md#DLM4097519) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 10(3): repealed, on 15 June 2016, by [section 8](../2016/28-human-rights-amendment-act-2016.md#DLM4097519) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 10(4): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(5): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 10(6): repealed, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
@@ -382,7 +422,7 @@ This Act shall bind the Crown.
 
 (1A) Subsection (1) does not limit [section 29](../2004/115-crown-entities-act-2004.md#DLM329955) of the Crown Entities Act 2004.
 
-(2) Nothing in this section limits [section 12](#DLM304406) or [section 13](#DLM304408) or [section 14](#DLM304410).
+(2) Nothing in this section limits [section 12](#DLM304406) or [section 13](#DLM304408).
 
 1977 No 49 s 7(3); 1985 No 23 s 3(1)
 
@@ -390,6 +430,7 @@ This Act shall bind the Crown.
 
 - Section 11: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
 - Section 11(1A): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 11(2): amended, on 15 June 2016, by [section 9](../2016/28-human-rights-amendment-act-2016.md#DLM4097520) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 11(2): amended, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
 </details>
@@ -422,17 +463,17 @@ In recommending a person for appointment as Chief Commissioner, the Minister mus
 
 <a id="DLM304408"></a>
 
-#### 13 Further criteria for appointment of Race Relations Commissioner
+#### 13 Further criteria for appointment of Commissioner appointed to lead Commission work in priority area
 
-In recommending a person for appointment as Race Relations Commissioner, the Minister must have regard not only to the criteria stated in [section 11](#DLM304402) but also to the person's—
+In recommending a person for appointment as a Commissioner appointed to lead the work of the Commission in a priority area under [section 8(1A)](#DLM304289), the Minister must have regard not only to the criteria stated in [section 11](#DLM304402) but also to the person's—
 
-- (a) understanding of current race relations in New Zealand, and of the origins and development of those relations:
-- (b) appreciation of issues or trends in race relations arising in other countries or internationally, and of the relevance of those issues or trends for New Zealand:
+- (a) understanding of the principles and practice of the priority area in question, including its origin and development in New Zealand:
+- (b) appreciation of issues, trends, and developments, in other countries and internationally, affecting the priority area in question, and the relevance of those issues, trends, or developments for New Zealand:
 - (c) ability to perform the functions stated in [section 16](#DLM304415).
 
 <details><summary>Amendment history</summary>
 
-- Section 13: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 13: replaced, on 15 June 2016, by [section 10](../2016/28-human-rights-amendment-act-2016.md#DLM4097521) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
 
@@ -448,18 +489,13 @@ In recommending a person for appointment as Race Relations Commissioner, the Min
 
 #### 14 Further criteria for appointment of Equal Employment Opportunities Commissioner
 
-In recommending a person for appointment as the Equal Employment Opportunities Commissioner, the Minister must have regard not only to the criteria stated in [section 11](#DLM304402) but also to the person's—
-
-- (a) understanding of principles relating to equal employment opportunities:
-- (b) appreciation of issues, trends, and developments in the promotion of equal employment opportunities in other countries and internationally, and the relevance of those issues, trends, or developments in New Zealand:
-- (c) ability to perform the functions stated in [section 17](#DLM304417).
-
 <details><summary>Amendment history</summary>
 
-- Section 14: brought into force, on 1 July 2002, by [section 2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 14: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 14: repealed, on 15 June 2016, by [section 11](../2016/28-human-rights-amendment-act-2016.md#DLM4097523) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 ### Functions of Commissioners
 
@@ -473,44 +509,38 @@ In recommending a person for appointment as the Equal Employment Opportunities C
 
 #### 15 Functions of Chief Commissioner
 
-(1) The Chief Commissioner has the following functions:
+The Chief Commissioner has the following functions:
 
-- (a) to chair the Commission, and lead discussions of the Commission (except when the Commission has discussions on matters of race relations):
+- (a) to chair the Commission, and lead discussions of the Commission except when it is the function of a Commissioner to do so under [section 16(1)(a)](#DLM304415):
 - (b) to ensure that activities undertaken in the performance of the Commission's functions are consistent with the strategic direction and other determinations of the Commission under [section 7](#DLM304284):
-- (c) to allocate spheres of responsibility among the Commissioners, and to determine the extent to which Commissioners engage in activities undertaken in the performance of the Commission's functions (except for those stated in [section 76](#DLM304679)), but in each case only after consultation with the Minister:
-- (d) to act jointly with the Race Relations Commissioner on matters of race relations arising in the course of activities undertaken in the performance of the Commission's functions and to carry out the functions conferred on the Chief Commissioner by [section 16(c) and (d)](#DLM304415):
-- (e) to act jointly with the Equal Employment Opportunities Commissioner on matters concerning equal employment opportunities arising in the course of activities undertaken in the performance of the Commission's functions, and to carry out the functions conferred on the Chief Commissioner by [section 17(g)](#DLM304417):
+- (c) to ensure that the Commission is effective and efficient in carrying out its functions:
+- (d) to ensure that the Commission meets its obligations under the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630), the [Public Finance Act 1989](../1989/44-public-finance-act-1989.md#DLM160808), and the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md):
+- (e) to allocate spheres of responsibility (including responsibility for priority areas designated under [section 8(1B)](#DLM304289)) among the Commissioners, and to determine the extent to which Commissioners engage in activities undertaken in the performance of the Commission's functions (except for those stated in [section 76](#DLM304679)), but in each case only after consultation with the Minister:
 - (f) to supervise and liaise with the general manager on matters of administration in relation to the Commission and on the activities undertaken in the performance of the Commission's functions:
 - (g) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
 
-(2) Subsection (1)(d) and (e) is subject to [section 7(2)](#DLM304284).
-
-1977 No 49 s 7(1)(a), (5)
-
 <details><summary>Amendment history</summary>
 
-- Section 15: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 15(1)(e): brought into force, on 1 July 2002, by [section 2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 15: replaced, on 15 June 2016, by [section 12](../2016/28-human-rights-amendment-act-2016.md#DLM4097524) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
 
 <a id="DLM304415"></a>
 
-#### 16 Functions of Race Relations Commissioner
+#### 16 Additional functions of Commissioner appointed or designated to lead work of Commission in priority areas
 
-The Race Relations Commissioner has the following functions:
+(1) A Commissioner who is appointed or designated to lead the work of the Commission in a priority area under [section 8(1A) or (1B)](#DLM304289) has the following additional functions:
 
-- (a) to lead discussions of the Commission in relation to matters of race relations:
-- (b) to provide advice and leadership on matters of race relations arising in the course of activities undertaken in the performance of the Commission's functions, both when engaging in those activities and otherwise when consulted:
-- (c) to ensure, acting jointly with the Chief Commissioner, that activities undertaken in the performance of the Commission's functions in matters of race relations are consistent with the strategic direction and other determinations of the Commission under [section 7](#DLM304284):
-- (d) to supervise and liaise with the general manager, acting jointly with the Chief Commissioner, on the activities undertaken in the performance of the Commission's functions in matters of race relations:
-- (e) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
+- (a) to lead discussions of the Commission in relation to that priority area of work:
+- (b) to provide advice and leadership on matters in that priority area of work that arise in the course of activities undertaken in the performance of the Commission's functions, both when engaging in those activities and when consulted:
+- (c) to contribute to the public debate on matters in that priority area of work:
+- (d) any other functions or duties conferred or imposed upon him or her by or under this Act or any other enactment.
 
-1971 No 150 s 13; 1977 No 49 s 86
+(2) However, the exercise by a Commissioner of the functions stated in subsection (1) is subject to directions given by the Chief Commissioner in the exercise of his or her responsibilities under [section 15(b), (c), and (d)](#DLM304413).
 
 <details><summary>Amendment history</summary>
 
-- Section 16: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 16: replaced, on 15 June 2016, by [section 13](../2016/28-human-rights-amendment-act-2016.md#DLM4097526) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
 
@@ -518,23 +548,13 @@ The Race Relations Commissioner has the following functions:
 
 #### 17 Functions of Equal Employment Opportunities Commissioner
 
-The Equal Employment Opportunities Commissioner has the following functions:
-
-- (a) to lead discussions of the Commission about equal employment opportunities (including pay equity):
-- (b) to provide advice and leadership on equal employment opportunities arising in the course of activities undertaken in the performance of the Commission's functions, both when engaging in those activities and otherwise when consulted:
-- (c) to evaluate, through the use of benchmarks developed by the Commissioner, the role that legislation, guidelines, and voluntary codes of practice play in facilitating and promoting best practice in equal employment opportunities:
-- (d) to lead development of guidelines and voluntary codes of practice to facilitate and promote best practice in equal employment opportunities (including codes that identify related rights and obligations in legislation), in accordance with [section 5(2)(e)](#DLM304276):
-- (e) to monitor and analyse progress in improving equal employment opportunities in New Zealand, and to report to the Minister on the results of that monitoring and analysis:
-- (f) to liaise with, and complement the work of, any trust or body that has as one of its purposes the promotion of equal employment opportunities (including pay equity):
-- (g) to ensure, acting jointly with the Chief Commissioner, that activities undertaken in the performance of the Commission's functions in matters of equal employment opportunities are consistent with the strategic direction and other determinations of the Commission under [section 7](#DLM304284):
-- (h) any other functions, powers, or duties conferred or imposed on him or her by or under this Act or any other enactment.
-
 <details><summary>Amendment history</summary>
 
-- Section 17: brought into force, on 1 July 2002, by [section 2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 17: substituted, on 1 January 2002, by [section 5](../2001/96-human-rights-amendment-act-2001.md#DLM121843) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 17: repealed, on 15 June 2016, by [section 14](../2016/28-human-rights-amendment-act-2016.md#DLM4097528) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 ### General manager and staff of Commission
 
@@ -2736,7 +2756,7 @@ Proceedings before the Tribunal are to be commenced by the lodging of an applica
 <details><summary>Amendment history</summary>
 
 - Section 92M: inserted, on 1 January 2002, by [section 9](../2001/96-human-rights-amendment-act-2001.md#DLM121897) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 92M(2): amended, on 4 June 2005, by [section 65](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351707) of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
+- Section 92M(2): amended, on 4 June 2005, by section 65 of the Prisoners’ and Victims’ Claims Act 2005 (2005 No 74).
 
 </details>
 
@@ -3779,9 +3799,12 @@ there shall be 2 additional members of the court who shall be persons appointed 
 
 (4) In this section, **specified inquiry** means an inquiry by the Commission under [section 5(2)(h)](#DLM304276) into the contravention or possible contravention by any person of New Zealand law relating to human rights.
 
+(5) For the avoidance of doubt, nothing in this section requires the Commission in the exercise of its inquiry function under [section 5(2)(h)](#DLM304276) to obtain an order under subsection (1).
+
 <details><summary>Amendment history</summary>
 
 - Section 126A: inserted, on 1 January 2002, by [section 31](../2001/96-human-rights-amendment-act-2001.md#DLM122179) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 126A(5): inserted, on 15 June 2016, by [section 15](../2016/28-human-rights-amendment-act-2016.md#DLM4097529) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
 
@@ -4041,22 +4064,22 @@ The Commission must not, in any report or statement made pursuant to this Act, m
 
 <a id="DLM305497"></a>
 
-#### 140 Delegation of powers by certain Commissioners
+#### 140 Delegation of powers by Chief Commissioner
 
-(1) The Chief Human Rights Commissioner or the Race Relations Commissioner may, in writing signed by him or her, delegate to an officer or employee of the Commission any of the Commissioner's functions or powers under this Act, except this power of delegation and the power to make a report under this Act.
+(1) The Chief Human Rights Commissioner may, in writing signed by him or her, delegate to an officer or employee of the Commission any of the Chief Commissioner's functions or powers under this Act, except this power of delegation and the power to make a report under this Act.
 
 (2) A delegation under this section—
 
 - (a) may be made to a specified person or to the holder for the time being of a specified office or to the holders of offices of a specified class; and
-- (b) may be made subject to any restrictions or conditions the Commissioner thinks fit; and
+- (b) may be made subject to any restrictions or conditions the Chief Commissioner thinks fit; and
 - (c) may be made either generally or in relation to any particular case or class of cases; and
 - (d) is revocable at will and, until revoked, continues in force according to its tenor.
 
 (3) If a function or power is delegated under this section, the performance or exercise of the function or power must not be inconsistent with determinations of the Commission under [section 7](#DLM304284).
 
-(4) If a function or power is delegated under this section and the Commissioner by whom it was made ceases to hold office, the delegation continues to have effect as if it were made by his or her successor.
+(4) If a function or power is delegated under this section and the Chief Commissioner by whom it was made ceases to hold office, the delegation continues to have effect as if it were made by his or her successor.
 
-(5) A person purporting to exercise a function or power of a Commissioner by virtue of a delegation under this section must, when required to do so, produce evidence of the person's authority to exercise the power.
+(5) A person purporting to exercise a function or power of the Chief Commissioner by virtue of a delegation under this section must, when required to do so, produce evidence of the person's authority to exercise the power.
 
 (6) [Sections 62 to 72](../2004/115-crown-entities-act-2004.md#DLM329995) of the Crown Entities Act 2004 apply to a delegate under this section as if the delegate were a member and as if the disclosure must be made to the Commission and with other necessary modifications.
 
@@ -4067,6 +4090,12 @@ The Commission must not, in any report or statement made pursuant to this Act, m
 <details><summary>Amendment history</summary>
 
 - Section 140: substituted, on 1 January 2002, by [section 37](../2001/96-human-rights-amendment-act-2001.md#DLM122188) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 140 heading: amended, on 15 June 2016, by [section 16(1)](../2016/28-human-rights-amendment-act-2016.md#DLM4097530) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 140(1): amended, on 15 June 2016, by [section 16(2)(a)](../2016/28-human-rights-amendment-act-2016.md#DLM4097530) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 140(1): amended, on 15 June 2016, by [section 16(2)(b)](../2016/28-human-rights-amendment-act-2016.md#DLM4097530) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 140(2)(b): amended, on 15 June 2016, by [section 16(3)](../2016/28-human-rights-amendment-act-2016.md#DLM4097530) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 140(4): amended, on 15 June 2016, by [section 16(4)](../2016/28-human-rights-amendment-act-2016.md#DLM4097530) of the Human Rights Amendment Act 2016 (2016 No 28).
+- Section 140(5): amended, on 15 June 2016, by [section 16(5)](../2016/28-human-rights-amendment-act-2016.md#DLM4097530) of the Human Rights Amendment Act 2016 (2016 No 28).
 - Section 140(6): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 140(7): added, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 
@@ -4088,16 +4117,13 @@ The Commission must not, in any report or statement made pursuant to this Act, m
 
 #### 141A Certain acts not to be questioned
 
-(1) No action of the Chief Commissioner or the Race Relations Commissioner that is required by this Act to be undertaken jointly with the other may be questioned in any proceedings on the ground that it was not undertaken jointly.
-
-(2) No action of the Chief Commissioner or the Equal Employment Opportunities Commissioner that is required by this Act to be undertaken jointly with the other may be questioned in any proceedings on the ground that it was not undertaken jointly.
-
 <details><summary>Amendment history</summary>
 
-- Section 141A: inserted, on 1 January 2002, by [section 38](../2001/96-human-rights-amendment-act-2001.md#DLM122191) of the Human Rights Amendment Act 2001 (2001 No 96).
-- Section 141A(2): brought into force, on 1 July 2002, by [section 2(2)](../2001/96-human-rights-amendment-act-2001.md#DLM121289) of the Human Rights Amendment Act 2001 (2001 No 96).
+- Section 141A: repealed (but continuing to apply, as if had not been repealed, in relation to action undertaken before its repeal), on 15 June 2016, by [section 17(1)](../2016/28-human-rights-amendment-act-2016.md#DLM4097531) of the Human Rights Amendment Act 2016 (2016 No 28).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM305704"></a>
 
@@ -4554,6 +4580,40 @@ No act or omission that occurred before 1 January 2002 is capable of being in br
 - Section 153(4): repealed, on 1 January 2002, by [section 42(2)](../2001/96-human-rights-amendment-act-2001.md#DLM122516) of the Human Rights Amendment Act 2001 (2001 No 96).
 
 </details>
+
+<a id="DLM6874761"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM6874700)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 15 June 2016, by [section 18](../2016/28-human-rights-amendment-act-2016.md#DLM6069203) of the Human Rights Amendment Act 2016 (2016 No 28).
+
+</details>
+
+### Human Rights Amendment Act 2016: transitional provisions
+
+<a id="DLM6874763"></a>
+
+#### 1 Human Rights Amendment Act 2016: transitional provisions
+
+(1) The provisions in subclauses (2) to (5) are transitional provisions for the [Human Rights Amendment Act 2016](../2016/28-human-rights-amendment-act-2016.md#DLM4097502) (the **Amendment Act**).
+
+(2) On the commencement of the Amendment Act (**commencement**),—
+
+- (a) the Commissioner who immediately before commencement was the Equal Employment Opportunities Commissioner is the Commissioner appointed, as required by [section 8(1A)(b)](#DLM304289) of this Act, to lead the work of the Commission in the priority area of equal employment opportunities (including pay equity); and
+- (b) the Commissioner who immediately before commencement was the Race Relations Commissioner is the Commissioner appointed, as required by [section 8(1A)(c)](#DLM304289) of this Act, to lead the work of the Commission in the priority area of race relations.
+
+(3) The requirement in [section 8(1)(b)](#DLM304289) of this Act that there must not be more than 4 other Commissioners does not affect the appointment of Commissioners holding office on the commencement of the Amendment Act and any such Commissioner continues to hold office until the end of his or her term or until he or she ceases to hold office under [section 45](../2004/115-crown-entities-act-2004.md#DLM329972) of the Crown Entities Act 2004.
+
+(4) The requirement in [section 8(1)(b)](#DLM304289) of this Act that there must not be more than 4 other Commissioners—
+
+- (a) does not apply to the exercise of the power to appoint the first person to lead the work of the Commission in the priority area of disability rights; but
+- (b) does apply to any reappointment of the first person appointed, or any extension of his or her appointment.
+
+(5) A reference in any instrument, document, or notice to the Equal Employment Opportunities Commissioner or the Race Relations Commissioner must be read as a reference, respectively, to the person leading the work of the Commission in the priority area of equal employment opportunities (including pay equity) or the person leading the work of the Commission in the priority area of race relations, as the case may be.
 
 <a id="DLM305766"></a>
 
@@ -5045,6 +5105,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Human Rights Amendment Act 2016](../2016/28-human-rights-amendment-act-2016.md#DLM4097502) (2016 No 28)
+
 Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 3](../2015/63-harmful-digital-communications-act-2015.md#DLM5711878)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
@@ -5067,7 +5129,7 @@ Evidence Act 2006 (2006 No 69): [section 216](../2006/69-evidence-act-2006.md#DL
 
 Insolvency Act 2006 (2006 No 55): [section 445](../2006/55-insolvency-act-2006.md#DLM387857)
 
-Prisoners' and Victims' Claims Act 2005 (2005 No 74): [section 65](../2005/74-prisoners-and-victims-claims-act-2005.md#DLM351707)
+Prisoners' and Victims' Claims Act 2005 (2005 No 74): section 65
 
 New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42): [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494)
 
