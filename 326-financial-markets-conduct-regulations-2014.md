@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-06-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 June 2016
+**Version as at:** 30 June 2016
 
 Jerry Mateparae, Governor-General
 
@@ -2798,12 +2798,49 @@ For the purpose of [section 175(1)(b)](../../../act/public/2013/69-financial-mar
 
 <a id="DLM6293290"></a>
 
-#### 106 Circumstance in which restrictions on acquisitions by restricted schemes of in-house assets do not apply
+#### 106 Restriction on acquisitions of in-house assets does not apply to public securities
 
 [Section 176](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702204) of the Act does not apply to an acquisition of a new in-house asset if—
 
 - (a) the asset is a public security; and
 - (b) the public security is acquired in the ordinary course of business of the restricted scheme.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106 heading: replaced, on 30 June 2016, by [regulation 4](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848093) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
+
+<a id="DLM6889521"></a>
+
+#### 106A Restriction on acquisitions of in-house assets does not apply to restricted schemes that invest in certain unregistered schemes
+
+(1) [Section 176](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702204) of the Act does not apply to an investment in an unregistered scheme that is made by a restricted scheme if—
+
+- (a) the requirements of [section 173(4)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091175) of the Act are met in relation to the transaction or series of transactions by which the investment is made; and
+- (b) the unregistered scheme is a trust that is used for the purpose of facilitating investment and reporting for registered schemes; and
+- (c) the manager of the unregistered scheme is an investment business (as defined in [clause 37](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092469) of Schedule 1 of the Act); and
+- (d) the manager of the unregistered scheme has in place ongoing arrangements that can reasonably be expected to ensure that, in exercising any powers or performing any duties as a manager, it exercises the care, diligence, and skill that a prudent person engaged in the business of managing a registered scheme would exercise in the same circumstances; and
+- (e) the manager of the unregistered scheme has in place ongoing arrangements that can reasonably be expected to ensure that [section 174](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091176) of the Act applies to the relevant transactions or all related party benefits to be given under those transactions.
+
+(2) For the purposes of subclause (1)(e),—
+
+**related party benefit**, in relation to the unregistered scheme,—
+
+- (a) is a benefit—
+  - (i) that either is given out of scheme property of the unregistered scheme or creates an exposure to loss for scheme property of the unregistered scheme; and
+  - (ii) that is given to, or received by, a related party of the unregistered scheme; but
+- (b) does not include fees or expenses that are paid or reimbursed to the manager in accordance with the governing document of the unregistered scheme
+
+**relevant transactions** means transactions entered into for or on behalf of the unregistered scheme that provide for 1 or more related party benefits to be given (as defined in this subclause).
+
+(3) Any term or expression that is defined in [section 172](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091171) or [176(3)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702204) of the Act and used, but not defined, in this regulation has the same meaning as in those provisions.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 106A: inserted, on 30 June 2016, by [regulation 5](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848058) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
 
 <a id="DLM6293291"></a>
 
@@ -6693,6 +6730,35 @@ During the transitional period, in [section 474(1)(a)](../../../act/public/2013/
 - (c) the definition of **non-KiwiSaver scheme** in [regulation 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/287-social-security-income-and-cash-assets-exemptions-regulations-2011.md) of the Social Security (Income and Cash Assets Exemptions) Regulations 2011 must be treated as including a reference to a pre-transition superannuation scheme:
 - (d) paragraph (a) of the definition of **specified non-KiwiSaver scheme** or **scheme** in [regulation 10(1D)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/183-social-security-long-term-residential-care-regulations-2005.md) of the Social Security (Long-term Residential Care) Regulations 2005 must be treated as including a reference to a pre-transition superannuation scheme:
 - (e) the definition of **non-KiwiSaver scheme** in [regulation 8B(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/334-social-security-temporary-additional-support-regulations-2005.md) of the Social Security (Temporary Additional Support) Regulations 2005 must be treated as including a reference to a pre-transition superannuation scheme.
+
+<a id="DLM6889533"></a>
+
+#### 30A Certain superannuation schemes may elect to be treated as registered
+
+(1) This clause applies to a scheme and to the interests in the scheme if—
+
+- (a) the scheme is a superannuation scheme of the kind referred to in [clause 35](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702421) of Schedule 4 of the Act; and
+- (b) on or before 1 December 2016, the manager of the scheme elects for this clause to apply to the scheme in accordance with subclause (2); and
+- (c) immediately before the specified date, the scheme is neither registered as a registered scheme under the Act nor approved as a Schedule 3 scheme.
+
+(2) A manager elects for this clause to apply to a scheme by notifying the FMA and the Registrar of the specified date at least 20 working days before that date.
+
+(3) In this clause, **specified date**, in relation to a scheme, is the date on and after which this clause will apply to the scheme.
+
+(4) The specified date must be a date that is on or before 1 December 2016.
+
+(5) On and after the specified date, [clauses 20](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702400) and [22 to 32](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702402) of Schedule 4 of the Act apply with all necessary modifications to the scheme and interests in the scheme as if—
+
+- (a) [Part 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702371) of that schedule applied to those interests; and
+- (b) the specified date were the effective date for those interests.
+
+(6) [Clause 35](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702421) of Schedule 4 of the Act ceases to apply on the specified date.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 30A: inserted, on 30 June 2016, by [regulation 8](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848075) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
 
 <a id="DLM6681801"></a>
 
@@ -13957,22 +14023,36 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 #### 27 Application
 
-(1) [Clause 28](#DLM6294648) applies to a person (**A**) who offers financial products to another person (**B**) in reliance upon [clause 21(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
+(1) [Clause 28](#DLM6293118) applies to a person (**A**) who offers managed investment products to another person (**B**) in reliance upon [clause 21(a) or (c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
 
 (2) *See* [clause 44](#DLM6294681), which prescribes PIE call fund units, PIE term fund units, and bank notice products that are specified units as category 2 products of a kind prescribed for the purposes of [clause 21(c)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 27(1): replaced, on 30 June 2016, by [regulation 9(2)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
+
 <a id="DLM6294648"></a>
 
-#### 28 Governance requirements for PIE call fund units, PIE term fund units, and bank notice products that are specified units
+#### 28 Governance requirements for certain managed investment products
 
-(1) The following requirements must be complied with in respect of the managed investment scheme to which the financial products relate:
+(1) The following requirements must be complied with in respect of the managed investment scheme to which the managed investment products relate:
 
 - (a) the governing document of the scheme must comply with [sections 135 to 137](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091126) of the Act (applied as if the scheme were a registered scheme):
 - (b) the governing document of the scheme must contain terms that impose the requirements contained in [sections 143](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091135), [144](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091136), and [146](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091139) of the Act (applied as if the scheme were a registered scheme):
 - (c) the scheme must have a licensed supervisor designated or appointed under the governing document whose licence covers supervision of managed investment schemes:
 - (d) the manager and the supervisor of the scheme must not be the same or associated persons.
 
-(2) Subclause (1) does not apply if the managed investment scheme to which the financial products relate is a unit trust to which the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) continues to apply under [Schedule 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Act or these regulations.
+(2) Subclause (1) does not apply if the managed investment scheme to which the managed investment products relate is a unit trust to which the [Unit Trusts Act 1960](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1960/99-unit-trusts-act-1960.md) continues to apply under [Schedule 4](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702346) of the Act or these regulations.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 28 heading: amended, on 30 June 2016, by [regulation 9(3)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+- Schedule 8 clause 28(1): amended, on 30 June 2016, by [regulation 9(4)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+- Schedule 8 clause 28(2): amended, on 30 June 2016, by [regulation 9(4)](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848049) of the Financial Markets Conduct Amendment Regulations 2016 (LI 2016/118).
+
+</details>
 
 ### Exclusion for the Crown, etc
 
@@ -18194,6 +18274,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct Amendment Regulations 2016](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848085) (LI 2016/118)
 
 [Financial Markets Conduct Amendment Regulations 2015](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649715) (LI 2015/276)
 
