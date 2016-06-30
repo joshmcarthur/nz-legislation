@@ -9,9 +9,9 @@ assent: "2004-08-24"
 
 # Building Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/72-building-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/72-building-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/72-building-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/72/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 30 June 2016
 
 **Assent:** 24 August 2004
 
@@ -11302,9 +11302,14 @@ Building work in connection with a porch or a veranda that—
 
 Building work in connection with a carport that—
 
-- (a) is on or attached to an existing building; and
-- (b) is on the ground level of the building; and
-- (c) does not exceed 20 square metres in floor area.
+- (a) is on the ground level; and
+- (b) does not exceed 20 square metres in floor area.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 18: replaced, on 30 June 2016, by [clause 3](../../../secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md#DLM6846701) of the Building (Exempt Building Work) Order 2016 (LI 2016/108).
+
+</details>
 
 <a id="DLM5770985"></a>
 
@@ -12284,6 +12289,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Building (Exempt Building Work) Order 2016](../../../secondary-legislation/pco-drafted/2016/108-building-exempt-building-work-order-2016.md#DLM6845795) (LI 2016/108)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
