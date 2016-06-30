@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 30 June 2016
 
 **Assent:** 21 November 2004
 
@@ -763,6 +763,24 @@ The declarations required by [section 23(5)(a)](#DLM317431) are statutory declar
 <details><summary>Amendment history</summary>
 
 - Section 29(2)(e): amended, on 1 July 2005, by [section 3](../2005/5-care-of-children-amendment-act-2005.md#DLM334765) of the Care of Children Amendment Act 2005 (2005 No 5).
+
+</details>
+
+<a id="DLM6889800"></a>
+
+#### 29A Revocation of appointment as guardian
+
+(1) The court may, on application, revoke the appointment under [section 27](#DLM317444) of a person as a guardian of a child or young person if—
+
+- (a) the person is a permanent caregiver (as defined in [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) of the Children, Young Persons, and Their Families Act 1989) who is not a special guardian (as defined in that Act); and
+- (b) the application is made at the same time as an application referred to in [section 110A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6892419) of that Act; and
+- (c) a guardianship order under [section 110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) of that Act, and a special guardianship order under [section 113A](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM6890569) of that Act, are made.
+
+(2) If the court revokes an appointment under this section, it must discharge, under [section 56](#DLM317622), the associated parenting order under [section 48](#DLM317610) that confers on the person the role of providing day-to-day care for the child and any associated parenting order that provides for any specified person to have contact with the child.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 30 June 2016, by [section 43(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110589) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -4727,6 +4745,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41): [section 43](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110589)
 
 [Care of Children Amendment Act (No 2) 2013](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM4896268) (2013 No 74)
 
