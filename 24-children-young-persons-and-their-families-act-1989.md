@@ -9,9 +9,9 @@ assent: "1989-05-27"
 
 # Children, Young Persons, and Their Families Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/24-children-young-persons-and-their-families-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/24/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2016
+**Version as at:** 30 June 2016
 
 **Assent:** 27 May 1989
 
@@ -136,6 +136,13 @@ An Act to reform the law relating to children and young persons who are in need 
 
 **parent**, in relation to a child, includes a step-parent of the child, but only if the step-parent shares responsibility for the day-to-day care of the child with a parent of the child
 
+**permanent caregiver**, in relation to a child or young person, means—
+
+- (a) a special guardian; or
+- (b) a person—
+  - (i) appointed as a guardian of the child or young person under [section 27](../2004/90-care-of-children-act-2004.md#DLM317444) of the Care of Children Act 2004, where that appointment was made in substitution for an order under [section 78](#DLM150069), [101](#DLM150420), or [110](#DLM150441) of this Act, or for an agreement under [section 140](#DLM151026) of this Act; and
+  - (ii) who has the day-to-day care of the child or young person pursuant to a parenting order made under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004 or because there is no other guardian who has the day-to-day care of the child or young person
+
 **psychiatric hospital** means a hospital within the meaning of the [Mental Health (Compulsory Assessment and Treatment) Act 1992](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262175)
 
 **psychologist** means a health practitioner who is, or is deemed to be, registered with the Psychologists Board continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of psychology
@@ -153,6 +160,10 @@ An Act to reform the law relating to children and young persons who are in need 
 **secure care**, in relation to a child or young person in a residence established under [section 364](#DLM154320), means containment in that residence within a locked room or enclosure with visible physical barriers
 
 **social worker** means a person employed under [Part 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 in the department as a social worker
+
+**special guardian** means a guardian of a child or young person appointed under [section 110](#DLM150441) who is appointed as a special guardian under [section 113A](#DLM6890569)
+
+**subsequent child** means a child, born or unborn, who has a parent who is a person described in [section 18B](#DLM6889619)
 
 **traffic offence** means—
 
@@ -221,6 +232,7 @@ but nothing in this subsection shall—
 - Section 2(1) **Minister**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **near relative**: amended, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **parent**: replaced, on 26 April 2005, by [section 7](../2005/3-relationships-statutory-references-act-2005.md#DLM333795) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Section 2(1) **permanent caregiver**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **psychiatric hospital**: replaced, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **psychologist**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 2(1) **purely indictable offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
@@ -233,6 +245,8 @@ but nothing in this subsection shall—
 - Section 2(1) **Social Welfare District** or **District**: repealed, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 2(1) **social worker**: replaced, on 1 April 1990, by [section 35(1)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Transitional Provisions) Act 1990 (1990 No 26).
 - Section 2(1) **social worker**: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 2(1) **special guardian**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 2(1) **subsequent child**: inserted, on 30 June 2016, by [section 4](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110510) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 2(1) **summary offence**: repealed, on 1 July 2013, by [section 4](../2011/83-children-young-persons-and-their-families-amendment-act-no-2-2011.md#DLM4057507) of the Children, Young Persons, and Their Families Amendment Act (No 2) 2011 (2011 No 83).
 - Section 2(1) **traffic offence**: replaced, on 23 July 2011, by [section 4](../2011/33-children-young-persons-and-their-families-amendment-act-2011.md#DLM3555808) of the Children, Young Persons, and Their Families Amendment Act 2011 (2011 No 33).
 - Section 2(1) **traffic offence** paragraph (a): amended, on 1 August 2012, by [section 94](../2012/1-road-user-charges-act-2012.md#DLM3395080) of the Road User Charges Act 2012 (2012 No 1).
@@ -561,6 +575,7 @@ Every medical practitioner who carries out a medical examination of any child or
 
 - (a) the child or young person is being, or is likely to be, harmed (whether physically or emotionally or sexually), ill-treated, abused, or seriously deprived; or
 - (b) the child's or young person's development or physical or mental or emotional well-being is being, or is likely to be, impaired or neglected, and that impairment or neglect is, or is likely to be, serious and avoidable; or
+- (ba) the child is a subsequent child of a parent to whom [section 18A](#DLM6889643) applies, and the parent has not demonstrated to the satisfaction of a social worker (under section 18A) or the court (under [section 18C](#DLM6889625)) that he or she meets the requirements of section 18A(3); or
 - (c) serious differences exist between the child or young person and the parents or guardians or other persons having the care of the child or young person to such an extent that the physical or mental or emotional well-being of the child or young person is being seriously impaired; or
 - (d) the child or young person has behaved, or is behaving, in a manner that—
   - (i) is, or is likely to be, harmful to the physical or mental or emotional well-being of the child or young person or to others; and
@@ -585,6 +600,7 @@ Every medical practitioner who carries out a medical examination of any child or
 
 <details><summary>Amendment history</summary>
 
+- Section 14(1)(ba): inserted, on 30 June 2016, by [section 7](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110523) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 14(2)(c): replaced, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 
 </details>
@@ -654,7 +670,7 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 
 #### 18 Referral of care or protection cases to care and protection co-ordinator or youth justice co-ordinator by social workers or constables
 
-(1) Where any social worker or constable believes, after inquiry, that any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(e)](#DLM149457)), that social worker or constable shall forthwith report the matter to a care and protection co-ordinator, who shall convene a family group conference in accordance with [section 20](#DLM149478).
+(1) Where any social worker or constable believes, after inquiry, that any child or young person is in need of care or protection (other than on the ground specified in [section 14(1)(ba) or (e)](#DLM149457)), that social worker or constable shall forthwith report the matter to a care and protection co-ordinator, who shall convene a family group conference in accordance with [section 20](#DLM149478).
 
 (2) Where any social worker suspects that any child is in need of care or protection on the ground specified in [section 14(1)(e)](#DLM149457), that social worker may refer the matter to the appropriate enforcement agency.
 
@@ -663,7 +679,118 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 <details><summary>Amendment history</summary>
 
 - Section 18 heading: amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+- Section 18(1): amended, on 30 June 2016, by [section 8](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110524) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 18(1): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
+
+</details>
+
+<a id="DLM6889643"></a>
+
+#### 18A Assessment of parent of subsequent child
+
+(1) This section applies to a person who—
+
+- (a) is a person described in [section 18B](#DLM6889619); and
+- (b) is the parent of a subsequent child; and
+- (c) has, or is likely to have, the care or custody of the subsequent child; and
+- (d) is not a person to whom subsection (7) applies.
+
+(2) If a social worker believes on reasonable grounds that a person is a person to whom this section applies, the social worker must, after informing the person (where practicable) that he or she is to be assessed under this section, assess whether the person meets the requirements of subsection (3) in respect of the subsequent child.
+
+(3) A person meets the requirements of this subsection if,—
+
+- (a) in a case where the parent’s own act or omission led to him or her being a person described in [section 18B](#DLM6889619), the parent is unlikely to inflict on the subsequent child the kind of harm that led to the parent being so described; or
+- (b) in any other case, the parent is unlikely to allow the kind of harm that led to the parent being a person described in [section 18B](#DLM6889619) to be inflicted on the subsequent child.
+
+(4) Following the assessment,—
+
+- (a) if subsection (5) applies, the social worker must apply for a declaration under [section 67](#DLM150051) that the subsequent child is in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457); or
+- (b) in any other case, the social worker must decide not to apply as described in paragraph (a), and must instead apply under [section 18C](#DLM6889625) for confirmation of the decision not to apply under [section 67](#DLM150051).
+
+(5) The social worker must apply as described in subsection (4)(a) if the social worker is not satisfied that the person, following assessment under this section, has demonstrated that he or she meets the requirements of subsection (3).
+
+(6) No family group conference need be held before any application referred to in subsection (4) is made to the court, and nothing in [section 70](#DLM150054) applies.
+
+(7) This subsection applies to the parent of a subsequent child if, since he or she last became a person described in [section 18B](#DLM6889619),—
+
+- (a) the parent has been assessed under this section by a social worker in relation to a subsequent child and, following that assessment,—
+  - (i) the court has confirmed, under [section 18C](#DLM6889625), a decision made under subsection (4)(b); or
+  - (ii) the social worker applied for a declaration under [section 67](#DLM150051) that the child was in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457), but the application was refused on the ground that the court was satisfied that the parent had demonstrated that he or she met the requirements of subsection (3); or
+- (b) the parent was, before this section came into force, subject to an investigation carried out by a social worker under [section 17](#DLM149470) in relation to a child who would, at that time, have fallen within the definition of a subsequent child, and the social worker did not at that time form the belief that the child was in need of care or protection on a ground in [section 14(1)(a) or (b)](#DLM149457).
+
+<details><summary>Amendment history</summary>
+
+- Section 18A: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6889619"></a>
+
+#### 18B Person described in this section
+
+(1) A person described in this section is a person—
+
+- (a) who has been convicted under the [Crimes Act 1961](../1961/43-crimes-act-1961.md#DLM327381) of the murder, manslaughter, or infanticide of a child or young person who was in his or her care or custody at the time of the child’s or young person’s death; or
+- (b) who has had the care of a child or young person removed from him or her on the basis described in subsection (2)(a) and (b) and, in accordance with subsection (2)(c), there is no realistic prospect that the child or young person will be returned to the person’s care.
+
+(2) Subsection (1)(b) applies, in relation to a child or young person removed from the care of a person, if—
+
+- (a) the court has declared under [section 67](#DLM150051), or a family group conference has agreed, that the child or young person is in need of care or protection on a ground in [section 14(1)(a) or (b)](#DLM149457); and
+- (b) the court has made an order under [section 101](#DLM150420) (not being an order to which [section 102](#DLM150423) applies) or [110](#DLM150441) of this Act, or under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of the Care of Children Act 2004; and
+- (c) the court has determined (whether at the time of the order referred to in paragraph (b) or subsequently), or, as the case requires, the family group conference has agreed, that there is no realistic prospect that the child or young person will be returned to the person’s care.
+
+(3) If a person is a person described in this section on more than 1 of the grounds listed in subsection (1), the references in [section 18A(3)](#DLM6889643) to the kind of harm that led a person to being a person described in this section is taken to be a reference to any or all of those kinds of harm.
+
+<details><summary>Amendment history</summary>
+
+- Section 18B: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6889625"></a>
+
+#### 18C Confirmation of decision not to apply for declaration under section 67
+
+(1) An application under this section for confirmation of a decision under [section 18A(4)(b)](#DLM6889643) relating to the parent of a subsequent child must include—
+
+- (a) information showing that the person is a person to whom [section 18A](#DLM6889643) applies; and
+- (b) an affidavit, signed by the social worker, setting out the circumstances of the application and the reasons for the social worker’s belief that the parent meets the requirements of [section 18A(3)](#DLM6889643).
+
+(2) The application must be served in accordance with [section 152(1)](#DLM151060) as if it were an application for a declaration under [section 67](#DLM150051).
+
+(3) When considering the application, the court may (but need not) give any person an opportunity to be heard on the application and, if it does, may appoint a barrister or solicitor (under [section 159](#DLM151084)) to represent the subsequent child.
+
+(4) After considering the application, the court may,—
+
+- (a) if subsection (5) applies, confirm the social worker’s decision under [section 18A(4)(b)](#DLM6889643) not to apply for a declaration under [section 67](#DLM150051); or
+- (b) decline to confirm the social worker’s decision under [section 18A(4)(b)](#DLM6889643), in which case [section 18D](#DLM6889654) applies; or
+- (c) dismiss the application on the ground that it does not relate to a person to whom [section 18A](#DLM6889643) applies; or
+- (d) adjourn the hearing and require the social worker to—
+  - (i) provide such information as the court specifies, within the period specified by the court; or
+  - (ii) reconsider all or any aspect of the assessment and report to the court within a period specified by the court.
+
+(5) The court may confirm the decision of a social worker under [section 18A(4)(b)](#DLM6889643) only if it is satisfied, on the basis of the written material before it (and, if the court has heard any person under subsection (3), any other material heard), that the parent in respect of whom the application is made has demonstrated that he or she meets the requirements of section 18A(3).
+
+(6) Except as provided in this section, nothing in Part 3 applies in respect of an application for, or a decision of a court on, confirmation of a decision made under [section 18A(4)(b)](#DLM6889643).
+
+<details><summary>Amendment history</summary>
+
+- Section 18C: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6889654"></a>
+
+#### 18D Court declining to confirm decision
+
+If, under [section 18C(4)(b)](#DLM6889625), the court declines to confirm a social worker’s decision under [section 18A(4)(b)](#DLM6889643), the court must give written reasons for its decision, and the application for confirmation—
+
+- (a) must be treated as an application for a declaration under [section 67](#DLM150051) made by the chief executive on the ground in [section 14(1)(ba)](#DLM149457), as if leave of the court had been granted under [section 68(c)](#DLM150052); and
+- (b) must be served and heard in accordance with [Part 3](#DLM151052) and the rules of court, except that, although [section 70](#DLM150054) does not apply, if a family group conference is convened pursuant to [section 72(3)](#DLM150060), the chief executive (or his or her representative) is entitled to attend the conference as if he or she were entitled to do so under [section 22(1)(a) to (h)](#DLM149480).
+
+<details><summary>Amendment history</summary>
+
+- Section 18D: inserted, on 30 June 2016, by [section 9](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110525) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -676,7 +803,7 @@ unless it is impracticable or undesirable to do so, inform the person who made t
 - (a) after inquiry, any body or organisation (including a government department or other agency of the Crown, or a local authority) concerned with the welfare of children and young persons; or
 - (b) in any proceedings, any court—
 
-believes that any child or young person is in need of care or protection on 1 or more of the grounds specified in [section 14(1)](#DLM149457), that body, organisation, or court may refer the matter to a care and protection co-ordinator.
+believes that any child or young person is in need of care or protection on 1 or more of the grounds specified in [section 14(1)](#DLM149457) (other than on the ground specified in section 14(1)(ba)), that body, organisation, or court may refer the matter to a care and protection co-ordinator.
 
 (1A) Every referral pursuant to subsection (1) shall be accompanied by—
 
@@ -708,6 +835,7 @@ believes that any child or young person is in need of care or protection on 1 or
 
 <details><summary>Amendment history</summary>
 
+- Section 19(1): amended, on 30 June 2016, by [section 10](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110530) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 19(1): amended, on 8 January 1995, by [section 7(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 19(1A): inserted, on 8 January 1995, by [section 7(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 19(4): inserted, on 8 January 1995, by [section 7(3)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM343899) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -761,11 +889,14 @@ Every care and protection co-ordinator shall, before convening any family group 
 
 (2) No person to whom paragraph (c) or paragraph (d) or paragraph (e) or paragraph (f) or paragraph (h) of subsection (1) applies is entitled to be present at any family group conference during any discussions or deliberations held among the members of the family, whanau, or family group of the child or young person in respect of whom the conference is held, unless those members request any such person to be present.
 
+(3) If a family group conference is reconvened to review a decision, recommendation, or plan, every person who, at the time of the reconvened conference, is a person to whom subsection (1) applies is entitled to attend the conference.
+
 <details><summary>Amendment history</summary>
 
 - Section 22(1)(d): amended, on 1 October 2008, pursuant to [section 116(a)(ii)](../2008/72-policing-act-2008.md#DLM1102349) of the Policing Act 2008 (2008 No 72).
 - Section 22(1)(g): replaced, on 3 June 1998, by section 8 of the Guardianship Amendment Act 1998 (1998 No 48).
 - Section 22(1)(g): amended, on 1 July 2005, by [section 151](../2004/90-care-of-children-act-2004.md#DLM317988) of the Care of Children Act 2004 (2004 No 90).
+- Section 22(3): inserted, on 30 June 2016, by [section 11](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110532) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -773,9 +904,16 @@ Every care and protection co-ordinator shall, before convening any family group 
 
 #### 23 Care and protection co-ordinator to ensure that relevant information and advice made available to family group conference
 
-(1) Every care and protection co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ensure that all information and advice required by the conference to carry out its functions are made available to the conference.
+(1) Every care and protection co-ordinator who convenes a family group conference under this Part shall take all reasonable steps to ensure that all information and advice that the co-ordinator considers are required by the conference to carry out its functions (including information and advice relating to the health and education needs of every child or young person in respect of whom the conference is convened) are made available to the conference.
 
 (2) Subject to [section 22](#DLM149480), where it is appropriate for any person (including a member of a care and protection resource panel) to attend a family group conference for the purpose of conveying to that conference any information or advice required by the conference to carry out its functions, that person may attend that conference for that purpose, but may otherwise attend the conference only with the agreement of the conference.
+
+<details><summary>Amendment history</summary>
+
+- Section 23(1): amended, on 30 June 2016, by [section 12(a)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110533) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 23(1): amended, on 30 June 2016, by [section 12(b)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110533) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM149484"></a>
 
@@ -835,6 +973,26 @@ The functions of a family group conference convened under this Part are as follo
 (2) In making such decisions and recommendations and formulating such plans, the conference shall have regard to the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454).
 
 (3) Every care and protection co-ordinator who convenes a family group conference shall cause to be made a written record of the details of the decisions and recommendations made, and the plans formulated, by that conference pursuant to this section.
+
+<a id="DLM6891609"></a>
+
+#### 29A Content of plan
+
+(1) Every plan of which a written record is prepared under [section 29(3)](#DLM149489) must, without limitation,—
+
+- (a) specify, contain, or state all the matters listed in [section 130(1)](#DLM151007) (except as provided in section 130(2)); and
+- (b) specify a date by which the plan must be reviewed.
+
+(2) The review date referred to in subsection (1)(b) must be,—
+
+- (a) if the plan relates to a child under the age of 7 years, within 6 months after the date on which the plan comes into effect in accordance with [section 30](#DLM149490); or
+- (b) in any other case, within 12 months after that date.
+
+<details><summary>Amendment history</summary>
+
+- Section 29A: inserted, on 30 June 2016, by [section 13](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110534) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM149490"></a>
 
@@ -931,13 +1089,14 @@ the care and protection co-ordinator who convened the conference—
 
 #### 34 Chief executive to give effect to decisions, recommendations, and plans of family group conference
 
-(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan to which the agreement of a social worker is not secured under [section 30](#DLM149490)), and, unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
+(1) The chief executive shall consider every decision, recommendation, or plan that is made or formulated by a family group conference pursuant to this Part (other than a decision, recommendation, or plan to which the agreement of a social worker is not secured under [section 30](#DLM149490)), and, unless the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
 
 (2) The chief executive may, from time to time, make such grants or provide such financial assistance as may be necessary to give effect to any decision, recommendation, or plan made or formulated by a family group conference pursuant to this Part.
 
 <details><summary>Amendment history</summary>
 
 - Section 34 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 34(1): amended, on 30 June 2016, by [section 14](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110536) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 34(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 34(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
@@ -953,15 +1112,49 @@ Where—
 - (b) agreement to that decision, recommendation, or plan has been secured under [section 30](#DLM149490); and
 - (c) the implementation of that decision, recommendation, or plan involves any action on the part of the Police,—
 
-unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454) to do so, it is the duty of the Police to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
+unless the Police consider that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440), [6](#DLM149441), and [13](#DLM149454) to do so, it is the duty of the Police to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
+
+<details><summary>Amendment history</summary>
+
+- Section 35: amended, on 30 June 2016, by [section 15](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110537) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM149498"></a>
 
-#### 36 Family group conference may reconvene to review its decisions, recommendations, and plans
+#### 36 Family group conference to reconvene to review its decisions, recommendations, and plans
 
-(1) Where any decision, recommendation, or plan is made or formulated by a family group conference pursuant to this Part, the care and protection co-ordinator who convened that conference may from time to time, at that co-ordinator's own motion or at the request of at least 2 members of that conference, reconvene that conference for the purpose of reviewing that decision, recommendation, or plan.
+(1) For the purpose of reviewing a decision, recommendation, or plan made or formulated by a family group conference, the care and protection co-ordinator who convened the conference—
+
+- (a) must (subject to subsection (1A)) reconvene the conference on or before the review date (if any) specified in the plan; and
+- (b) must reconvene the conference if required to do so, in accordance with subsection (1B), by a social worker; and
+- (c) must reconvene the conference if required to do so, in accordance with subsection (1B), by an iwi social service, a cultural social service, or a child and family support service, but only if that service—
+  - (i) was the body or organisation that referred the relevant child or young person to a care and protection co-ordinator under [section 19](#DLM149473); or
+  - (ii) is a body or organisation directly involved in the implementation of the decision, recommendation, or plan to be considered; and
+- (d) may reconvene the conference, at any time, at the co-ordinator's own motion or at the request of at least 2 members of the conference that made or formulated the decision, recommendation, or plan under review.
+
+(1A) Subsection (1)(a) does not apply if—
+
+- (a) the care and protection co-ordinator, after consulting the social worker, is of the view that no further action under the plan is required; or
+- (b) before the review date, a court makes any of the following orders in respect of the child or young person to whom the plan relates:
+  - (i) a services order under [section 86](#DLM150089):
+  - (ii) a support order under [section 91](#DLM150402):
+  - (iii) a custody order (other than an interim order) under [section 101](#DLM150420):
+  - (iv) a guardianship order under [section 110](#DLM150441) that appoints any person as the sole guardian of the child or young person:
+  - (v) a special guardianship order under [section 113A](#DLM6890569).
+
+(1B) A social worker, or a service referred to in subsection (1)(c), may require a care and protection co-ordinator to reconvene a family group conference under subsection (1)(b) or (c) only if the social worker or service is satisfied that there has been a change of circumstances such that the decision, recommendation, or plan no longer adequately addresses the needs of the child or young person to whom it relates.
 
 (2) [Sections 20 to 35](#DLM149478) shall apply, with all necessary modifications, with respect to every family group conference reconvened under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 36 heading: amended, on 30 June 2016, by [section 16(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 36(1): replaced, on 30 June 2016, by [section 16(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 36(1A): inserted, on 30 June 2016, by [section 16(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 36(1B): inserted, on 30 June 2016, by [section 16(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110538) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM149499"></a>
 
@@ -1514,9 +1707,17 @@ A social worker or constable to whom a document is produced for inspection under
 
 #### 67 Grounds for declaration that child or young person is in need of care or protection
 
-A court may, on application, where it is satisfied on any of the grounds specified in [section 14(1)](#DLM149457) that a child or young person is in need of care or protection, make a declaration that the child or young person is in need of care or protection.
+(1) A court may, on application, where it is satisfied on any of the grounds specified in [section 14(1)](#DLM149457) that a child or young person is in need of care or protection, make a declaration that the child or young person is in need of care or protection.
+
+(2) However, on an application under [section 18A(4)(a)](#DLM6889643) or [18D](#DLM6889654) in relation to a person to whom section 18A applies, if the court is satisfied that the subsequent child is in need of care or protection on the ground in [section 14(1)(ba)](#DLM149457), it must make the declaration unless it is satisfied that the parent has demonstrated that he or she meets the requirements of section 18A(3).
 
 1974 No 72 s 27(2); 1977 No 126 s 7(1)
+
+<details><summary>Amendment history</summary>
+
+- Section 67(2): inserted, on 30 June 2016, by [section 17](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110540) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM150052"></a>
 
@@ -1925,6 +2126,26 @@ Where an application is made to the court for a declaration under [section 67](#
 
 </details>
 
+<a id="DLM6892445"></a>
+
+#### 86B No services orders in respect of permanent caregivers
+
+(1) Despite [sections 86](#DLM150089) and [86A](#DLM150092), a court must not make a services order or an interim services order under either of those sections in respect of—
+
+- (a) a person who is, or is to be made, a permanent caregiver of a child or young person; or
+- (b) a child or young person who is, or is to be, in the care of a permanent caregiver.
+
+(2) If a services order or an interim services order in respect of a permanent caregiver, or in respect of a child or young person in the care of a permanent caregiver, is in force on the date on which this section comes into force,—
+
+- (a) on and from that date, [sections 134 to 137](#DLM151012) have no effect so far as they relate to the order; and
+- (b) the order ceases to have effect on the date on which it is next due for review.
+
+<details><summary>Amendment history</summary>
+
+- Section 86B: inserted, on 30 June 2016, by [section 18](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110542) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
 ### Restraining orders
 
 <a id="DLM150095"></a>
@@ -2010,6 +2231,20 @@ Where the court makes an order under [section 87](#DLM150095) or [section 88](#D
 #### 92 Interim support orders
 
 Where an application is made to the court for a declaration under [section 67](#DLM150051) in relation to a child or young person, the court may, on application by the applicant, or a barrister or solicitor representing the child or young person, or of its own motion, make such an order as it is empowered to make under [section 91](#DLM150402) pending the determination of the application.
+
+<a id="DLM6892447"></a>
+
+#### 92A Restriction on support orders where there is permanent caregiver
+
+(1) A court must not make a support order or an interim support order under [section 91](#DLM150402) or [92](#DLM150405) of a kind referred to in subsection (2) in respect of a child or young person who is, or who is to be, in the care of a permanent caregiver.
+
+(2) The kind of order that must not be made is an order directing the chief executive or any other person or organisation to provide financial or other assistance that could be provided by the chief executive under [section 388](#DLM154521) or [388A](#DLM6891628), whether or not that assistance is actually provided.
+
+<details><summary>Amendment history</summary>
+
+- Section 92A: inserted, on 30 June 2016, by [section 19](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110544) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM150406"></a>
 
@@ -2283,9 +2518,15 @@ Where the court makes an order under [section 101](#DLM150420) placing a child o
 Where—
 
 - (a) the court makes an order under [section 101](#DLM150420) placing a child or young person in the custody of any person; and
-- (b) the court has not made an order under [section 121](#DLM150478) granting any person access to the child or young person,—
+- (b) the court has not made an order under [section 113B(1)(b)](#DLM6892417) or [section 121](#DLM150478) granting any person access to the child or young person,—
 
 the person in whose custody the child or young person is placed shall, subject to any order of any court, have the sole authority to decide whether, and on what terms and conditions (if any), any person is to have access to the child or young person.
+
+<details><summary>Amendment history</summary>
+
+- Section 107(b): amended, on 30 June 2016, by [section 20](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110547) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM150437"></a>
 
@@ -2319,7 +2560,7 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 
 #### 110 Guardianship orders
 
-(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to any child or young person, it may make an order appointing any of the following persons to be a guardian of the child or young person:
+(1) Where the court makes a declaration under [section 67](#DLM150051) in relation to any child or young person, or on an application referred to in [section 110A](#DLM6892419), it may make an order appointing any of the following persons to be a guardian of the child or young person:
 
 - (a) the chief executive:
 - (b) an iwi social service:
@@ -2327,20 +2568,45 @@ Where an order made under [section 101](#DLM150420) placing a child or young per
 - (d) the director of a child and family support service:
 - (e) any other person.
 
-(2) Subject to subsection (3), where the court makes an order under subsection (1) appointing any person to be a guardian of a child or young person, the court shall appoint that person to be—
+(2) A guardian appointed under subsection (1) must be appointed as—
 
 - (a) the sole guardian of the child or young person; or
 - (b) a guardian of the child or young person in addition to any other guardian.
 
-(3) The court shall not make an order under subsection (1) appointing the director of a child and family support service as the sole guardian of a child or young person.
+(3) The director of a child and family support service may not be appointed as the sole guardian of a child or young person.
 
-1974 No 72 s 31(1)(d)(i); 1983 No 129 s 7(1)
+(4) If a person who is appointed as a sole or additional guardian of a child or young person under this section is a natural person, the court may also make an order under [section 113A](#DLM6890569) appointing the person as a special guardian of the child or young person (including when the order under this section is made at a hearing under [section 127](#DLM150495)).
 
 <details><summary>Amendment history</summary>
 
-- Section 110(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 110(1)(b): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 110(1)(c): replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 110: replaced, on 30 June 2016, by [section 21](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110548) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6892419"></a>
+
+#### 110A Application for change of guardianship order
+
+(1) If a person is, in relation to a child or young person, a permanent caregiver who is not a special guardian, the person may, with the leave of the court, make a combined application for a guardianship order under [section 110](#DLM150441) and a special guardianship order under [section 113A](#DLM6890569).
+
+(2) Leave of the court may be given only if the court is satisfied that—
+
+- (a) the application is made with the intention of replacing a guardianship order made under [section 27](../2004/90-care-of-children-act-2004.md#DLM317444) of the Care of Children Act 2004 and all associated parenting orders under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of that Act with the guardianship orders referred to in subsection (1); and
+- (b) the person has exercised all mechanisms available under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232) to resolve disputes with any parent or other guardian of the child or young person that relate to the circumstances referred to in subsection (4)(a).
+
+(3) An application under this section must be treated as if it were an application under [section 125](#DLM150486) for the variation or discharge of an order made under [Part 2](#DLM149452), and, for that purpose, must be served and heard in accordance with [Part 3](#DLM151052) (with any necessary modifications).
+
+(4) On an application under this section, the court may make the orders applied for only if—
+
+- (a) the court is satisfied that—
+  - (i) the person has been unable to effectively exercise his or her guardianship responsibilities or responsibilities to provide day-to-day care to the child or young person under the orders made under the [Care of Children Act 2004](../2004/90-care-of-children-act-2004.md#DLM317232); and
+  - (ii) that inability is due to the conduct of the parents or other guardians of the child or young person, and that conduct forms a pattern of behaviour; and
+  - (iii) the child's or young person's welfare is being threatened or seriously disturbed as a result; and
+- (b) following an application under [section 29A](../2004/90-care-of-children-act-2004.md#DLM6889800) of the Care of Children Act 2004, the court will at the same time revoke both the person's appointment as a guardian under that Act and any associated parenting orders under [section 48](../2004/90-care-of-children-act-2004.md#DLM317610) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 110A: inserted, on 30 June 2016, by [section 21](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110548) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -2383,6 +2649,70 @@ Where the court makes an order under [section 110](#DLM150441) appointing the ch
 
 - Section 113: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 113: amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+
+</details>
+
+<a id="DLM6890569"></a>
+
+#### 113A Special guardianship orders
+
+(1) The court may make an order under this section appointing a person referred to in [section 110(4)](#DLM150441) as a special guardian of a child or young person only if—
+
+- (a) the appointment is made for the purpose of providing the child or young person with a long-term, safe, nurturing, stable, and secure environment that enhances his or her interests; and
+- (b) either—
+  - (i) the child or young person has no other guardian; or
+  - (ii) the special guardian either replaces, or is additional to, an existing guardian of the child or young person.
+
+(2) For the purposes of this section and [section 113B](#DLM6892417), **existing guardian** means any person (other than a special guardian) who is a guardian of the child or young person, or who would be a guardian of the child or young person if the court had not made a guardianship order under [section 110](#DLM150441).
+
+<details><summary>Amendment history</summary>
+
+- Section 113A: inserted, on 30 June 2016, by [section 22](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110551) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6892417"></a>
+
+#### 113B Effect of special guardianship order
+
+(1) Where a special guardianship order is made in respect of a child or young person, then, whether the special guardian is a sole or additional guardian and despite anything in this section,—
+
+- (a) the special guardian has custody of the child or young person, and—
+  - (i) no order under [section 101](#DLM150420) may be made in respect of the child or young person; but
+  - (ii) [section 114(2)(b) and (c)](#DLM150451) applies as if the special guardian were a sole guardian; and
+- (b) the order must specify the access and other rights (not being custody or guardianship rights), including any terms and conditions that apply to those rights, of each existing guardian in relation to the child or young person.
+
+(2) Where a special guardianship order specifies the access and other rights of any existing guardian,—
+
+- (a) no existing guardian may apply for an order under [section 121(2)(c) or (d)](#DLM150478) concerning his or her access or other rights in relation to the child or young person, but any other parent or person may apply for orders under that section in relation to the child or young person, as if the special guardian were a sole guardian; and
+- (b) [section 122](#DLM150481) applies to any access rights specified in the order as if those access rights had been granted by an order made under [section 121](#DLM150478).
+
+(3) If a person who is appointed as the sole guardian of a child or young person is also appointed as a special guardian, the provisions of this Act relating to sole guardians apply, except that—
+
+- (a) [sections 134](#DLM151012) and [135](#DLM151015) (about reviewing plans) do not apply to the court plan that was prepared for the purposes of [section 128](#DLM151000); and
+- (b) despite [section 117(1)(a)](#DLM150460), the order ceases to have effect when the child or young person attains the age of 18 years or sooner marries or enters into a civil union.
+
+(4) If a person who is appointed as an additional guardian of a child or young person is also appointed as a special guardian,—
+
+- (a) the order must set out which guardianship rights (which may include those set out in [section 16(2)](../2004/90-care-of-children-act-2004.md#DLM317414) of the Care of Children Act 2004) are to be held exclusively by the special guardian and which are to be shared between the existing guardian and the special guardian; and
+- (b) the order must require that the existing guardian is informed of any decisions made by the special guardian in the exercise of any guardianship rights held exclusively by the special guardian; and
+- (c) the provisions of this Act relating to additional guardians apply, except as follows:
+  - (i) no existing guardian may apply under [section 115](#DLM150456) in respect of any guardianship rights held exclusively by the special guardian; and
+  - (ii) [sections 134](#DLM151012) and [135](#DLM151015) (about reviewing plans) do not apply to the court plan that was prepared for the purposes of [section 128](#DLM151000); and
+  - (iii) despite [section 117(1)(a)](#DLM150460), the order ceases to have effect when the child or young person attains the age of 18 years or sooner marries or enters into a civil union.
+
+(5) Every special guardianship order must require that, if the child or young person to whom the order applies begins to live with anyone other than the special guardian on more than a temporary basis, the special guardian must,—
+
+- (a) if the child or young person, immediately before the guardianship order was made, was in the custody of the chief executive or a natural person, advise a social worker; or
+- (b) if the child or young person, immediately before the guardianship order was made, was in the custody of an iwi social service, cultural social service, or the director of a child and family support service, advise that service or director, as appropriate.
+
+(6) The obligation on the chief executive imposed by [section 7(2)(e)](#DLM149444) does not apply in respect of a child or young person in respect of whom a special guardianship order is made.
+
+(7) If a child or young person has more than 1 existing guardian, or more than 1 special guardian, this section and any other applicable sections must be applied with all necessary modifications to each existing guardian and each special guardian.
+
+<details><summary>Amendment history</summary>
+
+- Section 113B: inserted, on 30 June 2016, by [section 22](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110551) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -2630,7 +2960,18 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 - (e) any restraining order or interim restraining order made under [section 87](#DLM150095) or [section 88](#DLM150097):
 - (f) any custody order or interim custody order made under [section 101](#DLM150420):
 - (g) any guardianship order made under [section 110](#DLM150441):
+- (ga) any special guardianship order made under [section 113A](#DLM6890569) (but only with leave, as required by subsection (1A)):
 - (h) any order made under [section 121](#DLM150478) granting access to, or conferring rights in respect of, any child or young person.
+
+(1A) Leave of the court must be obtained before an application is made for the variation or discharge of a special guardianship order made under [section 113A](#DLM6890569), unless—
+
+- (a) the application is made by the chief executive, a social worker, an iwi social service, a cultural social service, or the director of a child and family support service; or
+- (b) all parties to the proposed application agree to the making of the application.
+
+(1B) Leave may be given for the purpose of subsection (1A) only if—
+
+- (a) in the case of an application for discharge, there has been a significant change in the circumstances of the child or young person to whom the order relates; and
+- (b) in the case of an application for variation, there has been a significant change in the circumstances of the child or young person to whom the order relates, or in the circumstances of his or her parents or any guardian.
 
 (2) Any 1 or more of the persons specified in section [126](#DLM150489) may, subject to that section, apply to the court for the variation, suspension, or discharge of any support order or interim support order made under [section 91](#DLM150402) or [section 92](#DLM150405), or for the variation, suspension, or cancellation of any condition of any such order.
 
@@ -2640,6 +2981,9 @@ For the purpose of executing any warrant issued under [section 122](#DLM150481),
 
 - Section 125(1)(a): amended, on 8 January 1995, by [section 16(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 125(1)(d): replaced, on 8 January 1995, by [section 16(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344608) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 125(1)(ga): inserted, on 30 June 2016, by [section 23(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 125(1A): inserted, on 30 June 2016, by [section 23(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 125(1B): inserted, on 30 June 2016, by [section 23(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110556) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -2740,7 +3084,8 @@ The following persons may make an application under [section 125](#DLM150486) in
 - (a) a services order under [section 86](#DLM150089):
 - (b) a support order under [section 91](#DLM150402) in respect of any child or young person:
 - (c) an order (other than an interim order) under [section 101](#DLM150420) placing any child or young person in the custody of any person:
-- (d) an order under [section 110](#DLM150441) appointing any person as the sole guardian of a child or young person.
+- (d) an order under [section 110](#DLM150441) appointing any person as the sole guardian of a child or young person:
+- (e) a special guardianship order under [section 113A](#DLM6890569).
 
 (3) Where, pursuant to subsection (1), the court is required to obtain a plan in relation to a child or young person, that plan shall be prepared notwithstanding that a plan prepared pursuant to this section is already in force in relation to that child or young person, and on the preparation of that plan any plan already in force in relation to the child or young person shall cease to be in force.
 
@@ -2759,6 +3104,7 @@ the court may treat that plan as a plan obtained by the court pursuant to subsec
 <details><summary>Amendment history</summary>
 
 - Section 128(2)(a): amended, on 8 January 1995, by [section 20(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 128(2)(e): inserted, on 30 June 2016, by [section 24](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110557) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 128(4): inserted, on 8 January 1995, by [section 20(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344612) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 128(4): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 128(4)(e)(i): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
@@ -2817,14 +3163,33 @@ the plan shall be of no effect unless it has been prepared in consultation with 
 
 #### 130 Content of plans
 
-Every plan prepared pursuant to [section 128](#DLM151000) in respect of a child or young person shall—
+(1) Every plan prepared pursuant to [section 128](#DLM151000) in respect of a child or young person shall—
 
 - (a) specify the objectives sought to be achieved for that child or young person, and the period within which those objectives should be achieved:
 - (b) contain details of the services and assistance to be provided for that child or young person and for any parent or guardian or other person having the care of the child or young person:
 - (c) specify the persons or organisations who will provide such services and assistance:
-- (d) state the responsibilities of the child or young person, and of any parent or guardian or other person having the care of the child or young person:
-- (e) state personal objectives for the child or young person, and for any parent or guardian or other person having the care of the child or young person:
+- (d) state the responsibilities and personal objectives of the child or young person:
+- (e) state the responsibilities and personal objectives of any parent, guardian, or other person who, under the plan, will have the care of the child or young person:
+- (ea) set out the following:
+  - (i) the responsibilities and personal objectives of any parent, guardian, or other person who, under the plan, will not have the care of the child or young person, but who had the care of the child or young person previously and wishes to have the child or young person returned to his or her care:
+  - (ii) the steps that each such parent, guardian, or other person must take, or the behavioural changes each must make, before the child or young person can be returned to his or her care:
+  - (iii) the time frames within which those steps or changes must be taken or made:
+  - (iv) the time within which a decision will be made about whether to return the child or young person to the care of any parent, guardian, or other person:
 - (f) contain such other matters relating to the education, employment, recreation, and welfare of the child or young person as are relevant.
+
+(2) A plan need not contain the matters set out in subsection (1)(ea) if the plan is prepared on the basis that there is no realistic possibility that the child or young person will be returned to the care of a parent, guardian, or other person referred to in subsection (1)(ea)(i), or if the plan relates only to a services order under [section 86](#DLM150089) or a support order under [section 91](#DLM150402).
+
+(3) If a plan does not contain the matters set out in subsection (1)(ea), it must, instead, set out the child's or young person's long-term needs and proposals for how those needs will be met (unless the plan relates only to a services order or a support order).
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1)(d): replaced, on 30 June 2016, by [section 25(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 130(1)(e): replaced, on 30 June 2016, by [section 25(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 130(1)(ea): inserted, on 30 June 2016, by [section 25(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 130(2): inserted, on 30 June 2016, by [section 25(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 130(3): inserted, on 30 June 2016, by [section 25(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110559) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM151008"></a>
 
@@ -2900,14 +3265,17 @@ The court may order that the whole or any part of a plan given to any person pur
 - (d) state whether the court should make any other order under this Part in relation to that child or young person, and the reasons for that recommendation:
 - (e) state, in respect of those persons who were required to be given a copy of the plan pursuant to [section 132](#DLM151009), whether each of those persons agrees with the recommendations contained in the report.
 
-(4) On the request of the person required to review a plan under subsection (1), a care and protection co-ordinator may convene a family group conference for the purpose of reviewing the plan.
+(4) On the request of a person who is required to review a plan, for the purpose of reviewing the plan a care and protection co-ordinator—
+
+- (a) must convene a family group conference, unless the plan relates only to a services order under [section 86](#DLM150089); and
+- (b) may convene a family group conference if the plan relates only to a services order.
 
 (5) The provisions of [sections 20 to 36](#DLM149478) shall apply with all necessary modifications with respect to the convening of a family group conference for the purposes of subsection (4).
 
 <details><summary>Amendment history</summary>
 
 - Section 135(1): replaced, on 8 January 1995, by [section 23(1)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 135(4): inserted, on 8 January 1995, by [section 23(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 135(4): replaced, on 30 June 2016, by [section 26](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110560) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 135(5): inserted, on 8 January 1995, by [section 23(2)](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344615) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
 </details>
@@ -3005,18 +3373,25 @@ The provisions of [sections 132](#DLM151009) and [133](#DLM151011) shall apply, 
 
 - (a) with the agreement of the chief executive, place the child or young person in the care of the chief executive for a period of more than 28 days; or
 - (b) with the agreement of an iwi social service or a cultural social service, place the child or young person in the care of that social service for a period of more than 28 days; or
-- (c) with the agreement of the director of a child and family support service, place the child or young person in the care of the director for a period of more than 28 days.
+- (c) with the agreement of the director of a child and family support service, place the child or young person in the care of the director for a period of more than 28 days; or
+- (d) with the agreement of any person referred to in paragraphs (a) to (c) or any other person approved by the chief executive for the purpose of this paragraph, place a young person aged 15 years or more in the care of that person for the purpose of assisting the young person to achieve independence.
 
-(2) No agreement may be made under subsection (1) providing for the placement of any child or young person in the care of any person for any period that exceeds,—
+(2) No agreement may be made under subsection (1)(a) to (c) providing for the placement of any child or young person in the care of any person for any period that exceeds,—
 
 - (a) in the case of a child who is under 7 years of age, 6 months:
 - (b) in the case of any other child or any young person, 12 months.
+
+(3) An agreement made under subsection (1)(d) may be entered into for any period of up to 12 months and may, if approved by a family group conference convened for the purpose, be extended by any further periods of up to 12 months.
 
 <details><summary>Amendment history</summary>
 
 - Section 140: replaced, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 - Section 140 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 140(1)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 140(1)(c): amended, on 30 June 2016, by [section 27(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 140(1)(d): inserted, on 30 June 2016, by [section 27(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 140(2): amended, on 30 June 2016, by [section 27(3)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 140(3): inserted, on 30 June 2016, by [section 27(4)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110561) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -3127,7 +3502,8 @@ unless that child or young person consents in writing to the making of the agree
 (2) A care and protection co-ordinator must convene or reconvene a family group conference for the purpose of considering—
 
 - (a) whether an agreement should be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) in relation to any child or young person:
-- (b) whether an agreement entered into under [section 141](#DLM151029) or [section 142](#DLM151035) should be extended or terminated.
+- (b) whether an agreement entered into under [section 141](#DLM151029) or [section 142](#DLM151035) should be extended or terminated:
+- (c) whether an agreement entered into under [section 140(1)(d)](#DLM151026) for the purpose of assisting a young person to achieve independence should be extended or terminated.
 
 (3) The provisions of [sections 20 to 36](#DLM149478) shall apply with all necessary modifications with respect to the convening or reconvening of a family group conference for the purposes of this section.
 
@@ -3137,6 +3513,7 @@ unless that child or young person consents in writing to the making of the agree
 - Section 145(1)(c): replaced, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 145(1)(d): inserted, on 1 July 2014, by [section 29(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 145(2): amended, on 1 July 2014, by [section 29(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 145(2)(c): inserted, on 30 June 2016, by [section 29(3)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110563) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -3161,14 +3538,16 @@ unless that child or young person consents in writing to the making of the agree
 
 #### 147 Further restrictions on making of agreements
 
-(1) No agreement relating to a child or young person shall be entered into under [section 140](#DLM151026) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service) in any case where that person is not satisfied that a parent or guardian of the child or young person, or a person usually having the care of the child or young person, will resume the care of the child or young person on the termination of the agreement.
+(1) No agreement relating to a child or young person shall be entered into under [section 140(1)(a) to (c)](#DLM151026) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service) in any case where that person is not satisfied that a parent or guardian of the child or young person, or a person usually having the care of the child or young person, will resume the care of the child or young person on the termination of the agreement.
 
-(2) No agreement relating to a child or young person shall be entered into under [section 140](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service or a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability (Safety) Act 2001) in any case where no parent or guardian, or a person usually having the care of the child or young person, or a member of the child's or young person's family, whanau, or family group, is willing to maintain contact with the child or young person during the term of the agreement.
+(2) No agreement relating to a child or young person shall be entered into under [section 140(1)(a) to (c)](#DLM151026) or [section 141](#DLM151029) or [section 142](#DLM151035) by any person (being the chief executive or an iwi social service or a cultural social service or a director of a child and family support service or a residential disability care operator within the meaning of [section 58(4)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability (Safety) Act 2001) in any case where no parent or guardian, or a person usually having the care of the child or young person, or a member of the child's or young person's family, whanau, or family group, is willing to maintain contact with the child or young person during the term of the agreement.
 
 <details><summary>Amendment history</summary>
 
+- Section 147(1): amended, on 30 June 2016, by [section 30(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110564) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 147(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 147(1): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 147(2): amended, on 30 June 2016, by [section 30(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110564) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 147(2): amended, on 1 October 2002, by [section 58(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Section 147(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 147(2): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
@@ -3881,14 +4260,24 @@ In respect of any person to whom an application for a declaration under [section
 
 #### 186 Report by social worker
 
-(1) Where the court makes a declaration under [section 67](#DLM150051), the court may, before making any order referred to in [section 83(1)](#DLM150083) or [section 84(1)](#DLM150084), obtain and consider a report from a social worker.
+(1) Where the court makes a declaration under [section 67](#DLM150051), the court—
 
-(2) The court shall not make—
+- (a) must obtain and consider a report from a social worker before making—
+  - (i) a custody order under [section 101](#DLM150420) (other than an interim custody order) placing the child or young person in the custody of any person listed in section 101(1); or
+  - (ii) a guardianship order under [section 110](#DLM150441)that appoints the chief executive, an iwi social service, a cultural social service, or any other person as the sole guardian of the child or young person to whom the declaration relates; or
+  - (iii) a special guardianship order under [section 113A](#DLM6890569); and
+- (b) may obtain and consider a report from a social worker before making any other order referred to in [section 83(1)](#DLM150083) or [84(1)](#DLM150084).
 
-- (a) a final order under [section 101](#DLM150420) placing a child or young person in the custody of the chief executive or an iwi social service or a cultural social service or the director of a child and family support service; or
-- (b) an order under [section 110](#DLM150441) appointing the chief executive or an iwi social service or a cultural social service as the sole guardian of a child or young person—
+(2) In the course of preparing a report for the purposes of subsection (1)(a), the social worker must consider whether there is a realistic possibility that the child or young person to whom the report relates will be returned to the care of the parent, guardian, or other person who had the care of the child or young person before the declaration under [section 67](#DLM150051) was made.
 
-unless the court has first obtained and considered a report from a social worker.
+(2A) Every report provided to the court pursuant to subsection (1)(a) must (without limiting subsection (3)) make a recommendation, with reasons, on whether there is a realistic possibility that the child or young person to whom the report relates can be returned to the care of the parent, guardian, or other person who had the care of the child or young person before the declaration under [section 67](#DLM150051) was made, and—
+
+- (a) if there is such a realistic possibility, must—
+  - (i) set out the steps that the parent, guardian, or other person must take, or the behavioural changes that he or she must make, before the child or young person can be returned to his or her care; and
+  - (ii) recommend a time when, or a period within which, the option of returning the child or young person to the care of the parent, guardian, or other person will be pursued, having particular regard to the age of the child or young person; or
+- (b) if there is no such realistic possibility, set out—
+  - (i) the child's or young person's likely long-term needs, and proposals for how those needs will be met; and
+  - (ii) if a special guardianship order under [section 113A](#DLM6890569) is contemplated, a recommendation about which guardianship rights, if any, should be shared between the special guardian and the existing guardian (as defined in that section).
 
 (3) Every report obtained pursuant to this section in respect of a child or young person shall include—
 
@@ -3904,10 +4293,9 @@ unless the court has first obtained and considered a report from a social worker
 
 <details><summary>Amendment history</summary>
 
-- Section 186(2)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 186(2)(a): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
-- Section 186(2)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
-- Section 186(2)(b): amended, on 8 January 1995, by [section 46](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344639) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
+- Section 186(1): replaced, on 30 June 2016, by [section 31](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110566) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 186(2): replaced, on 30 June 2016, by [section 31](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110566) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 186(2A): inserted, on 30 June 2016, by [section 31](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110566) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 186(3)(a): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 186(5): inserted, on 8 January 1995, by [section 28](../1994/121-children-young-persons-and-their-families-amendment-act-1994.md#DLM344620) of the Children, Young Persons, and Their Families Amendment Act 1994 (1994 No 121).
 
@@ -6319,13 +6707,14 @@ Every family group conference convened under this Part must, in complying with [
 
 (1) Where any family group conference convened under this Part considers that the child or young person in respect of whom that conference is held is in need of care or protection (within the meaning of [section 14](#DLM149457)), that conference may, if it has received information and advice on care or protection matters under [section 255(1)](#DLM152995), make or formulate such decisions, recommendations, and plans as it considers necessary or desirable in relation to the care or protection of the child or young person.
 
-(2) Every such decision, recommendation, or plan shall be deemed to have been made or formulated pursuant to [section 29](#DLM149489), and the provisions of [sections 30 to 38](#DLM149490) shall apply, so far as applicable and with all necessary modifications, with respect to the decision, recommendation, or plan.
+(2) Every such decision, recommendation, or plan shall be deemed to have been made or formulated pursuant to [section 29](#DLM149489), and the provisions of [sections 29A to 38](#DLM6891609) shall apply, so far as applicable and with all necessary modifications, with respect to the decision, recommendation, or plan.
 
 (3) Every family group conference to which this section applies shall be deemed, for the purposes of [Parts 2](#DLM149452) and [3](#DLM151052), to be a family group conference convened pursuant to [Part 2](#DLM149452).
 
 <details><summary>Amendment history</summary>
 
 - Section 261(1): amended, on 1 October 2010, by [section 12](../2010/2-children-young-persons-and-their-families-youth-courts-jurisdiction-and-orders.md#DLM1837943) of the Children, Young Persons, and Their Families (Youth Courts Jurisdiction and Orders) Amendment Act 2010 (2010 No 2).
+- Section 261(2): amended, on 30 June 2016, by [section 32](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110568) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -6437,7 +6826,13 @@ Where—
 - (c) that decision, recommendation, or plan relates to any offence alleged or proved to have been committed by the young person in respect of whom that conference was held; and
 - (d) the implementation of that decision, recommendation, or plan involves any action on the part of any enforcement agency,—
 
-unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193), it is the duty of that agency to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
+unless the enforcement agency considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193), it is the duty of that agency to give effect to that decision, recommendation, or plan by the taking of such action and steps as are necessary and appropriate in the circumstances of the particular case.
+
+<details><summary>Amendment history</summary>
+
+- Section 267: amended, on 30 June 2016, by [section 33](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110569) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM153411"></a>
 
@@ -6448,17 +6843,19 @@ unless it is clearly impracticable or clearly inconsistent with the principles s
 - (a) any decision, recommendation, or plan is made or formulated by a family group conference under [section 260](#DLM153401); and
 - (b) the implementation of that decision, recommendation, or plan involves any action on the part of the chief executive,—
 
-the chief executive shall consider that decision, recommendation, or plan, and, unless it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
+the chief executive shall consider that decision, recommendation, or plan, and, unless the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193), shall give effect to that decision, recommendation, or plan by the provision of such services and resources, and the taking of such action and steps, as are necessary and appropriate in the circumstances of the particular case.
 
-(2) Where the chief executive considers that it is clearly impracticable or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193) to give effect to any decision, recommendation, or plan made or formulated by a family group conference, the chief executive shall notify that fact to a youth justice co-ordinator, who may reconvene the family group conference for the purpose of considering whether to make or formulate any other decision, recommendation, or plan.
+(2) Where the chief executive considers that it is impracticable, unreasonable, or clearly inconsistent with the principles set out in [sections 5](#DLM149440) and [208](#DLM152193) to give effect to any decision, recommendation, or plan made or formulated by a family group conference, the chief executive shall notify that fact to a youth justice co-ordinator, who may reconvene the family group conference for the purpose of considering whether to make or formulate any other decision, recommendation, or plan.
 
 (3) [Sections 250 to 269](#DLM152977) shall apply, with all necessary modifications, with respect to every family group conference reconvened under subsection (2).
 
 <details><summary>Amendment history</summary>
 
 - Section 268 heading: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 268(1): amended, on 30 June 2016, by [section 34(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110570) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 268(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 268(1)(b): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 268(2): amended, on 30 June 2016, by [section 34(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110570) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 268(2): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
 </details>
@@ -6507,7 +6904,24 @@ The chief executive may, from time to time, make such grants or provide such fin
 
 (1) Where any decision, recommendation, or plan is made or formulated by a family group conference pursuant to this Part, a youth justice co-ordinator may from time to time, at that co-ordinator's own motion or at the request of at least 2 members of that conference, reconvene that conference for the purpose of reviewing that decision, recommendation, or plan.
 
+(1A) However, for the purpose of reviewing a decision, recommendation, or plan made or formulated by a family group conference under [section 261](#DLM153402), the youth justice co-ordinator who convened the conference—
+
+- (a) must reconvene the conference if required to do so by a social worker, an iwi social service, a cultural social service, or the director of a child and family support service; and
+- (b) may reconvene the conference at any time, at the co-ordinator's own motion or at the request of at least 2 members of that conference.
+
+(1B) A social worker may require a youth justice co-ordinator to reconvene a family group conference under subsection (1A)(a) only if the chief executive is required under [section 34](#DLM149495) to give effect to the decision, recommendation, or plan to be reviewed.
+
+(1C) An iwi social service, a cultural social service, or the director of a child and family support service may require a youth justice co-ordinator to reconvene a family group conference under subsection (1A)(a) only if the service is directly involved in the implementation of the decision, recommendation, or plan to be reviewed and has agreed to it under [section 30](#DLM149490).
+
 (2) [Sections 250 to 269](#DLM152977) shall apply, with all necessary modifications, with respect to every family group conference reconvened under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 270(1A): inserted, on 30 June 2016, by [section 35](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110571) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 270(1B): inserted, on 30 June 2016, by [section 35](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110571) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 270(1C): inserted, on 30 June 2016, by [section 35](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110571) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
 
 <a id="DLM153416"></a>
 
@@ -10056,6 +10470,61 @@ A child or young person who has had his or her mail inspected under [section 384
 
 </details>
 
+### Transition from care to independence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 June 2016, by [section 36](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110573) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6892483"></a>
+
+#### 386A Advice and assistance for people moving from care to independence
+
+(1) This section applies to a person who—
+
+- (a) is of or over the age of 15 years but under 20 years; and
+- (b) has at any time been in the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service—
+  - (i) pursuant to any agreement or order specified in [section 361(a), (c), or (d)](#DLM154309); and
+  - (ii) for a continuous period of at least 3 months after the date that is 3 months before the person's 15th birthday.
+
+(2) If a person to whom this section applies is in the care or custody of the chief executive, an iwi social service, a cultural social service, or the director of a child and family support service, the person or organisation who has the care or custody of the person must—
+
+- (a) consider what advice and assistance the person will need to become and remain independent after he or she leaves care or custody; and
+- (b) provide, or arrange for the provision of, that advice and assistance to the person, to the extent that it reasonably relates to the period before the person leaves care or custody.
+
+(3) If a person to whom this section applies requests advice or assistance after he or she leaves the care or custody of an iwi social service, a cultural social service, or the director of a child and family support service, the agency that receives the request must refer the request to the chief executive.
+
+(4) If a person to whom this section applies has left the care or custody referred to in subsection (1), the chief executive—
+
+- (a) must provide, or arrange the provision of, such advice and non-financial assistance as the chief executive in his or her discretion considers necessary to enable the person to achieve independence; and
+- (b) may provide, or arrange the provision of, such financial assistance as the chief executive in his or her discretion considers necessary to enable the person to achieve independence, but only if the chief executive has first considered what other financial assistance is available to the person.
+
+(5) Without limiting subsection (4), the assistance provided may include any of the following:
+
+- (a) giving information:
+- (b) assisting the person to obtain accommodation, enrol in education or training, or obtain employment:
+- (c) legal advice:
+- (d) counselling:
+- (e) contributing to the expenses incurred by the person in living near the place where he or she is or will be—
+  - (i) employed or seeking employment; or
+  - (ii) receiving education or training:
+- (f) making a grant to assist the person to meet expenses connected with his or her education or training.
+
+(6) Financial assistance provided to a person under subsection (4)(b) must be paid directly to the person unless the chief executive considers it appropriate to pay all or any of it to the person who is caring for the person in respect of whom the financial assistance is provided.
+
+(7) If the chief executive is providing financial assistance to a person that includes making a contribution or grant with respect to a course of education or training, the chief executive may—
+
+- (a) continue to do so even though the person reaches the age of 20 years before completing the course; and
+- (b) disregard any interruption in the person's attendance at the course if the person resumes it as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 386A: inserted, on 30 June 2016, by [section 36](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110573) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
 ### Financial matters
 
 <a id="DLM154519"></a>
@@ -10091,9 +10560,33 @@ The chief executive may, from time to time, make such payments as may be necessa
 
 </details>
 
+<a id="DLM6891628"></a>
+
+#### 388A Financial and other assistance to permanent caregivers
+
+(1) The chief executive may from time to time provide financial and other assistance to a permanent caregiver of a child or young person for the purpose of assisting the permanent caregiver to care for the child or young person.
+
+(2) The chief executive must provide financial and other assistance under this section to a permanent caregiver of a child or young person if—
+
+- (a) the need for assistance arises from the care and protection needs or the extraordinary health, education, or developmental needs of the child or young person; and
+- (b) those needs are greater than it is reasonable to expect the permanent caregiver to meet; and
+- (c) those needs cannot be met by existing sources of support under this Act or any other enactment, and are unlikely to be provided otherwise; and
+- (d) it is reasonable in the circumstances for the chief executive to provide the assistance; and
+- (e) the provision of assistance is consistent with any general or special directions (not inconsistent with this section) given to the chief executive in writing by the Minister.
+
+(3) A direction given for the purpose of subsection (2)(e) (other than a direction of that kind that relates exclusively to an individual) must be published in the *Gazette*.
+
+(4) A direction referred to in subsection (3) is a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 388A: inserted, on 30 June 2016, by [section 37](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110577) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
 <a id="DLM154524"></a>
 
-#### 389 Financial and other assistance in other cases
+#### 389 Financial assistance in other cases
 
 The chief executive may, from time to time, make grants or provide financial assistance to any person for the purpose of assisting that person to care for any child or young person—
 
@@ -10104,7 +10597,56 @@ The chief executive may, from time to time, make grants or provide financial ass
 
 <details><summary>Amendment history</summary>
 
+- Section 389 heading: amended, on 30 June 2016, by [section 38](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110579) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 389: amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+
+</details>
+
+<a id="DLM6892487"></a>
+
+#### 389A Review of decisions about financial or other assistance to permanent caregivers
+
+(1) A permanent caregiver who is dissatisfied with any decision of the chief executive regarding the provision of financial or other assistance under [section 388A(2)](#DLM6891628) may apply for an internal review of that decision.
+
+(2) The internal review must be conducted in accordance with a process established from time to time by the chief executive for that purpose, and must confirm, modify, or reverse the original decision.
+
+(3) A confirmed or modified decision is for all purposes to be treated as the decision of the chief executive under [section 388A(2)](#DLM6891628).
+
+<details><summary>Amendment history</summary>
+
+- Section 389A: inserted, on 30 June 2016, by [section 39](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110580) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+
+</details>
+
+<a id="DLM6892489"></a>
+
+#### 389B Appeal against decisions about financial or other assistance to permanent caregivers
+
+(1) A permanent caregiver who has applied for a review of a decision under [section 388A(2)](#DLM6891628) may appeal to the Family Court against the decision if he or she—
+
+- (a) has not received notification of the outcome of the review within 3 months after the application was lodged; or
+- (b) is dissatisfied with the outcome of the review.
+
+(2) An appeal under this section may be made only on the ground that the decision is wrong or unreasonable, or both.
+
+(3) The appeal must be made by filing a written notice of appeal in the Family Court, and the notice of appeal must—
+
+- (a) set out the particulars supporting the grounds of appeal and the relief sought; and
+- (b) be served on the chief executive in accordance with rules of court.
+
+(4) After being served with a notice of appeal, the department must, as soon as practicable, file in the Family Court a report that contains the decision appealed against, the considerations to which regard was had in making that decision, and a copy of all information that the chief executive had when making it.
+
+(5) The Family Court may (on an application for the purpose, or its own initiative), but is not obliged to, appoint a lawyer for the child or young person to whom the appeal relates, in which case [sections 159(2) and (3)](#DLM151084), [161](#DLM151088), and [162](#DLM151089) apply accordingly with any necessary modifications.
+
+(6) An appeal under this section is by way of rehearing, and is to be heard and determined in accordance with this section and rules of court.
+
+(7) The Family Court's determination of the appeal may confirm, modify, or reverse the decision appealed against, and the chief executive must give effect to that determination.
+
+(8) A Family Court's determination of an appeal under this section is final.
+
+<details><summary>Amendment history</summary>
+
+- Section 389B: inserted, on 30 June 2016, by [section 39](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110580) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -10777,13 +11319,32 @@ The chief executive may from time to time, on behalf of the Crown, enter into a 
 
 #### 423 Appointment of care and protection co-ordinators
 
-(1) The chief executive shall, from time to time, for the purposes of this Act, appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a sufficient number of care and protection co-ordinators.
+(1) The chief executive must appoint a sufficient number of care and protection co-ordinators.
+
+(1A) Care and protection co-ordinators may—
+
+- (a) be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (b) be employees of an **approved service**, which in this section and [sections 425](#DLM155030) and [427](#DLM155033) means any of the following:
+  - (i) an iwi social service:
+  - (ii) a cultural social service:
+  - (iii) a child and family support service:
+  - (iv) a community service.
 
 (2) A person shall not be appointed to be a care and protection co-ordinator unless that person is, by reason of his or her personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a care and protection co-ordinator by or under this Act.
 
+(3) An employee of an approved service—
+
+- (a) may be appointed as a care and protection co-ordinator for a term of not more than 3 years, but the term may be renewed by the chief executive from time to time; and
+- (b) may have his or her appointment as a care and protection co-ordinator cancelled (without compensation) by the chief executive on any ground that the chief executive considers justifies removal from the office; but the removal may only take place after consultation with the person's employer and after a process that accords with the principles of natural justice has been completed; and
+- (c) ceases to be appointed as a care and protection co-ordinator (and no compensation is payable with respect to that loss of office) if he or she ceases to be an employee of the relevant approved service under which he or she was originally appointed; and
+- (d) must perform his or her duties as a care and protection co-ordinator independently of his or her employer; and
+- (e) in performing those duties, must have regard to any guidance for care and protection co-ordinators that is issued by the chief executive.
+
 <details><summary>Amendment history</summary>
 
-- Section 423(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 423(1): replaced, on 30 June 2016, by [section 40(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110584) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 423(1A): inserted, on 30 June 2016, by [section 40(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110584) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 423(3): inserted, on 30 June 2016, by [section 40(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110584) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -10806,13 +11367,28 @@ The duties of a care and protection co-ordinator are as follows:
 
 #### 425 Appointment of youth justice co-ordinators
 
-(1) The chief executive shall, from time to time, for the purposes of this Act, appoint under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) a sufficient number of youth justice co-ordinators.
+(1) The chief executive must appoint a sufficient number of youth justice co-ordinators.
+
+(1A) Youth justice co-ordinators may—
+
+- (a) be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md); or
+- (b) be employees of an approved service (as defined in [section 423(1A)(b)](#DLM155027)).
 
 (2) A person shall not be appointed to be a youth justice co-ordinator unless that person is, by reason of his or her personality, training, and experience, suitably qualified to exercise or perform the functions, duties, and powers conferred or imposed on a youth justice co-ordinator by or under this Act.
 
+(3) An employee of an approved service—
+
+- (a) may be appointed as a youth justice co-ordinator for a term of no more than 3 years, but the term may be renewed by the chief executive from time to time; and
+- (b) may have his or her appointment as a youth justice co-ordinator cancelled (without compensation) by the chief executive on any grounds that the chief executive considers justifies removal from the office; but the removal may only take place after consultation with the person's employer and after a process that accords with the principles of natural justice has been completed; and
+- (c) ceases to be appointed as a youth justice co-ordinator (and no compensation is payable with respect to that loss of office) if he or she ceases to be an employee of the relevant approved service under which he or she was originally appointed; and
+- (d) must perform his or her duties as a youth justice co-ordinator independently of his or her employer; and
+- (e) in performing those duties, must have regard to any guidance for youth justice co-ordinators that is issued by the chief executive.
+
 <details><summary>Amendment history</summary>
 
-- Section 425(1): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
+- Section 425(1): replaced, on 30 June 2016, by [section 41(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110586) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 425(1A): inserted, on 30 June 2016, by [section 41(1)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110586) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
+- Section 425(3): inserted, on 30 June 2016, by [section 41(2)](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110586) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 
 </details>
 
@@ -10835,6 +11411,8 @@ The duties of a youth justice co-ordinator are as follows:
 
 (1) A care and protection co-ordinator or a youth justice co-ordinator may, from time to time, delegate to any social worker (being a social worker who is, in the opinion of that co-ordinator, suitable by reason of his or her training or experience to carry out that function or power) any function or power of that co-ordinator under this Act.
 
+(1A) Subsection (1) does not apply to a care and protection co-ordinator, or to a youth justice co-ordinator, who is an employee of an approved service (as defined in [section 423(1A)(b)](#DLM155027)).
+
 (2) Every delegation under subsection (1)—
 
 - (a) shall be in writing:
@@ -10851,6 +11429,7 @@ The duties of a youth justice co-ordinator are as follows:
 
 <details><summary>Amendment history</summary>
 
+- Section 427(1A): inserted, on 30 June 2016, by [section 42](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110587) of the Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41).
 - Section 427(2)(c): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 - Section 427(6): amended, on 1 October 1999, by [section 13](../1999/82-department-of-child-youth-and-family-services-act-1999.md#DLM31416) of the Department of Child, Youth and Family Services Act 1999 (1999 No 82).
 
