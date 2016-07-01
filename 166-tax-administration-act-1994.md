@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 20 December 1994
 
@@ -6539,6 +6539,106 @@ the exempt person shall, in the return of income which that person is required u
 
 </details>
 
+<a id="DLM6890193"></a>
+
+#### 54B Return of statement for RLWT
+
+(1) A person that must make a payment of RLWT must give the Commissioner a statement in relation to their RLWT obligations (the **return**), in the form prescribed by the Commissioner, at the time at which the RLWT must be paid to the Commissioner or within such further time as the Commissioner may allow.
+
+(2) Also, a person must give the Commissioner the return if they have no RLWT to pay because of the application of [section RL 4](../2007/97-income-tax-act-2007.md#DLM6890128) of the Income Tax Act 2007.
+
+<details><summary>Amendment history</summary>
+
+- Section 54B: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890401"></a>
+
+#### 54C Information in relation to payment of RLWT
+
+(1) This section applies if a person (the **vendor**) disposes of residential land (the **disposal**), and the bright-line date for the residential land is within 2 years of—
+
+- (a) the date on which the instrument to transfer the land to the person was registered under the [Land Transfer Act 1952](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md); or
+- (b) their date of acquisition of the land, if an instrument to transfer the land to the person is not registered on or before the bright-line date.
+
+(2) This section does not apply if the relevant date for the vendor under subsection (1)(a) or (b) is before 1 October 2015.
+
+(3) The vendor must give to their conveyancer, or if they do not have a conveyancer or they are associated with the purchaser, give to the purchaser’s conveyancer or the purchaser, information in relation to RLWT, in the form prescribed by the Commissioner, before the relevant residential land purchase amount is paid.
+
+(4) The information must be accompanied by relevant and appropriate documents, as prescribed by the Commissioner.
+
+(5) The information that a vendor must give includes—
+
+- (a) their full name, address, and tax file number; and
+- (b) whether or not they are an offshore RLWT person; and
+- (c) if they are an offshore RLWT person,—
+  - (i) whether or not they are associated with the purchaser; and
+  - (ii) whether or not [section RL 1(2)(a)](../2007/97-income-tax-act-2007.md#DLM6891039) of the Income Tax Act 2007 applies for the disposal.
+
+(6) If the vendor is not an offshore RLWT person, the following people must verify, as prescribed by the Commissioner, the information and any relevant and appropriate documents:
+
+- (a) in the case of a vendor company or a look-through company, a director who is not an offshore RLWT person:
+- (b) in the case of a vendor limited partnership, a general partner of the partnership who is not an offshore RLWT person:
+- (c) in the case of a vendor trust, a trustee of the trust who is not an offshore RLWT person.
+
+(7) The person who receives the information must keep and retain the information for a period of at least 7 years, unless they receive the information as the purchaser. If they receive the information as the purchaser, they must give a copy of it to the Commissioner within 1 month of receiving it, but they do not have to keep and retain the information afterwards.
+
+<details><summary>Amendment history</summary>
+
+- Section 54C: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890405"></a>
+
+#### 54D Information in relation to repayment of RLWT
+
+(1) For the purposes of deciding if an amount of RLWT may be repaid for a person under [section RL 6](../2007/97-income-tax-act-2007.md#DLM6890131) of the Income Tax Act 2007, the Commissioner must prescribe a form that requires—
+
+- (a) a person’s income and deductions for land for the period of the part of the income year before the date that is 1 month after the relevant disposal of residential land; and
+- (b) whether or not the person, for the relevant disposal of residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109); and
+- (c) other relevant particulars.
+
+(2) The Commissioner may also prescribe any appropriate documents to accompany the form.
+
+<details><summary>Amendment history</summary>
+
+- Section 54D: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890407"></a>
+
+#### 54E RLWT certificate of exemption
+
+(1) This section applies when—
+
+- (a) a person applies for an RLWT certificate of exemption in the form prescribed by the Commissioner; and
+- (b) the form is accompanied by certified copies of relevant and appropriate documents, as prescribed by the Commissioner; and
+- (c) the Commissioner is satisfied that the person meets the requirements in 1 of subsection (2), (3), or (4).
+
+(2) The requirements in this subsection are that the person, for the residential land,—
+
+- (a) is a person who carries on a business of developing land or dividing land into lots or erecting buildings; and
+- (b) has provided, in accordance with [section 7A](#DLM350142) of this Act, a security that is acceptable to the Commissioner to secure the performance of their income tax obligations in relation to the land.
+
+(3) The requirements in this subsection are that the person, for the residential land,—
+
+- (a) is a person who carries on a business of developing land or dividing land into lots or erecting buildings; and
+- (b) has had tax obligations under the Inland Revenue Acts before applying for the certificate; and
+- (c) has complied with all tax obligations for the 2 years before they apply for the certificate, and the Commissioner is satisfied that the person will continue to so comply.
+
+(4) The requirements in this subsection are that the person, for the residential land, will meet the requirements in [section CB 16A](../2007/97-income-tax-act-2007.md#DLM6663109).
+
+(5) The Commissioner must issue an RLWT certificate of exemption to the person.
+
+<details><summary>Amendment history</summary>
+
+- Section 54E: inserted, on 1 July 2016, by [section 80](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656305) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 <a id="DLM351587"></a>
 
 #### 55 Consequence of inability to provide tax file numbers
@@ -8592,6 +8692,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
   - (iv) the public sector agency is authorised by the client to receive the information; and
   - (v) the Minister of Revenue has been notified by the Commissioner that such information will be communicated to the public sector agency:
 - (o) communicating, for the purpose of [section 82A](#DLM352494), information to a person who is an officer, employee, or agent of the responsible department and who is authorised to receive the information by the chief executive of that department:
+- (ob) communicating to a relevant professional body appropriate details of a failure by 1 of its members to satisfy, as agent, a person’s liability to pay RLWT in accordance with the RLWT rules:
 - (p) communicating, for the purpose of [section 85F](#DLM352842), information to a person who is an officer, employee, or agent of the New Zealand Film Commission responsible for the administration of a scheme under which government screen production payments are made and who is authorised to receive the information by the chief executive of the New Zealand Film Commission:
 - (q) communicating, for the purpose of [section 85H](#DLM352871), information to a person who is an officer, employee, or agent of the department for the time being responsible for the administration of the [Parental Leave and Employment Protection Act 1987](../1987/129-parental-leave-and-employment-protection-act-1987.md#DLM120103) and who is authorised to receive the information by the chief executive of that department:
 - (r) communicating to the FMA the following information, provided that the Commissioner considers it not undesirable to disclose the information and the information is reasonably necessary to enable the FMA to perform its duties or functions or exercise its powers:
@@ -8702,6 +8803,7 @@ tax credit + ((final instalment − parental tax credit) × 13 ÷ 14).
 - Section 81(4)(nb): inserted, on 2 June 2016, by [section 122(6)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516170) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 81(4)(o): inserted, on 25 November 2003, by [section 117(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232685) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 81(4)(o): amended, on 21 December 2004, by [section 91(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326263) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 81(4)(ob): inserted, on 1 July 2016, by [section 81(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656308) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 81(4)(p): replaced, on 6 October 2009, by [section 638(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401638) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 81(4)(q): inserted, on 21 June 2005, by [section 133](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356054) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 81(4)(r): replaced, on 1 May 2011, by [section 82](../2011/5-financial-markets-authority-act-2011.md#DLM3231793) of the Financial Markets Authority Act 2011 (2011 No 5).
@@ -15948,7 +16050,7 @@ The purposes of this Part are—
 
 #### 139A Late filing penalty for certain returns
 
-(1) This section applies to tax returns required to be furnished under [sections 33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the reconciliation statement required to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), and the employer monthly schedule required to be provided under [section RD 22(1) to (5)](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007.
+(1) This section applies to tax returns required to be furnished under [sections 33](#DLM351027), [41 to 44](#DLM351186), and [79](#DLM352122) (in this Part, **annual tax returns**), the annual ICA return required to be furnished under [section 69(1)](#DLM351858) and (2)(a) by an Australian ICA company that is not required to furnish a return of income for a tax year, the reconciliation statement required to be provided under regulation 3 of the Accident Rehabilitation and Compensation Insurance (Earnings Definitions) Regulations 1992 or regulation 15 of the Accident Insurance (Premium Payment Procedures) Regulations 1999 or any successor to that regulation made under the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493), the statement required to be provided under [section 54B](#DLM6890193) of this Act, and the employer monthly schedule required to be provided under [section RD 22(1) to (5)](../2007/97-income-tax-act-2007.md#DLM1519988) of the Income Tax Act 2007.
 
 (2) A taxpayer is liable to pay a late filing penalty if—
 
@@ -15957,6 +16059,7 @@ The purposes of this Part are—
   - (ii) an annual ICA return required to be furnished under [section 69(1) and (2)(a)](#DLM351858):
   - (iii) a reconciliation statement:
   - (iiib) a return required to be furnished under [section 57B](#DLM351593):
+  - (iiic) a statement for payment of RLWT required to be provided under [section 54B](#DLM6890193):
   - (iv) an employer monthly schedule; and
 - (b) the Commissioner notifies the taxpayer that the penalty is payable.
 
@@ -15966,7 +16069,7 @@ The purposes of this Part are—
 - (b) between $100,000 and $1,000,000 (both figures inclusive), is $250;
 - (c) above $1,000,000, is $500.
 
-(4) The late filing penalty for an annual ICA return or reconciliation statement or employer monthly schedule is $250.
+(4) The late filing penalty for an annual ICA return or reconciliation statement or employer monthly schedule or statement for RLWT is $250.
 
 (5) Except in the case of a late filing penalty resulting from an employer monthly schedule or from a tax return required under [sections 16 to 18](../1985/141-goods-and-services-tax-act-1985.md#DLM83422) of the Goods and Services Tax Act 1985, the Commissioner must, not less than 30 days before imposing a late filing penalty,—
 
@@ -15985,6 +16088,7 @@ The purposes of this Part are—
 - Section 139A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 139A heading: amended (with effect on 1 April 1999), on 19 December 2007 (applying for employer monthly schedules due on or after 1 April 1999), by [section 241(1)](../2007/109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172217) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section 139A(1): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(1)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(1): amended, on 1 July 2016, by [section 82(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(1): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 139A(1): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(1): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
@@ -15993,7 +16097,9 @@ The purposes of this Part are—
 - Section 139A(2)(a): replaced (with effect on 1 April 2003), on 25 November 2003, by [section 128(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(2)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(2)(a)(iiib): inserted, on 1 October 2007, by [section 198](../2006/81-taxation-savings-investment-and-miscellaneous-provisions-act-2006.md#DLM401623) of the Taxation (Savings Investment and Miscellaneous Provisions) Act 2006 (2006 No 81).
+- Section 139A(2)(a)(iiic): inserted, on 1 July 2016, by [section 82(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(4): replaced, on 7 October 1998 (applying to an employer monthly schedule and a reconciliation statement in relation to tax deductions from source deduction payments made on or after 1 April 1999 and annual tax returns for 1999–2000 and subsequent income years), by [section 32(3)](../1998/101-taxation-simplification-and-other-remedial-matters-act-1998.md#DLM431981) of the Taxation (Simplification and Other Remedial Matters) Act 1998 (1998 No 101).
+- Section 139A(4): amended, on 1 July 2016, by [section 82(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786617) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 139A(4): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 139A(4): amended (with effect on 1 April 2003), on 25 November 2003, by [section 128(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232906) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 139A(5): inserted, on 23 September 1997, by [section 89](../1997/74-taxation-remedial-provisions-act-1997.md#DLM412921) of the Taxation (Remedial Provisions) Act 1997 (1997 No 74).
