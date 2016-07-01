@@ -9,13 +9,21 @@ assent: "2015-09-04"
 
 # Hazardous Substances and New Organisms Amendment Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/72/en/2015-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/72/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 July 2016
 
 **Former title:** Health and Safety Reform Bill
 
 **Assent:** 4 September 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -34,13 +42,19 @@ This Act is the Hazardous Substances and New Organisms Amendment Act 2015.
 (2) The following provisions also come into force on the day after the date on which this Act receives the Royal assent:
 
 - (a) [section 4(1)](#DLM6564908), but only as it relates to the definition of EPA notice:
-- (b) [section 24](#DLM6564967), but only as it relates to sections [76A(d), (f), (g), and (h)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582757), [76B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582762), [76C](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582768), and [76D](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582769) of the Hazardous Substances and New Organisms Act 1996:
-- (c) [sections 6](#DLM6564944) and [53](#DLM6565018), but only as they relate to clause 7 of [Schedule 7](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386828) of the Hazardous Substances and New Organisms Act 1996 (which clause is set out in Schedule 1):
-- (d) [section 54](#DLM6565019), but only as it relates to the items about [sections 63B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM2914281) and [141 to 141I](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM385119) of the Hazardous Substances and New Organisms Act 1996 (which items are set out in Schedule 2).
+- (b) [section 24](#DLM6564967), but only as it relates to [sections 76A(d), (f), (g), and (h)](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582757), [76B](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582762), [76C](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582768), and [76D](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM6582769) of the Hazardous Substances and New Organisms Act 1996:
+- (c) [sections 6](#DLM6564944) and [53](#DLM6565018), but only as they relate to clause 7 of [Schedule 7](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM386828) of the Hazardous Substances and New Organisms Act 1996 (which clause is set out in [Schedule 1](#DLM6565021)):
+- (d) [section 54](#DLM6565019), but only as it relates to the items about sections 63B and 141 to 141I of the Hazardous Substances and New Organisms Act 1996 (which items are set out in [Schedule 2](#DLM6565044)).
 
 (3) The rest of this Act comes into force on a date appointed by the Governor-General by Order in Council, and 1 or more Orders in Council may be made bringing different provisions into force on different dates and appointing different dates for different purposes.
 
 (4) Any provision that has not earlier been brought into force comes into force on 1 January 2018.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(3): section 10 brought into force, on 1 July 2016, by the [Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/110-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM6840206) (LI 2016/110).
+
+</details>
 
 <a id="DLM6564906"></a>
 
@@ -60,11 +74,11 @@ OIC LI 2016/110 2016-07-01
 
 Section 10 only. See s 2(3) & LI 2016/110/2.
 
-2018-01-01
+OIC LI 2017/232 2017-12-01
 
 [Hazardous Substances and New Organisms Act 1996](../1996/30-hazardous-substances-and-new-organisms-act-1996.md#DLM381221)
 
-Rest of the Act. See s 2(3). Can be brought into force earlier by OIC (see s 2(4)).
+Rest of the Act. See s 2(3).
 
 <a id="DLM6564908"></a>
 
@@ -966,11 +980,11 @@ Amend the principal Act as set out in [Schedule 2](#DLM6565044).
 
 Amend the enactments specified in [Schedule 3](#DLM6565079) in the manner set out in that schedule.
 
-2018-01-01
+OIC LI 2017/232 2017-12-01
 
 [Building Act 2004](../2004/72-building-act-2004.md#DLM306035) [Gas Act 1992](../1992/124-gas-act-1992.md#DLM285411) [Medicines Act 1981](../1981/118-medicines-act-1981.md#DLM53789) [Psychoactive Substances Act 2013](../2013/53-psychoactive-substances-act-2013.md#DLM5042900) [Summary Proceedings Act 1957](../1957/87-summary-proceedings-act-1957.md#DLM310742) [Terrorism Suppression Act 2002](../2002/34-terrorism-suppression-act-2002.md#DLM151490) [Auckland International Airport By-laws Approval Order 1989](../../../secondary-legislation/pco-drafted/1989/369-auckland-international-airport-by-laws-approval-order-1989.md#DLM133733) [Christchurch International Airport By-laws Approval Order 1989](../../../secondary-legislation/pco-drafted/1989/405-christchurch-international-airport-by-laws-approval-order-1989.md#DLM134545) [Dunedin International Airport Bylaws Approval Order 2005](../../../secondary-legislation/pco-drafted/2005/259-dunedin-international-airport-bylaws-approval-order-2005.md#DLM348649) [Far North Holdings Limited Bylaws Approval Order 2005](../../../secondary-legislation/pco-drafted/2005/133-far-north-holdings-limited-bylaws-approval-order-2005.md#DLM329444) [Hawke's Bay Airport Bylaws Approval Order 2009](../../../secondary-legislation/pco-drafted/2009/217-hawkes-bay-airport-bylaws-approval-order-2009.md#DLM2240800) [Hazardous Substances (Fireworks) Regulations 2001](../../../secondary-legislation/pco-drafted/2001/121-hazardous-substances-fireworks-regulations-2001.md#DLM42470) [Medicines Regulations 1984](../../../secondary-legislation/pco-drafted/1984/143-medicines-regulations-1984.md#DLM95667) [Nelson Airport Bylaws Approval Order 2007](../../../secondary-legislation/pco-drafted/2007/361-nelson-airport-bylaws-approval-order-2007.md#DLM1060900) [Palmerston North International Airport Bylaws Approval Order 2003](../../../secondary-legislation/pco-drafted/2003/144-palmerston-north-international-airport-bylaws-approval-order-2003.md#DLM193752) [Queenstown Airport Bylaws Approval Order 2009](../../../secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md#DLM2282423)
 
-Can be brought into force earlier by OIC (see s 2(3) & (4)).
+Rest of Act s 2(3).
 
 <a id="DLM6565021"></a>
 
@@ -1533,12 +1547,20 @@ In the Schedule, [clause 22(1)](../../../secondary-legislation/pco-drafted/2003/
 
 In the Schedule, [clause 49(1)(b)](../../../secondary-legislation/pco-drafted/2009/236-queenstown-airport-bylaws-approval-order-2009.md#DLM2283019), replace “made under the Hazardous Substances and New Organisms Act 1996” with “and instruments made under the Health and Safety at Work Act 2015”.
 
-**Legislative history**
+**Reprints notes**
 
-2015-08-25 Divided from Health and Safety Reform Bill (Bill 192–2) as Bill 192–3C
+### 1 General
 
-2015-08-27 Third reading
+This is a reprint of the Hazardous Substances and New Organisms Amendment Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-09-04 Royal assent
+### 2 Legal status
 
-This Act is administered by the Ministry for the Environment.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Hazardous Substances and New Organisms Amendment Act 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/110-hazardous-substances-and-new-organisms-amendment-act-2015-commencement-order.md#DLM6840206) (LI 2016/110)
