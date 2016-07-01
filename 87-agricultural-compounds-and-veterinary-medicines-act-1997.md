@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 21 November 1997
 
@@ -311,6 +311,32 @@ The purpose of this Act is to—
 
 - Section 4B: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 4B(4): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
+
+<a id="DLM6892900"></a>
+
+#### 4C Duty to use JBMS to supply border information
+
+(1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
+
+(2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
+
+- (a) by using the JBMS; or
+- (b) by using another means for the time being generally or specifically approved in writing by the Director-General.
+
+(3) In this section,—
+
+**border information** and **JBMS** have the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993
+
+**Director-General** has the meaning given in [section 2(1)](#DLM414583) of this Act
+
+**Ministry** has the meaning given in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993 and also has the meaning given in [section 2(1)](#DLM414583) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 4C: inserted, on 1 July 2016, by [section 18(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 4C(3): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -4443,7 +4469,7 @@ Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) and [18(1)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
