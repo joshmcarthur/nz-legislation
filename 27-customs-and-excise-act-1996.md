@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 4 June 1996
 
@@ -5206,6 +5206,23 @@ An entity must not access, transmit information to, or receive information from,
 <details><summary>Amendment history</summary>
 
 - Section 134B: inserted, on 24 June 2014, by [section 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
+
+</details>
+
+<a id="DLM6890703"></a>
+
+#### 134C Duty to use JBMS to supply border information to Customs
+
+(1) This section applies to a requirement by or under this Act to supply to the Customs any border information (as defined in [section 282D](#DLM4421617)).
+
+(2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
+
+- (a) by using the JBMS; or
+- (b) by using another means for the time being generally or specifically approved in writing by the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 134C: inserted, on 1 July 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 
 </details>
 
