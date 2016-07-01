@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/116-national-animal-identification-and-tracing-obligations-and-exemptions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/116/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -346,13 +346,13 @@ A person who administers an animal identification system approved under [section
 
 #### 12 Heifers moved between 1 July and 30 September 2012
 
-(1) Subclause (2) applies to a transition animal that, between 1 July and 30 September 2012,—
+<details><summary>Amendment history</summary>
 
-- (a) is a heifer aged 12, 13, 14, 15, 16, or 17 months; and
-- (b) is moved to a Ministry-supervised pre-export isolation facility; and
-- (c) is moved from the facility to a port for export from New Zealand.
+- Regulation 12: revoked, on 1 July 2016, by [regulation 4](../2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6830630) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2016 (LI 2016/98).
 
-(2) The PICA for the animal is exempt from the obligations in [sections 26](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430335) and [29 to 32](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430340).
+</details>
+
+*\[Revoked\]*
 
 ### Sections 26 and 29 to 31
 
@@ -385,27 +385,13 @@ The PICA for a calf is exempt from the obligations in [sections 30](../../../act
 
 #### 16 Transition animals
 
-(1) The PICA for a cattle transition animal is exempt from the obligations in [section 30(1)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) while the animal is at the PICA's NAIT location for the period starting on 1 July 2012 and ending with the close of 30 June 2015.
+<details><summary>Amendment history</summary>
 
-(2) The PICA for a deer transition animal is exempt from the obligations in [section 30(1)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343) while the animal is at the PICA's NAIT location for the period starting on 1 March 2013 and ending with the close of 29 February 2016.
+- Regulation 16: revoked, on 1 July 2016, by [regulation 5](../2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6830631) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2016 (LI 2016/98).
 
-(3) It is a condition of the exemption that the PICA for the animal provide the NAIT organisation within 30 days after the end of each year in which the exemption applies with a list of the types and numbers of NAIT animals to which the exemption applies that are at the PICA's NAIT location.
+</details>
 
-(4) It is also a condition of the exemption that, during the period of the exemption,—
-
-- (a) the PICA determine whether the animal is fitted with a former device, which means a device that—
-  - (i) was fitted before the period of the exemption started; and
-  - (ii) enables [section 71](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430567) to apply to the animal to which it is fitted; and
-- (b) whether or not the animal is fitted with a former device, the PICA decide whether it is practicable to fit a NAIT device to the animal; and
-- (c) if it is not practicable to fit a NAIT device to the animal,—
-  - (i) an owner of the animal pay any levy set under the Act on the owner of a NAIT animal that is not fitted with a NAIT device:
-  - (ii) the PICA for an animal fitted with a former device move it to a meat processing facility or to a zoo:
-  - (iii) the PICA for an animal not fitted with a former device move it to a meat processing facility or to a zoo in accordance with [regulation 17(4)](#DLM4479853) and (5):
-  - (iv) the destination PICA for an animal moved under subparagraph (iii) comply with [regulation 17(6)](#DLM4479853) or (7) and (8).
-
-(5) A PICA moving an animal in compliance with subclause (4)(c)(ii) or (iii) is exempt from the obligations in [section 30](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343).
-
-(6) A PICA receiving an animal in compliance with subclause (4)(c)(iv) is exempt from the obligations in [section 30(1)](../../../act/public/2012/2-national-animal-identification-and-tracing-act-2012.md#DLM3430343).
+*\[Revoked\]*
 
 <a id="DLM4479853"></a>
 
@@ -643,13 +629,14 @@ The point of origin PICA and the destination PICA for a NAIT animal moved betwee
 
 #### 27 Offences and penalties
 
-(1) A person or organisation commits an offence if the person or organisation contravenes or fails to comply with any of [regulations 5](#DLM4479836), [6(2) and (3)](#DLM4479837), [7](#DLM4479838), [8](#DLM4479839), [9](#DLM4479840), [10](#DLM4479841), [11](#DLM4479842), [16(3) and (4)](#DLM4479852), [17(2A), (4), (6), (7), and (9)](#DLM4479853), [18(2)](#DLM4479854), [21(3), (6), and (7)](#DLM4479858), [25(2)](#DLM4479863), and [26](#DLM4973916).
+(1) A person or organisation commits an offence if the person or organisation contravenes or fails to comply with any of [regulations 5](#DLM4479836), [6(2) and (3)](#DLM4479837), [7](#DLM4479838), [8](#DLM4479839), [9](#DLM4479840), [10](#DLM4479841), [11](#DLM4479842), [17(2A), (4), (6), (7), and (9)](#DLM4479853), [18(2)](#DLM4479854), [21(3), (6), and (7)](#DLM4479858), [25(2)](#DLM4479863), and [26](#DLM4973916).
 
 (2) A person or organisation that commits an offence against this regulation is liable on conviction to a fine not exceeding $1,000.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: inserted, on 10 January 2013, by [regulation 8](397-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM4923812) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2012 (SR 2012/397).
+- Regulation 27(1): amended, on 1 July 2016, by [regulation 6](../2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6830632) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2016 (LI 2016/98).
 - Regulation 27(1): amended, on 1 July 2015, by [regulation 5](../2015/131-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6487680) of the National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2015 (LI 2015/131).
 
 </details>
@@ -675,6 +662,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2016](../2016/98-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6830623) (LI 2016/98)
 
 [National Animal Identification and Tracing (Obligations and Exemptions) Amendment Regulations 2015](../2015/131-national-animal-identification-and-tracing-obligations-and-exemptions-amendment.md#DLM6487671) (LI 2015/131)
 
