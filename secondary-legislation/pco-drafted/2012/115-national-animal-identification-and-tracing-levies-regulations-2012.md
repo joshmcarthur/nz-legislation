@@ -10,9 +10,9 @@ gazetted: "2012-06-07"
 
 # National Animal Identification and Tracing (Levies) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/115/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/115-national-animal-identification-and-tracing-levies-regulations-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/115/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -96,14 +96,12 @@ A reference in these regulations to the payment or recovery of a levy must be re
 
 (3) An impracticable to tag levy is imposed on an owner of an animal if—
 
-- (a) either of the following applies:
-  - (i) the PICA for the animal has decided under [regulation 16(4)(c)](116-national-animal-identification-and-tracing-obligations-and-exemptions.md#DLM4479852) of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012 that it is not practicable to fit a NAIT device to the animal; or
-  - (ii) the PICA for the animal (other than a fallow deer of any age or gender or a trophy stag) has decided under [regulation 17(2)](116-national-animal-identification-and-tracing-obligations-and-exemptions.md#DLM4479853) of those regulations that it is impracticable to fit a NAIT device to the animal; and
+- (a) the PICA for the animal (other than a fallow deer of any age or gender or a trophy stag) has decided under [regulation 17(2)](116-national-animal-identification-and-tracing-obligations-and-exemptions.md#DLM4479853) of the National Animal Identification and Tracing (Obligations and Exemptions) Regulations 2012 that it is impracticable to fit a NAIT device to the animal; and
 - (b) the animal is slaughtered at a meat processing facility.
 
 <details><summary>Amendment history</summary>
 
-- Regulation 5(3)(a): replaced, on 1 July 2015, by [regulation 4](../2015/130-national-animal-identification-and-tracing-levies-amendment-regulations-2015.md#DLM6487805) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2015 (LI 2015/130).
+- Regulation 5(3): replaced, on 1 July 2016, by [regulation 4](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830678) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2016 (LI 2016/97).
 
 </details>
 
@@ -179,28 +177,14 @@ The NAIT organisation must calculate the amounts of levy payable using a funding
 
 (2) The maximum rate for the tag levy in a levy year is $1.35 (exclusive of GST) per NAIT device.
 
-(3) The maximum rate for the impracticable to tag levy for a cattle animal is,—
+(3) The maximum rate for the impracticable to tag levy for a cattle animal or deer is, for 1 July 2016 to 30 June 2019, $18.77 per cattle animal or deer (exclusive of GST).
 
-- (a) for 1 July 2012 to 30 June 2013, $13 per animal (exclusive of GST):
-- (b) for 1 July 2013 to 30 June 2014, $16.75 per animal (exclusive of GST):
-- (c) for 1 July 2014 to 30 June 2015, $21.50 per animal (exclusive of GST):
-- (d) for 1 July 2015 to 30 June 2016, $18.77 per animal (exclusive of GST).
-
-(4) The maximum rate for the impracticable to tag levy for a deer is,—
-
-- (a) for 1 March 2013 to 30 June 2013, $13 per animal (exclusive of GST):
-- (b) for 1 July 2013 to 28 February 2014, $13 per animal (exclusive of GST):
-- (c) for 1 March 2014 to 30 June 2014, $16.75 per animal (exclusive of GST):
-- (d) for 1 July 2014 to 28 February 2015, $16.75 per animal (exclusive of GST):
-- (e) for 1 March 2015 to 30 June 2015, $21.50 per animal (exclusive of GST):
-- (f) for 1 July 2015 to 29 February 2016, $21.50 per animal (exclusive of GST):
-- (g) for 1 March 2016 to 30 June 2016, $18.77 per animal (exclusive of GST).
+(4) *\[Revoked\]*
 
 <details><summary>Amendment history</summary>
 
-- Regulation 10(3)(d): inserted, on 1 July 2015, by [regulation 5(1)](../2015/130-national-animal-identification-and-tracing-levies-amendment-regulations-2015.md#DLM6487806) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2015 (LI 2015/130).
-- Regulation 10(4)(f): amended, on 1 July 2015, by [regulation 5(2)](../2015/130-national-animal-identification-and-tracing-levies-amendment-regulations-2015.md#DLM6487806) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2015 (LI 2015/130).
-- Regulation 10(4)(g): inserted, on 1 July 2015, by [regulation 5(3)](../2015/130-national-animal-identification-and-tracing-levies-amendment-regulations-2015.md#DLM6487806) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2015 (LI 2015/130).
+- Regulation 10(3): replaced, on 1 July 2016, by [regulation 5](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830679) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2016 (LI 2016/97).
+- Regulation 10(4): revoked, on 1 July 2016, by [regulation 5](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830679) of the National Animal Identification and Tracing (Levies) Amendment Regulations 2016 (LI 2016/97).
 
 </details>
 
@@ -361,6 +345,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[National Animal Identification and Tracing (Levies) Amendment Regulations 2015](../2015/130-national-animal-identification-and-tracing-levies-amendment-regulations-2015.md#DLM6487697) (LI 2015/130)
+[National Animal Identification and Tracing (Levies) Amendment Regulations 2016](../2016/97-national-animal-identification-and-tracing-levies-amendment-regulations-2016.md#DLM6830671) (LI 2016/97)
 
 Subordinate Legislation (Confirmation and Validation) Act 2012 (2012 No 97): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/97-subordinate-legislation-confirmation-and-validation-act-2012.md)
