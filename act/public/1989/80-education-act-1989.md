@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-05-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 May 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 29 September 1989
 
@@ -9629,6 +9629,12 @@ is, for the purposes of the definitions of assisted student and exempt student i
 
 (6) *\[Repealed\]*
 
+2018-01-01
+
+[Education (Tertiary Education—Criteria Permanent Residents Studying Overseas must Satisfy to be Domestic Students) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/212-education-tertiary-educationcriteria-permanent-residents-studying-overseas-must.md#DLM6964862)
+
+Revoked unless earlier confirmed by an Act of Parliament
+
 <details><summary>Amendment history</summary>
 
 - Section 159: inserted, on 23 July 1990, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
@@ -15493,35 +15499,39 @@ Any fees paid by or on behalf of any student who withdraws from a programme or t
 
 In this Part, unless the context otherwise requires,—
 
-**administrator** means the person or organisation responsible for administering the code
-
 **code** means the code of practice established under [section 238F](#DLM185927)
 
-**IEAA** means the International Education Appeal Authority established by the code
+**code administrator** means the person or agency appointed under [section 238FA(1)](#DLM6890479)
 
-**international student** means a person who—
+**DRS** means the International Student Contract Dispute Resolution Scheme established by [section 238J](#DLM6890475)
 
-- (a) *\[Repealed\]*
-- (b) is enrolled by a provider; and
-- (c) in relation to a provider, is an international student as defined in [section 2(1)](#DLM175965)
+**DRS operator** means the person or agency appointed under [section 238J(4)(a)](#DLM6890475)
 
-**provider** means—
+**DRS rules** means the rules prescribed under [section 238M](#DLM6890472)
+
+**international student**—
+
+- (a) has the meaning given by [section 2(1)](#DLM175965); and
+- (b) in relation to a provider, means an international student enrolled by the provider
+
+**provider** means a person or body that is—
 
 - (a) a registered school; or
-- (b) an institution as defined in [section 159](#DLM182904); or
-- (c) a private training establishment holding a current registration under [Part 18](#DLM185734); or
-- (d) an organisation that provides adult and community education and receives funding under [section 159YA](#DLM1149687) or [159ZC](#DLM183653)
+- (b) an institution within the meaning of [section 159](#DLM182904); or
+- (c) a registered private training establishment registered under [section 233](#DLM185739); or
+- (d) an organisation that provides adult and community education that receives funding under [section 159YA](#DLM1149687) or [159ZC](#DLM183653)
 
-**review panel** means the review panel established by the code.
+**signatory provider** means a provider that is a signatory to the code
+
+**student claimant**, in relation to a provider, means a person who—
+
+- (a) is an international student enrolled by the provider; or
+- (b) is a former international student enrolled by the provider; or
+- (c) intends to be, or is in the process of being, enrolled by the provider as an international student.
 
 <details><summary>Amendment history</summary>
 
-- Section 238D: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 238D **international student** paragraph (a): repealed, on 12 December 2002, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
-- Section 238D **international student** paragraph (c): replaced, on 30 August 2011, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 238D **provider** paragraph (c): amended, on 17 May 2006, by [section 46(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238D **provider** paragraph (d): inserted, on 17 May 2006, by [section 46(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
-- Section 238D **provider** paragraph (d): amended, on 1 January 2008, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 238D: replaced, on 1 July 2016, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -15537,13 +15547,14 @@ In this Part, unless the context otherwise requires,—
 - (b) the provider is removed as a signatory to the code under [section 238G](#DLM185929); or
 - (c) for any other reason provided in the code, the provider ceases to be a signatory to the code.
 
-(3) A provider that is suspended under [section 238G](#DLM185929) may continue to have international students enrolled and may provide educational instruction to only those students to the extent permitted by the review panel under that section.
+(3) A provider that is subject to a sanction under [section 238G(1)](#DLM185929) may continue to have international students enrolled and may provide educational instruction to those students but only to the extent permitted by the sanction.
 
 (4) Until 1 July 2003, nothing in subsection (1) or subsection (2) applies to providers who enrol international students only on courses of less than 3 months' duration (as that term is defined in [section 232(4)](#DLM185736)).
 
 <details><summary>Amendment history</summary>
 
 - Section 238E: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 238E(3): replaced, on 1 July 2016, by [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 238E(4): inserted, on 12 December 2002, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 
 </details>
@@ -15569,14 +15580,24 @@ A provider must enrol a person as an international student if the person is not 
 
 (1) The Minister may publish a code of practice that provides a framework for the pastoral care of international students.
 
-(2) Without limiting subsection (1), the code may include provisions for all or any of the following purposes:
+(1A) The purpose of the code is to support the Government’s objectives for international education by—
 
-- (a) designating the administrator:
-- (b) setting out requirements relating to the manner in which providers may assess and recruit prospective international students, including the information to be given by providers about courses, procedures, and costs:
-- (c) providing for the welfare of international students, including the support services to be provided by a provider and any reporting obligations:
-- (d) requiring providers to review their own performance to ensure compliance with the code, and providing for the designation or appointment of an independent person or organisation to monitor the performance of providers to ensure compliance with the code:
-- (e) establishing the IEAA to investigate and determine complaints from international students or their authorised representatives about alleged breaches of the code, after all internal grievance procedures have been exhausted, to investigate and determine complaints from the administrator about alleged breaches of the code, and to refer appropriate cases to the review panel; setting out rules of procedure or empowering the IEAA to regulate its own procedure; and, subject to [section 238G](#DLM185929), specifying the remedies and sanctions it may impose:
-- (f) establishing the review panel to determine whether a signatory should be removed or suspended as a signatory to the code; setting out rules of procedure or empowering the review panel to regulate its own procedure; and, subject to [section 238G](#DLM185929), specifying the remedies and sanctions it may impose:
+- (a) requiring providers to take all reasonable steps to protect international students; and
+- (b) ensuring, so far as is possible, that international students have in New Zealand a positive experience that supports their educational achievement.
+
+(1B) The scope of the code is to prescribe, alongside other quality assurance prescribed by this Act,—
+
+- (a) outcomes sought from providers for their international students; and
+- (b) key processes required of providers to support the well-being, achievement, and rights of international students.
+
+(2) Without limiting subsections (1) to (1B), the code may include provisions for all or any of the following purposes:
+
+- (a) *\[Repealed\]*
+- (b) *\[Repealed\]*
+- (c) *\[Repealed\]*
+- (d) *\[Repealed\]*
+- (e) *\[Repealed\]*
+- (f) *\[Repealed\]*
 - (g) despite everything in the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808), requiring providers to indemnify the administrator:
 - (h) providing for such other matters as are contemplated by or necessary for giving full effect to this Part and for its due administration.
 
@@ -15584,13 +15605,96 @@ A provider must enrol a person as an international student if the person is not 
 
 (4) The code is binding on all parties who are signatories to the code.
 
-(5) The Minister must notify the making of the code in the *Gazette* and make copies available for inspection free of charge, or for purchase at a reasonable cost, in such form and at such places as the Minister determines.
+(5) The code is a legislative instrument and a disallowable instrument for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
 - Section 238F: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
-- Section 238F(2)(e): amended, on 30 August 2011, by [section 35(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
-- Section 238F(2)(e): amended, on 30 August 2011, by [section 35(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 238F(1A): inserted, on 1 July 2016, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(1B): inserted, on 1 July 2016, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2): amended, on 1 July 2016, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)(a): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)(b): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)(c): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)(d): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)(e): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(2)(f): repealed, on 1 July 2016, by [section 26(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 238F(5): replaced, on 1 July 2016, by [section 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6890479"></a>
+
+#### 238FA Appointment of code administrator
+
+(1) The Minister may, by notice in the *Gazette*, appoint a person or an agency to be responsible for administering the code.
+
+(2) The functions of the code administrator are—
+
+- (a) to receive applications from providers seeking to become signatories to the code; and
+- (b) to assess those applications against—
+  - (i) the criteria stated in the code; and
+  - (ii) the purpose stated in [section 238F(1A)](#DLM185927) and the scope stated in section 238F(1B); and
+- (c) to allow or decline to allow applicants to become signatories to the code in accordance with its assessments; and
+- (d) to monitor and investigate the extent to which signatory providers comply with the code—
+  - (i) following a process prescribed by the code; and
+  - (ii) in close collaboration with education quality assurance authorities; and
+- (e) to issue to signatory providers notices under [section 238FB](#DLM6890459); and
+- (f) to impose on signatory providers sanctions for breaches of the code and failure to comply with notices under [section 238FB](#DLM6890459).
+
+(3) The code administrator may allow an applicant to become a signatory to the code unconditionally, or subject to any conditions stated in writing to the applicant at the time the code administrator informs the applicant that the applicant is allowed to become a signatory to the code.
+
+<details><summary>Amendment history</summary>
+
+- Section 238FA: inserted, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6890459"></a>
+
+#### 238FB Code administrator may issue compliance notices
+
+(1) The code administrator may issue a compliance notice to a signatory provider requiring the signatory provider to do, or refrain from doing, a particular thing in relation to—
+
+- (a) the signatory provider’s obligations as a signatory to the code; or
+- (b) the signatory provider’s conditions of approval as a signatory to the code.
+
+(2) A notice under subsection (1) may specify the manner in which a thing must be undone or the manner in which the consequences of a thing must be rectified.
+
+(3) The notice must be in writing and must—
+
+- (a) state the date on which it is issued; and
+- (b) if it requires the signatory provider to take any action, state a time on or before which, or a period within which, the signatory provider must take the action; and
+- (c) state the consequences or possible consequences of non-compliance with it.
+
+(4) The code administrator may publish the notice, or a summary of it, in a manner designed to give public notice of it.
+
+(5) The code administrator may, before the expiry of the time or period referred to in subsection (3)(b), extend the time or period, and in that case the time or period as extended becomes the time or period within or during which the notice must be complied with.
+
+<details><summary>Amendment history</summary>
+
+- Section 238FB: inserted, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6891011"></a>
+
+#### 238FC Signatory providers to comply with compliance notices
+
+(1) A signatory provider must comply with a notice under [section 238FB](#DLM6890459) (a **compliance notice**).
+
+(2) If, in the code administrator's opinion, the signatory provider does not comply with the compliance notice, the code administrator may (as the code administrator sees fit) impose sanctions against the signatory provider under [section 238G](#DLM185929).
+
+(3) The code administrator must not act under subsection (2) until the later of the following:
+
+- (a) 10 days after the date on which the compliance notice was issued:
+- (b) the expiry of any time or period of a kind referred to in [section 238FB(3)(b)](#DLM6890459).
+
+(4) This section and [section 238FB](#DLM6890459) do not limit, or affect the generality of, [section 238G](#DLM185929).
+
+<details><summary>Amendment history</summary>
+
+- Section 238FC: inserted, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -15598,30 +15702,16 @@ A provider must enrol a person as an international student if the person is not 
 
 #### 238G Sanctions
 
-(1) If it finds that a signatory to the code has committed a serious breach of the code of practice, the IEAA may recommend to the review panel that—
+(1) If satisfied that the signatory provider has breached the code or failed to comply with a notice under [section 238FB](#DLM6890459), the code administrator may—
 
-- (a) the provider be removed as a signatory to the code; or
-- (b) the provider be suspended for a specified period as a signatory to the code.
+- (a) impose limitations on the signatory provider’s power to enrol international students; or
+- (b) impose new, or amend or revoke any existing, conditions on the signatory provider’s approval as a code signatory.
 
-(2) If it finds that a signatory to the code has committed a breach of the code other than a serious breach, the IEAA may impose an appropriate sanction (other than a sanction referred to in subsection (1)(a) or (b)) provided in the code.
-
-(3) If it considers that the sanction it has imposed on a provider under subsection (2) has not been complied with to its satisfaction, the IEAA can recommend to the review panel that—
-
-- (a) the provider be removed as a signatory to the code; or
-- (b) the provider be suspended for a specified period as a signatory to the code.
-
-(4) The review panel may—
-
-- (a) impose the sanction referred to in subsection (1)(a) or (b) that is recommended by the IEAA; or
-- (b) substitute the other sanction referred to in subsection (1); or
-- (c) substitute an appropriate lesser sanction provided for in the code; or
-- (d) set aside the recommendation made by the IEAA.
-
-(5) At any time pending a final determination by the review panel, it may refer a matter back to the IEAA with directions to reconsider the whole or any specified part of the matter.
+(2) If satisfied that a signatory provider has not complied with a sanction imposed under subsection (1) or a notice under [section 238FB](#DLM6890459), the code administrator may remove the signatory provider as a signatory to the code.
 
 <details><summary>Amendment history</summary>
 
-- Section 238G: inserted, on 25 October 2001, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 238G: replaced, on 1 July 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
@@ -15667,6 +15757,7 @@ A provider must enrol a person as an international student if the person is not 
   - (v) support (financial or otherwise) of other bodies engaged in the development, promotion, or quality assurance of the export education sector:
 - (ab) the making of payments as set out in subsections (1A) and (1B):
 - (b) the administration and audit of the code:
+- (ba) the funding of the operation of the International Student Contract Dispute Resolution Scheme provided for by [section 238J](#DLM6890475):
 - (c) the general administration of the levy and associated purposes.
 
 (1A) Subsection (1B) applies if—
@@ -15703,8 +15794,97 @@ A provider must enrol a person as an international student if the person is not 
 
 - Section 238I: inserted, on 12 December 2002, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/50-education-tertiary-reform-amendment-act-2002.md) of the Education (Tertiary Reform) Amendment Act 2002 (2002 No 50).
 - Section 238I(1)(ab): inserted, on 31 August 2004, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+- Section 238I(1)(ba): inserted, on 1 July 2016, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 238I(1A): inserted, on 31 August 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
 - Section 238I(1B): inserted, on 31 August 2004, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/75-education-export-education-levy-amendment-act-2004.md) of the Education (Export Education Levy) Amendment Act 2004 (2004 No 75).
+
+</details>
+
+<a id="DLM6890475"></a>
+
+#### 238J International Student Contract Dispute Resolution Scheme
+
+(1) This section establishes the International Student Contract Dispute Resolution Scheme.
+
+(2) The purpose of the DRS is to resolve contractual and financial disputes between international students (and former and prospective international students) and providers.
+
+(3) Every provider that enrols, intends to enrol, or has enrolled international students is subject to and must (in relation to any contractual or financial dispute with an international student or a former or prospective international student) comply with the rules of the DRS prescribed under [section 238M](#DLM6890472).
+
+(4) The Minister—
+
+- (a) may, by notice in the *Gazette*, appoint a person or an agency to be responsible for administering the DRS; and
+- (b) must take reasonable steps to ensure that there is at all times a person appointed to be responsible for administering the DRS.
+
+(5) A student claimant may lodge with the DRS operator for resolution under the DRS any contractual or financial dispute with a provider, but only if—
+
+- (a) the provider has been given an opportunity to resolve the dispute, but the claimant is not satisfied with the process, the outcome, or both; or
+- (b) the provider has failed to, or has refused to, try to resolve the dispute.
+
+(6) The resolution of a dispute is binding on all parties to the dispute if—
+
+- (a) it is the outcome of an adjudication of the dispute by or on behalf of the DRS operator; or
+- (b) it is produced by a mediation undertaken by or on behalf of the DRS operator whose outcome the parties to the dispute have agreed will be binding.
+
+(7) The DRS operator—
+
+- (a) may charge fees to a student claimant, the provider concerned, or both, according to the rules of the DRS prescribed under [section 238M](#DLM6890472); but
+- (b) (notwithstanding those rules) may in its absolute discretion partially or completely exempt any person, or persons of a particular description, from the payment of fees.
+
+<details><summary>Amendment history</summary>
+
+- Section 238J: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6891016"></a>
+
+#### 238K Cap of $200,000 on amount that can be required to be paid
+
+In resolving any dispute, the DRS operator—
+
+- (a) must not require a provider to pay to a claimant in relation to any particular claim any amount exceeding $200,000; but
+- (b) may charge the provider fees in addition to any amount required to be paid.
+
+<details><summary>Amendment history</summary>
+
+- Section 238K: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6891018"></a>
+
+#### 238L District Court to enforce DRS
+
+(1) The District Court may,—
+
+- (a) on the application of the student claimant or the DRS operator, make an order requiring a provider to comply with the rules of the DRS or to give effect to any resolution that is binding under [section 238J(6)](#DLM6890475); or
+- (b) on the application of the provider or the DRS operator, make an order requiring a claimant to give effect to any resolution that is binding under [section 238J(6)](#DLM6890475).
+
+(2) If an order (or part of an order) requiring the provider to comply with the resolution requires the provider to pay any sum of money to any person, that order (or part) may be enforced as if it were a judgment by the District Court for the payment of that sum of money to that person.
+
+(3) If the District Court is satisfied that the terms of the resolution of a dispute by the DRS operator are manifestly unreasonable, the court may modify the resolution before giving effect to it.
+
+(4) Subsection (3) overrides subsections (1) and (2) and [section 238J(6)](#DLM6890475).
+
+<details><summary>Amendment history</summary>
+
+- Section 238L: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+
+</details>
+
+<a id="DLM6890472"></a>
+
+#### 238M Rules of International Student Contract Dispute Resolution Scheme
+
+(1) The Governor-General may, by Order in Council made on the recommendation of the Minister, prescribe rules for the functioning and administration of the DRS.
+
+(2) The Minister must not recommend the making of an order without consulting any relevant bodies and sector representatives he or she thinks appropriate.
+
+(3) The rules may prescribe fees, or a means by which fees can be calculated or ascertained.
+
+<details><summary>Amendment history</summary>
+
+- Section 238M: inserted, on 1 July 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 
 </details>
 
