@@ -10,9 +10,9 @@ gazetted: "2010-08-26"
 
 # Residential Tenancies Rules 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/256/en/2011-06-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/256-residential-tenancies-rules-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/256/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 June 2011
+**Version as at:** 1 July 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,11 +22,11 @@ At Wellington this 23rd day of August 2010
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These rules are administered by the Department of Building and Housing.
+These rules are administered by the Ministry of Business, Innovation, and Employment.
 
 Pursuant to [section 116](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95952) of the Residential Tenancies Act 1986, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules.
 
@@ -52,13 +52,31 @@ In these rules, unless the context otherwise requires,—
 
 **Act** means the [Residential Tenancies Act 1986](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277)
 
-**authorised delegate**, in relation to any proceedings commenced at an office of the Tribunal, means a delegate of the chief executive who is authorised to act for the chief executive at that office
+**authorised delegate** means a delegate of the chief executive who is authorised to act for the chief executive in respect of proceedings before the Tribunal
 
 **chief executive** means the chief executive of the department
 
 **department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of [the Act](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM94277).
 
 SR 1998/257 [r 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/257-residential-tenancies-rules-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **authorised delegate**: replaced, on 1 July 2016, by [rule 4](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872641) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+
+</details>
+
+<a id="DLM6898108"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM6898109) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Rule 3A: inserted, on 1 July 2016, by [rule 5](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872645) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+
+</details>
 
 <a id="DLM3171408"></a>
 
@@ -78,65 +96,84 @@ SR 1998/257 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 
 <a id="DLM3171409"></a>
 
-#### 5 Records in office of Tribunal
+#### 5 Chief executive’s duty to keep records of applications, etc
 
-(1) The chief executive—
+(1) The chief executive must keep a record of all applications filed in an office of the Tribunal, or by electronic means, under [section 86(1)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the Act.
 
-- (a) must keep a record of all applications filed in an office of the Tribunal; and
-- (b) is responsible for the safe custody of all papers that are, for the time being, records held in an office of the Tribunal.
+(2) All applications and related papers and other related documents must be kept in the way (including by electronic means) approved by the chief executive, who is to be responsible for ensuring their safe custody.
 
-(2) An application and all related papers must be kept with the records of the office that, in terms of [section 86(3)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95591) of the Act, is the appropriate office of the Tribunal.
+(3) Subclause (2) does not apply to any records or papers to which [section 74(1)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95566) of the Act applies.
 
-(3) Subclause (2) does not apply to any application that is referred to the Registrar under [section 87](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95592) or [88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act.
+<details><summary>Amendment history</summary>
 
-SR 1998/257 [r 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/257-residential-tenancies-rules-1998.md)
+- Rule 5: replaced, on 1 July 2016, by [rule 6](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872647) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+
+</details>
 
 <a id="DLM3171410"></a>
 
-#### 6 Keeping and transmission of documents
+#### 6 Electronic documents
 
-(1) Documents held in an office of the Tribunal or by the Registrar may be kept in any manner that the chief executive of the department or the chief executive of the Ministry of Justice thinks fit, including by means of a device or facility—
+(1) Any electronic means approved by the chief executive, or by the chief executive of the Ministry of Justice, for the keeping of documents must, subject to any appropriate restrictions on access, permit the documents to be readily—
 
-- (a) that records or stores information electronically; and
-- (b) that permits the information so recorded or stored to be readily inspected or reproduced in usable form; and
-- (c) that permits the information to be accessed by electronic means.
+- (a) inspected or reproduced in usable form; and
+- (b) accessed by electronic means.
 
-(2) A document that is transmitted electronically, or that is reproduced from an electronic transmission, is to be regarded as an original document if it—
+(2) Sealed orders and other sealed documents may be created, and made available, by any electronic means approved by the chief executive or by the chief executive of the Ministry of Justice.
 
-- (a) is sent from an office of the Tribunal or by a Registrar; and
-- (b) is received in an office of the Tribunal or by a Registrar.
+(3) An electronic document that falls within 1 or more of the following paragraphs is to be regarded as an original document:
 
-(3) A signature that appears on a document to which subclause (2) applies is to be regarded as an original signature in the absence of evidence to the contrary.
+- (a) a document that is, or is included with, an application filed or made by electronic means:
+- (b) a document kept by any electronic means approved by the chief executive or by the chief executive of the Ministry of Justice:
+- (c) a document that is transmitted electronically to or from, or that is otherwise made available electronically to or by, an authorised delegate, an office of the Tribunal, or a Registrar:
+- (d) a sealed order or other sealed document created or made available under subclause (2).
 
-SR 1998/257 [r 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/257-residential-tenancies-rules-1998.md)
+(4) A printed version of an electronic document that falls within any of paragraphs (a) to (d) of subclause (3) is to be regarded as an original document if the printed version is produced directly from the electronic document.
+
+(5) The Tribunal or a court may rule that subclause (3) or (4) is not to apply to a particular document.
+
+<details><summary>Amendment history</summary>
+
+- Rule 6: replaced, on 1 July 2016, by [rule 7](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872649) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+
+</details>
 
 <a id="DLM3171411"></a>
 
 #### 7 Sealing of Tenancy Mediator's order
 
-(1) In any case where an order made by a Tenancy Mediator is to be filed under [section 88(5)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, the order must be filed within 6 months from the date on which the order is made or, if the order is a conditional order, the date on which that order becomes a final order.
+(1) *\[Revoked\]*
 
-(2) In order to be sealed, an order of a Tenancy Mediator—
+(2) In order to be sealed under [section 88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an order of a Tenancy Mediator—
 
 - (a) must be in a form approved by the chief executive; and
 - (b) must contain a certificate, signed by the Tenancy Mediator who made the order, that states that the order gives effect to an agreement reached in mediation; and
-- (c) must contain the endorsement of an authorised delegate or a Tenancy Mediator that states that the order is a true copy of an order made in mediation; and
+- (c) *\[Revoked\]*
 - (d) may contain the signatures of all or any of the parties, but a Tenancy Adjudicator may not refuse to seal an order solely on the ground that the parties have not signed it.
 
 (3) Before the chief executive approves a proposed form for the purposes of subclause (2)(a), the chief executive must consult the Principal Tenancy Adjudicator about the proposed form.
 
-(4) When an order made by a Tenancy Mediator is filed, under [section 88(5)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an authorised delegate or Tenancy Mediator must, as soon as practicable,—
+(4) *\[Revoked\]*
 
-- (a) authenticate the copy of the order filed with the request by endorsing on the face of the copy the words “This is a true copy of an order made in mediation”, and must sign and date the endorsement; and
-- (b) cause a copy of the authenticated order, and copies of any other papers relating to the matter, to be forwarded to the Registrar, who must arrange for it to be considered by a Tenancy Adjudicator for the purposes of [section 88(6)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act.
+(5) If a Tenancy Adjudicator seals an order of a Tenancy Mediator under [section 88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an authorised delegate must arrange for a sealed copy of the order to be made available to each party.
 
-(5) When the Tenancy Adjudicator seals the order, the Registrar must issue a sealed copy of the order to the applicant and to the other party.
+(6) If a Tenancy Adjudicator declines to seal an order of a Tenancy Mediator under [section 88](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act, an authorised delegate must arrange for each party to be informed of that decision and the reasons for it (including whether the Tenancy Adjudicator has directed that the matter be reconsidered and determined by the Tribunal).
 
-(6) If the Tenancy Adjudicator declines to seal the order, the Registrar must inform the applicant and the other party of that decision and the reasons for it.
-
-(7) If the Tenancy Adjudicator directs that the matter is to be reconsidered and determined by the Tribunal, the Registrar must also inform the applicant and the other party of the time and place fixed for the sitting of the Tribunal.
+(7) *\[Revoked\]*
 
 SR 1998/257 [r 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/257-residential-tenancies-rules-1998.md)
+
+<details><summary>Amendment history</summary>
+
+- Rule 7(1): revoked, on 1 July 2016, by [rule 8(1)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(2): amended, on 1 July 2016, by [rule 8(2)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(2)(c): revoked, on 1 July 2016, by [rule 8(3)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(4): revoked, on 1 July 2016, by [rule 8(4)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(5): replaced, on 1 July 2016, by [rule 8(5)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(6): replaced, on 1 July 2016, by [rule 8(5)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+- Rule 7(7): revoked, on 1 July 2016, by [rule 8(5)](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872651) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+
+</details>
 
 <a id="DLM3171412"></a>
 
@@ -265,55 +302,67 @@ The [Residential Tenancies Rules 1998](https://github.com/joshmcarthur/nz-legisl
 
 [Residential Tenancies Rules 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/257-residential-tenancies-rules-1998.md)
 
+<a id="DLM6898109"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#DLM6898108)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 1 July 2016, by [rule 9](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872620) of the Residential Tenancies Amendment Rules 2016 (LI 2016/143).
+
+</details>
+
+<a id="DLM6898110"></a>
+
+## Part 1 Provision relating to Residential Tenancies Amendment Rules 2016
+
+<a id="DLM6898111"></a>
+
+#### 1 Transitional provision relating to revocation of rule 7(1) (time limit for filing of Tenancy Mediator’s order for sealing)
+
+(1) Subclause (2) applies to a settlement order if the relevant date falls before 1 January 2016.
+
+(2) No application may be made by the Tenancy Mediator or a party under any arrangements made by the chief executives for the purposes of [section 88(5)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act.
+
+(3) Subclause (4) applies to a settlement order if the relevant date falls on or after 1 January 2016 but before 1 July 2016.
+
+(4) Any application by the Tenancy Mediator or a party under any arrangements made by the chief executives for the purposes of [section 88(5)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95594) of the Act must be made within 6 months from the relevant date.
+
+(5) In this clause,—
+
+**chief executives** means the chief executive and the chief executive of the Ministry of Justice
+
+**relevant date**, in relation to a settlement order, means—
+
+- (a) the date on which the order is made; or
+- (b) if the order is a conditional order, the date on which the order becomes a final order
+
+**settlement order** means an order of a Tenancy Mediator to give effect to an agreed settlement.
+
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 26 August 2010.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Residential Tenancies Rules 2010. The reprint incorporates all the amendments to the rules as at 20 June 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Residential Tenancies Rules 2010 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Residential Tenancies Amendment Rules 2016](../2016/143-residential-tenancies-amendment-rules-2016.md#DLM6872633) (LI 2016/143)
 
 [Residential Tenancies Amendment Rules 2011](../2011/124-residential-tenancies-amendment-rules-2011.md#DLM3698100) (SR 2011/124)
