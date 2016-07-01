@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 1 November 2007
 
@@ -537,11 +537,11 @@ amount, deduction, income year, loss
 
 (5B) A person who makes a retirement scheme contribution to a retirement savings scheme must pay RSCT under the RSCT rules.
 
-**FDP**
+**Residential land purchase amount**
 
-(6) *\[Repealed\]*
+(6) A person described in [section RL 3](#DLM6890110) (Associated persons: who must pay, and how?) must withhold an amount from a residential land purchase amount under the RLWT rules.
 
-amount, dividend, employer's superannuation cash contribution, ESCT, ESCT rules, FBT rules, fringe benefit, fringe benefit tax, non-resident passive income, NRWT rules, pay, PAYE income payment, PAYE rules, resident passive income, retirement savings scheme, retirement scheme contribution, RSCT, RSCT rules, RWT rules, superannuation fund
+amount, dividend, employer's superannuation cash contribution, ESCT, ESCT rules, FBT rules, fringe benefit, fringe benefit tax, non-resident passive income, NRWT rules, pay, PAYE income payment, PAYE rules, resident passive income, residential land purchase amount, retirement savings scheme, retirement scheme contribution, RLWT rules, RSCT, RSCT rules, RWT rules, superannuation fund
 
 2004 No 35 s [BE 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -553,16 +553,18 @@ amount, dividend, employer's superannuation cash contribution, ESCT, ESCT rules,
 - Section BE 1(5): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 5(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BE 1(5B) heading: inserted, on 1 April 2008, by [section 308(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172357) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section BE 1(5B): inserted, on 1 April 2008, by [section 308(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172357) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section BE 1(6) heading: repealed (with effect on 30 June 2009), on 6 October 2009, pursuant to [section 5(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section BE 1(6): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 5(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BE 1(6) heading: replaced, on 1 July 2016, by [section 38(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656223) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section BE 1(6): replaced, on 1 July 2016, by [section 38(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656223) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section BE 1 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 5(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BE 1 list of defined terms **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 5(5)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BE 1 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 5(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BE 1 list of defined terms **FDP rules**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 5(6)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BE 1 list of defined terms **PAYE income payment**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 5(5)(b)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section BE 1 list of defined terms **PAYE payment**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 5(5)(a)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400115) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BE 1 list of defined terms **residential land purchase amount**: inserted, on 1 July 2016, by [section 38(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656223) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section BE 1 list of defined terms **retirement savings scheme**: inserted, on 1 April 2008, by [section 308(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172357) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section BE 1 list of defined terms **retirement scheme contribution**: inserted, on 1 April 2008, by [section 308(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172357) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section BE 1 list of defined terms **RLWT rules**: inserted, on 1 July 2016, by [section 38(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656223) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section BE 1 list of defined terms **RSCT**: inserted, on 1 April 2008, by [section 308(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172357) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section BE 1 list of defined terms **RSCT rules**: inserted, on 1 April 2008, by [section 308(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172357) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -580,19 +582,20 @@ A person must pay the following types of income or ancillary tax under the relev
 
 - (a) qualifying company election tax under [Part H](#DLM1517125) (Taxation of certain entities):
 - (b) income tax on taxable distributions from non-complying trusts under [Part H](#DLM1517125):
-- (c) further income tax under [Part O](#DLM1518630) (Memorandum accounts).
-- (d) *\[Repealed\]*
+- (c) further income tax under [Part O](#DLM1518630) (Memorandum accounts):
+- (d) RLWT under [subpart RL](#DLM6890112) (Residential land withholding tax), if the person is described in [section RL 2](#DLM6890114) (Vendors: who must pay, and how?).
 - (e) *\[Repealed\]*
 
-ancillary tax, further income tax, income tax, non-complying trust, pay, qualifying company election tax, taxable distribution, withdrawal tax
+ancillary tax, further income tax, income tax, non-complying trust, pay, qualifying company election tax, RLWT, taxable distribution, withdrawal tax
 
 2004 No 35 s [BF 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
-- Section BF 1(d): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 6(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BF 1(d): replaced, on 1 July 2016, by [section 39(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656224) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section BF 1(e): repealed, on 2 June 2016, by [section 4](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516016) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section BF 1 list of defined terms **further FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 6(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400116) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section BF 1 list of defined terms **RLWT**: inserted, on 1 July 2016, by [section 39(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656224) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -68573,6 +68576,7 @@ Commissioner, foreign attributed income, foreign income tax, imputation credit, 
 - (b) [section LB 2](#DLM1517917) (Tax credits for provisional tax payments):
 - (c) [section LB 3](#DLM1517919) (Tax credits for resident withholding tax):
 - (cb) [section LB 6](#DLM1517925) (Tax credits for RSCT):
+- (cc) [section LB 6B](#DLM6890116) (Tax credits for RLWT):
 - (d) [subpart LF](#DLM1518065) (Tax credits for foreign dividend payment (FDP) credits):
 - (db) [subpart LH](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172666) (Tax credits for expenditure on research and development), although modified by [section LH 2(6)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172669) (Tax credits relating to expenditure on research and development):
 - (e) [subpart LO](#DLM1518260) (Tax credits for Maori authority credits):
@@ -68603,6 +68607,7 @@ assessment, Commissioner, income tax liability, PAYE, provisional tax, RWT, tax 
 <details><summary>Amendment history</summary>
 
 - Section LA 6(1)(cb): inserted, on 1 April 2008, by [section 433(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section LA 6(1)(cc): inserted, on 1 July 2016, by [section 43](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656226) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section LA 6(1)(db): inserted, on 1 April 2008, by [section 433(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172631) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section LA 6(1)(e): amended (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section LA 6(1)(f): added (with effect on 1 April 2008), on 6 October 2009, by [section 308(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1400830) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -68929,6 +68934,20 @@ amount, excluded income, income, income year, non-resident, NRWT, pay, resident 
 <details><summary>Amendment history</summary>
 
 - Section LB 6: substituted, on 1 April 2008, by [section 438(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172636) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+
+</details>
+
+<a id="DLM6890116"></a>
+
+#### LB 6B Tax credits for RLWT
+
+A person has a tax credit, for the tax year corresponding to an income year in which they dispose of residential land, equal to the amount of RLWT paid in relation to that residential land.
+
+amount, dispose, income year, residential land, RLWT, tax credit, tax year
+
+<details><summary>Amendment history</summary>
+
+- Section LB 6B: inserted, on 1 July 2016, by [section 44](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656227) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -86415,6 +86434,26 @@ Commissioner, pay, retirement savings scheme, RSCT
 
 </details>
 
+<a id="DLM6887152"></a>
+
+#### RA 6C Withholding and payment obligations for residential land
+
+**RLWT: vendors**
+
+(1) A person described in [section RL 2](#DLM6890114) (Vendors: who must pay, and how?) must pay RLWT for a residential land purchase amount to the Commissioner under [subpart RL](#DLM6890112) (Residential land withholding tax) by the due date.
+
+**RLWT: associated persons**
+
+(2) A person described in [section RL 3](#DLM6890110) (Associated persons: who must pay, and how?) must withhold and pay RLWT for a residential land purchase amount to the Commissioner under [subpart RL](#DLM6890112) by the due date.
+
+pay, residential land purchase amount, RLWT
+
+<details><summary>Amendment history</summary>
+
+- Section RA 6C: inserted, on 1 July 2016, by [section 46](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656231) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 <a id="DLM1519739"></a>
 
 #### RA 7 Payment of tax by public authorities
@@ -86465,9 +86504,9 @@ amount, combined tax and earner-related payment, pay, replacement payment, share
 
 (1) This section applies when—
 
-- (a) a person liable to withhold an amount of tax for a PAYE income payment, an employer's superannuation cash contribution, a retirement scheme contribution, a payment of resident passive income, or a payment of non-resident passive income, does not withhold and pay the amount to the Commissioner; or
-- (b) a person liable to pay an amount of tax to the Commissioner for a fringe benefit does not pay the amount.
-- (c) *\[Repealed\]*
+- (a) a person liable to withhold an amount of tax for a PAYE income payment, a residential land purchase amount, an employer's superannuation cash contribution, a retirement scheme contribution, a payment of resident passive income, or a payment of non-resident passive income, does not withhold and pay the amount to the Commissioner; or
+- (b) a person liable to pay an amount of tax to the Commissioner for a fringe benefit does not pay the amount; or
+- (c) a vendor liable to pay an amount of RLWT does not pay the amount.
 
 **Debt payable to Commissioner**
 
@@ -86481,19 +86520,22 @@ amount, combined tax and earner-related payment, pay, replacement payment, share
 
 (4) The amount includes a combined tax and earner-related payment.
 
-amount, amount of tax, combined tax and earner-related payment, Commissioner, employer’s superannuation cash contribution, fringe benefit, non-resident passive income, pay, PAYE income payment, resident passive income
+amount, amount of tax, combined tax and earner-related payment, Commissioner, employer’s superannuation cash contribution, fringe benefit, non-resident passive income, pay, PAYE income payment, resident passive income, residential land purchase amount, RLWT
 
 2004 No 35 ss [NC 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NC 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 1W(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NEB 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
 <details><summary>Amendment history</summary>
 
+- Section RA 10(1)(a): amended, on 1 July 2016, by [section 47(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656234) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 10(1)(a): amended (with effect on 1 April 2008), on 6 October 2009, by [section 491(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401078) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 10(1)(a): amended, on 1 April 2008, by [section 523(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172900) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
-- Section RA 10(1)(b): amended (with effect on 30 June 2009), on 6 October 2009, by [section 491(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401078) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
-- Section RA 10(1)(c): repealed (with effect on 30 June 2009), on 6 October 2009, by [section 491(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401078) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 10(1)(b): amended, on 1 July 2016, by [section 47(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656234) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RA 10(1)(c): replaced, by [section 47(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656234) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 10 list of defined terms **employer's superannuation cash contribution**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 491(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401078) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 10 list of defined terms **employer's superannuation contribution**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 491(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401078) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 10 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 491(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401078) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 10 list of defined terms **residential land purchase amount**: inserted, on 1 July 2016, by [section 47(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656234) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RA 10 list of defined terms **RLWT**: inserted, on 1 July 2016, by [section 47(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656234) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 10 compare note: amended, on 1 April 2008, by [section 523(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172900) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
 </details>
@@ -86649,7 +86691,8 @@ pay, provisional tax, tax year
 
 - (a) to withhold under [section RA 5](#DLM1519735) an amount of tax for a payment and pay it to the Commissioner; or
 - (b) to withhold and pay, or pay, under [section RA 6](#DLM1519737) an amount to the Commissioner for a payment received or benefit provided by them; or
-- (c) to withhold and pay under [section RA 6B](#DLM1630908) an amount of tax to the Commissioner for a retirement scheme contribution.
+- (c) to withhold and pay under [section RA 6B](#DLM1630908) an amount of tax to the Commissioner for a retirement scheme contribution; or
+- (d) to pay under [section RA 6C(1)](#DLM6887152) or to withhold and pay under section RA 6C(2), an amount to the Commissioner for a residential land purchase amount.
 
 **When payment due**
 
@@ -86668,7 +86711,7 @@ pay, provisional tax, tax year
 - (a) for PAYE and ESCT payable for 2 payment periods in a month under [section RD 4(1)(b)](#DLM1519944) or [RD 65(3)](#DLM1520142) (which set out the basis for payment of PAYE and ESCT),—
   - (i) for the first payment period, the 15th day of the month; and
   - (ii) for the second payment period, the last day of the month:
-- (b) for PAYE, RWT, NRWT, and RSCT payable monthly under [section RD 4(1)(a)](#DLM1519944), [RE 21(2) and (7)](#DLM1520279), [RF 13(3)](#DLM1520371), or [RH 2(2)](#DLM1690711) (which set out the basis for payment of PAYE, RWT, NRWT, and RSCT), as applicable, the last day of a month:
+- (b) for PAYE, RWT, NRWT, RSCT, and RLWT payable monthly under [section RD 4(1)(a)](#DLM1519944), [RE 21(2) and (7)](#DLM1520279), [RF 13(3)](#DLM1520371), [RH 2(2)](#DLM1690711), or [RL 5](#DLM6890122) (which set out the basis for payment of PAYE, RWT, NRWT, RSCT, and RLWT), as applicable, the last day of a month:
 - (c) for FBT payable quarterly under [sections RD 58](#DLM1520125), [RD 59](#DLM1520127), and [RD 62](#DLM1520133) (which set out the basis for payment of FBT), the last day of a quarter:
 - (d) for RWT and NRWT payable by instalment under [section RE 21(3)](#DLM1520279) or [RF 13(2)](#DLM1520371) (which set out the basis for payment of RWT and NRWT)—
   - (i) for the first instalment, the last day of September; and
@@ -86698,7 +86741,7 @@ pay, provisional tax, tax year
 
 (7) The Commissioner may extend the time for payment of NRWT.
 
-amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, retirement scheme contribution, RSCT, RWT, second payment period, tax year, terminal tax
+amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, first payment period, income year, non-resident passive income, NRWT, pay, PAYE, quarter, resident passive income, residential land purchase amount, retirement scheme contribution, RLWT, RSCT, RWT, second payment period, tax year, terminal tax
 
 2004 No 35 ss [NC 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 9(2), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [ND 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NE 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NEB 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NF 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NG 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md), [NH 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md)
 
@@ -86706,14 +86749,20 @@ amount of tax, assessment, close company, Commissioner, end date, ESCT, FBT, fir
 
 - Section RA 15(1)(b): amended, on 1 April 2008, by [section 524(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section RA 15(1)(c): added, on 1 April 2008, by [section 524(1)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(1)(c): amended, on 1 July 2016, by [section 48(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RA 15(1)(d): inserted, on 1 July 2016, by [section 48(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(2)(b): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 492(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(c): substituted (with effect on 1 April 2009), on 6 October 2009, by [section 492(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(cb): inserted (with effect on 1 April 2009), on 6 October 2009, by [section 492(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(2)(d): substituted (with effect on 1 April 2008), on 6 October 2009, by [section 492(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15(3)(b): substituted, on 1 April 2008, by [section 524(2)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15(3)(b): amended, on 1 July 2016, by [section 48(2)(a)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section RA 15(3)(b): amended, on 1 July 2016, by [section 48(2)(b)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15(3)(c): substituted (with effect on 30 June 2009), on 6 October 2009, by [section 492(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section RA 15 list of defined terms **FDP**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 492(4)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401079) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section RA 15 list of defined terms **residential land purchase amount**: inserted, on 1 July 2016, by [section 48(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms **retirement scheme contribution**: inserted, on 1 April 2008, by [section 524(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section RA 15 list of defined terms **RLWT**: inserted, on 1 July 2016, by [section 48(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656235) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section RA 15 list of defined terms **RSCT**: inserted (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section RA 15 compare note: amended, on 1 April 2008, by [section 524(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172901) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 
@@ -93374,6 +93423,240 @@ amount, amount of tax, retirement savings scheme, retirement scheme contribution
 
 </details>
 
+<a id="DLM6890112"></a>
+
+### Subpart RL Residential land withholding tax
+
+<details><summary>Amendment history</summary>
+
+- Subpart RL: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6891039"></a>
+
+#### RL 1 Residential land withholding tax
+
+**What this subpart does**
+
+(1) This subpart imposes an obligation to pay a tax called residential land withholding tax (**RLWT**).
+
+**When this subpart applies**
+
+(2) This subpart applies for a residential land purchase amount in relation to a disposal of residential land located in New Zealand by a person (the **vendor**) to another person (the **purchaser**) if—
+
+- (a) the relevant residential land purchase amount would be income of the vendor under [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land), ignoring sections CB 6A(6) and [CB 16A](#DLM6663109) (which relate to the bright-line test); and
+- (b) the vendor is an offshore RLWT person.
+
+**How this subpart applies to joint owners**
+
+(3) For the purposes of this subpart, vendors who are co-owners are treated as disposing of separate residential land on the basis of an appropriate split of the underlying residential land and the consideration for its disposal.
+
+**When this subpart does not apply**
+
+(4) This subpart does not apply if the vendor holds an RLWT certificate of exemption that applies for the disposal of the relevant residential land. [Section 54E](../1994/166-tax-administration-act-1994.md#DLM6890407) of the Tax Administration Act 1994 provides for the issue of RLWT certificates of exemption to vendors.
+
+**Specific rules**
+
+(5) In this subpart,—
+
+- (a) [section RL 2](#DLM6890114) provides rules for vendors and conveyancers in relation to who must pay RLWT and satisfy RLWT liability:
+- (b) [section RL 3](#DLM6890110) provides rules for purchasers in relation to who must withhold RLWT from relevant residential land purchase amounts. It also provides rules for segregating the RLWT withheld:
+- (c) [section RL 4](#DLM6890128) provides rules for calculating how much tax must be paid or withheld and paid for residential land purchase amounts:
+- (d) [section RL 5](#DLM6890122) provides rules for paying RLWT:
+- (e) [section RL 6](#DLM6890131) provides rules for the Commissioner repaying RLWT.
+
+**Return and information provisions in Tax Administration Act 1994**
+
+(6) [Sections 54B](../1994/166-tax-administration-act-1994.md#DLM6890193), [54C](../1994/166-tax-administration-act-1994.md#DLM6890401), and [54D](../1994/166-tax-administration-act-1994.md#DLM6890405) of the Tax Administration Act 1994 provide for the giving of returns and information in relation to RLWT obligations.
+
+dispose, land, offshore RLWT person, residential land, residential land purchase amount, RLWT, RLWT certificate of exemption
+
+<details><summary>Amendment history</summary>
+
+- Section RL 1: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890114"></a>
+
+#### RL 2 Vendors: who must pay, and how?
+
+**Liability of vendor**
+
+(1) The vendor is liable to pay the amount of RLWT provided in [section RL 4](#DLM6890128).
+
+**Conveyancers: agency for RLWT obligations**
+
+(2) The vendor’s conveyancer, or if the vendor does not have a conveyancer, the purchaser’s conveyancer, is treated as the agent (the **paying agent**) of the vendor in relation to the RLWT, and, in relation to the RLWT, must provide returns and satisfy the vendor’s liability.
+
+**Conveyancers: no agency for other obligations**
+
+(3) The paying agent is not treated as the vendor’s agent for income, or for a tax obligation other than RLWT, solely because of their agency in relation to RLWT.
+
+**Conveyancers: relationship with subject matter**
+
+(4) [Sections HD 2](#DLM1517382), [HD 3](#DLM1517384), and [HD 4](#DLM1517386) (which relate to agents) do not apply to a paying agent that is agent only in relation to RLWT.
+
+**Liability of conveyancers**
+
+(5) The paying agent, as agent in relation to the RLWT, is not jointly and severally liable in relation to the vendor’s RLWT or in relation to a debt under [section RA 10](#DLM1519745) (When obligations not met). The vendor alone is liable to pay the RLWT, despite the paying agent’s obligation to satisfy the vendor’s liability.
+
+**Liability of conveyancers: exception for penalties**
+
+(6) Despite subsection (5), if the paying agent fails to satisfy the vendor’s liability, then,—
+
+- (a) for the purposes of [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994, the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has subtracted or retained an amount from a residential land purchase; or
+- (b) for the purposes of [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 other than [section 139B](../1994/166-tax-administration-act-1994.md#DLM356138), the paying agent is treated as failing to pay an amount of withholding tax equal to the amount of RLWT liability they failed to satisfy, if the paying agent has not subtracted or retained an amount from a residential land purchase.
+
+**Liability of conveyancers: reasonable reliance**
+
+(7) A paying agent is not liable for a penalty under [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994 for a failure described in subsection (6)(b) if, for that failure,—
+
+- (a) the paying agent has relied on a form and accompanying documents given to them in accordance with [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994; and
+- (b) the paying agent’s reliance on the form and accompanying documents is reasonable.
+
+**Treatment of amount**
+
+(8) An amount subtracted or retained from a residential land purchase by a paying agent to satisfy the vendor’s RLWT liability—
+
+- (a) is treated as received—
+  - (i) by the vendor; and
+  - (ii) at the time the residential land purchase amount is paid to them; and
+- (b) is treated for the purposes of this Act as derived by the vendor at the same time and in the same way as they derive the residential land purchase amount.
+
+agent, amount, amount of tax, Commissioner, conveyancer, pay, residential land purchase amount, RLWT
+
+<details><summary>Amendment history</summary>
+
+- Section RL 2: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890110"></a>
+
+#### RL 3 Associated persons: who must pay, and how?
+
+Despite [section RL 2](#DLM6890114), if the vendor and purchaser are associated persons—
+
+- (a) the vendor is not liable to pay the amount of RLWT provided in [section RL 4](#DLM6890128); and
+- (b) the purchaser must withhold the amount of RLWT provided in [section RL 4](#DLM6890128).
+
+amount, associated person, RLWT, RLWT rules
+
+<details><summary>Amendment history</summary>
+
+- Section RL 3: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890128"></a>
+
+#### RL 4 How much RLWT?
+
+**How much tax?**
+
+(1) The total amount (**RLWT**) that the relevant person described in [section RL 2](#DLM6890114) or [RL 3](#DLM6890110) must pay or withhold for residential land purchase amounts is equal to the lesser of the amounts described in subsections (2), (4), and (6). The RLWT is paid or withheld for each residential land purchase amount, up to the maximum of the relevant residential land purchase amount.
+
+**Calculation of amount**
+
+(2) For the purposes of subsection (1), the amount is the greater of zero and the amount calculated using the formula—
+
+RLWT rate × (current purchase price − vendor’s acquisition cost).
+
+**Definition of items in formula**
+
+(3) In the formula in subsection (2),—
+
+- (a) **RLWT rate** means the rate provided in schedule 1, part A, [clause 1](#DLM1523194), table 1, row 4 or, if the vendor is a company that is not acting as a trustee, the rate provided in schedule 1, part A, [clause 2](#DLM1523201):
+- (b) **current purchase price** is the purchase price agreed by the vendor and purchaser for the disposal of the residential land, including deposits and part payments, that the residential land purchase amount relates to:
+- (c) **vendor’s acquisition cost** is the purchase price paid by the vendor for their acquisition of the residential land.
+
+**Calculation of amount**
+
+(4) For the purposes of subsection (1), the amount is calculated using the formula—
+
+0.10 × current purchase price.
+
+**Definition of item in formula**
+
+(5) In the formula in subsection (4), **current purchase price** has the same meaning as in subsection (3)(b).
+
+**Calculation of amount**
+
+(6) For the purposes of subsection (1), the amount is the greater of zero and the amount calculated using the formula—
+
+current purchase price − security discharge amount − outstanding rates.
+
+**Definition of items in formula**
+
+(7) In the formula in subsection (6),—
+
+- (a) **current purchase price** has the same meaning as in subsection (3)(b):
+- (b) **security discharge amount** is—
+  - (i) zero, if paragraph (ii) does not apply:
+  - (ii) the total of the amounts required by licensed security holders to discharge their mortgages or other securities over the residential land, if the relevant person who must pay RLWT is the vendor or the vendor’s conveyancer:
+- (c) **outstanding rates** is the amount of local authority rates outstanding.
+
+**A definition**
+
+(8) In this section, **licensed security holder** means a person who has a mortgage or other security over the relevant residential land, if that person is—
+
+- (a) a registered bank:
+- (b) a licensed NBDT, as defined in [section 4](../2013/104-non-bank-deposit-takers-act-2013.md#DLM3918922) of the Non-bank Deposit Takers Act 2013.
+
+amount, amount of tax, company, dispose, licensed security holder, registered bank, residential land, residential land purchase amount, RLWT
+
+<details><summary>Amendment history</summary>
+
+- Section RL 4: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890122"></a>
+
+#### RL 5 Paying RLWT
+
+**Paying RLWT**
+
+(1) A person who is required to pay or withhold RLWT must pay the amount of tax to the Commissioner under [section RA 15](#DLM1519761) (Payment dates for interim and other tax payments).
+
+**Basis for payment of RLWT**
+
+(2) For the purposes of [section RA 6C](#DLM6887152) (Withholding and payment obligations for residential land), the person must pay the amount of tax on a monthly basis.
+
+amount of tax, Commissioner, RLWT
+
+<details><summary>Amendment history</summary>
+
+- Section RL 5: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6890131"></a>
+
+#### RL 6 Commissioner repaying RLWT
+
+**Repaying RLWT**
+
+(1) An amount of RLWT paid in relation to a person’s disposal of residential land may be repaid by the Commissioner to the person if and to the extent to which—
+
+- (a) a tax credit for the RLWT is likely to be a surplus credit under [section BC 8(4)](#DLM1512355) for the relevant tax year, treating the person as only having income and deductions for land for the tax year and the relevant tax rate provided in [section RL 4(3)](#DLM6890128); and
+- (b) the person has no outstanding tax obligations under the Inland Revenue Acts; and
+- (c) the person gives the Commissioner the information in the form prescribed under [section 54D](../1994/166-tax-administration-act-1994.md#DLM6890405) of the Tax Administration Act 1994, including any prescribed accompanying documents.
+
+**Effect of repaying RLWT**
+
+(2) For the purposes of [section LB 6B](#DLM6890116) (Tax credits for RLWT), an amount of RLWT repaid by the Commissioner is treated as not paid in relation to the residential land that the person disposed of.
+
+amount, Commissioner, dispose, land, residential land, RLWT
+
+<details><summary>Amendment history</summary>
+
+- Section RL 6: inserted, on 1 July 2016, by [section 49](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656236) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 <a id="DLM1520411"></a>
 
 ### Subpart RM Refunds
@@ -95634,7 +95917,7 @@ In this Act, unless the context requires otherwise,—
 
 **amount of all consideration** is defined in [section EZ 48](#DLM1516137) (Definitions) for the purposes of the old financial arrangements rules
 
-**amount of tax**, for a payment, includes the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RWT rules, or NRWT rules
+**amount of tax**, for a payment, includes the amount of tax that must be withheld and paid, or paid to the Commissioner under the PAYE rules, ESCT rules, RSCT rules, RLWT rules, RWT rules, or NRWT rules
 
 **ancillary tax** means—
 
@@ -95650,6 +95933,7 @@ In this Act, unless the context requires otherwise,—
 - (j) FBT:
 - (k) ESCT:
 - (kb) RSCT:
+- (kc) RLWT:
 - (l) RWT:
 - (m) NRWT
 - (n) *\[Repealed\]*
@@ -95873,7 +96157,7 @@ In this Act, unless the context requires otherwise,—
 
 **bribe** is defined in [section DB 45(4)](#DLM1513696) (Bribes) for the purposes of that section
 
-**bright-line date** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section and [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years)
+**bright-line date** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
 
 **broodmare** means a broodmare that is bloodstock
 
@@ -96289,6 +96573,11 @@ In this Act, unless the context requires otherwise,—
   - (i) for the holder to have a right to subscribe for shares or stock in the capital of the company or in the capital of another company; or
   - (ii) for the amount or any part of the amount, with or without interest and whether at par or otherwise, to be converted into or repaid by the issue of shares in the company, whether the conversion or repayment by the issue of shares is mandatory or is at the option of the company or of the holder
 
+**conveyancer** means,—
+
+- (a) for a vendor or a purchaser, the lawyer, incorporated law firm, conveyancing practitioner, or incorporated conveyancing firm that provides **conveyancing services**, as that term is used in the [Lawyers and Conveyancers Act 2006](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM364938), to the vendor or purchaser using a New Zealand-based trust account; but
+- (b) for a purchaser who does not have a conveyancer described in paragraph (a), the purchaser themselves
+
 **co-operative company** does not include a statutory producer board
 
 **copyright in a sound recording** means the copyright in the version of the recording of which copies have been sold or offered for sale to the public
@@ -96401,7 +96690,7 @@ In this Act, unless the context requires otherwise,—
 
 **current value** is defined in [section HR 3(4)](#DLM1517644) (Definitions for [section HR 2](#DLM1517642): group investment funds) for the purposes of [section HR 2](#DLM1517642) (Group investment funds)
 
-**date of acquisition** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section and [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years)
+**date of acquisition** is defined in [section CB 6A](#DLM6662300) (Disposal within 2 years: bright-line test for residential land) for the purposes of that section, [section CB 16A](#DLM6663109) (Main home exclusion for disposal within 2 years), and [section 54C](../1994/166-tax-administration-act-1994.md#DLM6890401) of the Tax Administration Act 1994
 
 **date of transfer**, in [subpart FB](#DLM1516327) (Transfers of relationship property), and in the definitions of **year of transfer**, for property transferred under a relationship agreement, means the date on which the property was transferred
 
@@ -98035,6 +98324,8 @@ In this Act, unless the context requires otherwise,—
 
 **licence-specific assets** is defined in [section DZ 5(6)](#DLM1514215) (Farm-out arrangements for petroleum mining before 16 December 1991) for the purposes of that section
 
+**licensed security holder** is defined in [section RL 4(8)](#DLM6890128) (How much RLWT?) for the purposes of section RL 4
+
 **life financial reinsurance** is defined in [section EY 12](#DLM1515800) (Meaning of life reinsurance)
 
 **life fund PIE** means a separate identifiable fund forming part of a life insurer that—
@@ -98194,7 +98485,7 @@ In this Act, unless the context requires otherwise,—
 **look-through company** means an entity—
 
 - (a) that is described in paragraph (a) of the definition of **company**; and
-- (b) that, treating the entity as a company for the purposes of this definition, is resident in New Zealand under [section YD 2](#DLM1522977) (Residence of companies); and
+- (b) that, treating the entity as a company for the purposes of this definition, is resident in New Zealand under [section YD 2](#DLM1523137) (Residence of companies); and
 - (c) that is not treated under, or for the purposes of, a double tax agreement as not resident in New Zealand; and
 - (d) for which there are 5 or fewer look-through counted owners, treating look-through counted owners who are relatives, ignoring any later death or dissolution of marriage, union, or relationship, as 1 person; and
 - (e) for which all owners have only look-through interests; and
@@ -98836,6 +99127,27 @@ In this Act, unless the context requires otherwise,—
 **offshore development**
 
 **offshore permit area** is defined in [section CW 57](#DLM1513306) (Non-resident company involved in exploration and development activities) for the purposes of that section
+
+**offshore RLWT person** means, for the purposes of [subpart RL](#DLM6890112) (Residential land withholding tax),—
+
+- (a) a natural person, if—
+  - (i) the person is a New Zealand citizen who is outside New Zealand and they have not been in New Zealand within the last 3 years:
+  - (ii) the person holds a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300), and they are outside New Zealand and have not been in New Zealand within the last 12 months:
+  - (iii) the person is not a New Zealand citizen and they do not hold a residence class visa granted under the [Immigration Act 2009](../2009/51-immigration-act-2009.md#DLM1440300):
+- (b) a person that is a trustee of a trust, if—
+  - (i) more than 25% of the trustees of the trust are offshore RLWT persons:
+  - (ii) more than 25% of the people that have the power to appoint or remove a trustee of the trust, or to amend the trust deed, are offshore RLWT persons:
+  - (iii) all natural person beneficiaries and all natural person discretionary beneficiaries of the trust are offshore RLWT persons:
+  - (iv) all beneficiaries and all discretionary beneficiaries of the trust are offshore RLWT persons:
+  - (v) a beneficiary, including a discretionary beneficiary (a **beneficiary**), that is an offshore RLWT person has received a distribution from the trust in 1 of the last 4 years before the relevant disposal of residential land and, if the beneficiary is a natural person, the total distributions to the beneficiary for the relevant year are more than $5,000:
+  - (vi) the trust has disposed of residential land within 4 years before the relevant disposal of residential land and the trust has a beneficiary, including a discretionary beneficiary, that is an offshore RLWT person:
+- (c) a person, if—
+  - (i) the person is incorporated outside New Zealand:
+  - (ii) the person is not a natural person and is registered outside New Zealand:
+  - (iii) the person is constituted under foreign law:
+  - (iv) the person is a company or a partner in a limited partnership and more than 25% of the company’s directors or of the limited partnership’s general partners are offshore RLWT persons:
+  - (v) the person is a company and more than 25% of the company’s shareholder decision-making rights are held directly or indirectly by offshore RLWT persons:
+  - (vi) the person is a partner in a limited partnership or an owner of an effective look-through interest in a look-through company (**LTC**), and more than 25% of the partnership’s partnership shares or of the LTC’s effective look-through interests are held directly or indirectly by offshore RLWT persons
 
 **old company tax rate** means a 30% or 33% basic tax rate applying before the 2011–12 income year
 
@@ -99732,6 +100044,8 @@ In this Act, unless the context requires otherwise,—
   - (i) used predominantly as business premises:
   - (ii) farmland
 
+**residential land purchase amount** means, in relation to residential land located in New Zealand, an amount paid or payable for the disposal of the land, but excludes a deposit or part payment (the **part-amount**) if deposits and part payments, including the part-amount, total, in aggregate, less than 50% of the purchase price for the land
+
 **residential mortgage backed security** means a security that is backed by New Zealand-originated first mortgages on New Zealand residential property
 
 **residential purposes** is defined in [section CB 18(3)](#DLM1512448) (Residential exclusion from [section CB 14](#DLM1512437)) for the purposes of that section
@@ -99758,6 +100072,7 @@ In this Act, unless the context requires otherwise,—
   - (ii) [section LB 3](#DLM1517919) (Tax credits for resident withholding tax):
   - (iii) [section LB 5](#DLM1517923) (Tax credits for non-resident withholding tax):
   - (iiib) [section LB 6](#DLM1517925) (Tax credits for RSCT):
+  - (iiibb) [section LB 6B](#DLM6890116) (Tax credits for RLWT):
   - (iiic) [section LC 13](#DLM1949201) (Tax credits for independent earners):
   - (iv) [section LE 1](#DLM1518026) (Tax credits for imputation credits):
   - (v) [section LF 1](#DLM1518066) (Tax credits for FDP credits):
@@ -99821,6 +100136,16 @@ In this Act, unless the context requires otherwise,—
 **rights date** means, for an agreement for the sale and purchase of property or services, the date on which the first right in the property is transferred or the services are provided
 
 **ring-fenced tax loss** means an amount referred to in [section IA 7](#DLM1517705) (Restrictions relating to ring-fenced tax losses)
+
+**RLWT** means residential land withholding tax and refers to an amount payable under the RLWT rules
+
+**RLWT certificate of exemption** means a certificate of exemption issued by the Commissioner under [section 54E](../1994/166-tax-administration-act-1994.md#DLM6890407) of the Tax Administration Act 1994
+
+**RLWT rules** means—
+
+- (a) [sections LA 4](#DLM1517899), [LA 6](#DLM1517903), and [LB 6B](#DLM6890116) (which relate to tax credits for RLWT); and
+- (b) [subpart RL](#DLM6890112) (Residential land withholding tax); and
+- (c) [sections 54B](../1994/166-tax-administration-act-1994.md#DLM6890193), [54C](../1994/166-tax-administration-act-1994.md#DLM6890401), [54D](../1994/166-tax-administration-act-1994.md#DLM6890405), and [54E](../1994/166-tax-administration-act-1994.md#DLM6890407), and [Part 9](../1994/166-tax-administration-act-1994.md#DLM356110) of the Tax Administration Act 1994
 
 **RMBS special purpose vehicle**
 
@@ -100803,9 +101128,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **amalgamating company**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **amalgamation**: substituted (with effect on 30 September 2010), on 29 August 2011, by [section 130(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **amortising property** paragraph (b): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section YA 1 **amount of tax**: amended, on 1 July 2016, by [section 50(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **amount of tax**: amended (with effect on 1 April 2008), on 7 September 2010 (applying for the 2008–09 and later income years), by [section 117(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **amount of tax**: amended, on 1 April 2008, by [section 550(3)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **ancillary tax** paragraph (kb): inserted, on 1 April 2008, by [section 550(4)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **ancillary tax** paragraph (kc): inserted, on 1 July 2016, by [section 50(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **ancillary tax** paragraph (n): repealed, on 2 June 2016, by [section 71(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **apply**: inserted, on 2 June 2016, by [section 71(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516082) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section YA 1 **arm's length amount**: inserted (with effect on 30 June 2009), on 6 October 2009, by [section 557(11)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -100847,6 +101174,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **branch equivalent tax account**: replaced, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(8)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **bribe**: amended, on 7 November 2015, by [section 5(2)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **bright-line date**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(2)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **bright-line date**: amended, on 1 July 2016, by [section 50(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **building**: substituted, on 1 April 2011 (applying for the 2011–12 and later income years), by [section 132(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **calculation method**: amended (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(9)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **calculation period**: inserted, on 1 April 2010, by [section 557(24)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
@@ -100897,6 +101225,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **contractor R&D consideration**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(6)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **control**: repealed, on 1 April 2010, by [section 557(31)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **convert**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 557(32)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **conveyancer**: inserted, on 1 July 2016, by [section 50(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **core technology**: inserted (with effect on 1 April 2015), on 24 February 2016, by [section 235(7)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **corpus**: replaced (with effect on 4 September 2010), on 27 February 2014, by [section 127(6)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **cost** paragraph (a): amended (with effect on 1 April 2015 and applying for the 2015–16 and later income years), on 24 February 2016, by [section 242(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391965) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
@@ -100923,6 +101252,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **CTRA**: repealed (with effect on 1 July 2011 and applying for income years beginning on or after that date), on 7 May 2012, by [section 132(15)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **current accounting year**: repealed (with effect on 30 June 2009), on 6 October 2009, by [section 557(38)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **date of acquisition**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(3)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **date of acquisition**: amended, on 1 July 2016, by [section 50(6)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **day of final decision**: inserted (with effect on 14 April 2014), on 30 June 2014, by [section 144(8)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section YA 1 **debt security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(39)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **debt value**: inserted (with effect on 1 April 2013 and applying for the 2013–14 and later income years for an item of property referred to in section DG 3(2)(a)(i), and for the 2014–15 and later income years for an item of property referred to in section DG 3(2)(a)(ii) and (iii)), on 17 July 2013, by [section 98(12)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -101220,6 +101550,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **lessor** paragraph (a): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(a)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **lessor** paragraph (b): amended (with effect on 1 April 2008), on 7 December 2009, by [section 118(12)(b)](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2226592) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section YA 1 **liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 98(24)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166043) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section YA 1 **licensed security holder**: inserted, on 1 July 2016, by [section 50(7)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **life financial reinsurance**: inserted, on 1 January 2010, by [section 557(110)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life fund PIE**: inserted, on 1 April 2010, by [section 557(111)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **life insurance rules**: repealed, on 2 November 2012, by [section 154(21)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3985925) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
@@ -101369,6 +101700,7 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **NZIAS 39**: amended, on 1 April 2014, by [section 126](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740665) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section YA 1 **NZIAS 41**: inserted, on 1 April 2008, by [section 550(35)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **offshore development**: repealed (with effect on 1 April 2008), on 6 October 2009, by [section 557(138)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section YA 1 **offshore RLWT person**: inserted, on 1 July 2016, by [section 50(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **old company tax rate**: inserted, on 1 April 2008, by [section 550(36)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **old company tax rate**: amended (with effect on 1 October 2010), on 7 May 2012, by [section 132(30)(a)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
 - Section YA 1 **old company tax rate**: amended (with effect on 1 October 2010), on 7 May 2012, by [section 132(30)(b)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -101572,9 +101904,11 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **resident in Australia**: amended (with effect on 1 April 2008), on 29 August 2011 (applying for the 2008–09 and later income years), by [section 140(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819752) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **resident mining operator**: repealed, on 1 April 2014, by [section 127(47)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residential land**: inserted (with effect on 1 October 2015), on 16 November 2015, by [section 19(11)](../2015/111-taxation-bright-line-test-for-residential-land-act-2015.md#DLM6567246) of the Taxation (Bright-line Test for Residential Land) Act 2015 (2015 No 111).
+- Section YA 1 **residential land purchase amount**: inserted, on 1 July 2016, by [section 50(9)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **residential mortgage backed security**: inserted (with effect on 1 April 2008), on 6 October 2009, by [section 557(184)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401117) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section YA 1 **residual expenditure** paragraph (b)(i): replaced, on 1 April 2014 (applying for the 2014–15 and later income years), by [section 127(48)](../2014/4-taxation-annual-rates-foreign-superannuation-and-remedial-matters-act-2014.md#DLM5198347) of the Taxation (Annual Rates, Foreign Superannuation, and Remedial Matters) Act 2014 (2014 No 4).
 - Section YA 1 **residual income tax** paragraph (b)(iiib): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
+- Section YA 1 **residual income tax** paragraph (b)(iiibb): inserted, on 1 July 2016, by [section 50(10)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **residual income tax** paragraph (b)(iiic): inserted (with effect on 1 April 2009), on 21 December 2010, by [section 132(39)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123544) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section YA 1 **residual income tax** paragraph (b)(vb): inserted, on 1 April 2008, by [section 550(56)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
 - Section YA 1 **residual income tax** paragraph (d): repealed, on 1 July 2012 (applying for income years beginning on or after that date), by [section 132(31)](../2012/34-taxation-international-investment-and-remedial-matters-act-2012.md#DLM3324152) of the Taxation (International Investment and Remedial Matters) Act 2012 (2012 No 34).
@@ -101589,6 +101923,9 @@ In this Act, unless the context requires otherwise,—
 - Section YA 1 **revenue account property** paragraph (d): added (with effect on 1 January 2009), on 29 August 2011, by [section 130(14)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3388867) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section YA 1 **right**: amended, on 24 February 2016, by [section 235(56)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6391855) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
 - Section YA 1 **rights date**: inserted (with effect on 1 April 2011 and applying for a financial arrangement entered into by a person (a) in the 2014–15 income year and later income years, unless paragraph (b) applies; (b) in an income year (the **first income year**) and later income years, if the person files a return of income for the first income year on the basis that this section applies to a financial arrangement entered into in the first income year, and the first income year is the 2011–12, 2012–13, 2013–14, or 2014–15 income year, and the person uses IFRSs to prepare financial statements or to report for financial arrangements for the first income year), on 30 June 2014, by [section 144(42)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736155) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section YA 1 **RLWT**: inserted, on 1 July 2016, by [section 50(11)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **RLWT certificate of exemption**: inserted, on 1 July 2016, by [section 50(12)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section YA 1 **RLWT rules**: inserted, on 1 July 2016, by [section 50(13)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656252) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section YA 1 **RMBS special purpose vehicle**: repealed (with effect on 1 June 2010), on 7 September 2010, by [section 117(25)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM2546349) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section YA 1 **routine government action**: repealed, on 7 November 2015, by [section 5(1)](../2015/104-income-tax-amendment-act-2015.md#DLM6603513) of the Income Tax Amendment Act 2015 (2015 No 104).
 - Section YA 1 **RSCT**: inserted, on 1 April 2008, by [section 550(58)](109-taxation-business-taxation-and-remedial-matters-act-2007.md#DLM1172953) of the Taxation (Business Taxation and Remedial Matters) Act 2007 (2007 No 109).
