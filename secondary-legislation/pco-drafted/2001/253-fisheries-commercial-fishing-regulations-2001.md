@@ -10,9 +10,9 @@ gazetted: "2001-09-20"
 
 # Fisheries (Commercial Fishing) Regulations 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2015-12-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/253-fisheries-commercial-fishing-regulations-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/253/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 December 2015
+**Version as at:** 1 July 2016
 
 Silvia Cartwright, Governor-General
 
@@ -287,7 +287,7 @@ In these regulations, unless the context otherwise requires,—
 
 **scallop**, for the purpose of these regulations, means a shellfish of the species *Pecten novaezelandiae*
 
-**seabird mitigation measure** means a measure or device carried, used, or adopted (as the case may require) for the purpose of avoiding or mitigating the effect of fishing-related seabird mortality, such as (but not limited to)––
+**seabird mitigation measure** means a measure or device carried, used, or adopted (as the case may require) for the purpose of avoiding or mitigating the effect of fishing-related seabird mortality, such as (but not limited to)—
 
 - (a) using, adopting, or avoiding a particular fishing practice:
 - (b) using or carrying a seabird scaring device
@@ -2186,7 +2186,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 - (a) conversion factors
 - (b) transhipments. If more than 1 person is liable to pay a fee under this clause in respect of the period during which an observer is on board a vessel, the chief executive may divide the total fee payable between those persons on a proportionate basis, having regard to the percentage of total transhipment hours taken up by each relevant transhipment
 - (c) in port unloads
-- (d) high-risk and medium-risk foreign charter vessels
+- (d) high-risk and medium-risk foreign-owned New Zealand fishing vessels
 - (e) vessels fishing under special permits issued under [section 97](../../../act/public/1996/88-fisheries-act-1996.md#DLM396952) of the Fisheries Act 1996
 - (f) vessels fishing under high seas fishing permits issued under [Part 6A](../../../act/public/1996/88-fisheries-act-1996.md#DLM397306) of the Fisheries Act 1996
 - (g) vessels in benthic protection areas as defined in the [Fisheries (Benthic Protection Areas) Regulations 2007](../2007/308-fisheries-benthic-protection-areas-regulations-2007.md#DLM973967)
@@ -2195,6 +2195,7 @@ A fee of $571.65 (excluding GST) per observer, per day or part of a day, is paya
 <details><summary>Amendment history</summary>
 
 - Schedule 2 Part 4 clause 13: substituted, on 1 June 2009, by [regulation 12(1)](../2009/94-fisheries-commercial-fishing-amendment-regulations-2009.md#DLM1943318) of the Fisheries (Commercial Fishing) Amendment Regulations 2009 (SR 2009/94).
+- Schedule 2 Part 4 clause 13(d): replaced, on 1 July 2016, by [regulation 4](../2016/135-fisheries-commercial-fishing-amendment-regulations-2016.md#DLM6864477) of the Fisheries (Commercial Fishing) Amendment Regulations 2016 (LI 2016/135).
 
 </details>
 
@@ -2598,6 +2599,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Fisheries (Commercial Fishing) Amendment Regulations 2016](../2016/135-fisheries-commercial-fishing-amendment-regulations-2016.md#DLM6864469) (LI 2016/135)
 
 [Fisheries (Commercial Fishing) Amendment Regulations 2015](../2015/268-fisheries-commercial-fishing-amendment-regulations-2015.md#DLM6646020) (LI 2015/268)
 
