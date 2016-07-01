@@ -10,9 +10,9 @@ gazetted: "2006-11-30"
 
 # KiwiSaver Regulations 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2015-07-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/358-kiwisaver-regulations-2006.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/358/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 July 2015
+**Version as at:** 1 July 2016
 
 Anand Satyanand, Governor-General
 
@@ -68,13 +68,13 @@ In these regulations, unless the context otherwise requires,—
 
 #### 3A Transitional, savings, and related provisions
 
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6357537) have effect according to their terms.
+
 <details><summary>Amendment history</summary>
 
-- Regulation 3A: revoked, on 31 July 2015, by [regulation 4](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539853) of the KiwiSaver Amendment Regulations 2015 (LI 2015/183).
+- Regulation 3A: replaced, on 1 July 2016, by [regulation 4](../2016/109-kiwisaver-amendment-regulations-2016.md#DLM6848919) of the KiwiSaver Amendment Regulations 2016 (LI 2016/109).
 
 </details>
-
-*\[Revoked\]*
 
 ### Applications for approval as exempt employers
 
@@ -613,11 +613,12 @@ The terms and conditions of the mortgage diversion facility referred to in these
 
 #### 30 Qualifying person
 
-For the purposes of [clause 8(3)(c)(ii)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379497) of Schedule 1 of the KiwiSaver Act 2006, a person is a qualifying person if they hold a notice that complies with [regulation 31](#DLM1141415) and they have given their KiwiSaver scheme provider a copy of that notice.
+For the purposes of [clause 8(3)(c)(ii) and (3B)(c)(ii)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379497) of Schedule 1 of the KiwiSaver Act 2006, a person is a qualifying person if they hold a notice that complies with [regulation 31](#DLM1141415) and they have given their KiwiSaver scheme provider a copy of that notice.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 30: added, on 19 December 2007, by [section 118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107378) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Regulation 30: amended, on 1 July 2016, by [regulation 5](../2016/109-kiwisaver-amendment-regulations-2016.md#DLM6848921) of the KiwiSaver Amendment Regulations 2016 (LI 2016/109).
 
 </details>
 
@@ -629,11 +630,12 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 - (a) is in the name of the person:
 - (b) is signed by the Minister of Housing or a delegate:
-- (c) states that the Minister of Housing or delegate is satisfied that the income, assets, and liabilities of the person represent a financial position that would be expected of a person that has never held an estate in land (whether alone or as a joint tenant or tenant in common).
+- (c) states that the Minister of Housing or delegate is satisfied that the assets and liabilities of the person represent a financial position that would be expected of a person that has never held an estate in land (whether alone or as a joint tenant or tenant in common).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 31: added, on 19 December 2007, by [section 118](../../../act/public/2007/110-taxation-kiwisaver-act-2007.md#DLM1107378) of the Taxation (KiwiSaver) Act 2007 (2007 No 110).
+- Regulation 31(c): amended, on 1 July 2016, by [regulation 6](../2016/109-kiwisaver-amendment-regulations-2016.md#DLM6848922) of the KiwiSaver Amendment Regulations 2016 (LI 2016/109).
 
 </details>
 
@@ -665,21 +667,21 @@ For the purposes of [regulation 30](#DLM1141414), a notice complies with this re
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1AA: revoked, on 31 July 2015, by [regulation 5](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539854) of the KiwiSaver Amendment Regulations 2015 (LI 2015/183).
+- Schedule 1AA: replaced, on 1 July 2016, by [regulation 7](../2016/109-kiwisaver-amendment-regulations-2016.md#DLM6848907) of the KiwiSaver Amendment Regulations 2016 (LI 2016/109).
 
 </details>
+
+<a id="DLM6893616"></a>
+
+## Part 1 Provisions relating to KiwiSaver Amendment Regulations 2016
 
 <a id="DLM6550501"></a>
 
-#### 1 Transitional and savings provisions for pre-transition KiwiSaver schemes
+#### 1 Transitional provision concerning applications to withdraw funds under clause 8(3)(c) and (3B)(c) of scheme rules
 
-<details><summary>Amendment history</summary>
+(1) This clause applies to an application to make a withdrawal under [clause 8(3)(c) or (3B)(c)](../../../act/public/2006/40-kiwisaver-act-2006.md#DLM379497) of the KiwiSaver scheme rules (set out in Schedule 1 of the Act) if that application is made before 1 July 2016.
 
-- Schedule 1AA clause 1: revoked, on 31 July 2015, by [regulation 5](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539854) of the KiwiSaver Amendment Regulations 2015 (LI 2015/183).
-
-</details>
-
-*\[Revoked\]*
+(2) [Regulation 31(c)](#DLM1141415), as in force immediately before 1 July 2016, continues to apply for the purposes of the application.
 
 <a id="DLM4376402"></a>
 
@@ -1211,7 +1213,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[KiwiSaver Amendment Regulations 2015](../2015/183-kiwisaver-amendment-regulations-2015.md#DLM6539845) (LI 2015/183)
+[KiwiSaver Amendment Regulations 2016](../2016/109-kiwisaver-amendment-regulations-2016.md#DLM6848911) (LI 2016/109)
 
 [KiwiSaver Amendment Regulations 2014](../2014/338-kiwisaver-amendment-regulations-2014.md#DLM6287749) (LI 2014/338)
 
