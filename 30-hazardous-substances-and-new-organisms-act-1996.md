@@ -9,9 +9,9 @@ assent: "1996-06-10"
 
 # Hazardous Substances and New Organisms Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2015-09-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/30-hazardous-substances-and-new-organisms-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/30/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 September 2015
+**Version as at:** 1 July 2016
 
 **Assent:** 10 June 1996
 
@@ -1235,21 +1235,29 @@ otherwise than in accordance with an approval issued under this Act or in accord
 
 #### 26 Determination of new organism or hazardous substance
 
-(1) The Authority may, by notice in the *Gazette*, on application by any person, determine whether or not any organism is a new organism, or (without limiting any regulations made under [section 74(b)](#DLM384463)) whether or not any substance is a hazardous substance.
+(1) The Authority may, on application by any person, determine whether or not any organism is a new organism.
 
-(2) Before issuing such a determination, the Authority shall have regard to—
+(2) A determination under subsection (1) must be issued by notice in the *Gazette*.
+
+(3) The Authority may, on application by any person, determine 1 or more of the following:
+
+- (a) whether or not any substance is a hazardous substance:
+- (b) a hazardous substance's classification:
+- (c) the approvals that apply or are required to be obtained.
+
+(4) A determination under subsection (3) must be publicly notified.
+
+(5) Before issuing a determination under this section, the Authority must have regard to—
 
 - (a) any information held by the Authority; and
 - (b) any information held by any department listed in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 and any Crown entity; and
 - (c) any information provided by the applicant.
 
-(3) Any determination issued by the Authority under subsection (1) may be revoked or reissued on receipt of further information by the Authority.
+(6) The Authority may revoke or reissue a determination issued by it under this section if it receives further information.
 
 <details><summary>Amendment history</summary>
 
-- Section 26 heading: amended, on 2 July 2001, by [section 7(2)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79520) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 26(1): amended, on 2 July 2001, by [section 7(1)](../2000/89-hazardous-substances-and-new-organisms-amendment-act-2000.md#DLM79520) of the Hazardous Substances and New Organisms Amendment Act 2000 (2000 No 89).
-- Section 26(2)(b): amended, on 25 January 2005, by [section 37(1)](../2004/113-public-finance-amendment-act-2004.md#DLM328867) of the Public Finance Amendment Act 2004 (2004 No 113).
+- Section 26: replaced, on 1 July 2016, by [section 10](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564949) of the Hazardous Substances and New Organisms Amendment Act 2015 (2015 No 72).
 
 </details>
 
@@ -4469,6 +4477,25 @@ If [Parts 11 to 15](#DLM385162) apply to a hazardous substance and a group stand
 <details><summary>Amendment history</summary>
 
 - Section 97AA: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
+<a id="DLM6891301"></a>
+
+#### 97AB Duty to use JBMS to supply border information
+
+(1) This section applies to a requirement by or under this Act to supply any border information to the Ministry (for example, to the chief executive of the department of State responsible for the administration of the [Biosecurity Act 1993](../1993/95-biosecurity-act-1993.md#DLM314622) in enforcing this Act in respect of new organisms).
+
+(2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
+
+- (a) by using the JBMS; or
+- (b) by using another means for the time being generally or specifically approved in writing by the responsible person.
+
+(3) **Border information**, **JBMS**, and **Ministry** have, in this section, the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993, and **responsible person** means, in this section, the person (whether described as the enforcement agency or otherwise) who under [sections 97 to 97B](#DLM384649) of this Act is responsible for enforcement of the requirement.
+
+<details><summary>Amendment history</summary>
+
+- Section 97AB: inserted, on 1 July 2016, by [section 18(4)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -9535,7 +9562,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 [Hazardous Substances and New Organisms Amendment Act 2015](../2015/72-hazardous-substances-and-new-organisms-amendment-act-2015.md#DLM6564902) (2015 No 72)
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839), [18(4)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
 
 WorkSafe New Zealand Act 2013 (2013 No 94): [section 22](../2013/94-worksafe-new-zealand-act-2013.md#DLM5302071)
 
