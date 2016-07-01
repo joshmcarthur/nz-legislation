@@ -9,9 +9,9 @@ assent: "1993-08-26"
 
 # Biosecurity Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/95-biosecurity-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/95-biosecurity-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/95-biosecurity-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/95/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 26 August 1993
 
@@ -758,6 +758,28 @@ that may be transmitted by any animal to which the [Wild Animal Control Act 1977
 <details><summary>Amendment history</summary>
 
 - Section 7E: inserted, on 24 June 2014, by [section 4](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965810) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+
+</details>
+
+<a id="DLM6892600"></a>
+
+#### 7F Duty to use JBMS to supply border information to Ministry
+
+(1) This section applies to a requirement by or under an Act to supply to the Ministry any border information (as defined in [section 41A(1)](#DLM4417002)) if the Act is—
+
+- (a) this Act; or
+- (b) an Act that is specified by regulations under [section 165A](#DLM4417036) to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](#DLM4417002).
+
+(2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
+
+- (a) by using the JBMS (which, in this section, has the meaning given in [section 131A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996); or
+- (b) by using another means for the time being generally or specifically approved in writing by—
+  - (i) the Director-General (as defined in [section 2(1)](#DLM314629)), if the Act is this Act; or
+  - (ii) the chief executive of the department of State for the time being responsible for the Act's administration, if the Act is an Act that is specified by regulations under [section 165A](#DLM4417036) to be an Act for the purposes of the definition of Ministry-related border management function in [section 41A(1)](#DLM4417002).
+
+<details><summary>Amendment history</summary>
+
+- Section 7F: inserted, on 1 July 2016, by [section 17](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965841) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 
 </details>
 
@@ -2938,11 +2960,11 @@ The purpose of [sections 41C to 41E](#DLM4417028) is to support certain interim 
 
 [Sections 41B to 41E](#DLM4417027) and any agreement made under [section 41E](#DLM4417030) expire, or must be taken to have expired, on the date of expiry of [sections 282E to 282H](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996 (as provided for in [section 282I](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of that Act).
 
-OIC LI 2015/112 2016-08-01
+OIC LI 2016/148 2017-09-01
 
 [Biosecurity Act 1993](#DLM314622)
 
-or on a later date by OIC (applies to sections 41B to 41E only) \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014). A later date has been appointed by the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 LI 2015/112 (MF 1/6/2015)
+or on a later date by OIC (applies to sections 41B to 41E only) \| This is overriden by s 41GAA(3) that will repeal on the same date the same sections and the cross heading above 41B and section 41F. Discussed with Doreen (MF 2/7/2014). A later date has been appointed by the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 LI 2016/148. TJ 7/16
 
 <details><summary>Amendment history</summary>
 
