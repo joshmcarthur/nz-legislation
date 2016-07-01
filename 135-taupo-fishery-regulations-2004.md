@@ -10,9 +10,9 @@ gazetted: "2004-05-27"
 
 # Taupo Fishery Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2013-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/135-taupo-fishery-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/135/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2013
+**Version as at:** 1 July 2016
 
 Silvia Cartwright, Governor-General
 
@@ -22,13 +22,13 @@ At Wellington this 24th day of May 2004
 
 Present:<br>The Right Hon Helen Clark presiding in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Department of Conservation.
 
-Pursuant to [sections 48](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) and [48A](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987 and [section 14](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
+Pursuant to [sections 48](../../../act/public/1987/65-conservation-act-1987.md#DLM106689) and [48A](../../../act/public/1987/65-conservation-act-1987.md#DLM106694) of the Conservation Act 1987 and [section 14](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, Her Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
 **Regulations**
 
@@ -50,23 +50,13 @@ These regulations come into force on 1 July 2004.
 
 (1) These regulations apply only in the Taupo District.
 
-(2) These regulations apply subject to the provisions about the issue of licences in [section 14(9)(c)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926.
+(2) These regulations apply subject to the provisions about the issue of licences in [section 14(9)(c)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926.
 
 <a id="DLM257880"></a>
 
 #### 4 Interpretation
 
 (1) In these regulations, unless the context otherwise requires,—
-
-**artificial fly** includes any lure of feather, fur, wool, or other material used in the making of artificial flies
-
-**artificial lure** means any artificial lure other than an artificial fly
-
-**boat** includes—
-
-- (a) a ship, launch, or other vessel; and
-- (b) any canoe, punt, or raft; and
-- (c) any aircraft or hovercraft on the surface of the water
 
 **commercial freezing chamber** means any freezing chamber (including any cool store, refrigeration works, or freezing or cooling device)—
 
@@ -86,58 +76,13 @@ These regulations come into force on 1 July 2004.
 
 **Director-General** means the Director-General of Conservation
 
-**fly fishing** means fishing for sports fish with a fly rod and fly reel, fly line, and a natural or artificial fly
-
-**foulhook**, in relation to a trout, means to take the trout with a hook otherwise than through the mouth
-
 **issuing officer** means a person authorised to issue licences under these regulations
-
-**landmark** means a white, black, and yellow ringed post or buoy
-
-**length**, in relation to a fish, means the total length from the tip of the snout to the fork of the tail of the fish
 
 **licence** means a licence to take trout issued in accordance with these regulations
 
-**lure** means any artificial or natural fly, and any artificial lure
-
 **Minister** means the Minister of Conservation
 
-**natural fly**—
-
-- (a) includes spiders and insects; but
-- (b) does not include anything the use of which is prohibited by [regulation 21(1)(b)](#DLM258448)
-
 **officer** means a warranted officer within the meaning of the [Conservation Act 1987](../../../act/public/1987/65-conservation-act-1987.md#DLM103609)
-
-**open season**, in relation to the Taupo District, means—
-
-- (a) 1 December in any year to 31 May in the following year (both days inclusive) in respect of the following waters:
-  - (i) that portion of the Tongariro River between Poutu intake at map reference NZMS 260 T19 539268 and a point being the normal site of a landmark that is 500 m, more or less, upstream of the point where the river is joined by the Whitikau Stream:
-  - (ii) that portion of the Waiotaka River between its source and the north-western boundary of Kaimanawa Forest Park at map reference NZMS 260 T19 609357:
-  - (iii) that portion of the Waimarino River between its source and the point known as Korohe Crossing at map reference NZMS 260 T19 597451:
-  - (iv) that portion of the Tauranga-Taupo River between its source and its junction with the Mangakowhitiwhiti Stream at map reference NZMS 260 T19 638472:
-  - (v) the Hinemaiaia Stream between its source and the lower hydro-electric supply dam at map reference NZMS 260 U18 749548:
-  - (vi) the Hinemaiaia Stream downstream from a point being the normal site of a sign at map reference NZMS 260 U18 747557 situated approximately 300 m downstream from the powerhouse of the lower hydro-electric supply dam to the Taupo-Turangi highway bridge:
-  - (vii) that portion of the Waitahanui River between its source and the point where it is joined by the Te Arero Stream at map reference NZMS 260 U18 785602:
-  - (viii) the Mangamutu Stream:
-  - (ix) all rivers and streams entering that portion of Lake Taupo that lies north and west of a line between Rangitira Point and the wharf at Tokaanu; but excluding the mouths of the Tongariro River and that portion of the Kuratau River upstream from the Kuratau hydro-electric supply dam and that portion of the Waihaha River upstream of Tieke Falls:
-  - (x) all tributaries of the rivers and streams and portions of rivers and streams specified in this paragraph:
-- (b) 1 October in any year to 30 June in the following year (both days inclusive), in respect of the following waters:
-  - (i) that portion of the Kuratau River upstream from the Kuratau hydro-electric supply dam:
-  - (ii) the Tongariro River upstream of Poutu intake:
-  - (iii) the Waihaha River upstream of Tieke Falls:
-  - (iv) the Whanganui River and those portions of the upper tributaries of that river that lie within the Taupo District:
-- (c) 1 October in any year to 31 May in the following year (both days inclusive) in relation to the following waters:
-  - (i) Lake Otamangakau and Lake Te Whaiau; and
-  - (ii) the Wairehu canal and Te Whaiau canal:
-- (d) 1 July in any year to 30 June in the following year (both days inclusive) in relation to all other waters in the Taupo District
-
-**strike indicator**—
-
-- (a) means any synthetic or natural yam, and its means of attachment to the line or cast, used by the person fishing as an aid to detect a strike; but
-- (b) does not include—
-  - (i) any other material or any object attached to the line or cast; or
-  - (ii) any synthetic or natural yarn to which has been added any material or chemical (other than a colour dye or surfactant line floatant preparation)
 
 **take** includes—
 
@@ -157,54 +102,41 @@ These regulations come into force on 1 July 2004.
 - (a) at the place from where he or she is fishing; and
 - (b) at any place reached by his or her line and lure.
 
-### Prohibitions and restrictions on fishing
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1) **artificial fly**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **artificial lure**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **boat**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **fly fishing**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **foulhook**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **landmark**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **length**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **lure**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **natural fly**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **open season**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+- Regulation 4(1) **strike indicator**: revoked, on 1 July 2016, by [regulation 4](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808671) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
+
+### Restrictions on fishing
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 1 July 2016, by [regulation 5](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808683) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258430"></a>
 
 #### 5 Fishing prohibited in certain waters
 
-(1) A person must not take trout in any of the following waters:
+<details><summary>Amendment history</summary>
 
-- (a) the Waitetoko Stream:
-- (b) the Tokaanu Stream:
-- (c) the Whareroa Stream:
-- (d) the Omoho Stream:
-- (e) the Whangamata Stream:
-- (f) the Mapara Stream:
-- (g) all tributaries of the streams specified in [paragraphs (a) to (f)](#DLM258430):
-- (h) that portion of the Hinemaiaia Stream which lies between the lower hydro-electric supply dam and a point being the normal site of a sign situated approximately 300 m downstream from the powerhouse of the dam:
-- (i) all rivers and streams (including the Poutu Aqueduct) flowing into Lake Rotoaira except the Wairehu Canal:
-- (j) all tributaries of the Waimarino Stream:
-- (k) all tributaries of the Tongariro River other than the Poutu Stream, and the Waipakihi Stream:
-- (l) all tributaries of the Poutu Stream:
-- (m) all tributaries of the Tauranga-Taupo River:
-- (n) the Omori Stream:
-- (o) the Pukawa Stream:
-- (p) the Tokaanu Tailrace for a distance of 110 m down-stream from the powerhouse:
-- (q) all tributaries of the Waitahanui River, except the Mangamutu Stream:
-- (r) all tributaries of the Mangamutu Stream:
-- (s) that portion of the Waiotaka River that lies wholly within the boundaries of the Tongariro-Rangipo Prison between map references NZMS 260 T19 566422 (approximately 2 km upstream of the Hautu Ford on Waiotaka Road) and 609357 (the north-western boundary of Kaimanawa Forest Park):
-- (t) all tributaries of the Waiotaka River:
-- (u) all tributaries of the Whanganui Stream:
-- (v) the Tutaeuaua Stream:
-- (w) the Otutira Stream:
-- (x) the Otaketake Stream:
-- (y) the Waitotara Stream:
-- (z) the Waipehi Stream:
-- (za) Te Whaiau Stream and its tributaries, including the Whanganui River diversion outfall.
+- Regulation 5: revoked, on 1 July 2016, by [regulation 6](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808685) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
 
-(2) A person must not take trout from—
+</details>
 
-- (a) the Taupo Wharf or Taupo boat jetties:
-- (b) the control gates bridge over the Waikato River at Taupo:
-- (c) the bridge over the Tokaanu Tailrace which carries State Highway 41.
-
-(3) A person must not take trout from—
-
-- (a) any waters in which trout are held in captivity for display, hatching, or other purposes; or
-- (b) within a distance of 80 m from those waters.
-
-(4) However, subclause (3) does not apply to fishing events held in the grounds of the Tongariro National Trout Centre by the Department for educational purposes.
+*\[Revoked\]*
 
 <a id="DLM258431"></a>
 
@@ -229,17 +161,39 @@ Licences issued to take trout must be in the forms and for the classes fixed by 
 
 #### 8 Issue of licences
 
-(1) Licences must be issued only by persons authorised in writing in that behalf by the Director-General.
+(1) Licences may be issued only by persons authorised in writing by the Director-General.
 
-(2) An applicant for a licence must furnish his or her full name, date of birth, and usual address to the person issuing the licence.
+(2) Licences may be issued in electronic or non-electronic form.
 
-(3) A person issuing licences must, when required to do so by the Director-General, return all unissued licences and the butts of all issued licences and any licence fees not already remitted.
+(3) An applicant for a licence must provide his or her full name, date of birth, and usual address to the person issuing the licence.
+
+(4) A person issuing licences must, when required by the Director-General, do any or all of the following:
+
+- (a) return all unissued licences:
+- (b) return the butts of all issued licences:
+- (c) remit, to the Director-General, any licence fees not already remitted.
+
+(5) Subclause 4(a) and (b) does not apply to licences issued in an electronic form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8: replaced, on 1 July 2016, by [regulation 7](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808686) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258435"></a>
 
 #### 9 Licence to be signed by licence holder
 
-A licence does not take effect until the holder has signed his or her usual signature in the space provided for the purpose on the licence.
+(1) A licence does not take effect until the holder has signed his or her usual signature in the space provided for the purpose on the licence.
+
+(2) Subclause (1) does not apply to licences issued in an electronic form.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(2): inserted, on 1 July 2016, by [regulation 8](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808688) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258436"></a>
 
@@ -255,9 +209,18 @@ A licence does not take effect until the holder has signed his or her usual sign
 
 <a id="DLM258437"></a>
 
-#### 11 Replacement of lost or damaged licences
+#### 11 Replacement of licences
 
-If any person to whom a whole-season licence has been issued proves to the satisfaction of the Director-General, by such evidence that the Director-General requires, that the licence has been lost or mutilated or become illegible, he or she may at any time during the currency of the licence obtain from the Director-General a replacement licence free of charge.
+A holder of a whole-season licence may, at any time during the period specified in the licence, obtain from the Director-General a replacement licence free of charge if he or she proves to the satisfaction of the Director-General that,—
+
+- (a) in relation to a licence issued in an electronic form, the licence has been deleted or has otherwise become no longer usable for subsequent reference:
+- (b) in relation to a licence issued in a non-electronic form, the licence has been lost or mutilated or become illegible.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 1 July 2016, by [regulation 9](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808689) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258438"></a>
 
@@ -269,23 +232,37 @@ A licence is not transferable to a person who is not named in the licence to tak
 
 #### 13 Unauthorised amendment of licences prohibited
 
-(1) A person, except an issuing officer, must not amend anything appearing on the face of a licence.
+(1) A person, except an issuing officer, must not amend a licence.
 
-(2) A person must not intentionally falsify or intentionally omit any information that is required by these regulations to be specified on the face of a licence.
+(2) A person must not intentionally falsify or intentionally omit any information that may, under these regulations, be specified in a licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 1 July 2016, by [regulation 10](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808691) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258440"></a>
 
-#### 14 Rights to fish conferred by licences
+#### 14 Licence conditions
 
-(1) The holder of a current licence may, subject to these regulations, take trout in any part of the Taupo District between the first and last days specified in the licence (both days inclusive) or on the day specified in the licence, as the case may be.
+The right to take trout under a licence is limited to—
 
-(2) In addition to the rights conferred on the holder of a current licence under these regulations, if the holder of the licence is the holder of a permit issued under [Part 1](../../../act/public/1959/90-maori-purposes-act-1959.md#DLM323851) of the Maori Purposes Act 1959, the holder is also entitled to take trout in the waters to which the [Rotoaira Trout Fishing Regulations 1979](../1979/38-rotoaira-trout-fishing-regulations-1979.md#DLM65417) apply in accordance with and subject to the conditions specified in those regulations.
+- (a) the period specified in the licence; and
+- (b) the part of the Taupo District specified in the licence; and
+- (c) the boat (if any) specified in the licence.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 1 July 2016, by [regulation 11](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808693) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258441"></a>
 
 #### 15 Right of way over land
 
-Every licence issued in respect of the Taupo District is to be treated as if it were a special licence within the meaning of [section 14(4)(b)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, and the provisions of [section 14](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of that Act apply accordingly.
+Every licence issued in respect of the Taupo District is to be treated as if it were a special licence within the meaning of [section 14(4)(b)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926, and the provisions of [section 14](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of that Act apply accordingly.
 
 <a id="DLM258442"></a>
 
@@ -299,9 +276,15 @@ Every licence issued in respect of the Taupo District is to be treated as if it 
 
 #### 17 Operator not to permit unlicensed persons to fish for trout from commercial vessel
 
-(1) A person who operates a commercial ship on Lake Taupo, or who causes or permits a ship to be operated on Lake Taupo, must not permit any other person to fish for trout from the ship unless the other person holds an appropriate current licence to fish.
+(1) A person who operates a commercial ship on Lake Taupo, or who causes or permits a ship to be operated on Lake Taupo, must not permit any other person to fish for trout from the ship unless the other person has the right to take trout under a licence.
 
 (2) In this regulation, **commercial ship** has the same meaning as in the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(1): amended, on 1 July 2016, by [regulation 12](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808695) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 ### Circumstances under which fishing is authorised
 
@@ -309,10 +292,13 @@ Every licence issued in respect of the Taupo District is to be treated as if it 
 
 #### 18 Prohibitions relating to trout fishing
 
-A person must not take trout—
+<details><summary>Amendment history</summary>
 
-- (a) during the period between the hours of 12 midnight and 5 am; or
-- (b) from any waters, except during the open season for those waters.
+- Regulation 18: revoked, on 1 July 2016, by [regulation 13](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808696) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM258446"></a>
 
@@ -327,70 +313,37 @@ Every person taking trout or in possession of a rod or gear suitable for taking 
 
 #### 20 Restrictions on methods of fishing
 
-(1) A person must not—
+<details><summary>Amendment history</summary>
 
-- (a) take trout by any means other than with one rod and running line; or
-- (b) use for the purpose of taking trout—
-  - (i) any gaff; or
-  - (ii) any spear or similar implement, or speargun; or
-  - (iii) any hook which has a distance greater than 14 mm between the point and the shank; or
-  - (iv) any lure having attached to it more than one hook or a hook that is not a single-pointed or single-barbed hook; or
-  - (v) any net, trap, wire netting, or similar device; or
-  - (vi) more than 3 lures; or
-  - (vii) any fish-attracting electronic device; or
-  - (viii) any downrigger, paravane, or similar device; or
-  - (ix) any line incorporating or containing wire, lead, or any other metal except as provided in subclause (3).
+- Regulation 20: revoked, on 1 July 2016, by [regulation 14](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808697) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
 
-(2) This regulation does not prohibit the use of a landing net to secure any trout lawfully taken.
+</details>
 
-(3) This regulation does not prohibit the use of lines incorporating or containing wire, lead, or any other metal in any part of Lake Taupo not specified in clause 1 of column 1 of [Schedule 1](#DLM258478).
-
-(4) Subclause (1)(b)(viii) does not prohibit the use of a downrigger, paravane, or a similar device, if—
-
-- (a) the downrigger, paravane, or other device does not contain more than 40 m of attachment line or cable; and
-- (b) the fishing line used in conjunction with the downrigger, paravane, or other device does not contain any wire, lead, or other metal; and
-- (c) no device that increases the weight of that fishing line, or of any lure attached to that line, is attached to that line or that lure.
-
-(5) A person must not—
-
-- (a) foulhook or attempt to foulhook any trout:
-- (b) in waters reserved only for natural fly or artificial fly fishing, add to or attach to the cast, line, or fly—
-  - (i) any spinning attachment; or
-  - (ii) anything made from lead, glass, plastic, or other material to facilitate casting or to increase the buoyancy of the line.
-
-(6) Subclause (5)(b) does not prohibit the use of a strike indicator.
+*\[Revoked\]*
 
 <a id="DLM258448"></a>
 
 #### 21 Restriction on lures
 
-(1) A person fishing for trout must not use—
+<details><summary>Amendment history</summary>
 
-- (a) with any lure, any medicated or chemical preparation other than a preparation used solely for the purpose of floating an artificial dry fly; or
-- (b) any mollusc, or the freshwater crayfish (koura), or worms, or the creeper, or the huhu or matai grub, or fish roe, or fish, but the shell of any mollusc may be used in the preparation of an artificial lure.
+- Regulation 21: revoked, on 1 July 2016, by [regulation 14](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808697) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
 
-(2) However, a person fishing for trout must not use in any water specified in column 1 of [Schedule 1](#DLM258478) any lures other than those specified for the water in column 2 of that schedule.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM258449"></a>
 
 #### 22 Restriction on use of boats
 
-(1) A person must not take trout from a boat in the following places:
+<details><summary>Amendment history</summary>
 
-- (a) that part of the Waikato River lying between a straight line commencing at the shore end of the rock mole at the outlet of Lake Taupo and extending across the outlet for a distance of approximately 40 m to the normal site of a landmark on the western shore of the outlet, and the control gate bridge on the Taupo-Rotorua highway:
-- (b) that portion of the Tongariro River upstream from a position at the head of that stretch of water known as Downs Pool, which is the normal site of a landmark:
-- (c) those portions of Lake Taupo contained within arcs of circles having a radius of 300 m from the centre of the mouth or mouths of all rivers and streams entering Lake Taupo (except the mouths of the Tongariro and Tauranga-Taupo Rivers and the Waikino, Otupoto, Waipahihi, Waitotara, Tokaanu, Rotomoho, Te Awaroa, Otauanga, Tutaewaeroa, Kotukutuku, Tutaeuaua, Otutira, Omoho, Te Mapu, and Okaia streams and the Rotongaio outlet):
-- (d) that portion of the Hinemaiaia River which lies down-stream from the lower hydro-electric dam:
-- (e) that part of Te Whaiau Canal, Lake Otamangakau, upstream of the normal site of a landmark, and that portion of the Wairehu Canal downstream of the normal site of a landmark.
+- Regulation 22: revoked, on 1 July 2016, by [regulation 14](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808697) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
 
-(2) A person must not take trout from any boat in—
+</details>
 
-- (a) the Tokaanu Tailrace; or
-- (b) waters that are reserved for natural fly or artificial fly fishing.
-
-(3) Subclause (2)(b) applies subject to the exceptions in subclause (1)(c).
-
-(4) However, subclause (2) does not apply if the boat is securely anchored parallel to the river flow with not more than 2 anchors.
+*\[Revoked\]*
 
 <a id="DLM258450"></a>
 
@@ -403,26 +356,23 @@ A person must not, except with the prior written authority of the Director-Gener
 
 ### Bag and size limits
 
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2016, by [regulation 15](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808698) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
+
 <a id="DLM258452"></a>
 
 #### 24 Bag and size limits
 
-(1) A person must not on any one day take and keep more than 3 trout; and a person must not continue to fish on any day on which he or she has already taken 3 trout.
+<details><summary>Amendment history</summary>
 
-(2) A person must not have any trout in his or her possession which,—
+- Regulation 24: revoked, on 1 July 2016, by [regulation 15](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808698) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
 
-- (a) in the case of trout taken from the Kuratau River upstream from the hydro-electric supply dam, does not exceed 30 cm in length; or
-- (b) in the case of trout taken from the Waikato River between the control gates bridge at Taupo and the Huka Falls, does not exceed 35 cm in length; or
-- (c) in any other case, does not exceed 45 cm in length.
+</details>
 
-(3) A person taking a trout of a length less than that specified in subclause (2) must, whether it is alive or dead, immediately return it into the water from which it was taken.
-
-(4) For the purpose of subclause (1), any person who takes a trout and fails to return that trout immediately to the water from which it is taken is to be treated as having taken and kept that trout.
-
-(5) The restrictions in—
-
-- (a) subclause (1) do not apply in relation to Lake Kuratau:
-- (b) subclauses (1) and (2) do not apply in relation to Lake Moawhango, the Waipakihi River upstream of the Rangipo Dam, and the children's pond at the Tongariro National Trout Centre.
+*\[Revoked\]*
 
 ### Storage and smoking of trout
 
@@ -476,11 +426,12 @@ A person must not deposit, and a manager or person in charge of any commercial f
 (2) Every person who commits an offence against these regulations is liable on conviction—
 
 - (a) to a fine not exceeding $5,000 in respect of any offence; and
-- (b) in the case of an offence against [regulation 6](#DLM258431), [18](#DLM258445), [23](#DLM258450), [24](#DLM258452), [25](#DLM258454), [26](#DLM258455), or [39](#DLM258471), to a further fine not exceeding $10 for each fish in respect of which the offence was committed.
+- (b) in the case of an offence against [regulation 6](#DLM258431), [23](#DLM258450), [25](#DLM258454), [26](#DLM258455), or [39](#DLM258471), to a further fine not exceeding $10 for each fish in respect of which the offence was committed.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29(2): amended, on 1 July 2013, by [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Regulation 29(2)(b): amended, on 1 July 2016, by [regulation 16](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808699) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
 
 </details>
 
@@ -615,7 +566,7 @@ A person must not obtain or keep in captivity any live trout for any purpose, un
 
 (2) However,—
 
-- (a) members of the Tuwharetoa tribe are authorised to fish for, and catch for their own use, any fish in Lake Taupo that are indigenous to that lake, subject to the conditions set down in [section 14(2)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM202952) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926; and
+- (a) members of the Tuwharetoa tribe are authorised to fish for, and catch for their own use, any fish in Lake Taupo that are indigenous to that lake, subject to the conditions set down in [section 14(2)](../../../act/public/1926/64-native-land-amendment-and-native-land-claims-adjustment-act-1926.md#DLM5389702) of the Maori Land Amendment and Maori Land Claims Adjustment Act 1926; and
 - (b) any member of the Tuwharetoa tribe may fish for, and catch for his or her own use, smelt in Lake Taupo and the Tokaanu Tailrace during the smelt fishing season, subject to any conditions set down by the Director-General under [section 26ZL](../../../act/public/1987/65-conservation-act-1987.md#DLM106004) of the Conservation Act 1987, if the Tuwharetoa Maori Trust Board authorises that member to fish for smelt during that smelt fishing season.
 
 (3) If the Tuwharetoa Maori Trust Board authorises a member of the Tuwharetoa tribe under subclause (2)(b), it must inform that member that the authorisation—
@@ -661,12 +612,11 @@ The Taupo Fishing Regulations 1984 (SR 1984/347) are revoked.
 
 [rr 20(3)](#DLM258447), [21(2)](#DLM258448)
 
-| **Description of waters** | **Lures permitted** |
-| --- | --- |
-| - (1) All rivers and streams within the Taupo District, and all tributaries of those rivers and streams—<br>- (a) including—<br>- (i) that portion of the Hinemaiaia Stream up to the lower hydro-electric supply dam; and<br>- (ii) that portion of the Kuratau River up to the Kuratau hydro-electric dam; and<br>- (iii) that portion of the Tongariro River up to the Waikato Falls, and the Poutu Stream; but<br>- (b) excluding—<br>- (i) those portions of the Hinemaiaia Stream, the Kuratau River, and the Tongariro River, not specified in paragraph (a); and<br>- (ii) the Waikato River from the outlet of Lake Taupo to the Huka Falls | Natural fly or artificial fly |
-| - (2) Those portions of Lake Taupo and rivers or streams contained within the arcs of circles having a radius of 300 m from the centre of the mouth or mouths of all rivers and streams entering or leaving Lake Taupo except the mouths of the Tokaanu Tailrace, Waikino, Otupoto, Waipahihi, Waitotara, Tokaanu, Rotomoho, Te Awaroa, Otauanga, Tutaewaeroa, Kotukutuku, Tutaeuaua, Otutira, Omoho, Te Mapu, and Okaia Streams and the Rotongaio outlet | Natural fly or artificial fly |
-| - (3) Within a radius of 300 m from Te Rae Point located approximately 780 m south of the mouth of the Kuratau River and marked by a landmark | Natural fly or artificial fly |
-| - (4) All waters not specified in paragraphs 1 to 3 | Natural fly, artificial fly, or artificial lure |
+<details><summary>Amendment history</summary>
+
+- Schedule 1: revoked, on 1 July 2016, by [regulation 17](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808700) of the Taupo Fishery Amendment Regulations 2016 (LI 2016/82).
+
+</details>
 
 <a id="DLM258480"></a>
 
@@ -710,53 +660,26 @@ Waitahanui Angling Improvement Association
 
 Diane Morcom,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 May 2004.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Taupo Fishery Regulations 2004. The reprint incorporates all the amendments to the regulations as at 1 July 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Taupo Fishery Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations, and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+[Taupo Fishery Amendment Regulations 2016](../2016/82-taupo-fishery-amendment-regulations-2016.md#DLM6808663) (LI 2016/82)
 
 Criminal Procedure Act 2011 (2011 No 81): [section 413](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360714)
