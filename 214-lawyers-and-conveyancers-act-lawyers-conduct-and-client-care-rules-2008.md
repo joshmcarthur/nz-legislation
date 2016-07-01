@@ -10,9 +10,9 @@ gazetted: "2008-07-24"
 
 # Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/214-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/214/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -161,7 +161,13 @@ Unless a client otherwise instructs, an electronic form is acceptable where the 
 
 #### Proper purpose
 
-(2.3) A lawyer must use legal processes only for proper purposes. A lawyer must not use, or knowingly assist in using, the law or legal processes for the purpose of causing unnecessary embarrassment, distress, or inconvenience to another person's reputation, interests, or occupation. (footnote: Examples of the breaches of the rule might include: issuing a statutory demand under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), knowing that (or failing to make inquiries whether) the debt is bona fide disputed; registering a caveat on a title to land knowing that (or failing to inquire whether) there is a “caveatable interest” on the part of the client to be protected; and serving documents in a way that causes unnecessary embarrassment or damage to the person's reputation, interests, or occupation.)
+(2.3) A lawyer must use legal processes only for proper purposes. A lawyer must not use, or knowingly assist in using, the law or legal processes for the purpose of causing unnecessary embarrassment, distress, or inconvenience to another person's reputation, interests, or occupation. (footnote: Examples of the breaches of the rule might include: issuing a statutory demand under the [Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569), knowing that (or failing to make inquiries whether) the debt is bona fide disputed; registering a caveat on a title to land knowing that (or failing to inquire whether) there is not a “caveatable interest” on the part of the client to be protected; and serving documents in a way that causes unnecessary embarrassment or damage to the person's reputation, interests, or occupation.)
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 2.3 footnote: amended, on 1 July 2016, by [rule 4(1)](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827812) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016 (LI 2016/157).
+
+</details>
 
 <a id="DLM1437848"></a>
 
@@ -951,10 +957,16 @@ once the cheque or printed verification of the electronic transfer instructions 
 - (13.10.5) A lawyer must not treat a witness or potential witness in an overbearing or misleading way and if asked must inform a witness or potential witness of his or her right to decline to be interviewed.
 - (13.10.6) A lawyer must not discourage a witness or potential witness from discussing the case with the lawyer acting for the other party or otherwise obstruct access to that witness or potential witness by the lawyer acting for the other party. A lawyer is, however, entitled to inform a witness or potential witness of the right to decline to be interviewed by the other party and of any relevant legal obligations. (footnote: A lawyer is entitled to remind a potential witness of any legal obligations of confidence or privilege that may be attached to information he or she holds.)
 - (13.10.7) A lawyer must not communicate with a witness during the course of cross-examination or re-examination of that witness or between the cross-examination and the re-examination, except where good reason exists and with the consent of either the judge or the lawyers for all other parties (or, where a party is unrepresented, the consent of that party). This applies during adjournments of the hearing. (footnote: A reason for such a discussion might include raising the possibility of a change of plea or a settlement when the witness is the accused or a civil litigant respectively. A lawyer may discuss matters with the witness at any stage up to the commencement of cross-examination. A witness may, however, simply volunteer information to a lawyer. *See R v Williams* CA 63/05 9 December 2005, paragraphs \[69\]–\[73\].)
-- (13.10.8) A lawyer must not suggest to a witness or potential witness, whether expressly or iimpliedly, that false or misleading evidence ought to be given or that evidence should be suppressed. (footnote: A lawyer may assist a witness in preparing to give evidence by assisting in the preparation of a brief of evidence, and by pointing out gaps, inconsistencies in the evidence (with that witness’s evidence or the evidence of other witnesses), the inadmissible nature of proposed evidence, or irrelevancies in evidence that the witness is proposing to give.)
+- (13.10.8) A lawyer must not suggest to a witness or potential witness, whether expressly or impliedly, that false or misleading evidence ought to be given or that evidence should be suppressed. (footnote: A lawyer may assist a witness in preparing to give evidence by assisting in the preparation of a brief of evidence, and by pointing out gaps, inconsistencies in the evidence (with that witness’s evidence or the evidence of other witnesses), the inadmissible nature of proposed evidence, or irrelevancies in evidence that the witness is proposing to give.)
 - (13.10.9) A lawyer who retains an expert witness must take reasonable steps to ensure that the expert’s independence is preserved and must advise the witness of his or her duty to the court. (footnote: Many courts and tribunals have relevant codes of conduct applicable to expert witnesses. In such a case the lawyer's duty under this rule will usually be discharged by providing the expert with the applicable code of conduct.)
 - (13.10.10) A lawyer must take reasonable steps to ensure that the remuneration of an expert witness is not dependent upon the outcome of the litigation.
 - (13.10.11) If an expert witness has, to a lawyer’s knowledge, been retained by another party, the lawyer must not, without the prior consent of the lawyer acting for the other party, approach the expert witness.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 13.10.8: amended, on 1 July 2016, by [rule 4(2)](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827812) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016 (LI 2016/157).
+
+</details>
 
 <a id="DLM1437953"></a>
 
@@ -1213,12 +1225,32 @@ The moneys must be held and dealt with in accordance with terms to be prescribed
 
 #### Practice as in-house lawyer
 
-(15.2) When an in-house lawyer provides regulated services to the non-lawyer by whom he or she is engaged, he or she must do so pursuant to a lawyer–client relationship.
+(15.2) When an in-house lawyer provides regulated services to the non-lawyer by whom he or she is engaged, he or she must do so pursuant to a lawyer–client relationship (footnote: An in-house lawyer who will provide regulated services to anyone other than his or her employer needs to ensure that he or she complies with all the requirements of these rules, including the provision of information requirements of rules 3.4 and 3.5, and the rules in [chapter 5](#DLM1437870) (independence), [chapter 6](#DLM1437882) (client interests), and [chapter 7](#DLM1437886) (disclosure and communication of information to clients).).
 
 - (15.2.1) An in-house lawyer must not enter into a contract that prevents or purports to prevent compliance with any of the obligations or duties imposed by the Act or the regulations and rules under the Act or that arise by virtue of the lawyer–client relationship.
 - (15.2.2) An in-house lawyer must not accept any instruction or direction from the non-lawyer by whom he or she is engaged that would require the in-house lawyer to breach any of the obligations or duties imposed by the Act or the regulations and rules under the Act or that arise by virtue of the lawyer–client relationship.
 - (15.2.3) Except to the extent expressly authorised by [section 10](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365709) of the Act, an in-house lawyer may not provide regulated services to a client or member of the non-lawyer by whom he or she is engaged.
-- (15.2.4) Where an in-house lawyer is engaged by a company, the in-house lawyer may provide regulated services to any other company in the same group. In this rule, **group** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/106-financial-reporting-act-1993.md) of the Financial Reporting Act 1993.
+- (15.2.4) Where an in-house lawyer is engaged by—
+  - (a) a controlling entity, the lawyer may provide regulated services to a subsidiary entity of the controlling entity; or
+  - (b) a subsidiary entity, the lawyer may provide regulated services to the controlling entity and to any other subsidiary entity of the controlling entity; or
+  - (c) the Crown, a Crown organisation, or a statutory officer, the lawyer may provide regulated services to the Crown and to any Crown organisation or statutory officer.
+- (15.2.5) For the purposes of rule 15.2.4(a) and (b), an entity (**entity B**) is a subsidiary of a controlling entity (**entity A**) only if,—
+  - (a) whether or not entity B is a company,—
+    - (i) entity A controls the composition of at least one-half of the board (or governing body) of entity B; or
+    - (ii) entity A is in a position to exercise, or control the exercise of, at least one-half of the maximum number of votes that can be exercised at a meeting of entity B; or
+  - (b) entity B is a company, and—
+    - (i) entity A holds at least one-half of the issued shares of entity B, other than shares that carry no right to participate beyond a specified amount in a distribution of profits or capital; or
+    - (ii) entity A is entitled to receive at least one-half of every dividend paid on shares issued by entity B, other than shares that carry no right to participate beyond a specified amount in a distribution of profits or capital; or
+  - (c) entity B is a subsidiary of an entity that is a subsidiary of entity A.
+- (15.2.6) In rules 15.2.4 and 15.2.5,—
+
+  **company** has the meaning given to it in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act
+
+  **Crown organisation** has the meaning given to it in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act
+
+  **entity** has the meaning given to it in [section 5(1)](../../../act/public/2013/101-financial-reporting-act-2013.md#DLM4632837) of the Financial Reporting Act 2013
+
+  **statutory officer** has the meaning given to it in [section 6](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM364948) of the Act.
 
 (15.3) An in-house lawyer must, in that capacity, comply with the provisions of the Act and these rules, apart from [chapter 4](#DLM1437862) (availability of lawyers to the public) and [chapter 9](#DLM1437901) (fees).
 
@@ -1230,6 +1262,15 @@ The moneys must be held and dealt with in accordance with terms to be prescribed
 - (b) the New Zealand Police—
 
 in the same manner as if the lawyer were engaged under an employment agreement.
+
+<details><summary>Amendment history</summary>
+
+- Schedule rule 15.2 footnote: inserted, on 1 July 2016, by [rule 4(3)](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827812) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016 (LI 2016/157).
+- Schedule rule 15.2.4: replaced, on 1 July 2016, by [rule 4(4)](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827812) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016 (LI 2016/157).
+- Schedule rule 15.2.5: inserted, on 1 July 2016, by [rule 4(4)](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827812) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016 (LI 2016/157).
+- Schedule rule 15.2.6: inserted, on 1 July 2016, by [rule 4(4)](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827812) of the Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016 (LI 2016/157).
+
+</details>
 
 <a id="DLM1437966"></a>
 
@@ -1304,6 +1345,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules 2016](../2016/157-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules.md#DLM6827815) (LI 2016/157)
 
 [Lawyers and Conveyancers Act (Lawyers: Conduct and Client Care) Amendment Rules (No 2) 2015](../2015/188-lawyers-and-conveyancers-act-lawyers-conduct-and-client-care-amendment-rules-no.md#DLM6550809) (LI 2015/188)
 
