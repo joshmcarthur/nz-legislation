@@ -9,9 +9,9 @@ assent: "2015-06-23"
 
 # Imprest Supply (First for 2015/16) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/60/en/2015-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/60-imprest-supply-first-for-2015-16-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/60/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 August 2015
+**Version as at:** 1 July 2016
 
 **Assent:** 23 June 2015
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Imprest Supply (First for 2015/16) Act 2015: repealed, on the close of 30 June 2016, by [section 3(2)](#DLM6508610).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
