@@ -9,9 +9,9 @@ assent: "1999-09-08"
 
 # Animal Products Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/93-animal-products-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/93-animal-products-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/93-animal-products-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/93/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 8 September 1999
 
@@ -509,6 +509,32 @@ Except where the context otherwise requires,—
 
 - Section 6A: inserted, on 24 June 2014, by [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
 - Section 6A(4): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
+
+</details>
+
+<a id="DLM6893800"></a>
+
+#### 6B Duty to use JBMS to supply border information
+
+(1) This section applies to a requirement by or under this Act to supply to the Ministry any border information.
+
+(2) After the commencement of this section, the only ways in which a person can comply with the requirement are—
+
+- (a) by using the JBMS; or
+- (b) by using another means for the time being generally or specifically approved in writing by the Director-General.
+
+(3) In this section,—
+
+**border information** and **JBMS** have the meanings given or referred to in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993
+
+**Director-General** has the meaning given in [section 4(1)](#DLM33515) of this Act
+
+**Ministry** has the meaning given in [section 41A(1)](../1993/95-biosecurity-act-1993.md#DLM4417002) of the Biosecurity Act 1993 and also has the meaning given in [section 4(1)](#DLM33515) of this Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 6B: inserted, on 1 July 2016, by [section 18(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843) of the Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11).
+- Section 6B(3): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 
 </details>
 
@@ -5466,7 +5492,7 @@ Standards and Accreditation Act 2015 (2015 No 91): [section 45(2)](../2015/91-st
 
 Food Act 2014 (2014 No 32): [section 447](../2014/32-food-act-2014.md#DLM2996621)
 
-Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [section 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839)
+Biosecurity (Border Processing—Trade Single Window) Amendment Act 2014 (2014 No 11): [sections 16](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965839) and [18(2)](../2014/11-biosecurity-border-processingtrade-single-window-amendment-act-2014.md#DLM5965843)
 
 Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md)
 
