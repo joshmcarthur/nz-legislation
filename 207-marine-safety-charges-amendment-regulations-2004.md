@@ -2,6 +2,7 @@
 title: "Marine Safety Charges Amendment Regulations 2004"
 work: "secondary-legislation/pco-drafted/2004/207"
 number: "SR 2004/207"
+made: "2004-07-05"
 gazetted: "2004-07-08"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "2004-07-08"
 
 # Marine Safety Charges Amendment Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/207/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/207-marine-safety-charges-amendment-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/207/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-These regulations are administered in the Ministry of Transport.
+**Version as at:** 1 July 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+These regulations are administered by the Ministry of Transport.
+
+<details><summary>Amendment history</summary>
+
+- Marine Safety Charges Amendment Regulations 2004: revoked, on 1 July 2016, pursuant to [regulation 21](../2016/106-maritime-levies-regulations-2016.md#DLM6843815) of the Maritime Levies Regulations 2016 (LI 2016/106).
+
+</details>
 
 Pursuant to sections [191(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM336772) and [445(1)](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM338862) of the [Maritime Transport Act 1994](../../../act/public/1994/104-maritime-transport-act-1994.md#DLM334659), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, makes the following regulations.
 
@@ -86,7 +97,7 @@ Regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/second
 
 <a id="DLM272542"></a>
 
-#### 7 New regulations [10A to 10D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) inserted
+#### 7 New regulations 10A to 10D inserted
 
 The principal regulations are amended by inserting, after regulation [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md), the following regulations:
 
@@ -149,14 +160,28 @@ These regulations, which come into force on 15 July 2004, amend the [Marine Safe
 
 The main amendments in these regulations—
 
-- • clarify the meaning of the term **out of commission**, in relation to ships; and
-- • insert a definition of **year** ; and
-- • clarify the rate at which marine safety charges are payable as the higher amount of either the rate payable per complete metre of length of a ship or the rate payable per unit of gross tonnage of a ship.
+- clarify the meaning of the term **out of commission**, in relation to ships; and
+- insert a definition of **year** ; and
+- clarify the rate at which marine safety charges are payable as the higher amount of either the rate payable per complete metre of length of a ship or the rate payable per unit of gross tonnage of a ship.
 
 In addition, new regulations [10A to 10D](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) are inserted into the principal regulations. New regulation [10A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/268-marine-safety-charges-regulations-2000.md) allows any person who is required to pay a total of not less than $50,000 in charges under the principal regulations and levies under the [Oil Pollution Levies Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/356-oil-pollution-levies-order-1998.md), in any particular year, to apply to the Director of Maritime Safety to pay the charges and levies jointly, by monthly or quarterly instalments. Currently these charges and levies are payable (generally) only as a lump sum in advance of the start of the year to which the levies and charges apply.
 
 The introduction of an instalment payment system is intended to mitigate the financial impact of the current terms of payment.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 8 July 2004.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Marine Safety Charges Amendment Regulations 2004 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Maritime Levies Regulations 2016 (LI 2016/106): [regulation 21](../2016/106-maritime-levies-regulations-2016.md#DLM6843815)
