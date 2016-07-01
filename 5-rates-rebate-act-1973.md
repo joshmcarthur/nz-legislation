@@ -9,9 +9,9 @@ assent: "1973-06-13"
 
 # Rates Rebate Act 1973
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1973/5-rates-rebate-act-1973.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1973/5-rates-rebate-act-1973.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1973/5-rates-rebate-act-1973.md) · [Official version](https://www.legislation.govt.nz/act/public/1973/5/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 July 2016
 
 **Assent:** 13 June 1973
 
@@ -58,7 +58,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - (d) does not include—
   - (i) any capital money received from any source:
   - (ii) any war widows' pensions or war disablement pension:
-  - (iii) any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) which the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) determines is analogous to a payment described in subparagraph (ii):
+  - (iii) any pension or periodical allowance or any part thereof received by any person from the Government of any Commonwealth country (other than New Zealand) that the chief executive of the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) determines is analogous to a payment described in subparagraph (ii):
   - (iv) any money received as a grant to meet funeral expenses:
   - (v) any money paid in respect of any military decoration and received by the recipient of such decoration:
   - (vi) any family tax credit payable under the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300):
@@ -70,9 +70,9 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 **preceding tax year** means the period of 12 months ending with 31 March preceding the commencement of the rating year in respect of which the application is made
 
-**property** has the meaning given to the term **rating unit** by [section 5A](../1998/69-rating-valuations-act-1998.md#DLM427497) of the Rating Valuations Act 1998
+**property** has the meaning given to the term **rating unit** by [sections 5B](../1998/69-rating-valuations-act-1998.md#DLM427600) and [5C](../1998/69-rating-valuations-act-1998.md#DLM427602) of the Rating Valuations Act 1998
 
-**ratepayer** has the meaning given to that term in [section 11](../2002/6-local-government-rating-act-2002.md#DLM132213) of the Local Government (Rating) Act 2002
+**ratepayer** has the meaning given to that term in [section 10](../2002/6-local-government-rating-act-2002.md#DLM132212) of the Local Government (Rating) Act 2002
 
 **rates**, in relation to a residential property, means a general rate or targeted rate or uniform annual general charge that is assessed on the property, but does not include—
 
@@ -93,7 +93,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 (2) For the purposes of paragraph (c) of the definition of the term **income** in subsection (1), any income of any person allowed by any provision of the [Income Tax Act 2007](../2007/97-income-tax-act-2007.md#DLM1512300) to be spread back or forward or allowed to be apportioned to a financial year earlier or later than that in which it was derived shall be included in the income of that person for the financial year in which it was derived.
 
-(3) For the purposes of the rating year commencing on 1 July 1990, the expression “immediately preceding rating year” shall refer—
+(3) For the purposes of the rating year commencing on 1 July 1990, the expression “immediately preceding rating year” shall refer,—
 
 - (a) in [sections 3(1)(a)(ii)](#DLM409673) and [4](#DLM409685), to the period of 12 months ending on 30 June 1990:
 - (b) in [section 8(1)(a)(i) and (ii)](#DLM409709), to the period of 12 months ending on 31 March 1990.
@@ -106,7 +106,7 @@ An Act to make provision for the granting of rebates of rates payable in respect
 - Section 2(1) **dependant** paragraph (a)(iii): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(2)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Section 2(1) **dependant** paragraph (b): amended, on 1 July 2006, by [section 5(3)](../2005/3-relationships-statutory-references-act-2005.md#DLM333781) of the Relationships (Statutory References) Act 2005 (2005 No 3).
-- Section 2(1) **dependant** paragraph (b): amended, on 1 October 1998, by section 57 of the Social Security Amendment Act 1998 (1998 No 19).
+- Section 2(1) **dependant** paragraph (b): amended, on 1 October 1998, by [section 57](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 2(1) **income**: replaced, on 1 July 1994, by section [2(1)](../1994/58-rates-rebate-amendment-act-1994.md#DLM332317) of the Rates Rebate Amendment Act 1994 (1994 No 58).
 - Section 2(1) **income**: amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 2(1) **income** paragraph (b): amended, on 7 July 2010, by [section 4](../2010/81-rates-rebate-amendment-act-2010.md#DLM3043805) of the Rates Rebate Amendment Act 2010 (2010 No 81).
@@ -145,14 +145,14 @@ An Act to make provision for the granting of rebates of rates payable in respect
 
 #### 3 Rates rebate
 
-(1) A ratepayer who, at the commencement of a rating year was the ratepayer of a residential property is entitled, on application in that year, to a rebate of—
+(1) A ratepayer who, at the commencement of a rating year, was the ratepayer of a residential property is entitled, on application in that year, to a rebate of—
 
 - (a) so much of the rates payable for that rating year in respect of the property as represents—
-  - (i) two-thirds of the amount by which those rates exceed $160, reduced by
-  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $24,440, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
+  - (i) two-thirds of the amount by which those rates exceed $160, reduced by—
+  - (ii) $1 for each $8 by which the ratepayer's income for the preceding tax year exceeded $24,470, that last-mentioned amount being increased by $500 in respect of each person who was a dependant of the ratepayer at the commencement of the rating year in respect of which the application is made; or
 - (b) $610,—
 
-whichever amount is the less.
+whichever amount is smaller.
 
 (1A) A ratepayer who, at the commencement of a rating year, was the ratepayer of a residential property, and later during that year becomes the ratepayer of another residential property, is entitled to a rates rebate under subsection (1). The amount of the rebate must be apportioned according to the amount of time the ratepayer was the ratepayer of each residential property during the rating year.
 
@@ -163,7 +163,7 @@ whichever amount is the less.
 - Section 3(1): replaced, on 1 April 1979, by [section 3(1)](../1978/35-rates-rebate-amendment-act-1978.md#DLM21213) of the Rates Rebate Amendment Act 1978 (1978 No 35).
 - Section 3(1): amended, on 1 July 2003, by [section 137(1)](../2002/6-local-government-rating-act-2002.md#DLM133500) of the Local Government (Rating) Act 2002 (2002 No 6).
 - Section 3(1)(a)(i): amended, on 6 May 1982, by [clause 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1982/100-rates-rebate-order-1982.md) of the Rates Rebate Order 1982 (SR 1982/100).
-- Section 3(1)(a)(ii): amended, on 1 July 2015 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/99-rates-rebate-specified-amounts-order-2015.md) of the Rates Rebate (Specified Amounts) Order 2015 (LI 2015/99).
+- Section 3(1)(a)(ii): amended, on 1 July 2016 (but a ratepayer’s entitlement to a rebate for a rating year ending before that date, and the amount (if any) of that rebate, must be determined as if this order had not been made), by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/147-rates-rebate-specified-amounts-order-2016.md) of the Rates Rebate (Specified Amounts) Order 2016 (LI 2016/147).
 - Section 3(1)(a)(ii): amended, on 1 July 2006, by [clause 3(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/60-rates-rebate-order-2006.md) of the Rates Rebate Order 2006 (SR 2006/60).
 - Section 3(1)(a)(ii): amended, on 1 April 2005 (effective for 2005–06 tax year and later tax years, except when the context requires otherwise), by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Section 3(1)(a)(ii): amended, on 1 July 1994, by [section 3](../1994/58-rates-rebate-amendment-act-1994.md#DLM332318) of the Rates Rebate Amendment Act 1994 (1994 No 58).
@@ -205,7 +205,7 @@ whichever amount is the less.
 - (b) the amount of that rebate shall be deducted from the total amount of the rates due and payable to that territorial authority in respect of the property for the rating year in which the application is made; and
 - (c) the amount then remaining shall be deemed to be the amount of the rates payable in respect of the property to the territorial authority for that rating year:
 
-provided that any the amount of a penalty added under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
+provided that the amount of a penalty added under [section 57](../2002/6-local-government-rating-act-2002.md#DLM132713) of the Local Government (Rating) Act 2002 must be calculated as if the rebate had not been granted.
 
 (6) The chief executive of the territorial authority or other authorised officer shall not be under any obligation to verify the accuracy of any statement as to his income or the income of any other person or as to the occupancy of the property made by any ratepayer in his application for a rebate.
 
@@ -263,13 +263,13 @@ provided that any the amount of a penalty added under [section 57](../2002/6-loc
   - (iii) that the contribution made by the applicant was made pursuant to a written agreement entered into between him and the person appearing in the rate records as the occupier of the rateable property of which the owner-occupier flat forms part before the applicant entered into possession of the flat, or pursuant to a written agreement made by a predecessor in title of the applicant and binding on the applicant; and
 - (d) be left at the public office of the territorial authority in whose district the property is situated (whether the rates are payable to that territorial authority or to any other local authority), or sent by post addressed to that office.
 
-(3) Where no part of the annual contribution made by an applicant in respect of outgoings on the property of which his owner-occupier flat forms part is specifically made in respect of rates, then, for the purposes of this section the applicant shall be deemed to have contributed in respect of rates an amount that bears to the total amount of rates payable in respect of the property the same proportion as the amount of his contribution bears to the total amount of the contributions of all the owners of owner-occupier flats on the property.
+(3) Where no part of the annual contribution made by an applicant in respect of outgoings on the property of which his owner-occupier flat forms part is specifically made in respect of rates, then, for the purposes of this section, the applicant shall be deemed to have contributed in respect of rates an amount that bears to the total amount of rates payable in respect of the property the same proportion as the amount of his contribution bears to the total amount of the contributions of all the owners of owner-occupier flats on the property.
 
 (4) The provisions of subsection (4) of [section 5](#DLM409689) shall apply with respect to any application for a refund made under this section.
 
 (5) Where application for a refund is made under this section and the chief executive of the territorial authority or other officer authorised by the chief executive for the purpose is satisfied that the application has been properly completed, the chief executive or authorised officer must grant the application and pay to the ratepayer the amount of the refund to which the ratepayer is entitled.
 
-(6) In this section the term **owner-occupier flat** means a residential flat in respect of which the applicant has a right of occupation under a lease or licence held by him by virtue of being a shareholder in a company owning the land on which the building comprising or including the owner-occupier flat is erected or by virtue of being the owner of an estate or interest in the land on which the building comprising or including the owner-occupier flat is erected.
+(6) In this section, the term **owner-occupier flat** means a residential flat in respect of which the applicant has a right of occupation under a lease or licence held by him by virtue of being a shareholder in a company owning the land on which the building comprising or including the owner-occupier flat is erected or by virtue of being the owner of an estate or interest in the land on which the building comprising or including the owner-occupier flat is erected.
 
 <details><summary>Amendment history</summary>
 
@@ -289,7 +289,7 @@ provided that any the amount of a penalty added under [section 57](../2002/6-loc
   - (i) an amount determined by dividing the total amount of the rebate or rebates granted to the applicant for the immediately preceding rating year by the number of instalments of rates still to be paid for the current rating year; or
   - (ii) where no rebate was granted to the applicant for the immediately preceding rating year, the rebate to which he would be entitled if the amount of the rates in respect of the residential property of which the applicant is the ratepayer assessed for the current rating year was the same as the amount of all rates assessed on the property for the immediately preceding rating year divided by the number of instalments of rates still to be paid for the current rating year:
 
-  provided that in respect of instalments payable after the date on which the rates for the rating year are set the amount of the rebate on each such instalment shall be the total rebate granted for the rating year, less any rebate already allowed for that year, apportioned equally, or as nearly equally as is possible, among the instalments of rates still to be paid:
+  provided that, in respect of instalments payable after the date on which the rates for the rating year are set, the amount of the rebate on each such instalment shall be the total rebate granted for the rating year, less any rebate already allowed for that year, apportioned equally, or as nearly equally as is possible, among the instalments of rates still to be paid:
 
 - (b) where the rebate is granted after the rates for the rating year have been set, the amount of that rebate shall be apportioned equally, or as nearly equally as possible, among the instalments of rates still to be paid to the local authority:
 - (c) *\[Repealed\]*
@@ -340,7 +340,7 @@ provided that any the amount of a penalty added under [section 57](../2002/6-loc
 
 the amount of the rebate or refund granted, or, as the case may be, the amount of the excess, shall be deemed to be a rate payable to the territorial authority in respect of the property, and shall be payable and recoverable accordingly.
 
-(2) Where in any case to which subsection (1) does not apply—
+(2) Where, in any case to which subsection (1) does not apply,—
 
 - (a) a rates rebate or refund has been granted under [section 5](#DLM409689) or [section 6](#DLM409698); and
 - (b) the ratepayer was not entitled to the rebate or refund or was granted a rebate or refund in excess of the amount to which he was entitled,—
@@ -421,7 +421,7 @@ Except for the purposes of this Act or the [Public Finance Act 1989](../1989/44-
 
 #### 14 Offences
 
-(1) Every person commits an offence who—
+(1) Every person commits an offence who,—
 
 - (a) for the purpose of obtaining any rates rebate under this Act, for himself or for any other person, makes any statement or declaration knowing it to be false in any particular, or wilfully misleads or attempts to mislead any person concerned in the administration of this Act or any other person whatsoever; or
 - (b) refuses or fails to comply with any requirement under [section 11](#DLM409729), or refuses or fails to answer any question put to him pursuant to that section, or knowingly gives any false or misleading answer to any such question.
@@ -456,6 +456,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Rates Rebate (Specified Amounts) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/147-rates-rebate-specified-amounts-order-2016.md) (LI 2016/147)
 
 [Rates Rebate (Specified Amounts) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/99-rates-rebate-specified-amounts-order-2015.md) (LI 2015/99)
 
