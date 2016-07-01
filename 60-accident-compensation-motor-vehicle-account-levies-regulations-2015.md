@@ -10,9 +10,9 @@ gazetted: "2015-04-02"
 
 # Accident Compensation (Motor Vehicle Account Levies) Regulations 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/60/en/2015-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2015/60-accident-compensation-motor-vehicle-account-levies-regulations-2015.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2015/60/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 July 2015
+**Version as at:** 1 July 2016
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+<details><summary>Amendment history</summary>
+
+- Accident Compensation (Motor Vehicle Account Levies) Regulations 2015: revoked, on 1 July 2016, by [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/80-accident-compensation-motor-vehicle-account-levies-regulations-2016.md) of the Accident Compensation (Motor Vehicle Account Levies) Regulations 2016 (LI 2016/80).
+
+</details>
 
 Pursuant to [sections 213(7)](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102817), [216](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM102824), and [329](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103497) of the Accident Compensation Act 2001, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council and on the recommendation of the Minister for ACC made after complying with the consultation requirements of [sections 330](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104106) and [331](../../../act/public/2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104109) of that Act, makes the following regulations.
 
@@ -1795,5 +1801,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Accident Compensation (Motor Vehicle Account Levies) Regulations 2016 (LI 2016/80): [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/80-accident-compensation-motor-vehicle-account-levies-regulations-2016.md)
 
 [Accident Compensation (Motor Vehicle Account Levies) Amendment Regulations 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/170-accident-compensation-motor-vehicle-account-levies-amendment-regulations-2015.md) (LI 2015/170)
