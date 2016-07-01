@@ -10,9 +10,9 @@ gazetted: "2002-12-05"
 
 # Chartered Professional Engineers of New Zealand Rules (No 2) 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2015-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/389-chartered-professional-engineers-of-new-zealand-rules-no-2-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/389/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2015
+**Version as at:** 1 July 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -770,107 +770,345 @@ The Registration Authority must amend the register to—
 
 ## Part 3 Code of ethical conduct
 
-### General obligations to society
+<details><summary>Amendment history</summary>
 
-<a id="DLM172523"></a>
+- Part 3: replaced, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
 
-#### 43 Take reasonable steps to safeguard health and safety
+</details>
 
-A chartered professional engineer must, in the course of his or her engineering activities, take reasonable steps to safeguard the health and safety of people.
+<a id="DLM6896801"></a>
 
-<a id="DLM172524"></a>
+#### 42A Interpretation
 
-#### 44 Have regard to effects on environment
+In this Part,—
 
-(1) A chartered professional engineer must, in the course of his or her engineering activities,—
+**adverse consequences** means—
+
+- (a) significant harm, or an unacceptable likelihood of significant harm, to the health or safety of people; or
+- (b) significant damage, or an unacceptable likelihood of significant damage, to the environment
+
+**engineering activities** means activities for which a chartered professional engineer uses the engineer’s engineering knowledge and skills
+
+**environment** means—
+
+- (a) ecosystems and their constituent parts, including people and communities; and
+- (b) all natural resources and physical (man-made) resources.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42A: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+### Obligations in public interest
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896809"></a>
+
+#### 42B Take reasonable steps to safeguard health and safety
+
+A chartered professional engineer must, in the course of the engineer’s engineering activities, take reasonable steps to safeguard the health and safety of people.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42B: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896810"></a>
+
+#### 42C Have regard to effects on environment
+
+(1) A chartered professional engineer must, in the course of the engineer’s engineering activities,—
 
 - (a) have regard to reasonably foreseeable effects on the environment from those activities; and
 - (b) have regard to the need for sustainable management of the environment.
 
 (2) In this rule, **sustainable management** means management that meets the needs of the present without compromising the ability of future generations (including at least the future generations within the anticipated lifetime of the end products and by-products of activities) to meet their own reasonably foreseeable needs.
 
+<details><summary>Amendment history</summary>
+
+- Rule 42C: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896812"></a>
+
+#### 42D Report adverse consequences
+
+A chartered professional engineer who has reasonable grounds to believe that an engineering matter has, or could have, adverse consequences must bring the matter to the notice of the relevant regulatory body unless the engineer, having made inquiries, is satisfied on reasonable grounds that the matter is being dealt with through an appropriate process or in an appropriate manner.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42D: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+### Obligations relating to personal conduct
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896814"></a>
+
+#### 42E Act competently
+
+A chartered professional engineer—
+
+- (a) must—
+  - (i) ensure that the engineer’s relevant knowledge and skills are kept up to date; and
+  - (ii) only undertake engineering activities that are within the engineer’s competence; and
+  - (iii) undertake engineering activities in a careful and competent manner; and
+- (b) must not—
+  - (i) misrepresent, or permit others to misrepresent, the engineer’s competence; or
+  - (ii) knowingly permit other engineers for whose engineering activities the engineer is responsible to breach paragraph (a)(ii) or (iii) or subparagraph (i).
+
+<details><summary>Amendment history</summary>
+
+- Rule 42E: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896815"></a>
+
+#### 42F Behave appropriately
+
+A chartered professional engineer, in performing, or in connection with, the engineer’s engineering activities,—
+
+- (a) must—
+  - (i) act with honesty, objectivity, and integrity; and
+  - (ii) treat people with respect and courtesy; and
+  - (iii) disclose and appropriately manage conflicts of interest; and
+- (b) must not—
+  - (i) offer or promise to give to any person anything intended to improperly influence a decision relating to the engineer’s engineering activities; or
+  - (ii) accept from any person anything intended to improperly influence the engineer’s engineering activities; or
+  - (iii) otherwise engage in, or support, corrupt practices.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42F: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896816"></a>
+
+#### 42G Inform others of consequences of not following advice
+
+A chartered professional engineer who becomes aware that the engineer’s professional advice may not be followed, and who considers that a failure to observe that advice may have adverse consequences, must inform the recipient of the advice of those adverse consequences.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42G: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896817"></a>
+
+#### 42H Maintain confidentiality
+
+(1) A chartered professional engineer who obtains confidential information from clients or employers in the course of the engineer’s engineering activities—
+
+- (a) must not use the information for any purpose other than the purpose for which the information was obtained; and
+- (b) must not disclose the information unless the disclosure is permitted by this rule.
+
+(2) A chartered professional engineer may disclose confidential information if, and to the extent that,—
+
+- (a) the engineer is required to disclose the information in order to comply with [rule 42D](#DLM6896812) or [42I](#DLM6896818) and the engineer has first raised the matter with the person to whom confidentiality is owed; or
+- (b) the engineer is otherwise required by law to disclose the information; or
+- (c) the information is publicly available; or
+- (d) the disclosure is authorised by the person to whom confidentiality is owed.
+
+(3) Information disclosed under subclause (2)(a) or (b) may only be disclosed to the person or organisation to whom or to which the engineer is required to disclose it.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42H: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM6896818"></a>
+
+#### 42I Report breach of code
+
+A chartered professional engineer who has reasonable grounds to believe that another chartered professional engineer has committed a significant breach of the code of ethical conduct must report the matter to the Registration Authority.
+
+<details><summary>Amendment history</summary>
+
+- Rule 42I: inserted, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+### General obligations to society
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+<a id="DLM172523"></a>
+
+#### 43 Take reasonable steps to safeguard health and safety
+
+<details><summary>Amendment history</summary>
+
+- Rule 43: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
+
+<a id="DLM172524"></a>
+
+#### 44 Have regard to effects on environment
+
+<details><summary>Amendment history</summary>
+
+- Rule 44: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
+
 <a id="DLM172525"></a>
 
 #### 45 Act with honesty, objectivity, and integrity
 
-A chartered professional engineer must act honestly and with objectivity and integrity in the course of his or her engineering activities.
+<details><summary>Amendment history</summary>
+
+- Rule 45: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
 
 ### General professional obligations
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
 
 <a id="DLM172527"></a>
 
 #### 46 Not misrepresent competence
 
-A chartered professional engineer must—
+<details><summary>Amendment history</summary>
 
-- (a) not misrepresent his or her competence; and
-- (b) undertake engineering activities only within his or her competence; and
-- (c) not knowingly permit engineers whose work he or she is responsible for to breach paragraph (a) or paragraph (b).
+- Rule 46: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM172528"></a>
 
 #### 47 Not misrepresent chartered professional engineer status
 
-A chartered professional engineer must not (in connection with a business, trade, employment, calling, or profession) make a false or misleading representation, or knowingly permit another to make a false or misleading representation, that services are supplied by a chartered professional engineer.
+<details><summary>Amendment history</summary>
+
+- Rule 47: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM172529"></a>
 
 #### 48 Inform others of consequences of not following advice
 
-(1) A chartered professional engineer who considers that there is a risk of significant consequences in not accepting his or her professional advice must take reasonable steps to inform persons who do not accept that advice of those significant consequences.
+<details><summary>Amendment history</summary>
 
-(2) In this rule, **significant consequences** means consequences that involve—
+- Rule 48: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
 
-- (a) significant adverse effects on the health or safety of people; or
-- (b) significant damage to property; or
-- (c) significant damage to the environment.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM172530"></a>
 
 #### 49 Not promise, give, or accept inducements
 
-A chartered professional engineer must not—
+<details><summary>Amendment history</summary>
 
-- (a) promise or give to any person anything of substantial value intended to improperly influence that person's decisions that relate to the chartered professional engineer's activities; or
-- (b) accept from any person anything of substantial value intended to improperly influence his or her professional engineering decisions.
+- Rule 49: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
 
 ### Obligations to employers and clients
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
 
 <a id="DLM172532"></a>
 
 #### 50 Not disclose confidential information
 
-(1) A chartered professional engineer must not disclose confidential information of an employer or client without the agreement of the employer or client.
+<details><summary>Amendment history</summary>
 
-(2) Subclause (1) does not apply if—
+- Rule 50: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
 
-- (a) the failure to disclose information would place the health or safety of people at significant and immediate risk; or
-- (b) the engineer is required by law to disclose that information.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM172533"></a>
 
 #### 51 Not misuse confidential information for personal benefit
 
-A chartered professional engineer who obtains another person's confidential information in connection with one purpose in the course of his or her professional engineering activities must not use that information for another purpose that is to his or her own personal benefit.
+<details><summary>Amendment history</summary>
+
+- Rule 51: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM172534"></a>
 
 #### 52 Disclose conflicts of interest
 
-A chartered professional engineer must disclose to an employer or client any financial or other interest that is likely to affect his or her judgement on any engineering activities he or she is to carry out for that employer or client.
+<details><summary>Amendment history</summary>
+
+- Rule 52: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
+
+*\[Revoked\]*
 
 ### Obligations owed to other engineers
+
+<details><summary>Amendment history</summary>
+
+- Heading: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
+
+</details>
 
 <a id="DLM172536"></a>
 
 #### 53 Not review other engineers' work without taking reasonable steps to inform them and investigate
 
-(1) A chartered professional engineer who reviews another professional engineer's work for the purpose of commenting on that work must take reasonable steps to—
+<details><summary>Amendment history</summary>
 
-- (a) inform that engineer of the proposed review before starting it; and
-- (b) investigate the matters concerned before commenting.
+- Rule 53: revoked, on 1 July 2016, by [rule 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) of the Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016 (LI 2016/121).
 
-(2) Subclause (1) does not apply if taking those steps would result in there being a significant and immediate risk of harm to the health or safety of people, damage to property, or damage to the environment.
+</details>
+
+*\[Revoked\]*
 
 <a id="DLM172537"></a>
 
@@ -1637,6 +1875,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Chartered Professional Engineers of New Zealand Rules (No 2) 2002 Amendment Rules 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/121-chartered-professional-engineers-of-new-zealand-rules-no-2-2002-amendment-rules.md) (LI 2016/121)
 
 [Chartered Professional Engineers of New Zealand Amendment Rules 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/312-chartered-professional-engineers-of-new-zealand-amendment-rules-2014.md) (LI 2014/312)
 
