@@ -9,9 +9,9 @@ assent: "1986-12-17"
 
 # Residential Tenancies Act 1986
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2016-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1986/120-residential-tenancies-act-1986.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1986/120-residential-tenancies-act-1986.md) · [Official version](https://www.legislation.govt.nz/act/public/1986/120/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 17 December 1986
 
@@ -108,6 +108,11 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 **guarantor**, in relation to a tenancy, means a person who guarantees the performance of the tenant’s obligations, or who indemnifies the landlord against loss that he or she may incur in respect of the tenancy, or who assumes liability for the performance of the obligations of the tenant, and **guarantee** has a corresponding meaning
 
+**income-related rent tenancy** means a tenancy, other than a boarding house tenancy,—
+
+- (a) that commences before 1 July 2016 and in relation to which [section 72(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Housing Restructuring and Tenancy Matters Act 1992 applies at the beginning of 1 July 2016; or
+- (b) that commences on or after 1 July 2016 and in relation to which [section 72(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089245) or [92(1)](../1992/76-housing-restructuring-act-1992.md#DLM6089281) of the Housing Restructuring and Tenancy Matters Act 1992 applies at its commencement
+
 **key money** means any sum of money demanded by way of fine, premium, foregift, reimbursement of expenses, administration charges, or otherwise as consideration for the grant, continuance, extension, variation, or renewal of a tenancy agreement, or for consent to the surrender or disposition of the tenant's interest under a tenancy agreement or to a subletting by the tenant; but does not include any sum payable or paid by way of rent or bond
 
 **landlord**, in relation to any residential premises that are the subject of a tenancy agreement, means the grantor of a tenancy of the premises under the agreement; and, where appropriate, includes—
@@ -132,6 +137,8 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **minor** means any person who is not an adult
+
+**New Zealand Standard** has the meaning given in [section 4(1)](../2015/91-standards-and-accreditation-act-2015.md#DLM5946909) of the Standards and Accreditation Act 2015
 
 **officer of the Tribunal** means an officer of the department or the Ministry of Justice who is for the time being acting in the service of the Tribunal; and includes a Tenancy Mediator
 
@@ -187,7 +194,10 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 
 **witness summons** means a summons issued under [section 98](#DLM95913) requiring the person named in the summons to attend at a specified time and place and to give evidence or to produce any document or thing
 
-**work order** means an order by the Tribunal to carry out any repairs to any premises or to any chattels, or to rectify any deficiency in the performance of any services, by doing such work or attending to such matters (including the replacement of chattels) as may be specified in the order
+**work order**—
+
+- (a) means an order by the Tribunal to carry out any repairs to any premises or to any chattels, or to rectify any deficiency in the performance of any services, by doing such work or attending to such matters (including the replacement of chattels) as may be specified in the order; and
+- (b) includes (without limiting the generality of paragraph (a)), an order by the Tribunal requiring a party to carry out any work, as specified in the order, for the purpose of complying with any requirement in respect of smoke alarms or insulation imposed on the party by regulations made under [section 138A](#DLM6866584) or [138B](#DLM6866586)
 
 **working day** means any day other than—
 
@@ -224,12 +234,14 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **facilities**: amended, on 1 October 2010, by [section 4(6)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **fixed-term tenancy**: amended, on 1 October 2010, by [section 4(7)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **guarantor**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **income-related rent tenancy**: inserted, on 1 July 2016, by [section 4(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 2(1) **key money**: amended, on 1 May 1996, by [section 2(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **letting agent**: inserted, on 1 October 2010, by [section 4(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **member of the landlord’s family**: repealed, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **member of the landlord’s or owner’s family**: inserted, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Minister**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Ministry**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **New Zealand Standard**: inserted, on 1 July 2016, by [section 4(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 2(1) **officer of the Tribunal**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **possession order**: amended, on 1 October 2010, by [section 4(8)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **premises**: amended, on 1 October 2010, by [section 4(9)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -238,6 +250,7 @@ An Act to reform and restate the law relating to residential tenancies, to defin
 - Section 2(1) **service tenancy**: replaced, on 1 October 2010, by [section 4(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 2(1) **Tenancy Mediator**: amended, on 1 May 1996, by [section 2(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373642) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 2(1) **Tenancy Officer**: repealed, on 1 October 2010, by [section 4(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991201) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 2(1) **work order**: replaced, on 1 July 2016, by [section 4(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681417) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 2(1) **working day** paragraph (a): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 2(1) **working day** paragraph (b): replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 
@@ -583,7 +596,11 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 (1) Every tenancy agreement shall include the following minimum information:
 
 - (a) the full name and contact address of the landlord; and
+- (aa) the landlord’s contact mobile telephone number (if any); and
+- (ab) the landlord’s contact email address (if any); and
 - (b) the full name and contact address (where that is different from the address of the premises to which the agreement relates) of the tenant; and
+- (ba) the tenant’s contact mobile telephone number (if any); and
+- (bb) the tenant’s contact email address (if any); and
 - (c) the address of the premises; and
 - (d) the date of the tenancy agreement; and
 - (e) the date of commencement of the tenancy (where that is different from the date of the tenancy agreement); and
@@ -599,13 +616,46 @@ Where, in any proceedings before the Tribunal, any party contends that this Act 
 - (o) a list of any chattels provided by the landlord; and
 - (p) if the tenancy is a fixed-term tenancy, the date on which the tenancy will terminate.
 
+(1A) The landlord must include in the tenancy agreement a statement, made and signed by the landlord, that provides the following information to the tenant (subject to subsections (1B) and (1C)):
+
+- (a) whether or not there is, as at the date of the tenancy agreement, any insulation installed in connection with any ceilings, floors, or walls that are at the premises:
+- (b) details of the location, type, and condition of all insulation that is, as at the date of the tenancy agreement, installed in connection with any ceilings, floors, or walls that are at the premises:
+- (c) if the tenancy is, or will be, an income-related rent tenancy and requirements in respect of insulation are imposed on the landlord as referred to in [section 45(1)(bb)](#DLM95099), an explanation of how the landlord will comply with those requirements.
+
+(1B) Subsection (1C) applies if, despite making all reasonable efforts to do so, the landlord has not been able to obtain some or all of the information required by subsection (1A)(a) or (b) in respect of a particular location (for example, above a ceiling, under a floor, or in a wall).
+
+(1C) The landlord’s statement under subsection (1A) does not have to provide the information that the landlord has not been able to obtain in respect of the particular location, so long as the statement instead—
+
+- (a) describes the information that the landlord has not been able to obtain in respect of the particular location; and
+- (b) explains why the landlord has not been able to obtain that information; and
+- (c) confirms that the landlord has made all reasonable efforts to obtain that information.
+
+(1D) The requirement that the landlord’s statement under subsection (1A) be signed by the landlord is in addition to the requirement under [section 13(1)](#DLM95022) that the landlord sign the tenancy agreement.
+
+(1E) The landlord’s statement under subsection (1A) does not affect the landlord’s duties in respect of insulation under [section 45(1)](#DLM95099) or [66I(1)](#DLM3283910) or otherwise.
+
+(1F) The landlord commits an unlawful act if—
+
+- (a) the landlord fails to comply with subsection (1A); or
+- (b) the landlord’s statement under subsection (1A) includes anything that the landlord knows to be false or misleading.
+
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 13A: inserted, on 1 December 1996, by [section 6(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373646) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 13A(1)(aa): inserted, on 1 July 2016, by [section 6(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1)(ab): inserted, on 1 July 2016, by [section 6(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1)(ba): inserted, on 1 July 2016, by [section 6(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1)(bb): inserted, on 1 July 2016, by [section 6(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(1)(m): amended, on 1 October 2010, by [section 9(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 13A(1)(n): repealed, on 1 October 2010, by [section 9(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 13A(1A): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1B): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1C): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1D): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1E): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 13A(1F): inserted, on 1 July 2016, by [section 6(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681423) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 13A(2): repealed, on 1 October 2010, by [section 9(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM2038605) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -701,11 +751,17 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 - (a) the full name and contact address of that person; and
 - (b) an address for service, being the address at which notices and other documents relating to the tenancy will be accepted by or on behalf of the person.
 
+(1A) For the purposes of subsection (1)(a), the following must be notified with the person’s contact address:
+
+- (a) the person’s contact mobile telephone number (if any):
+- (b) the person’s contact email address (if any).
+
 (2) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 15: replaced, on 1 December 1996, by [section 7(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373652) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 15(1A): inserted, on 1 July 2016, by [section 7](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681424) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 15(2): repealed, on 1 October 2010, by [section 10(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991250) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -716,6 +772,11 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 
 (1) Where the name and contact address, or address for service, of any person has been notified to the other party to the tenancy in accordance with this Act and that name or address subsequently changes (otherwise than in circumstances to which [section 15](#DLM95035) applies), the person shall, within 10 working days thereafter, cause notice of the new particulars to be given to the other party to the tenancy.
 
+(1A) In subsection (1), **contact address** includes the following:
+
+- (a) a person’s contact mobile telephone number:
+- (b) a person’s contact email address.
+
 (2) *\[Repealed\]*
 
 (3) The obligation in subsection (1) does not apply to a contact person whose name and contact details are contained in a boarding house tenancy agreement.
@@ -723,6 +784,7 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 <details><summary>Amendment history</summary>
 
 - Section 16: replaced, on 1 December 1996, by [section 7(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373652) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 16(1A): inserted, on 1 July 2016, by [section 8](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681425) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 16(2): repealed, on 1 October 2010, by [section 10(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991250) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 16(3): inserted, on 1 October 2010, by [section 12](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991254) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -743,6 +805,11 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 - (a) notify the tenant of the agent’s name, contact address, and address for service; and
 - (b) if a bond is held in respect of the tenancy, notify the chief executive in the approved form of those particulars.
 
+(4A) For the purposes of subsection (4)(a), the following must be notified with the agent’s contact address:
+
+- (a) the agent’s contact mobile telephone number (if any):
+- (b) the agent’s contact email address (if any).
+
 (5) An agent appointed under this section has, as against the tenant, all the rights and obligations of the landlord.
 
 (6) A contravention of any of subsections (1) to (4) is declared to be an unlawful act.
@@ -750,6 +817,7 @@ Notwithstanding anything to the contrary in any other enactment, no tenancy agre
 <details><summary>Amendment history</summary>
 
 - Section 16A: inserted, on 1 October 2010, by [section 13](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991255) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 16A(4A): inserted, on 1 July 2016, by [section 9](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681427) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -1321,6 +1389,13 @@ The Tribunal may, on application by the landlord, make an order increasing the r
 - (a) all payments of rent paid by or on behalf of the tenant, sufficient to enable the landlord to comply within a reasonable time with any request made by the tenant under [section 29(3)](#DLM95065); and
 - (b) any amount by way of bond paid by or on behalf of the tenant on or after 1 May 1996.
 
+(1A) The records must be kept for 7 tax years after the tax year to which they relate.
+
+(1B) In subsection (1A), **tax year** means—
+
+- (a) the period of 9 months beginning with 1 July 2016 and ending with 31 March 2017; or
+- (b) a later period of 12 months beginning with 1 April and ending with 31 March.
+
 (2) Failure to keep records in accordance with this section is hereby declared to be an unlawful act.
 
 Residential Tenancies Act 1978–1981 s 38 (SA)
@@ -1328,6 +1403,8 @@ Residential Tenancies Act 1978–1981 s 38 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 30(1): replaced, on 1 May 1996, by [section 14](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373661) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 30(1A): inserted, on 1 July 2016, by [section 10](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681428) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 30(1B): inserted, on 1 July 2016, by [section 10](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681428) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -1444,9 +1521,17 @@ Residential Tenancies Act 1978–1981 s 44 (SA)
 
 (3) Contravention of subsection (2) in circumstances that amount to harassment of the tenant is hereby declared to be an unlawful act.
 
+(3A) Without limiting the generality of subsection (3), the landlord commits an unlawful act under that subsection if the landlord enters the premises purportedly under [section 48(2B)](#DLM95504) without any reasonable cause to believe that the tenant has abandoned the premises.
+
 (4) In this section **premises** includes facilities.
 
 Residential Tenancies Act 1978–1981 s 47 (SA)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(3A): inserted, on 1 July 2016, by [section 11](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681430) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
 
 <a id="DLM95084"></a>
 
@@ -1488,6 +1573,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 - (a) pay the rent as and when it is due and payable under the tenancy agreement; and
 - (b) ensure that the premises are occupied principally for residential purposes; and
 - (c) keep the premises reasonably clean and reasonably tidy; and
+- (ca) comply with all requirements in respect of smoke alarms imposed on the tenant by regulations made under [section 138A](#DLM6866584); and
 - (d) notify the landlord, as soon as possible after discovery, of any damage to the premises, or of the need for any repairs; and
 - (e) on the termination of the tenancy,—
   - (i) quit the premises; and
@@ -1521,6 +1607,7 @@ Residential Tenancies Act 1978–1981 s 47 (SA)
 
 <details><summary>Amendment history</summary>
 
+- Section 40(1)(ca): inserted, on 1 July 2016, by [section 12](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809501) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 40(1)(e)(iv): inserted, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 40(1)(e)(v): inserted, on 1 May 1996, by [section 18](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373668) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 40(2)(ab): inserted, on 1 October 2010, by [section 26(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991295) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -1583,12 +1670,19 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - (c) from and after the date on which the tenant receives that notice, or such later date as may be specified in the notice, the tenant shall pay to the purchaser all sums due and payable by way of rent in respect of any period commencing after that date:
 - (d) subject to any lawful claim made to the Tribunal before the date of settlement, the landlord's interest in any bond paid by the tenant shall pass to the purchaser on the earlier of the date of settlement or the date of possession.
 
-(2) Nothing in subsection (1)(a) shall absolve the purchaser from the obligation imposed on the purchaser by [section 15](#DLM95035).
+(1A) The following must also be included in the notice under subsection (1)(a) if known to the landlord:
+
+- (a) the purchaser’s contact mobile telephone number (if any):
+- (b) the purchaser’s contact email address (if any).
+
+(2) Nothing in subsection (1)(a) or (1A) shall absolve the purchaser from the obligation imposed on the purchaser by [section 15](#DLM95035).
 
 <details><summary>Amendment history</summary>
 
 - Section 43(1)(a): amended, on 1 May 1996, by [section 19(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 43(1)(d): inserted, on 1 May 1996, by [section 19(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 43(1A): inserted, on 1 July 2016, by [section 13(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681431) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 43(2): amended, on 1 July 2016, by [section 13(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681431) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 43(2): amended, on 1 May 1996, by [section 19(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373669) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 
 </details>
@@ -1633,6 +1727,12 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 - (a) provide the premises in a reasonable state of cleanliness; and
 - (b) provide and maintain the premises in a reasonable state of repair having regard to the age and character of the premises and the period during which the premises are likely to remain habitable and available for residential purposes; and
+- (ba) comply with all requirements in respect of smoke alarms imposed on the landlord by regulations made under [section 138A](#DLM6866584); and
+- (bb) if the tenancy is an income-related rent tenancy, comply with all requirements in respect of insulation imposed on the landlord by regulations made under [section 138B](#DLM6866586); and
+- (bc) if the tenancy is not an income-related rent tenancy, comply with any requirement imposed on the landlord by regulations made under [section 138B](#DLM6866586) that provides (generally or in specified circumstances)—
+  - (i) for the prohibition of any insulation (or any material or other item related to insulation) of a specified description; or
+  - (ii) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
+  - (iii) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
 - (c) comply with all requirements in respect of buildings, health, and safety under any enactment so far as they apply to the premises; and
 - (ca) if the premises do not have a reticulated water supply, provide adequate means for the collection and storage of water; and
 - (d) compensate the tenant for any reasonable expenses incurred by the tenant in repairing the premises where—
@@ -1641,6 +1741,14 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 - (e) take all reasonable steps to ensure that none of the landlord's other tenants causes or permits any interference with the reasonable peace, comfort, or privacy of the tenant in the use of the premises.
 
 (1A) Failure by the landlord to comply with any of paragraphs (a) to (ca) of subsection (1) is declared to be an unlawful act.
+
+(1B) The landlord in relation to an income-related rent tenancy that commences on or after 1 July 2016 but before 1 July 2019 is not required to comply with the requirements imposed on the landlord as referred to in subsection (1)(bb) until the 90th day after the date of commencement of the tenancy.
+
+(1C) Subsection (1B) does not apply to a requirement that provides (generally or in specified circumstances)—
+
+- (a) for the prohibition of any insulation (or any material or other item related to insulation) of a specified description; or
+- (b) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
+- (c) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy.
 
 (2) The landlord shall not interfere with the supply of gas, electricity, water, telephone services, or other services to the premises, except where the interference is necessary to avoid danger to any person or to enable maintenance or repairs to be carried out.
 
@@ -1656,9 +1764,14 @@ Residential Tenancies Act 1978–1981 s 50 (SA)
 
 <details><summary>Amendment history</summary>
 
+- Section 45(1)(ba): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 45(1)(bb): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 45(1)(bc): inserted, on 1 July 2016, by [section 14(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 45(1)(ca): inserted, on 1 October 2010, by [section 29(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(1)(d)(ii): replaced, on 1 October 2010, by [section 29(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 45(1A): inserted, on 1 October 2010, by [section 29(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 45(1B): inserted, on 1 July 2016, by [section 14(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 45(1C): inserted, on 1 July 2016, by [section 14(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681432) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 45(2A): inserted, on 1 October 2010, by [section 29(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991316) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
@@ -1696,7 +1809,7 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 (1) The landlord shall not enter the premises during the currency of the tenancy agreement, except—
 
 - (a) with the consent of the tenant freely given at, or immediately before, the time of entry; or
-- (b) in any of the circumstances described in subsection (2) or subsection (3).
+- (b) in any of the circumstances described in subsections (2) to (3).
 
 (2) The landlord may enter the premises—
 
@@ -1712,6 +1825,13 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 - (d) for the purpose of carrying out necessary repairs to or necessary maintenance of, the premises, at any time between 8 o'clock in the morning and 7 o'clock in the evening of any day, after giving to the tenant notice of the intended entry and the reason for it at least 24 hours before the intended entry; or
 - (da) for the purpose of providing services agreed to under the tenancy agreement, but only if the entry complies with any conditions specified in the tenancy agreement; or
 - (e) pursuant to an order of the Tribunal.
+
+(2A) Subsection (2B) applies if—
+
+- (a) there is rent that is at least 14 days in arrear; and
+- (b) the landlord has reasonable cause to believe that the tenant has abandoned the premises.
+
+(2B) The landlord may enter the premises for the purpose of confirming whether the tenant has abandoned the premises at any time specified in a notice given to the tenant not less than 24 hours before the intended entry.
 
 (3) With the prior consent of the tenant, the landlord may enter the premises at any reasonable time for the purpose of showing the premises—
 
@@ -1730,9 +1850,9 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 (4) The following are each hereby declared to be unlawful acts:
 
 - (a) entry upon the premises by the landlord other than as permitted by or under any of subsections (1) to (3):
-- (b) failure by the tenant, without reasonable excuse, to allow the landlord to enter upon the premises in any circumstances in which the landlord is entitled to enter under subsection (2) or subsection (3).
+- (b) failure by the tenant, without reasonable excuse, to allow the landlord to enter upon the premises in any circumstances in which the landlord is entitled to enter under subsections (2) to (3).
 
-(5) Notwithstanding anything in subsection (2) or subsection (3) or subsection (4), the landlord shall not use force or the threat of force to enter or attempt to enter the premises while the tenant, or any other person with the permission of the tenant, is in the premises.
+(5) Notwithstanding anything in subsections (2) to (4), the landlord shall not use force or the threat of force to enter or attempt to enter the premises while the tenant, or any other person with the permission of the tenant, is in the premises.
 
 (6) Every landlord who breaches subsection (5) commits an offence and is liable on conviction to imprisonment for a term not exceeding 3 months or a fine not exceeding $2,000.
 
@@ -1745,14 +1865,19 @@ Residential Tenancies Act 1978–1981 s 48 (SA)
 <details><summary>Amendment history</summary>
 
 - Section 48(1)(a): amended, on 1 October 2010, by [section 30(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 48(1)(b): amended, on 1 July 2016, by [section 15(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 48(2)(c): replaced, on 1 May 1996, by [section 21(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(ca): inserted, on 3 June 2016, by [section 15(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 48(2)(d): amended, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 48(2)(da): inserted, on 1 October 2010, by [section 30(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(2)(e): inserted, on 1 May 1996, by [section 21(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(2A): inserted, on 1 July 2016, by [section 15(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 48(2B): inserted, on 1 July 2016, by [section 15(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 48(3): replaced, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(3A): inserted, on 1 October 2010, by [section 30(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 48(4): replaced, on 1 May 1996, by [section 21(4)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373671) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 48(4)(b): amended, on 1 July 2016, by [section 15(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 48(5): amended, on 1 July 2016, by [section 15(5)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681433) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 48(6): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 48(6): amended, on 1 October 2010, by [section 30(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991317) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
@@ -1936,15 +2061,19 @@ With the consent of the Tribunal, the parties to a tenancy agreement may provide
 
 #### 54 Tribunal may declare retaliatory notice of no effect
 
-(1) Within 14 working days after receipt of a notice terminating the tenancy, being a notice that complies with the requirements of [section 51](#DLM95514) (or, in the case of a boarding house tenancy, [section 66U](#DLM3283925)), the tenant may apply to the Tribunal for an order declaring that the notice is of no effect on the ground that, in giving the notice, the landlord was motivated wholly or partly by the exercise or proposed exercise by the tenant of any right, power, authority, or remedy conferred on the tenant by the tenancy agreement or by this or any other Act or any complaint by the tenant against the landlord relating to the tenancy.
+(1) Within 28 working days after receipt of a notice terminating the tenancy, being a notice that complies with the requirements of [section 51](#DLM95514) (or, in the case of a boarding house tenancy, [section 66U](#DLM3283925)), the tenant may apply to the Tribunal for an order declaring that the notice is of no effect on the ground that, in giving the notice, the landlord was motivated wholly or partly by the exercise or proposed exercise by the tenant of any right, power, authority, or remedy conferred on the tenant by the tenancy agreement or by this or any other Act or any complaint by the tenant against the landlord relating to the tenancy.
 
 (2) If, on any such application, the Tribunal is satisfied that the landlord was so motivated in giving the notice, it shall declare the notice to be of no effect unless the Tribunal is satisfied that the purported exercise by the tenant of any such right, power, authority, or remedy, or the making by the tenant of any such complaint, was or would be vexatious or frivolous to such an extent that the landlord was justified in giving the notice.
+
+(3) The giving of a notice terminating a tenancy is an unlawful act if the notice is declared under subsection (2) to be of no effect.
 
 Residential Tenancies Act 1978–1981 ss 66 (SA)
 
 <details><summary>Amendment history</summary>
 
+- Section 54(1): amended, on 1 July 2016, by [section 16(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681434) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 54(1): amended, on 1 October 2010, by [section 36](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991324) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 54(3): inserted, on 1 July 2016, by [section 16(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681434) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -2210,9 +2339,12 @@ Residential Tenancies Act 1978–1981 s 61(2) (SA)
 
 (5) It is declared that a tenant commits an unlawful act if, without reasonable excuse, he or she abandons the premises when the rent is in arrear.
 
+(6) A process for dealing with applications under subsection (1) within 10 working days and without a hearing is set out in [section 91AA](#DLM6895226).
+
 <details><summary>Amendment history</summary>
 
 - Section 61(5): inserted, on 1 October 2010, by [section 43](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991338) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 61(6): inserted, on 1 July 2016, by [section 17](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681435) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -2682,6 +2814,11 @@ Residential Tenancies Act 1997 s 109 (Vic)
 
 - (a) ensure that the facilities of the premises are in a reasonable state of cleanliness; and
 - (b) ensure that the premises are in a reasonable state of repair, having regard to the age and character of the premises and the period during which the premises are likely to remain habitable and available for residential purposes; and
+- (ba) comply with all requirements in respect of smoke alarms imposed on the landlord by regulations made under [section 138A](#DLM6866584); and
+- (bb) comply with any requirement imposed on the landlord by regulations made under [section 138B](#DLM6866586) that provides (generally or in specified circumstances)—
+  - (i) for the prohibition of any insulation (or any material or other item related to insulation) of a specified description; or
+  - (ii) that any work, or other activity, of a specified description that is carried out during the tenancy must be carried out in accordance with a specified New Zealand Standard or a specified provision of a New Zealand Standard; or
+  - (iii) that specified requirements in relation to thermal resistance (as defined in the regulations) must be met where any work, or other activity, of a specified description is carried out during the tenancy; and
 - (c) comply with all requirements in respect of buildings, health, and safety under any enactment so far as they apply to the premises; and
 - (d) ensure that there are sufficient locks or similar devices to ensure that the premises are reasonably secure; and
 - (e) ensure that the tenant has access at all times to his or her room and to toilet and bathroom facilities in the premises; and
@@ -2700,6 +2837,8 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 <details><summary>Amendment history</summary>
 
 - Section 66I: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66I(1)(ba): inserted, on 1 July 2016, by [section 18(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681436) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 66I(1)(bb): inserted, on 1 July 2016, by [section 18(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681436) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -2730,6 +2869,7 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 - (a) pay the rent when it is payable under the tenancy agreement; and
 - (b) ensure that the tenant’s boarding room is occupied principally for residential purposes; and
 - (c) keep the tenant’s room reasonably clean and reasonably tidy, and in a condition that does not create a health or safety hazard; and
+- (ca) comply with all requirements in respect of smoke alarms imposed on the tenant by regulations made under [section 138A](#DLM6866584); and
 - (d) notify the landlord, as soon as possible after discovery, of any damage to the premises or of the need for any repairs; and
 - (e) observe the house rules; and
 - (f) compensate the landlord for any damage done by the tenant, or by any of his or her visitors to the premises, other than damage caused by general wear and tear.
@@ -2755,6 +2895,7 @@ Residential Tenancies Act 1997 ss 120–124, 127(2) (Vic)
 <details><summary>Amendment history</summary>
 
 - Section 66K: inserted, on 1 October 2010, by [section 49](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991345) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 66K(1)(ca): inserted, on 1 July 2016, by [section 19](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809502) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -3271,7 +3412,9 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 #### 73 Seal of Tribunal
 
-(1) The Tribunal shall have, in the custody of each Registrar, a seal which shall be the seal of the Tribunal and shall be used for sealing documents that require to be sealed, and any other document that any Tenancy Adjudicator elects to seal.
+(1) The Tribunal shall have a seal which shall be the seal of the Tribunal and shall be used for sealing documents that require to be sealed, and any other document that any Tenancy Adjudicator elects to seal.
+
+(1A) The seal may be applied to a document physically or electronically.
 
 (2) The form of the seal shall be such as the chief executive of the Ministry of Justice from time to time determines.
 
@@ -3279,6 +3422,8 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 <details><summary>Amendment history</summary>
 
+- Section 73(1): amended, on 1 July 2016, by [section 21(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681437) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 73(1A): inserted, on 1 July 2016, by [section 21(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681437) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 73(2): amended, on 1 October 2010, by [section 54](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991399) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 73(2): amended, on 1 July 1995, by [section 10(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 
@@ -3288,13 +3433,26 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 #### 74 Records of Tribunal
 
-(1) Every Registrar shall be responsible for ensuring the safe custody of the records and papers of the Tribunal for the time being in the Registrar's possession or under the Registrar's control.
+(1) Registrars must keep the records and papers of the Tribunal in the way (including by electronic means) approved by the chief executive of the Ministry of Justice.
 
 (2) Except where the Tribunal otherwise orders under [section 95(3)](#DLM95910), the records and papers of the Tribunal shall be available for public inspection, on payment of the prescribed fee (if any), at all reasonable times.
 
-(3) Any person may, on application to a Registrar and on payment of the prescribed fee (if any), require that Registrar to supply to that person a true copy of any record or paper of the Tribunal for the time being in the custody or under the control of that Registrar and available for public inspection.
+(3) The chief executive of the Ministry of Justice must make arrangements under which a true copy of any record or paper of the Tribunal that is available for public inspection will be provided to any person on—
 
-(4) A certificate, given under the hand of a Tenancy Adjudicator or of any Registrar and sealed with the seal of the Tribunal, to the effect that any such copy is a true copy of the record or paper of the Tribunal to which it relates shall, in the absence of proof to the contrary, be sufficient evidence that it is a true copy of that record or paper.
+- (a) an application made by that person—
+  - (i) to a Registrar; or
+  - (ii) by any electronic means (for example, through an Internet site) approved by the chief executive of the Ministry of Justice (if the arrangements allow applications to be made by electronic means); and
+- (b) payment by that person of the prescribed fee (if any).
+
+(4) A certificate, given by a Tenancy Adjudicator or any Registrar and sealed with the seal of the Tribunal, to the effect that any such copy is a true copy of the record or paper of the Tribunal to which it relates shall, in the absence of proof to the contrary, be sufficient evidence that it is a true copy of that record or paper.
+
+<details><summary>Amendment history</summary>
+
+- Section 74(1): replaced, on 1 July 2016, by [section 22(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809504) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 74(3): replaced, on 1 July 2016, by [section 22(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809504) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 74(4): amended, on 1 July 2016, by [section 22(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809504) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
 
 <a id="DLM95567"></a>
 
@@ -3312,11 +3470,19 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 #### 76 Tenancy Mediators
 
-(1) There shall from time to time be appointed under the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) such number of Tenancy Mediators as may be required for the purposes of this Act.
+(1) The chief executive must, from time to time, appoint Tenancy Mediators for the purposes of this Act.
 
-(2) Every Tenancy Mediator appointed pursuant to subsection (1) shall be an officer of the department.
+(1A) For the purposes of subsection (1), the chief executive may appoint 1 or more of the following:
 
-(3) Without limiting subsection (1), the Minister must appoint as Tenancy Mediators sufficient persons who are not officers or employees of any of the State services to act in cases to which the Crown or any instrument of the Crown or the department is a party, and in any other cases that may from time to time be required.
+- (a) natural persons under the State Sector Act 1988:
+- (b) natural persons otherwise than under that Act on terms and conditions determined by the chief executive:
+- (c) bodies corporate on terms and conditions determined by the chief executive.
+
+(1B) A Tenancy Mediator that is a body corporate must perform or exercise its duties, functions, and powers through natural persons who are officers or employees of the body corporate and who are authorised by it for the purposes of this subsection.
+
+(2) *\[Repealed\]*
+
+(3) *\[Repealed\]*
 
 (4) *\[Repealed\]*
 
@@ -3338,24 +3504,30 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 - (a) shall be subject to the directions of, and responsible to, the Tribunal irrespective of whether or not they are officers or employees of any of the State services, provided that in all other respects Tenancy Mediators shall be subject to the terms and conditions, whether express or implied, of their employment contract or appointment; and
 - (b) shall be entitled to immunity from suit in respect of any act or matter done or omitted to be done by them in good faith.
 
+(9A) In relation to a Tenancy Mediator that is a body corporate, subsection (9)(b) also applies to any officer or employee of the body corporate through whom the body corporate is performing or exercising its duties, functions, and powers in accordance with subsection (1B).
+
+(9B) Subsection (9)(b) does not prevent the following:
+
+- (a) the chief executive exercising a right under, or otherwise enforcing, the terms and conditions of a Tenancy Mediator’s employment contract or appointment:
+- (b) a Tenancy Mediator that is a body corporate exercising a right under, or otherwise enforcing, the terms and conditions of the appointment or employment contract of any of its officers or employees.
+
 (10) Tenancy Mediators may perform and exercise their duties, functions, and powers at any place within New Zealand.
 
-(11) In respect of any Tenancy Mediator appointed under subsection (3), the following provisions shall apply:
-
-- (a) the appointment shall be for a term not exceeding 3 years, but any such appointee may be reappointed from time to time:
-- (b) any such appointee may be removed from office at any time by the Minister, and may at any time resign by notice addressed to the Minister:
-- (c) there shall be paid to every such appointee remuneration by way of fees, salary, or allowances and travelling allowances and expenses in accordance with the [Fees and Travelling Allowances Act 1951](../1951/79-fees-and-travelling-allowances-act-1951.md#DLM264952); and the provisions of that Act shall apply accordingly as if every such appointee were a member of a statutory Board within the meaning of that Act.
+(11) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
-- Section 76(1): replaced, on 1 May 1996, by [section 31(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 76(2): replaced, on 1 May 1996, by [section 31(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 76(2): amended, on 1 October 2010, by [section 56(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 76(3): replaced, on 1 October 2010, by [section 56(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 76(1): replaced, on 1 July 2016, by [section 23(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(1A): inserted, on 1 July 2016, by [section 23(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(1B): inserted, on 1 July 2016, by [section 23(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(2): repealed, on 1 July 2016, by [section 23(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(3): repealed, on 1 July 2016, by [section 23(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 76(4): repealed, on 1 May 1996, by [section 31(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 76(8): amended, on 1 October 2010, by [section 56(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 76(9)(a): replaced, on 1 May 1996, by [section 31(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373681) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
-- Section 76(11)(b): amended, on 1 October 2010, by [section 56(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991401) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 76(9A): inserted, on 1 July 2016, by [section 23(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(9B): inserted, on 1 July 2016, by [section 23(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 76(11): repealed, on 1 July 2016, by [section 23(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681438) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -3365,7 +3537,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 #### 77 Jurisdiction of Tribunal
 
-(1) The Tribunal has, subject to the [Limitation Act 1950](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1950/65-limitation-act-1950.md), jurisdiction to determine in accordance with this Act any dispute that—
+(1) The Tribunal has, subject to the [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100), jurisdiction to determine in accordance with this Act any dispute that—
 
 - (a) exists between a landlord and a tenant or between a landlord and the guarantor of a tenant; and
 - (b) relates to any tenancy to which this Act applies or to which this Act did apply at any material time.
@@ -3415,6 +3587,7 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 <details><summary>Amendment history</summary>
 
 - Section 77(1): replaced, on 1 October 2010, by [section 57(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 77(1): amended, on 1 July 2016, by [section 24](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809505) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 77(2)(ab): inserted, on 1 October 2010, by [section 57(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(ka): inserted, on 1 October 2010, by [section 57(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 77(2)(ma): inserted, on 1 October 2010, by [section 57(4)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991402) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -3459,6 +3632,33 @@ Every Tenancy Adjudicator, in the performance of the Tenancy Adjudicator's dutie
 
 at the same time make an order under subsection (1)(d) to be complied with as an alternative to compliance with the work order.
 
+(2AA) Subsection (2) does not apply if the work order, or any part of the work order, relates to any of the following:
+
+- (a) smoke alarms:
+- (b) insulation:
+- (c) a failure to comply with a standard of fitness or other requirement applying by virtue of [section 120C](../1956/65-health-act-1956.md#DLM308431) of the Health Act 1956:
+- (d) a failure to comply with any other requirement relating to health or safety under any enactment.
+
+(2AAB) A work order may include a provision authorising the party in whose favour the order is made—
+
+- (a) to undertake any work covered by the order if—
+  - (i) the order is not complied with by the other party; and
+  - (ii) the other party has not complied with the alternative money order provided for by subsection (2) (if any); and
+- (b) to charge the cost of undertaking the work (up to the amount specified by the Tribunal) to the other party.
+
+(2AAC) Where any provision is made under subsection (2AAB)—
+
+- (a) in favour of the landlord, the cost incurred by the landlord in undertaking any work in accordance with the provision (up to the amount specified by the Tribunal) is treated as rent in arrear and enforceable accordingly; or
+- (b) in favour of the tenant, the tenant may set off the cost incurred in undertaking any work in accordance with the provision (up to the amount specified by the Tribunal) against rent payable by the tenant.
+
+(2AAD) Without limiting subsection (2AAC)(b), where the tenant becomes authorised by any provision made under subsection (2AAB) to undertake any work, the tenant may pay to the chief executive any sum that would otherwise be payable by way of rent, up to the amount specified by the Tribunal, until sufficient has been accumulated to enable the tenant to undertake the work.
+
+(2AAE) Where any sum is paid to the chief executive under subsection (2AAD), the chief executive must give to the tenant a receipt showing the particulars of the payment, and must send a copy of the receipt to the landlord.
+
+(2AAF) Any money paid to the chief executive under subsection (2AAD) must be paid by the chief executive into the Residential Tenancies Trust Account, and must be paid out of that Account by the chief executive to the tenant if the chief executive is satisfied that the money is to be applied by the tenant to meet the cost of the work.
+
+(2AAG) The inclusion in a work order of any provision under subsection (2AAB) does not limit any other rights or remedies of the party in whose favour the order is made.
+
 (2A) Where the Tribunal makes an order under any of paragraphs (b), (c), or (h) of subsection (1), the Tribunal may at the same time make an order under subsection (1)(d) to be complied with as an alternative to compliance with the first-mentioned order.
 
 (2AB) The Tribunal may record in an order made under subsection (1)(d) (a **money order**) that the parties have agreed to enforce the payment of the amount specified in that order by way of an attachment order made under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) if—
@@ -3492,6 +3692,13 @@ at the same time make an order under subsection (1)(d) to be complied with as an
 
 - Section 78(1A): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 78(1B): inserted, on 1 October 2010, by [section 58](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991403) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 78(2AA): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AAB): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AAC): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AAD): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AAE): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AAF): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 78(2AAG): inserted, on 1 July 2016, by [section 25](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681439) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 78(2A): inserted, on 1 May 1996, by [section 32](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373682) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 78(2AB): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 - Section 78(2AC): inserted, on 14 April 2014, by [section 5](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558304) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
@@ -3607,9 +3814,17 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 #### 86 Filing of applications
 
-(1) Proceedings before the Tribunal are commenced by filing an application in the approved form, with any prescribed fee, at any office of the Tribunal.
+(1) Proceedings before the Tribunal are commenced by filing an application in the approved form, with any prescribed fee,—
+
+- (a) at any office of the Tribunal; or
+- (b) by any electronic means (for example, through an Internet site) approved by the chief executive.
 
 (2) Before the chief executive approves a proposed form for the purposes of subsection (1), the chief executive must consult with the Principal Tenancy Adjudicator about the proposed form.
+
+(2A) The approved form for an application under [section 61(1)](#DLM95530) must (in particular) require the landlord, in the application,—
+
+- (a) to state whether the landlord wants the application to be dealt with under [section 91AA](#DLM6895226); and
+- (b) to provide specified contact details of the tenant for use by the Tribunal under [section 91AA(3)](#DLM6895226), if the landlord wants the application to be dealt with under section 91AA.
 
 (3) The chief executive must determine the offices of the Tribunal for the purposes of subsection (1).
 
@@ -3620,7 +3835,8 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 <details><summary>Amendment history</summary>
 
 - Section 86: replaced, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 86(1): amended, on 12 December 2012, by [section 7(1)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991314) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 86(1): replaced, on 1 July 2016, by [section 26(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681440) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 86(2A): inserted, on 1 July 2016, by [section 26(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681440) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 86(3): replaced, on 12 December 2012, by [section 7(2)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991314) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 
 </details>
@@ -3631,16 +3847,25 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 (1) When an application is filed in accordance with [section 86](#DLM95591), the chief executive may refer it to a Tenancy Mediator unless, in terms of any regulations made under this Act or of any directions given by the Principal Tenancy Adjudicator, the application is of a class that is to be referred directly to the Tribunal, in which case the chief executive must refer the application to the appropriate Registrar.
 
+(1A) Despite subsection (1), an application under [section 61(1)](#DLM95530) must be referred directly to the Tribunal and the chief executive must refer the application to the appropriate Registrar accordingly.
+
 (2) Despite subsection (1), if either party informs the chief executive that that party refuses to have the matter considered by a Tenancy Mediator, the chief executive must refer the application to the appropriate Registrar.
 
 (3) For the purposes of this section and [section 88](#DLM95594), the **appropriate Registrar** is the Registrar nearest any premises in respect of which an application is made under this Act or any other Registrar that the chief executive considers appropriate for the purposes of the application.
+
+(4) The chief executive must ensure that a Tenancy Mediator to whom an application is referred is, and continues during the case to be, independent of each of the parties.
+
+(5) If any of the State services is a party, the Tenancy Mediator’s independence cannot be challenged just because the Tenancy Mediator is an officer or employee of any of the State services.
 
 <details><summary>Amendment history</summary>
 
 - Section 87: replaced, on 1 October 2010, by [section 60](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991406) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 87(1): amended, on 12 December 2012, by [section 8(1)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 87(1A): inserted, on 1 July 2016, by [section 27(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681441) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 87(2): amended, on 12 December 2012, by [section 8(2)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 87(3): inserted, on 12 December 2012, by [section 8(3)](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991315) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
+- Section 87(4): inserted, on 1 July 2016, by [section 27(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681441) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 87(5): inserted, on 1 July 2016, by [section 27(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681441) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -3657,9 +3882,14 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - (a) shall report accordingly to the chief executive who shall refer the application to the appropriate Registrar for determination by the Tribunal; and
 - (b) shall, wherever practicable, after consultation with the chief executive and the appropriate Registrar, inform the parties of the date on which the Tribunal is likely to be able to hear the matter.
 
-(4) In any case to which subsection (3)(a) applies, the Tenancy Mediator may include in his or her report to the chief executive any statement of facts agreed to by the parties, a summary of the points settled in mediation and those still requiring determination by the Tribunal, and any comments that the Tenancy Mediator may wish to make on the conduct of the parties so far as that may be relevant to the question of costs before the Tribunal in accordance with [section 102(2)(c)](#DLM95921), but shall in all respects strictly observe the provisions of [sections 89](#DLM95595) and [90](#DLM95596).
+(4) In any case to which subsection (3)(a) applies, the Tenancy Mediator may include in the Tenancy Mediator’s report to the chief executive any statement of facts agreed to by the parties, a summary of the points settled in mediation and those still requiring determination by the Tribunal, and any comments that the Tenancy Mediator may wish to make on the conduct of the parties so far as that may be relevant to the question of costs before the Tribunal in accordance with [section 102(2)(c)](#DLM95921), but shall in all respects strictly observe the provisions of [sections 89](#DLM95595) and [90](#DLM95596).
 
-(5) Where a Tenancy Mediator makes any order to give effect to an agreed settlement, a copy of the order may be filed in the appropriate office of the Tribunal, and, except in a case to which subsection (6) applies, a Tenancy Adjudicator shall seal the copy of the order accordingly.
+(5) The chief executive and the chief executive of the Ministry of Justice must make arrangements under which an order made by a Tenancy Mediator to give effect to an agreed settlement will be referred to a Tenancy Adjudicator for sealing on an application made by the Tenancy Mediator or a party—
+
+- (a) to the appropriate Registrar; or
+- (b) by any electronic means (for example, through an Internet site) approved by the chief executive and the chief executive of the Ministry of Justice (if the arrangements allow applications to be made by electronic means).
+
+(5A) The Tenancy Adjudicator must seal a copy of the order, unless subsection (6) applies.
 
 (6) Where that Tenancy Adjudicator believes that the order made by the Tenancy Mediator is outside the powers of the Tenancy Mediator to make, the Tenancy Adjudicator shall, instead of sealing the copy of the order,—
 
@@ -3682,8 +3912,10 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - Section 88(3)(a): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(3)(b): amended, on 12 December 2012, by [section 9](../2012/113-residential-tenancies-amendment-act-2012.md#DLM4991316) of the Residential Tenancies Amendment Act 2012 (2012 No 113).
 - Section 88(3)(b): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 88(4): amended, on 1 July 2016, by [section 28(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 88(4): amended, on 1 October 2010, by [section 61(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
-- Section 88(5): amended, on 1 October 2010, by [section 61(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 88(5): replaced, on 1 July 2016, by [section 28(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 88(5A): inserted, on 1 July 2016, by [section 28(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681442) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 88(6)(a): replaced, on 1 October 2010, by [section 61(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991409) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 88(8): inserted, on 14 April 2014, by [section 6](../2011/46-residential-tenancies-amendment-act-2011.md#DLM3558310) of the Residential Tenancies Amendment Act 2011 (2011 No 46).
 
@@ -3748,9 +3980,49 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 - (c) a statement of where information on the procedure of the Tribunal may be obtained:
 - (d) a statement warning each party to whom the notice is given that if that party does not attend the hearing, the Tribunal may proceed to determine, dismiss, or adjourn the matter in that party's absence.
 
+(3) This section is subject to [section 91AA](#DLM6895226).
+
 <details><summary>Amendment history</summary>
 
 - Section 91(2)(d): amended, on 1 May 1996, by [section 36(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373686) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 91(3): inserted, on 1 July 2016, by [section 29](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681443) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6895226"></a>
+
+#### 91AA Process for determining abandonment applications within 10 working days without hearing
+
+(1) This section applies if a landlord who files an application under [section 61(1)](#DLM95530) (the **abandonment application**) in accordance with [section 86](#DLM95591) states in the abandonment application that the landlord wants the abandonment application to be dealt with under this section.
+
+(2) The Tribunal must complete the 2 stages set out in subsections (3) to (6) within 10 working days after the date on which the abandonment application was filed in accordance with [section 86](#DLM95591).
+
+**Stage 1**
+
+(3) The Tribunal must, using the contact details provided by the landlord as referred to in [section 86(2A)(b)](#DLM95591), take reasonable steps to attempt—
+
+- (a) to bring the abandonment application to the attention of the tenant; and
+- (b) to ascertain whether the tenant wants to contest the abandonment application.
+
+**Stage 2**
+
+(4) The Tribunal must—
+
+- (a) decide whether it is satisfied of both of the matters in subsection (5); and
+- (b) if it decides that it is satisfied of both of those matters, determine the abandonment application in the way referred to in subsection (5)(b).
+
+(5) The matters referred to in subsection (4)(a) are as follows:
+
+- (a) that the tenant does not want to contest the abandonment application:
+- (b) that the information provided by the landlord with the abandonment application is sufficient on its own, or with only minor clarifications from the landlord, to enable the Tribunal to determine the abandonment application properly without a hearing and on the basis only of that information, or of that information with those minor clarifications.
+
+(6) For the purposes of subsection (5)(a), the Tribunal may treat the tenant as not wanting to contest the abandonment application if the tenant does not, within a period determined by the Tribunal, respond to the steps taken by the Tribunal under subsection (3) or respond to those steps in a way required by the Tribunal.
+
+(7) If the Tribunal decides that it is not satisfied of both of the matters in subsection (5), the Tribunal must proceed with the abandonment application in accordance with [section 91](#DLM95599).
+
+<details><summary>Amendment history</summary>
+
+- Section 91AA: inserted, on 1 July 2016, by [section 30](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681444) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -3783,16 +4055,24 @@ If a dispute or part of a dispute raises a question as to the landlord’s condu
 
 <a id="DLM3285709"></a>
 
-#### 91B Hearing may proceed even if party not served
+#### 91B Substituted service, etc
 
-If a notice or other document that is required to be served on a party is not served in accordance with this Act, the Tribunal may nonetheless hear and determine, or dismiss or adjourn, the matter if it is satisfied that—
+(1) This section applies if—
 
-- (a) all reasonable efforts have been made to serve the party as required by this Act; and
-- (b) the failure to serve the party as required is not due to any fault or unreasonable delay by the applicant.
+- (a) a notice or other document that is required to be served on a party is not served in accordance with this Act; and
+- (b) the Tribunal is satisfied that all reasonable efforts have been made to serve the notice or other document on the party in accordance with this Act.
+
+(2) The Tribunal may—
+
+- (a) direct—
+  - (i) that, instead of service in accordance with this Act, specified steps be taken that are likely to bring the notice or other document to the attention of the party; and
+  - (ii) that the notice or other document be treated as served on the party on the happening of a specified event or on the expiry of a specified period; or
+- (b) direct that the notice or other document be treated as served on the party on a specified date, if steps have already been taken that have brought, or are likely to bring or to have brought, the notice or other document to the attention of the party; or
+- (c) dispense with the requirement for service and proceed as if the notice or other document had been served on the party in accordance with this Act.
 
 <details><summary>Amendment history</summary>
 
-- Section 91B: inserted, on 1 October 2010, by [section 63](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991411) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 91B: replaced, on 1 July 2016, by [section 31](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681447) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -3821,7 +4101,7 @@ If a notice or other document that is required to be served on a party is not se
 
 - (a) the other party consents; or
 - (b) the amount in dispute exceeds $6,000; or
-- (c) the other party is, or the other party's case is being conducted by, the chief executive acting under [section 124](#DLM95968).
+- (c) the other party is, or the other party's case is being conducted by, the chief executive acting under [section 124](#DLM95968) or [124A](#DLM6895271).
 
 (3) The Tribunal may allow any party to be represented by counsel if it considers that it would be appropriate to do so, having regard to—
 
@@ -3853,6 +4133,7 @@ If a notice or other document that is required to be served on a party is not se
 <details><summary>Amendment history</summary>
 
 - Section 93(2)(b): amended, on 1 October 2010, by [section 65](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991415) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 93(2)(c): amended, on 1 July 2016, by [section 32](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6809506) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 93(2)(c): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 93(7)(b): amended, on 1 May 1996, by [section 37](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373687) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 93(7)(c): inserted, on 1 May 1996, by [section 37](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373687) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
@@ -4002,11 +4283,14 @@ prescribed by or under this Act and relating to the proceedings.
 - (a) the person appointed is deemed to be a Tenancy Mediator for the purpose of the appointment; and
 - (b) has, for that purpose, all the functions, duties, and powers of a Tenancy Mediator.
 
+(4) A person appointed under subsection (3) may be a natural person or a body corporate.
+
 <details><summary>Amendment history</summary>
 
 - Section 99 heading: amended, on 1 October 2010, by [section 67(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 99(2): amended, on 1 October 2010, by [section 67(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 99(3): inserted, on 1 October 2010, by [section 67(3)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991417) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 99(4): inserted, on 1 July 2016, by [section 33](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681449) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -4034,6 +4318,14 @@ prescribed by or under this Act and relating to the proceedings.
 
 - (a) every Tenancy Mediator in the exercise of any power or jurisdiction under any of the provisions of this Act; and
 - (b) any other person in respect of any dealings with any Tenancy Mediator.
+
+(3) In relation to a Tenancy Mediator that is a body corporate, subsection (2)(a) also applies to any officer or employee of the body corporate through whom the body corporate is exercising any power or jurisdiction under any of the provisions of this Act in accordance with [section 76(1B)](#DLM95571).
+
+<details><summary>Amendment history</summary>
+
+- Section 101(3): inserted, on 1 July 2016, by [section 34](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681450) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
 
 <a id="DLM95921"></a>
 
@@ -4146,18 +4438,18 @@ The Tribunal may state a case for the opinion of the High Court on any question 
 (1) Where—
 
 - (a) a party in whose favour a work order has been made considers that the work order has not been complied with by the other party; and
-- (b) that other party has not complied with the alternative money order provided for by [section 78(2)](#DLM95580),—
+- (b) that other party has not complied with the alternative money order provided for by [section 78(2)](#DLM95580) (if any),—
 
 the party in whose favour the work order was made may, instead of applying to the District Court for the issue of a process of enforcement pursuant to [section 107(1)](#DLM95930), lodge with the Tribunal an application for the enforcement of the work order.
 
 (2) Subsequent proceedings shall be taken on an application for enforcement under subsection (1), and on a notice under [section 107(5)](#DLM95930), as if such application or notice were an application filed under [section 86](#DLM95591); and, upon the hearing of the matter, the Tribunal may—
 
 - (a) vary the work order, or make a further work order or any other order that is authorised by [section 78](#DLM95580); or
-- (b) grant leave to the party in whose favour the work order was made to enforce the alternative money order provided for by [section 78(2)](#DLM95580), or so much of that order as the Tribunal may allow, without compliance with the provisions of [section 107(2)](#DLM95930); or
+- (b) grant leave to the party in whose favour the work order was made to enforce the alternative money order provided for by [section 78(2)](#DLM95580) (if any), or so much of that order as the Tribunal may allow, without compliance with the provisions of [section 107(2)](#DLM95930); or
 - (c) make an order empowering the party in whose favour the work order was made to undertake the necessary work and to charge the cost of doing so (up to the amount specified by the Tribunal) to the other party; or
 - (d) discharge or amend any order previously made by the Tribunal.
 
-(2A) A person who intentionally breaches a work order commits an unlawful act.
+(2A) A person who, without reasonable excuse, breaches a work order commits an unlawful act.
 
 (3) Where any order is made under subsection (2)(c)—
 
@@ -4174,7 +4466,10 @@ the party in whose favour the work order was made may, instead of applying to th
 
 <details><summary>Amendment history</summary>
 
+- Section 108(1)(b): amended, on 1 July 2016, by [section 35(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681451) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 108(2)(b): amended, on 1 July 2016, by [section 35(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681451) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 108(2A): inserted, on 1 October 2010, by [section 70](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991421) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 108(2A): amended, on 1 July 2016, by [section 35(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681451) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 108(4): amended, on 18 August 1992, by [section 9(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 108(5): amended, on 18 August 1992, by [section 9(2)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 108(6): replaced, on 18 August 1992, by [section 9(3)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270380) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
@@ -4194,7 +4489,7 @@ the party in whose favour the work order was made may, instead of applying to th
   - (ii) a failure to keep records in respect of bonds that is an unlawful act to which [section 30(2)](#DLM95067) refers; or
 - (b) 12 months after the date of commission of the unlawful act in the case of any other unlawful act.
 
-(3) If, on such an application, the Tribunal is satisfied that the person against whom the order is sought committed the unlawful act intentionally, and that, having regard to—
+(3) If, on such an application (other than one referred to in subsection (3A)), the Tribunal is satisfied that the person against whom the order is sought committed the unlawful act intentionally, and that, having regard to—
 
 - (a) the intent of that person in committing the unlawful act; and
 - (b) the effect of the unlawful act; and
@@ -4202,6 +4497,8 @@ the party in whose favour the work order was made may, instead of applying to th
 - (d) the public interest,—
 
 it would be just to require the person against whom the order is sought to pay a sum in the nature of exemplary damages, the Tribunal may make an order accordingly.
+
+(3A) In the case of an application in respect of an unlawful act under [section 54(3)](#DLM95517), the Tribunal may order the landlord to pay a sum in the nature of exemplary damages if the Tribunal is satisfied that it is just to do so having regard to the matters referred to in subsection (3)(b) to (d).
 
 (4) The maximum amount that a person may be ordered to pay under this section for any unlawful act referred to in any section shown in the first column of [Schedule 1A](#DLM3285790) is the amount shown opposite that section in the second column of that schedule.
 
@@ -4217,6 +4514,8 @@ it would be just to require the person against whom the order is sought to pay a
 
 - Section 109(1): amended, on 18 August 1992, by [section 10(1)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270381) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 109(2): replaced, on 1 May 1996, by [section 43(1)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373693) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 109(3): amended, on 1 July 2016, by [section 36(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681452) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 109(3A): inserted, on 1 July 2016, by [section 36(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681452) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 109(4): replaced, on 1 October 2010, by [section 71](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991422) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 109(4A): inserted, on 1 October 2010, by [section 71](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991422) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 109(5): amended, on 18 August 1992, by [section 10(2)](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270381) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
@@ -4469,7 +4768,7 @@ The chief executive must ensure that assistance is reasonably available from his
 
 #### 114 Powers of entry of Tenancy Mediators
 
-(1) Subject to the succeeding provisions of this section, every Tenancy Mediator shall, in the performance of his or her functions under [section 99(1)](#DLM95916) in relation to any dispute, have power at any reasonable time to enter the residential premises to which the dispute relates and to inspect those premises and any fixtures, fittings, and chattels in those premises.
+(1) Subject to the succeeding provisions of this section, every Tenancy Mediator who is a natural person shall, in the performance of his or her functions under [section 99(1)](#DLM95916) in relation to any dispute, have power at any reasonable time to enter the residential premises to which the dispute relates and to inspect those premises and any fixtures, fittings, and chattels in those premises.
 
 (2) In respect of premises in any defence area (within the meaning of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972)), the exercise by a Tenancy Mediator of the power conferred by subsection (1) shall be subject to such conditions relating to security as the officer in charge of the defence area may require.
 
@@ -4492,6 +4791,7 @@ The chief executive must ensure that assistance is reasonably available from his
 
 <details><summary>Amendment history</summary>
 
+- Section 114(1): amended, on 1 July 2016, by [section 37](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681453) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 114(2): amended, on 1 April 1990, pursuant to [section 105(2)](../1990/28-defence-act-1990.md#DLM206946) of the Defence Act 1990 (1990 No 28).
 - Section 114(6): replaced, on 1 October 2010, by [section 77(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991446) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 114(7): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
@@ -4667,6 +4967,7 @@ The chief executive is responsible for the general administration of this Act.
 - (c) the giving of opinions and advice to persons on any provisions of this Act or of any other enactment or rule of law relating to tenancy agreements:
 - (d) the investigation, whether on the complaint of a party or not, of any alleged breach of this Act, or of any tenancy agreement, and the taking of such action, whether involving prosecution or other proceedings, negotiation, or arbitration, as the chief executive thinks proper:
 - (da) to supervise the operations of the office of the Tribunal and to work in close co-operation with the Registrar to ensure that disputes arising within the jurisdiction of the Tribunal are dealt with efficiently and expeditiously:
+- (db) the publication of comments about particular persons who are, or have been, landlords:
 - (e) the making of reports to the Minister on any matter relating to residential tenancies that the Minister may require, or that the chief executive thinks should be drawn to the attention of the Minister.
 
 (2) Except as required by the Minister under paragraph (e) of subsection (1), whether or not to perform or exercise any of the functions and powers specified in that subsection in any particular case shall be a matter for the chief executive's discretion, and in no circumstances shall the chief executive be obliged to perform or exercise any such function or power.
@@ -4680,8 +4981,146 @@ Residential Tenancies Act 1978–1981 s 11(1) (SA)
 - Section 123(1)(b): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 123(1)(d): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 123(1)(da): inserted, on 1 October 2010, by [section 80](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991449) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 123(1)(db): inserted, on 1 July 2016, by [section 38](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681454) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 123(1)(e): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 123(2): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+
+</details>
+
+<a id="DLM6895256"></a>
+
+#### 123A Documents to be retained by landlord and produced to chief executive if required
+
+(1) A landlord must retain the following documents during, and for 12 months after the termination of, the tenancy:
+
+- (a) the tenancy agreement and any variations or renewals of it (or copies):
+- (b) any reports of inspections of the premises carried out by or for the landlord during the tenancy (or copies):
+- (c) records of any maintenance or repair work carried out at the premises by or for the landlord during the tenancy (or copies):
+- (d) any notices or letters, emails, or other forms of correspondence between the landlord (or a person acting on the landlord’s behalf) and the tenant (or a person acting on the tenant’s behalf) in relation to the tenancy (or copies).
+
+(2) The chief executive may by notice in writing require a landlord to produce to the chief executive any specified documents, or any documents of a specified class, that the landlord is required to retain under subsection (1)(b) to (d).
+
+(3) A notice under subsection (2)—
+
+- (a) may be given only if the chief executive reasonably requires the documents for the purposes of the chief executive’s functions or powers under this Act; and
+- (b) may not be given any later than 12 months after the termination of the tenancy; and
+- (c) must specify the way in which the documents must be produced to the chief executive.
+
+(4) A landlord commits an unlawful act if, without reasonable excuse, the landlord fails, within 10 working days after receiving a notice under subsection (2), to produce the documents to the chief executive in the way specified in the notice.
+
+<details><summary>Amendment history</summary>
+
+- Section 123A: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6895259"></a>
+
+#### 123B Documents to be produced by tenant to chief executive if required
+
+(1) The chief executive may by notice in writing require a tenant to produce to the chief executive any specified documents, or any documents of a specified class, that—
+
+- (a) fall within [section 123A(1)(a) to (d)](#DLM6895256); and
+- (b) are in the tenant’s possession or under the tenant’s control.
+
+(2) A notice under subsection (1)—
+
+- (a) may be given only if the chief executive reasonably requires the documents for the purposes of the chief executive’s functions or powers under this Act; and
+- (b) may not be given any later than 12 months after the termination of the tenancy; and
+- (c) must specify the way in which the documents must be produced to the chief executive.
+
+<details><summary>Amendment history</summary>
+
+- Section 123B: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6896077"></a>
+
+#### 123C Chief executive’s powers in relation to produced documents
+
+If a document is produced to the chief executive under [section 123A](#DLM6895256) or [123B](#DLM6895259), the chief executive may—
+
+- (a) inspect and make records of the document; and
+- (b) take copies of the document or extracts from it.
+
+<details><summary>Amendment history</summary>
+
+- Section 123C: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6895267"></a>
+
+#### 123D Power of entry to inspect premises
+
+(1) An authorised person may, at any reasonable time, enter any premises that are the subject of a tenancy to inspect the premises, and any fixtures, fittings, and chattels in the premises, if—
+
+- (a) the inspection is authorised by an order of the Tribunal under [section 123E](#DLM6895261) and is carried out in accordance with any conditions set out in that order; and
+- (b) the authorised person gives both the landlord and the tenant at least 24 hours’ written notice of the authorised person’s intention to enter the premises.
+
+(2) A notice under subsection (1)(b) must—
+
+- (a) state that it is given under this section; and
+- (b) state the address of the premises to which it relates; and
+- (c) state the time at which, and the date on which, the authorised person proposes to inspect the premises; and
+- (d) include a copy, sealed with the Tribunal’s seal, of the Tribunal’s order under [section 123E](#DLM6895261).
+
+(3) The authorised person’s power to inspect includes the power to do any of the following:
+
+- (a) to bring onto, and operate on, the premises any equipment (and to use electricity from the electricity supply at the premises for the purpose of operating the equipment):
+- (b) to take or make photographs, sound or video recordings, measurements, or drawings:
+- (c) to take samples of things for analysis:
+- (d) to test things.
+
+(4) The landlord or the tenant (as the case may be) must provide the authorised person with all assistance that the authorised person reasonably requests from the landlord or the tenant in relation to the inspection, including (for example) assistance reasonably requested for the purpose of enabling the authorised person to enter the premises or to access any part of the premises.
+
+(5) Both the landlord and the tenant may accompany, or have a person acting on behalf of the landlord or the tenant accompany, the authorised person while the authorised person is inspecting the premises.
+
+(6) A person (**A**) may accompany the authorised person under subsection (5) whether or not A would otherwise be entitled to enter or be in the premises.
+
+(7) An authorised person who enters any premises under this section must,—
+
+- (a) on initial entry, produce evidence of the authorised person’s identity; and
+- (b) while subsequently on the premises, produce that evidence to any person who reasonably requests to see it.
+
+(8) In respect of any premises in any defence area (within the meaning of the [Defence Act 1990](../1990/28-defence-act-1990.md#DLM204972)), an authorised person must exercise the authorised person’s powers under this section subject to any conditions relating to security that the officer in charge of the defence area imposes.
+
+(9) A person commits an offence and is liable on conviction to a fine not exceeding $2,000 if the person, without reasonable excuse,—
+
+- (a) fails to comply with subsection (4); or
+- (b) obstructs or hinders an authorised person in the exercise of the authorised person’s powers under this section.
+
+(10) [Sections 166](../2012/24-search-and-surveillance-act-2012.md#DLM2136880) and [167](../2012/24-search-and-surveillance-act-2012.md#DLM2136881) of the Search and Surveillance Act 2012 apply (with any necessary modifications) in relation to the powers of an authorised person under this section.
+
+(11) In this section, **authorised person** means an officer of the department, or any other person, who is authorised by the chief executive to enter premises under this section.
+
+(12) The chief executive may authorise a person for the purposes of subsection (11) only if the chief executive is satisfied that the person is properly qualified or trained to exercise the powers of an authorised person under this section.
+
+(13) This section does not affect any power or right that a person has apart from this section to enter any premises or to do anything on any premises.
+
+<details><summary>Amendment history</summary>
+
+- Section 123D: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6895261"></a>
+
+#### 123E Tribunal may authorise inspection
+
+(1) The chief executive may, in relation to a tenancy, apply to the Tribunal for an order authorising an inspection under [section 123D](#DLM6895267).
+
+(2) The Tribunal may make an order authorising the inspection if it is satisfied that the chief executive has reasonable grounds for believing—
+
+- (a) that there has been a breach of the tenancy agreement or a breach of this Act in relation to the tenancy; and
+- (b) that the inspection is reasonably necessary for the purposes of the chief executive’s functions or powers under this Act in relation to the breach.
+
+(3) The Tribunal’s authorisation may be given subject to conditions, which must be set out in the order.
+
+<details><summary>Amendment history</summary>
+
+- Section 123E: inserted, on 1 July 2016, by [section 39](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681455) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -4736,6 +5175,64 @@ Residential Tenancies Act 1978–1981 s 11(2)–(9), (12) (SA)
 - Section 124(6): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 124(7): amended, on 1 May 1996, by [section 46(2)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373696) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 124(7): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+
+</details>
+
+<a id="DLM6895271"></a>
+
+#### 124A Chief executive may take proceedings as if tenant
+
+(1) The chief executive may, if satisfied that it is in the public interest to do so on any of the grounds listed in subsection (2), do any of the following in relation to a tenancy as if the chief executive were the tenant:
+
+- (a) initiate any proceedings in the Tribunal or a court that could be brought by the tenant:
+- (b) assume the conduct of any proceedings in the Tribunal or a court brought by the tenant:
+- (c) without limiting the generality of paragraphs (a) and (b), apply to the Tribunal for a work order.
+
+(2) The grounds referred to in subsection (1) are as follows:
+
+- (a) in the chief executive’s opinion, the condition of the premises, or the condition of any premises in relation to which the landlord is the landlord under another tenancy, poses a significant risk to the health or safety of any person:
+- (b) in the chief executive’s opinion, the landlord has committed a serious breach of this Act, or has persistently breached this Act, in relation to the tenancy or otherwise:
+- (c) in the chief executive’s opinion, any conduct of the landlord in relation to the tenancy or otherwise risks undermining public confidence in the administration of this Act:
+- (d) any other ground that the chief executive considers appropriate.
+
+(3) The chief executive may act under subsection (1) without the tenant’s consent and despite the tenant’s refusal to consent, and even if the tenancy has terminated.
+
+(4) If the tenancy has terminated,—
+
+- (a) any application for a work order that is made, or the conduct of which is assumed, by the chief executive must be dealt with (or continue to be dealt with after the termination) as if the tenancy were still in force; and
+- (b) any work order granted on an application that was made, or the conduct of which was assumed, by the chief executive must be complied with, and may be enforced by the chief executive, despite the tenancy’s termination.
+
+<details><summary>Amendment history</summary>
+
+- Section 124A: inserted, on 1 July 2016, by [section 40](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681462) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
+
+<a id="DLM6896084"></a>
+
+#### 124B Supplementary provision to section 124A
+
+(1) The chief executive may not initiate, or assume the conduct of, any proceedings under [section 124A(1)](#DLM6895271) any later than 12 months after the date on which the chief executive becomes aware of the matters on which the proceedings are based.
+
+(2) If the chief executive acts under [section 124A(1)](#DLM6895271), the following provisions apply in relation to the proceedings in question:
+
+- (a) the chief executive has the same rights and remedies as the tenant, including the right to settle the proceedings:
+- (b) the chief executive may do anything in relation to the proceedings that the tenant could do and, as between the chief executive and the tenant, has control of the proceedings:
+- (c) if the proceedings have already commenced, the Tribunal or court must substitute the chief executive for the tenant as a party to the proceedings:
+- (d) any claim that a person has against the tenant must be dealt with in separate proceedings brought by the person against the tenant (and not against the chief executive):
+- (e) any order or judgment may be enforced by the chief executive as if the chief executive were the tenant:
+- (f) any money (excluding costs) recovered by the chief executive must, without any deduction, be paid by the chief executive to the tenant:
+- (g) the tenant must reasonably co-operate with the chief executive.
+
+(3) In subsection (2)(d), **claim** means a claim for money, a possession order, a work order, or anything else, whether under the tenancy agreement, this Act, or otherwise.
+
+(4) If a person is the landlord under 2 or more tenancies and the chief executive acts under [section 124A(1)](#DLM6895271) in relation to 2 or more of those tenancies, the Tribunal or any court may allow any of the proceedings in question that are before it to be consolidated with 1 or more of any of the other proceedings in question that are before it.
+
+(5) Any certificate given by the chief executive relating to the chief executive’s powers under [section 124A](#DLM6895271) or this section is, in the absence of proof to the contrary, sufficient evidence of the matters referred to in the certificate.
+
+<details><summary>Amendment history</summary>
+
+- Section 124B: inserted, on 1 July 2016, by [section 40](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681462) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -4900,14 +5397,21 @@ No money from time to time standing to the credit of the Residential Tenancies T
 
 (1) The Tribunal or the chief executive may, at any time during the currency of a tenancy agreement or within 12 months after its termination, by notice in writing, require the landlord to inform the Tribunal or the chief executive of the provisions of the agreement.
 
-(2) Every person who, without reasonable excuse, fails to comply with such a notice within 10 working days after receiving it commits an offence and is liable on conviction to a fine not exceeding $400.
+(1A) A notice under subsection (1) may require the landlord to produce to the Tribunal or the chief executive, in the way specified in the notice, the tenancy agreement and any variations or renewals of it (or copies), and the Tribunal or the chief executive may—
+
+- (a) inspect and make records of any document that is produced; and
+- (b) take copies of the document or extracts from it.
+
+(2) Every person who, without reasonable excuse, fails to comply with a notice under subsection (1) within 10 working days after receiving it commits an offence and is liable on conviction to a fine not exceeding $2,000.
 
 <details><summary>Amendment history</summary>
 
 - Section 133 heading: amended, on 18 August 1992, pursuant to [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
 - Section 133(1): amended, on 18 August 1992, by [section 19](../1992/79-residential-tenancies-amendment-act-1992.md#DLM270390) of the Residential Tenancies Amendment Act 1992 (1992 No 79).
+- Section 133(1A): inserted, on 1 July 2016, by [section 41(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681466) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 133(2): amended, on 1 July 2016, by [section 41(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681466) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 133(2): amended, on 1 July 2016, by [section 41(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681466) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 133(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
-- Section 133(2): amended, on 1 October 2010, by [section 83](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991452) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 
 </details>
 
@@ -4952,7 +5456,9 @@ Residential Tenancies Act 1978–1981 s 90 (SA)
 
 - (a) it may be given to or served on the landlord or the tenant personally:
 - (b) it may be sent by post addressed to the landlord or the tenant at the address or the Post Office box given by the landlord or the tenant as an address for service in accordance with this Act:
+- (ba) if the landlord is a company, it may be sent by post addressed to the landlord at the address of the landlord’s registered office:
 - (c) it may be delivered to the premises to which any address for service relates, and either placed in the mailbox or attached to the door in a prominent position:
+- (ca) if the landlord is a company, it may be delivered to the landlord’s registered office, and either placed in the mailbox or attached to the door in a prominent position:
 - (d) it may be transmitted to the email address or facsimile number given by the landlord or the tenant as an address for service.
 
 (2) Without limiting the provisions of subsection (1), any notice or other document required or authorised by this Act to be given to or served upon any tenant may be served on a tenant:
@@ -4987,12 +5493,21 @@ Residential Tenancies Act 1978–1981 s 90 (SA)
 
 (8) Where any document is transmitted by facsimile in accordance with this section after 5 pm on any day, it shall be deemed, in the absence of evidence to the contrary, to have been given or served on the next working day after the date on which it was transmitted; and, in proving service, it shall be sufficient to prove that the document was properly transmitted by facsimile machine to the person concerned.
 
+(9) Where any document is transmitted by email in accordance with this section after 5 pm on any day, it is to be treated, in the absence of evidence to the contrary, to have been given or served on the next working day after the date on which it was transmitted.
+
+(10) In proving service of a document transmitted by email, it is sufficient to prove that the email was—
+
+- (a) properly addressed to the email address in question; and
+- (b) properly transmitted with the document to that email address.
+
 Residential Tenancies Act 1978–1981 s 93 (SA)
 
 <details><summary>Amendment history</summary>
 
 - Section 136(1)(b): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(1)(ba): inserted, on 1 July 2016, by [section 42(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 136(1)(c): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
+- Section 136(1)(ca): inserted, on 1 July 2016, by [section 42(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 - Section 136(1)(d): replaced, on 1 October 2010, by [section 84(1)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
 - Section 136(2): replaced, on 1 May 1996, by [section 50(3)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(2)(c): replaced, on 1 October 2010, by [section 84(2)](../2010/95-residential-tenancies-amendment-act-2010.md#DLM1991453) of the Residential Tenancies Amendment Act 2010 (2010 No 95).
@@ -5001,6 +5516,8 @@ Residential Tenancies Act 1978–1981 s 93 (SA)
 - Section 136(4): amended, on 1 May 1996, by [section 50(5)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(7): amended, on 1 May 1996, by [section 50(6)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
 - Section 136(8): inserted, on 1 May 1996, by [section 50(7)](../1996/7-residential-tenancies-amendment-act-1996.md#DLM373800) of the Residential Tenancies Amendment Act 1996 (1996 No 7).
+- Section 136(9): inserted, on 1 July 2016, by [section 42(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Section 136(10): inserted, on 1 July 2016, by [section 42(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681467) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
 
 </details>
 
@@ -5345,6 +5862,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | **Section** |  | **Amount**<br> **($)** |
 | --- | --- | --- |
 | [12](#DLM95015) | (Unlawful discrimination) | 4,000 |
+| [13A(1F)](#DLM95024) | (Non-compliance with section 13A(1A), etc) | 500 |
 | [16A(6)](#DLM3295054) | (Landlord failing to appoint agent when outside New Zealand for longer than 21 consecutive days) | 1,000 |
 | [17](#DLM95040) | (Requiring key money) | 1,000 |
 | [18](#DLM95041) | (Landlord requiring bond greater than amount permitted) | 1,000 |
@@ -5353,6 +5871,7 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [23](#DLM95056) | (Landlord requiring rent more than 2 weeks in advance or before rent already paid expires) | 1,000 |
 | [27(2)](#DLM95063) | (Landlord requiring rent in excess of market rent order) | 200 |
 | [29](#DLM95065) | (Failure by landlord to give receipts for rent) | 200 |
+| [30(2)](#DLM95067) | (Landlord failing to keep records) | 200 |
 | [33](#DLM95071) | (Landlord seizing or disposing of tenant’s goods) | 2,000 |
 | [38(3)](#DLM95082) | (Interference with privacy of tenant) | 2,000 |
 | [40(2)(ab)](#DLM95088) | (Interference, etc, with means of escape from fire) | 3,000 |
@@ -5361,13 +5880,15 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [40(3A)(d)](#DLM95088) | (Harassment of tenant or neighbour) | 2,000 |
 | [40(3A)(e)](#DLM95088) | (Tenant failing to ensure number of residents does not exceed maximum allowed) | 1,000 |
 | [44(2A)](#DLM95097) | (Assigning or subletting a tenancy when prohibited to do so or without the landlord’s written consent) | 1,000 |
-| [45(1A)](#DLM95099) | (Landlord’s failure to meet obligations in respect of cleanliness, maintenance, or building, or health and safety requirements) | 3,000 |
+| [45(1A)](#DLM95099) | (Landlord’s failure to meet obligations in respect of cleanliness, maintenance, smoke alarms, insulation, or building, or health and safety requirements) | 4,000 |
 | [45(2A)](#DLM95099) | (Landlord interfering with supply of services to premises) | 1,000 |
 | [46(3)](#DLM95501) | (Altering locks without consent of other party) | 1,000 |
 | [48(4)(a)](#DLM95504) | (Unlawful entry by landlord) | 1,000 |
+| [48(4)(b)](#DLM95504) | (Tenant failing, without reasonable excuse, to allow landlord to enter upon premises in circumstances where landlord entitled to enter) | 1,000 |
+| [54(3)](#DLM95517) | (Retaliatory notice of termination) | 4,000 |
 | [61(5)](#DLM95530) | (Abandonment of premises without reasonable excuse) | 1,000 |
 | [66G(4)](#DLM3283908) | (Harassment of tenant in boarding house) | 2,000 |
-| [66I(4)](#DLM3283910) | (Landlord of boarding house failing to meet obligations in respect of cleanliness, maintenance, or building, or health and safety requirements) | 3,000 |
+| [66I(4)](#DLM3283910) | (Landlord of boarding house failing to meet obligations in respect of cleanliness, maintenance, smoke alarms, insulation, or building, or health and safety requirements) | 4,000 |
 | [66J(4)](#DLM3283911) | (Landlord of boarding house interfering with services or failing to advise that premises on the market) | 1,000 |
 | [66K(2)(b)](#DLM3283912) | (Interference, etc, with means of escape from fire) | 3,000 |
 | [66K(4)(b)](#DLM3283912) | (Using or permitting premises to be used for unlawful purposes) | 1,000 |
@@ -5375,8 +5896,20 @@ The rent will increase by $\[*amount*\] on \[*date*\], being a date that is at l
 | [66P(4)](#DLM3283918) | (Landlord of boarding house failing to comply with order relating to house rules) | 2,000 |
 | [66T(1)](#DLM3283923) | (Contraventions relating to entry, or attempted entry, of tenant’s room in boarding house) | 1,000 |
 | [66X(5)](#DLM3283929) | (Abandonment of premises without reasonable excuse) | 1,000 |
-| [108(2A)](#DLM95933) | (Intentional breach of work order) | 3,000 |
+| [108(2A)](#DLM95933) | (Breach of work order without reasonable excuse) | 3,000 |
+| [123A(4)](#DLM6895256) | (Landlord failing to provide required documents to chief executive) | 1,000 |
 | [137(2)](#DLM96415) | (Contracting to contravene or evade the provisions of this Act) | 1,000 |
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1A: amended, on 1 July 2016, by [section 46(1)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Schedule 1A: amended, on 1 July 2016, by [section 46(2)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Schedule 1A: amended, on 1 July 2016, by [section 46(3)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Schedule 1A: amended, on 1 July 2016, by [section 46(4)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Schedule 1A: amended, on 1 July 2016, by [section 46(5)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+- Schedule 1A: amended, on 1 July 2016, by [section 46(6)](../2016/26-residential-tenancies-amendment-act-2016.md#DLM6681474) of the Residential Tenancies Amendment Act 2016 (2016 No 26).
+
+</details>
 
 <a id="DLM96431"></a>
 
