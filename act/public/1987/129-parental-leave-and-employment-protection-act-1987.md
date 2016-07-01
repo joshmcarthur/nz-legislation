@@ -9,9 +9,9 @@ assent: "1987-07-10"
 
 # Parental Leave and Employment Protection Act 1987
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1987/129-parental-leave-and-employment-protection-act-1987.md) · [Official version](https://www.legislation.govt.nz/act/public/1987/129/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 1 July 2016
 
 **Assent:** 10 July 1987
 
@@ -296,7 +296,7 @@ An employee's entitlement to rights and benefits in respect of parental leave mu
 
 #### 2AB Multiple employments of certain medical practitioners
 
-(1) This section applies to a medical practitioner who is an employee of a district health board and,—
+(1) This section applies to a medical practitioner who is an employee of a district health board and—
 
 - (a) is undertaking training that is described by the Minister by notice in the *Gazette* as training to which this section applies; and
 - (b) in order to complete the training, is required to work for more than 1 district health board.
@@ -1339,7 +1339,7 @@ An employer must deal with a request for negotiated carer leave as soon as possi
 - (b) if given by a pregnant employee, shall be accompanied by a certificate from a medical practitioner or a midwife—
   - (i) certifying that the female employee is pregnant; and
   - (ii) stating the expected date of delivery; or
-- (c) if given by the pregnant woman's spouse or partner shall be accompanied by—
+- (c) if given by the pregnant woman's spouse or partner, shall be accompanied by—
   - (i) a certificate or a copy of a certificate from a medical practitioner or a midwife certifying that the woman named in the certificate is pregnant and stating the expected date of delivery; and
   - (ii) a written assurance from the woman named in the medical certificate that the employee is her spouse or partner and that the employee intends to assume care of the child to be born to her.
 
@@ -1759,7 +1759,7 @@ the defences set out in [sections 51](#DLM121023) and [52](#DLM121024) shall be 
 
 Where the termination is proved to have taken place during the employee's absence on parental leave, it shall be a defence for the employer to prove—
 
-- (a) that—
+- (a) that,—
   - (i) in the case of a period of parental leave to which [section 40(1)](#DLM120697) applies, on the ground of the occurrence of a redundancy situation that occurred in the employer's business after the employer gave the employee notice in terms of [section 36(1)(c)(i)](#DLM120688), the employer was unable to keep the employee's position open; or
   - (ii) in the case of other periods of parental leave, on the ground of circumstances (of the type referred to in [section 41](#DLM120698)) that occurred in the employer's business after the employer gave the employee notice in terms of [section 36(1)(c)(i)](#DLM120688), the employer was unable to keep the employee's position open; and
 - (b) that the employer terminated the employee's employment on account of a redundancy situation of such nature that there was no prospect of the employer being able to appoint the employee to a position which was vacant and which was substantially similar to the position held by the employee at the beginning of the employee's parental leave; and
@@ -2925,19 +2925,19 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 (1) The rate of parental leave payment payable to any eligible employee is the lesser of—
 
-- (a) $516.85 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $527.72 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the employee's ordinary weekly pay before the commencement of the parental leave payments; and
   - (ii) 100% of the employee's average weekly income from work.
 
 (1A) The rate of parental leave payment payable to any eligible self-employed person is the lesser of—
 
-- (a) $516.85 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
+- (a) $527.72 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)); and
 - (b) the greater of—
   - (i) 100% of the self-employed person's average weekly income from work; and
   - (ii) the minimum amount of parental leave payment for a self-employed person set under [section 71N(4)](#DLM121724).
 
-(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $516.85 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
+(1B) The rate of parental leave payment payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person may not exceed $527.72 per week (or any adjusted amount set under [section 71N(1)](#DLM121724) or any other amount set under [section 71O](#DLM121728)), despite subsections (1) and (1A).
 
 (2) *\[Repealed\]*
 
@@ -2945,6 +2945,7 @@ A person is not entitled to a parental leave payment in respect of a child if—
 
 - Section 71M: inserted, on 1 July 2002, by [section 4(2)](../2002/7-parental-leave-and-employment-protection-paid-parental-leave-amendment-act-2002.md#DLM134357) of the Parental Leave and Employment Protection (Paid Parental Leave) Amendment Act 2002 (2002 No 7).
 - Section 71M(1): amended, on 1 April 2016, by [section 69(1)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71M(1)(a): $527.72 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2016, pursuant to section 71N(5). As from 1 July 2016 adjustments to the rate of parental leave payment payable to any eligible employee will be published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1)(a): amended, on 1 April 2016, by [section 69(3)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1)(a): $516.85 is the adjusted amount for the purposes of section 71M(1)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1)(a): amended, on 1 July 2006, by [section 36(1)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -2954,12 +2955,14 @@ A person is not entitled to a parental leave payment in respect of a child if—
 - Section 71M(1)(b)(ii): amended, on 1 April 2016, by [section 69(5)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
 - Section 71M(1A): amended, on 1 April 2016, by [section 69(7)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
+- Section 71M(1A)(a): $527.72 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2016, pursuant to section 71N(5). As from 1 July 2016 adjustments to the rate of parental leave payment payable to any eligible self-employed person will be published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1A)(a): amended, on 1 April 2016, by [section 69(8)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(a): $516.85 is the adjusted amount for the purposes of section 71M(1A)(a), on 1 July 2015, by [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1A)(b)(i): amended, on 1 April 2016, by [section 69(9)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): amended, on 1 April 2016, by [section 69(10)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1A)(b)(ii): $147.50 is the minimum amount of parental leave payment for a self-employed person for the purposes of section 71M(1A)(b)(ii), on 1 July 2015, by [regulation 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/109-parental-leave-and-employment-protection-rate-of-parental-leave-payment.md) of the Parental Leave and Employment Protection (Rate of Parental Leave Payment) Regulations 2015 (LI 2015/109).
 - Section 71M(1B): inserted, on 1 July 2006, by [section 36(3)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
+- Section 71M(1B): $527.72 is the adjusted amount for the purposes of section 71M(1B), on 1 July 2016, pursuant to section 71N(5). As from 1 July 2016 adjustments to the rate of parental leave payment, which may not be exceeded, payable to a person who is eligible for a parental leave payment as an employee and also as a self-employed person will be published and maintained by the Ministry of Business, Innovation, and Employment.
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(11)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(1B): amended, on 1 April 2016, by [section 69(12)](../2016/8-parental-leave-and-employment-protection-amendment-act-2016.md#DLM6553878) of the Parental Leave and Employment Protection Amendment Act 2016 (2016 No 8).
 - Section 71M(2): repealed, on 1 July 2006, by [section 36(4)](../2006/20-parental-leave-and-employment-protection-paid-parental-leave-for-self-employed.md#DLM373500) of the Parental Leave and Employment Protection (Paid Parental Leave for Self-Employed Persons) Amendment Act 2006 (2006 No 20).
@@ -3504,7 +3507,7 @@ The Maternity Leave and Employment Protection Act 1980 is hereby repealed.
 
 #### 77 Savings provisions
 
-(1) Notwithstanding the repeal of the Maternity Leave and Employment Protection Act 1980 by [section 74](#DLM121789) a female employee shall be entitled after the commencement of this Act to take maternity leave in accordance with that Act in respect of a child—
+(1) Notwithstanding the repeal of the Maternity Leave and Employment Protection Act 1980 by [section 74](#DLM121789), a female employee shall be entitled after the commencement of this Act to take maternity leave in accordance with that Act in respect of a child—
 
 - (a) the expected date of delivery of whom is on or after 1 October 1987 but before 1 January 1988; or
 - (b) of whom the employee assumes care on or after 1 October 1987 but before 1 January 1988 with a view to adoption by that employee or by that employee and that employee's spouse jointly,—
@@ -3634,7 +3637,7 @@ If a trade or business or an undertaking (whether or not it is an undertaking es
 
 #### 2
 
-If by or under any Act, whether passed before or after the date of the commencement of this Act, a employment agreement between any body corporate and an employee is modified and some other body corporate is substituted as the employer,—
+If by or under any Act, whether passed before or after the date of the commencement of this Act, an employment agreement between any body corporate and an employee is modified and some other body corporate is substituted as the employer,—
 
 - (a) the employee's period of employment at the time when the substitution takes effect shall count as a period of employment with the second-mentioned body corporate; and
 - (b) the substitution shall not break the continuity of the period of employment of the employee; and
@@ -3650,7 +3653,7 @@ If by or under any Act, whether passed before or after the date of the commencem
 
 #### 3
 
-If on the death of an employer an employee is taken into the employment of the personal representatives or trustees of the deceased (whether before or after the commencement of this Act),—
+If, on the death of an employer, an employee is taken into the employment of the personal representatives or trustees of the deceased (whether before or after the commencement of this Act),—
 
 - (a) the employee's period of employment at the time of the death shall count as a period of employment with the employer's personal representatives or trustees; and
 - (b) the death shall not break the continuity of the period of employment of the employee; and
