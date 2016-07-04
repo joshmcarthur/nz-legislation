@@ -10,9 +10,9 @@ gazetted: "2005-08-04"
 
 # Overseas Investment Regulations 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/220-overseas-investment-regulations-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/220/en/2016-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 4 July 2016
 
 Silvia Cartwright, Governor-General
 
@@ -78,8 +78,8 @@ These regulations come into force on 25 August 2005.
 
 **specified persons** means persons—
 
-- (a) who are overseas persons only because of their direct or indirect connection with a person listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980); but
-- (b) who would not be overseas persons if 1 or more of the persons listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) were not overseas persons.
+- (a) who are overseas persons only because of their direct or indirect connection with a person listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) (if any); but
+- (b) who would not be overseas persons if 1 or more of the persons listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) (if any) were not overseas persons.
 
 (2) *\[Revoked\]*
 
@@ -91,7 +91,21 @@ These regulations come into force on 25 August 2005.
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **Minister**: revoked, on 1 September 2006, by [regulation 4](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404355) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Regulation 3(1) **specified persons** paragraph (a): amended, on 4 July 2016, by [regulation 4](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845756) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+- Regulation 3(1) **specified persons** paragraph (b): amended, on 4 July 2016, by [regulation 4](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845756) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 - Regulation 3(2): revoked, on 3 September 2009, by [regulation 4](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242421) of the Overseas Investment Amendment Regulations (No 2) 2009 (SR 2009/210).
+
+</details>
+
+<a id="DLM6898621"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6898629) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 4 July 2016, by [regulation 5](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845758) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 
 </details>
 
@@ -475,13 +489,32 @@ The other factors that are referred to in [section 17(2)(g)](../../../act/public
 
 (1) The fees and charges set out in [Schedule 2](#DLM341960) are payable to the regulator for the matters to which they relate.
 
+(1A) The fees and charges in [Parts 5](#DLM1761004) and [6](#DLM6898643) of Schedule 2 are payable for every hour and, on a pro rata basis, for every part-hour of work that is carried out by or on behalf of the regulator.
+
 (2) The fees and charges are inclusive of goods and services tax.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 29(1A): inserted, on 4 July 2016, by [regulation 6](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845760) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+
+</details>
 
 <a id="DLM341939"></a>
 
 #### 30 When fees and charges are payable
 
-A fee or charge that is payable under [regulation 29](#DLM341938) must be paid on the making of an application or a request, as the case may be.
+(1) A fee or charge that is payable under [regulation 29](#DLM341938) must be paid on the making of an application or a request, as the case may be.
+
+(2) However, a fee or charge in [Part 5](#DLM1761004) or [6](#DLM6898643) of Schedule 2 is payable—
+
+- (a) on the issue of an invoice by or on behalf of the regulator; and
+- (b) within the time frame specified in the invoice.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 30(2): inserted, on 4 July 2016, by [regulation 7](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845761) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+
+</details>
 
 ### Administrative penalties
 
@@ -585,7 +618,7 @@ For the purposes of [section 52](../../../act/public/2005/82-overseas-investment
 (2) The exemption under subclause (1) also applies to a specified person if—
 
 - (a) the exemption does not apply under that subclause only because 1 or more persons (which may include the specified person) are incorporated outside New Zealand; and
-- (b) each of those persons incorporated outside New Zealand is directly or indirectly wholly-owned by a person listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980).
+- (b) each of those persons incorporated outside New Zealand is directly or indirectly wholly-owned by a person listed in [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) (if any).
 
 (3) However, the exemption under subclause (1) does not apply to a specified person if 1 person listed in [Schedule 3](#DLM341972) has 25% control, or 2 or more overseas persons (including persons listed in Schedule 3, but not persons listed in [Schedule 4](#DLM341980)) have cumulatively 75% control, of the specified person by having (directly or indirectly)—
 
@@ -624,6 +657,12 @@ So Company X no longer qualifies for the exemption under regulation 34.
 Company A increases its shareholding in Company X to 25%. Company A is listed in Schedule 3.
 
 So Company X no longer qualifies for the exemption under regulation 34.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 34(2)(b): amended, on 4 July 2016, by [regulation 8](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845762) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+
+</details>
 
 <a id="DLM341948"></a>
 
@@ -665,11 +704,17 @@ The exemptions in [Schedule 5](#DLM5051606) apply to certain overseas investment
 
 #### 37 Application for exemption
 
-(1) The relevant Minister or Ministers may, on application in accordance with [regulation 38](#DLM341952), exempt any transaction, person, interest, right, or assets, or class of transactions, persons, interests, rights, or assets from the requirement for consent or from the definition of overseas person or associate or associated land.
+(1) The relevant Minister or Ministers may, on application in accordance with [regulation 38](#DLM341952), exempt any transaction, person, interest, right, or assets from the requirement for consent or from the definition of overseas person or associate or associated land.
 
 (2) The relevant Minister or Ministers may grant an exemption under subclause (1) subject to any terms and conditions that the relevant Minister or Ministers think fit.
 
 (3) An exemption under subclause (1) may at any time be amended or revoked.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 37(1): amended, on 4 July 2016, by [regulation 9](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845763) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+
+</details>
 
 <a id="DLM341952"></a>
 
@@ -723,6 +768,38 @@ The exemptions in [Schedule 5](#DLM5051606) apply to certain overseas investment
 
 (4) A notice or other document sent by post to a person in accordance with subclause (1)(d) must be treated as having been received by that person at the time at which the letter would have been delivered in the ordinary course of post.
 
+<a id="DLM6898629"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[r 3A](#DLM6898621)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 4 July 2016, by [regulation 10](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845738) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
+
+</details>
+
+<a id="DLM6898667"></a>
+
+## Part 1 Provisions relating to Overseas Investment Amendment Regulations 2016
+
+<a id="DLM6898668"></a>
+
+#### 1 Transitional provision for certain applications and requests
+
+(1) The old fees and charges continue to apply to applications and requests made before 4 July 2016.
+
+(2) However, despite the date on which an application for exemption under [regulation 37](#DLM341951) by addition to [Schedule 3](#DLM341972) or [Schedule 4](#DLM341980) was or is made, the new fees and charges apply to the monitoring of compliance with the conditions of that exemption that is performed on or after 4 July 2016.
+
+(3) To avoid doubt, if an application is sent to the regulator in the period starting on the date that these regulations are made and ending on 3 July 2016, and that application is returned by the regulator on the basis that it cannot be decided (for example, because it does not meet the requirements for the application set out in the Act or these regulations), the new fees and charges will apply to any new application made in respect of the same matter (unless that application is made before 4 July 2016, and again subject to this subclause).
+
+(4) In this clause,—
+
+**new fees and charges** means the fees and charges set out in [Schedule 2](#DLM341960) as replaced by the [Overseas Investment Amendment Regulations 2016](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845748)
+
+**old fees and charges** means the fees and charges set out in [Schedule 2](#DLM341960) as in force immediately before 4 July 2016.
+
 <a id="DLM341958"></a>
 
 ## Schedule 1 Form of advertisement
@@ -746,67 +823,80 @@ The exemptions in [Schedule 5](#DLM5051606) apply to certain overseas investment
 
 <details><summary>Amendment history</summary>
 
-- Schedule 2: substituted, on 3 September 2009, by [regulation 5](../2009/210-overseas-investment-amendment-regulations-no-2-2009.md#DLM2242408) of the Overseas Investment Amendment Regulations (No 2) 2009 (SR 2009/210).
+- Schedule 2: replaced, on 4 July 2016, by [regulation 11](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845740) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 
 </details>
 
 <a id="DLM1761000"></a>
 
-## Part 1 Applications relating to overseas investments in sensitive land
+## Part 1 Applications relating to transaction in category of overseas investment in sensitive land only
 
-| **Application** |  | **Determination by relevant Ministers or by regulator under delegation** | **($)** |
-| --- | --- | --- | --- |
-| For consent for a transaction |  | Relevant Ministers | 22,000 |
-| For consent for a transaction |  | Regulator | 19,100 |
-| For consent for a series of transactions involving either the same vendor or the same purchaser that follows the grant of a conditional consent for that series of transactions— |  | Relevant Ministers or regulator |  |
-| (a) | for initial conditional consent |  | 17,100 |
-| (b) | for each following consent |  | 13,000 |
-| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Relevant Ministers | 13,100 |
-| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Regulator | 12,300 |
-| For each exemption under [regulation 37](#DLM341951) |  | Relevant Ministers | 13,300 |
-| For each exemption under [regulation 37](#DLM341951) |  | Regulator | 13,100 |
+| **Application** |  | **Determination by relevant Ministers or by regulator under delegation** |  | **($)** |
+| --- | --- | --- | --- | --- |
+| For consent for a transaction involving a land decision only, on the basis of [section 16(1)(e)(i)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act,— |  |  |  |  |
+| - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | Relevant Ministers or regulator |  | 22,500 |
+| - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | Relevant Ministers or regulator |  | 29,500 |
+| For consent for a transaction involving a land decision only, on the basis of [section 16(1)(e)(ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act (where section 16(1)(e)(iii) is not applicable),— |  |  |  |  |
+| - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | Relevant Ministers |  | 37,500 |
+|  | Regulator |  | 35,500 |  |
+| - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | Relevant Ministers |  | 43,500 |
+|  | Regulator |  | 41,500 |  |
+| For consent for a transaction involving a land decision only, on the basis of [section 16(1)(e)(ii)](../../../act/public/2005/82-overseas-investment-act-2005.md#DLM358027) of the Act and where section 16(1)(e)(iii) is applicable,— |  |  |  |  |
+| - (a) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is less than $1 million |  | Relevant Ministers |  | 42,500 |
+|  | Regulator |  | 40,500 |  |
+| - (b) where the value of the consideration to be provided for the overseas investment in sensitive land is stated in the application and is $1 million or more or is not stated in the application |  | Relevant Ministers |  | 49,000 |
+|  | Regulator |  | 47,000 |  |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) |  | Relevant Ministers or regulator |  | 13,000 |
+| For each exemption under [regulation 37](#DLM341951) |  | Relevant Ministers or regulator |  | 25,500 |
 
 <a id="DLM1761001"></a>
 
-## Part 2 Applications relating to overseas investment in significant business assets
+## Part 2 Applications relating to transaction in category of overseas investment in significant business assets only
 
 | **Application** | **($)** |
 | --- | --- |
-| For consent for a transaction | 12,900 |
-| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | 10,900 |
-| For each exemption under [regulation 37](#DLM341951) | 11,700 |
+| For consent for a transaction involving a business decision only | 32,000 |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | 13,000 |
+| For each exemption under [regulation 37](#DLM341951) | 25,500 |
 
 <a id="DLM1761002"></a>
 
-## Part 3 Applications relating to overseas investment in fishing quota
+## Part 3 Applications relating to transaction in categories of overseas investment in sensitive land and significant business assets
 
-|  |  |
-| --- | --- |
-| **Application** | **($)** |
-| For consent for a transaction | 36,000 |
+| **Application** | **Determination by relevant Ministers or by regulator under delegation** | **($)** |
+| --- | --- | --- |
+| For consent for a transaction involving a land decision and a business decision | Relevant Ministers | 54,000 |
+|  | Regulator | 52,000 |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | Relevant Ministers or regulator | 13,000 |
+| For each exemption under [regulation 37](#DLM341951) | Relevant Ministers or regulator | 25,500 |
 
 <a id="DLM1761003"></a>
 
-## Part 4 Other applications
+## Part 4 Applications relating to overseas investment in fishing quota
 
-|  |  |  |
-| --- | --- | --- |
-| **Application** |  | **($)** |
-| For exemption under [regulation 37](#DLM341951) by addition to [Schedule 3](#DLM341972) (which relates to portfolio investors)— |  |  |
-| (a) | application fee | 10,500 |
-| (b) | monitoring compliance with conditions of exemption for each 12-month period following addition to [Schedule 3](#DLM341972) | 9,500 |
-| For exemption under [regulation 37](#DLM341951) by addition to [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons)— |  |  |
-| (a) | application fee | 14,500 |
-| (b) | monitoring compliance with conditions of exemption for each 12-month period following addition to [Schedule 4](#DLM341980) | 9,800 |
+| **Application** | **($)** |
+| --- | --- |
+| For consent for a transaction | 40,000 |
+| For variation of consent or conditions of consent (including addition to and revocation of conditions of consent) | 13,000 |
+| For each exemption under [regulation 37](#DLM341951) | 40,000 |
 
 <a id="DLM1761004"></a>
 
-## Part 5 Information and services
+## Part 5 Other applications
 
-|  |  |
+| **Application** | **($)** |
 | --- | --- |
+| For each exemption under [regulation 37](#DLM341951) by addition to [Schedule 3](#DLM341972) (which relates to portfolio investors) or [Schedule 4](#DLM341980) (which relates to New Zealand controlled persons),— |  |
+| - (a) application for exemption | $560 per hour |
+| - (b) monitoring compliance with conditions of exemption | $560 per hour |
+
+<a id="DLM6898643"></a>
+
+## Part 6 Information and services
+
 | **Request** | **($)** |
-| For provision of information or services | $164 per hour |
+| --- | --- |
+| For provision of information or services | $168 per hour |
 
 <a id="DLM341972"></a>
 
@@ -814,15 +904,13 @@ The exemptions in [Schedule 5](#DLM5051606) apply to certain overseas investment
 
 [r 34](#DLM341947)
 
-Citicorp Services Limited
-
 <details><summary>Amendment history</summary>
 
 - Schedule 3: amended, on 13 January 2011, by [regulation 6](../2010/455-overseas-investment-amendment-regulations-2010.md#DLM3410109) of the Overseas Investment Amendment Regulations 2010 (SR 2010/455).
 - Schedule 3 Asteron Retirement Investment Limited: revoked, on 1 September 2006, by [regulation 15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Schedule 3 Australia Reinsurance Company Limited: revoked, on 1 September 2006, by [regulation 15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Schedule 3 Citicorp New Zealand Limited: revoked, on 1 September 2006, by [regulation 15(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
-- Schedule 3 Citicorp Services Limited: inserted, on 1 September 2006, by [regulation 15(2)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
+- Schedule 3 Citicorp Services Limited: revoked, on 4 July 2016, by [regulation 12](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845764) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 - Schedule 3 HSBC Nominees (New Zealand) Limited: revoked, on 19 June 2008, by [regulation 4](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325807) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
 - Schedule 3 J. P. Morgan Securities New Zealand Limited: revoked, on 1 September 2006, by [regulation 15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
 - Schedule 3 The Colonial Mutual Life Assurance Society Limited: revoked, on 1 September 2006, by [regulation 15(1)](../2006/231-overseas-investment-amendment-regulations-no-2-2006.md#DLM404366) of the Overseas Investment Amendment Regulations (No 2) 2006 (SR 2006/231).
@@ -838,8 +926,6 @@ Citicorp Services Limited
 
 Fulton Hogan Ltd
 
-Guinness Peat Group PLC
-
 Infratil Limited
 
 TrustPower Limited
@@ -847,6 +933,7 @@ TrustPower Limited
 <details><summary>Amendment history</summary>
 
 - Schedule 4 Fisher & Paykel Appliances Holdings Ltd: revoked, on 19 June 2008, by [regulation 5(1)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
+- Schedule 4 Guinness Peat Group PLC: revoked, on 4 July 2016, by [regulation 13](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845765) of the Overseas Investment Amendment Regulations 2016 (LI 2016/101).
 - Schedule 4 Infrastructure & Utilities NZ Limited: revoked, on 19 June 2008, by [regulation 5(2)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
 - Schedule 4 Infratil Limited: inserted, on 19 June 2008, by [regulation 5(2)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
 - Schedule 4 TrustPower Limited: added, on 19 June 2008, by [regulation 5(3)](../2008/120-overseas-investment-amendment-regulations-no-2-2008.md#DLM1325808) of the Overseas Investment Amendment Regulations (No 2) 2008 (SR 2008/120).
@@ -1101,7 +1188,7 @@ These regulations amend the Overseas Investment Regulations 2005.
 
 Every notice or offer relating to special land given in accordance with regulations 13 to 26 in respect of which there has not been a Crown decision before the commencement of these regulations must be decided by the relevant Ministers as if the notice or offer had been given after the commencement of these regulations.
 
-Diane Morcom,<br> Clerk of the Executive Council.
+Diane Morcom,<br>Clerk of the Executive Council.
 
 Date of notification in *Gazette*: 31 August 2006.
 
@@ -1240,6 +1327,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Overseas Investment Amendment Regulations 2016](../2016/101-overseas-investment-amendment-regulations-2016.md#DLM6845748) (LI 2016/101)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
