@@ -10,9 +10,9 @@ gazetted: "2011-05-26"
 
 # Legal Services Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2015-11-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/144-legal-services-regulations-2011.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/144/en/2016-07-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 November 2015
+**Version as at:** 4 July 2016
 
 Anand Satyanand, Governor-General
 
@@ -78,26 +78,44 @@ These regulations come into force on 1 July 2011.
 
 #### 5 Legal aid for civil matters: maximum levels of income
 
-(1) The maximum levels of income for the purposes of determining an applicant's eligibility for legal aid in respect of a civil matter are—
+(1) The maximum levels of income for the purposes of determining an applicant’s eligibility for legal aid in respect of a civil matter are,—
 
-- (a) $22,366 per year for a single applicant:
-- (b) $35,420 per year for an applicant with—
-  - (i) a spouse or partner; or
-  - (ii) 1 dependent child:
-- (c) $50,934 per year for an applicant with—
-  - (i) a spouse or partner, and 1 dependent child; or
-  - (ii) 2 dependent children:
-- (d) $57,880 per year for an applicant with—
-  - (i) a spouse or partner, and 2 dependent children; or
-  - (ii) 3 dependent children:
-- (e) $64,678 per year for an applicant with—
-  - (i) a spouse or partner, and 3 dependent children; or
-  - (ii) 4 dependent children:
-- (f) $72,302 per year for an applicant with—
-  - (i) a spouse or partner, and 4 dependent children; or
-  - (ii) 5 dependent children.
+- (a) for a single applicant with no dependent children,—
+  - (i) $22,846 per year if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+  - (ii) $23,326 per year if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+  - (iii) $23,820 per year if the application is made on or after 2 July 2018:
+- (b) for a single applicant with 1 dependent child, or an applicant with a spouse or partner and no dependent children,—
+  - (i) $36,180 per year if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+  - (ii) $36,940 per year if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+  - (iii) $37,722 per year if the application is made on or after 2 July 2018:
+- (c) for a single applicant with 2 dependent children, or an applicant with a spouse or partner and 1 dependent child,—
+  - (i) $52,027 per year if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+  - (ii) $53,119 per year if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+  - (iii) $54,245 per year if the application is made on or after 2 July 2018:
+- (d) for a single applicant with 3 dependent children, or an applicant with a spouse or partner and 2 dependent children,—
+  - (i) $59,122 per year if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+  - (ii) $60,363 per year if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+  - (iii) $61,642 per year if the application is made on or after 2 July 2018:
+- (e) for a single applicant with 4 dependent children, or an applicant with a spouse or partner and 3 dependent children,—
+  - (i) $66,065 per year if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+  - (ii) $67,453 per year if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+  - (iii) $68,882 per year if the application is made on or after 2 July 2018:
+- (f) for a single applicant with 5 dependent children, or an applicant with a spouse or partner and 4 dependent children,—
+  - (i) $73,853 per year if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+  - (ii) $75,404 per year if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+  - (iii) $77,002 per year if the application is made on or after 2 July 2018.
 
-(2) If an applicant has more than 5 dependent children, or has a spouse or partner and more than 4 dependent children, the maximum level of income for that applicant is calculated by adding to the amount specified in subclause (1)(f) a further $6,689 for each additional child.
+(2) If a single applicant has more than 5 dependent children, or an applicant has a spouse or partner and more than 4 dependent children, the maximum level of income per year for that applicant is calculated by—
+
+- (a) adding $6,832 for each additional child to the amount specified in subclause (1)(f)(i) if the application is made during the period beginning with 4 July 2016 and ending with the close of 2 July 2017; and
+- (b) adding $6,976 for each additional child to the amount specified in subclause (1)(f)(ii) if the application is made during the period beginning with 3 July 2017 and ending with the close of 1 July 2018; and
+- (c) adding $7,124 for each additional child to the amount specified in subclause (1)(f)(iii) if the application is made on or after 2 July 2018.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 5: replaced, on 4 July 2016, by [regulation 4](../2016/133-legal-services-amendment-regulations-2016.md#DLM6860705) of the Legal Services Amendment Regulations 2016 (LI 2016/133).
+
+</details>
 
 <a id="DLM3743616"></a>
 
@@ -484,6 +502,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Legal Services Amendment Regulations 2016](../2016/133-legal-services-amendment-regulations-2016.md#DLM6860708) (LI 2016/133)
 
 [Legal Services Amendment Regulations 2015](../2015/224-legal-services-amendment-regulations-2015.md#DLM6590667) (LI 2015/224)
 
