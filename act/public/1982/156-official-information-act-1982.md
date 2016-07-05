@@ -9,9 +9,9 @@ assent: "1982-12-17"
 
 # Official Information Act 1982
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1982/156-official-information-act-1982.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1982/156-official-information-act-1982.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1982/156-official-information-act-1982.md) · [Official version](https://www.legislation.govt.nz/act/public/1982/156/en/2016-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 5 July 2016
 
 **Assent:** 17 December 1982
 
@@ -66,6 +66,8 @@ An Act to make official information more freely available, to provide for proper
 - (b) where the organisation is a trust, a trustee; and
 - (c) any temporary, acting, or alternative member of the organisation
 
+**Minister of the Crown** includes a Parliamentary Under-Secretary
+
 **official information**—
 
 - (a) means any information held by—
@@ -98,8 +100,8 @@ An Act to make official information more freely available, to provide for proper
   - (i) any matter subject to an order under [section 15(1)(a)](../2013/60-inquiries-act-2013.md#DLM1566150) of the Inquiries Act 2013; or
   - (ii) documents referred to in [section 32(2)(b)](../2013/60-inquiries-act-2013.md#DLM1566180) of the Inquiries Act 2013; and
 - (i) does not include information contained in any correspondence or communication which has taken place between the office of the Ombudsmen and any department or Minister of the Crown or organisation and which relates to an investigation conducted by an Ombudsman under this Act or under the [Ombudsmen Act 1975](../1975/9-ombudsmen-act-1975.md#DLM430983), other than information that came into existence before the commencement of that investigation; and
-- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any department or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation:
-- (k) does not include information contained in a victim impact statement (as defined in [section 17AA](../2002/39-victims-rights-act-2002.md#DLM6361317) of the Victims' Rights Act 2002)
+- (j) does not include information contained in any correspondence or communication that has taken place between the office of the Privacy Commissioner and any department or Minister of the Crown or organisation and that relates to any investigation conducted by the Privacy Commissioner under the [Privacy Act 1993](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md), other than information that came into existence before the commencement of that investigation; and
+- (k) does not include information contained in a victim impact statement (as defined in [section 17AA](../2002/39-victims-rights-act-2002.md#DLM6361317) of the Victims' Rights Act 2002); and
 - (l) does not include any evidence, submissions, or other information given or made to—
   - (i) the Judicial Conduct Commissioner, the Deputy Judicial Conduct Commissioner, or a Judicial Conduct Panel, in relation to any matter under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552); or
   - (ii) the Judicial Complaints Lay Observer
@@ -178,6 +180,7 @@ that information shall, for the purposes of this Act, be deemed—
 - Section 2(1) **enactment** paragraph (b): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 2(1) **local authority**: inserted, on 1 March 1988, by [section 57(1)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123614) of the Local Government Official Information and Meetings Act 1987 (1987 No 174).
 - Section 2(1) **member**: inserted, on 1 April 1987, by [section 2(1)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
+- Section 2(1) **Minister of the Crown**: inserted, on 5 July 2016, by [section 4](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545610) of the Official Information (Parliamentary Under-Secretaries) Amendment Act 2016 (2016 No 34).
 - Section 2(1) **official information** paragraph (c): replaced, on 1 October 1995, by [section 10(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/39-department-of-justice-restructuring-act-1995.md) of the Department of Justice (Restructuring) Act 1995 (1995 No 39).
 - Section 2(1) **official information** paragraph (c): amended, on 1 October 2003, pursuant to [section 14(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/41-state-sector-amendment-act-2003.md) of the State Sector Amendment Act 2003 (2003 No 41).
 - Section 2(1) **official information** paragraph (d): replaced, on 1 April 1987, by [section 2(2)](../1987/8-official-information-amendment-act-1987.md#DLM101326) of the Official Information Amendment Act 1987 (1987 No 8).
@@ -1892,6 +1895,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Official Information (Parliamentary Under-Secretaries) Amendment Act 2016](../2016/34-official-information-parliamentary-under-secretaries-amendment-act-2016.md#DLM6545600) (2016 No 34)
 
 Standards and Accreditation Act 2015 (2015 No 91): [section 45](../2015/91-standards-and-accreditation-act-2015.md#DLM5947001)
 
