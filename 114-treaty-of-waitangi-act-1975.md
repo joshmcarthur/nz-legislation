@@ -2,16 +2,16 @@
 title: "Treaty of Waitangi Act 1975"
 work: "act/public/1975/114"
 number: "1975 No 114"
-assent: "1975-10-10"
+assent: "1975-10-09"
 ---
 
 <a id="DLM435367"></a>
 
 # Treaty of Waitangi Act 1975
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2015-09-23/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1975/114-treaty-of-waitangi-act-1975.md) · [Official version](https://www.legislation.govt.nz/act/public/1975/114/en/2016-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 23 September 2015
+**Version as at:** 5 July 2016
 
 **Assent:** 10 October 1975
 
@@ -792,7 +792,7 @@ that have occurred after or by virtue of the granting of any Crown forestry lice
 - (c) any other Minister of the Crown who notifies the Tribunal in writing that he or she wishes to appear and be heard:
 - (d) any Maori who satisfies the Tribunal that he or she, or any group of Maori of which he or she is a member, has an interest in the inquiry apart from any interest in common with the public.
 
-(2) Notwithstanding anything in [clause 7](#DLM435882) of Schedule 2  or in [section 4A](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the Commissions of Inquiry Act 1908 (as applied by [clause 8](#DLM435886) of Schedule 2), no person other than a person designated in any of paragraphs (a) to (d) of subsection (1) shall be entitled to appear and be heard on a question to which subsection (1) applies.
+(2) Notwithstanding anything in [clause 7](#DLM435882) of Schedule 2 or in [section 4A](../1908/25-commissions-of-inquiry-act-1908.md#DLM139150) of the Commissions of Inquiry Act 1908 (as applied by [clause 8](#DLM435886) of Schedule 2), no person other than a person designated in any of paragraphs (a) to (d) of subsection (1) shall be entitled to appear and be heard on a question to which subsection (1) applies.
 
 (3) Nothing in subsection (2) affects the right of any person designated in any of paragraphs (a) to (d) of subsection (1) to appear, with the leave of the Tribunal, by—
 
@@ -1090,7 +1090,7 @@ Any member of the Tribunal whose term of office has expired or who has resigned 
 
 (1) Any member of the Tribunal appointed under [section 4(2)(b)](#DLM435392) may at any time resign his or her office by delivering a notice in writing to that effect to the Minister.
 
-(2) A member of the Tribunal appointed under [section 4(2)(b)](#DLM435392)  shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
+(2) A member of the Tribunal appointed under [section 4(2)(b)](#DLM435392) shall be deemed to have vacated his or her office if he or she dies or is, under the Insolvency Act 2006, adjudged bankrupt.
 
 (3) Any member of the Tribunal appointed under [section 4(2)(b)](#DLM435392) may at any time be removed from office by the Governor-General for inefficiency, inability to perform the functions of the office, neglect of duty, or misconduct, proved to the satisfaction of the Governor-General.
 
@@ -1457,6 +1457,8 @@ Affiliate Te Arawa Iwi and Hapu Claims Settlement Act 2008, [section 13(3) and (
 
 Central North Island Forests Land Collective Settlement Act 2008, [section 7](../2008/99-central-north-island-forests-land-collective-settlement-act-2008.md#DLM1378482)
 
+Hineuru Claims Settlement Act 2016, [section 15(4) and (5)](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491731)
+
 Maraeroa A and B Blocks Claims Settlement Act 2012, [section 14(4) and (5)](../2012/52-maraeroa-a-and-b-blocks-claims-settlement-act-2012.md#DLM4329058)
 
 Maungaharuru-Tangitū Hapū Claims Settlement Act 2014, [section 14(4) and (5)](../2014/12-maungaharuru-tangitu-hapu-claims-settlement-act-2014.md#DLM5323040)
@@ -1547,6 +1549,7 @@ Waitaha Claims Settlement Act 2013, [section 12(4) and (5)](../2013/38-waitaha-c
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3: amended, on 5 July 2016, by [section 16(2)](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491733) of the Hineuru Claims Settlement Act 2016 (2016 No 33).
 - Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577553) of the Te Rarawa Claims Settlement Act 2015 (2015 No 79).
 - Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/78-ngaitakoto-claims-settlement-act-2015.md#DLM6578451) of the NgāiTakoto Claims Settlement Act 2015 (2015 No 78).
 - Schedule 3: amended, on 23 September 2015, by [section 16(2)](../2015/77-te-aupouri-claims-settlement-act-2015.md#DLM6576451) of the Te Aupouri Claims Settlement Act 2015 (2015 No 77).
@@ -1599,6 +1602,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Hineuru Claims Settlement Act 2016 (2016 No 33): [section 16](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491733)
 
 Te Rarawa Claims Settlement Act 2015 (2015 No 79): [section 16](../2015/79-te-rarawa-claims-settlement-act-2015.md#DLM6577553)
 
