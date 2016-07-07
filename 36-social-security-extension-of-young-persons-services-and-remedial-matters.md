@@ -9,7 +9,7 @@ assent: "2016-07-07"
 
 # Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/36/en/2016-07-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/36/en/2016-07-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 7 July 2016
 
@@ -49,11 +49,17 @@ This Part amends the [Social Security Act 1964](https://github.com/joshmcarthur/
 
 all except ss 5(2) and (3), 11, 12, 14 to 16, 17(3), 18(2) and (3), 26(1), 27, 28, 29(1) to (4), 31 to 34, and 36(3)
 
+OIC LI 2016/194 2016-10-25
+
+[Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
+
+ss 5(2), 11, 12, 14(2), 17(3), 26(1), 27, 28, 29(1) to (4), 31, 34, 36(3)
+
 OIC
 
 [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-ss 5(2) and (3), 11, 12, 14 to 16, 17(3), 18(2) and (3), 26(1), 27, 28, 29(1) to (4), 31 to 34, and 36(3); 1 or more OIC may be made
+ss 5(3), 14(1), 15, 16, 18(2) and (3), 32, 33; 1 or more OIC may be made
 
 <a id="DLM6680902"></a>
 
@@ -603,9 +609,17 @@ After [section 174](https://github.com/joshmcarthur/nz-legislation/blob/guide/ac
 
 (4) In [regulation 7(4)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md), replace “section 170 or 171” with “section 170, 171, or 171A”.
 
+OIC LI 2016/194 2016-10-25
+
+[Social Security (Effect of Absence of Beneficiary from New Zealand) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md)
+
+(1) & (2) only
+
 OIC
 
 [Social Security (Effect of Absence of Beneficiary from New Zealand) Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md)
+
+(3) & (4)
 
 <a id="DLM6512675"></a>
 
@@ -631,11 +645,17 @@ OIC
 
 s 42
 
+OIC LI 2016/194 2016-10-25
+
+[Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
+
+s 43(1)
+
 OIC
 
 [Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md)
 
-ss 40, 41, 43
+ss 40, 41, 43(2)
 
 <a id="DLM6512680"></a>
 
@@ -702,7 +722,7 @@ After [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/s
 
 (2) In [regulation 6(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md), replace “in accordance with section 80BD(4) of the Act” with “in accordance with section 82(3A) of the Act”.
 
-OIC
+OIC LI 2016/194 2016-10-25
 
 [Social Security (Monetary Benefits) Regulations 2007](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/229-social-security-monetary-benefits-regulations-2007.md)
 
@@ -710,7 +730,7 @@ OIC
 
 #### 45 Amendments to Social Security (Exemptions under Section 105) Regulations 1998
 
-Sections 45 and [46](#DLM6512687) amend the [Social Security (Exemptions under Section 105) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md).
+[Sections 46](#DLM6512687) and [47](#DLM6512688) amend the [Social Security (Exemptions under Section 105) Regulations 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/270-social-security-exemptions-under-section-105-regulations-1998.md).
 
 OIC
 
