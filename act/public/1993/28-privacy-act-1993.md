@@ -9,9 +9,9 @@ assent: "1993-05-17"
 
 # Privacy Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2016-03-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/28-privacy-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/28-privacy-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/28/en/2016-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 March 2016
+**Version as at:** 8 July 2016
 
 **Assent:** 17 May 1993
 
@@ -2997,7 +2997,7 @@ In this Part, unless the context otherwise requires,—
 - (j) any tertiary institution, secondary school, or private training establishment (as those terms are defined in the [Education Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md)) to which [section 226A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) or section 238B of that Act applies, as from time to time notified to the Commissioner by the department for the time being responsible for the administration of the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md):
 - (k) the Ministry of Education:
 - (l) the Education Council of Aotearoa New Zealand established under [Part 32](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
-- (la) the agency or agencies appointed under [section 100](../1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Housing Restructuring and Tenancy Matters Act 1992.
+- (m) the agency or agencies appointed under [section 100](../1992/76-housing-restructuring-act-1992.md#DLM5770797) of the Housing Restructuring and Tenancy Matters Act 1992.
 
 1991 No 126 s 2
 
@@ -3028,7 +3028,7 @@ In this Part, unless the context otherwise requires,—
 - Section 97 **specified agency** paragraph (k): inserted, on 1 February 2002, by [section 83](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 - Section 97 **specified agency** paragraph (l): inserted, on 20 May 2010, by [section 78(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 97 **specified agency** paragraph (l): amended, on 1 July 2015, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
-- Section 97 **specified agency** paragraph (la): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
+- Section 97 **specified agency** paragraph (m): inserted, on 14 April 2014, by [section 25](../2013/97-social-housing-reform-housing-restructuring-and-tenancy-matters-amendment-act.md#DLM5646466) of the Social Housing Reform (Housing Restructuring and Tenancy Matters Amendment) Act 2013 (2013 No 97).
 
 </details>
 
@@ -4234,9 +4234,11 @@ Documents held by local authorities and containing authorities for the carrying 
 | Approved Information Sharing Agreement for Improving Public Services for Vulnerable Children dated 25 June 2015 | Improving the well-being of vulnerable children | http://www.msd.govt.nz http://childrensactionplan.govt.nz | Ministry of Social Development | - (a) the name and address of a child, and the names, and address or addresses, of the child’s parents and caregivers:<br>- (b) a child’s date of birth:<br>- (c) a notification or an alert from a health practitioner that a child or the child’s family is at risk:<br>- (d) any history of harm to a child or history of harm to a child in the child’s family:<br>- (e) information about a child’s physical or mental health that may indicate that the child has been abused or neglected or is at risk of abuse or neglect: |
 |  |  |  |  | - (f) information about a child’s current and previous well-being, including financial circumstances, and issues of concern about the child’s well-being, including financial circumstances:<br>- (g) information about a child’s psychological or emotional difficulties:<br>- (h) information about the capacities and strengths of a child and the child’s family:<br>- (i) issues of concern that have been raised with respect to a child’s education, including any special education needs:<br>- (j) information that indicates that a child has a record of a substance abuse problem or a history of violence:<br>- (k) information about whether a parent or caregiver of a child has a mental illness:<br>- (l) information about whether a parent or caregiver of a child has a substance abuse problem or a history of domestic violence: |
 |  |  |  |  | - (m) information about a person who may pose a risk to a child and information about that risk:<br>- (n) any assessments of a child for the purposes of the [Children, Young Persons, and Their Families Act 1989](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147087). |
+| Information sharing to support services for disengaged youth: information sharing agreement between the Ministry of Education and the Ministry of Social Development made on 8 August 2012 | To provide services to encourage and help young persons who have ceased to be enrolled at a registered school or a tertiary education organisation to move into, or remain in, education, training, and employment rather than to receiving financial support under the [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) | http://www.youthservice.govt.nz/for-providers/provider-guide/neet-clients/information-sharing.html | Ministry of Social Development | - (a) student name (and any alternative names):<br>- (b) gender:<br>- (c) ethnicity:<br>- (d) date of birth:<br>- (e) residency information (if known):<br>- (f) address:<br>- (g) home and mobile phone numbers (if known):<br>- (h) email address:<br>- (i) schools attended (including geographical regions and deciles):<br>- (j) number of schools attended:<br>- (k) date left school and year level:<br>- (l) leaving reason (for each school):<br>- (m) qualification information at time of leaving school:<br>- (n) details of any interventions that student may have participated in:<br>- (o) any information on student’s participation in tertiary education. |
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2A: amended, on 8 July 2016, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Schedule 2A: amended, on 3 August 2015, by [clause 16](../../../secondary-legislation/pco-drafted/2015/162-privacy-information-sharing-agreement-for-improving-public-services-for.md#DLM6513033) of the Privacy (Information Sharing Agreement for Improving Public Services for Vulnerable Children) Order 2015 (LI 2015/162).
 - Schedule 2A: amended, on 1 May 2015, by [clause 12(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) of the Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62).
 - Schedule 2A: amended, on 1 May 2015, by [clause 12(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/62-privacy-information-sharing-agreement-between-inland-revenue-and-new-zealand.md) of the Privacy (Information Sharing Agreement Between Inland Revenue and New Zealand Police) Amendment Order 2015 (LI 2015/62).
@@ -4794,6 +4796,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
 Harmful Digital Communications Act 2015 (2015 No 63): [sections 40](../2015/63-harmful-digital-communications-act-2015.md#DLM5711885), [41](../2015/63-harmful-digital-communications-act-2015.md#DLM5711886)
 
