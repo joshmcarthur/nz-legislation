@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 8 July 2016
 
 **Assent:** 4 December 1964
 
@@ -57,7 +57,7 @@ The purpose of this Act is—
 - (c) to ensure that the financial support referred to in paragraphs (a) and (b) is provided to people taking into account—
   - (i) that where appropriate they should use the resources available to them before seeking financial support under this Act; and
   - (ii) any financial support that they are eligible for or already receive, otherwise than under this Act, from publicly funded sources:
-- (ca) to provide services to encourage and help young persons to move to education, training, and employment rather than to receiving financial support under this Act:
+- (ca) to provide services to encourage and help young persons to move into or remain in education, training, and employment rather than to receiving financial support under this Act:
 - (d) to impose, on the following specified people or young persons, the following specified requirements or obligations:
   - (i) on people seeking or receiving financial support under this Act, administrative and, where appropriate, work-related requirements; and
   - (ii) on young persons who are seeking or receiving financial support under this Act, educational, budget management, and (where appropriate) parenting requirements; and
@@ -67,6 +67,7 @@ The purpose of this Act is—
 
 - Section 1A: inserted, on 24 September 2007, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/20-social-security-amendment-act-2007.md) of the Social Security Amendment Act 2007 (2007 No 20).
 - Section 1A(ca): inserted, on 20 August 2012, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 1A(ca): amended, on 8 July 2016, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 1A(d): replaced, on 15 July 2013, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
@@ -377,6 +378,8 @@ and used for paying or reimbursing those costs
 
 **Minister**, in relation to any provisions of this Act, means, subject to any enactment, the Minister who is, with the authority of the Prime Minister, for the time being responsible for the administration of those provisions
 
+**NCEA level 2** means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+
 **New Zealand superannuation** means New Zealand superannuation payable under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923)
 
 **non-entitlement period**, in relation to a person, means a period when the person is not entitled to a benefit because he or she—
@@ -552,6 +555,11 @@ and used for paying or reimbursing those costs
 - (d) the day observed as the anniversary day of the appropriate province
 
 **young parent payment** means a young parent payment payable under [Part 5](#DLM4686044)
+
+**young person**,—
+
+- (a) in [sections 1A(ca)](#DLM1001030) and [123E](#DLM4649325), means a person who is aged at least 15 years but is under the age of 18 years; and
+- (b) in all other cases, means a person who is aged at least 16 years but is under the age of 20 years
 
 **youth payment** means a youth payment payable under [Part 5](#DLM4686044)
 
@@ -747,6 +755,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **midwife**: inserted, on 18 September 2004, by [section 175(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
 - Section 3(1) **Minister**: inserted, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 3(1) **national superannuation**: repealed, on 1 April 1994, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/149-social-welfare-transitional-provisions-amendment-act-no-2-1993.md) of the Social Welfare (Transitional Provisions) Amendment Act (No 2) 1993 (1993 No 149).
+- Section 3(1) **NCEA level 2**: inserted, on 8 July 2016, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3(1) **net average wage**: repealed, on 1 April 1997, by section 2(3) of the Social Security Amendment Act 1996 (1996 No 20).
 - Section 3(1) **New Zealand superannuation**: replaced, on 12 October 2001, by [section 77](../2001/84-new-zealand-superannuation-act-2001.md#DLM114875) of the New Zealand Superannuation and Retirement Income Act 2001 (2001 No 84).
 - Section 3(1) **New Zealand superannuation**: amended, on 21 April 2005, by [section 9(1)](../2005/42-new-zealand-superannuation-and-retirement-income-amendment-act-2005.md#DLM346494) of the New Zealand Superannuation and Retirement Income Amendment Act 2005 (2005 No 42).
@@ -852,6 +861,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **work-tested widow's beneficiary**: repealed, on 15 July 2013, by [section 70(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(1) **young parent payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 3(1) **young person**: inserted, on 8 July 2016, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3(1) **youth payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **youth support payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -921,10 +931,12 @@ and used for paying or reimbursing those costs
 | Social Security (Benefit Categories and Work Focus) Amendment Act 2013 | [Part 2](#DLM6204896) |
 | Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 | [Part 3](#DLM6204898) |
 | Social Security Amendment Act (No 2) 2015 | [Part 4](#DLM6807005) |
+| Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 | [Part 5](#DLM4686044) |
 
 <details><summary>Amendment history</summary>
 
 - Section 3C: replaced, on 7 July 2014, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 3C(2) table: amended, on 8 July 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3C(2) table: amended, on 1 April 2016, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/116-social-security-amendment-act-no-2-2015.md) of the Social Security Amendment Act (No 2) 2015 (2015 No 116).
 
 </details>
@@ -1060,7 +1072,7 @@ and used for paying or reimbursing those costs
 
 | **Row** | **Person** | **Decision** |
 | --- | --- | --- |
-| 1 | An applicant or beneficiary affected by the decision (with “beneficiary” and “affected” having, in this row, the same meanings as in [section 12J(1)](#DLM360964) read in the light of section 12J(4) and (5)) | A decision of the chief executive made under any enactment referred to in any of the paragraphs of [section 12J(1)](#DLM360964) (but not being a decision referred to in section 12J(2) or (3)) |
+| 1 | An applicant or a beneficiary | A decision of the chief executive made in relation to the applicant or beneficiary under any enactment referred to in any of the paragraphs of [section 12J(1)](#DLM360964) (other than a decision referred to in section 12J(2) or (3)) |
 | 2 | An applicant or beneficiary or other person | A decision of the chief executive made—<br>- (a) in relation to the applicant or beneficiary or other person; and<br>- (b) using a power under [section 19D(1)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 (referred to in [section 12J(7)](#DLM360964)) |
 | 3 | A beneficiary's spouse or partner | A decision of the chief executive made—<br>- (a) in relation to the beneficiary's spouse or partner; and<br>- (b) under [section 86(3)](#DLM364809) (referred to in [section 12J(8)](#DLM360964), and including the component decisions specified in section 12J(9)) |
 | 4 | The personal representative of a deceased beneficiary | A decision of the chief executive made—<br>- (a) in relation to the estate of the deceased beneficiary; and<br>- (b) under [section 86(4)](#DLM364809) (referred to in [section 12J(10)](#DLM360964)) |
@@ -1110,6 +1122,7 @@ and used for paying or reimbursing those costs
 - Section 10A: inserted, on 23 June 1987, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 10A heading: amended, on 7 July 2014, by [section 4(1)](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918207) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
 - Section 10A(1): replaced, on 7 July 2014, by [section 4(2)](../../../secondary-legislation/pco-drafted/2014/21-mines-rescue-levy-regulations-2014.md#DLM5918207) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 10A(1) table: amended, on 8 July 2016, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 10A(1A): inserted, on 23 November 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
 - Section 10A(1A): amended, on 7 July 2010, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
 - Section 10A(1B): inserted, on 23 November 2000, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/88-social-welfare-transitional-provisions-amendment-act-2000.md) of the Social Welfare (Transitional Provisions) Amendment Act 2000 (2000 No 88).
@@ -1141,7 +1154,7 @@ and used for paying or reimbursing those costs
 
 #### 10B Right of appeal on medical grounds
 
-(1) Any applicant or beneficiary affected may appeal to the Board against a decision of the chief executive that is—
+(1) Any applicant or beneficiary affected may appeal to the Board against a decision of the chief executive made in relation to the applicant or beneficiary that is—
 
 - (a) a decision that a claim for a child disability allowance is declined, or that any such allowance is cancelled, in either case on the ground that the child is not a child with a serious disability (within the meaning of [section 39A(1) and (2)](#DLM361659)); or
 - (b) a decision that a claim for a supported living payment on the ground of sickness, injury, disability, or total blindness is declined, or that any such benefit is cancelled, in either case on medical grounds; or
@@ -1184,6 +1197,7 @@ and used for paying or reimbursing those costs
 <details><summary>Amendment history</summary>
 
 - Section 10B: inserted, on 15 July 2013, by [section 62](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 10B(1): amended, on 8 July 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 10B(1)(l): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 
 </details>
@@ -1814,7 +1828,7 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 
 **Decisions or determinations under specified social assistance enactments**
 
-(1) Any applicant or beneficiary affected may appeal to the Appeal Authority against any decision or determination of the chief executive under—
+(1) An applicant or beneficiary may appeal to the Appeal Authority against any decision or determination of the chief executive made in relation to the applicant or beneficiary under—
 
 - (a) any of the provisions of [Parts 1A to 1P](#DLM5468363), [Part 2](#DLM364892), [Part 4](#DLM366044), or [Part 5](#DLM4686044); or
 - (b) a welfare programme approved by the Minister under [section 124(1)(d)](#DLM365476); or
@@ -1830,12 +1844,14 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 
 (4) Subsection (1) applies to a person in respect of whom a decision or determination is made under [Part 4](#DLM366044) or under regulations made under [section 155](#DLM366354) as if the person were a beneficiary.
 
-(5) For the purposes of subsection (1), an applicant or beneficiary is not affected by a decision or determination that relates only to all or any of the temporary deferral, rate, or method or methods, of debt recovery from another person.
+(5) For the purposes of subsection (1), a decision or determination is not made in relation to an applicant or a beneficiary by reason only that the decision or determination has an economic or other effect on the applicant or beneficiary.
 
-(6) A decision referred to in subsection (1), and that is a decision by the chief executive that [section 83AA](#DLM6201452) applies to a beneficiary in respect of a benefit apportioned under [section 83(1) or (2)](#DLM364464), includes, without limitation, any component decisions that 1 or both of the following apply to some or all of the proportion of the benefit paid to the beneficiary's spouse or partner:
+(6) A beneficiary’s spouse or partner—
 
-- (a) it is an amount in excess of the amount to which the spouse or partner is by law entitled or to which the spouse or partner has no entitlement; and
-- (b) it is an amount obtained by fraud by the spouse or partner.
+- (a) may appeal to the Appeal Authority against a decision by the chief executive that [section 83AA](#DLM6201452) applies to the beneficiary in respect of a benefit apportioned under [section 83(1) or (2)](#DLM364464) or against any component decision that some or all of the benefit paid to the spouse or partner—
+  - (i) is an amount in excess of the amount to which the spouse or partner is by law entitled or is an amount to which the spouse or partner has no entitlement; or
+  - (ii) is an amount obtained by fraud by the spouse or partner; but
+- (b) may not appeal against a decision or determination of the chief executive that relates only to the temporary deferral, rate, or method or methods of debt recovery from the beneficiary.
 
 **Decisions under mutual assistance provisions in reciprocity agreements**
 
@@ -1889,8 +1905,11 @@ The Authority shall have a seal, which shall be judicially noticed by all courts
 <details><summary>Amendment history</summary>
 
 - Section 12J: replaced, on 7 July 2014, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/21-social-security-fraud-measures-and-debt-recovery-amendment-act-2014.md) of the Social Security (Fraud Measures and Debt Recovery) Amendment Act 2014 (2014 No 21).
+- Section 12J(1): amended, on 8 July 2016, by [section 9(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 12J(1)(c): repealed, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
 - Section 12J(1)(cb): inserted, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 12J(5): replaced, on 8 July 2016, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 12J(6): replaced, on 8 July 2016, by [section 9(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -2138,13 +2157,14 @@ On the determination of any appeal, the Secretary shall send to the chief execut
 
 #### 12S Appeals to Supreme Court
 
-(1) Any person affected by a determination of the High Court made under [section 12Q](#DLM361031), or a determination of the Court of Appeal made under [section 12R](#DLM361034), may apply, in accordance with the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), to the Supreme Court for leave to appeal against the determination.
+(1) Any party to a proceeding under [section 12Q](#DLM361031) or [12R](#DLM361034) in which a determination of the High Court or the Court of Appeal has been made may apply, in accordance with the [Supreme Court Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md), to the Supreme Court for leave to appeal against the determination.
 
 (2) Subsection (1) is by way of explanation only.
 
 <details><summary>Amendment history</summary>
 
 - Section 12S: inserted, on 7 July 2010, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/85-social-security-amendment-act-no-2-2010.md) of the Social Security Amendment Act (No 2) 2010 (2010 No 85).
+- Section 12S(1): replaced, on 8 July 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -4239,7 +4259,7 @@ The purpose of sections 60GAE and 60GAF is to improve the financial and social o
 - (a) there is in force under [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/26-social-welfare-transitional-provisions-act-1990.md) of the Social Welfare (Reciprocity Agreements, and New Zealand Artificial Limb Service) Act 1990 an order declaring that the provisions contained in an agreement or convention with the government of another country set out in a schedule to the order have force and effect so far as they relate to New Zealand; and
 - (b) he or she is ordinarily resident in that country.
 
-(2) An additional dependent child aged 1 or over must not be included in the determination for the purposes of the definitions of **part-time work-tested beneficiary**, **work-tested sole parent support beneficiary**, and **work-tested spouse or partner** in [section 3(1)](#DLM359124) and [section 60Q(1)](#DLM362504) or for the purposes of [section 20D(1)(c)](#DLM5468358) (which relates to eligibility for sole parent support) of—
+(2) An additional dependent child aged 1 or over must not be included in the determination for the purposes of the definitions of **part-time work-tested beneficiary**, **work-tested sole parent support beneficiary**, and **work-tested spouse or partner** in [section 3(1)](#DLM359124) and [section 60Q(1)](#DLM362513) or for the purposes of [section 20D(1)(c)](#DLM5468358) (which relates to eligibility for sole parent support) of—
 
 - (a) the age of the youngest dependent child of the beneficiary parent concerned; and
 - (b) whether the beneficiary parent concerned has a dependent child or children under 3 or 14 (and if so, how many).
@@ -4302,7 +4322,7 @@ The chief executive may refrain (for any period he or she thinks fit) from apply
 - (a) when required by the chief executive, to attend and participate in any interview with a contracted service provider specified by the chief executive:
 - (b) when required by the chief executive, to attend and participate in any assessment of the person undertaken on behalf of the chief executive by a contracted service provider specified by the chief executive:
 - (c) when required by the chief executive, to co-operate with a contracted service provider specified by the chief executive in facilitating the provision of the services that the provider has been contracted to provide in relation to the person’s obligations under all or any of the following:
-  - (i) [section 60Q](#DLM362504) (work preparation obligations):
+  - (i) [section 60Q](#DLM362513) (work preparation obligations):
   - (ii) [section 60RA(3)](#DLM5470842) (social obligations):
   - (iii) conditions (subject to which an emergency benefit is granted or continued) that the chief executive thinks fit to impose, or determines, under [section 61(1) or (3)](#DLM362536):
   - (iv) [section 102A](#DLM365297) (work test obligations):
@@ -8311,6 +8331,12 @@ provided that for good cause the chief executive may, in the chief executive's d
   - (i) to any person in payment of the beneficiary's lawful debts or other liabilities:
   - (ii) to, or for the benefit of, the spouse or partner of the beneficiary or any dependent child or children of the beneficiary.
 
+(3A) If any instalment of a benefit is payable after the beneficiary’s death, that instalment may be paid,—
+
+- (a) on application by the surviving spouse or partner of the beneficiary, to that spouse or partner; or
+- (b) if the beneficiary has no surviving spouse or partner but has a surviving dependent child, on application by the person who has the care of the child, to that person (or to another person appointed by the chief executive for the purpose) for the benefit of that child and any other surviving dependent children of the beneficiary; or
+- (c) in any other case, in the manner in which that instalment would have been paid if the beneficiary had not died.
+
 (4) Except as otherwise provided in this Act, every instalment of benefit shall be paid in a manner and at the place determined by the chief executive from time to time, and no appeal under this Act shall lie against that determination.
 
 (5) If any instalment of any benefit, or any part of any instalment, is not collected within such time as the chief executive may specify, the authority to collect such instalment, or part, shall lapse and the amount of benefit so unpaid shall be forfeited unless the chief executive is satisfied in any particular case that there was good cause for not collecting that instalment or that part of the instalment.
@@ -8388,6 +8414,7 @@ and every instalment of the benefit may be paid by the chief executive into such
 - Section 82(3) proviso: amended, on 23 June 1987, by [section 2(3)(d)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/106-social-security-amendment-act-1987.md) of the Social Security Amendment Act 1987 (1987 No 106).
 - Section 82(3) proviso paragraph (a): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(3) proviso paragraph (b)(ii): amended, on 26 April 2005, by [section 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2005/21-social-security-amendment-act-2005.md) of the Social Security Amendment Act 2005 (2005 No 21).
+- Section 82(3A): inserted, on 8 July 2016, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 82(4): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
 - Section 82(4): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
 - Section 82(5): amended, on 1 October 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/96-employment-services-and-income-support-integrated-administration-act-1998.md) of the Employment Services and Income Support (Integrated Administration) Act 1998 (1998 No 96).
@@ -11032,16 +11059,18 @@ Without limiting the general power to make regulations conferred by [section 132
 
 <a id="DLM4649325"></a>
 
-#### 123E Services to encourage young persons to move to education, training, and employment
+#### 123E Services to encourage young persons to move into or remain in education, training, and employment
 
 The chief executive may do either or both of the following things:
 
-- (a) provide services to encourage and help young persons to move into education, training, and employment rather than to receiving financial support under this Act:
+- (a) provide services to encourage and help young persons to move into or remain in education, training, and employment rather than to receiving financial support under this Act:
 - (b) enter (under [section 125A](#DLM4649323)) into contracts with service providers to provide services of that kind on the chief executive's behalf.
 
 <details><summary>Amendment history</summary>
 
 - Section 123E: inserted, on 27 July 2012, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123E heading: amended, on 8 July 2016, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 123E(a): amended, on 8 July 2016, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -11049,7 +11078,7 @@ The chief executive may do either or both of the following things:
 
 #### 123F Chief executive may enter into information-sharing agreement with chief executive of Ministry of Education
 
-(1) The chief executive may enter into an agreement with the chief executive of the Ministry of Education relating to the sharing, for the purposes of facilitating the provision of services of a kind described in [section 123E(a)](#DLM4649325), of information about young persons who have ceased to be enrolled at a registered school (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary education organisation (being an organisation as defined in [section 159B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act).
+(1) The chief executive may enter into an agreement with the chief executive of the Ministry of Education under [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 relating to the sharing, for the purposes of facilitating the provision of services of a kind described in [section 123E(a)](#DLM4649325), of information about young persons who have ceased to be enrolled at a registered school (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989) or a tertiary education organisation (being an organisation as defined in [section 159B(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of that Act).
 
 (2) While the agreement is in force, the chief executive of the Ministry of Education—
 
@@ -11061,6 +11090,7 @@ The chief executive may do either or both of the following things:
 <details><summary>Amendment history</summary>
 
 - Section 123F: inserted, on 27 July 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123F(1): amended, on 8 July 2016, by [section 18(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -11068,55 +11098,25 @@ The chief executive may do either or both of the following things:
 
 #### 123G Consultation on proposed agreement
 
-(1) Before entering into an agreement under [section 123F(1)](#DLM4649331), the parties must—
-
-- (a) consult on the proposed agreement, and invite submissions on it from,—
-  - (i) the Privacy Commissioner; and
-  - (ii) any person or organisation that they consider represents the interests of the kinds of people whose personal information will be shared under the proposed agreement; and
-  - (iii) any other person or organisation that the parties consider should be consulted; and
-- (b) consider all submissions received within a reasonable time of being invited.
-
-(2) The Privacy Commissioner—
-
-- (a) must consider the privacy implications of the proposed agreement; and
-- (b) may make any submissions under subsection (1)(a)(i) that he or she thinks fit.
-
 <details><summary>Amendment history</summary>
 
-- Section 123G: inserted, on 27 July 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123G: repealed, on 8 July 2016, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM4649342"></a>
 
 #### 123H Agreements to be reviewed after 3 years
 
-(1) Promptly after an agreement under [section 123F(1)](#DLM4649331) has been in effect for 3 years, the chief executive must conduct a review of its operation.
-
-(2) In conducting the review, the chief executive must consult—
-
-- (a) the chief executive of the Ministry of Education (as the other party to the agreement); and
-- (b) the Privacy Commissioner; and
-- (c) any organisation or other person that he or she considers to represent the interests of the kinds of people whose personal information may be shared under the agreement.
-
-(3) In conducting the review, the chief executive must consider—
-
-- (a) whether (and if so, to what extent) the agreement is operating—
-  - (i) in a way that is unusual; or
-  - (ii) otherwise than was expected by the parties when they entered into it; or
-  - (iii) otherwise than was expected by the Privacy Commissioner when he or she was consulted on it under [section 123G(1)(a)(i)](#DLM4649334); and
-- (b) the extent to which the agreement is facilitating the provision of services of a kind described in [section 123E(a)](#DLM4649325); and
-- (c) the extent to which the agreement is impinging on the privacy of individuals; and
-- (d) whether (and if so, to what extent) the benefits of sharing information under the agreement justify the costs of sharing it; and
-- (e) all submissions made in the course of the consultation required by subsection (2).
-
-(4) After conducting the review, the chief executive must report to the Minister on its findings, and make to the Minister any recommendations arising from them that the chief executive considers appropriate.
-
 <details><summary>Amendment history</summary>
 
-- Section 123H: inserted, on 27 July 2012, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 123H: repealed, on 8 July 2016, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
+
+*\[Repealed\]*
 
 ### Welfare programmes and other money payable
 
@@ -11298,13 +11298,13 @@ The chief executive may do either or both of the following things:
 
 #### 125A Chief executive may contract with service providers
 
-(1) The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **contracted service provider**) for the provision by the contracted service provider of services—
+(1) The chief executive may from time to time, on behalf of the Crown, enter into a contract with any person, body, or organisation (a **contracted service provider**) for the provision by the contracted service provider of all or any of the following:
 
-- (a) that, in relation to young persons, are—
-  - (i) services of the kind referred to in [section 123E(a)](#DLM4649325); or
-  - (ii) services in relation to [Part 5](#DLM4686044); and
-- (ab) that, in relation to persons other than young persons, are services in relation to all or any of [Parts 1 to 1P](#DLM359116) and [2](#DLM364892); and
-- (b) that are services of a kind or description stated for the purposes of this section by regulations under this Act.
+- (a) services of a kind or description specified for the purposes of this paragraph by regulations under this Act and that are—
+  - (i) services of a kind referred to in [section 123E(a)](#DLM4649325) (services to encourage and help young persons to move into or remain in education, training, and employment); or
+  - (ii) services in relation to [Part 5](#DLM4686044) (financial support for young people):
+- (ab) *\[Repealed\]*
+- (b) services in relation to all or any of [Parts 1 to 1P](#DLM359116) and [2](#DLM364892) (which may be, but need not be, services of a kind or description specified for the purposes of this paragraph by regulations under this Act).
 
 (2) The chief executive must not enter into a contract with a person, body, or organisation for the provision of services of a kind stated in subsection (1) unless the chief executive is satisfied that it—
 
@@ -11317,9 +11317,10 @@ The chief executive may do either or both of the following things:
 <details><summary>Amendment history</summary>
 
 - Section 125A: inserted, on 27 July 2012, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 125A(1)(a): amended, on 15 July 2013, by [section 55(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 125A(1)(ab): inserted, on 15 July 2013, by [section 55(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 125A(2)(b): amended, on 15 July 2013, by [section 55(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125A(1): amended, on 8 July 2016, by [section 20(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 125A(1)(a): replaced, on 8 July 2016, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 125A(1)(ab): repealed, on 8 July 2016, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 125A(1)(b): replaced, on 8 July 2016, by [section 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 125(3): repealed, on 15 July 2013, by [section 55(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
@@ -11364,7 +11365,7 @@ The chief executive may do either or both of the following things:
 - (a) the circumstances in which a contracted service provider and its employees may release or disclose to the chief executive and employees of the department information to which this section applies held by the contracted service provider and the conditions with which the chief executive and employees of the department must comply in dealing with the information; or
 - (b) the circumstances in which the chief executive and employees of the department may release or disclose to a contracted service provider and its employees information to which this section applies held by the department and the conditions with which the contracted service provider and its employees must comply in dealing with the information.
 
-(4) Regulations of the kind referred to in subsection (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the regulations unless satisfied that the chief executive has consulted on the proposed regulations in the manner required by [section 123G](#DLM4649334) for an agreement under [section 123F(1)](#DLM4649331).
+(4) Regulations of the kind referred to in subsection (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the regulations unless satisfied that the chief executive has consulted on the proposed regulations in the manner required by [section 96O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 for an agreement under [section 123F(1)](#DLM4649331).
 
 (5) If satisfied on reasonable grounds that its disclosure is in accordance with regulations of the kind referred to in subsection (3), the chief executive, an employee of the department, a contracted service provider, or an employee of a contracted service provider may release or disclose information to which this section applies.
 
@@ -11384,6 +11385,7 @@ The chief executive may do either or both of the following things:
 - Section 125C(1)(a): amended, on 15 July 2013, by [section 56(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 125C(1)(b): amended, on 15 July 2013, by [section 56(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 125C(2): amended, on 15 July 2013, by [section 56(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 125C(4): amended, on 8 July 2016, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -11413,7 +11415,7 @@ The chief executive may do either or both of the following things:
 - (c) has left or finished education, and is not or may not be in employment or training; or
 - (d) has left or finished training, and is not or may not be in employment.
 
-(5) An order of the kind referred to in subsection (2) or (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the order unless satisfied that the chief executive has consulted on the proposed order in the manner required by [section 123G](#DLM4649334) for an agreement under [section 123F(1)](#DLM4649331).
+(5) An order of the kind referred to in subsection (2) or (3) must not be made except on the recommendation of the Minister; and the Minister must not recommend the making of the order unless satisfied that the chief executive has consulted on the proposed order in the manner required by [section 96O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 for an agreement under [section 123F(1)](#DLM4649331).
 
 (6) Orders under subsection (2) or (3) may specify particular agencies, or agencies of any specified class or description.
 
@@ -11422,6 +11424,7 @@ The chief executive may do either or both of the following things:
 <details><summary>Amendment history</summary>
 
 - Section 125D: inserted, on 20 August 2012, by [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 125D(5): amended, on 8 July 2016, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -11454,7 +11457,7 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 
 <a id="DLM4686031"></a>
 
-#### 125G Actions of contracted service providers to be treated for certain purposes as if actions of department
+#### 125G Actions of contracted service providers in relation to young persons to be treated for certain purposes as if actions of department
 
 (1) For the purposes of [section 80AA](#DLM364347), any action or inaction of a contracted service provider must be treated as an action or inaction of an officer of the department.
 
@@ -11462,9 +11465,13 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 
 (3) For the purposes of [section 86(9A) and (9B)](#DLM364809), the provision of information by, and any act or omission of, a contracted service provider must be treated as having been done or omitted by an officer of the department.
 
+(4) In this section, **contracted service provider** means a contracted service provider assigned to a young person under [section 181](#DLM4686204).
+
 <details><summary>Amendment history</summary>
 
 - Section 125G: inserted, on 20 August 2012, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 125G heading: amended, on 8 July 2016, by [section 23(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 125G(4): inserted, on 8 July 2016, by [section 23(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -11472,7 +11479,7 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 
 #### 125H Operation of certain provisions to be reviewed after 3 years
 
-(1) Promptly after the expiration of 3 years after the commencement of [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, the chief executive must conduct a review of the operation of [sections 123F](#DLM4649331), [123G](#DLM4649334), [125C](#DLM4686004), and [125D](#DLM4686009) for consistency with the general legislation then in force relating to the privacy of personal information.
+(1) Promptly after the expiration of 3 years after the commencement of [section22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, the chief executive must conduct a review of the operation of [sections 123F](#DLM4649331), [125C](#DLM4686004), and [125D](#DLM4686009) for consistency with the general legislation then in force relating to the privacy of personal information.
 
 (2) In conducting the review, the chief executive must consult—
 
@@ -11484,6 +11491,7 @@ The chief executive must ensure that there are published, no later than 1 Octobe
 <details><summary>Amendment history</summary>
 
 - Section 125H: inserted, on 20 August 2012, by [section 22(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 125H(1): amended, on 8 July 2016, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13114,8 +13122,6 @@ In this Part and in Schedule 26,—
 
 **in-hand allowance** means the component of a youth support payment set out in clause 6 of [Schedule 26](#DLM367410) under that name
 
-**NCEA level 2** means a level 2 National Certificate of Educational Achievement issued by the New Zealand Qualifications Authority established under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
-
 **parents**, in relation to a young person,—
 
 - (a) means the parents or guardians or other person who had the care of the young person most recently before the young person turned 16 years; and
@@ -13129,7 +13135,7 @@ In this Part and in Schedule 26,—
 **specified beneficiary** means a person who is married, in a civil union, or in a de facto relationship and receives in his or her own right—
 
 - (a) *\[Repealed\]*
-- (b) an emergency benefit, supported living payment, or jobseeker support; or
+- (b) an emergency benefit, supported living payment under [section 40B](#DLM361695), or jobseeker support; or
 - (c) New Zealand superannuation paid at a rate specified in clause 2 of [Schedule 1](../2001/84-new-zealand-superannuation-act-2001.md#DLM115004) of the New Zealand Superannuation and Retirement Income Act 2001; or
 - (d) a veteran’s pension at the relationship (partner not receiving superannuation or pension) rate or the relationship (partner not receiving superannuation or pension) legacy rate (as defined in section [158](../2014/56-veterans-support-act-2014.md#DLM5537989) of the Veterans' Support Act 2014)
 
@@ -13137,21 +13143,19 @@ In this Part and in Schedule 26,—
 
 **WFF tax credit** has the same meaning as in [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007
 
-**work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken) in the course of or by virtue of his or her employment that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship)
-
-**young person**,—
-
-- (a) except in [section 123E](#DLM4649325), means a person aged at least 16 years but under the age of 20 years; and
-- (b) in [section 123E](#DLM4649325), means a person aged at least 15 years but under the age of 18 years.
+**work-based learning**, in relation to any person, means a course or programme undertaken (or to be undertaken) in the course of or by virtue of his or her employment that comprises, or includes a component of, practical or on-the-job vocational learning (for example, an industry training programme or apprenticeship).
 
 <details><summary>Amendment history</summary>
 
 - Section 157: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 157 **NCEA level 2**: repealed, on 8 July 2016, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 157 **specified beneficiary** paragraph (a): repealed, on 15 July 2013, by [section 93(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 157 **specified beneficiary** paragraph (b): amended, on 8 July 2016, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 93(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 108](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 **specified beneficiary** paragraph (b): amended, on 15 July 2013, by [section 128(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 157 **specified beneficiary** paragraph (d): amended, on 7 December 2014, by [section 278](../2014/56-veterans-support-act-2014.md#DLM5546587) of the Veterans’ Support Act 2014 (2014 No 56).
+- Section 157 **young person**: repealed, on 8 July 2016, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13274,6 +13278,7 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 (2) While a youth payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted any of the following benefits:
 
 - (a) sole parent support:
+- (ab) a supported living payment on the ground of caring for a patient requiring care, under [section 40D](#DLM5469766):
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) an emergency benefit:
@@ -13283,6 +13288,7 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 
 - Section 162: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 162(2)(a): replaced, on 15 July 2013, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 162(2)(ab): inserted, on 8 July 2016, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 162(2)(b): repealed, on 15 July 2013, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 162(2)(c): repealed, on 15 July 2013, by [section 109](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 162(2)(e): replaced, on 15 July 2013, by [section 128(1)(n)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -13430,6 +13436,7 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 (2) While a young parent payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted the following benefits:
 
 - (a) sole parent support:
+- (ab) a supported living payment on the ground of caring for a patient requiring care, under [section 40D](#DLM5469766):
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
 - (d) an emergency benefit:
@@ -13439,6 +13446,7 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 
 - Section 168: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 168(2)(a): replaced, on 15 July 2013, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 168(2)(ab): inserted, on 8 July 2016, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 168(2)(b): repealed, on 15 July 2013, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 168(2)(c): repealed, on 15 July 2013, by [section 110](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 168(2)(e): replaced, on 15 July 2013, by [section 128(1)(o)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -13483,10 +13491,13 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 - (c) in the case only of a young person receiving a young parent payment, when required by the chief executive, to participate to the satisfaction of the chief executive in a parenting education programme approved by the chief executive for the purpose:
 - (d) when required by the chief executive, to attend and participate in any interview with an officer of the department or other person on behalf of the chief executive:
 - (e) if a contracted service provider assigned to the young person by the chief executive has so required, to attend and participate in any interview with that provider:
+- (ea) to give to the department or to a contracted service provider assigned to the young person (within 20 working days starting on the day after the date on which the chief executive informs the young person of the requirement) the following information:
+  - (i) details of the young person’s accommodation costs and service costs and other lawful debts and liabilities; and
+  - (ii) any other information reasonably required by the chief executive to effect money management under [section 179](#DLM4686202):
 - (f) to report to the department, or to any contracted service provider assigned to the young person by the chief executive, on his or her compliance with the obligations in paragraphs (a) to (c) and subsection (2) as often as, and in the manner that, the chief executive (or, as the case requires, the provider) reasonably requires:
 - (g) to co-operate with the chief executive, or with any contracted service provider assigned to the young person by the chief executive, in managing the spending of the young person’s youth payment or young parent payment, and (in particular)—
   - (i) attend and participate in regular discussions on budgeting with an officer of the department (or, as the case requires, the provider); and
-  - (ii) at any discussion or when otherwise required, provide information on—
+  - (ii) at any discussion or when otherwise required, provide details of—
     - (A) the young person’s accommodation costs and service costs and other lawful debts and liabilities for the purpose of [section 179(4)](#DLM4686202); and
     - (B) how the young person has spent the amount of the payment paid to him or her and how the young person has spent any money credited to a payment card, voucher, or device in accordance with regulations under this Act.
 
@@ -13513,6 +13524,8 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 <details><summary>Amendment history</summary>
 
 - Section 170: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 170(1)(ea): inserted, on 8 July 2016, by [section 30(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 170(1)(g)(ii): amended, on 8 July 2016, by [section 30(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 170(2)(c): amended, on 15 July 2013, by [section 117](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 
 </details>
@@ -13761,7 +13774,7 @@ The chief executive must take reasonable and appropriate steps to make every you
   - (ii) any WFF tax credit payable to a young person by the chief executive:
   - (iii) the amount of any child disability allowance or disability allowance to which a young person is entitled:
   - (iv) any other benefit or payment under this Act to which a young person is entitled specified for the purposes of this paragraph by the regulations; but
-- (b) if no manner is for the time being stated for a benefit or payment of a kind referred to in paragraph (a)(i) to (iv), it must be paid to or on account of the young person entitled to it in accordance with [section 82(3)](#DLM364441).
+- (b) *\[Repealed\]*
 
 (5) A manner stated under subsection (4) may include crediting an amount to a payment card, voucher, or device, that enables a young person to obtain goods or services from a particular supplier and enables the supplier to obtain payment from the department for the goods or services.
 
@@ -13777,9 +13790,23 @@ The chief executive must take reasonable and appropriate steps to make every you
 
 (11) [Section 84(1)](#DLM364489) is subject to regulations under this Act made for the purposes of subsection (4).
 
+(12) Subsection (13) applies to a young person if—
+
+- (a) the young person ceases to be subject to money management under this section; and
+- (b) the young person has a payment card, voucher, or device to which an amount or amounts payable to the young person have been credited for the purchase of goods or services; and
+- (c) the amount on the card, voucher, or device has not been fully spent.
+
+(13) On application by a young person to whom this subsection applies, the chief executive may—
+
+- (a) cancel the young person’s payment card, voucher, or device; and
+- (b) pay the amount standing to the credit of the young person on the payment card, voucher, or device (after the deduction of any debt recoverable from the young person) to the young person in accordance with [section 82(3)](#DLM364441).
+
 <details><summary>Amendment history</summary>
 
 - Section 179: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 179(4)(b): repealed, on 8 July 2016, by [section 35(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 179(12): inserted, on 8 July 2016, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 179(13): inserted, on 8 July 2016, by [section 35(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -15345,13 +15372,14 @@ The chief executive must convert an assessment made under [clauses 3 to 5](#DLM4
 
 <a id="DLM5502377"></a>
 
-## Schedule 32 Transitional and savings provisions related to amendments to this Act
+## Schedule 32 Validation, transitional, and savings provisions related to amendments to this Act
 
 [s 3C](#DLM5502375)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 32: inserted, on 15 July 2013, by [section 140](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Schedule 32 heading: amended, on 8 July 2016, by [section 36(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -16013,6 +16041,50 @@ Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applie
 (3) The Governor-General may from time to time, by Order in Council, make regulations for the purposes of this clause.
 
 (4) Regulations made under subclause (3) must state the date on and after which they are to have effect (which may be a date earlier than the date on which they were made).
+
+<a id="DLM6901763"></a>
+
+## Part 5 Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 Part 5: inserted, on 8 July 2016, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
+<a id="DLM6901764"></a>
+
+#### 22 Validation of certain payments made after death of beneficiary
+
+(1) In this clause, **commencement date** means the date on which [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 comes into force.
+
+(2) Any of the following payments of a benefit after the beneficiary’s death, made on or after 28 September 1982 and before the commencement date, were validly made:
+
+- (a) a payment to the estate of the deceased beneficiary:
+- (b) a payment to the surviving spouse or partner of the deceased beneficiary (whether or not the spouse or partner applied for payment):
+- (c) a payment to or for the benefit of a surviving child of the deceased beneficiary (whether or not an application for payment was made by or on behalf of that child or the child’s principal caregiver).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 22: inserted, on 8 July 2016, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
+<a id="DLM6901766"></a>
+
+#### 23 Validation of other payments
+
+(1) In this clause, **commencement date** means the date on which [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 comes into force.
+
+(2) This clause applies to any payment before the commencement date of an amount standing to the credit of a young person on a payment card, voucher, or device in the circumstances and manner described in [section 179(12) and (13)](#DLM4686202).
+
+(3) The payment must be taken to be, and to always have been, valid and authorised as if [section 179(12) and (13)](#DLM4686202) were in force when the payment was made.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 23: inserted, on 8 July 2016, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
 
 **Social Security Amendment Act 1972**
 
@@ -17104,6 +17176,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) (2016 No 36)
 
 [Social Security (Long-term Residential Care) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/107-social-security-long-term-residential-care-amendment-regulations-2016.md) (LI 2016/107)
 
