@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Social Security (Contracts and Information Sharing with Service Providers) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/210/en/2013-09-06/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/210-social-security-youth-supportcontracts-and-information-sharing-with-service.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/210/en/2016-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 6 September 2013
+**Version as at:** 8 July 2016
 
 **Former title:** Social Security (Youth Support—Contracts and Information Sharing with Service Providers) Regulations 2012
 
@@ -24,7 +24,7 @@ At Wellington this 6th day of August 2012
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -86,20 +86,14 @@ These regulations are the Social Security (Contracts and Information Sharing wit
 
 **section 123E services contract** means a contract entered into under [section 125A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act for the provision of services of the kind referred to in [section 123E(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act
 
-**Work and Income** means that part of the department responsible for administering the Act
+**Work and Income** means that part of the department responsible for administering the Act.
 
-**young person** means a person aged at least 16 years but under the age of 20 years, except that in the following provisions it includes a person aged 15 years:
-
-- (a) the definition of contracted youth service:
-- (b) [regulation 4](#DLM4630930):
-- (c) [subpart 1 of Part 2](#DLM4630933):
-- (d) [regulation 12(b)(vi)](#DLM4630942) and (xi).
-
-(2) A term that is used in these regulations and not defined, but defined in the [Act](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md), has the same meaning as in the Act.
+(2) A term that is used in these regulations and not defined, but defined in the Act, has the same meaning as in the Act.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 3(1) **main benefit**: inserted, on 6 September 2013, by [regulation 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/310-social-security-contracts-and-information-sharing-with-service-providers.md) of the Social Security (Contracts and Information Sharing with Service Providers) Amendment Regulations 2013 (SR 2013/310).
+- Regulation 3(1) **young person**: revoked, on 8 July 2016, by [section 38(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -433,7 +427,7 @@ Personal information may be released or disclosed under [section 125C](https://g
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 August 2012.
 
@@ -441,16 +435,18 @@ Date of notification in *Gazette*: 9 August 2012.
 
 ### 1 General
 
-This is a reprint of the Social Security (Contracts and Information Sharing with Service Providers) Regulations 2012 that incorporates all the amendments to these regulations as at the date of the last amendment to them.
+This is a reprint of the Social Security (Contracts and Information Sharing with Service Providers) Regulations 2012 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
 [Social Security (Contracts and Information Sharing with Service Providers) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/310-social-security-contracts-and-information-sharing-with-service-providers.md) (SR 2013/310)
