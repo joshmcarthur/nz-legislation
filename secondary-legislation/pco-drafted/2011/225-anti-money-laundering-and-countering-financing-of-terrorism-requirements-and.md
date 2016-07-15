@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/225-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/225/en/2016-07-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 15 July 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 27th day of June 2011
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this official reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by the Ministry of Justice.
 
@@ -277,7 +277,7 @@ Answer **all** questions in this Part.
 
   Registered or company incorporation number (or equivalent):
 
-  FSPR number (refer to New Zealand’s Financial Service Providers Register):
+  FSPR number (if applicable):
 
   Registered charity number (if applicable):
 
@@ -307,9 +307,9 @@ Answer **all** questions in this Part.
 
 - (2.4) AML/CFT compliance officer (full name):
 
-  AML/CFT contact telephone number (if available):
+  AML/CFT contact telephone number:
 
-  AML/CFT email address (if available):
+  AML/CFT contact email address (if available):
 
   Website (if available):
 
@@ -320,20 +320,20 @@ Answer **all** questions in this Part.
   If **yes**, specify: \[*branch/subsidiary*\]
 
 - (3.2) In what country is your largest owner based? \[*country*\]
-- (3.3) Number of physical branch locations in New Zealand (exclude agent’s office locations. If none, record nil): \[*number/nil*\]
+- (3.3) Number of physical locations in New Zealand (exclude agent’s office locations. If none, record nil): \[*number/nil*\]
 - (3.4) Number of New Zealand subsidiaries (or nil): \[*number/nil*\]
-- (3.5) Number of branches outside New Zealand (or nil): \[*number/nil*\]
+- (3.5) Number of physical locations outside New Zealand (or nil): \[*number/nil*\]
 - (3.6) Number of subsidiaries outside New Zealand (or nil): \[*number/nil*\]
 
 ###### Part 2
 
 Answer **all relevant** questions.
 
-**Note**: A member of a designated business group (**DBG**) can rely on another member to carry out some obligations on their behalf, as set out in [section 32](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **AML/CFT Act 2009**). These include risk assessments and parts of an AML/CFT Programme. If you are a member of a DBG you may allow another member to answer this Part on your behalf. However, please note that you are responsible for the information provided. If you are eligible, use the Notes in Part 6 of this form to state this, together with the legal name and registered number of the member answering this Part on your behalf. Then leave this Part blank and go to Part 3. You are required to answer all other parts of this form.
+**Note**: A member of a designated business group (**DBG**) can rely on another member to carry out some obligations on their behalf, as set out in [section 32](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009 (the **Act**). These include risk assessments and parts of an AML/CFT Programme. If you are a member of a DBG you may allow another member to answer this Part on your behalf. However, please note that you are responsible for the information provided. If you are eligible, use the Notes in Part 6 of this form to state this, together with the legal name and registered number of the member answering this Part on your behalf. Then leave this Part blank and go to Part 3. You are required to answer all other parts of this form.
 
 ###### 4 AML/CFT risk assessment
 
-- (4.1) Does your risk assessment meet the requirements of [section 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) of the AML/CFT Act 2009?
+- (4.1) Does your risk assessment meet the requirements of [section 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) of the Act?
 
   Meets all/Meets some/Meets none\*
 
@@ -341,8 +341,9 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (4.2) If your risk assessment does not meet all of the requirements of [section 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) of the AML/CFT Act 2009, please list all subsections that it is not fully compliant with (eg, sections 58(1), 58(2)(a)–(h), 58(3)(a)–(c)). (Use commas to separate each entry.) \[*list*\]
-- (4.3) Is a procedure in place for an independent audit of the risk assessment every 2 years?
+- (4.2) If your risk assessment meets only some of the requirements of [section 58](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140915) of the Act, please list all subsections that it is not fully compliant with (eg, sections 58(1), 58(2)(a)–(h), 58(3)(a)–(c)). (Use commas to separate each entry.) \[*list*\]
+- (4.3) When was the most recent internal review of the risk assessment completed? \[*date*\]
+- (4.4) Has the risk assessment been independently audited?
 
   Yes/No\*
 
@@ -350,9 +351,8 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (4.4) When was the most recent review of the risk assessment completed? \[*date*\]
-- (4.5) When was the most recent audit of the risk assessment completed? \[*date*\]
-- (4.6) Did an audit of your risk assessment (conducted since your last annual report) highlight any deficiencies?
+- (4.5) If yes to 4.4, when was the most recent audit of the risk assessment completed? \[*date*\]
+- (4.6) If yes to 4.4, did the most recent audit of the risk assessment highlight any deficiencies?
 
   Yes/No\*
 
@@ -360,16 +360,23 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (4.7) Have you made the changes identified in the most recent audit as being necessary?
+- (4.7) If yes to 4.4 and 4.6, have you made the changes identified as being necessary in the most recent audit?
 
-  Not applicable†/Yes, complete/Not yet complete\*
+  Yes, complete/Not yet complete\*
 
   |  |
   | --- |
   | \*Select one. |
-  | †Do not select “not applicable” if you have answered Yes to question 4.6 above. |
 
-- (4.8) Before making a product, service, or channel available, is there a process to assess the AML/CFT risk (eg, new or developing technologies, products that favour anonymity)?
+- (4.8) During the year, did you make available a new product, service, or channel?
+
+  Yes/No\*
+
+  |  |
+  | --- |
+  | \*Select one. |
+
+- (4.9) If yes to 4.8, before making this product, service, or channel available, did you assess the ML/TF risk?
 
   Yes/No\*
 
@@ -379,7 +386,7 @@ Answer **all relevant** questions.
 
 ###### 5 AML/CFT programme
 
-- (5.1) Does your AML/CFT programme meet the requirements of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the AML/CFT Act 2009?
+- (5.1) Does your AML/CFT programme meet the requirements of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act?
 
   Meets all/Meets some/Meets none\*
 
@@ -387,8 +394,9 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (5.2) If your AML/CFT programme does not meet all the requirements of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the AML/CFT Act 2009, please list all paragraphs that it is not fully compliant with. Use commas to separate each entry: \[*list relevant paragraphs from section 57(a) to (l)*\]
-- (5.3) Is a procedure in place for an independent audit of the AML/CFT programme every 2 years?
+- (5.2) If your AML/CFT programme meets only some of the requirements of [section 57](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140914) of the Act, please list all paragraphs that it is not fully compliant with. Use commas to separate each entry: \[*list relevant paragraphs from section 57(a) to (l)*\]
+- (5.3) When was the most recent internal review of the programme completed? \[*date*\]
+- (5.4) Has the programme been independently audited?
 
   Yes/No\*
 
@@ -396,9 +404,8 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (5.4) When was the most recent review of the AML/CFT programme completed? \[*date*\]
-- (5.5) When was the most recent audit of the AML/CFT programme completed? \[*date*\]
-- (5.6) Did an audit of your AML/CFT programme (conducted since your last annual report) highlight any deficiencies?
+- (5.5) If yes to 5.4, when was the most recent audit of the programme completed? \[*date*\]
+- (5.6) If yes to 5.4, did the most recent audit of the programme highlight any deficiencies?
 
   Yes/No\*
 
@@ -406,14 +413,13 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (5.7) Have you made the changes identified as being necessary in the latest audit?
+- (5.7) If yes to 5.4 and 5.6, have you made the changes identified as being necessary in the most recent audit?
 
-  Not applicable†/Yes, complete/Not yet complete\*
+  Yes, complete/Not yet complete\*
 
   |  |
   | --- |
   | \*Select one. |
-  | †Do not select “not applicable” if you have answered yes to question 5.6 above. |
 
 - (5.8) Do you have procedures to identify and verify the identity of—
   - (a) a new customer (including the customer's beneficial owners or any person acting on behalf of a customer)?
@@ -440,7 +446,7 @@ Answer **all relevant** questions.
     | --- |
     | \*Select one. |
 
-- (5.9) Do you have exception handling procedures for issues related to customer due diligence (**CDD**) (eg, clause 4 of the Identity Verification Code of Practice 2011)?
+- (5.9) Do you have exception handling procedures for issues related to customer due diligence (**CDD**) (eg, clause 4 of the Amended Identity Verification Code of Practice 2013)?
 
   Yes/No\*
 
@@ -448,7 +454,7 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (5.10) Outside a DBG, do you outsource any CDD requirements to third parties (as set out in [sections 32 to 34](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) of the AML/CFT Act 2009)?
+- (5.10) Outside a DBG, do you outsource any CDD requirements to third parties (as set out in [sections 32 to 34](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140877) of the Act)?
 
   Yes/No\*
 
@@ -456,7 +462,7 @@ Answer **all relevant** questions.
   | --- |
   | \*Select one. |
 
-- (5.11) Are your reporting entity’s AML/CFT transaction monitoring processes best described as electronic, manual, or a combination of both?
+- (5.11) Are your reporting entity’s AML/CFT transaction monitoring and account monitoring processes best described as electronic, manual, or a combination of both?
 
   Electronic/Manual/Electronic and Manual\*
 
@@ -505,7 +511,7 @@ Answer **all** questions in this Part.
   | 20 | Nominee director/company secretary services/partner services |  |  |
   | 21 | Nominee shareholder services |  |  |
   | 22 | Professional trustee services |  |  |
-  |  | *Providing services and advice* |  |  |
+  |  | *Service provision* |  |  |
   | 23 | Debt collection |  |  |
   | 24 | Factoring services |  |  |
   | 25 | Cash transport or courier services |  |  |
@@ -520,18 +526,22 @@ Answer **all** questions in this Part.
   | 33 | Stored value instruments/cards |  |  |
   |  | *Investing* |  |  |
   | 34 | Sharebroking |  |  |
-  | 35 | Futures and options |  |  |
-  | 36 | Other derivatives |  |  |
-  | 37 | Brokers' cash management accounts |  |  |
-  | 38 | Funds management and administration of retail and wholesale funds (other than superannuation and KiwiSaver funds but including all other funds—unit trusts, WRAPS, PIE, index funds, hedge funds, etc) |  |  |
-  | 39 | Fund management of retail and wholesale superannuation and KiwiSaver funds |  |  |
-  | 40 | Financial planning |  |  |
-  | 41 | Financial advice |  |  |
-  | 42 | Custodian services |  |  |
-  | 43 | Registry services |  |  |
-  | 44 | Estate administration |  |  |
-  | 45 | Treasury functions (including services provided between related entities) |  |  |
-  | 46 | Issuer of securities to the public |  |  |
+  | 35 | Derivatives trading |  |  |
+  | 36 | Issuing derivatives, including derivatives or futures contracts, contracts for difference (CFDs), margin foreign exchange, forward foreign exchange contracts, and rolling spot contracts |  |  |
+  | 37 | Providing a brokers’ cash management account |  |  |
+  | 38 | Providing other brokering services |  |  |
+  | 39 | Funds management and administration of superannuation and KiwiSaver funds |  |  |
+  | 40 | Funds management and administration of retail and wholesale funds, including—<br>- (a) unit trusts, PIE, hedge funds, option funds, commodity funds, fund of funds, foreign unit trusts, group investment funds, collective investment schemes, and listed investment trusts:<br>- (b) property investment schemes, land investment products, property syndicates, forestry syndicates, listed property trusts, unlisted property trusts, and real estate investment trusts:<br>- (c) venture capital and private equity funds:<br>- (d) exchange traded funds (ETFs):<br>- (e) all other funds (list these types in the notes section in Part 6) |  |  |
+  | 41 | Discretionary investment management services (including class and personalised) |  |  |
+  | 42 | Financial advice or financial planning |  |  |
+  | 43 | Custodian services |  |  |
+  | 44 | Issuing debt securities (including investment grade bonds, below investment grade bonds, warrants, perpetual or subordinated debt, structured debt issues (such as collateralised debt obligations (CDOs) and mortgage backed securities), and capital guaranteed and capital protected investments) |  |  |
+  | 45 | Issuing equity securities (including ordinary and preference shares, and private equity) |  |  |
+  | 46 | Supervisory activities |  |  |
+  | 46A | Treasury functions (including services provided between related entities) |  |  |
+  | 46B | Operating a financial product market |  |  |
+  | 46C | Peer-to-peer lending services |  |  |
+  | 46D | Crowd funding services |  |  |
   |  | *Life insurance* |  |  |
   | 47 | Term life insurance |  |  |
   | 48 | Permanent (whole life, universal, limited-pay, endowment, accidental death) |  |  |
@@ -569,9 +579,9 @@ Answer **all** questions in this Part.
 
 - (7.1) Estimate the number of customers your reporting entity had a business relationship with during the year: \[*number*\]
 - (7.2) How many customers (question 7.1 above) are classified as politically exposed persons (**PEP**)? (Include your customers that are beneficially owned, controlled by, or for the benefit of a PEP.) \[*number*\]
-- (7.3) How many customers (question 7.1 above) are trusts or other vehicles for holding personal assets? \[*number*\]
+- (7.3) How many customers (question 7.1 above) are a trust or another vehicle for holding personal assets? \[*number*\]
 - (7.4) How many customers *(refer* question 7.1 above) are non-residents? \[*number*\]
-- (7.5) If customers are non-residents, estimate percentages as at the end of the year \[*%*\]:
+- (7.5) Estimate, as at the end of the reporting period, the percentages of the following types of customers:
 
   |  |  |  |
   | --- | --- | --- |
@@ -593,9 +603,9 @@ Answer **all** questions in this Part.
   |  | **Methods of acceptance** | **%** |
   | 1 | Face-to-face (over the counter, other than intermediaries) |  |
   | 2 | Non face-to-face (including electronic, telephone, post, and all other types of remote access—other than intermediaries) |  |
-  | 3 | Domestic intermediaries/agents/third-party referral (excluding employees acting as advisers working outside of main offices) |  |
-  | 4 | Overseas intermediaries/agents/third-party referral (excluding employees acting as advisers working outside of main offices) |  |
-  | 5 | Other |  |
+  | 3 | Domestic intermediaries/agents/third-party referral (exclude your reporting entity’s employees) |  |
+  | 4 | Overseas intermediaries/agents/third-party referral (exclude your reporting entity’s employees) |  |
+  | 5 | Other (list these other methods of acceptance in the notes section in Part 6) |  |
   |  | **Total** | 100 |
 
 ###### Part 4
@@ -635,13 +645,11 @@ Answer **all** questions from your relevant AML/CFT supervisor, which is —
 
 ###### 10 Questions from Financial Markets Authority
 
-- (10.1) Identify which sub-sector your reporting entity belongs to:
-
-  trustee corporation/futures dealer/collective investment scheme manager/broker/authorised financial adviser/issuer of securities\*
+- (10.1) Identify the sub-sector(s) that your reporting entity belongs to: issuer of securities/licensed supervisors/fund managers/brokers and custodians/financial advisers/derivative issuers/DIMS providers/peer-to-peer lenders/equity crowd funding service providers/other (specify in the notes section in Part 6)\*
 
   |  |
   | --- |
-  | \*Select one. |
+  | \*Select all that are relevant. |
 
 - (10.2) Refer to your previous answer to question 7.4 (“how many of your total customers are non-resident customers?”). List the top 5 countries (high to low in descending order) according to where the largest numbers of your non-resident customers are: \[*list*\]
 
@@ -743,7 +751,7 @@ Your notes here: \[*notes*\]
 
 I confirm that I have the authority to submit this report on behalf of the reporting entity. I have reviewed the answers and information and I confirm that I am satisfied that, to the best of my knowledge, after undertaking all reasonable inquiries, all answers are true and correct.
 
-**A reminder**: “A person commits an offence if, without reasonable excuse, the person provides information to an AML/CFT supervisor knowing that information to be false or misleading in any material respect”. (*See* [section 103](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140985) of the AML/CFT Act 2009.)
+**A reminder**: “A person commits an offence if, without reasonable excuse, the person provides information to an AML/CFT supervisor knowing that information to be false or misleading in any material respect”. (*See* [section 103](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140985) of the Act.)
 
 Date signed:
 
@@ -752,6 +760,35 @@ Signature:
 Full name:
 
 Position/Job title:
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(2)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(3)(a)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(3)(b)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(4)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(5)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(6)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(7)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(8)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(9)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(10)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(11)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(12)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(13)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(14)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(15)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(16)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(17)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(18)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(19)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(20)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(21)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(22)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(23)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+- Schedule 2 form: amended, on 15 July 2016, by [regulation 4(24)](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851408) of the Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016 (LI 2016/125).
+
+</details>
 
 <a id="DLM5314938"></a>
 
@@ -823,6 +860,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2016](../2016/125-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6851400) (LI 2016/125)
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Requirements and Compliance) Amendment Regulations 2014](../2014/324-anti-money-laundering-and-countering-financing-of-terrorism-requirements-and.md#DLM6287412) (LI 2014/324)
 
