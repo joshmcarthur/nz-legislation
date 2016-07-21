@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 21 July 2016
 
 **Assent:** 29 August 2006
 
@@ -48,7 +48,7 @@ This Act is the Coroners Act 2006.
 (1) The purpose of this Act is to help to prevent deaths and to promote justice through—
 
 - (a) investigations, and the identification of the causes and circumstances, of sudden or unexplained deaths, or deaths in special circumstances; and
-- (b) the making of specified recommendations or comments (as defined in [section 9](#DLM377069)) that, if drawn to public attention, may reduce the chances of the occurrence of other deaths in circumstances similar to those in which those deaths occurred.
+- (b) the making of recommendations or comments that, if drawn to public attention, may reduce the chances of further deaths occurring in circumstances similar to those in which the deaths occurred.
 
 (2) To help to achieve its purpose, this Act—
 
@@ -62,6 +62,12 @@ This Act is the Coroners Act 2006.
   2006-08-30
 
   [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1)(b): replaced, on 21 July 2016, by [section 4](../2016/29-coroners-amendment-act-2016.md#DLM6223419) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377064"></a>
 
@@ -87,10 +93,16 @@ This Act is the Coroners Act 2006.
   - (iii) when and where the person died; and
   - (iv) the causes of the death; and
   - (v) the circumstances of the death; and
-- (b) to make specified recommendations or comments (as defined in [section 9](#DLM377069)) that, in the coroner's opinion, may, if drawn to public attention, reduce the chances of the occurrence of other deaths in circumstances similar to those in which the death occurred; and
+- (b) to make recommendations or comments under [section 57A](#DLM6906441) that, in the coroner's opinion, may, if drawn to public attention, reduce the chances of the occurrence of other deaths in circumstances similar to those in which the death occurred; and
 - (c) to determine whether the public interest would be served by the death being investigated by other investigating authorities in the performance or exercise of their functions, powers, or duties, and to refer the death to them if satisfied that the public interest would be served by their investigating it in the performance or exercise of their functions, powers, or duties.
 
 (3) This section is only a general guide to a coroner's role.
+
+<details><summary>Amendment history</summary>
+
+- Section 4(2)(b): amended, on 21 July 2016, by [section 5](../2016/29-coroners-amendment-act-2016.md#DLM6223420) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377065"></a>
 
@@ -108,24 +120,29 @@ In performing or exercising a function, power, or duty, a coroner must have rega
 
 #### 7 Chief coroner's functions
 
-The chief coroner's main function is to help to ensure the integrity and effectiveness of the coronial system provided for by this Act, and, in order to carry out his or her main function, the chief coroner has the following additional functions:
+(1) The chief coroner's main function is to contribute to the integrity and effectiveness of the coronial system provided for by this Act by—
 
-- (a) to help to ensure coroners' investigations are conducted in an orderly and expeditious way by overseeing them, and by facilitating the provision and co-ordination of support services and of necessary or desirable cultural, legal, medical, or other specialist advice:
-- (b) to advise the responsible department on, and help it to make arrangements to meet, coroners' needs for information and for initial and continuing professional education and training:
-- (c) to designate coroners (and replacement designated coroners) to receive reports of, and perform every other part of the coroner's role in relation to, deaths in a particular area or that fall into another specified class:
-- (d) to maintain a list of names of pathologists who are willing to perform post-mortems:
-- (e) to designate other coroners to conduct inquiries where there is some good reason why the coroners to whom the deaths have been reported should not conduct them:
-- (f) to authorise coroners to open and conduct inquiries or further inquiries required by orders under [sections 95 to 97](#DLM377840), and to serve those orders on those coroners:
-- (g) to advise the Minister on the numbers and locations of relief coroners, and to authorise them to act in the place of, or help, coroners:
-- (h) to help to inform and achieve consistency in coronial decision-making and other coronial conduct by issuing practice notes:
-- (i) to set up and maintain a register, open for public inspection at all reasonable times, of summaries of coroners' specified recommendations or comments (as defined in [section 9](#DLM377069)):
-- (j) to perform the functions of a Head of Bench under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) in relation to the exercise by coroners (except for those who are District Court Judges) of the judicial authority conferred on them by this Act:
-- (k) to provide coroners and others with general information and advice to help planning and preparation for—
-  - (i) an emergency (as defined in the [Civil Defence Emergency Management Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/33-civil-defence-emergency-management-act-2002.md)); and
-  - (ii) response and recovery in the event of an emergency (as so defined):
-- (l) to help to avoid unnecessary duplication and expedite investigation of deaths by liaison, and encouragement of co-ordination (for example, through development of protocols), with other investigating authorities and other official bodies or statutory officers:
-- (m) to help, by education, publicity, and liaison with the public, to promote understanding of, and co-operation with, the coronial system provided for by this Act:
-- (n) any other additional function conferred or imposed by any other enactment.
+- (a) facilitating the orderly and efficient operation of the system; and
+- (b) overseeing coroners' investigations by—
+  - (i) managing the workloads of coroners; and
+  - (ii) issuing practice notes; and
+  - (iii) monitoring the operation of the system; and
+- (c) facilitating the provision to coroners of support services and cultural, legal, medical, or other specialist advice.
+
+(2) The chief coroner has the following additional functions (which support the chief coroner’s main function):
+
+- (a) to establish, and to help maintain, relationships between coroners and other persons carrying out functions or duties within the coronial system:
+- (b) to help to inform, and to achieve consistency in, coronial decision making and other coronial conduct (for example, by issuing practice notes):
+- (c) to perform the functions of a Head of Bench under the [Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004](../2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md#DLM293552) in relation to the exercise by coroners (except for those who are District Court Judges) of the judicial authority conferred on them by this Act:
+- (d) to help to avoid unnecessary duplication in investigations into deaths by liaising, and encouraging co-ordination (for example, through issuing practice notes or developing protocols), with other investigating authorities, official bodies, and statutory officers:
+- (e) to set up and maintain a register, which must be publicly available, of coroners' recommendations and comments (or summaries of those recommendations and comments) made after the commencement of the [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402):
+- (f) to carry out any other function or task conferred or imposed by this Act or any other enactment.
+
+<details><summary>Amendment history</summary>
+
+- Section 7: replaced, on 21 July 2016, by [section 6](../2016/29-coroners-amendment-act-2016.md#DLM6223421) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377068"></a>
 
@@ -174,22 +191,42 @@ In this Act, unless the context otherwise requires,—
 - (a) means any part of the body (whether separated from the body before, on, or after the death concerned); and so
 - (b) includes a part so received or removed that is an organ, limb, hand, foot, or digit
 
-**chief coroner** means the person appointed under [section 105](#DLM377856); and includes a person appointed as the acting chief coroner under [section 106](#DLM377857)
+**chief coroner** means the person appointed under [section 105](#DLM377856), and includes either of the following people while he or she is authorised to act for the chief coroner under [section 105A](#DLM6907534) or [106](#DLM377857):
+
+- (a) the deputy chief coroner:
+- (b) the acting chief coroner
 
 **coroner** has the meaning given to it by [section 10](#DLM377526)
 
 **craft** includes any aircraft, ship, boat, or other machine or vessel, used or capable of being used for the carriage or transportation of persons or goods, or both, by air or water or over or under water
 
-**death**, in relation to reporting to a member of the police or a coroner, includes the finding of a body
+**death**, in relation to reporting to a Police employee or a coroner, includes the finding of a body
 
-**death in official custody or care** means a death described in any of paragraphs (e) to (l) of [section 13(1)](#DLM377532) (deaths that must be reported under [section 14(2)](#DLM377533))
+**death in official custody or care** means the death of any of the following:
 
-**designated coroner**, in relation to a death,—
+- (a) a patient who is required to be detained in an institution pursuant to an order under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) of the Alcoholism and Drug Addiction Act 1966 (whether or not the death occurred in the institution):
+- (b) a child or young person who has been placed in a residence within the meaning of [section 2(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM147094) or [364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of the Children, Young Persons, and Their Families Act 1989 (whether or not the death occurred in the residence):
+- (c) a child or young person who—
+  - (i) is in the custody or care of an iwi social service, a cultural social service, a residential disability care operator, or the director of a child and family support service pursuant to [section 43](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150012), [78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069), [101](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150420), [102](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150423), [110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441), [139](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151023), [140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026), [141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029), [142](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151035), [234](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939), [238](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948), or [345](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154077) of the Children, Young Persons, and Their Families Act 1989; or
+  - (ii) is in the charge of any person or organisation pursuant to [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
+- (d) a patient within the meaning of [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992 (whether or not the death occurred in the hospital concerned):
+- (e) a care recipient or proposed care recipient within the meaning of [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003 (whether or not the death occurred in the facility concerned):
+- (f) a prisoner within the meaning of [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004 (whether or not the death occurred in the prison concerned):
+- (g) a person in the custody of the New Zealand Police:
+- (h) a person under the control of a security officer (as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004):
+- (i) a resident within the meaning of [section 3](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751022) of the Public Safety (Public Protection Orders) Act 2014
 
-- (a) means the coroner designated by the chief coroner under [section 133](#DLM377888) to receive reports of, and perform every other part of the coroner's role in relation to, all deaths in the area in which the death occurred or that fall into another specified class into which the death falls; and
-- (b) includes a replacement designated coroner designated by the chief coroner under [sections 16(2)(a)](#DLM377535) and [133](#DLM377888)
+**dentist** means a health practitioner who is, or is deemed to be, registered with the Dental Council established by [section 114(2)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of dentistry
+
+**designated coroner**, in relation to a death, means the coroner designated by the chief coroner under [section 133](#DLM377888) to receive reports of all deaths of that kind
 
 **doctor** means a health practitioner who is, or is deemed to be, registered with the Medical Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of medicine
+
+**expert** has the same meaning as in [section 4(1)](69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
+
+**expert evidence** has the same meaning as in [section 4(1)](69-evidence-act-2006.md#DLM393471) of the Evidence Act 2006
+
+**health practitioner** means a person who is or is deemed to be registered with an authority as a practitioner of a particular health profession under the [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311)
 
 **immediate family**, in relation to a dead person,—
 
@@ -205,6 +242,13 @@ In this Act, unless the context otherwise requires,—
 
 **inquiry** means an inquiry into a death opened and conducted by a coroner under [Part 3](#DLM377591); and includes any related inquest held by the coroner
 
+**interested party**, in relation to the death, or suspected death, of a person means—
+
+- (a) a person who is recognised under [section 22](#DLM377543) as a representative of the immediate family of the person who is, or is suspected to be, dead; and
+- (b) a member of the immediate family of the person who is, or is suspected to be, dead who has asked to be notified of matters, and has given the responsible coroner contact details for that purpose, because the member considers that the member’s interests are not represented by a representative recognised under [section 22](#DLM377543); and
+- (c) a person whose conduct is, in the view of the responsible coroner, likely to be called into question during the course of any inquiry in relation to the death or suspected death; and
+- (d) any other person or organisation that the responsible coroner considers has an interest in the death or suspected death (apart from any interest in common with the public)
+
 **investigation**, in relation to a death and a coroner, means every function, power, or duty the coroner may or must perform or exercise in relation to the death, including, without limitation, the coroner's functions, powers, or duties relating to—
 
 - (a) a post-mortem of the body concerned; and
@@ -213,9 +257,14 @@ In this Act, unless the context otherwise requires,—
 
 **irrecoverable** means impossible or impracticable to recover
 
-**listed pathologist** means a pathologist whose name appears on the list maintained by the chief coroner under [section 7(d)](#DLM377067)
+**Justice** has the same meaning as in [section 2](../1957/89-justices-of-the-peace-act-1957.md#DLM316197) of the Justices of the Peace Act 1957
 
 **marae** includes the area of land on which all buildings such as the wharenui (meeting house), the wharekai (dining room), ablution blocks, and any other associated buildings are situated
+
+**medical procedure**—
+
+- (a) means a medical, surgical, or dental treatment or operation, or any procedure of a similar kind; and
+- (b) includes the administration of a medicine (as defined in [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981) or an anaesthetic
 
 **Minister** means the Minister of the Crown who, under the authority of a warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
@@ -228,7 +277,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) the Commissioner as defined in [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/121-childrens-commissioner-act-2003.md) of the Children's Commissioner Act 2003:
 - (b) the Civil Aviation Authority of New Zealand established by [section 72A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990:
-- (c) the Corporation as defined in [section 39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100961) of the Injury Prevention, Rehabilitation, and Compensation Act 2001:
+- (c) the Corporation as defined in [section 39](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM100961) of the Accident Compensation Act 2001:
 - (d) the Director or a Deputy Director or a district inspector as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
 - (e) a district inspector as defined in [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
 - (f) the Health and Disability Commissioner appointed under [section 8](../1994/88-health-and-disability-commissioner-act-1994.md#DLM333898) of the Health and Disability Commissioner Act 1994:
@@ -242,10 +291,18 @@ In this Act, unless the context otherwise requires,—
 - (n) a Royal Commission, or a commission of inquiry appointed by an Order in Council made under the [Commissions of Inquiry Act 1908](../1908/25-commissions-of-inquiry-act-1908.md#DLM139130), or a commission of inquiry or board of inquiry or court of inquiry or committee of inquiry appointed, pursuant to, or by, any provision of an Act:
 - (o) an inquiry to which [section 6](../2013/60-inquiries-act-2013.md#DLM1566136) of the Inquiries Act 2013 applies
 
+**overseas death** means a death that occurs outside New Zealand other than a death on or from—
+
+- (a) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+- (b) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
+- (c) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990)
+
 **pathologist**—
 
 - (a) means a doctor who is competent to perform post-mortems because his or her scope of practice (as defined in [section 5(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203321) of the Health Practitioners Competence Assurance Act 2003) includes the branch of medicine of pathology; and
 - (b) in relation to a post-mortem directed under [section 31](#DLM377553), means the pathologist directed to perform the post-mortem; and includes another pathologist who, with a coroner's authorisation under [section 38(1)(b)](#DLM377561), is attending, participating in, and helping with, the post-mortem
+
+**pathologist’s report** means a report given by a pathologist to a coroner under [section 31(6)](#DLM377553)
 
 **post-mortem** means a post-mortem examination
 
@@ -253,14 +310,16 @@ In this Act, unless the context otherwise requires,—
 
 **Remuneration Authority** means the Authority established by [section 4(1)](../1977/110-higher-salaries-commission-act-1977.md#DLM15674) of the Remuneration Authority Act 1977
 
+**responsible coroner**, in relation to a death, means,—
+
+- (a) until a replacement coroner is appointed under [section 133A(2)](#DLM6907525), the coroner who is—
+  - (i) the designated coroner to whom the death is reported under [section 15(2)(a)](#DLM377534); or
+  - (ii) if the death is reported to another coroner under [section 15(2)(b)](#DLM377534), the responsible coroner appointed by the chief coroner under [section 133A(1](#DLM6907525)); and
+- (b) on and after the date on which the chief coroner appoints a replacement coroner under [section 133A(2)](#DLM6907525), the coroner who is the replacement coroner
+
 **responsible department** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
 
 **Secretary** means the chief executive of the responsible department
-
-**specified recommendations or comments** means, in relation to a death, recommendations or comments by the designated coroner on either or both of the following:
-
-- (a) the avoidance of circumstances similar to those in which the death occurred:
-- (b) the way in which any person should act in circumstances of that kind
 
 **vehicle** means a conveyance for use on land, whether or not it is also capable of being used on or over water.
 
@@ -269,11 +328,28 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 9 **body** paragraph (b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 9 **chief coroner**: replaced, on 21 July 2016, by [section 7(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **death**: amended, on 21 July 2016, by [section 7(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **death in official custody or care**: replaced, on 21 July 2016, by [section 7(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **dentist**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **designated coroner**: replaced, on 21 July 2016, by [section 7(4)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **expert**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **expert evidence**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **health practitioner**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **interested party**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **Justice**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **listed pathologist**: repealed, on 21 July 2016, by [section 7(7)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **medical procedure**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **other investigating authority** paragraph (c): amended, on 21 July 2016, by [section 7(5)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 9 **other investigating authority** paragraph (g): replaced, on 1 March 2016, by [section 447](../2014/32-food-act-2014.md#DLM2996621) of the Food Act 2014 (2014 No 32).
 - Section 9 **other investigating authority** paragraph (h): replaced, on 4 April 2016, by [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236) of the Health and Safety at Work Act 2015 (2015 No 70).
 - Section 9 **other investigating authority** paragraph (i): amended, on 1 August 2008, by [section 50(1)](../2008/47-land-transport-management-amendment-act-2008.md#DLM1313622) of the Land Transport Management Amendment Act 2008 (2008 No 47).
 - Section 9 **other investigating authority** paragraph (l): amended, on 29 November 2007, by [section 26](../2007/38-independent-police-conduct-authority-amendment-act-2007.md#DLM967974) of the Independent Police Conduct Authority Amendment Act 2007 (2007 No 38).
 - Section 9 **other investigating authority** paragraph (o): inserted, on 27 August 2013, by [section 39](../2013/60-inquiries-act-2013.md#DLM1566190) of the Inquiries Act 2013 (2013 No 60).
+- Section 9 **overseas death**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **pathologist’s report**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **responsible coroner**: inserted, on 21 July 2016, by [section 7(6)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 9 **specified recommendations or comments**: repealed, on 21 July 2016, by [section 7(7)](../2016/29-coroners-amendment-act-2016.md#DLM6223423) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -291,7 +367,7 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [section 105(2)](#DLM377856) (appointment of chief coroner):
 - (b) [section 106](#DLM377857) (acting chief coroner):
-- (c) [section 107](#DLM377858) (concurrent office or employment):
+- (c) *\[Repealed\]*
 - (d) [sections 105(5)](#DLM377856) and [110(4)](#DLM377862) (resignation as chief coroner but not as coroner):
 - (e) [section 112](#DLM377864) (resignation).
 
@@ -307,8 +383,15 @@ In this Act, unless the context otherwise requires,—
 
 - (a) [section 7](#DLM377067) (chief coroner's functions):
 - (b) [section 104](#DLM377853) (relief coroners):
-- (c) [section 107](#DLM377858) (concurrent office or employment):
+- (c) *\[Repealed\]*
 - (d) [section 109](#DLM377861) (maximum number of coroners).
+
+<details><summary>Amendment history</summary>
+
+- Section 10(2)(c): repealed, on 21 July 2016, by [section 8](../2016/29-coroners-amendment-act-2016.md#DLM6223451) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 10(4)(c): repealed, on 21 July 2016, by [section 8](../2016/29-coroners-amendment-act-2016.md#DLM6223451) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377528"></a>
 
@@ -324,6 +407,18 @@ This Act is subject to [section 19](../2004/59-visiting-forces-act-2004.md#DLM30
 
 This Act binds the Crown.
 
+<a id="DLM6907566"></a>
+
+#### 12A Transitional and savings provisions relating to amendments to this Act
+
+[Schedule 1](#DLM378304) contains transitional and savings provisions relating to amendments made to this Act that affect this Act’s other provisions (*see* [section 143A](#DLM6907455)).
+
+<details><summary>Amendment history</summary>
+
+- Section 12A: inserted, on 21 July 2016, by [section 9](../2016/29-coroners-amendment-act-2016.md#DLM6549808) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377530"></a>
 
 ## Part 2 Deaths to be reported and post-mortems
@@ -332,104 +427,99 @@ This Act binds the Crown.
 
 <a id="DLM377532"></a>
 
-#### 13 Deaths that must be reported under section 14(2)
+#### 13 Duty to report deaths
 
-(1) This section applies to the following deaths if, and only if, they are deaths to which subsection (2) applies:
+(1) A person who finds a body in New Zealand must report the finding to a Police employee as soon as practicable unless the person believes that the finding is already known to the New Zealand Police, or will be reported to a Police employee by another person.
 
-**Without known cause, suicide, or unnatural or violent**
+(2) A person who learns of a death of a kind described in [section 14](#DLM377533) must report that death to a Police employee as soon as practicable unless the person believes that the death is already known to the New Zealand Police, or will be reported to a Police employee by another person.
 
-- (a) every death that appears to have been without known cause, or suicide, or unnatural or violent:
+(3) Any person may, but is not required to, report an overseas death to a Police employee if—
 
-**For which no doctor's certificate given**
-
-- (b) every death in respect of which no doctor has given a doctor's certificate (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964):
-
-**During medical, surgical, or dental operation, treatment, etc**
-
-- (c) every death—
-  - (i) that occurred while the person concerned was undergoing a medical, surgical, dental, or similar operation or procedure; or
-  - (ii) that appears to have been the result of an operation or procedure of that kind; or
-  - (iii) that appears to have been the result of medical, surgical, dental, or similar treatment received by that person; or
-  - (iv) that occurred while that person was affected by an anaesthetic; or
-  - (v) that appears to have been the result of the administration to that person of an anaesthetic or a medicine (as defined in [section 3](../1981/118-medicines-act-1981.md#DLM54687) of the Medicines Act 1981):
-- (d) any death that occurred while the woman concerned was giving birth, or that appears to have been a result of that woman being pregnant or giving birth:
-
-**In official custody or care**
-
-- (e) the death of a patient required to be detained in an institution pursuant to an order under [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1966/97-alcoholism-and-drug-addiction-act-1966.md) of the Alcoholism and Drug Addiction Act 1966:
-- (f) the death of a child or young person the chief executive has, under [section 365](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154326) of the Children, Young Persons, and Their Families Act 1989, placed in a residence established under [section 364](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154320) of that Act:
-- (g) the death of a child or young person while that child or young person—
-  - (i) is in the custody or care of an Iwi Social Service or a Cultural Social Service, or the Director of a Child and Family Support Service, pursuant to [section 43](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150012) or [78](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150069) or [110](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM150441) or [139](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151023) or [140](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151026) or [141](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM151029) or [234](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152939) or [238](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM152948) or [345](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154077) of the Children, Young Persons, and Their Families Act 1989; or
-  - (ii) is in the charge of any person or organisation pursuant to [section 362](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154313) of that Act:
-- (h) the death of any patient as defined in [section 2(1)](../1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM262181) of the Mental Health (Compulsory Assessment and Treatment) Act 1992:
-- (i) the death of any proposed care recipient or care recipient as defined in [section 5(1)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM224587) of the Intellectual Disability (Compulsory Care and Rehabilitation) Act 2003:
-- (j) the death of a prisoner as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004:
-- (k) the death of a person in the custody of the New Zealand Police:
-- (l) the death of a person under the control of a security officer as defined in [section 3(1)](../2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004.
-
-(2) This subsection applies only to deaths that occurred in New Zealand or that are deaths on or from—
-
-- (a) an aircraft registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
-- (b) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
-- (c) an aircraft or ship of the Armed Forces (as defined in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the Armed Forces Discipline Act 1971).
-
-(3) Subsection (1)(e) and (f) and (h) to (j) apply to a death whether or not it occurred in the institution, residence, hospital, facility, or prison concerned.
-
-1988 No 111 [ss 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+- (a) the person is concerned that overseas authorities have not established the cause and circumstances of the death, or there is doubt about the accuracy of any conclusion reached by an overseas authority; and
+- (b) the body of the dead person is in New Zealand.
 
 <details><summary>Amendment history</summary>
 
-- Section 13(1)(b): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 13: replaced, on 21 July 2016, by [section 10](../2016/29-coroners-amendment-act-2016.md#DLM6223453) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
 <a id="DLM377533"></a>
 
-#### 14 Reporting of deaths to police
+#### 14 Deaths that must be reported under section 13(2)
 
-(1) A person who finds a body in New Zealand must report that finding to a member of the police as soon as practicable unless excused from doing so by subsection (3).
+(1) A death of a kind described in subsection (2) must be reported under [section 13(2)](#DLM377532) if the death occurred in New Zealand or on or from—
 
-(2) A person who learns of a death to which [section 13](#DLM377532) applies must report that death to a member of the police as soon as practicable unless excused from doing so by subsection (3).
+- (a) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+- (b) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
+- (c) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990).
 
-(3) A person is not required by subsection (1) or (2) to report a death if he or she believes that the death—
+(2) The kinds of deaths referred to in subsection (1) are—
 
-- (a) is already known to the New Zealand Police; or
-- (b) will be reported to a member of the police.
+- (a) a death that appears to have been without known cause, or self-inflicted, unnatural, or violent:
+- (b) a death—
+  - (i) that occurred during, or appears to have been the result of, a medical procedure; and
+  - (ii) that was medically unexpected:
+- (c) a death—
+  - (i) that occurred while the person concerned was affected by an anaesthetic; and
+  - (ii) that was medically unexpected:
+- (d) the death of a woman that occurred while the woman was giving birth, or that appears to have been a result of the woman being pregnant or giving birth:
+- (e) a death in official custody or care:
+- (f) a death in relation to which no doctor has given a doctor's certificate (as defined in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964).
 
-(4) Any person may report to a member of the police the death outside New Zealand of a person whose body is in New Zealand.
+(3) For the purposes of subsection (2)(b) and (c), a death is **medically unexpected** if it would not reasonably have been expected by a health practitioner who—
 
-1988 No 111 [s 5(1)–(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+- (a) was competent to carry out the procedure, or administer the anaesthetic, in question; and
+- (b) had knowledge of the dead person’s medical condition before the procedure began.
+
+<details><summary>Amendment history</summary>
+
+- Section 14: replaced, on 21 July 2016, by [section 10](../2016/29-coroners-amendment-act-2016.md#DLM6223453) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377534"></a>
 
-#### 15 Reporting of deaths to coroner by police
+#### 15 Reporting of deaths to coroner by Police
 
-(1) This subsection applies to a member of the police—
+(1) This subsection applies to a Police employee—
 
 - (a) who finds a body in New Zealand; or
-- (b) to whom a report of a death is made under [section 14](#DLM377533).
+- (b) to whom a report of a death is made under [section 13](#DLM377532).
 
-(2) A member of the police to whom subsection (1) applies must, unless excused from doing so by subsection (3), cause the death concerned to be reported immediately—
+(2) A Police employee to whom subsection (1) applies must, unless excused from doing so by subsection (3), cause the death concerned to be reported immediately—
 
-- (a) to the coroner designated under [section 133](#DLM377888) by the chief coroner to receive reports of, and perform every other part of the coroner's role in relation to, all deaths in the area in which the death occurred or that fall into another specified class into which the death falls; or
-- (b) if that coroner is unavailable, to another coroner.
+- (a) to the appropriate designated coroner; or
+- (b) if there is no designated coroner, or if that coroner is unavailable, to another coroner.
 
-(3) A member of the police is not required by subsection (2) to report a death if he or she believes that the death is already known to, or will be reported by another member of the police to, the coroner, or a coroner, to whom the death is required by that subsection to be reported.
+(3) A Police employee is not required by subsection (2) to cause a death to be reported if he or she believes that the death is already known to, or will be reported by another Police employee to, a coroner.
 
-1988 No 111 [s 5(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+(4) A coroner (other than the chief coroner) to whom a finding or death is reported under subsection (2)(b) must report it to the chief coroner as soon as practicable.
+
+<details><summary>Amendment history</summary>
+
+- Section 15: replaced, on 21 July 2016, by [section 11](../2016/29-coroners-amendment-act-2016.md#DLM6549811) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377535"></a>
 
-#### 16 Chief coroner to designate replacement designated coroner or report death to original designated coroner
+#### 16 Responsible coroner
 
-(1) A coroner who is not the chief coroner but to whom a finding or death is reported under [section 15(2)(b)](#DLM377534) must report it to the chief coroner as soon as practicable.
+(1) The responsible coroner must perform every part of the coroner's role in relation to a death.
 
-(2) As soon as practicable after a finding or death is reported to him or her under [section 15(2)(b)](#DLM377534) or subsection (1) of this section, the chief coroner must—
+(2) However, a duty coroner may from time to time perform or exercise a function, duty, or power on behalf of the responsible coroner.
 
-- (a) designate another coroner under [section 133](#DLM377888) as the designated coroner for the death concerned; and
-- (b) report that death to that coroner.
+(3) In this section, **duty coroner** means a coroner who is, for the time being, authorised by the chief coroner to perform or exercise any function, duty, or power that—
 
-(3) However, if the designated coroner referred to in [section 15(2)(a)](#DLM377534) has, since the report under section 15(2)(b), become available, then instead of acting under subsection (2) of this section the chief coroner may cause the death concerned to be reported under section 15(2)(a) to that designated coroner.
+- (a) would ordinarily be performed or exercised by a responsible coroner; but
+- (b) in the circumstances, is more appropriately performed or exercised by a coroner who is immediately available.
+
+<details><summary>Amendment history</summary>
+
+- Section 16: replaced, on 21 July 2016, by [section 12](../2016/29-coroners-amendment-act-2016.md#DLM6223458) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377536"></a>
 
@@ -438,37 +528,85 @@ This Act binds the Crown.
 (1) If a death has been reported to a coroner under [section 15](#DLM377534), the Commissioner of Police must cause to be made all investigations—
 
 - (a) necessary to help to achieve the purpose of this Act in relation to the death; or
-- (b) directed by the designated coroner.
+- (b) directed by the responsible coroner.
+
+(1A) In making a direction under subsection (1)(b), the responsible coroner must have regard to the principles set out in [section 8](../2008/72-policing-act-2008.md#DLM1102186) of the Policing Act 2008.
+
+(1B) If the Commissioner considers that a coroner’s direction under subsection (1)(b) is unreasonable or unnecessary, the Commissioner may refer the direction to the chief coroner.
+
+(1C) If a referral is made under subsection (1B), the Commissioner and the chief coroner must, by agreement, confirm, revoke, or vary the direction.
 
 (2) This section does not limit [section 115](#DLM377868).
 
 1988 No 111 [s 5(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 17(1)(b): amended, on 21 July 2016, by [section 13(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223460) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 17(1A): inserted, on 21 July 2016, by [section 13(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223460) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 17(1B): inserted, on 21 July 2016, by [section 13(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223460) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 17(1C): inserted, on 21 July 2016, by [section 13(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223460) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 ### Custody and removal of bodies
 
 <a id="DLM377538"></a>
 
-#### 18 When police have exclusive right to custody of body
+#### 18 When New Zealand Police has exclusive right to custody of body
 
-(1) The New Zealand Police has an exclusive right to custody of the body concerned—
+(1) The New Zealand Police has an exclusive right to custody of the body of a person—
 
-- (a) from the time when a member of the police first suspects on reasonable grounds that a death to which [section 13](#DLM377532) applies may have occurred; and
-- (b) until the death is reported to the designated coroner under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) and the designated coroner therefore has, under [section 19](#DLM377539), an exclusive right to custody of the body.
+- (a) from the time when a Police employee first suspects on reasonable grounds that a death to which [section 13(2)](#DLM377532) applies may have occurred; and
+- (b) until—
+  - (i) the death is reported to the designated coroner under [section 15(2)(a)](#DLM377534); or
+  - (ii) if the death is reported to another coroner under [section 15(2)(b)](#DLM377534), a responsible coroner has been appointed by the chief coroner under [section 133A(1)](#DLM6907525).
 
-(2) Despite subsection (1)(b), the New Zealand Police must ensure the death is reported to the designated coroner under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) as soon as practicable.
+(2) Despite subsection (1)(b), the New Zealand Police must ensure that the death is reported to the designated coroner, or another coroner, as soon as practicable.
 
-(3) Nothing in this section affects when that exclusive right can be and is exercised by or on behalf of the New Zealand Police, or prevents the New Zealand Police from exercising on behalf of the designated coroner his or her right under [section 19](#DLM377539).
+(3) Nothing in this section affects when the exclusive right can be and is exercised by or on behalf of the New Zealand Police, or prevents the New Zealand Police from exercising on behalf of the responsible coroner his or her right under [section 19](#DLM377539).
+
+<details><summary>Amendment history</summary>
+
+- Section 18: replaced, on 21 July 2016, by [section 14](../2016/29-coroners-amendment-act-2016.md#DLM6223461) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377539"></a>
 
-#### 19 When designated coroner has exclusive right to custody of body
+#### 19 When responsible coroner has exclusive right to custody of body
 
-(1) The designated coroner has an exclusive right to custody of the body concerned—
+The responsible coroner has an exclusive right to custody of the body of a person—
 
-- (a) from the time when a death has been reported to him or her under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535); and
-- (b) until he or she authorises the release of the body under [section 42](#DLM377576).
+- (a) from the time when—
+  - (i) the death of the person is reported to him or her (as the designated coroner) under [section 15(2)(a)](#DLM377534); or
+  - (ii) he or she is appointed as the responsible coroner in relation to the death under [section 133A](#DLM6907525); and
+- (b) until—
+  - (i) he or she authorises the release of the body under [section 42](#DLM377576); or
+  - (ii) another coroner is appointed as the responsible coroner in relation to the death under [section 133A(2) or (3)](#DLM6907525).
 
-(2) Nothing in this section affects when that exclusive right can be and is exercised by or on behalf of the designated coroner.
+<details><summary>Amendment history</summary>
+
+- Section 19: replaced, on 21 July 2016, by [section 15](../2016/29-coroners-amendment-act-2016.md#DLM6223463) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907578"></a>
+
+#### 19A Police responsible for co-ordinating extraction of body
+
+(1) This section applies to a body if—
+
+- (a) the responsible coroner has an exclusive right to custody of the body; and
+- (b) the body is in a location from which it can be extracted only with extraordinary effort or the use of special resources.
+
+(2) The New Zealand Police is responsible, on behalf of the coroner, for co-ordinating the extraction of the body from that location.
+
+<details><summary>Amendment history</summary>
+
+- Section 19A: inserted, on 21 July 2016, by [section 15](../2016/29-coroners-amendment-act-2016.md#DLM6223463) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377540"></a>
 
@@ -486,16 +624,48 @@ A coroner is not required to view any body.
 
 1988 No 111 [s 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+### Preliminary inspections
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 21 July 2016, by [section 16](../2016/29-coroners-amendment-act-2016.md#DLM6549814) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907518"></a>
+
+#### 21A Coroner may direct preliminary inspection
+
+(1) A coroner may direct a pathologist to perform a preliminary inspection of a body.
+
+(2) The purpose of a preliminary inspection is to enable the pathologist to advise the coroner about whether to direct a post-mortem under [section 31](#DLM377553).
+
+(3) The pathologist may use medical imaging as part of a preliminary inspection if access to medical imaging technology is readily available.
+
+(4) Nothing in this section limits the coroner’s power to direct a post-mortem under [section 31](#DLM377553).
+
+(5) In this section,—
+
+**medical imaging** includes, without limitation, X-ray, magnetic resonance imaging, tomography, and ultrasound
+
+**preliminary inspection** means an inspection of a body consisting of either or both of the following:
+
+- (a) an external visual examination:
+- (b) the use of medical imaging.
+
+<details><summary>Amendment history</summary>
+
+- Section 21A: inserted, on 21 July 2016, by [section 16](../2016/29-coroners-amendment-act-2016.md#DLM6549814) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 ### Interests of families and other relevant people or organisations
 
 <a id="DLM377543"></a>
 
 #### 22 Representative for liaison with immediate family
 
-(1) This section applies to—
-
-- (a) a death reported to a coroner under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) (the **death**); and
-- (b) the immediate family of the person who is, or of a person who is suspected to be, the dead person concerned (the **immediate family**).
+(1) *\[Repealed\]*
 
 (2) To facilitate effective liaison with the immediate family on the duties and processes required by law to be performed or followed in relation to the death, the coroner may, on a request by, or on behalf of, the immediate family, recognise and, after recognition, liaise mainly with, 1 or more representatives of the immediate family.
 
@@ -505,34 +675,52 @@ A coroner is not required to view any body.
 
 (5) Nothing in this section requires the performance or exercise of functions, powers, or duties in relation to the death to be delayed until a representative is recognised, or until his or her details are given to the coroner.
 
+<details><summary>Amendment history</summary>
+
+- Section 22(1): repealed, on 21 July 2016, by [section 17](../2016/29-coroners-amendment-act-2016.md#DLM6223465) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377544"></a>
 
-#### 23 Coroner must give family representative, immediate family, and certain others notice of significant matters
+#### 23 Coroner must give interested parties notice of significant matters
 
-(1) A coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) must take all reasonable steps to give the following notice, as soon as practicable, of significant matters in the carrying out of the duties and processes required by law to be performed or followed in relation to the death:
+(1) The responsible coroner must take all reasonable steps to give interested parties notice, as soon as practicable, of significant matters that relate to the carrying out of the duties and processes required by law to be performed or followed in relation to a death.
 
-- (a) any representatives recognised under [section 22](#DLM377543) of the immediate family of the person who is, or of a person who is suspected to be, the dead person concerned:
-- (b) every member of the immediate family of that person (being a member of that immediate family who has asked to be notified of matters under this section, and has given the coroner contact details for that purpose, because his or her interests are not represented by a representative recognised under [section 22](#DLM377543)):
-- (c) any other people or organisations the coroner considers have an interest in the death apart from any interest in common with the public, and whose contact details are available to the coroner.
+(2) A failure to comply with this section does not affect the validity of any action taken by or on behalf of the coroner.
 
-(2) A failure to comply with this section or [section 50(1)(b)](#DLM377584) (which relates to family, etc, being notified of the retention, and of the right to request the return, of retained body parts or bodily samples) does not affect the validity of any action taken by or on behalf of the coroner.
+1988 No 111 [s 11(1), (3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
-1988 No 111 [s 11(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+<details><summary>Amendment history</summary>
+
+- Section 23: replaced, on 21 July 2016, by [section 18](../2016/29-coroners-amendment-act-2016.md#DLM6223466) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377545"></a>
 
 #### 24 Significant matters referred to in section 23(1)
 
-The significant matters referred to in [section 23(1)](#DLM377544) include, without limitation:
+(1) The significant matters referred to in [section 23(1)](#DLM377544) include, without limitation,—
 
-- (a) for people specified in [section 23(1)(a) and (b)](#DLM377544) only, the right to object to a proposed post-mortem if, under [section 33](#DLM377555), specified family members have that right:
-- (b) a direction by the coroner that a post-mortem of the body concerned be performed:
-- (c) the coroner's reasons for directing that a post-mortem be performed:
-- (d) for people specified in [section 23(1)(a) and (b)](#DLM377544) only, the retention or proposed retention of a body part or bodily sample, under [section 48(2)(a) or (b)](#DLM377582) and for the purposes of the post-mortem (and, in particular, the matters in [section 50(2) and (3)](#DLM377584)):
-- (e) that a copy of the pathologist's report on a post-mortem can be obtained under [section 27](#DLM377548):
-- (f) the opening of an inquiry:
-- (g) the date, time, and place fixed for an inquest:
-- (h) the completion of an inquiry.
+- (a) a direction by the coroner that a post-mortem of the body concerned be performed; and
+- (b) the coroner's reasons for directing that a post-mortem be performed; and
+- (c) the fact that a copy of the pathologist's report on a post-mortem can be obtained under [section 27](#DLM377548) or [29](#DLM377550); and
+- (d) the opening of an inquiry; and
+- (e) the date, time, and place fixed for an inquest; and
+- (f) the completion of an inquiry.
+
+(2) For representatives recognised under [section 22](#DLM377543), and any member of the dead person's immediate family who has asked to be notified of matters and has provided contact details to the coroner, the significant matters also include—
+
+- (a) the right to object to a proposed post-mortem if, under [section 33](#DLM377555), immediate family members have that right; and
+- (b) the receipt or removal of a body part, or the taking of a bodily sample, under [section 47](#DLM377581); and
+- (c) the retention of a body part or bodily sample under [section 48(2)(a) or (b)](#DLM377582) (and, in particular, the matters in [section 50(4)](#DLM377584)).
+
+<details><summary>Amendment history</summary>
+
+- Section 24: replaced, on 21 July 2016, by [section 18](../2016/29-coroners-amendment-act-2016.md#DLM6223466) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377546"></a>
 
@@ -540,9 +728,8 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 
 (1) This section applies to a body if—
 
-- (a) a death has been reported to a coroner under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535); and
-- (b) the coroner's exclusive right to custody of the body, under [section 19](#DLM377539), is being exercised by him or her or on his or her behalf; and
-- (c) 1 or more people to whom subsection (2) applies wish to view, touch, or remain with or near the body.
+- (a) the responsible coroner's exclusive right to custody of the body, under [section 19](#DLM377539), is being exercised by the responsible coroner or on the responsible coroner’s behalf; and
+- (b) 1 or more people to whom subsection (2) applies wish to view, touch, or remain with or near the body.
 
 (2) This subsection applies to the following people:
 
@@ -554,6 +741,12 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 
 - (a) if authorised to do so by the coroner; and
 - (b) in accordance with any conditions the coroner imposes.
+
+<details><summary>Amendment history</summary>
+
+- Section 25(1): replaced, on 21 July 2016, by [section 19](../2016/29-coroners-amendment-act-2016.md#DLM6223469) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377547"></a>
 
@@ -579,16 +772,26 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 
 #### 27 Family may request pathologist's report on post-mortem
 
-(1) The coroner must (without charge) give the member of the person's family a copy of the report if—
+(1) The coroner must (without charge) give a member of a dead person's immediate family a copy of the pathologist's report if—
 
 - (a) a coroner has, under [section 31](#DLM377553), directed a pathologist to perform a post-mortem of a person's body; and
 - (b) the coroner has possession of the pathologist's report on the post-mortem; and
-- (c) a member of the person's family asks the coroner, after the completion of the post-mortem, for a copy of the report; and
+- (c) that family member has asked for a copy of the report; and
 - (d) the copy of the report is not, and does not (because of alterations or deletions) contain in legible form, information that the coroner has been asked by the New Zealand Police to withhold in order to avoid prejudicing the prevention, detection, investigation, prosecution, and punishment of criminal offences relating to the death concerned or its circumstances.
+
+(1A) The coroner may, at the request of a member of the dead person's immediate family, authorise a pathologist to contact the family to explain, or answer questions in relation to, the pathologist's report.
 
 (2) A copy of the report (whether it is, or contains, information withheld under subsection (1)(d), or not) may be requested, and made available, in accordance with [section 29](#DLM377550).
 
 1988 No 111 [s 11(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 27(1): amended, on 21 July 2016, by [section 20(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223470) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 27(1)(c): replaced, on 21 July 2016, by [section 20(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223470) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 27(1A): inserted, on 21 July 2016, by [section 20(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223470) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377549"></a>
 
@@ -601,7 +804,7 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 - (c) a certificate under [section 93](#DLM377837) of a coroner's interim findings in relation to a death (which includes a written statement of the reasons for those findings); or
 - (d) a certificate under [section 94](#DLM377838) of a coroner's findings in relation to a death (which includes a written statement of the reasons for those findings).
 
-(2) A copy may be obtained under subsection (1) despite a prohibition under [section 74](#DLM377816) (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings), but nothing in this section permits a person to make public any information in contravention of [section 71](#DLM377809) (which relates to restrictions on the making public of details of self-inflicted deaths).
+(2) A copy may be obtained under subsection (1) despite a prohibition under [section 74](#DLM377816) (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings), but nothing in this section permits a person to make public any information in contravention of [section 71](#DLM377809) or [74](#DLM377816).
 
 (3) Subsections (1) and (2) apply to the following certificates and notices given to the Secretary under the [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) (but, for the purposes of this subsection, the references in subsection (2) to [sections 74](#DLM377816) and [71](#DLM377809) must be read as references to [sections 25(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) and [29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) of that Act respectively):
 
@@ -610,6 +813,12 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 - (c) a certificate under [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) of that Act of a coroner's findings in relation to a death.
 
 1988 No 111 [s 44(1), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 28(2): amended, on 21 July 2016, by [section 21](../2016/29-coroners-amendment-act-2016.md#DLM6549821) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377550"></a>
 
@@ -667,9 +876,14 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 - (a) for the purpose of enabling the coroner to decide whether to open an inquiry into the death concerned; or
 - (b) if the coroner is to open, or has opened and not completed, an inquiry into the death concerned.
 
+(1A) Where more than 1 death appears to have occurred as a result of a single event or a series of related events, a coroner—
+
+- (a) may direct 1 or more pathologists to perform post-mortems of any or all of the bodies (whether found before or after the direction is made) of people whose deaths appear to be a result of that event or series of events; and
+- (b) may direct 1 or more dentists to attend any or all of those post-mortems.
+
 (2) If a coroner proposes to direct a post-mortem under this section, [section 33](#DLM377555) (right in some cases to object to post-mortem) may apply to that post-mortem and [section 34(1)(d)](#DLM377556) (procedure for objections under section 33) may prohibit the coroner from directing that the post-mortem be performed.
 
-(3) The pathologist must be a listed pathologist.
+(3) *\[Repealed\]*
 
 (4) The pathologist must not be a doctor who, to the coroner's knowledge, was a doctor who attended the person concerned immediately before death.
 
@@ -678,6 +892,13 @@ The significant matters referred to in [section 23(1)](#DLM377544) include, with
 (6) As soon as practicable after completing the post-mortem, the pathologist must give the coroner a written report on the results of the post-mortem.
 
 1988 No 111 [s 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 31(1A): inserted, on 21 July 2016, by [section 22(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223471) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 31(3): repealed, on 21 July 2016, by [section 22(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223471) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377554"></a>
 
@@ -760,12 +981,21 @@ In deciding whether to direct a post-mortem under [section 31](#DLM377553), a co
 
 #### 36 Nature of post-mortem
 
-(1) A post-mortem directed under [section 31](#DLM377553) is a full internal and external examination of the body unless the coroner, in the relevant direction under section 31, requires only a lesser examination.
+(1) A pathologist who is directed under [section 31](#DLM377553) to carry out a post-mortem must carry out a full internal and external examination of the body unless the coroner, in the relevant direction under section 31, requires only a lesser examination (in which case the pathologist must comply with the direction).
+
+(1A) The pathologist may otherwise carry out the post-mortem as he or she thinks fit.
 
 (2) Before requiring only a lesser examination in the relevant direction under [section 31](#DLM377553), the coroner must—
 
 - (a) consult the New Zealand Police about any evidential matters that may make a full internal and external examination of the body necessary or desirable; and
 - (b) consult the pathologist whom the coroner proposes to direct to perform in the examination about whether the lesser examination proposed would or may limit that pathologist's ability to determine the cause of death.
+
+<details><summary>Amendment history</summary>
+
+- Section 36(1): replaced, on 21 July 2016, by [section 23](../2016/29-coroners-amendment-act-2016.md#DLM6223472) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 36(1A): inserted, on 21 July 2016, by [section 23](../2016/29-coroners-amendment-act-2016.md#DLM6223472) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377560"></a>
 
@@ -795,12 +1025,20 @@ In deciding whether to direct a post-mortem under [section 31](#DLM377553), a co
 - (d) a doctor, nurse, or funeral director attending as the representative of the family of the person who is, or of a person who is suspected to be, the dead person concerned, if authorised to attend by a coroner on an application for the purpose by or on behalf of that family:
 - (e) a doctor attending as the representative of a person (**A**) who has been, or may be, charged with a criminal offence relating to the death concerned or its circumstances, if authorised to attend by a coroner on an application for the purpose by or on behalf of A:
 - (f) any other doctor, or person training to be a doctor, if authorised to attend (for training purposes, or for any other purposes specified) by a coroner on an application for the purpose by or on behalf of the pathologist directed to perform the post-mortem:
-- (g) a member of the police:
+- (fa) a dentist, if authorised to attend by a coroner:
+- (g) a Police employee:
 - (h) any other person, if authorised to attend by a coroner.
 
 (2) No doctor, nurse, or funeral director is responsible for the conduct of, or may participate in otherwise than by observing, a post-mortem just because he or she attends the post-mortem as a representative in accordance with subsection (1)(d) or (e).
 
 1988 No 111 [s 10(1), (3)–(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 38(1)(fa): inserted, on 21 July 2016, by [section 24(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223473) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 38(1)(g): replaced, on 21 July 2016, by [section 24(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223473) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377562"></a>
 
@@ -808,28 +1046,36 @@ In deciding whether to direct a post-mortem under [section 31](#DLM377553), a co
 
 In [section 38](#DLM377561) and this section,—
 
-**funeral director** means a person—
-
-- (a) with a national qualification in funeral directing or embalming or both; or
-- (b) recognised as a funeral director by a body of persons whose business is, or includes, disposing of bodies
-
-**national qualification** means a qualification registered on the National Qualifications Framework
-
-**National Qualifications Framework** means the framework for national qualifications in secondary schools and in post-school education and training developed by the Qualifications Authority under [section 253(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989
+**funeral director** has the meaning given in [section 2(1)](../1964/75-burial-and-cremation-act-1964.md#DLM355084) of the Burial and Cremation Act 1964
 
 **nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
 
-**Qualifications Authority** means the New Zealand Qualifications Authority established by [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989.
-
 2000 No 94 [s 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/94-modern-apprenticeship-training-act-2000.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 39 **funeral director**: replaced, on 21 July 2016, by [section 25(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549822) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 39 **national qualification**: repealed, on 21 July 2016, by [section 25(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549822) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 39 **National Qualifications Framework**: repealed, on 21 July 2016, by [section 25(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549822) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 39 **Qualifications Authority**: repealed, on 21 July 2016, by [section 25(2)](../2016/29-coroners-amendment-act-2016.md#DLM6549822) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377573"></a>
 
 #### 40 Coroner may require person's doctor to report
 
-A coroner may, by written notice to a doctor who attended a person before death, require the doctor to give the coroner a written report (containing information specified in the notice) relating to the person.
+(1) A coroner may, by written notice to a doctor who attended a person before death, require the doctor to give the coroner a written report (containing information specified in the notice) relating to the person.
+
+(2) The information specified in a notice under subsection (1) may include, without limitation, the dead person’s health information (as defined in [section 22B](../1956/65-health-act-1956.md#DLM306584) of the Health Act 1956).
 
 1988 No 111 [s 10(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 40(2): inserted, on 21 July 2016, by [section 26](../2016/29-coroners-amendment-act-2016.md#DLM6549829) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377574"></a>
 
@@ -859,7 +1105,7 @@ A coroner may, by written notice to a doctor who attended a person before death,
 
 (6) The following sections apply to a post-mortem ordered to be directed to be performed under this section as if the Solicitor-General were a coroner who had directed the pathologist concerned to perform it:
 
-- (a) [section 23](#DLM377544) (coroner must give family representative, immediate family, and certain others notice of significant matters):
+- (a) [section 23](#DLM377544) (coroner must give interested parties notice of significant matters):
 - (b) [section 37](#DLM377560) (post-mortem may be performed early in some cases):
 - (c) [sections 38](#DLM377561) and [39](#DLM377562) (who may attend post-mortem):
 - (d) [section 40](#DLM377573) (coroner may require person's doctor to report):
@@ -867,13 +1113,19 @@ A coroner may, by written notice to a doctor who attended a person before death,
 
 1988 No 111 [s 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 41(6)(a): amended, on 21 July 2016, by [section 27](../2016/29-coroners-amendment-act-2016.md#DLM6223476) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 ### Release of bodies, and retention and return of body parts and bodily samples
 
 <a id="DLM377576"></a>
 
 #### 42 Release of bodies
 
-(1) A coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) must, if not prohibited from doing so by [section 43](#DLM377577) or [44](#DLM377578), authorise the release of the body concerned as soon as he or she is satisfied that it is no longer necessary to withhold it from family members.
+(1) The responsible coroner must, if not prohibited from doing so by [section 43](#DLM377577) or [44](#DLM377578), authorise the release of the body concerned as soon as he or she is satisfied that it is no longer necessary to withhold it from family members.
 
 (2) The coroner may, if not prohibited from doing so by [section 43](#DLM377577) or [44](#DLM377578), authorise the release of the body.
 
@@ -886,18 +1138,26 @@ A coroner may, by written notice to a doctor who attended a person before death,
 
 1988 No 111 [ss 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md), [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 42(1): amended, on 21 July 2016, by [section 28](../2016/29-coroners-amendment-act-2016.md#DLM6223477) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377577"></a>
 
 #### 43 Restriction on release if no post-mortem directed
 
-(1) A coroner who decides not to direct a pathologist to perform a post-mortem of a body under [section 31](#DLM377553) must not authorise its release under [section 42](#DLM377576) earlier than 24 hours after notifying a member of the police of the decision.
+(1) A coroner who decides not to direct a pathologist to perform a post-mortem of a body under [section 31](#DLM377553) must not authorise its release under [section 42](#DLM377576) earlier than 24 hours after notifying a constable of the decision.
 
-(2) Subsection (1) does not apply if a member of the police of the level of position of senior sergeant or above agrees to the coroner authorising the release of the body within the 24-hour period referred to in that subsection.
+(2) Subsection (1) does not apply if a constable of the level of position of senior sergeant or above agrees to the coroner authorising the release of the body within the 24-hour period referred to in that subsection.
 
 1988 No 111 [s 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
 <details><summary>Amendment history</summary>
 
+- Section 43(1): amended, on 21 July 2016, by [section 29](../2016/29-coroners-amendment-act-2016.md#DLM6549830) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 43(2): amended, on 21 July 2016, by [section 29](../2016/29-coroners-amendment-act-2016.md#DLM6549830) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 43(2): amended, on 1 October 2008, by [section 130(1)](../2008/72-policing-act-2008.md#DLM1102383) of the Policing Act 2008 (2008 No 72).
 
 </details>
@@ -924,12 +1184,19 @@ A coroner may authorise the release of a child under [section 42](#DLM377576) (a
 
 (1) This section applies to a body transported to another location in accordance with a coroner's direction, or for the purposes of a post-mortem directed under [section 31](#DLM377553).
 
-(2) The Commissioner of Police is responsible for—
+(2) The responsible department is responsible for—
 
 - (a) the costs of transporting the body back to its location when the direction was made or the post-mortem was directed; or
 - (b) the costs of transporting the body to another location if, or only to the extent that, those costs do not exceed the costs referred to in paragraph (a).
 
-(3) This section does not prevent the Commissioner of Police from meeting any other costs of transporting the body.
+(3) This section does not prevent the responsible department from meeting any other costs of transporting the body.
+
+<details><summary>Amendment history</summary>
+
+- Section 46(2): amended, on 21 July 2016, by [section 30](../2016/29-coroners-amendment-act-2016.md#DLM6223478) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 46(3): amended, on 21 July 2016, by [section 30](../2016/29-coroners-amendment-act-2016.md#DLM6223478) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377581"></a>
 
@@ -958,6 +1225,20 @@ A coroner may authorise the release of a child under [section 42](#DLM377576) (a
 - (b) the retention is, in the pathologist's opinion, necessary for the purposes of the post-mortem, and is authorised by the coroner in accordance with [section 49](#DLM377583); or
 - (c) the pathologist explained to the family members or other people to whom the body is to be released that the pathologist proposed to retain the part or sample for a specified purpose and none of those members or people objected to the pathologist's proposal.
 
+(3) The pathologist must notify the coroner if the pathologist retains, or intends to retain, a part or sample under subsection (2)(a).
+
+(4) In this section, **minute**, in relation to a body part or bodily sample, has the meaning given by the Secretary by notice in the *Gazette* (both printed and online versions).
+
+(5) A notice under subsection (4) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Section 48(3): inserted, on 21 July 2016, by [section 31](../2016/29-coroners-amendment-act-2016.md#DLM6223479) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 48(4): inserted, on 21 July 2016, by [section 31](../2016/29-coroners-amendment-act-2016.md#DLM6223479) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 48(5): inserted, on 21 July 2016, by [section 31](../2016/29-coroners-amendment-act-2016.md#DLM6223479) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377583"></a>
 
 #### 49 Coroner's authorisation under section 48(2)(b)
@@ -969,24 +1250,33 @@ A coroner may authorise the retention of a body part or bodily sample under [sec
 
 <a id="DLM377584"></a>
 
-#### 50 Coroner must notify family, etc, of retention, and of right to request return, of retained parts and samples
+#### 50 Coroner must notify immediate family of retention, and of right to request return, of parts and samples
 
-(1) If a part or sample has been, or is to be, retained under [section 48(2)(a) or (b)](#DLM377582) , the coroner must, on or before releasing the body,—
+(1) This section applies if, under [section 48(2)(a) or (b)](#DLM377582), a pathologist intends to retain, or has retained, a body part or bodily sample from a dead person’s body.
 
-- (a) notify the family members or other people to whom the body is or is to be released of the retention or proposed retention of the part or sample; and
-- (b) comply with [section 23](#DLM377544) (coroner must give family representative, immediate family, and certain others notice of significant matters) in relation to the retention or proposed retention of the part or sample.
+(2) A responsible coroner must, before the release of the body, give notice of the intention to retain a part or sample if, due to the nature of the part or sample, the coroner considers that it is appropriate to give notice before the body is released.
 
-(2) The notice required by subsection (1) of the retention or proposed retention of the part or sample must—
+(3) Unless the coroner has given notice under subsection (2), the coroner must, on or immediately after the release of the body, give notice that a part or sample has been retained.
 
-- (a) identify the part or sample that is to be, or has been, retained:
-- (b) explain the authority and reasons for the retention or proposed retention:
-- (c) indicate how long the pathologist expects the part or sample to need to be retained for those reasons:
-- (d) indicate (if known by the coroner) whether, and, if so, to what extent, the part or sample is likely to be destroyed in the course of being used for the purpose for which it is retained.
+(4) A notice under this section must be given to every representative of the immediate family recognised under [section 22](#DLM377543) and must—
 
-(3) That notice must also advise that the family members or other people to whom the body is or is to be released—
+- (a) identify in general terms the part or sample that the pathologist intends to retain, or has retained; and
+- (b) advise that detailed information about the part or sample is available on request; and
+- (c) explain the authority and reasons for the intention to retain, or for the retention of, the part or sample; and
+- (d) indicate how long the pathologist expects the part or sample will need to be retained for those reasons; and
+- (e) indicate (if known by the coroner) whether, and, if so, to what extent, the part or sample is likely to be destroyed in the course of being used for the purpose for which it is retained; and
+- (f) advise that members of the immediate family have the right to request the return of the part or sample (to the extent that the part or sample has not been destroyed); and
+- (g) indicate the date by which the return of any part or sample that has not been destroyed must be requested.
 
-- (a) have the right to request, under this section, the return (to the extent permitted by this Act) of the part or sample once it is no longer needed, and to the extent that it has not been destroyed in the course of use, for the purpose for which it is to be, or has been, retained; and
-- (b) may exercise that right at any time within 5 working days after having been advised of it.
+(5) In considering whether to request the return of a part or sample, members of the dead person's immediate family may, with the coroner's approval, contact the pathologist for further information about the part or sample (including information about how the part or sample has been dealt with and how it may be dealt with if it is not returned).
+
+(6) A failure to comply with this section does not affect the validity of any action taken by or on behalf of the coroner.
+
+<details><summary>Amendment history</summary>
+
+- Section 50: replaced, on 21 July 2016, by [section 32](../2016/29-coroners-amendment-act-2016.md#DLM6223481) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377585"></a>
 
@@ -1025,7 +1315,7 @@ In ascertaining whether the family members or other people to whom the body is t
 
 (1) A part or sample referred to in [section 53](#DLM377587) or [55](#DLM377589) may be retained, or may be returned subject to specified conditions (for example, conditions relating to the storage of the part or sample in a sealed container) if, in the pathologist's opinion, returning it, or returning it otherwise than subject to the specified conditions, would endanger the health or safety of the public or a member of the public.
 
-(2) No part or sample referred to in [sections 53](#DLM377587), [55](#DLM377589), or [56](#DLM377590) may be returned or disposed of under that section unless—
+(2) No part or sample referred to in [section 53](#DLM377587), [55](#DLM377589), or [56](#DLM377590) may be returned or disposed of under that section unless—
 
 - (a) the coroner has first confirmed in writing that the return or disposal (as the case requires) of the part or sample appears unlikely to prejudice the prevention, detection, investigation, prosecution, and punishment of criminal offences relating to the death concerned or its circumstances; and
 - (b) the return or disposal is otherwise lawful.
@@ -1036,13 +1326,22 @@ In ascertaining whether the family members or other people to whom the body is t
 
 (1) This section applies to a part or sample whose return is sought by a request under [section 50](#DLM377584) or [51](#DLM377585).
 
-(2) The part or sample must, to the extent that it has not been destroyed in the course of analysis conducted for the purpose for which it was retained, be returned to the makers of the request when the part or sample is no longer required for that purpose.
+(2) The part or sample must, to the extent that it has not been destroyed in the course of analysis conducted for the purpose for which it was retained, be returned to the makers of the request when—
+
+- (a) the coroner, having conducted and completed an inquiry into the death, completes and signs a certificate of findings in accordance with [section 94](#DLM377838); or
+- (b) the coroner notifies the Secretary, under [section 64](#DLM377800), of the coroner's decision not to open an inquiry.
 
 (3) However, the part or sample need not be returned, and may be used and disposed of under [section 56](#DLM377590), if the makers of the request cannot, after all reasonable efforts for the purpose have been made, be located.
 
 (4) Subsection (3) overrides subsection (2).
 
 (5) This section is subject to [section 54](#DLM377588).
+
+<details><summary>Amendment history</summary>
+
+- Section 55(2): replaced, on 21 July 2016, by [section 34](../2016/29-coroners-amendment-act-2016.md#DLM6223483) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377590"></a>
 
@@ -1087,11 +1386,59 @@ In ascertaining whether the family members or other people to whom the body is t
 - (d) the causes of the death; and
 - (e) the circumstances of the death.
 
-(3) The second purpose is to make specified recommendations or comments (as defined in [section 9](#DLM377069)) that, in the coroner's opinion, may, if drawn to public attention, reduce the chances of the occurrence of other deaths in circumstances similar to those in which the death occurred.
+(3) The second purpose is to make recommendations or comments (*see* [section 57A](#DLM6906441)).
 
 (4) The third purpose is to determine whether the public interest would be served by the death being investigated by other investigating authorities in the performance or exercise of their functions, powers, or duties, and to refer the death to them if satisfied that the public interest would be served by their investigating it in the performance or exercise of their functions, powers, or duties.
 
 1988 No 111 [s 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 57(3): replaced, on 21 July 2016, by [section 35](../2016/29-coroners-amendment-act-2016.md#DLM6223486) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6906441"></a>
+
+#### 57A Recommendations or comments by coroners
+
+(1) A responsible coroner may make recommendations or comments in the course of, or as part of the findings of, an inquiry into a death.
+
+(2) Recommendations or comments may be made only for the purpose of reducing the chances of further deaths occurring in circumstances similar to those in which the death occurred.
+
+(3) Recommendations or comments must—
+
+- (a) be clearly linked to the factors that contributed to the death to which the inquiry relates; and
+- (b) be based on evidence considered during the inquiry; and
+- (c) be accompanied by an explanation of how the recommendation or comment may, if drawn to public attention, reduce the chances of further deaths occurring in similar circumstances.
+
+<details><summary>Amendment history</summary>
+
+- Section 57A: inserted, on 21 July 2016, by [section 36](../2016/29-coroners-amendment-act-2016.md#DLM6223487) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907521"></a>
+
+#### 57B Coroner must consult certain persons or organisations on recommendations or comments
+
+(1) Before making a recommendation or comment under [section 57A](#DLM6906441), a coroner must—
+
+- (a) notify the following persons or organisations of the proposed recommendation or comment:
+  - (i) any experts from whom the coroner has received evidence under [section 76](#DLM377818); and
+  - (ii) any other expert who the coroner considers has an interest in the inquiry; and
+  - (iii) any persons or organisations to whom the recommendation or comment is directed; and
+- (b) give those persons or organisations 20 working days to comment on the proposed recommendation or comment.
+
+(2) The chief coroner must record any comments (or summaries of those comments) made by persons or organisations notified under subsection (1) in the register of recommendations and comments maintained under [section 7(2)(e)](#DLM377067).
+
+(3) To avoid doubt, the chief coroner may make the comments made by a person or organisation publicly available, via the register or otherwise, without the approval of that person or organisation.
+
+<details><summary>Amendment history</summary>
+
+- Section 57B: inserted, on 21 July 2016, by [section 36](../2016/29-coroners-amendment-act-2016.md#DLM6223487) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377594"></a>
 
@@ -1113,73 +1460,135 @@ In ascertaining whether the family members or other people to whom the body is t
 
 (4) Notifications, or opportunities to be heard, required to be given to a body corporate or unincorporated body must be given to an officer or other representative of the body who is, or appears to be, authorised by the body for the purpose.
 
-(5) This section overrides [section 57](#DLM377593) (purposes of inquiries), but is subject to [section 68](#DLM377805) (procedure if person charged with offence).
+(5) This section overrides [sections 57 to 57B](#DLM377593), but is subject to [section 68](#DLM377805) (procedure if person charged with offence).
 
 1988 No 111 [s 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 58(5): amended, on 21 July 2016, by [section 37](../2016/29-coroners-amendment-act-2016.md#DLM6223490) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377595"></a>
 
 #### 59 Jurisdiction of coroners to open inquiries
 
-A coroner to whom a death is reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) must not open an inquiry into it unless—
+(1) The responsible coroner in relation to a death may open an inquiry into the death if the death occurred, or is likely to have occurred, within the last 100 years and—
 
 - (a) the body of the person concerned is in New Zealand; or
-- (b) the coroner is satisfied that it is likely that the person concerned is dead, and that the person's body—
-  - (i) is destroyed, irrecoverable, or lost; but
-  - (ii) was in New Zealand immediately before it was destroyed, or became irrecoverable or lost; or
-- (c) the body of the person concerned is not in New Zealand, but—
-  - (i) the death occurred outside New Zealand on or from an aircraft or a ship; and
-  - (ii) the Solicitor-General has authorised the coroner to open an inquiry into the death.
+- (b) the coroner is satisfied that it is likely that the person concerned is dead and that—
+  - (i) the person's body is destroyed, irrecoverable, or lost; and
+  - (ii) the person was in New Zealand immediately before the person’s death; or
+- (c) the body of the person concerned is not in New Zealand, or is destroyed, irrecoverable, or lost, and—
+  - (i) the death occurred on or from—
+    - (A) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+    - (B) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
+    - (C) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990); or
+  - (ii) the death occurred outside New Zealand on or from an aircraft or a ship (other than an aircraft or ship referred to in subparagraph (i)) and the Solicitor-General has authorised the coroner to open an inquiry into the death.
 
-1988 No 111 [s 16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+(2) This section is subject to [section 59A](#DLM6906459), except that subsection (1)(c)(ii) overrides section 59A(1).
+
+<details><summary>Amendment history</summary>
+
+- Section 59: replaced, on 21 July 2016, by [section 38](../2016/29-coroners-amendment-act-2016.md#DLM6223491) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6906459"></a>
+
+#### 59A Limits on coroners’ jurisdiction to open inquiries
+
+(1) A coroner must not open an inquiry into an overseas death unless the coroner is reasonably satisfied that—
+
+- (a) overseas authorities have not established the cause and circumstances of the death, or there is doubt about the accuracy of any conclusion reached by an overseas authority; and
+- (b) an inquiry under this Act is likely to identify the cause and circumstances of the death.
+
+(2) A coroner must not open an inquiry into a death if the coroner is satisfied that the death—
+
+- (a) occurred while the dead person was a member of the Defence Force on operational service; and
+- (b) arose from hostilities in which the Defence Force or an allied force was engaged.
+
+(3) A coroner must adjourn an inquiry if, during the course of the inquiry, the coroner determines that the death to which the inquiry relates is likely to have occurred in the circumstances described in subsection (2).
+
+(4) Subsections (2) and (3) apply unless the Attorney-General directs the coroner to carry out an investigation, or to resume an inquiry, into the cause and circumstances of the death.
+
+(5) Before the Attorney-General directs a coroner to carry out an investigation, or to resume an inquiry, the Attorney-General must, without limitation, consider—
+
+- (a) whether the investigation or inquiry is likely to identify the cause and circumstances of the death; and
+- (b) whether the investigation or inquiry could reveal information that may prejudice the security or defence of New Zealand; and
+- (c) whether the investigation or inquiry is likely to examine military tactics; and
+- (d) whether a court of inquiry has been, or will be, assembled under [section 200A](../1971/53-armed-forces-discipline-act-1971.md#DLM2105123) of the Armed Forces Discipline Act 1971 for the purposes of collecting and recording evidence about the relevant death.
+
+(6) If the Attorney-General directs a coroner to carry out an investigation, or to resume an inquiry, the coroner may open or resume an inquiry, but its only purpose is to establish, so far as possible, the particulars specified in [section 4(2)(a)](#DLM377064).
+
+(7) In this section,—
+
+**allied force** and **Defence Force** have the meanings given in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990
+
+**operational service** means service as a member of the Defence Force—
+
+- (a) in a war or other armed conflict; or
+- (b) in a peacekeeping force; or
+- (c) in any other type of service declared by the Chief of Defence Force to be operational service for the purposes of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 59A: inserted, on 21 July 2016, by [section 38](../2016/29-coroners-amendment-act-2016.md#DLM6223491) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377596"></a>
 
 #### 60 Deaths into which inquiries must be opened
 
-(1) A coroner to whom a death is reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) must open and conduct an inquiry into it—
+(1) A responsible coroner must open and conduct an inquiry into a death if—
 
-- (a) if it appears to have been—
-  - (i) self-inflicted; or
-  - (ii) a death in official custody or care (as defined in [section 9](#DLM377069)); or
-- (b) if the coroner is not satisfied that the matters required by this Act to be established by an inquiry are already adequately disclosed in respect of the death by information arising from investigations or examinations the coroner has made or caused to be made.
+- (a) the death appears to have been self-inflicted; or
+- (b) the dead person appears to have been a person in official custody or care; or
+- (c) the coroner is not satisfied that the matters required by this Act to be established by an inquiry are already adequately disclosed in respect of the death by information arising from investigations or examinations the coroner has made or caused to be made.
 
-(2) This section is subject to [section 59](#DLM377595) (jurisdiction of coroners to open inquiries) and [section 61](#DLM377597) (deaths where coroner may decide not to open inquiries).
+(2) This section is subject to [sections 59](#DLM377595) and [59A](#DLM6906459).
 
-1988 No 111 [s 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+<details><summary>Amendment history</summary>
+
+- Section 60: replaced, on 21 July 2016, by [section 39](../2016/29-coroners-amendment-act-2016.md#DLM6223498) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377597"></a>
 
 #### 61 Deaths where coroner may decide not to open inquiries
 
-(1) The coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) may decide not to open an inquiry into it if satisfied that—
+<details><summary>Amendment history</summary>
 
-- (a) the death occurred outside New Zealand, or was caused by matters arising outside New Zealand; and
-- (b) an inquiry or investigation into it has been or will be conducted outside New Zealand.
+- Section 61: repealed, on 21 July 2016, by [section 40](../2016/29-coroners-amendment-act-2016.md#DLM6223500) of the Coroners Amendment Act 2016 (2016 No 29).
 
-(2) The coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) may decide not to open an inquiry into it if satisfied that the death occurred outside New Zealand, and otherwise than on or from—
+</details>
 
-- (a) an aircraft registered in New Zealand under the [Civil Aviation Act 1990](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md); or
-- (b) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
-- (c) an aircraft or ship of the Armed Forces (as defined in [section 2(1)](../1971/53-armed-forces-discipline-act-1971.md#DLM401069) of the Armed Forces Discipline Act 1971).
-
-(3) This section is subject to [sections 95 to 97](#DLM377840) (inquiries or further inquiries ordered by Solicitor-General or High Court).
-
-1988 No 111 [s 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+*\[Repealed\]*
 
 <a id="DLM377598"></a>
 
 #### 62 Other deaths
 
-(1) The coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) must decide whether or not to open and conduct an inquiry into it.
+(1) The responsible coroner must decide whether to open an inquiry into a death.
 
 (2) This section is subject to the following sections:
 
 - (a) [section 59](#DLM377595) (jurisdiction of coroners to open inquiries):
+- (ab) [section 59A](#DLM6906459) (limits on coroners’ jurisdiction to open inquiries):
 - (b) [section 60](#DLM377596) (deaths into which inquiries must be opened):
 - (c) [sections 95 to 97](#DLM377840) (inquiries or further inquiries ordered by Solicitor-General or High Court).
 
 1988 No 111 [s 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 62(1): replaced, on 21 July 2016, by [section 41(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549834) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 62(2)(ab): inserted, on 21 July 2016, by [section 41(2)](../2016/29-coroners-amendment-act-2016.md#DLM6549834) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377599"></a>
 
@@ -1207,9 +1616,15 @@ In deciding whether to open and conduct an inquiry, a coroner must have regard t
 (3) The prescribed form must also be accompanied by a written statement as to the identity of the person concerned and that—
 
 - (a) is signed by the person making it; and
-- (b) shows that the person's signature has been witnessed either by a member of the police or by a person (not being a member of the police) the coroner authorised to witness that signature.
+- (b) shows that the person's signature has been witnessed either by a constable or by a person (not being a constable) the coroner authorised to witness that signature.
 
 1988 No 111 [s 20(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 64(3)(b): amended, on 21 July 2016, by [section 42](../2016/29-coroners-amendment-act-2016.md#DLM6549835) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377801"></a>
 
@@ -1225,20 +1640,13 @@ In deciding whether to open and conduct an inquiry, a coroner must have regard t
 
 #### 66 Which coroner conducts inquiry
 
-(1) An inquiry the High Court or Solicitor-General orders to be opened under any of [sections 95 to 97](#DLM377840) is conducted by—
+<details><summary>Amendment history</summary>
 
-- (a) the coroner specified in the order under that section; or
-- (b) the coroner authorised by the chief coroner if the order concerned specifies that the inquiry is to be opened and conducted by a coroner authorised by the chief coroner.
+- Section 66: repealed, on 21 July 2016, by [section 43](../2016/29-coroners-amendment-act-2016.md#DLM6223501) of the Coroners Amendment Act 2016 (2016 No 29).
 
-(2) Every other inquiry is conducted by the coroner to whom the death concerned has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) (**coroner A**) unless under subsection (3) the chief coroner authorises a coroner other than coroner A to conduct the inquiry, in which case the other coroner conducts the inquiry instead of coroner A.
+</details>
 
-(3) The chief coroner may authorise a coroner other than coroner A to conduct an inquiry to which subsection (2) applies if the chief coroner is satisfied that—
-
-- (a) coroner A has a personal interest in the inquiry; or
-- (b) it is necessary or desirable that coroner A not conduct the inquiry because of his or her workload, or his or her expertise or lack of expertise in particular areas; or
-- (c) there is some other good reason why coroner A should not conduct the inquiry.
-
-1988 No 111 [s 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+*\[Repealed\]*
 
 <a id="DLM377804"></a>
 
@@ -1253,7 +1661,7 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 
 #### 68 Procedure if person charged with offence
 
-(1) This subsection applies to a coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) and who—
+(1) This subsection applies to a responsible coroner in relation to a death who—
 
 - (a) has been informed that some person has been, or may be, charged with a criminal offence relating to the death or its circumstances; and
 - (b) is satisfied that to open or (as the case requires) proceed with an inquiry might prejudice the person.
@@ -1279,6 +1687,7 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 
 <details><summary>Amendment history</summary>
 
+- Section 68(1): amended, on 21 July 2016, by [section 44](../2016/29-coroners-amendment-act-2016.md#DLM6223502) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 68(4): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 
 </details>
@@ -1287,7 +1696,7 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 
 #### 69 Procedure if some other investigation to be conducted
 
-(1) This subsection applies to a coroner to whom a death has been reported under [section 15(2)(a)](#DLM377534) or [section 16(2)(b)](#DLM377535) and who is satisfied that—
+(1) This subsection applies to a responsible coroner in relation to a death who is satisfied that—
 
 - (a) an investigation into the death or the circumstances in which it occurred is being or is likely to be conducted under some enactment other than this Act; and either
 - (b) the matters specified in [section 57(2)(a) to (e)](#DLM377593) (purposes of inquiries) are likely to be established in respect of the death by an investigation of that kind; or
@@ -1309,47 +1718,89 @@ A coroner who opens an inquiry under any of [sections 60](#DLM377596), [62](#DLM
 
 1988 No 111 [s 28(3), (5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
 
+<details><summary>Amendment history</summary>
+
+- Section 69(1): amended, on 21 July 2016, by [section 45](../2016/29-coroners-amendment-act-2016.md#DLM6223503) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377808"></a>
 
 #### 70 Coroner may decide not to open or resume postponed or adjourned inquiry
 
-(1) This subsection applies to an inquiry postponed or adjourned under either of the following sections:
+(1) This subsection applies to an inquiry that is postponed or adjourned under either of the following sections:
 
 - (a) [section 68](#DLM377805) (procedure if person charged with offence):
 - (b) [section 69](#DLM377807) (procedure if some other investigation to be conducted).
 
-(2) A coroner may decide not to open or resume an inquiry to which subsection (1) applies if satisfied that the matters specified in [section 57(2)(a) to (e)](#DLM377593) (purposes of inquiries) have been adequately established in respect of the death concerned in the course of the criminal proceedings or investigation concerned.
+(2) A coroner may decide, or the chief coroner may direct the coroner, not to open or resume an inquiry to which subsection (1) applies.
 
-(3) Subsection (2) applies whether or not the criminal proceedings are finally concluded (as defined in [section 68(6)](#DLM377805)) and overrides [section 60](#DLM377596) (deaths into which inquiries must be opened).
+(3) Before making a decision or a direction under subsection (2), the coroner or the chief coroner (as applicable) must be satisfied that the matters specified in [section 57(2)(a) to (e)](#DLM377593) have, in respect of the death concerned, been adequately established in the course of the relevant criminal proceedings or investigation.
 
-(4) A coroner who decides under subsection (2) not to open or resume an inquiry must give the Secretary written notice of the decision.
+(4) A coroner who decides, or who is directed, under subsection (2) not to open or resume an inquiry must give the Secretary written notice that the inquiry will not be opened or resumed.
 
-1988 No 111 [s 28(6), (7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+<details><summary>Amendment history</summary>
+
+- Section 70: replaced, on 21 July 2016, by [section 46](../2016/29-coroners-amendment-act-2016.md#DLM6223504) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377809"></a>
 
-#### 71 Restrictions on making public of details of self-inflicted deaths
+#### 71 Restrictions on making public details of self-inflicted deaths
 
-(1) No person may, without a coroner's authority, make public any particular relating to the manner in which a death occurred if—
+(1) This section applies in respect of a death if—
 
-- (a) the death occurred in New Zealand after the commencement of this section; and
-- (b) there is reasonable cause to believe the death was self-inflicted; and
-- (c) no inquiry into the death has been completed.
+- (a) the death occurred in New Zealand or on or from an aircraft or a ship specified in [section 14(1)](#DLM377533); and
+- (b) the death was self-inflicted or there is reasonable cause to suspect that the death was self-inflicted.
 
-(2) If a coroner has found a death to be self-inflicted, no person may, without a coroner's authority or permission under [section 72](#DLM377810), make public a particular of the death other than—
+(2) No person may, unless the person is granted an exemption under [section 71A](#DLM6906484) or has permission under [section 72](#DLM377810), make public—
 
-- (a) the name, address, and occupation of the person concerned; and
-- (b) the fact that the coroner has found the death to be self-inflicted.
+- (a) the method or any suspected method of the self-inflicted death; or
+- (b) any detail (for example, the place of death) that suggests the method or any suspected method of the self-inflicted death; or
+- (c) a description of the death as a suicide.
 
-(3) The only grounds on which a coroner may under this section authorise the making public of particulars of the death (other than those specified in subsection (2)(a) and (b)) are that the making public of particulars of that kind is unlikely to be detrimental to public safety.
+(3) Despite subsection (2)(c),—
 
-(4) In determining whether the grounds specified in subsection (3) are made out, a coroner must have regard to—
+- (a) a person may make public that the death is a suspected suicide; and
+- (b) a person may describe the death as a suicide if the coroner has completed a certificate of findings under [section 94](#DLM377838) stating that the death was a suicide.
 
-- (a) the characteristics of the person who is, or is suspected to be, the dead person concerned; and
-- (b) matters specified in any relevant practice notes issued under [section 132](#DLM377887) by the chief coroner; and
-- (c) any other matters the coroner considers relevant.
+<details><summary>Amendment history</summary>
 
-1988 No 111 [s 29(2), (3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+- Section 71: replaced, on 21 July 2016, by [section 46](../2016/29-coroners-amendment-act-2016.md#DLM6223504) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6906484"></a>
+
+#### 71A Chief coroner may grant exemption from restrictions in section 71
+
+(1) A person may apply to the chief coroner for an exemption from the restrictions (specified in [section 71(2)](#DLM377809)) applying to the publication of details of self-inflicted deaths.
+
+(2) On receiving an application under subsection (1), the chief coroner—
+
+- (a) must, so far as practicable, give priority to the consideration of the application; and
+- (b) may request advice from the suicide and media expert panel established under [section 116A](#DLM6907542); and
+- (c) may request further information from the applicant.
+
+(3) The chief coroner may grant an applicant an exemption from all or any of the restrictions in [section 71(2)](#DLM377809) only if the chief coroner is satisfied that—
+
+- (a) granting the exemption does not present an undue risk that other people will attempt to copy the behaviour of the dead person concerned; and
+- (b) any risk that people will attempt to copy the behaviour of the dead person concerned is outweighed by other considerations that make it desirable, in the public interest, to allow the publication of the details.
+
+(4) To ensure an application is dealt with promptly, the chief coroner may carry out any communications necessary for processing the application in person or by way of remote access (such as by telephone, video, or Internet link).
+
+(5) The chief coroner must keep a written record of—
+
+- (a) every application received under subsection (1); and
+- (b) whether the chief coroner granted an exemption to the applicant under subsection (3); and
+- (c) the reasons in each case for granting, or declining to grant, the exemption.
+
+<details><summary>Amendment history</summary>
+
+- Section 71A: inserted, on 21 July 2016, by [section 46](../2016/29-coroners-amendment-act-2016.md#DLM6223504) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377810"></a>
 
@@ -1400,11 +1851,11 @@ If satisfied that it is in the interests of justice, decency, public order, or p
 
 <a id="DLM377817"></a>
 
-#### 75 Review of coroner's decision as to making public of details, evidence, etc
+#### 75 Review of decisions relating to publication of details, evidence, etc
 
 (1) This subsection applies to a person affected by—
 
-- (a) a refusal to authorise the making public of particulars of a death under [section 71](#DLM377809); or
+- (a) a refusal by the chief coroner to grant an exemption under [section 71A](#DLM6906484) from a restriction applying to the publication of details of self-inflicted deaths; or
 - (b) a prohibition under [section 74](#DLM377816).
 
 (2) A person to whom subsection (1) applies may apply to a High Court Judge for a review of the refusal or prohibition.
@@ -1419,6 +1870,13 @@ If satisfied that it is in the interests of justice, decency, public order, or p
 (5) An authority may be issued under subsection (4)(a) unconditionally, or subject to conditions the Judge thinks fit.
 
 1988 No 111 [s 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 75 heading: replaced, on 21 July 2016, by [section 47(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223508) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 75(1)(a): replaced, on 21 July 2016, by [section 47(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223508) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377818"></a>
 
@@ -1439,16 +1897,23 @@ If satisfied that it is in the interests of justice, decency, public order, or p
 
 #### 77 Hearings on papers and chambers findings
 
-(1) This subsection applies to a coroner who is satisfied that no person who, under [section 76](#DLM377818), is a person from whom evidence is generally to be heard for the purposes of an inquiry wishes to give evidence in person for the purposes of the inquiry.
+(1) A coroner may, instead of holding an inquest, hold a hearing on the papers and make chambers findings if the coroner—
 
-(2) A coroner to whom subsection (1) applies may, instead of holding an inquest, hold a hearing on the papers and make chambers findings if the coroner—
+- (a) gives notice to the persons specified in subsection (2) of the coroner's proposal to hold a hearing on the papers and make chambers findings; and
+- (b) has not, at the end of the period stated in the notice (which must be a period that the coroner considers reasonable in the circumstances), received any notification of an intention to give evidence, or cross-examine witnesses, in person.
 
-- (a) gives notice under [section 81](#DLM377824) (date, etc, and notice of inquest) of the coroner's proposal to hold a hearing on the papers and make chambers findings, as if that proposal were an inquest; and
-- (b) has, at or after the end of the period referred to in subsection (3), received no notification of an intention to give evidence in person from a person who, under [section 76](#DLM377818), is a person from whom evidence is generally to be heard for the purposes of an inquiry.
+(2) The persons to whom the coroner must give notice under subsection (1)(a) are—
 
-(3) The notice given under subsection (2)(a) must state the period (which must be a period that the coroner considers reasonable in the circumstances) within which a person to whom the notice is to be given may notify the coroner of an intention to give evidence in person.
+- (a) those persons who, under [section 76](#DLM377818), are persons from whom evidence is generally to be heard for the purposes of an inquiry; and
+- (b) those persons who, under [section 89](#DLM377832), are entitled to cross-examine witnesses at an inquest.
 
-(4) A coroner who has given notice under subsection (2)(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (2)(b).
+(3) A coroner who has given notice under subsection (1)(a) must hold an inquest instead of holding a hearing on the papers and making chambers findings if he or she receives a notification of the kind referred to in subsection (1)(b).
+
+<details><summary>Amendment history</summary>
+
+- Section 77: replaced, on 21 July 2016, by [section 48](../2016/29-coroners-amendment-act-2016.md#DLM6223509) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377820"></a>
 
@@ -1480,21 +1945,33 @@ The following have the same privileges and immunities as witnesses and counsel i
 
 #### 80 Decision to hold inquest
 
-A coroner conducting an inquiry into a death—
+(1) A coroner conducting an inquiry into a death must decide whether to hold an inquest for the purposes of the inquiry.
 
-- (a) must decide to hold an inquest for the purposes of the inquiry if the death appears to have been a death in official custody or care (as defined in [section 9](#DLM377069)); and
-- (b) may decide to hold an inquest for the purposes of the inquiry if the death does not appear to have been a death in official custody or care (as so defined).
+(2) Without limiting subsection (1), a coroner deciding whether to hold an inquest into a death must consider whether either, or both, of the following applies:
+
+- (a) the death was a death in official custody or care and the death would not reasonably have been expected by a doctor who had access to the person’s health information (as defined in [section 22B](../1956/65-health-act-1956.md#DLM306584) of the Health Act 1956):
+- (b) an inquest would assist the inquiry into the death by providing an opportunity for persons who have not been involved in the inquiry to—
+  - (i) scrutinise evidence considered by the coroner as part of the inquiry; or
+  - (ii) offer new evidence in respect of the death.
+
+(3) A coroner who decides under this section not to hold an inquest must comply with [section 77](#DLM377819).
+
+<details><summary>Amendment history</summary>
+
+- Section 80: replaced, on 21 July 2016, by [section 49](../2016/29-coroners-amendment-act-2016.md#DLM6223511) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377824"></a>
 
 #### 81 Date, etc, and notice of inquest
 
-(1) A coroner who decides to hold an inquest for the purposes of an inquiry must fix a date, time, and place for the inquest, and must—
+(1) A coroner who decides to hold an inquest for the purposes of an inquiry must—
 
-- (a) comply with [section 23](#DLM377544) (coroner must give family representative, immediate family, and certain others notice of significant matters) in relation to the date, time, and place fixed for the inquest and at least 10 working days before the date fixed; and
-- (b) give notice, at least 10 working days before the date fixed, of the date, time, and place fixed for the inquest to every person (not being a person to be notified under [section 23](#DLM377544)) who has a sufficient interest in the subject or outcome of the inquiry concerned.
+- (a) fix a date, time, and place for the inquest; and
+- (b) comply with [section 23](#DLM377544) (coroner must give interested parties notice of significant matters) in relation to the date, time, and place fixed for the inquest at least 10 working days before that date.
 
-(2) A coroner who becomes aware before or during the inquest that the people who have a sufficient interest in the inquiry concerned include a person who was not given notice under subsection (1) must—
+(2) A coroner who becomes aware before or during the inquest that an interested party was not given notice under subsection (1) must—
 
 - (a) adjourn the inquiry so as to permit the person to prepare for, and attend, the inquest; and
 - (b) fix a new date, time, and place for the inquest; and
@@ -1502,7 +1979,8 @@ A coroner conducting an inquiry into a death—
 
 (3) In fixing under this section the place for an inquest, the coroner must have regard to the location (if known) where the death concerned appears to have occurred, and to the locations of the residences or principal places of business of all persons who the coroner knows—
 
-- (a) are members of the family of the person who is, or is suspected to be, the dead person concerned; or
+- (a) are members of the immediate family of the person who is, or is suspected to be, the dead person concerned; or
+- (ab) are likely to have their conduct called into question if an inquiry is opened in relation to the death; or
 - (b) have a sufficient interest in the subject or outcome of the inquiry concerned; or
 - (c) will or may give evidence, or cross-examine witnesses giving evidence, at the inquest; or
 - (d) may be required to be heard, in accordance with [section 58(2) or (3)](#DLM377594), in relation to a proposed adverse comment by the coroner in the course, or as part of the findings, of the inquiry concerned.
@@ -1512,6 +1990,15 @@ A coroner conducting an inquiry into a death—
 (5) Subsection (4) does not limit or affect [sections 95 to 97](#DLM377840) (inquiries or further inquiries ordered by Solicitor-General or High Court).
 
 1988 No 111 [s 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 81(1): replaced, on 21 July 2016, by [section 50(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223513) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 81(2): amended, on 21 July 2016, by [section 50(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223513) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 81(3)(a): amended, on 21 July 2016, by [section 50(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223513) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 81(3)(ab): inserted, on 21 July 2016, by [section 50(4)](../2016/29-coroners-amendment-act-2016.md#DLM6223513) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377825"></a>
 
@@ -1591,14 +2078,17 @@ A person who gives evidence at an inquest—
 
 #### 89 Others who may cross-examine at inquest
 
-(1) The following people may, personally or by counsel, attend an inquest and cross-examine witnesses:
-
-- (a) any person to be given notice under [section 23](#DLM377544) (coroner must give family representative, immediate family, and certain others notice of significant matters); and
-- (b) any person notified of the date, time, and place of the inquest under [section 81(1)(b)](#DLM377824) (either alone, or as applied by section 81(2)(c)).
+(1) Any interested party may, personally or by counsel, cross-examine witnesses at an inquest.
 
 (2) This section is subject to [sections 86](#DLM377829) and [87](#DLM377830), and does not affect the coroner's powers to regulate the procedure of, or maintain order at, the inquest.
 
 1988 No 111 [s 26(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 89(1): replaced, on 21 July 2016, by [section 51](../2016/29-coroners-amendment-act-2016.md#DLM6223514) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377833"></a>
 
@@ -1644,16 +2134,23 @@ A person who gives evidence at an inquest—
 
 #### 92 Body must be viewed before certain inquiries concluded
 
-(1) No coroner may issue a certificate of interim findings, or conclude an inquiry, unless satisfied the body concerned—
+(1) No coroner may issue a certificate of interim findings, or conclude an inquiry, unless satisfied that the body of the person concerned—
 
 - (a) has been viewed in New Zealand; or
-- (b) is destroyed, irrecoverable, or lost, but was in New Zealand immediately before it—
-  - (i) was destroyed; or
-  - (ii) became irrecoverable or lost.
+- (b) is destroyed, irrecoverable, or lost, and—
+  - (i) the person was in New Zealand immediately before the body was destroyed or became irrecoverable or lost; or
+  - (ii) the death occurred on or from—
+    - (A) a New Zealand registered aircraft (as defined in [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); or
+    - (B) a New Zealand ship (as defined in [section 2(1)](../1994/104-maritime-transport-act-1994.md#DLM334667) of the Maritime Transport Act 1994); or
+    - (C) an aircraft or a ship of the Armed Forces (as defined in [section 2(1)](../1990/28-defence-act-1990.md#DLM204978) of the Defence Act 1990).
 
-(2) Subsection (1) does not apply to an inquiry the opening of which was authorised by the Solicitor-General under [section 59(c)](#DLM377595) (jurisdiction of coroners to open inquiries).
+(2) Subsection (1) does not apply to an inquiry the opening of which was authorised by the Solicitor-General under [section 59(1)(c)(ii)](#DLM377595).
 
-1988 No 111 [s 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+<details><summary>Amendment history</summary>
+
+- Section 92: replaced, on 21 July 2016, by [section 52](../2016/29-coroners-amendment-act-2016.md#DLM6223515) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377837"></a>
 
@@ -1669,7 +2166,10 @@ A person who gives evidence at an inquest—
 
 #### 94 Certificate of and written reasons for findings
 
-(1) The coroner conducting and completing an inquiry must consider all the evidence admitted for the purposes of the inquiry and, in the light of the purposes stated in [section 57](#DLM377593), complete and sign a certificate of findings in relation to the death concerned.
+(1) The coroner conducting and completing an inquiry must—
+
+- (a) consider all the evidence admitted for the purposes of the inquiry; and
+- (b) as soon as is reasonably practicable, and in light of the purposes stated in [section 57](#DLM377593), complete and sign a certificate of findings in relation to the death concerned.
 
 (2) The certificate of findings must be in the prescribed form, which must require the coroner to state in writing the reasons for his or her findings.
 
@@ -1679,10 +2179,56 @@ A person who gives evidence at an inquest—
 
 - (a) all depositions of evidence admitted for the purposes of the inquiry; and
 - (b) a certificate of the registration of the death (if applicable); and
-- (c) if the inquiry was opened pursuant to the authority of the Solicitor-General given under [section 59(c)](#DLM377595) (jurisdiction of coroners to open inquiries), a copy of the Solicitor-General's authority; and
-- (d) any specified recommendations or comments (as defined in [section 9](#DLM377069)) made under [section 57(3)](#DLM377593) (purposes of inquiries).
+- (c) any recommendations or comments made under [section 57A](#DLM6906441).
+- (d) *\[Repealed\]*
+
+(5) The coroner must provide a copy of the completed and signed certificate of findings, together with any recommendations or comments, to—
+
+- (a) the chief coroner; and
+- (b) all interested parties.
 
 1988 No 111 [s 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 94(1): replaced, on 21 July 2016, by [section 53(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 94(4)(c): replaced, on 21 July 2016, by [section 53(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 94(4)(d): repealed, on 21 July 2016, by [section 53(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 94(5): inserted, on 21 July 2016, by [section 53(3)](../2016/29-coroners-amendment-act-2016.md#DLM6223517) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907644"></a>
+
+#### 94A Chief coroner to monitor inquiries not completed within 1 year
+
+If a coroner conducting an inquiry into a death has not, in respect of the death, completed and signed a certificate of findings under [section 94](#DLM377838) within 1 year of the date on which the death was reported to the coroner, the chief coroner—
+
+- (a) must monitor the progress of the inquiry; and
+- (b) may require the coroner conducting the inquiry to explain why he or she has not concluded the inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 94A: inserted, on 21 July 2016, by [section 54](../2016/29-coroners-amendment-act-2016.md#DLM6223518) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907646"></a>
+
+#### 94B Chief coroner to publish information regarding certain inquiries for which findings not completed
+
+(1) The chief coroner must, at regular intervals, publish—
+
+- (a) a list of all inquiries in respect of which an inquest, or a hearing on the papers, has been held but a certificate of findings has not been completed and signed under [section 94](#DLM377838); and
+- (b) for each inquiry, the date on which the inquest, or hearing on the papers, was held.
+
+(2) In addition to the information specified in subsection (1), the chief coroner must publish an explanation of the process by which a person can find out the status of an inquiry in relation to which an inquest, or a hearing on the papers, has been held but a certificate of findings has not yet been completed and signed.
+
+<details><summary>Amendment history</summary>
+
+- Section 94B: inserted, on 21 July 2016, by [section 54](../2016/29-coroners-amendment-act-2016.md#DLM6223518) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 ### Inquiries or further inquiries ordered by Solicitor-General or High Court
 
@@ -1690,11 +2236,17 @@ A person who gives evidence at an inquest—
 
 #### 95 Inquiry if coroner has failed or refused to open one
 
-(1) If satisfied that an inquiry is necessary or desirable and that the coroner by whom the inquiry should be opened has failed or refused to open one, the Solicitor-General or the High Court may order an inquiry to be opened; and in that case an inquiry must be opened and conducted.
+(1) If satisfied that an inquiry is necessary or desirable and that the responsible coroner has failed or refused to open one, the Solicitor-General or the High Court may order an inquiry to be opened; and in that case an inquiry must be opened and conducted.
 
 (2) This section is subject to [clause 15](#DLM378324) of Schedule 3.
 
 1988 No 111 [s 40(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 95(1): amended, on 21 July 2016, by [section 55](../2016/29-coroners-amendment-act-2016.md#DLM6549836) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377841"></a>
 
@@ -1781,12 +2333,15 @@ The coroner on whom an order is served in accordance with [section 100](#DLM3778
 
 (4) Every coroner vacates that office, if he or she has not earlier done so in another way, on attaining the age of 70 years.
 
-(5) However, a former coroner of or over the age of 70 years may from time to time be reappointed for a term not exceeding 12 months specified in the warrant of reappointment.
+(5) However, a former coroner of or over the age of 70 years may be reappointed for 1 term that—
+
+- (a) is specified in a warrant of reappointment; and
+- (b) does not exceed 2 years.
 
 <details><summary>Amendment history</summary>
 
 - Section 103(4): amended, on 1 July 2007, by [section 4(1)](../2007/6-coroners-act-2006-amendment-act-2007.md#DLM405129) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
-- Section 103(5): amended, on 1 July 2007, by [section 4(2)](../2007/6-coroners-act-2006-amendment-act-2007.md#DLM405129) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
+- Section 103(5): replaced, on 21 July 2016, by [section 56](../2016/29-coroners-amendment-act-2016.md#DLM6223522) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -1804,7 +2359,10 @@ The coroner on whom an order is served in accordance with [section 100](#DLM3778
 
 (5) Every relief coroner vacates that office, if he or she has not earlier done so in another way, on attaining the age of 70 years.
 
-(6) However, a former coroner or former relief coroner of or over the age of 70 years may from time to time be reappointed as a relief coroner for a term not exceeding 12 months specified in the warrant of reappointment.
+(6) However, a former coroner or a former relief coroner of or over the age of 70 years may be appointed or reappointed as a relief coroner for 1 term that—
+
+- (a) is specified in a warrant of appointment or reappointment; and
+- (b) does not exceed 2 years.
 
 (7) The number of relief coroners (which is unaffected by the maximum number of coroners permitted by [section 109(1)](#DLM377861)), and their locations, are determined from time to time by the Minister on the advice of the chief coroner.
 
@@ -1815,7 +2373,7 @@ The coroner on whom an order is served in accordance with [section 100](#DLM3778
 <details><summary>Amendment history</summary>
 
 - Section 104(5): amended, on 1 July 2007, by [section 5(1)](../2007/6-coroners-act-2006-amendment-act-2007.md#DLM405130) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
-- Section 104(6): amended, on 1 July 2007, by [section 5(2)](../2007/6-coroners-act-2006-amendment-act-2007.md#DLM405130) of the Coroners Act 2006 Amendment Act 2007 (2007 No 6).
+- Section 104(6): replaced, on 21 July 2016, by [section 57](../2016/29-coroners-amendment-act-2016.md#DLM6223523) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -1839,19 +2397,75 @@ The coroner on whom an order is served in accordance with [section 100](#DLM3778
 
 (8) To avoid doubt, a person does not cease to hold office as a coroner solely because the person's appointment as chief coroner comes to an end.
 
+<a id="DLM6907534"></a>
+
+#### 105A Deputy chief coroner
+
+(1) The Governor-General may, on the advice of the Attorney-General, appoint a coroner as deputy chief coroner for a term that does not exceed 5 years.
+
+(2) Where there is a vacancy in the role of chief coroner or the chief coroner is for any other reason absent from duty, the deputy chief coroner may, unless an acting chief coroner has been appointed, perform or exercise all or any of the functions, duties, and powers of the chief coroner.
+
+(3) Without limiting subsection (2), the deputy chief coroner may at any time perform or exercise any function, duty, or power of the chief coroner that has been delegated by the chief coroner to the deputy chief coroner.
+
+(4) The fact that a deputy chief coroner purports to perform or exercise, or to have performed or exercised, any function, duty, or power under this section is, in the absence of proof to the contrary, sufficient evidence of the deputy chief coroner’s authority to do so.
+
+<details><summary>Amendment history</summary>
+
+- Section 105A: inserted, on 21 July 2016, by [section 58](../2016/29-coroners-amendment-act-2016.md#DLM6223524) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377857"></a>
 
 #### 106 Acting chief coroner
 
 The Governor-General may appoint another coroner to act as chief coroner until the chief coroner resumes the performance and exercise of the functions, powers, and duties of that office if the chief coroner is, by illness, absence from New Zealand, or by some other cause, prevented from performing and exercising those functions, powers, and duties.
 
+<a id="DLM6907652"></a>
+
+#### 106A Attorney-General to publish information concerning coronial appointment process
+
+The Attorney-General must publish information explaining his or her processes for—
+
+- (a) seeking expressions of interest for the appointment of coroners; and
+- (b) nominating people for appointment as a coroner.
+
+<details><summary>Amendment history</summary>
+
+- Section 106A: inserted, on 21 July 2016, by [section 59](../2016/29-coroners-amendment-act-2016.md#DLM6223527) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377858"></a>
 
 #### 107 Concurrent office or employment
 
-(1) A person who holds a coronial office may hold another judicial office, but must not undertake any other paid employment or hold any non-judicial office (whether paid or not) unless the Attorney-General is satisfied that the employment or non-judicial office is compatible with the coronial office.
+(1) The chief coroner must, after consulting the Attorney-General, develop and publish a protocol specifying—
 
-(2) **Coronial office** means any of the offices of chief coroner, acting chief coroner, coroner, or relief coroner.
+- (a) the employment, or types of employment, that the Attorney-General considers to be compatible with being a coroner; and
+- (b) the offices, or types of offices, that the Attorney-General considers to be compatible with being a coroner.
+
+(2) The protocol may specify different employment or offices, or types of employment or types of offices, for relief coroners and other coroners.
+
+(3) A coroner may hold another judicial office but must not undertake any other paid employment or hold any non-judicial office (whether paid or not) unless that employment or office is of a type specified in the protocol as being compatible with being a coroner.
+
+<details><summary>Amendment history</summary>
+
+- Section 107: replaced, on 21 July 2016, by [section 60](../2016/29-coroners-amendment-act-2016.md#DLM6223529) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907655"></a>
+
+#### 107A Recusal
+
+The chief coroner must, after consulting the Attorney-General, develop and publish guidelines to assist coroners to decide if they should recuse themselves from an inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 107A: inserted, on 21 July 2016, by [section 60](../2016/29-coroners-amendment-act-2016.md#DLM6223529) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377860"></a>
 
@@ -1991,6 +2605,29 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 (2) The nature of that support must be determined from time to time by the Secretary after consultation with the chief coroner.
 
+<a id="DLM6907542"></a>
+
+#### 116A Establishment and constitution of suicide and media expert panel
+
+(1) A suicide and media expert panel is established.
+
+(2) The panel consists of up to 4 members appointed by the Director-General of Health by written notice.
+
+(3) The Director-General of Health must be satisfied that the panel includes—
+
+- (a) at least 1 member with expertise in suicide prevention; and
+- (b) at least 1 member with expertise in media; and
+- (c) at least 1 member with expertise in tikanga Māori; and
+- (d) at least 1 member with expertise in Māori youth suicide.
+
+(4) The panel or any member of the panel must advise the chief coroner, if the chief coroner requests the panel or the member to do so, about applications, made under [section 71A(1)](#DLM6906484), for exemptions from the restrictions applying to the publication of details of self-inflicted deaths.
+
+<details><summary>Amendment history</summary>
+
+- Section 116A: inserted, on 21 July 2016, by [section 61](../2016/29-coroners-amendment-act-2016.md#DLM6223532) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 ### Powers
 
 <a id="DLM377871"></a>
@@ -2103,13 +2740,13 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 #### 122 Warrant for information, document, or other thing
 
-(1) A District Court Judge may issue a warrant for the search of a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a member of the police that—
+(1) A District Court Judge may issue a warrant for the search of a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a constable that—
 
 - (a) a coroner (other than the District Court Judge) has issued and had served on a person a notice under [section 120](#DLM377874) requiring the person, within a time specified in the notice, to give or produce to the coroner any information, class of information, document, class of documents, or other thing, specified in the notice; and
 - (b) the person has failed to comply with the notice (other than because the person is excused from doing so by [section 121](#DLM377875)); and
 - (c) there are reasonable grounds to believe that there is in or on that place, craft, or vehicle any information, class of information, document, class of documents, or other thing, specified in the notice.
 
-(2) A District Court Judge may also issue a warrant for the search of a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a member of the police that—
+(2) A District Court Judge may also issue a warrant for the search of a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a constable that—
 
 - (a) a coroner (other than the District Court Judge) has prepared, for issuing and serving on a person, a notice under [section 120](#DLM377874) requiring the person, within a time specified in the notice, to give or produce to the coroner any information, class of information, document, class of documents, or other thing, specified in the notice, but has not issued and served the notice because paragraph (b) applies; and
 - (b) there are reasonable grounds to believe that a notice of that kind would not be complied with, and that the purpose of a warrant of that kind would be defeated if the warrant were granted after a notice of that kind was issued and served under subsection (1); and
@@ -2117,41 +2754,58 @@ The Governor-General may appoint another coroner to act as chief coroner until t
 
 (3) A warrant under this section must be in the prescribed form, and must be—
 
-- (a) directed to and executed by specified members of the police; or
-- (b) directed to the New Zealand Police and executed by any member or members of the police.
+- (a) directed to and executed by specified constables; or
+- (b) directed to the New Zealand Police and executed by any 1 or more constables.
 
 (4) A warrant under this section may be issued subject to any reasonable conditions the District Court Judge specifies in it.
 
 (5) Those conditions may include conditions intended to ensure that things to which the grounds in [section 121(2)](#DLM377875) apply are, in the execution of the warrant, identified and not obtained.
 
+<details><summary>Amendment history</summary>
+
+- Section 122(1): amended, on 21 July 2016, by [section 62(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549837) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 122(2): amended, on 21 July 2016, by [section 62(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549837) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 122(3)(a): amended, on 21 July 2016, by [section 62(2)](../2016/29-coroners-amendment-act-2016.md#DLM6549837) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 122(3)(b): amended, on 21 July 2016, by [section 62(3)](../2016/29-coroners-amendment-act-2016.md#DLM6549837) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377877"></a>
 
 #### 123 Entry and search under warrant under section 122
 
-(1) A warrant under [section 122](#DLM377876) authorises a member of the police executing the warrant, except as provided in subsection (2),—
+(1) [Section 110](../2012/24-search-and-surveillance-act-2012.md#DLM2136804) of the Search and Surveillance Act 2012 applies to a search authorised by a warrant issued under [section 122](#DLM377876).
 
-- (a) to enter and search the specified place, craft, or vehicle on 1 occasion within 10 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the District Court Judge under [section 122(4)](#DLM377876); and
-- (b) to use any assistance that is reasonable in the circumstances; and
-- (c) to use any force for making entry (whether by breaking open doors or otherwise) as is reasonable in the circumstances; and
-- (d) to use any force for breaking open any thing and for searching for, or removing from the place, craft, or vehicle any information, class of information, document, class of documents, or other thing, specified in the relevant notice under [section 120](#DLM377874), as is reasonable in the circumstances; and
-- (e) to take copies of, or extracts from, or to reproduce in usable form any information in, any documents specified in the relevant notice under [section 120](#DLM377874); and
-- (f) to require a person at or in the place, craft, or vehicle at the time of entry to do, or to help the member of the police executing the warrant to do, what is specified in paragraph (e).
+(2) No warrant under [section 122](#DLM377876) authorises a constable to take any action in respect of a thing that is being withheld in accordance with [section 125](#DLM377879).
 
-(2) No warrant under [section 122](#DLM377876) authorises a member of the police to take any action in respect of a thing that is being withheld in accordance with [section 125](#DLM377879).
+<details><summary>Amendment history</summary>
+
+- Section 123(1): replaced, on 21 July 2016, by [section 63(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223534) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 123(2): amended, on 21 July 2016, by [section 63(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223534) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377878"></a>
 
 #### 124 Duties when executing warrant under section 122
 
-(1) Every member of the police executing a warrant under [section 122](#DLM377876) must produce it for inspection upon initial entry and in response to any reasonable request after that and, when requested by or on behalf of the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle, must provide a copy of the warrant no later than 5 working days after the making of the request.
+(1) Every constable executing a warrant under [section 122](#DLM377876) must produce it for inspection upon initial entry and in response to any reasonable request after that and, when requested by or on behalf of the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle, must provide a copy of the warrant no later than 5 working days after the making of the request.
 
-(2) If the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle being searched is not present at the time of the search, the member of the police executing the warrant must leave in a prominent position at or in the place, craft, or vehicle being searched a written notice stating the date and time of the execution of the warrant and the name of the member of the police in charge of the search.
+(2) If the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle being searched is not present at the time of the search, the constable executing the warrant must leave in a prominent position at or in the place, craft, or vehicle being searched a written notice stating the date and time of the execution of the warrant and the name of the constable in charge of the search.
 
-(3) A member of the police executing the warrant and who removes from the place, craft, or vehicle being searched any information, class of information, document, class of documents, or other thing, must, within 5 working days after the removal, take all reasonable steps to give the person from whose possession or control the information, class of information, document, class of documents, or other thing was taken written notice of—
+(3) A constable executing the warrant and who removes from the place, craft, or vehicle being searched any information, class of information, document, class of documents, or other thing, must, within 5 working days after the removal, take all reasonable steps to give the person from whose possession or control the information, class of information, document, class of documents, or other thing was taken written notice of—
 
 - (a) what has been removed; and
 - (b) the reasons why it has been removed; and
 - (c) where it will be kept until it is returned.
+
+<details><summary>Amendment history</summary>
+
+- Section 124(1): amended, on 21 July 2016, by [section 64](../2016/29-coroners-amendment-act-2016.md#DLM6549838) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 124(2): amended, on 21 July 2016, by [section 64](../2016/29-coroners-amendment-act-2016.md#DLM6549838) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 124(3): amended, on 21 July 2016, by [section 64](../2016/29-coroners-amendment-act-2016.md#DLM6549838) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377879"></a>
 
@@ -2203,7 +2857,7 @@ A person may withhold a thing sought by a warrant under [section 122](#DLM377876
 
 #### 128 Warrant for removal of body
 
-(1) A District Court Judge may issue a warrant for the removal of a body from a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a member of the police that—
+(1) A District Court Judge may issue a warrant for the removal of a body from a specified place (including, without limitation, a dwellinghouse or marae), craft, or vehicle if satisfied on an application in writing made on oath by a constable that—
 
 - (a) a coroner (other than the District Court Judge) has given directions about the removal of the body under [section 20](#DLM377540); and
 - (b) there are reasonable grounds to believe that the body is being held in or on that place, craft, or vehicle contrary to the directions; and
@@ -2211,44 +2865,74 @@ A person may withhold a thing sought by a warrant under [section 122](#DLM377876
 
 (2) The warrant must be in the prescribed form, and must be—
 
-- (a) directed to and executed by specified members of the police; or
-- (b) directed to the New Zealand Police and executed by any member or members of the police.
+- (a) directed to and executed by specified constables; or
+- (b) directed to the New Zealand Police and executed by any 1 or more constables.
 
 (3) The warrant may be issued subject to any reasonable conditions the District Court Judge specifies in it.
+
+<details><summary>Amendment history</summary>
+
+- Section 128(1): amended, on 21 July 2016, by [section 65(1)](../2016/29-coroners-amendment-act-2016.md#DLM6549839) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 128(2)(a): amended, on 21 July 2016, by [section 65(2)](../2016/29-coroners-amendment-act-2016.md#DLM6549839) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 128(2)(b): amended, on 21 July 2016, by [section 65(3)](../2016/29-coroners-amendment-act-2016.md#DLM6549839) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377884"></a>
 
 #### 129 Entry and search under warrant under section 128
 
-A warrant under [section 128](#DLM377883) authorises a member of the police executing the warrant—
+A warrant under [section 128](#DLM377883) authorises a constable executing the warrant—
 
 - (a) to enter and search the specified place, craft, or vehicle on 1 occasion within 2 working days of the date of issue of the warrant at any time that is reasonable in the circumstances, but subject to any conditions imposed by the District Court Judge under [section 128(3)](#DLM377883); and
 - (b) to use any assistance that is reasonable in the circumstances; and
 - (c) to use any force for making entry (whether by breaking open doors or otherwise), or for breaking open any thing, as is reasonable in the circumstances; and
 - (d) to use any force that is reasonable in the circumstances for searching for the body in or on, or for removing the body or for preventing the removal of the body from, the place, craft, or vehicle.
 
+<details><summary>Amendment history</summary>
+
+- Section 129: amended, on 21 July 2016, by [section 66](../2016/29-coroners-amendment-act-2016.md#DLM6549840) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377885"></a>
 
 #### 130 Warrant under section 128 to be produced
 
-(1) Every member of the police executing a warrant under [section 128](#DLM377883) must produce it for inspection upon initial entry and in response to any reasonable request after that and, when requested by or on behalf of the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle, must provide a copy of the warrant no later than 5 working days after the making of the request.
+(1) Every constable executing a warrant under [section 128](#DLM377883) must produce it for inspection upon initial entry and in response to any reasonable request after that and, when requested by or on behalf of the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle, must provide a copy of the warrant no later than 5 working days after the making of the request.
 
-(2) If the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle being searched is not present at the time of the search, the member of the police executing the warrant must leave in a prominent position at or in the place, craft, or vehicle being searched a written notice stating the date and time of the execution of the warrant and the name of the member of the police in charge of the search.
+(2) If the owner or an occupier of the place, person in charge of the craft, or driver or rider of the vehicle being searched is not present at the time of the search, the constable executing the warrant must leave in a prominent position at or in the place, craft, or vehicle being searched a written notice stating the date and time of the execution of the warrant and the name of the constable in charge of the search.
+
+<details><summary>Amendment history</summary>
+
+- Section 130(1): amended, on 21 July 2016, by [section 67](../2016/29-coroners-amendment-act-2016.md#DLM6549841) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 130(2): amended, on 21 July 2016, by [section 67](../2016/29-coroners-amendment-act-2016.md#DLM6549841) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377886"></a>
 
 #### 131 Power to seize evidence relevant to post-mortem
 
-(1) A member of the police complying with, or helping to ensure compliance with, a direction about the removal of a body under [section 20](#DLM377540), or executing a warrant for the removal of a body under [section 128](#DLM377883), may, using any force reasonably necessary in the circumstances, seize a thing—
+(1) A constable complying with, or helping to ensure compliance with, a direction about the removal of a body under [section 20](#DLM377540), or executing a warrant for the removal of a body under [section 128](#DLM377883), may, using any force reasonably necessary in the circumstances, seize a thing—
 
 - (a) on, or in the immediate vicinity of, the body as found in the place, craft, or vehicle from which it is being removed; and
-- (b) that the member of the police believes on reasonable grounds is or may be relevant to the post-mortem of the body directed under [section 31](#DLM377553).
+- (b) that the constable believes on reasonable grounds is or may be relevant to the post-mortem of the body directed under [section 31](#DLM377553).
 
-(2) Within 5 working days after seizing a thing under subsection (1), the member of the police must take all reasonable steps to inform the owner or occupier of the place, person in charge of the craft, or driver or rider of the vehicle from which the body is removed, or the person from whose possession or control the thing was seized, of the fact that the thing was seized and of the place from where it was seized.
+(2) Within 5 working days after seizing a thing under subsection (1), the constable must take all reasonable steps to inform the owner or occupier of the place, person in charge of the craft, or driver or rider of the vehicle from which the body is removed, or the person from whose possession or control the thing was seized, of the fact that the thing was seized and of the place from where it was seized.
 
-(3) The member of the police may inform the owner or occupier, person in charge, or driver or rider by delivering to him or her a written notice containing that information, or by leaving a notice of that kind in a prominent position at or in the place, craft, or vehicle from which the body is removed.
+(3) The constable may inform the owner or occupier, person in charge, or driver or rider by delivering to him or her a written notice containing that information, or by leaving a notice of that kind in a prominent position at or in the place, craft, or vehicle from which the body is removed.
 
 (4) Any thing seized under subsection (1) must be delivered to the coroner who directed under [section 31](#DLM377553) the post-mortem of the body and must if practicable be returned promptly once it is no longer needed for the purposes of that post-mortem.
+
+<details><summary>Amendment history</summary>
+
+- Section 131(1): amended, on 21 July 2016, by [section 68](../2016/29-coroners-amendment-act-2016.md#DLM6549842) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 131(1)(b): amended, on 21 July 2016, by [section 68](../2016/29-coroners-amendment-act-2016.md#DLM6549842) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 131(2): amended, on 21 July 2016, by [section 68](../2016/29-coroners-amendment-act-2016.md#DLM6549842) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 131(3): amended, on 21 July 2016, by [section 68](../2016/29-coroners-amendment-act-2016.md#DLM6549842) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM377887"></a>
 
@@ -2260,25 +2944,70 @@ A warrant under [section 128](#DLM377883) authorises a member of the police exec
 
 (3) Practice notes under this section may specify matters to which coroners must have regard in—
 
-- (a) determining whether to authorise the making public of certain details of self-inflicted deaths (*see* [section 71(4)(b)](#DLM377809)):
+- (a) making recommendations or comments (*see* [section 57A](#DLM6906441)):
 - (b) recommending to the chief coroner that a specialist adviser be appointed to sit with and help the coroner at an inquest (*see* [section 83(2)](#DLM377826)):
 - (c) holding joint inquests (*see* [section 84(3)](#DLM377827)):
-- (d) calling for investigations or examinations, or commissioning reports (*see* [section 118(2)](#DLM377872)).
+- (d) calling for investigations or examinations, or commissioning reports (*see* [section 118(2)](#DLM377872)):
+- (e) managing the disclosure of evidence to witnesses appearing at a hearing:
+- (f) determining whether to hold a pre-hearing:
+- (g) determining whether a person is appropriately regarded as an expert in a particular area:
+- (h) determining the format of the coroner's written findings:
+- (i) co-ordinating with other investigating authorities, official bodies, and statutory officers who investigate deaths.
 
 (4) Subsection (3) does not limit subsection (1).
 
 (5) Before issuing a practice note (or an amendment, revocation, or replacement of a practice note) under this section, the chief coroner must take all reasonable steps to consult other coroners on the terms and effect of that practice note (or of that amendment, revocation, or replacement of a practice note).
 
+(6) The chief coroner must regularly review any practice notes issued under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 132(3): replaced, on 21 July 2016, by [section 69(1)](../2016/29-coroners-amendment-act-2016.md#DLM6223535) of the Coroners Amendment Act 2016 (2016 No 29).
+- Section 132(6): inserted, on 21 July 2016, by [section 69(2)](../2016/29-coroners-amendment-act-2016.md#DLM6223535) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
 <a id="DLM377888"></a>
 
-#### 133 Chief coroner must designate coroners for specified deaths
+#### 133 Chief coroner must designate coroners for specified kinds of deaths
 
-(1) The chief coroner must from time to time, by notice in writing copied to the coroners concerned and to the New Zealand Police, designate coroners to receive reports of, and perform every other part of the coroner's role in relation to, all deaths that—
+(1) The chief coroner must from time to time, by notice in writing to the coroners concerned and to the New Zealand Police, designate coroners to receive, under [section 15(2)(a)](#DLM377534), reports of all deaths of a specified kind.
 
-- (a) occur in a specified area; or
-- (b) fall into another specified class.
+(2) **Deaths of a specified kind** may be deaths that—
 
-(2) The chief coroner may at any time in the same way amend, revoke, or revoke and replace a designation under this section.
+- (a) are reported to the coroner within a specified time period; or
+- (b) occur in a specified area; or
+- (c) fall into another specified class.
+
+(3) The chief coroner may at any time in the same way amend, revoke, or revoke and replace a designation under this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 133: replaced, on 21 July 2016, by [section 70](../2016/29-coroners-amendment-act-2016.md#DLM6223536) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907525"></a>
+
+#### 133A Appointment of responsible or replacement coroner
+
+(1) If the chief coroner receives a report of a death under [section 15(4)](#DLM377534), the chief coroner must appoint a responsible coroner in relation to the death (who may, but need not, be the designated coroner for deaths of that kind).
+
+(2) The chief coroner may appoint a replacement coroner to take over as the responsible coroner in relation to a death if the chief coroner is satisfied that—
+
+- (a) the responsible coroner has a personal interest in the inquiry; or
+- (b) it is necessary or desirable that the responsible coroner not conduct the inquiry—
+  - (i) because of his or her workload; or
+  - (ii) because of his or her expertise or lack of expertise in particular areas; or
+- (c) there is some other good reason why the responsible coroner should not conduct the inquiry.
+
+(3) The chief coroner must appoint a replacement coroner to take over as the responsible coroner in relation to a death if the responsible coroner has recused himself or herself from the inquiry.
+
+<details><summary>Amendment history</summary>
+
+- Section 133A: inserted, on 21 July 2016, by [section 70](../2016/29-coroners-amendment-act-2016.md#DLM6223536) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 ### Offences and penalties
 
@@ -2370,18 +3099,39 @@ Every person commits an offence against this section, and is liable on convictio
 
 <a id="DLM377895"></a>
 
-#### 139 Publication of information in contravention of section 71 or prohibition under section 74
+#### 139 Publication of information in contravention of section 71
 
-Every person commits an offence against this section, and is liable on conviction to a fine not exceeding $5,000 in the case of a body corporate, or $1,000 in any other case, who publishes or permits to be published any information in contravention of—
+(1) A person commits an offence if the person publishes or permits to be published any information in contravention of [section 71](#DLM377809) (which relates to restrictions on the making public of details of self-inflicted deaths).
 
-- (a) [section 71](#DLM377809) (which relates to restrictions on the making public of details of self-inflicted deaths); or
-- (b) a prohibition under [section 74](#DLM377816) (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings).
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
 
-1988 No 111 [s 43(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md)
+- (a) in the case of a body corporate, to a fine not exceeding $20,000:
+- (b) in any other case, to a fine not exceeding $5,000.
+
+(3) Subsection (1) does not apply to a person who hosts material on Internet sites or other electronic retrieval systems that can be accessed by a user, unless the specific information has been placed or entered on the site or system by that person.
 
 <details><summary>Amendment history</summary>
 
-- Section 139: amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 139: replaced, on 21 July 2016, by [section 71](../2016/29-coroners-amendment-act-2016.md#DLM6223539) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+<a id="DLM6907682"></a>
+
+#### 139A Publication of information in contravention of section 74
+
+(1) A person commits an offence if the person publishes or permits to be published any information in contravention of a prohibition under [section 74](#DLM377816) (which empowers the coroner to prohibit the making public of evidence given at any part of inquiry proceedings).
+
+(2) A person who commits an offence against subsection (1) is liable on conviction,—
+
+- (a) in the case of a body corporate, to a fine not exceeding $5,000:
+- (b) in any other case, to a fine not exceeding $1,000.
+
+(3) Subsection (1) does not apply to a person who hosts material on Internet sites or other electronic retrieval systems that can be accessed by a user, unless the specific information has been placed or entered on the site or system by that person.
+
+<details><summary>Amendment history</summary>
+
+- Section 139A: inserted, on 21 July 2016, by [section 71](../2016/29-coroners-amendment-act-2016.md#DLM6223539) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -2408,25 +3158,43 @@ The Governor-General may, by Order in Council, make regulations for either or bo
 
 #### 141 Transitional provisions: amendments to Coroners Act 1988 effective day after assent are in Schedule 1
 
-The [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) is amended in the manner indicated in [Schedule 1](#DLM378304).
+<details><summary>Amendment history</summary>
+
+- Section 141: repealed, on 21 July 2016, by [section 72](../2016/29-coroners-amendment-act-2016.md#DLM6549844) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
+
+*\[Repealed\]*
 
 <a id="DLM377899"></a>
 
 #### 142 Transitional provisions: functions or powers available day after assent are in Schedule 2
 
-(1) [Schedule 2](#DLM378305) specifies functions or powers under this Act (including powers to appoint coroners and a chief coroner) that may be performed or exercised before the commencement of the provisions specified in [section 2(2)](#DLM377061).
+<details><summary>Amendment history</summary>
 
-(2) Those functions or powers may not be performed or exercised if anything that results from performing or exercising them comes into force or takes effect before that commencement unless the performance or exercise of the functions or powers is necessary or desirable for, or in connection with, that commencement.
+- Section 142: repealed, on 21 July 2016, by [section 72](../2016/29-coroners-amendment-act-2016.md#DLM6549844) of the Coroners Amendment Act 2016 (2016 No 29).
 
-(3) Subsection (1) and [Schedule 2](#DLM378305) apply as if the enactment under which the function is performed or the power is exercised and any other enactment that is not in force when the function is performed or the power is exercised were in force when the function is performed or the power is exercised.
+</details>
 
-(4) Nothing in this section limits the application of the [Interpretation Act 1999](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md).
+*\[Repealed\]*
 
 <a id="DLM378300"></a>
 
 #### 143 Coroners Act 1988 repealed
 
 The [Coroners Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/111-coroners-act-1988.md) (1988 No 111) is repealed.
+
+<a id="DLM6907455"></a>
+
+#### 143A Transitional and savings provisions: arrangements effective after commencement of Coroners Amendment Act 2016 are in Schedule 1
+
+The transitional and savings provisions set out in [Schedule 1](#DLM378304) have effect after the commencement of the [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402).
+
+<details><summary>Amendment history</summary>
+
+- Section 143A: inserted, on 21 July 2016, by [section 73](../2016/29-coroners-amendment-act-2016.md#DLM6549845) of the Coroners Amendment Act 2016 (2016 No 29).
+
+</details>
 
 <a id="DLM378301"></a>
 
@@ -2448,28 +3216,119 @@ The Acts listed in [Schedule 5](#DLM378333) are amended in the manner indicated 
 
 <a id="DLM378304"></a>
 
-## Schedule 1 Amendments to Coroners Act 1988 effective day after assent
+## Schedule 1 Transitional and savings provisions effective after commencement of Coroners Amendment Act 2016
 
-[s 141](#DLM377898)
+[s 143A](#DLM6907455)
 
-<a id="DLM1434203"></a>
+<details><summary>Amendment history</summary>
 
-#### Section 32
+- Schedule 1: replaced, on 21 July 2016, by [section 74](../2016/29-coroners-amendment-act-2016.md#DLM6549847) of the Coroners Amendment Act 2016 (2016 No 29).
 
-Insert after subsection (2):
+</details>
 
-> (2A) Every appointment under this section after the commencement of section 141 of the Coroners Act 2006 must be for a term that ends before 1 July 2007 and that is specified in the warrant of appointment.
+<a id="DLM6907457"></a>
 
-<a id="DLM1434204"></a>
+#### 1 Interpretation
 
-#### Section 33
+In this schedule,—
 
-Subsection (4): repeal and substitute:
+**amendment Act** means the [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402)
 
-> (4) No person may be appointed under subsection (3)—
->
-> - (a) for a term that, when added to that person's previous terms of appointment under that subsection, results in a sum that exceeds 2 years; or
-> - (b) on or after the commencement of section 141 of the Coroners Act 2006 and for a term that ends after 30 June 2007.
+**commencement date** means the date on which the [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402) comes into force
+
+**date of death** means—
+
+- (a) the date on which a death occurred; or
+- (b) if the date on which a death occurred is unknown, the date on which the death is first discovered.
+
+<a id="DLM6907465"></a>
+
+#### 2 Application of Act to deaths occurring before commencement date
+
+(1) This clause applies in respect of a death if the date of death is earlier than the commencement date.
+
+(2) Despite the commencement of the amendment Act, the following sections apply in respect of the death as if the amendment Act had not come into force:
+
+- (a) [section 13](#DLM377532):
+- (b) [section 14](#DLM377533):
+- (c) [section 15](#DLM377534):
+- (d) [section 71](#DLM377809):
+- (e) [section 139](#DLM377895).
+
+(3) If the death is reported to the coroner on or after the commencement date, the rest of this Act applies in respect of the death (except that, in [section 18(1)(a)](#DLM377538), the reference to [section 13(2)](#DLM377532) must be treated as a reference to section 13 as it read before the commencement date).
+
+(4) If the death is reported to the coroner before the commencement date, [clause 3](#DLM6907466) applies.
+
+<a id="DLM6907466"></a>
+
+#### 3 Application of Act to deaths reported to coroner before commencement date
+
+(1) This clause applies in respect of a death that was reported to a coroner under [section 15](#DLM377534) before the commencement date.
+
+(2) Despite the commencement of the amendment Act, the following sections apply in respect of the death as if the amendment Act had not come into force:
+
+- (1) [section 16](#DLM377535):
+- (2) [section 17](#DLM377536):
+- (3) [section 18](#DLM377538):
+- (4) [section 19](#DLM377539):
+- (5) [section 22](#DLM377543):
+- (6) [section 23](#DLM377544):
+- (7) [section 24](#DLM377545):
+- (8) [section 25](#DLM377546):
+- (9) [section 27](#DLM377548):
+- (10) [section 31](#DLM377553):
+- (11) [section 36](#DLM377559):
+- (12) [section 39](#DLM377562):
+- (13) [section 41](#DLM377574):
+- (14) [section 42](#DLM377576):
+- (15) [section 48](#DLM377582):
+- (16) [section 50](#DLM377584):
+- (17) [section 55](#DLM377589):
+- (18) [section 57](#DLM377593):
+- (19) [section 58](#DLM377594):
+- (20) [section 59](#DLM377595):
+- (21) [section 60](#DLM377596):
+- (22) [section 61](#DLM377597):
+- (23) [section 62](#DLM377598):
+- (24) [section 68](#DLM377805):
+- (25) [section 69](#DLM377807):
+- (26) [section 70](#DLM377808):
+- (27) [section 71](#DLM377809):
+- (28) [section 75](#DLM377817):
+- (29) [section 77](#DLM377819):
+- (30) [section 80](#DLM377823):
+- (31) [section 81](#DLM377824):
+- (32) [section 89](#DLM377832):
+- (33) [section 92](#DLM377836):
+- (34) [section 94](#DLM377838):
+- (35) [section 95](#DLM377840):
+- (36) [section 133](#DLM377888) (*see* [clause 5](#DLM6907468)):
+- (37) [section 139](#DLM377895).
+
+(3) Despite the commencement of the amendment Act, the following sections do not apply in respect of the death:
+
+- (a) [section 21A](#DLM6907518):
+- (b) [section 57A](#DLM6906441):
+- (c) [section 57B](#DLM6907521):
+- (d) [section 59A](#DLM6906459):
+- (e) [section 71A](#DLM6906484):
+- (f) [section 133A](#DLM6907525).
+
+<a id="DLM6907467"></a>
+
+#### 4 Practice notes issued by chief coroner saved
+
+A practice note issued by the chief coroner under [section 132](#DLM377887) before the commencement date continues in force until revoked by the chief coroner.
+
+<a id="DLM6907468"></a>
+
+#### 5 Designated coroners continued
+
+(1) This clause applies to a coroner who, before the commencement date, was a designated coroner (within the meaning of [section 9](#DLM377069) as it read before the commencement date).
+
+(2) In respect of deaths where the date of death is earlier than the commencement date, the coroner remains the designated coroner (within the meaning of section 9 as it read before the commencement date).
+
+(3) In respect of deaths where the date of death is on or after the commencement date, the coroner must be treated as a designated coroner (within the meaning of section 9 as amended by the amendment Act).
 
 <a id="DLM378305"></a>
 
@@ -2477,35 +3336,11 @@ Subsection (4): repeal and substitute:
 
 [s 142](#DLM377899)
 
-<a id="DLM1434205"></a>
+<details><summary>Amendment history</summary>
 
-#### 1
+- Schedule 2: repealed, on 21 July 2016, by [section 74](../2016/29-coroners-amendment-act-2016.md#DLM6549847) of the Coroners Amendment Act 2016 (2016 No 29).
 
-The power to appoint coroners under [section 103](#DLM377850).
-
-<a id="DLM1434206"></a>
-
-#### 2
-
-The power to appoint relief coroners under [section 104](#DLM377853).
-
-<a id="DLM1434207"></a>
-
-#### 3
-
-The power to appoint a chief coroner under [section 105](#DLM377856).
-
-<a id="DLM1434208"></a>
-
-#### 4
-
-The power to appoint an acting chief coroner under [section 106](#DLM377857).
-
-<a id="DLM1434209"></a>
-
-#### 5
-
-The chief coroner's functions under [section 7](#DLM377067).
+</details>
 
 <a id="DLM378306"></a>
 
@@ -2879,6 +3714,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402) (2016 No 29)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
