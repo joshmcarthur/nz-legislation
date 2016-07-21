@@ -9,17 +9,17 @@ assent: "2004-07-01"
 
 # Visiting Forces Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/59-visiting-forces-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/59-visiting-forces-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/59-visiting-forces-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/59/en/2009-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/59-visiting-forces-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/59-visiting-forces-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/59-visiting-forces-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/59/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2009
+**Version as at:** 21 July 2016
 
 **Assent:** 1 July 2004
 
 **Commencement:** see section 2
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the New Zealand Defence Force.
 
@@ -291,7 +291,7 @@ The following may not be called into question in any proceedings before a New Ze
 - (c) any investigation carried out by the service authorities of the visiting force that is relevant to the service tribunal’s proceedings:
 - (d) the exercise, by the service authorities, of any power referred to in [section 8(4)](#DLM302817) that is relevant to the service tribunal’s proceedings.
 
-1939 No 36 s 3(3)–(5); 1971 No 53 [s 143](../1971/53-armed-forces-discipline-act-1971.md#DLM403625)
+1939 No 36 s 3(3)–(5); 1971 No 53 [s 143](../1971/53-armed-forces-discipline-act-1971.md#DLM2098448)
 
 <a id="DLM302829"></a>
 
@@ -343,7 +343,7 @@ No proceedings in respect of the conditions of service of a member of a visiting
 
 #### 19 Inquiries relating to members of visiting forces
 
-(1) If a death has been reported to a coroner under [section 15(2)(a)](../2006/38-coroners-act-2006.md#DLM377534) or [section 16(2)(b)](../2006/38-coroners-act-2006.md#DLM377535) of the Coroners Act 2006 and the coroner is satisfied that the person was a member of a visiting force, a member of its civilian component, or a dependant, then, unless the Attorney-General otherwise directs, the following provisions apply:
+(1) If a responsible coroner in relation to a death is satisfied that the dead person was a member of a visiting force, a member of its civilian component, or a dependant, then, unless the Attorney-General otherwise directs, the following provisions apply:
 
 - (a) if the coroner has not opened an inquiry into the death, he or she must not open an inquiry into the death:
 - (b) if an inquiry has been opened but is not then completed, the coroner must adjourn the inquiry.
@@ -362,7 +362,7 @@ No proceedings in respect of the conditions of service of a member of a visiting
 
 (5) The [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md) applies in relation to a death to which subsection (1) applies only to the extent provided in subsection (4)(a).
 
-(6) If a death has been reported to a coroner under [section 15(2)(a)](../2006/38-coroners-act-2006.md#DLM377534) or [section 16(2)(b)](../2006/38-coroners-act-2006.md#DLM377535) of the Coroners Act 2006 and the coroner is informed that a member of a visiting force, a member of its civilian component, or a dependant has been or may be charged with an offence against the service law of the sending State relating to the death or its circumstances, then, unless the Attorney-General otherwise directs, the following provisions apply:
+(6) If a responsible coroner in relation to a death is informed that a member of a visiting force, a member of its civilian component, or a dependant has been or may be charged with an offence against the service law of the sending State relating to the death or its circumstances, then, unless the Attorney-General otherwise directs, the following provisions apply:
 
 - (a) if the coroner has not opened an inquiry into the death, he or she must not open an inquiry into the death until the criminal or disciplinary proceedings against the person have been finally concluded:
 - (b) if an inquiry has been opened but is not then completed, the coroner must adjourn the inquiry until the criminal or disciplinary proceedings against the person have been finally concluded.
@@ -373,20 +373,23 @@ No proceedings in respect of the conditions of service of a member of a visiting
 - (b) providing information to a Registrar for the purpose of registering the death; or
 - (c) authorising the release of the body.
 
+(8) In this section, **responsible coroner** has the meaning given in [section 9](../2006/38-coroners-act-2006.md#DLM377069) of the Coroners Act 2006.
+
 Visiting Forces Act 1952 s 7 (UK); Defence (Visiting Forces) Act 1963 s 14 (Aust)
 
 <details><summary>Amendment history</summary>
 
 - Section 19 heading: amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
-- Section 19(1): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(1): amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 19(1)(a): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 19(1)(b): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 19(4)(a): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
 - Section 19(4)(b): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 19(5): amended, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
-- Section 19(6): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(6): amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 19(6)(a): substituted, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
 - Section 19(6)(b): amended, on 1 July 2007, by [section 146](../2006/38-coroners-act-2006.md#DLM378303) of the Coroners Act 2006 (2006 No 38).
+- Section 19(8): inserted, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -585,50 +588,23 @@ The Acts specified in [Schedule 2](#DLM302863) are amended in the manner set out
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1987/74-immigration-act-1987.md).*
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Visiting Forces Act 2004. The reprint incorporates all the amendments to the Act as at 1 July 2009, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Visiting Forces Act 2004 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-Relevant provisions of any amending enactments that have yet to come into force or that contain relevant transitional or savings provisions are also included, after the principal enactment, in chronological order.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/legislation/reprints.shtml or Part 8 of the *Tables of Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Coroners Amendment Act 2016 (2016 No 29): [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
 Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48): [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md)
 
