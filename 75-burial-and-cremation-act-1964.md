@@ -2,16 +2,16 @@
 title: "Burial and Cremation Act 1964"
 work: "act/public/1964/75"
 number: "1964 No 75"
-assent: "1964-11-18"
+assent: "1964-11-17"
 ---
 
 <a id="DLM355078"></a>
 
 # Burial and Cremation Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/75-burial-and-cremation-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/75-burial-and-cremation-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/75/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 21 July 2016
 
 **Assent:** 18 November 1964
 
@@ -1023,7 +1023,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 
 (5) A doctor must not give a doctor's certificate under subsection (2) or (3) if the death—
 
-- (a) must be reported to the New Zealand Police because [section 13](../2006/38-coroners-act-2006.md#DLM377532) (except subsection (1)(b)) of the Coroners Act 2006 applies; or
+- (a) must be reported to the New Zealand Police because [section 14](../2006/38-coroners-act-2006.md#DLM377533) (except subsection (2)(f)) of the Coroners Act 2006 applies; or
 - (b) has been reported to a coroner under [section 15(2)](../2006/38-coroners-act-2006.md#DLM377534) of that Act.
 
 (6) A doctor may give a doctor's certificate despite subsection (5) if a coroner has decided not to open an inquiry into the death.
@@ -1041,6 +1041,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 <details><summary>Amendment history</summary>
 
 - Section 46B: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 46B(5)(a): amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -1048,7 +1049,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 
 #### 46C Doctor's certificate in relation to accidents to elderly persons
 
-(1) A doctor may give a doctor's certificate for the death of a person even though a death may have been reported to the New Zealand Police under [section 14](../2006/38-coroners-act-2006.md#DLM377533) of the Coroners Act 2006 if the person was 70 years of age or older and, in the opinion of the doctor,—
+(1) A doctor may give a doctor's certificate for the death of a person even though a death may have been reported to the New Zealand Police under [section 13](../2006/38-coroners-act-2006.md#DLM377532) of the Coroners Act 2006 if the person was 70 years of age or older and, in the opinion of the doctor,—
 
 - (a) the death was caused by injuries, or injuries contributed substantially to it; and
 - (b) the injuries were caused by an accident; and
@@ -1064,6 +1065,7 @@ provided that nothing in this subsection shall compel the burial in a denominati
 <details><summary>Amendment history</summary>
 
 - Section 46C: inserted, on 24 January 2009, by [section 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/48-births-deaths-marriages-and-relationships-registration-amendment-act-2008.md) of the Births, Deaths, Marriages, and Relationships Registration Amendment Act 2008 (2008 No 48).
+- Section 46C(1): amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 
 </details>
 
@@ -1373,7 +1375,7 @@ The Governor-General may from time to time, by Order in Council, make regulation
 - (a) protecting public health and maintaining public decency in relation to cemeteries and burial grounds:
 - (b) regulating the conduct of persons using or frequenting any cemetery or burial ground:
 - (c) prohibiting or regulating the admission of animals to any cemetery or burial ground or Maori burial ground:
-- (d) providing for the removal, after due notice to any known persons entitled to maintain them, of dilapidated or neglected monuments and tablets from cemeteries and burial grounds and from any closed cemetery or closed burial ground in respect of which an notice is not in force under [section 45](#DLM355829):
+- (d) providing for the removal, after due notice to any known persons entitled to maintain them, of dilapidated or neglected monuments and tablets from cemeteries and burial grounds and from any closed cemetery or closed burial ground in respect of which a notice is not in force under [section 45](#DLM355829):
 - (e) regulating the management of any closed cemetery or closed burial ground and any of the matters specified in paragraphs (a) to (c) in relation to any closed cemetery or closed burial ground:
 - (f) prescribing the conditions subject to which and the manner in which the sanction of the Minister may be obtained for the dedication of a denominational burial ground under [section 31](#DLM355491):
 - (g) prescribing forms for the purposes of this Act:
@@ -1533,6 +1535,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Coroners Amendment Act 2016 (2016 No 29): [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
