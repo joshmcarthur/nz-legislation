@@ -9,9 +9,9 @@ assent: "2004-05-19"
 
 # Judicial Conduct Commissioner and Judicial Conduct Panel Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/38/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 21 July 2016
 
 **Assent:** 19 May 2004
 
@@ -74,7 +74,7 @@ In this Act, unless the context otherwise requires,—
   - (i) a referral made under [section 12(2)](#DLM293593) by the Attorney-General; and
   - (ii) a complaint initiated under [section 12(3)](#DLM293593) by the Commissioner
 
-**coroner** means a person who is not a District Court Judge, but holds office as the chief coroner or acting chief coroner, or as a coroner or relief coroner, under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
+**coroner** means a person who is not a District Court Judge, but holds office as the chief coroner, deputy chief coroner, or acting chief coroner, or as a coroner or relief coroner, under the [Coroners Act 2006](../2006/38-coroners-act-2006.md#DLM377056)
 
 **Deputy Commissioner** means a Deputy Judicial Conduct Commissioner appointed under [section 8A](#DLM2840427)
 
@@ -123,6 +123,7 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 5 **coroner**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
+- Section 5 **coroner**: amended, on 21 July 2016, by [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542) of the Coroners Amendment Act 2016 (2016 No 29).
 - Section 5 **Deputy Commissioner**: inserted, on 23 March 2010, by [section 4(1)](../2010/5-judicial-conduct-commissioner-and-judicial-conduct-panel-deputy-commissioner.md#DLM1216612) of the Judicial Conduct Commissioner and Judicial Conduct Panel (Deputy Commissioner and Disposal of Complaints) Amendment Act 2010 (2010 No 5).
 - Section 5 **District Court Judge**: inserted, on 1 July 2007, by [section 145](../2006/38-coroners-act-2006.md#DLM378302) of the Coroners Act 2006 (2006 No 38).
 - Section 5 **Head of Bench** paragraph (eaa): inserted, on 1 July 2009, by [section 87](../2007/101-court-martial-act-2007.md#DLM1002056) of the Court Martial Act 2007 (2007 No 101).
@@ -785,7 +786,7 @@ Complaints made before the commencement of the [Judicial Conduct Commissioner an
 
 </details>
 
-![Image](38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004/judicialsch1diagram1.jpg)
+![Flow diagram of process when complaint received about Judge](38-judicial-conduct-commissioner-and-judicial-conduct-panel-act-2004/judicialsch1diagram1.jpg)
 
 <a id="DLM293721"></a>
 
@@ -1073,6 +1074,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Coroners Amendment Act 2016 (2016 No 29): [section 75](../2016/29-coroners-amendment-act-2016.md#DLM6223542)
 
 [Judicial Conduct Commissioner and Judicial Conduct Panel Amendment Act 2015](../2015/16-judicial-conduct-commissioner-and-judicial-conduct-panel-amendment-act-2015.md#DLM6402913) (2015 No 16)
 
