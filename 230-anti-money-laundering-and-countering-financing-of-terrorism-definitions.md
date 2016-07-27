@@ -10,7 +10,9 @@ gazetted: "2013-05-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/230/en/2013-05-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/230/en/2016-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 27 July 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 27th day of May 2013
 
 Present:<br>His Excellency the Governor-General in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Justice.
 
 Pursuant to [sections 5](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140727), [153](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141061), and [154](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, His Excellency the Governor-General makes the following regulations, acting—
 
@@ -37,9 +45,16 @@ These regulations are the Anti-Money Laundering and Countering Financing of Terr
 
 #### 2 Commencement
 
-(1) These regulations, other than [regulation 12](#DLM5211306), come into force on 30 June 2013.
+(1) These regulations come into force on 30 June 2013.
 
-(2) [Regulation 12](#DLM5211306) comes into force on 28 July 2016.
+(2) *\[Revoked\]*
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(1): amended, on 27 July 2016, by [regulation 7(2)](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864868) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+- Regulation 2(2): revoked, on 27 July 2016, by [regulation 7(3)](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864868) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM5211356"></a>
 
@@ -52,12 +67,6 @@ These regulations amend the [Anti-Money Laundering and Countering Financing of T
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845895)
 
 All regs except regulation 12
-
-2016-07-28
-
-[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845895)
-
-Regulation 12
 
 <a id="DLM5211322"></a>
 
@@ -188,38 +197,34 @@ After [regulation 21](../2011/222-anti-money-laundering-and-countering-financing
 
 #### 12 Regulations 11 to 24 revoked
 
-Revoke [regulations 11 to 24](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845805).
+<details><summary>Amendment history</summary>
+
+- Regulation 12: revoked, on 27 July 2016, by [regulation 7(3)](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864868) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
+*\[Revoked\]*
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM5211376"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations amend the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845895) (the **principal regulations**). The regulations come into force on 30 June 2013, except for *[regulation 12](#DLM5211306)*, which comes into force on 28 July 2016.
-
-*[Regulation 4](#DLM5211322)* amends [regulation 5](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845846) of the principal regulations, which prescribes the threshold for the purposes of the definition of beneficial owner in the [Anti-Money Laundering and Countering Financing of Terrorism Act 2009](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140700) (the **Act**). Currently, a person is taken to be a beneficial owner of an entity if the person owns 25% or more in the entity. The amendment changes the threshold to proportions of more than 25%, thus excluding owners whose stake in an entity is exactly 25%.
-
-*[Regulation 5](#DLM5211324)* inserts *new regulation 5A* in the principal regulations to set a threshold of $1,000 for wire transfers. This regulation supersedes a regulation that was previously in the [Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Regulations 2011](../2011/223-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM3844340).
-
-*[Regulation 6](#DLM5211326)* inserts *new regulation 13A* in the principal regulations to include the receipt, outside of a business relationship, by a beneficiary institution of an amount of more than $1,000 by way of a wire transfer as an occasional transaction. The effect of the inclusion is to require the beneficiary institution to undertake due diligence in respect of the beneficiary.
-
-*[Regulation 7](#DLM5211328)* amends [regulation 15](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845865) of the principal regulations to extend the kinds of stored value instruments (that is, instruments issued to enable purchases of certain goods and services) that, when issued outside of a business relationship, become subject to the requirements of the Act. The additional instruments that become subject to the Act are ones that are capable of being reloaded with $10,000 or more in any consecutive 12-month period or that are capable of being reloaded directly through a transfer from an account held at a financial institution that is unregulated for anti-money laundering and countering financing of terrorism purposes, or that is located in a country with insufficient anti-money laundering and countering financing of terrorism systems and measures. The amendment also aligns [regulation 15](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845865) of the principal regulations with technical changes made by [regulation 8](231-anti-money-laundering-and-countering-financing-of-terrorism-exemptions.md#DLM5211141) of the Anti-Money Laundering and Countering Financing of Terrorism (Exemptions) Amendment Regulations 2013.
-
-*[Regulation 8](#DLM5211330)* amends [regulation 17](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845869) of the principal regulations, which declares persons to be reporting entities for the purposes of the Act if they provide services carried on solely or principally to form legal entities or arrangements or provide related services, including providing a registered office, business address, or accommodation. The amendment deletes the reference to accommodation to avoid capturing as reporting entities persons who merely provide accommodation in relation to a legal person or arrangement.
-
-*[Regulation 9](#DLM5211332)* inserts *new regulation 18A* in the principal regulations to declare that non-finance businesses are not reporting entities merely because they transfer money on behalf of customers to facilitate the purchase of goods or services by those customers.
-
-*[Regulation 10](#DLM5211334)* replaces [regulation 20](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845824) of the principal regulations, which declares that certain professions, such as lawyers and accountants, are not reporting entities, for the purposes of the Act, when they act in the course of their businesses. The effect of the *new regulation 20* is similarly to exempt executors, administrators, and trustees when they provide services in the administration of estates. A trustee who provides services to the beneficiaries of a family trust is also exempted. The new regulation also exempts an employee or any other agent who acts in the ordinary course of the business of an exempted professional.
-
-*[Regulation 11](#DLM5211336)* inserts *new regulation 21A* in the principal regulations to declare that auctioneers and Internet auction providers are not reporting entities for the purposes of the Act merely because they provide relevant services in the course of carrying out their respective businesses.
-
-*[Regulation 12](#DLM5211306)* revokes [regulations 11 to 24](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3845805) of the principal regulations on 28 July 2016, that is, immediately after the date on which those provisions will expire in accordance with [regulation 3](../2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM3846101) of the principal regulations.
-
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 30 May 2013.
 
-These regulations are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132): [regulation 7](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864868)
