@@ -10,9 +10,9 @@ gazetted: "2011-06-30"
 
 # Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2011/222-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2011/222/en/2016-07-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 27 July 2016
 
 Anand Satyanand, Governor-General
 
@@ -45,19 +45,33 @@ These regulations are the Anti-Money Laundering and Countering Financing of Terr
 
 #### 2 Commencement
 
-These regulations come into force on 28 July 2011.
+(1) These regulations come into force on 28 July 2011.
+
+(2) However, [regulations 11 to 24](#DLM3845805) (as replaced by the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) on 27 July 2016) come into force on 27 July 2016.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2(2): inserted, on 27 July 2016, by [regulation 4](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864823) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM3846101"></a>
 
 #### 3 Expiry
 
-[Regulations 11 to 24](#DLM3845805) expire on the close of 27 July 2016.
+[Regulations 11 to 24](#DLM3845805) (as replaced by the [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) on 27 July 2016) expire, in accordance with [section 154(5)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2141062) of the Act, on 27 July 2021.
 
-2016-07-28
+2021-07-27
 
 [Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Regulations 2011](#DLM3845895)
 
-whole regulation expires on 28 July 2016 (rr 11 to 24 on 28 July 2016) and balance of regulation; in accordance with s 154 of the Anti-Money Laundering and Countering Financing of Terrorism Act 2009, also on the same date.
+Regulations 11 to 24 expire on 27 July 2021. If new regulations added, check application of section 154(5) for expiry with drafter. As at 28 July 2016 expiry only applied to regulations 11 to 24 (see PDF email in UI).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3: replaced, on 27 July 2016, by [regulation 5](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864824) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM3845871"></a>
 
@@ -98,7 +112,7 @@ For the purposes of paragraph (b) of the definition of beneficial owner in [sect
 
 <a id="DLM5313086"></a>
 
-#### 5A Applicable threshold value for wire transfer is $1, 000
+#### 5A Applicable threshold value for wire transfer is $1,000
 
 For the purposes of [section 27(1)](../../../act/public/2009/35-anti-money-laundering-and-countering-financing-of-terrorism-act-2009.md#DLM2140866) of the Act, the applicable threshold value of a wire transfer is $1,000.
 
@@ -206,6 +220,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 (2) Every cash transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 11: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
 <a id="DLM3845859"></a>
 
 #### 12 Inclusion: travellers cheques: $5,000 or more
@@ -218,6 +238,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 (2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
 <a id="DLM3845861"></a>
 
 #### 13 Inclusion: money orders or postal orders: $1,000 or more
@@ -229,6 +255,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (c) is for an amount of $1,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked).
 
 (2) Every cash transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM5314600"></a>
 
@@ -243,7 +275,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 <details><summary>Amendment history</summary>
 
-- Regulation 13A: inserted, on 30 June 2013, by [regulation 6](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211326) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 13A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 
 </details>
 
@@ -258,6 +290,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 - (c) is for an amount of $1,000 or more (whether the transaction is carried out in a single operation or several operations that appear to be linked).
 
 (2) Every transaction to which this regulation applies is declared to be an occasional transaction for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM3845865"></a>
 
@@ -299,12 +337,17 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 <details><summary>Amendment history</summary>
 
-- Regulation 15(1): replaced, on 30 June 2013, by [regulation 7(1)](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211328) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
-- Regulation 15(4): replaced, on 30 June 2013, by [regulation 7(2)](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211328) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 15: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 
 </details>
 
 ### Definition of reporting entity
+
+<details><summary>Amendment history</summary>
+
+- Heading: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM3845867"></a>
 
@@ -328,6 +371,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 **wholesale client** has the same meaning as in [section 5C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 16: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
 <a id="DLM3845869"></a>
 
 #### 17 Inclusion: trust and company service providers
@@ -342,7 +391,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 <details><summary>Amendment history</summary>
 
-- Regulation 17(2)(c): replaced, on 30 June 2013, by [regulation 8](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211330) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 17: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 
 </details>
 
@@ -354,6 +403,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 (2) A person to whom this regulation applies is declared not to be a reporting entity for the purposes of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 18: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
 <a id="DLM5314612"></a>
 
 #### 18A Exclusion: non-finance businesses that transfer money to facilitate purchase of goods or services
@@ -364,7 +419,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 <details><summary>Amendment history</summary>
 
-- Regulation 18A: inserted, on 30 June 2013, by [regulation 9](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211332) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 18A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 
 </details>
 
@@ -381,6 +436,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 (3) In this regulation, **registered guest** means a guest whose name and contact details have been recorded by the provider of the accommodation.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 19: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
 <a id="DLM3845824"></a>
 
 #### 20 Exclusion: lawyers, etc
@@ -394,7 +455,7 @@ For the purposes of paragraph (e) of the definition of designated business group
 
 <details><summary>Amendment history</summary>
 
-- Regulation 20: replaced, on 30 June 2013, by [regulation 10](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211334) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 20: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 
 </details>
 
@@ -403,6 +464,12 @@ For the purposes of paragraph (e) of the definition of designated business group
 #### 21 Exclusion: pawnbrokers
 
 It is declared that a person is not a reporting entity, for the purposes of the Act, by reason only that the person carries out a relevant service in the ordinary course of the person's business as a pawnbroker within the meaning of [section 4](../../../act/public/2004/70-secondhand-dealers-and-pawnbrokers-act-2004.md#DLM305119) of the Secondhand Dealers and Pawnbrokers Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 21: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM5314615"></a>
 
@@ -425,7 +492,7 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 
 <details><summary>Amendment history</summary>
 
-- Regulation 21A: inserted, on 30 June 2013, by [regulation 11](../2013/230-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM5211336) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2013 (SR 2013/230).
+- Regulation 21A: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
 
 </details>
 
@@ -435,11 +502,17 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 
 (1) This regulation applies to a financial institution that is—
 
-- (a) in liquidation under [Part 16](../../../act/public/1993/105-companies-act-1993.md#DLM320117) of the Companies Act 1993 or under any other enactment; or
-- (b) in receivership and no debt securities are being offered or issued to the public by, or on behalf of, the financial institution; or
+- (a) in liquidation under [Part 16](../../../act/public/1993/105-companies-act-1993.md#DLM321666) of the Companies Act 1993 or under any other enactment; or
+- (b) in receivership, where no debt securities are being offered or issued to the public by, or on behalf of, the financial institution; or
 - (c) subject to a moratorium that prevents the financial institution from offering or issuing debt securities to the public.
 
 (2) A financial institution to which this regulation applies is declared not to be a reporting entity for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 <a id="DLM3845882"></a>
 
@@ -447,11 +520,23 @@ It is declared that a person is not a reporting entity, for the purposes of the 
 
 Every government department named in [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) of the State Sector Act 1988 is declared not to be a reporting entity for the purposes of the Act.
 
+<details><summary>Amendment history</summary>
+
+- Regulation 23: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
+
 <a id="DLM3845884"></a>
 
 #### 24 Exclusion: Reserve Bank of New Zealand
 
 The Reserve Bank of New Zealand is declared not to be a reporting entity for the purposes of the Act.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 24: replaced, on 27 July 2016, by [regulation 6](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864826) of the Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016 (LI 2016/132).
+
+</details>
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
@@ -474,6 +559,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Anti-Money Laundering and Countering Financing of Terrorism (Definitions) Amendment Regulations 2016](../2016/132-anti-money-laundering-and-countering-financing-of-terrorism-definitions.md#DLM6864815) (LI 2016/132)
 
 Financial Markets (Repeals and Amendments) Act 2013 (2013 No 70): [section 150](../../../act/public/2013/70-financial-markets-repeals-and-amendments-act-2013.md#DLM5561603)
 
