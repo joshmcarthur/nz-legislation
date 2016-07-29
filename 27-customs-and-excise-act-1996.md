@@ -9,9 +9,9 @@ assent: "1996-06-04"
 
 # Customs and Excise Act 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1996/27-customs-and-excise-act-1996.md) · [Official version](https://www.legislation.govt.nz/act/public/1996/27/en/2016-07-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 29 July 2016
 
 **Assent:** 4 June 1996
 
@@ -2626,12 +2626,6 @@ if, in the opinion of the Governor-General, the prohibition is necessary in the 
 
 1966 No 19 s 48(2), (3)(a), (4), (5), (6), (12)
 
-2017-01-01
-
-[Customs Import Prohibition (Trout) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md)
-
-This order expires on the close of 31 December 2016 except so far as it is expressly confirmed by Act of Parliament passed before the end of 2016.
-
 <details><summary>Amendment history</summary>
 
 - Section 54(1)(aa): substituted, on 22 February 2005, by [section 40](../2005/2-films-videos-and-publications-classification-amendment-act-2005.md#DLM333749) of the Films, Videos, and Publications Classification Amendment Act 2005 (2005 No 2).
@@ -2654,6 +2648,18 @@ The explanatory note of an Order in Council made under [section 54(2)](#DLM37846
 - (b) it is revoked at a time stated in the note, unless earlier confirmed by an Act of Parliament; and
 - (c) the stated time is the applicable deadline under [section 47C(1)(a) or (b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
+2018-01-01
+
+[Customs Import Prohibition (Southern Bluefin Tuna) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/198-customs-import-prohibition-southern-bluefin-tuna-order-2016.md)
+
+This order is revoked at the close of 31 December 2017 unless it is earlier confirmed by Act of Parliament.
+
+2018-07-01
+
+[Customs Import Prohibition (High-power Laser Pointers) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md)
+
+This order is revoked at the close of 30 June 2018 unless it is earlier confirmed by an Act of Parliament.
+
 <details><summary>Amendment history</summary>
 
 - Section 54A: inserted, on 1 January 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md) of the Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120).
@@ -2675,6 +2681,18 @@ The explanatory note of an Order in Council made under [section 54(2)](#DLM37846
 2018-11-08
 
 [Customs Import Prohibition (Trout) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/241-customs-import-prohibition-trout-order-2015.md)
+
+2019-10-01
+
+[Customs Import Prohibition (Southern Bluefin Tuna) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/198-customs-import-prohibition-southern-bluefin-tuna-order-2016.md)
+
+expires 3 years after the date on which it comes into force
+
+2020-03-01
+
+[Customs Import Prohibition (High-power Laser Pointers) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/15-customs-import-prohibition-high-power-laser-pointers-order-2017.md)
+
+If this order is confirmed, it will expire on the close of 29 February 2020 unless it is revoked or extended before then.
 
 <a id="DLM378465"></a>
 
@@ -10098,16 +10116,16 @@ The purpose of [sections 282F to 282H](#DLM4421641) is to support certain interi
 
 (2) The Minister may recommend the making of an Order in Council under subsection (1) only if he or she is satisfied, after consulting the Minister for Biosecurity, that a later date is necessary because of a delay in the full operationalisation of the JBMS.
 
-2016-08-01
+2017-09-01
 
 [Customs and Excise Act 1996](#DLM377336)
 
-Sections 282E to 282H expire, or must be taken to have expired, on 1 July 2015 or on a later date appointed by the Governor-General by Order in Council made on the recommendation of the Minister —Also Section 41F of the Biosecurity Act expires Sections 41B to 41E of the Biosecurity Act 1993 when Sections 282E to 282H of the Customs and Excise Act 1996 expire. Later date: 1 August 2016 appointed by LI 2015/112; section 41GAA of the Biosecurity Act 1993 repeals sections 41B to 41F of the Biosecurity Act 1993 on that same date in precedence over the expiry.
+Sections 282E to 282H expire, or must be taken to have expired, on 1 July 2015 or on a later date appointed by the Governor-General by Order in Council made on the recommendation of the Minister —Also Section 41F of the Biosecurity Act expires Sections 41B to 41E of the Biosecurity Act 1993 when Sections 282E to 282H of the Customs and Excise Act 1996 expire. Later date: 1 September 2017 appointed by LI 2016/148; section 41GAA of the Biosecurity Act 1993 repeals sections 41B to 41F of the Biosecurity Act 1993 on that same date in precedence over the expiry.
 
 <details><summary>Amendment history</summary>
 
 - Section 282I: inserted, on 6 April 2012, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/25-customs-and-excise-amendment-act-2012.md) of the Customs and Excise Amendment Act 2012 (2012 No 25).
-- Section 282I(1): 1 August 2016 appointed for the purposes of this subsection, on 25 June 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/112-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) of the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 (LI 2015/112).
+- Section 282I(1): 1 September 2017 appointed for the purposes of this subsection, on 29 July 2016, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/148-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md) of the Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148).
 - Section 282I(1A): inserted, on 24 June 2014, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 - Section 282I(2): amended, on 24 June 2014, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/10-customs-and-excise-border-processingtrade-single-window-and-duties-amendment.md) of the Customs and Excise (Border Processing—Trade Single Window and Duties) Amendment Act 2014 (2014 No 10).
 
@@ -12880,13 +12898,13 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2016 (LI 2016/148): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/148-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md)
+
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
 [Customs and Excise Amendment Act (No 2) 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/100-customs-and-excise-amendment-act-no-2-2015.md) (2015 No 100)
-
-Customs and Excise (Expiry Date for Interim Arrangements for Information Sharing for Joint Border Management) Order 2015 (LI 2015/112): [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/112-customs-and-excise-expiry-date-for-interim-arrangements-for-information-sharing.md)
 
 [Customs and Excise Amendment Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/57-customs-and-excise-amendment-act-2015.md) (2015 No 57)
 
