@@ -2,6 +2,7 @@
 title: "Oamaru Licensing Trust Amendment Order 1998"
 work: "secondary-legislation/pco-drafted/1998/231"
 number: "SR 1998/231"
+made: "1998-08-17"
 gazetted: "1998-08-20"
 ---
 
@@ -9,9 +10,19 @@ gazetted: "1998-08-20"
 
 # Oamaru Licensing Trust Amendment Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/231/en/2007-09-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/231-oamaru-licensing-trust-amendment-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/231/en/2016-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 August 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This order is administered in the Ministry of Justice.
+
+<details><summary>Amendment history</summary>
+
+- Oamaru Licensing Trust Amendment Order 1998: revoked, on 1 August 2016, pursuant to [clause 4](../2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md#DLM6870209) of the Oamaru Licensing Trust (Abolition of Wards) Order 2016 (LI 2016/141).
+
+</details>
 
 PURSUANT to section [209](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md) of the [Sale of Liquor Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md), His Excellency the Governor-General,—
 
@@ -72,7 +83,7 @@ The principal order is amended by revoking Schedule 2, and substituting Schedule
 
 <a id="DLM256799"></a>
 
-## Schedule New Schedule [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1961/145-oamaru-licensing-trust-order-1961.md) substituted
+## Schedule New Schedule 2 substituted
 
 Cl [5](#DLM256798)
 
@@ -117,6 +128,20 @@ This order, which comes into force on 20 August 1998, amends the [Oamaru Licensi
 
 The existing 5 wards of the Oamaru Licensing Trust District are reduced to 3 wards. Ward 1, which comprises the Borough of Oamaru, remains unchanged. The existing Wards 2, 3, 4, and 5 have been consolidated into 2 wards. Ward 1 will be represented by 3 members, and Wards 2 and 3 will each be represented by 1 member. The quorum required for meetings of the Trust has been reduced from 4 to 3.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 20 August 1998.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Oamaru Licensing Trust Amendment Order 1998 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Oamaru Licensing Trust (Abolition of Wards) Order 2016 (LI 2016/141): [clause 4](../2016/141-oamaru-licensing-trust-abolition-of-wards-order-2016.md#DLM6870209)
