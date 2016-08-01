@@ -1,17 +1,28 @@
 ---
-title: "Biosecurity (Bovine Tuberculosis Otago Land Levy) Amendment Order 2004"
+title: "Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004"
 work: "secondary-legislation/pco-drafted/2004/183"
 number: "SR 2004/183"
+made: "2004-06-21"
 gazetted: "2004-06-24"
 ---
 
 <a id="DLM268718"></a>
 
-# Biosecurity (Bovine Tuberculosis Otago Land Levy) Amendment Order 2004
+# Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/183/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/183/en/2016-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-This order is administered in the Ministry of Agriculture and Forestry.
+**Version as at:** 1 August 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
+
+This order is administered by the Ministry for Primary Industries.
+
+<details><summary>Amendment history</summary>
+
+- Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004: revoked, on 1 August 2016, pursuant to [clause 28](../2016/111-biosecurity-bovine-tuberculosiscattle-and-deer-levy-order-2016.md#DLM6838602) of the Biosecurity (Bovine Tuberculosis—Cattle and Deer Levy) Order 2016 (LI 2016/111).
+
+</details>
 
 Pursuant to section [90](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315795) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Agriculture after being satisfied of the matters set out in section [92](../../../act/public/1993/95-biosecurity-act-1993.md#DLM315798) of the [Biosecurity Act 1993](../../../act/public/1993/95-biosecurity-act-1993.md#DLM314622), makes the following order.
 
@@ -40,8 +51,6 @@ This order comes into force on 1 July 2004.
 > - (a) if the land value recorded in the district valuation roll on 1 July of the financial year in which the levy is payable is not more than $5,000 per hectare, the land value recorded in the district valuation roll; or
 > - (b) if the land value recorded in the district valuation roll on 1 July of the financial year in which the levy is payable is more than $5,000 per hectare, a land value calculated by multiplying the total area of the property (in hectares) by $5,000
 
-.
-
 (2) Clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) of the principal order is amended by revoking the definition of **national vector control zone**.
 
 (3) Clause [2](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) of the principal order is amended by omitting from the definition of **occupier** the word “January”, and substituting the word “July”.
@@ -68,7 +77,7 @@ This order comes into force on 1 July 2004.
 
 > (2) If the total area of a rural property is 4 hectares or more and only part of the property is within the Otago region, the levy payable must be calculated in accordance with the following formula:
 >
-> ![Image](183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004/reg_nzl_pub.2004_183_bdy_cl.5_scl.2_gph.4_v1.jpg)
+> ![Formula](183-biosecurity-bovine-tuberculosis-otago-land-levy-amendment-order-2004/reg_nzl_pub.2004_183_bdy_cl.5_scl.2_gph.4_v1.jpg)
 >
 > where—
 >
@@ -79,13 +88,13 @@ This order comes into force on 1 July 2004.
 
 <a id="DLM268732"></a>
 
-#### 6 Clause [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) revoked
+#### 6 Clause 10 revoked
 
 Clause [10](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) of the principal order is revoked.
 
 <a id="DLM268733"></a>
 
-#### 7 New clause [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) substituted
+#### 7 New clause 11 substituted
 
 The principal order is amended by revoking clause [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), and substituting the following clause:
 
@@ -95,7 +104,7 @@ The principal order is amended by revoking clause [11](https://github.com/joshmc
 
 <a id="DLM268735"></a>
 
-#### 8 New clause [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) substituted
+#### 8 New clause 12 substituted
 
 The principal order is amended by revoking clause [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), and substituting the following clause:
 
@@ -112,7 +121,7 @@ The principal order is amended by revoking clause [12](https://github.com/joshmc
 
 <a id="DLM268737"></a>
 
-#### 9 New clause [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) substituted
+#### 9 New clause 13 substituted
 
 The principal order is amended by revoking clause [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), and substituting the following clause:
 
@@ -128,7 +137,7 @@ Clause [14](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-
 
 <a id="DLM268740"></a>
 
-#### 11 New clause [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) inserted
+#### 11 New clause 15A inserted
 
 The principal order is amended by inserting, after clause [15](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), the following clause:
 
@@ -150,11 +159,25 @@ This order, which comes into force on 1 July 2004, amends the Biosecurity (Bovin
 
 The main changes are—
 
-- • the definition of **land value** is inserted and the definitions of **capital value**, **national vector control zone**, and **regional vector control zone** are revoked. The definition of **occupier** is amended (clause [3](#DLM268725)):
-- • a new formula for the calculation of levies is included, and all levies must now be calculated at the same rate, up to a maximum of 0.065% of the land value. Where the levy is less than $10 (excluding goods and services tax), occupiers are exempt from payment (new clauses [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md)):
-- • the date by which notification of the rate of levy must be published is changed to 1 December (new clause [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md)):
-- • a new clause has been inserted to make clear that the levies payable do not include goods and services tax (new clause [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md)).
+- the definition of **land value** is inserted and the definitions of **capital value**, **national vector control zone**, and **regional vector control zone** are revoked. The definition of **occupier** is amended (clause [3](#DLM268725)):
+- a new formula for the calculation of levies is included, and all levies must now be calculated at the same rate, up to a maximum of 0.065% of the land value. Where the levy is less than $10 (excluding goods and services tax), occupiers are exempt from payment (new clauses [4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), [5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), [11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md), and [12](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md)):
+- the date by which notification of the rate of levy must be published is changed to 1 December (new clause [13](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md)):
+- a new clause has been inserted to make clear that the levies payable do not include goods and services tax (new clause [15A](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md)).
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 24 June 2004.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Biosecurity (Bovine Tuberculosis—Otago Land Levy) Amendment Order 2004 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Biosecurity (Bovine Tuberculosis—Cattle and Deer Levy) Order 2016 (LI 2016/111): [clause 28](../2016/111-biosecurity-bovine-tuberculosiscattle-and-deer-levy-order-2016.md#DLM6838602)
