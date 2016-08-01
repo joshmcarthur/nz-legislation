@@ -10,9 +10,9 @@ gazetted: "1998-06-30"
 
 # Biosecurity (National Bovine Tuberculosis Pest Management Plan) Order 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/179-biosecurity-national-bovine-tuberculosis-pest-management-strategy-order-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/179/en/2016-08-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 August 2016
 
 **Former title:** Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Order 1998
 
@@ -402,7 +402,7 @@ The plan remains in force until 30 June 2055.
   - (ii) a person acting with the authority of the owner; and
 - (c) include—
   - (i) the name and address of the person completing, signing, and dating the form:
-  - (ii) the herd identification number of the herd from which the animal is being moved as given to that herd in accordance with the identification system approved by the Director, Preparedness and Partnerships, on 22 June 2012 for the purposes of bovine tuberculosis control, marking the presence or absence in organisms of particular qualities, and meeting the certification requirements of overseas authorities and notified in the *Gazette* on 28 June 2012, at p 2074 (or any other identification system that is approved in its place):
+  - (ii) the herd identification number of the herd from which the animal is being moved as given to that herd in accordance with the identification system approved by the Director, Preparedness and Partnerships, on 22 June 2012 for the purposes of bovine tuberculosis control, marking the presence or absence in organisms of particular qualities, and meeting the certification requirements of overseas authorities and notified in the *Gazette* on 28 June 2012, at page 2074 (or any other identification system that is approved in its place):
   - (iii) the species or class of the animal (examples include hind, dairy cow, heifer, and beef bull):
   - (iv) information on whether the animal was born at the place or establishment from which it is being moved:
   - (v) if the animal was not born at the place or establishment from which it is being moved, information on whether the animal has been managed or kept at that place or establishment for 60 days or more:
@@ -799,26 +799,48 @@ The plan remains in force until 30 June 2055.
 
 #### 19 Funding of plans
 
-The implementation of the plan is to be funded by payments from the following sources:
+(1) The implementation of the plan is to be funded by payments from the following sources:
 
-- (a) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under [section 100L(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act on all cattle beasts slaughtered where that cattle beast weighs more than 27 kilograms dressed weight:
+- (a) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under section 100L(1) of the Act on—
+  - (i) cattle that are slaughtered (if the dressed weight of the cattle beast is or exceeds 40 kg); and
+  - (ii) cattle or deer that are exported live:
 - (b) by payments made by Dairy Insight Incorporated in accordance with the funding agreement, dated 24 November 2003, between the Animal Health Board (Incorporated) (which was replaced as the management agency by TBfree New Zealand on 1 July 2013) and Dairy Insight Incorporated (or any agreement that replaces that agreement):
-- (c) by payments made by deer farmers in accordance with regulations made under the Act:
+- (c) by payments made by deer farmers in accordance with regulations made under the Act, if any:
 - (d) by payments made by cattle farmers in accordance with regulations made under the Act:
 - (e) by payments made by Deer Industry New Zealand (established under the [Deer Industry New Zealand Regulations 2004](../2004/323-deer-industry-new-zealand-regulations-2004.md#DLM289175)) in accordance with the funding agreement, dated 15 December 2003, between the Animal Health Board (Incorporated) (which was replaced as the management agency by TBfree New Zealand on 1 July 2013) and the Game Industry Board (which was replaced by Deer Industry New Zealand on 21 October 2004) (or any agreement that replaces that agreement):
 - (f) by a payment made at the discretion of the Crown:
-- (g) by a payment made at the discretion of each regional council:
-- (h) subject to [section 100L(5)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act, by a levy under [section 100L(1)](../../../act/public/1993/95-biosecurity-act-1993.md#DLM4758114) of the Act on persons within a region.
+- (g) by a payment made at the discretion of each regional council.
+- (h) *\[Revoked\]*
+
+(2) The payments made for each financial year—
+
+- (a) from beef levies must be, in total, the amount of beef funding determined in accordance with the [Schedule](#DLM6911231):
+- (b) from dairy levies must be, in total, the amount of dairy funding determined in accordance with the [Schedule](#DLM6911231):
+- (c) from payments under subclause (1)(e) must be, in total, the amount of deer funding determined in accordance with the [Schedule](#DLM6911231):
+- (d) from the sources in paragraphs (a) to (c) are to be, in total, 59.2% of the plan’s funding under subclause (1) for that financial year.
+
+(3) For the purposes of this clause,—
+
+**beef levies** means levies in respect of beef cattle under subclause (1)(a)(i) and, for the financial year ending 30 June 2017, includes previous beef levies
+
+**dairy levies** means levies in respect of dairy cattle under subclause (1)(a)(i) and payments under subclause (1)(b) and, for the financial year ending 30 June 2017, includes previous dairy levies
+
+**previous beef levies** means payments in respect of the period starting on 1 July 2016 and ending on 31 July 2016 made under the [Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) and the [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) that are attributed by TBfree New Zealand to beef cattle
+
+**previous dairy levies** means payments in respect of the period starting on 1 July 2016 and ending on 31 July 2016 made under the [Biosecurity (Bovine Tuberculosis—Cattle Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/457-biosecurity-bovine-tuberculosiscattle-levy-order-1998.md) and the [Biosecurity (Bovine Tuberculosis—Otago Land Levy) Order 1998](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/442-biosecurity-bovine-tuberculosisotago-land-levy-order-1998.md) that are attributed by TBfree New Zealand to dairy cattle.
 
 <details><summary>Amendment history</summary>
 
 - Clause 19 heading: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Clause 19: amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Clause 19(a): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
-- Clause 19(b): substituted, on 30 September 2004, by [clause 17(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
-- Clause 19(b): amended, on 1 July 2013, by [clause 15(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201157) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
-- Clause 19(e): replaced, on 1 July 2013, by [clause 15(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201157) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
-- Clause 19(h): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 19(1): amended, on 18 September 2012, by [section 93](../../../act/public/2012/73-biosecurity-law-reform-act-2012.md#DLM3388552) of the Biosecurity Law Reform Act 2012 (2012 No 73).
+- Clause 19(1)(a): replaced, on 1 August 2016, by [clause 9(1)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839747) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
+- Clause 19(1)(b): substituted, on 30 September 2004, by [clause 17(1)](../2004/271-biosecurity-national-bovine-tuberculosis-pest-management-strategy-amendment.md#DLM283609) of the Biosecurity (National Bovine Tuberculosis Pest Management Strategy) Amendment Order 2004 (SR 2004/271).
+- Clause 19(1)(b): amended, on 1 July 2013, by [clause 15(1)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201157) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 19(1)(c): amended, on 1 August 2016, by [clause 9(2)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839747) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
+- Clause 19(1)(e): replaced, on 1 July 2013, by [clause 15(2)](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201157) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013 (SR 2013/203).
+- Clause 19(1)(h): revoked, on 1 August 2016, by [clause 9(3)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839747) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
+- Clause 19(2): inserted, on 1 August 2016, by [clause 9(4)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839747) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
+- Clause 19(3): inserted, on 1 August 2016, by [clause 9(4)](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839747) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
 
 </details>
 
@@ -846,6 +868,80 @@ Every regional council may carry out vector control activities and may contribut
 
 </details>
 
+<a id="DLM6911231"></a>
+
+## Schedule Amounts to be paid by beef, dairy, and deer industries
+
+[cl 19(2)](#DLM252693)
+
+<details><summary>Amendment history</summary>
+
+- Schedule: inserted, on 1 August 2016, by [clause 11](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839717) of the Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016 (LI 2016/112).
+
+</details>
+
+<a id="DLM6911206"></a>
+
+#### 1 Interpretation
+
+(1) For the purposes of this schedule,—
+
+**beef farm gate value**, for a financial year, means the average number of beef cattle in New Zealand in a year multiplied by the average revenue per head of beef cattle
+
+**beef funding** means payments from beef levies (as defined in [clause 19(3)](#DLM252693))
+
+**dairy farm gate value**, for a financial year, means the average number of dairy cattle in New Zealand in a year multiplied by the average revenue per head of dairy cattle
+
+**dairy funding** means payments from dairy levies (as defined in [clause 19(3)](#DLM252693))
+
+**deer farm gate value**, for a financial year, means the average number of deer in New Zealand in a year multiplied by the average revenue per head of deer
+
+**deer funding**, for a financial year, means payments under [clause 19(1)(e)](#DLM252693) for that year
+
+**total funding**, for a financial year, means 59.2% of the plan’s funding under [clause 19(1)](#DLM252693) for that financial year.
+
+(2) A reference to an average in subclause (1) is a reference to an average estimated by TBfree New Zealand.
+
+<a id="DLM6911221"></a>
+
+#### 2 Amounts to be paid for the 2016/2017 financial year
+
+For the financial year ending 30 June 2017,—
+
+- (a) beef funding must be $9.4 million:
+- (b) dairy funding must be $27.98 million:
+- (c) deer funding must be $1.08 million.
+
+<a id="DLM6911222"></a>
+
+#### 3 Amounts to be paid for 2017/2018 and later financial years
+
+To calculate the beef funding, dairy funding, and deer funding for a financial year, perform the following calculations:
+
+- (a) calculate a, b, and c as follows:
+
+  a = (beef funding for previous financial year ÷ beef farm gate value for previous financial year) × beef farm gate value for financial year
+
+  b = (dairy funding for previous financial year ÷ dairy farm gate value for previous financial year) × dairy farm gate value for financial year
+
+  c = (deer funding for previous financial year ÷ deer farm gate value for previous financial year) × deer farm gate value for financial year
+
+- (b) then, calculate d as follows:
+
+  d = a + b + c
+
+- (c) then, calculate beef funding as follows:
+
+  (a ÷ d) × total funding for financial year
+
+- (d) then, calculate dairy funding as follows:
+
+  (b ÷ d) × total funding for financial year
+
+- (e) then, calculate deer funding as follows:
+
+  (c ÷ d) × total funding for financial year
+
 Marie Shroff,<br>Clerk of the Executive Council.
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
@@ -868,7 +964,7 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-[Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839727) (LI 2016/112
+[Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2016](../2016/112-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM6839727) (LI 2016/112)
 
 [Biosecurity (National Bovine Tuberculosis Pest Management Plan) Amendment Order 2013](../2013/203-biosecurity-national-bovine-tuberculosis-pest-management-plan-amendment-order.md#DLM5201132) (SR 2013/203)
 
