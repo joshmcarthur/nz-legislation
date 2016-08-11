@@ -10,9 +10,9 @@ gazetted: "2009-03-12"
 
 # Submarine Cables and Pipelines Protection Order 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/41/en/2013-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/41-submarine-cables-and-pipelines-protection-order-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/41/en/2016-08-11/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2013
+**Version as at:** 11 August 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,7 +22,7 @@ At Wellington this 9th day of March 2009
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
@@ -64,22 +64,22 @@ This order comes into force on the 28th day after the date of its notification i
 
 (2) Subclause (1) does not apply to ships that are being used for research carried out by or for the Ministry of Fisheries, as long as the research is carried out without directly or indirectly attaching any of the ships involved to the seabed, whether by anchoring or by any other means.
 
-(3) In the area described in the Schedule under the heading “Area 7—Cook Strait”, subclause (1) does not apply to fishing vessels that are being used for setting or lifting nets or rock lobster pots, or for paua or kina fishing, as long as those activities are carried out—
+(3) In the area described in the [Schedule](#DLM1847701) under the heading “Area 7—Cook Strait”, subclause (1) does not apply to fishing vessels that are being used for setting or lifting nets, finfish pots, or rock lobster pots, or for paua, kina, or rock lobster fishing, as long as those activities are carried out—
 
 - (a) during the hours of daylight; and
 - (b) without directly or indirectly attaching any of the vessels involved to the seabed, whether by anchoring or by any other means; and
 - (c) either—
-  - (i) within 200 metres of the low-water mark of the North Island, other than the line of low-water mark between the notice board placed at a position in latitude 41°17.7465′S, longitude 174°37.1313′E and the notice board placed at a position in latitude 41°18.2165′S, longitude 174°37.7913′E; or
-  - (ii) within 200 metres of the low-water mark of the South Island, other than the line of low-water mark between the notice board placed at a position in latitude 41°19.4963′S, longitude 174°12.9111′E and the notice board placed at a position in latitude 41°19.7963′S, longitude 174°11.8111′E.
+  - (i) within 200 metres of the low-water mark of the North Island, other than the line of low-water mark between the noticeboard placed at a position in latitude 41°17.7471′S, longitude 174°37.1280′E and the noticeboard placed at a position in latitude 41°18.2168′S, longitude 174°37.7936′E; or
+  - (ii) within 200 metres of the low-water mark of the South Island, other than the line of low-water mark between the noticeboard placed at a position in latitude 41°19.5058′S, longitude 174°12.8337′E and the noticeboard placed at a position in latitude 41°19.8388′S, longitude 174°11.8496′E.
 
 (4) Subclause (1) does not apply to ships that are being used for laying, monitoring, maintaining, or repairing submarine cables, or for undertaking other operational activities in respect of submarine cables, if any of those activities are carried out—
 
-- (a) by or for Transpower New Zealand Limited in the area described in the Schedule under the heading “Area 7—Cook Strait”; or
+- (a) by or for Transpower New Zealand Limited in the area described in the [Schedule](#DLM1847701) under the heading “Area 7—Cook Strait”; or
 - (b) by or for Telecom New Zealand Limited or Southern Cross Cables Limited in any of the areas described in the Schedule under the following headings:
   - (i) “Area 2—Hauraki Gulf”:
   - (ii) “Area 5—Muriwai Beach”.
 
-(5) In the area described in the Schedule under the heading “Area 8—Oaonui”, subclause (1) does not apply to any of the following:
+(5) In the area described in the [Schedule](#DLM1847701) under the heading “Area 8—Oaonui”, subclause (1) does not apply to any of the following:
 
 - (a) ships that are being used for constructing, repairing, maintaining, or servicing Maui gas field off-shore platforms, submarine pipelines, and associated off-shore facilities:
 - (b) fishing vessels that are being used for setting or lifting nets or rock lobster pots, or for paua or kina fishing, as long as those activities are carried out—
@@ -87,7 +87,13 @@ This order comes into force on the 28th day after the date of its notification i
   - (ii) without directly or indirectly attaching any of the vessels involved to the seabed, whether by anchoring or by any other means; and
   - (iii) within 2 nautical miles of the low-water mark of the North Island.
 
-(6) In the area described in the Schedule under the heading “Area 10—Maui A and Maui B pipelines”, subclause (1) does not apply to any ships engaged in the construction, repair, maintenance, or servicing of the Maui gas field off-shore platforms, submarine pipelines, and associated off-shore facilities.
+(6) In the area described in the [Schedule](#DLM1847701) under the heading “Area 10—Maui A and Maui B pipelines”, subclause (1) does not apply to any ships engaged in the construction, repair, maintenance, or servicing of the Maui gas field off-shore platforms, submarine pipelines, and associated off-shore facilities.
+
+<details><summary>Amendment history</summary>
+
+- Clause 4(3): replaced, on 11 August 2016, by [clause 4](../2016/163-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2016.md#DLM6877308) of the Submarine Cables and Pipelines Protection Order 2009 Amendment Order 2016 (LI 2016/163).
+
+</details>
 
 <a id="DLM1847720"></a>
 
@@ -173,7 +179,7 @@ All that area bounded by straight lines commencing at position 39°29.1447′S, 
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 12 March 2009.
 
@@ -185,12 +191,14 @@ This is a reprint of the Submarine Cables and Pipelines Protection Order 2009 th
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Submarine Cables and Pipelines Protection Order 2009 Amendment Order 2016](../2016/163-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2016.md#DLM6877310) (LI 2016/163)
 
 [Submarine Cables and Pipelines Protection Order 2009 Amendment Order 2013](../2013/297-submarine-cables-and-pipelines-protection-order-2009-amendment-order-2013.md#DLM5371700) (SR 2013/297)
