@@ -10,9 +10,9 @@ gazetted: "2012-12-20"
 
 # Criminal Procedure Rules 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/415-criminal-procedure-rules-2012.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/415/en/2016-08-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 15 August 2016
 
 Jerry Mateparae, Governor-General
 
@@ -391,7 +391,9 @@ The objective of these rules is to—
 
 - (a) any officer or employee of the person or party acting in the course of their official duties:
 - (b) any constable, if the Commissioner of Police has approved service by a constable on behalf of that person or party:
-- (c) any other person approved by the court or a Registrar in a particular case.
+- (c) any other person approved by the court or a Registrar—
+  - (i) to serve documents generally in criminal proceedings; or
+  - (ii) to serve documents in connection with the particular proceeding or a class of proceedings that includes the particular proceeding.
 
 (6) If the court or a Registrar is responsible for serving a document, it may be served by—
 
@@ -403,6 +405,12 @@ The objective of these rules is to—
 
 - (a) in the case of a private prosecution, if a Judge determines that the charging document should be accepted for filing under [section 26](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865715) of the Act:
 - (b) if the defendant is unrepresented.
+
+<details><summary>Amendment history</summary>
+
+- Rule 2.8(5)(c): replaced, on 15 August 2016, by [rule 4](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880308) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
 
 <a id="DLM4913629"></a>
 
@@ -793,6 +801,7 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
   - (ii) any agreed list of previous convictions and any agreed summary of facts; and
 - (c) if the defendant has been remanded in custody only until the case review hearing, whether he or she agrees to a further remand in custody or intends to apply for bail; and
 - (d) if the defendant has been remanded on bail only until the case review hearing, whether the defendant intends to apply for bail or consents to being remanded in custody; and
+- (da) a summary of facts (including any dispute about the summary of facts the parties wish to raise before the court); and
 - (e) any evidence that the prosecutor or the defendant wishes the court to consider in relation to any application to be made or determined at the case review hearing; and
 - (f) dates on which the prosecutor and the defendant's lawyer expect to be available for any further hearings that may be required; and
 - (g) details of any failure to engage in, or complete, case management discussions and the reasons for that failure; and
@@ -809,6 +818,12 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 (3) If the trial procedure is the jury trial procedure, in addition to the information required by [section 56(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865729) of the Act, every case management memorandum must include the prosecutor's and the defendant's estimates of the length of trial.
 
 (4) In every case, the case management memorandum must indicate whether the [Criminal Disclosure Act 2008](../../../act/public/2008/38-criminal-disclosure-act-2008.md#DLM1378802) has been complied with.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.8(1)(da): inserted, on 15 August 2016, by [rule 5](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880309) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
 
 <a id="DLM4914775"></a>
 
@@ -861,6 +876,14 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 
 ### Subpart 6 Crown notices
 
+**Note**: Subpart 6 should be read in conjunction with the requirements set out in [regulations 4 to 6](../2013/178-crown-prosecution-regulations-2013.md#DLM5193832) of the Crown Prosecution Regulations 2013. [Regulation 4](../2013/178-crown-prosecution-regulations-2013.md#DLM5193832) specifies what a Crown prosecution is, [regulation 5](../2013/178-crown-prosecution-regulations-2013.md#DLM5193833) specifies the time from which the Solicitor-General must assume responsibility for proceedings that are Crown prosecutions, and [regulation 6](../2013/178-crown-prosecution-regulations-2013.md#DLM5193834) sets out the notice periods when amending, adding, or withdrawing charges. As at 1 April 2016, under regulation 6(1)(a) of the Crown Prosecution Regulations 2013, the notice period for many prosecutions expires on the date of the case review hearing.
+
+<details><summary>Amendment history</summary>
+
+- Subpart 6 Note: inserted, on 15 August 2016, by [rule 6](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880310) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
 <a id="DLM4914104"></a>
 
 #### 4.11 Crown prosecution notice
@@ -908,6 +931,37 @@ When a proceeding is adjourned for case review under [section 54](../../../act/p
 
 (2) A Registrar must give the defendant a notice containing the information set out in the [Schedule](#DLM4914108).
 
+<a id="DLM6921800"></a>
+
+#### 4.14 Notice about protocol offence
+
+(1) This rule applies in any proceedings that include a protocol offence.
+
+(2) The prosecutor must file in the court hearing the proceeding a notice that—
+
+- (a) identifies the protocol offence and the class of the protocol offence:
+- (b) states whether the proceeding must be transferred to the High Court because the defendant is charged with a stage-3 offence:
+- (c) states the appropriate court for trial:
+- (d) identifies any jointly charged defendant:
+- (e) states whether a protocol determination has already been made against a jointly charged defendant:
+- (f) states the qualifying features for an offence described in the protocol as a class 1 or class 2 protocol offence:
+- (g) identifies details of any other matter the prosecutor or the defendant wishes the court to consider, including any of the matters in [section 67(4)(b)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360129) of the Act.
+
+(3) If the defendant is represented by a lawyer, the notice filed under subclause (2) must be jointly completed by the prosecutor and the defendant’s lawyer.
+
+(4) The notice filed under subclause (2) must be filed no later than—
+
+- (a) 5 working days before the date of the case review hearing; or
+- (b) before the date specified by the court for the filing of the notice.
+
+(5) In this rule, **stage-3 offence** has the same meaning as in [section 86A](../../../act/public/2002/9-sentencing-act-2002.md#DLM3023002) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4.14: inserted, on 15 August 2016, by [rule 7](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880311) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
 <a id="DLM4914113"></a>
 
 ## Part 5 Procedure for trial
@@ -953,9 +1007,15 @@ Any pre-trial applications, including those under [sections 90](../../../act/pub
 
 #### 5.5 Filing of formal statements
 
-(1) The prosecutor must file the formal statements required by [section 85](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Act not later than 25 working days before the trial callover date.
+(1) The prosecutor must file the formal statements required by [section 85](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM2568006) of the Act not later than 15 working days before the trial callover date.
 
 (2) If a video interview is to be filed as, or with, a formal statement, the prosecutor must file at the same time a transcript of the interview.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5.5(1): amended, on 15 August 2016, by [rule 8](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880314) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
 
 <a id="DLM4914125"></a>
 
@@ -1013,6 +1073,211 @@ In addition to the information required by [section 88](../../../act/public/2011
 (6) The defendant must be given in charge to the jury after the jurors have each received a charge list.
 
 (7) After the defendant has been given in charge to the jury and an address by the Judge (if any), the trial must proceed in accordance with the requirements of [section 107](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360179) of the Act.
+
+<a id="DLM6921806"></a>
+
+## Part 5A Sentencing
+
+<details><summary>Amendment history</summary>
+
+- Part 5A: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921807"></a>
+
+### Subpart 1 Summary of facts if guilty plea entered
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1 heading: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921808"></a>
+
+#### 5A.1 Summary of facts
+
+(1) At the time that a defendant pleads guilty,—
+
+- (a) the prosecutor must provide to the court and the defendant a summary of facts about the offence and the facts alleged against the defendant; and
+- (b) the defendant must advise the court whether the summary of facts is accepted.
+
+(2) If the defendant does not accept the summary of facts,—
+
+- (a) the defendant must identify the facts disputed; and
+- (b) the defendant and the prosecutor must try to resolve the dispute.
+
+(3) If the dispute is resolved, the prosecutor must advise the court of the resolution and of any agreed amendment to the summary of facts as soon as practicable.
+
+(4) If the dispute is not resolved within 10 working days after the guilty plea is entered, the prosecutor and the defendant must notify the court of that fact and seek an indication in accordance with [section 24(2)](../../../act/public/2002/9-sentencing-act-2002.md#DLM135573) of the Sentencing Act 2002.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.1: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921809"></a>
+
+#### 5A.2 Application for leave to amend summary of facts
+
+(1) This rule applies if the Solicitor-General, in accordance with any regulations made under [section 387(1)(a) to (c)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Act, assumes responsibility for a Crown prosecution after the defendant pleads guilty.
+
+(2) If the Solicitor-General or other Crown prosecutor wishes to add material matters of aggravation to the summary of facts, he or she may, by application in writing, seek the leave of the court to amend the summary of facts provided under [rule 5A.1](#DLM6921808).
+
+(3) If the court grants leave under subclause (2), [rule 5A.1](#DLM6921808) applies to the amended summary of facts as if it were the summary of facts first provided under that rule.
+
+(4) An application for leave under subclause (2) must be made within 15 working days after the guilty plea is entered.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.2: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921810"></a>
+
+### Subpart 2 Sentencing memoranda
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2 heading: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921811"></a>
+
+#### 5A.3 Application of this subpart
+
+This subpart applies to sentencing hearings—
+
+- (a) in the High Court:
+- (b) in the District Court, if the Crown has assumed or is to assume responsibility for the proceeding prior to sentencing in accordance with any regulations made under [section 387(1)(a) to (c)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360606) of the Act:
+- (c) in any other criminal proceedings, if the Judge directs that sentencing memoranda be filed.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.3: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921812"></a>
+
+#### 5A.4 Filing of sentencing memoranda
+
+(1) The prosecutor must file a sentencing memorandum in accordance with [rule 5A.5(1)](#DLM6921813) no later than 5 working days before the date of the sentencing hearing.
+
+(2) The defendant must file a sentencing memorandum in accordance with [rule 5A.5(2)](#DLM6921813) no later than 3 working days before the date of the sentencing hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.4: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921813"></a>
+
+#### 5A.5 Sentencing memoranda
+
+(1) A sentencing memorandum filed by the prosecutor must contain the following information (to the extent applicable):
+
+- (a) the purposes and principles of sentencing of particular relevance to the proceeding:
+- (b) the appropriate starting point, including a copy of any decision relied on that is not a guideline judgment:
+- (c) any aggravating factors, both in relation to the offending itself and factors personal to the defendant:
+- (d) any mitigating factors, both in relation to the offending itself and factors personal to the defendant, including what reduction should be made for any guilty plea:
+- (e) the appropriateness of imposing a sentence or order of reparation, with supporting reasons, if the court is lawfully entitled to impose a sentence or order of reparation under [Part 2](../../../act/public/2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002:
+- (f) the appropriateness of a sentence requiring electronic monitoring, with supporting reasons:
+- (g) whether a sentence of preventive detention or a minimum period of imprisonment is sought:
+- (h) whether any supplementary orders, such as protection orders, are sought:
+- (i) the sentence imposed on any co-defendant, including sentencing notes if available:
+- (j) any other relevant matter.
+
+(2) A sentencing memorandum filed by the defendant must (to the extent applicable)—
+
+- (a) identify any information contained in the sentencing memorandum filed by the prosecutor that is disputed:
+- (b) contain the following information:
+  - (i) information that the defendant relies on that is in dispute under paragraph (a):
+  - (ii) the appropriate starting point, including a copy of any decision relied on that is not a guideline judgment or another judgment referred to in the prosecutor’s sentencing memorandum:
+  - (iii) any mitigating factors, both in relation to the offending itself and factors personal to the defendant, including what reduction should be made for any guilty plea:
+  - (iv) the appropriateness of imposing a sentence or order of reparation, with supporting reasons, if the court is lawfully entitled to impose a sentence or order of reparation under [Part 2](../../../act/public/2002/9-sentencing-act-2002.md#DLM135593) of the Sentencing Act 2002:
+  - (v) the appropriateness of a sentence requiring electronic monitoring, with supporting reasons:
+  - (vi) whether the defendant wants the Judge to take account of any restorative justice process or other matter listed in [section 10](../../../act/public/2002/9-sentencing-act-2002.md#DLM135548) of the Sentencing Act 2002:
+  - (vii) any other relevant matter.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.5: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921814"></a>
+
+### Subpart 3 Sentencing hearing
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3 heading: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921815"></a>
+
+#### 5A.6 Sentencing hearing
+
+(1) Unless the court directs otherwise,—
+
+- (a) the order of submissions is that the prosecutor goes first, followed by the defendant:
+- (b) there is no right of reply, except with the leave of the Judge:
+- (c) the summary of facts is taken as read.
+
+(2) A direction under subclause (1) may be given on the court’s own motion or on the application of the prosecutor or the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.6: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921816"></a>
+
+### Subpart 4 Assistance to authorities
+
+<details><summary>Amendment history</summary>
+
+- Subpart 4 heading: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921817"></a>
+
+#### 5A.7 Assistance to authorities
+
+(1) Where the defendant wants assistance given by him or her to the Police or other authorities to be taken into account on a confidential basis at sentencing, the prosecutor and the defendant must prepare a joint memorandum for consideration by the Judge.
+
+(2) The memorandum must be placed in a sealed envelope and provided to the court by the defendant no later than 3 working days before the sentencing hearing.
+
+(3) The confidential information must not be referred to in open court by the prosecutor or the defendant.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.7: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
+
+<a id="DLM6921818"></a>
+
+#### 5A.8 Assistance to authorities known only to prosecutor
+
+(1) Despite [rule 5A.7](#DLM6921817), if the confidential information is not known to the lawyer for the defendant, the prosecutor must prepare a memorandum for consideration by the Judge, including submissions on whether that information should be disclosed to any other person.
+
+(2) The memorandum must be placed in a sealed envelope and provided to the court by the prosecutor no later than 5 working days before the sentencing hearing.
+
+<details><summary>Amendment history</summary>
+
+- Rule 5A.8: inserted, on 15 August 2016, by [rule 9](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880315) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
 
 <a id="DLM4914133"></a>
 
@@ -1296,15 +1561,25 @@ The permanent court record for a court at any place must record such of the foll
 
 #### 8.3 How to give notice of appeal or apply for leave to appeal
 
-(1) A party appeals by filing a notice of appeal.
+(1) A party appeals by filing a notice of appeal in—
 
-(2) If leave is required for an appeal, a party must file a notice of application for leave to appeal instead of a notice of appeal.
+- (a) the registry of the appeal court that is nearest to the registry of the court in which the charging document was filed under [section 14(1)](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360057) of the Act; or
+- (b) if the proceedings were transferred to another court or a different registry of the same court under [section 75](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865739), [76](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3865740), [157](../../../act/public/2011/81-criminal-procedure-act-2011.md#DLM3360268), or another provision of the Act, the registry of the appeal court that is nearest to the registry of the court to which the proceedings were transferred.
+
+(2) If leave is required for an appeal, a party must file a notice of application for leave to appeal instead of a notice of appeal, in accordance with subclause (1)(a) and (b).
 
 (3) The appellant must file sufficient additional copies of the notice of appeal or notice of application for leave to appeal so that a Registrar can provide 1 copy for each other party.
 
 (4) If the appellant is filing the document electronically, there is no need for any additional copies to be filed unless the Registrar requires the notice to be filed in hard-copy form under [rule 2.3(5)](#DLM4913667).
 
 (5) The appellant need not file a notice of appeal if the appeal court gives leave to appeal or determines that leave to appeal is to be determined simultaneously with the appeal.
+
+<details><summary>Amendment history</summary>
+
+- Rule 8.3(1): replaced, on 15 August 2016, by [rule 10](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880329) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+- Rule 8.3(2): replaced, on 15 August 2016, by [rule 10](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880329) of the Criminal Procedure Amendment Rules 2016 (LI 2016/162).
+
+</details>
 
 <a id="DLM4914143"></a>
 
@@ -1600,6 +1875,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Criminal Procedure Amendment Rules 2016](../2016/162-criminal-procedure-amendment-rules-2016.md#DLM6880300) (LI 2016/162)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
