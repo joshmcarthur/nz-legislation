@@ -9,11 +9,25 @@ assent: "2015-08-24"
 
 # Appropriation (2015/16 Estimates) Act 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/67/en/2015-08-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/67-appropriation-2015-16-estimates-act-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/67/en/2016-08-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 August 2016
 
 **Assent:** 24 August 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Treasury.
+
+<details><summary>Amendment history</summary>
+
+- Appropriation (2015/16 Estimates) Act 2015: repealed, on 18 August 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/37-appropriation-2016-17-estimates-act-2016.md) of the Appropriation (2016/17 Estimates) Act 2016 (2016 No 37).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1192,16 +1206,20 @@ The Acts specified in [Schedule 5](#DLM6481729) are repealed.
 
 #### [Appropriation (2014/15 Supplementary Estimates) Act 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/59-appropriation-2014-15-supplementary-estimates-act-2015.md) (2015 No 59)
 
-**Legislative history**
+**Reprints notes**
 
-2015-05-21 Introduction (Bill 24–1), first reading
+### 1 General
 
-2015-06-02 Second reading
+This is a reprint of the Appropriation (2015/16 Estimates) Act 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-08-13 Committee of the whole House
+### 2 Legal status
 
-2015-08-18 Third reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-08-24 Royal assent
+### 3 Editorial and format changes
 
-This Act is administered by the Treasury.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Appropriation (2016/17 Estimates) Act 2016 (2016 No 37): [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/37-appropriation-2016-17-estimates-act-2016.md)
