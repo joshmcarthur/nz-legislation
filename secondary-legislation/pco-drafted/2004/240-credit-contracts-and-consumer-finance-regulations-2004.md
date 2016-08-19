@@ -10,9 +10,9 @@ gazetted: "2004-08-12"
 
 # Credit Contracts and Consumer Finance Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2016-02-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/240-credit-contracts-and-consumer-finance-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/240/en/2016-08-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 19 February 2016
+**Version as at:** 19 August 2016
 
 Silvia Cartwright, Governor-General
 
@@ -743,7 +743,7 @@ A credit contract is exempt from the application of [section 99B](../../../act/p
 (3) The credit contract is exempt from the application of [section 83P(2)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501365) of the Act in relation to the entry onto any premises by a creditor or creditor’s agent for the purpose of repossessing the motor vehicle (and no other consumer goods), but—
 
 - (a) only in relation to the document referred to in [section 83O(1)(c)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501364) of the Act; and
-- (b) only if the creditor or creditor’s agent holds a vehicle recovery authorisation.
+- (b) only if the creditor or creditor’s agent holds a vehicle recovery authorisation and leaves a copy of that authorisation with the notice referred to in [section 83P(2)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501365) of the Act.
 
 (4) The credit contract is exempt from the application of [section 83T(2)](../../../act/public/2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM6501369) of the Act in relation to a creditor authorising, allowing, or permitting a repossession agent or repossession employee to repossess (including by entering residential premises) the motor vehicle (and no other consumer goods), but only if the repossession agent or repossession employee holds a vehicle recovery authorisation.
 
@@ -768,6 +768,7 @@ A credit contract is exempt from the application of [section 99B](../../../act/p
 <details><summary>Amendment history</summary>
 
 - Regulation 18B: inserted, on 19 February 2016, by [regulation 4](../2016/21-credit-contracts-and-consumer-finance-amendment-regulations-2016.md#DLM6727708) of the Credit Contracts and Consumer Finance Amendment Regulations 2016 (LI 2016/21).
+- Regulation 18B(3)(b): amended, on 19 August 2016, by [regulation 5](../2016/21-credit-contracts-and-consumer-finance-amendment-regulations-2016.md#DLM6727701) of the Credit Contracts and Consumer Finance Amendment Regulations 2016 (LI 2016/21).
 
 </details>
 
