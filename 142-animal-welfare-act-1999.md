@@ -9,9 +9,9 @@ assent: "1999-10-14"
 
 # Animal Welfare Act 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2015-11-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/142-animal-welfare-act-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1999/142-animal-welfare-act-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1999/142-animal-welfare-act-1999.md) · [Official version](https://www.legislation.govt.nz/act/public/1999/142/en/2016-08-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 9 November 2015
+**Version as at:** 25 August 2016
 
 **Assent:** 14 October 1999
 
@@ -1284,28 +1284,13 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 #### 41 Guidelines for issue of animal welfare export certificates
 
-(1) The Director-General may from time to time publish guidelines for the issue of animal welfare export certificates.
+<details><summary>Amendment history</summary>
 
-(2) The Director-General may from time to time amend or revoke any guidelines published under subsection (1).
+- Section 41: repealed, on 25 August 2016, by [section 23](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174850) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
 
-(3) The Minister may from time to time direct the Director-General to exercise the power conferred on the Director-General by subsection (1).
+</details>
 
-(4) Subject to subsection (3), nothing in this section obliges the Director-General to publish guidelines under subsection (1).
-
-(5) Any guidelines published under this section may relate—
-
-- (a) to a specific type of animal or to animals generally:
-- (b) to the export of animals by ship or by aircraft or by both:
-- (c) to particular types of animals in particular circumstances.
-
-(6) Before publishing guidelines under this section or any amendment (other than a minor amendment) to any such guidelines, the Director-General must consult with those persons considered by the Director-General to be representative of the classes of persons having an interest in the guidelines or the amendment.
-
-(7) The consultation may be on the guidelines or the amendment or on a document that analyses or assesses the risks associated with the export of animals or particular classes of animals.
-
-(8) The Director-General must—
-
-- (a) make sufficient copies of any guidelines published under this section available for public inspection, free of charge, at the office of the Director-General during normal office hours; and
-- (b) make sufficient copies of those guidelines available either for distribution free of charge or for purchase at a reasonable price during normal office hours at the office of the Director-General.
+*\[Repealed\]*
 
 <a id="DLM50453"></a>
 
@@ -1332,7 +1317,7 @@ The provisions of this Part do not limit the other provisions of this Act.
 
 #### 43 Consideration of application
 
-The Director-General must, in considering any application under [section 42](#DLM50453), have regard to such of the following matters as are relevant:
+(1) The Director-General must, in considering any application under [section 42](#DLM50453), have regard to such of the following matters as are relevant:
 
 - (a) the manner in which the welfare of any animals previously exported by the applicant was attended to on the journey between New Zealand and the country to which they were exported:
 - (b) the capability, skills, and experience of the applicant in relation to the export of animals:
@@ -1345,7 +1330,24 @@ The Director-General must, in considering any application under [section 42](#DL
 - (i) any requirements of the country into which the animal is being exported:
 - (j) any relevant international standard:
 - (k) the date on which it is intended that the animal leave New Zealand:
+- (ka) any regulations made under [section 183C](#DLM6476324) relating to the export of animals:
+- (kb) New Zealand's reputation as a responsible exporter of animals and products made from animals:
 - (l) any other matters that the Director-General considers relevant to the welfare of the animal.
+
+(2) The Director-General may, in considering any application under [section 42](#DLM50453), have regard to the following matters:
+
+- (a) the post-arrival conditions for the management of the animals in the importing country:
+- (b) the manner in which the welfare of any animals previously exported by the applicant was attended to during—
+  - (i) the 30-day period commencing on the date of their arrival in the importing country; or
+  - (ii) any lesser period after their arrival that the Director-General thinks fit.
+
+<details><summary>Amendment history</summary>
+
+- Section 43(1)(ka): inserted, on 25 August 2016, by [section 24(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174851) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 43(1)(kb): inserted, on 25 August 2016, by [section 24(1)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174851) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 43(2): inserted, on 25 August 2016, by [section 24(2)](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174851) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50455"></a>
 
@@ -1379,6 +1381,10 @@ The Director-General must, in considering any application under [section 42](#DL
 - (j) a condition that the animal be provided on the ship or aircraft with facilities specified by the Director-General:
 - (k) a condition specifying the manner in which the animal is to be managed on the journey:
 - (l) any condition specified in any relevant international standard:
+- (la) a condition requiring an exporter to provide a report on the way in which the animals were managed during their journey and to provide any specified information that the Director-General considers relevant:
+- (lb) a condition requiring an exporter to provide a report on the welfare of the animals and to provide any specified information that the Director-General considers relevant, for—
+  - (i) the 30-day period commencing on the date of their arrival in the importing country; or
+  - (ii) any lesser period after their arrival that the Director-General thinks fit:
 - (m) such other conditions as the Director-General considers appropriate for the welfare of the animal.
 
 (2) The Director-General may at any time before the departure of the animal amend or add to the conditions imposed under subsection (1).
@@ -1387,11 +1393,29 @@ The Director-General must, in considering any application under [section 42](#DL
 
 (4) Except where the amendment or addition is necessary to meet the requirements of the country to which the animal is being exported, the Director-General may not, under subsection (2), amend the conditions or add to the conditions in such a way as to impose on the person to whom the animal welfare export certificate has been issued requirements that, at the time of the amendment or addition, that person cannot reasonably be expected to meet before the date of the departure of the animal.
 
+<details><summary>Amendment history</summary>
+
+- Section 45(1)(la): inserted, on 25 August 2016, by [section 25](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174852) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+- Section 45(1)(lb): inserted, on 25 August 2016, by [section 25](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM5174852) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
+
 <a id="DLM50457"></a>
 
 #### 46 Issue of animal welfare export certificate
 
-Subject to satisfactory compliance with, or satisfactory arrangements made for compliance with, all conditions (if any) imposed under [section 45](#DLM50456), the Director-General must issue the certificate by signing it and giving it to the applicant.
+(1) Subject to satisfactory compliance with, or satisfactory arrangements made for compliance with, all conditions (if any) imposed under [section 45](#DLM50456), the Director-General must issue the certificate by signing it and giving it to the applicant.
+
+(2) The failure to comply with any relevant regulations made under this Act is a sufficient ground on which the Director-General may—
+
+- (a) refuse to issue a certificate; or
+- (b) revoke or amend any certificate that has already been issued.
+
+<details><summary>Amendment history</summary>
+
+- Section 45(2): inserted, on 25 August 2016, by [section 26](../2015/49-animal-welfare-amendment-act-no-2-2015.md#DLM6165708) of the Animal Welfare Amendment Act (No 2) 2015 (2015 No 49).
+
+</details>
 
 <a id="DLM50458"></a>
 
