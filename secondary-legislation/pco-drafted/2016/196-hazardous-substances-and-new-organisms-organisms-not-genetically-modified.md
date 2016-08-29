@@ -10,7 +10,7 @@ gazetted: "2016-09-01"
 
 # Hazardous Substances and New Organisms (Organisms Not Genetically Modified) Amendment Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/196/en/2016-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/196-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/196/en/2016-08-29B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 Jerry Mateparae, Governor-General
 
@@ -55,7 +55,7 @@ These regulations amend the [Hazardous Substances and New Organisms (Organisms N
 
 (1) In [regulation 3(1)(b)](../1998/219-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md#DLM255889), delete “or chemical or radiation treatments that cause changes in chromosome number or cause chromosome rearrangements”.
 
-(2) After [regulation 3(b)](../1998/219-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md#DLM255889), insert:
+(2) After [regulation 3(1)(b)](../1998/219-hazardous-substances-and-new-organisms-organisms-not-genetically-modified.md#DLM255889), insert:
 
 > - (ba) organisms that result from mutagenesis that uses chemical or radiation treatments that were in use on or before 29 July 1998:
 
