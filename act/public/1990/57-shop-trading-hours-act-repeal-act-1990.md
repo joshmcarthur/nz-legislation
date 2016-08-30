@@ -1,5 +1,5 @@
 ---
-title: "Shop Trading Hours Act Repeal Act 1990"
+title: "Shop Trading Hours Act 1990"
 work: "act/public/1990/57"
 number: "1990 No 57"
 assent: "1990-07-03"
@@ -7,31 +7,58 @@ assent: "1990-07-03"
 
 <a id="DLM212350"></a>
 
-# Shop Trading Hours Act Repeal Act 1990
+# Shop Trading Hours Act 1990
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2013-12-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1990/57-shop-trading-hours-act-repeal-act-1990.md) · [Official version](https://www.legislation.govt.nz/act/public/1990/57/en/2016-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 18 December 2013
+**Version as at:** 30 August 2016
+
+**Former title:** Shop Trading Hours Act Repeal Act 1990
 
 **Assent:** 3 July 1990
 
 **Commencement:** see section 1(2)
 
-Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry of Business, Innovation, and Employment.
 
-An Act to repeal the Shop Trading Hours Act 1977, and for incidental matters
+<details><summary>Amendment history</summary>
+
+- Act name: replaced, on 30 August 2016, by [section 5(3)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632714) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<details><summary>Amendment history</summary>
+
+- Title: repealed, on 30 August 2016, by [section 4](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632713) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
 
 <a id="DLM212355"></a>
 
-#### 1 Short Title and commencement
+#### 1 Title and commencement
 
-(1) This Act may be cited as the Shop Trading Hours Act Repeal Act 1990.
+(1) This Act is the Shop Trading Hours Act 1990.
 
 (2) This Act shall come into force on 1 August 1990.
+
+<details><summary>Amendment history</summary>
+
+- Section 1 heading: amended, on 30 August 2016, by [section 5(2)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632714) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 1(1): amended, on 30 August 2016, by [section 5(3)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632714) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+### Preliminary provisions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2016, by [section 6](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632715) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
 
 <a id="DLM212356"></a>
 
@@ -39,7 +66,19 @@ An Act to repeal the Shop Trading Hours Act 1977, and for incidental matters
 
 In this Act, unless the context otherwise requires,—
 
+**chief executive** means the chief executive of the department that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Act
+
+**district** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**employer** has the meaning set out in [section 5F](#DLM212368)
+
+**employment agreement** has the meaning set out in [section 5F](#DLM212368)
+
 **goods** includes all personal chattels other than alcohol (within the meaning of the [Sale and Supply of Alcohol Act 2012](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339302)), money, and things in action
+
+**local Easter Sunday shop trading policy** means a policy adopted by a territorial authority under [subpart 1](#DLM6949121) of Part 2
+
+**publicly available** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
 
 **repealed Act** means the Shop Trading Hours Act 1977
 
@@ -47,11 +86,56 @@ In this Act, unless the context otherwise requires,—
 
 - (a) a private home where the owner or occupier's effects are being sold (by auction or otherwise); or
 - (b) a building or place where the only business carried on is that of selling by auction agricultural products, pastoral products, and livestock, or any of them; or
-- (c) a building or place where the only business carried on is that of selling goods to people who are dealers, and buy the goods to sell them again.
+- (c) a building or place where the only business carried on is that of selling goods to people who are dealers, and buy the goods to sell them again
+
+**shop employee** has the meaning set out in [section 5F](#DLM212368)
+
+**special consultative procedure** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002
+
+**territorial authority** has the same meaning as in [section 5(1)](../2002/84-local-government-act-2002.md#DLM170881) of the Local Government Act 2002.
 
 <details><summary>Amendment history</summary>
 
+- Section 2 **chief executive**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **district**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **employer**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **employment agreement**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 - Section 2 **goods**: replaced, on 18 December 2013, by [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984) of the Sale and Supply of Alcohol Act 2012 (2012 No 120).
+- Section 2 **local Easter Sunday shop trading policy**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **publicly available**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **shop employee**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **special consultative procedure**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 2 **territorial authority**: inserted, on 30 August 2016, by [section 7](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632717) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949107"></a>
+
+#### 2A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1AA](#DLM6949124) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Section 2A: inserted, on 30 August 2016, by [section 8](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632730) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949143"></a>
+
+## Part 1 Restricted trading days
+
+<details><summary>Amendment history</summary>
+
+- Part 1 heading: inserted, on 30 August 2016, by [section 9](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632732) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+### General rule
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2016, by [section 9](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632732) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 
 </details>
 
@@ -59,7 +143,7 @@ In this Act, unless the context otherwise requires,—
 
 #### 3 Shops to be closed on Anzac Day morning, Good Friday, Easter Sunday, and Christmas Day
 
-(1) Subject to [sections 4](#DLM212365) and [4A](#DLM212366), every shop shall remain closed—
+(1) Subject to [sections 4](#DLM212365), [4A](#DLM212366), and [4B](#DLM6948796), every shop shall remain closed—
 
 - (a) before 1 pm on Anzac Day; and
 - (b) all day on any day that is Good Friday, Easter Sunday, or Christmas Day.
@@ -75,7 +159,15 @@ In this Act, unless the context otherwise requires,—
 
 <details><summary>Amendment history</summary>
 
-- Section 3(1): amended, on 11 April 2001, by [section 3](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90158) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
+- Section 3(1): amended, on 30 August 2016, by [section 10](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632735) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+### Exemptions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2016, by [section 11](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632736) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 
 </details>
 
@@ -90,7 +182,7 @@ In this Act, unless the context otherwise requires,—
   - (ii) the quantity of goods for sale is no greater than that sufficient to meet the demands of the people who live or are staying in the area where the shop is, and people (other than people travelling in order to buy goods at the shop) travelling through the area; or
 - (b) a shop whose principal business is selling goods falling into one or other of the following categories:
   - (i) goods intended to be bought as souvenirs:
-  - (ii) duty free goods (that is to say goods sold from or through any premises licensed as an export warehouse under Part 4 of the Customs Act 1966 to people intending to take the goods out of New Zealand):
+  - (ii) duty free goods (that is to say goods sold from or through an export warehouse (within the meaning of [section 2(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996) to people intending to take the goods out of New Zealand):
   - (iii) prepared or cooked food ready to be eaten immediately in the form in which it is sold; or
 - (c) a shop at any public passenger transport terminal, or at any station where public passenger transport services stop, whose principal business is selling goods falling into one or other of the following categories:
   - (i) books, magazines, and newspapers:
@@ -103,6 +195,12 @@ In this Act, unless the context otherwise requires,—
 - (a) on 31 July 1990 there was in force in respect of the area in which the shop is situated an order under section 20 of the repealed Act (applied for under section 18(2) of that Act) authorising shops to be open at that time on that day; and
 - (b) all conditions (if any) subject to which the order was made are being (or, as the case may be, have been) complied with.
 
+<details><summary>Amendment history</summary>
+
+- Section 4(1)(b)(ii): amended, on 30 August 2016, by [section 12](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632738) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
 <a id="DLM212366"></a>
 
 #### 4A Garden centres may remain open on Easter Sunday
@@ -112,6 +210,26 @@ In this Act, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 4A: inserted, on 11 April 2001, by [section 4](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90159) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
+
+</details>
+
+<a id="DLM6948796"></a>
+
+#### 4B Shops in certain areas may remain open on Easter Sunday
+
+[Section 3(1)](#DLM212363) does not apply to a shop on Easter Sunday if the shop is located in a district, or part of a district, in which a local Easter Sunday shop trading policy permits shops to open on Easter Sunday.
+
+<details><summary>Amendment history</summary>
+
+- Section 4B: inserted, on 30 August 2016, by [section 13](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632739) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+### Offence
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 30 August 2016, by [section 14](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632741) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 
 </details>
 
@@ -143,6 +261,287 @@ In this Act, unless the context otherwise requires,—
 - Section 5(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(3)(a): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 5(3)(b): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+
+</details>
+
+<a id="DLM6949154"></a>
+
+## Part 2 Trading on Easter Sunday
+
+<details><summary>Amendment history</summary>
+
+- Part 2: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949121"></a>
+
+### Subpart 1 Local Easter Sunday shop trading policies
+
+<details><summary>Amendment history</summary>
+
+- Subpart 1: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949157"></a>
+
+#### 5A Territorial authority may have local Easter Sunday shop trading policy
+
+(1) A territorial authority may have a local Easter Sunday shop trading policy to permit shops to open on Easter Sunday in an area comprising—
+
+- (a) the whole of its district; or
+- (b) any part or parts of its district.
+
+(2) A local Easter Sunday shop trading policy under subsection (1) may not—
+
+- (a) permit shops to open only for some purposes; or
+- (b) permit only some types of shops in the area to open; or
+- (c) specify times at which shops may or may not open; or
+- (d) include any other conditions as to the circumstances in which shops in the area may open.
+
+(3) Nothing in subsection (2) is intended to limit the territorial authority’s power to control any of the matters in subsection (2)(a) to (d) under any other enactment.
+
+(4) A local Easter Sunday shop trading policy under subsection (1)(b) must include either or both of the following:
+
+- (a) a map of the area:
+- (b) a clear description of the boundaries of the area so that they are easily identifiable in practice.
+
+(5) However, where a local Easter Sunday shop trading policy includes both a map and a description of the area and there is an inconsistency between the map and the description, the description prevails.
+
+<details><summary>Amendment history</summary>
+
+- Section 5A: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6948762"></a>
+
+#### 5B Adoption, amendment, and revocation of local Easter Sunday shop trading policy
+
+(1) A territorial authority must use the special consultative procedure when deciding whether to—
+
+- (a) adopt a local Easter Sunday shop trading policy; or
+- (b) amend a local Easter Sunday shop trading policy; or
+- (c) revoke a local Easter Sunday shop trading policy.
+
+(2) Despite subsection (1)(b), a territorial authority may, by resolution made publicly available, make minor changes to, or correct errors in, a local Easter Sunday shop trading policy, but only if the changes or corrections do not affect an existing right of a person to whom the policy applies.
+
+(3) A territorial authority must,—
+
+- (a) as soon as practicable after adopting or amending a local Easter Sunday shop trading policy, make the policy publicly available; and
+- (b) as soon as practicable after deciding to revoke a local Easter Sunday shop trading policy, make publicly available the date on which the revocation is effective.
+
+<details><summary>Amendment history</summary>
+
+- Section 5B: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949160"></a>
+
+#### 5C Review of local Easter Sunday shop trading policy
+
+(1) This section applies if a territorial authority has adopted a local Easter Sunday shop trading policy under [section 5B](#DLM6948762).
+
+(2) The territorial authority must review the first local Easter Sunday shop trading policy adopted by the territorial authority no later than 5 years after adopting the policy.
+
+(3) Subsection (2) does not affect the ability of the territorial authority to review the policy, or any subsequent local Easter Sunday shop trading policy, at any other time.
+
+(4) A territorial authority that is reviewing a local Easter Sunday shop trading policy must use the special consultative procedure to decide whether to—
+
+- (a) amend the policy; or
+- (b) revoke the policy; or
+- (c) replace the policy; or
+- (d) continue the policy without amendment.
+
+(5) A local Easter Sunday shop trading policy that is not reviewed as required by subsection (2) is, if not earlier revoked by the territorial authority concerned, revoked on the day that is 2 years after the date by which the policy is required to be reviewed under that subsection.
+
+<details><summary>Amendment history</summary>
+
+- Section 5C: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949162"></a>
+
+#### 5D Delegation of power in relation to local Easter Sunday shop trading policies
+
+(1) A territorial authority may not delegate to a committee or other subordinate decision-making body, community board, or member or officer of the local authority the power to make a final decision whether to adopt, amend, revoke, or replace a local Easter Sunday shop trading policy, or to continue a local Easter Sunday shop trading policy without amendment following a review.
+
+(2) Nothing in this section restricts the power of a territorial authority to delegate to a committee or other subordinate decision-making body, community board, or member or officer of the territorial authority the power to do anything before the exercise by the territorial authority (after consultation with the committee or body or person) of the power to adopt, amend, revoke, or replace a local Easter Sunday shop trading policy, or to continue a local Easter Sunday shop trading policy without amendment following a review.
+
+<details><summary>Amendment history</summary>
+
+- Section 5D: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949164"></a>
+
+#### 5E Chief executive to be notified of local Easter Sunday shop trading policy
+
+A territorial authority must, within 10 working days after the date on which the territorial authority adopts, amends, or revokes a local Easter Sunday shop trading policy,—
+
+- (a) notify the chief executive of the decision to adopt, amend, or revoke the policy; and
+- (b) provide to the chief executive—
+  - (i) a copy of the resolution to adopt, amend, or revoke the policy; and
+  - (ii) in the case of an adoption or amendment of a policy, a copy of, or an electronic link to, the policy.
+
+<details><summary>Amendment history</summary>
+
+- Section 5E: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949166"></a>
+
+### Subpart 2 Shop employee rights
+
+<details><summary>Amendment history</summary>
+
+- Subpart 2: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949168"></a>
+
+#### 5F Interpretation
+
+In this subpart, unless the context otherwise requires,—
+
+**employer** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
+
+**employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
+
+**shop employee** means an employee within the meaning of [section 6](../2000/24-employment-relations-act-2000.md#DLM58619) of the Employment Relations Act 2000 who works in or from a shop.
+
+<details><summary>Amendment history</summary>
+
+- Section 5F: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949170"></a>
+
+#### 5G Provision requiring shop employee to work, or be available to work, on Easter Sunday unenforceable
+
+A provision in a shop employee’s employment agreement (including an availability provision as defined in [section 67D](../2000/24-employment-relations-act-2000.md#DLM6803002) of the Employment Relations Act 2000) that requires the shop employee to work, or to be available to accept any work that the employer makes available, on Easter Sunday is unenforceable against the shop employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 5G: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6948780"></a>
+
+#### 5H Shop employee’s right to refuse to work on Easter Sunday
+
+A shop employee—
+
+- (a) may refuse to work on Easter Sunday; and
+- (b) is not required to provide the employer with a reason for refusing to work on Easter Sunday.
+
+<details><summary>Amendment history</summary>
+
+- Section 5H: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6948775"></a>
+
+#### 5I Employer’s obligation to notify shop employee of right to refuse to work on Easter Sunday
+
+(1) An employer who wants a shop employee to work on an Easter Sunday must give notice to the shop employee of his or her right to refuse to work on Easter Sunday.
+
+(2) A notice under subsection (1) must—
+
+- (a) be in writing; and
+- (b) be given,—
+  - (i) in the case of a shop employee whose employment with the employer started more than 4 weeks before the relevant Easter Sunday, no earlier than 8 weeks and no later than 4 weeks before the relevant Easter Sunday; and
+  - (ii) in the case of a shop employee whose employment with the employer started 4 weeks or less before the relevant Easter Sunday, as soon as is reasonably practicable after the shop employee’s employment with the employer starts; and
+- (c) be—
+  - (i) delivered in person to the shop employee; or
+  - (ii) sent by email to the shop employee; or
+  - (iii) if a manner of giving notices is specified in the shop employee’s employment agreement, given in the manner specified.
+
+<details><summary>Amendment history</summary>
+
+- Section 5I: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949174"></a>
+
+#### 5J Shop employee’s obligation to notify employer of intention to refuse to work on Easter Sunday
+
+(1) A shop employee who intends to refuse to work on Easter Sunday must give notice to his or her employer of that intention.
+
+(2) A notice under subsection (1) must—
+
+- (a) be in writing; and
+- (b) be given,—
+  - (i) in the case of a shop employee whose employment with the employer started more than 14 days before the relevant Easter Sunday, no later than 14 days after the date on which the shop employee receives a notice under [section 5I](#DLM6948775); and
+  - (ii) in the case of a shop employee whose employment with the employer started 14 days or less before the relevant Easter Sunday, as soon as is reasonably practicable after the shop employee receives a notice under [section 5I](#DLM6948775); and
+- (c) be—
+  - (i) delivered in person to the shop employee’s employer; or
+  - (ii) sent by email to the shop employee’s employer; or
+  - (iii) if a manner of giving notices is specified in the shop employee’s employment agreement, given in the manner specified.
+
+<details><summary>Amendment history</summary>
+
+- Section 5J: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6948784"></a>
+
+#### 5K Employer’s obligation not to take certain actions
+
+(1) A shop employee’s employer, or a representative of that employer, must not—
+
+- (a) compel the shop employee to work on an Easter Sunday; or
+- (b) treat the shop employee adversely because the shop employee refuses to work on an Easter Sunday.
+
+(2) For the purposes of subsection (1)(a), an employer or a representative of an employer **compels** a shop employee to work on an Easter Sunday if the employer or a representative of the employer—
+
+- (a) makes working on an Easter Sunday a condition of the employer continuing to employ the shop employee; or
+- (b) exerts undue influence on the shop employee with a view to inducing the shop employee to work on an Easter Sunday; or
+- (c) requires the shop employee to work on Easter Sunday without giving the shop employee notice under [section 5I](#DLM6948775) of the shop employee’s right to refuse under [section 5H](#DLM6948780).
+
+(3) For the purposes of subsection (1)(b), **treat the shop employee adversely** has the same meaning as **treats an employee adversely** in [section 67F](../2000/24-employment-relations-act-2000.md#DLM6803005) of the Employment Relations Act 2000 as if references to an employee in that section were references to the shop employee.
+
+<details><summary>Amendment history</summary>
+
+- Section 5K: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949177"></a>
+
+#### 5L Personal grievance
+
+(1) A claim by a shop employee that the shop employee’s employer, former employer, or a representative of the employer has contravened [section 5K](#DLM6948784)—
+
+- (a) is a grievance that the shop employee may have against the employer or the former employer; and
+- (b) is a personal grievance as if the claim were a claim listed in [section 103(1)](../2000/24-employment-relations-act-2000.md#DLM60322) of the Employment Relations Act 2000.
+
+(2) The [Employment Relations Act 2000](../2000/24-employment-relations-act-2000.md#DLM58316) applies accordingly.
+
+<details><summary>Amendment history</summary>
+
+- Section 5L: inserted, on 30 August 2016, by [section 15](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632743) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949179"></a>
+
+## Part 3 Miscellaneous matters
+
+<details><summary>Amendment history</summary>
+
+- Part 3 heading: inserted, on 30 August 2016, by [section 16](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632765) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 
 </details>
 
@@ -187,7 +586,7 @@ is hereby consequentially revoked.
 
 #### 7 Consequential protection for certain workers
 
-(1) In this section, and (both as part of this Act and when deemed by this section to have been inserted into any industrial document) in the provisions set out in the [Schedule](#DLM212398), unless the context otherwise requires,—
+(1) In this section, and (both as part of this Act and when deemed by this section to have been inserted into any industrial document) in the provisions set out in [Schedule 1](#DLM212398), unless the context otherwise requires,—
 
 **at night** means at any time between 9 pm on any day and 7 am the next day
 
@@ -199,11 +598,11 @@ is hereby consequentially revoked.
 
 **protected worker**, in relation to an employer on any day, means a worker who has or had been employed by the employer (or persons whose successor the employer is) for the continuous period including all or part of that day and beginning before 1 August 1990 (whether or not the location or designation of the worker has or had changed during that period)
 
-**protective provisions** means the provisions set out in the [Schedule](#DLM212398)
+**protective provisions** means the provisions set out in [Schedule 1](#DLM212398)
 
 **shop worker** means a person who is employed to work in or from any shop or shops, or whose employment at any time is dependent on any shop's being open at that time
 
-**subsequent document**, in relation to an existing document or a subsequent document, means an industrial document that is (in terms of sections 2(2) and 2(3) of the Labour Relations Act 1987) subsequent to that existing or subsequent document.
+**subsequent document**, in relation to an existing document or a subsequent document, means an industrial document that is (in terms of section 2(2) and (3) of the Labour Relations Act 1987) subsequent to that existing or subsequent document.
 
 (2) In any provision deemed by this section to have been inserted in any industrial document, the term **shop**, unless the context otherwise requires, has the meaning assigned to it by [section 2](#DLM212356).
 
@@ -225,7 +624,7 @@ in any subsequent document negotiated under the Labour Relations Act 1987 be dec
 
 be contained in a subsequent document a provision declared (in the provision itself or another provision of the document) to be the protective provision in an amended form; and in that case the protective provision concerned shall not thereafter be deemed by subsection (4) to have been inserted into the subsequent document or any further subsequent document (whether in its original form or in any amended form).
 
-(7) To every industrial document into which any protective provisions are deemed by subsection (4) to have been inserted there shall be attached an annex, numbered in accordance with the [Schedule](#DLM212398),—
+(7) To every industrial document into which any protective provisions are deemed by subsection (4) to have been inserted there shall be attached an annex, numbered in accordance with [Schedule 1](#DLM212398),—
 
 - (a) setting out in full—
   - (i) those inserted provisions; and
@@ -247,25 +646,26 @@ be contained in a subsequent document a provision declared (in the provision its
 - (b) subject to paragraph (a), to the extent that other provisions of the document give workers protection greater or more advantageous than the protection given by the inserted provisions, they shall prevail over the inserted provisions; and
 - (c) subject to paragraphs (a) and (b), to the extent that the inserted provisions conflict with other provisions of the document, the inserted provisions shall prevail.
 
+<details><summary>Amendment history</summary>
+
+- Section 7(1): amended, on 30 August 2016, by [section 17(1)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(1) **protective provisions**: amended, on 30 August 2016, by [section 17(1)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(1) **subsequent document**: amended, on 30 August 2016, by [section 17(2)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 7(7): amended, on 30 August 2016, by [section 17(1)](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632767) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
 <a id="DLM212387"></a>
 
 #### 7A Further consequential protection for certain workers
 
-(1) An employment agreement entered into or made before, on, or after the commencement of the [Shop Trading Hours Act Repeal Amendment Act 2001](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90152) must not be interpreted as requiring a person who is a shop worker in a shop to which [section 4A](#DLM212366) applies to work on Easter Sunday unless the parties to the employment agreement so agree.
-
-(2) Subsection (1) does not apply to an employment agreement relating to a person who is a shop worker employed to work in, or from, or in relation to, any shop that, before the commencement of the [Shop Trading Hours Act Repeal Amendment Act 2001](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90152), was entitled to be open on Easter Sunday under [section 4](#DLM212365).
-
-(3) In this section,—
-
-**employment agreement** has the same meaning as in [section 5](../2000/24-employment-relations-act-2000.md#DLM58337) of the Employment Relations Act 2000
-
-**shop worker** has the same meaning as in [section 7(1)](#DLM212370).
-
 <details><summary>Amendment history</summary>
 
-- Section 7A: inserted, on 11 April 2001, by [section 5](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90161) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
+- Section 7A: repealed, on 30 August 2016, by [section 18](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632769) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM212393"></a>
 
@@ -284,6 +684,10 @@ unless the shop was, on 31 July 1990, entitled to be open at that time by virtue
 
 (2B) Subsection (2A) does not apply to a shop that, before the commencement of the [Shop Trading Hours Act Repeal Amendment Act 2001](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90152), was entitled to be open on Easter Sunday under [section 4](#DLM212365).
 
+(2C) A mandatory opening provision in a lease, licence, contract, covenant, or agreement that was entered into or made before the commencement of the [Shop Trading Hours Amendment Act 2016](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632700) must not be interpreted as requiring a shop to which [section 4B](#DLM6948796) applies to open on Easter Sunday.
+
+(2D) Subsection (2C) does not apply to a shop that, before the commencement of the [Shop Trading Hours Amendment Act 2016](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632700), was entitled to open on Easter Sunday under [section 4](#DLM212365) or [4A](#DLM212366).
+
 (3) In this section, **mandatory opening provision**, in relation to a shop, means a provision—
 
 - (a) requiring the shop to be open at all times when it may lawfully be open; or
@@ -294,6 +698,8 @@ unless the shop was, on 31 July 1990, entitled to be open at that time by virtue
 
 - Section 8(2A): inserted, on 11 April 2001, by [section 6](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90167) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
 - Section 8(2B): inserted, on 11 April 2001, by [section 6](../2001/16-shop-trading-hours-act-repeal-amendment-act-2001.md#DLM90167) of the Shop Trading Hours Act Repeal Amendment Act 2001 (2001 No 16).
+- Section 8(2C): inserted, on 30 August 2016, by [section 19](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632770) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+- Section 8(2D): inserted, on 30 August 2016, by [section 19](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632770) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
 
 </details>
 
@@ -311,11 +717,45 @@ unless the shop was, on 31 July 1990, entitled to be open at that time by virtue
 
 </details>
 
+<a id="DLM6949124"></a>
+
+## Schedule 1AA Transitional, savings, and related provisions
+
+[s 2A](#DLM6949107)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1AA: inserted, on 30 August 2016, by [section 20](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632772) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
+
+<a id="DLM6949103"></a>
+
+## Part 1 Provisions relating to Shop Trading Hours Amendment Act 2016
+
+<a id="DLM6949104"></a>
+
+#### 1 Interpretation
+
+In this Part, **2016 Act** means the [Shop Trading Hours Amendment Act 2016](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632700).
+
+<a id="DLM6949106"></a>
+
+#### 2 Prosecutions initiated before the commencement of 2016 Act
+
+The amendments made by the 2016 Act do not apply to prosecutions initiated under [section 5](#DLM212368) by a charge laid before the commencement of the 2016 Act.
+
 <a id="DLM212398"></a>
 
-## Schedule Protective provisions
+## Schedule 1 Protective provisions
 
 [s 7](#DLM212370)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: amended, on 30 August 2016, by [section 21](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632773) of the Shop Trading Hours Amendment Act 2016 (2016 No 39).
+
+</details>
 
 - (1) No worker shall be required to work on a protected day or at night. No undue influence shall be applied to any worker in an attempt to induce that worker to agree to work on a protected day or at night. No action shall be taken to discriminate against or disadvantage any worker not wishing to work on a protected day or at night. This clause overrides clause 3.
 - (2) A worker who agrees to work on Sundays or at night shall give the employer at least 2 weeks notice of wanting to cease working on Sundays or at night. If a worker stops working on Sundays or at night, the employer does not have to offer the worker other working hours in substitution. This clause overrides clause 3.
@@ -338,7 +778,7 @@ unless the shop was, on 31 July 1990, entitled to be open at that time by virtue
 
 ### 1 General
 
-This is a reprint of the Shop Trading Hours Act Repeal Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
+This is a reprint of the Shop Trading Hours Act 1990 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
 ### 2 Legal status
 
@@ -349,6 +789,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Shop Trading Hours Amendment Act 2016](../2016/39-shop-trading-hours-amendment-act-2016.md#DLM6632700) (2016 No 39)
 
 Sale and Supply of Alcohol Act 2012 (2012 No 120): [section 417(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM3339984)
 
