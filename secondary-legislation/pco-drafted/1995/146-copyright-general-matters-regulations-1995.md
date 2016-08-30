@@ -10,9 +10,9 @@ gazetted: "1995-07-13"
 
 # Copyright (General Matters) Regulations 1995
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1995/146-copyright-general-matters-regulations-1995.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/146/en/2016-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 30 August 2016
 
 Catherine A Tizard, Governor-General
 
@@ -83,7 +83,7 @@ The following bodies are hereby declared to be prescribed bodies for the purpose
 - (a) the Christian Ministries with Disabled Trust, a trust incorporated under the [Charitable Trusts Act 1957](../../../act/public/1957/18-charitable-trusts-act-1957.md#DLM308795):
 - (ab) the Correspondence School Te Kura ā-Tuhi:
 - (b) New Zealand Radio for the Print Disabled Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
-- (c) the Royal New Zealand Foundation of the Blind constituted under the [Royal New Zealand Foundation of the Blind Act 2002](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md):
+- (c) the Royal New Zealand Foundation of the Blind Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md):
 - (d) the University of Auckland constituted under the [University of Auckland Act 1961](../../../act/public/1961/50-university-of-auckland-act-1961.md#DLM334955):
 - (e) the Wellington Braille Club Incorporated, a society incorporated under the [Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md).
 
@@ -92,7 +92,7 @@ The following bodies are hereby declared to be prescribed bodies for the purpose
 - Regulation 5(a): substituted, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
 - Regulation 5(ab): inserted, on 17 January 2008, by [regulation 4](../2007/397-copyright-general-matters-amendment-regulations-2007.md#DLM1120009) of the Copyright (General Matters) Amendment Regulations 2007 (SR 2007/397).
 - Regulation 5(b): substituted, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
-- Regulation 5(c): substituted, on 30 April 2003, by [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md) of the Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)).
+- Regulation 5(c): replaced, on 30 August 2016, by [section 4](../../../act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md#DLM6659610) of the Royal New Zealand Foundation of the Blind Act Repeal Act 2016 (2016 No 2 (P)).
 - Regulation 5(d) : added, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
 - Regulation 5(e) : added, on 21 October 1996, by regulation 2 of the Copyright (General Matters) Regulations 1995, Amendment No 1 (SR 1996/251).
 
@@ -312,7 +312,9 @@ The following regulations are hereby consequentially revoked:
 
 ###### (Front of warrant)
 
-###### **Enforcement officer** *Warrant of appointment*
+###### **Enforcement officer**
+
+###### *Warrant of appointment*
 
 Full name:
 
@@ -485,7 +487,7 @@ Signature:
 
 [rr 5BD](#DLM4126842), [5BE](#DLM4126844)
 
-[Section 144A](../../../act/public/1994/143-copyright-act-1994.md#DLM4127262)/[Section 144B](../../../act/public/1994/143-copyright-act-1994.md#DLM4127264)/Sections 144A and 144B\* Copyright Act 1994
+[Section 144A](../../../act/public/1994/143-copyright-act-1994.md#DLM4127262)/[Section 144B](../../../act/public/1994/143-copyright-act-1994.md#DLM4127264)/Sections 144A and 144B\*, Copyright Act 1994
 
 |  |
 | --- |
@@ -806,6 +808,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+Royal New Zealand Foundation of the Blind Act Repeal Act 2016 (2016 No 2 (P)): [section 4](../../../act/private/2016/2-royal-new-zealand-foundation-of-the-blind-act-repeal-act-2016.md#DLM6659610)
+
 Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [regulation 3(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/104-criminal-procedure-consequential-amendments-regulations-2015.md)
 
 [Copyright (General Matters) Amendment Regulations 2011](../2011/340-copyright-general-matters-amendment-regulations-2011.md#DLM4045100) (SR 2011/340)
@@ -817,8 +821,6 @@ Criminal Procedure (Consequential Amendments) Regulations 2015 (LI 2015/104): [r
 Public Records Act 2005 (2005 No 40): [section 67(2)](../../../act/public/2005/40-public-records-act-2005.md#DLM346105)
 
 [Copyright (General Matters) Amendment Regulations 2003](../2003/162-copyright-general-matters-amendment-regulations-2003.md#DLM197761) (SR 2003/162)
-
-Royal New Zealand Foundation of the Blind Act 2002 (2002 No 3 (P)): [section 28(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/private/2002/3-royal-new-zealand-foundation-of-the-blind-act-2002.md)
 
 [Copyright (General Matters) Amendment Regulations 1998](../1998/281-copyright-general-matters-amendment-regulations-1998.md#DLM260897) (SR 1998/281)
 
