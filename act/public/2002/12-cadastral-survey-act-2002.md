@@ -9,9 +9,9 @@ assent: "2002-05-16"
 
 # Cadastral Survey Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2014-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/12-cadastral-survey-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/12-cadastral-survey-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/12/en/2016-08-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2014
+**Version as at:** 30 August 2016
 
 **Assent:** 16 May 2002
 
@@ -175,6 +175,7 @@ In this Act, unless the context otherwise requires,—
 - (e) to set standards for integrating new cadastral surveys into the cadastre by the chief executive:
 - (f) to set standards for the structure, storage, and provision of cadastral survey data by the chief executive:
 - (g) to set standards for determining when cadastral survey datasets may be used to define interests under tenure systems:
+- (ga) to issue guidelines about standards set by the Surveyor-General under this Act:
 - (h) to provide advice to agencies or officers responsible under any enactment for tenure systems on matters relating to the spatial definition of interests under those systems:
 - (i) to undertake research and liaise with persons and organisations for the purposes of his or her functions:
 - (j) to audit compliance by cadastral surveyors with the standards referred to in paragraph (c):
@@ -188,7 +189,16 @@ In this Act, unless the context otherwise requires,—
 - (c) the efficiency with which the costs and benefits of those measures will be allocated among the Crown, cadastral surveyors, current and future owners of land, and other parties; and
 - (d) the use of cadastral survey data for purposes other than cadastral surveys.
 
+(3) Guidelines issued under section 7(1)(ga) do not have legal effect.
+
 1986 No 123 s 11
+
+<details><summary>Amendment history</summary>
+
+- Section 7(1)(ga): inserted, on 30 August 2016, by [section 12(2)](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634536) of the Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40).
+- Section 7(3): inserted, on 30 August 2016, by [section 12(3)](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634536) of the Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40).
+
+</details>
 
 <a id="DLM142450"></a>
 
@@ -761,7 +771,7 @@ The Board is not required to investigate, and may decline to accept, a complaint
 
 (7) The Board, on hearing the application, may order that the name of the applicant be restored to the register, and may order that the person may, for a period not exceeding 3 years, practise but only subject to any conditions as to employment, supervision, or otherwise that the Board may specify in the order.
 
-(8) All costs and expenses payable, under this section are recoverable as debts due to the Board.
+(8) All costs and expenses payable under this section are recoverable as debts due to the Board.
 
 1986 No 123 s 51
 
@@ -1561,6 +1571,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Canterbury Property Boundaries and Related Matters Act 2016 (2016 No 40): [section 12](../2016/40-canterbury-property-boundaries-and-related-matters-act-2016.md#DLM6634536)
 
 Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102): [section 125](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740664)
 
