@@ -9,9 +9,9 @@ assent: "2002-11-26"
 
 # Construction Contracts Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2015-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/46-construction-contracts-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/46-construction-contracts-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/46-construction-contracts-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/46/en/2016-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2015
+**Version as at:** 1 September 2016
 
 **Assent:** 26 November 2002
 
@@ -243,10 +243,21 @@ In this Act, unless the context otherwise requires,—
   - (v) site restoration, landscaping, and the provision of roadways and other access works:
 - (g) the painting or decorating of the internal or external surfaces of any building or structure.
 
+(1A) **Construction work** includes—
+
+- (a) design or engineering work carried out in New Zealand in respect of work of the kind referred to in subsection (1)(a) to (d) and (f):
+- (b) quantity surveying work carried out in New Zealand in respect of work of the kind referred to in subsection (1)(a) to (g).
+
 (2) Despite subsection (1), **construction work** does not include any of the following work:
 
 - (a) drilling for or extracting oil or natural gas:
 - (b) extracting (whether by underground or surface working) minerals, including tunnelling or boring, or constructing underground works, for that purpose.
+
+<details><summary>Amendment history</summary>
+
+- Section 6(1A): inserted, on 1 September 2016, by [section 6](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998138) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+
+</details>
 
 <a id="DLM163244"></a>
 
@@ -379,14 +390,20 @@ This Act does not apply to—
 
 #### 11A Application of this Act: savings provisions relating to Construction Contracts Amendment Act 2015
 
-The amendments made to this Act on 1 December 2015 by the [Construction Contracts Amendment Act 2015](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998102) do not apply to a construction contract that was entered into before 1 December 2015, unless—
+(1) The amendments made to this Act on 1 December 2015 by the [Construction Contracts Amendment Act 2015](../2015/92-construction-contracts-amendment-act-2015.md#DLM4998102) do not apply to a construction contract that was entered into before 1 December 2015, unless—
 
 - (a) the contract is renewed for a further term on or after 1 December 2015; or
 - (b) the parties agree that the amendments will apply.
 
+(2) [Section 6(1A)](#DLM163241) does not apply to a construction contract that was entered into before 1 September 2016 unless—
+
+- (a) the contract is renewed for a further term on or after 1 September 2016 (in which case that section applies only in relation to those obligations that are incurred or undertaken on or after 1 September 2016); or
+- (b) the parties agree that [section 6(1A)](#DLM163241) will apply.
+
 <details><summary>Amendment history</summary>
 
 - Section 11A: inserted, on 1 December 2015, by [section 10](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560041) of the Construction Contracts Amendment Act 2015 (2015 No 92).
+- Section 11A(2): inserted, on 1 September 2016, by [section 11](../2015/92-construction-contracts-amendment-act-2015.md#DLM6560043) of the Construction Contracts Amendment Act 2015 (2015 No 92).
 
 </details>
 
