@@ -9,9 +9,9 @@ assent: "2014-06-30"
 
 # Vulnerable Children Act 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/40-vulnerable-children-act-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2014/40-vulnerable-children-act-2014.md) · [Official version](https://www.legislation.govt.nz/act/public/2014/40/en/2016-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 1 September 2016
 
 **Assent:** 30 June 2014
 
@@ -827,7 +827,24 @@ The following are regulated services for the purposes of [Part 3](#DLM6157401):
 
 **Policing services**
 
-- (33) specialist child and family policing services provided by Police employees (as defined in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008).
+- (33) specialist child and family policing services provided by Police employees (as defined in [section 4](../2008/72-policing-act-2008.md#DLM1102132) of the Policing Act 2008):
+
+**Local authority services**
+
+- (34) social and support services, including (but not limited to) mentoring and counselling services and community outreach, advocacy, and engagement services:
+- (35) education services, including (but not limited to) learn-to-swim programmes and digital literacy programmes:
+- (36) services provided at community facilities, including (but not limited to) sports and recreation centres, libraries, swimming pools, galleries, and community centres:
+- (37) services provided in public environments, including (but not limited to) surf and beach patrols, skate park guardians, and road safety co-ordinators.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 heading: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+- Schedule 1 item 34: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+- Schedule 1 item 35: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+- Schedule 1 item 36: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+- Schedule 1 item 37: inserted, on 1 September 2016, by [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310) of the Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164).
+
+</details>
 
 <a id="DLM5501909"></a>
 
@@ -907,6 +924,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Vulnerable Children (Specified Organisations and Regulated Services) Regulations 2016 (LI 2016/164): [regulation 6](../../../secondary-legislation/pco-drafted/2016/164-vulnerable-children-specified-organisations-and-regulated-services-regulations.md#DLM6895310)
 
 [Vulnerable Children Act Commencement Order 2015](../../../secondary-legislation/pco-drafted/2015/107-vulnerable-children-act-commencement-order-2015.md#DLM6481023) (LI 2015/107)
 
