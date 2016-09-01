@@ -10,7 +10,9 @@ gazetted: "2016-02-18"
 
 # Health and Safety at Work (Major Hazard Facilities) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2016-02-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/14-health-and-safety-at-work-major-hazard-facilities-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/2016-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 September 2016
 
 Jerry Mateparae, Governor-General
 
@@ -20,10 +22,22 @@ At Wellington this 15th day of February 2016
 
 Present:<br>His Excellency the Governor-General in Council
 
-These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [212](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977215), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
+
+These regulations are made under [sections 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877), [211](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977214), [212](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977215), [213](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977216), [215](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544173), and [218](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977220) of the Health and Safety at Work Act 2015—
 
 - (a) on the advice and with the consent of the Executive Council; and
 - (b) on the recommendation of the Minister for Workplace Relations and Safety made after complying with sections [217](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977219) and [219](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5977221) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Enacting statement: amended, on 1 September 2016, by [regulation 4](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907708) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 **Regulations**
 
@@ -56,6 +70,7 @@ These regulations come into force on 4 April 2016.
 - (c) a pipeline to which the [Health and Safety in Employment (Pipelines) Regulations 1999](../1999/350-health-and-safety-in-employment-pipelines-regulations-1999.md#DLM298847) apply; or
 - (d) transit depots, as defined in [regulation 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001; or
 - (e) designated transfer zones, as defined in [regulation 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/116-hazardous-substances-classes-1-to-5-controls-regulations-2001.md) of the Hazardous Substances (Classes 1 to 5 Controls) Regulations 2001; or
+- (ea) a facility operated by the Armed Forces where munitions are stored; or
 - (f) the transport of specified hazardous substances by road, rail, internal waterways, sea, or air to a facility.
 
 (3) In this regulation, **transport** includes—
@@ -64,6 +79,12 @@ These regulations come into force on 4 April 2016.
 - (b) the unloading of those substances from other types of transport; and
 - (c) the transport of those substances to and from other types of transport; and
 - (d) the loading, unloading, and transport that is carried out at any place, including, but without limitation, at docks, wharves, and marshalling yards.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(2)(ea): inserted, on 1 September 2016, by [regulation 5](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907709) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 ### Interpretation
 
@@ -233,14 +254,28 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 ### Notification process
 
+<a id="DLM6949344"></a>
+
+#### 11A Authorisation of certain facilities
+
+A facility at which specified hazardous substances are present or likely to be present in a quantity that is equal to or exceeds the lower threshold quantity must not be operated unless the facility is designated under this Part.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11A: inserted, on 1 September 2016, by [regulation 6](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907710) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
 <a id="DLM6243946"></a>
 
 #### 12 Duty of operators to notify WorkSafe
 
-(1) The operator of a facility at which specified hazardous substances are present or likely to be present in a quantity that is equal to or exceeds the lower threshold quantity must notify WorkSafe in accordance with [regulation 14](#DLM6243948)—
+(1) The operator of a facility that existed on 4 April 2016 where, as at that date, specified hazardous substances were present or likely to be present in a quantity that is equal to or exceeds the lower threshold quantity must, in order to have the facility designated, notify WorkSafe in accordance with [regulation 14](#DLM6243948)—
 
-- (a) as soon as practicable (but no later than 3 months) after the operator becomes aware, or ought reasonably to have become aware, of the circumstances giving rise to the obligation to notify; or
+- (a) as soon as practicable (but no later than 3 months) after the operator becomes aware or ought reasonably to have become aware that the specified hazardous substances were present or likely to be present in a quantity that is equal to or exceeds the lower threshold quantity; or
 - (b) within any longer period that WorkSafe determines, if satisfied on application by the operator that there is a reasonable excuse for the delayed notification.
+
+(1A) The operator of a facility that existed on 4 April 2016 but which was not on that date a facility to which subclause (1) applies must, in order to have the facility designated, notify WorkSafe in accordance with [regulation 14](#DLM6243948) as soon as practicable before there is any change to the facility due to which specified hazardous substances are present or likely to be present in a quantity that is equal to or exceeds the lower threshold quantity.
 
 (2) An operator who contravenes this regulation commits an offence and is liable on conviction,—
 
@@ -249,11 +284,18 @@ The transitional, savings, and related provisions (if any) set out in [Schedule 
 
 Model Work Health and Safety Regulations (Aust) r 536
 
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1): replaced, on 1 September 2016, by [regulation 7](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907712) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+- Regulation 12(1A): inserted, on 1 September 2016, by [regulation 7](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907712) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
 <a id="DLM6243947"></a>
 
 #### 13 Duty of operators of proposed facilities to notify WorkSafe
 
-(1) The operator of a proposed facility at which specified hazardous substances may be present in a quantity that is equal to or exceeds the lower threshold quantity must notify WorkSafe in accordance with [regulation 14](#DLM6243948) as soon as practicable before—
+(1) The operator of a proposed facility at which specified hazardous substances may be present in a quantity that is equal to or exceeds the lower threshold quantity must, in order to have the proposed facility designated, notify WorkSafe in accordance with [regulation 14](#DLM6243948) as soon as practicable before—
 
 - (a) there is any change in an existing workplace due to which it becomes a facility:
 - (b) any contract is entered into for the construction or purchase of the facility.
@@ -264,6 +306,12 @@ Model Work Health and Safety Regulations (Aust) r 536
 - (b) for any other person, to a fine not exceeding $50,000.
 
 Model Work Health and Safety Regulations (Aust) r 537
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(1): amended, on 1 September 2016, by [regulation 8](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907713) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 <a id="DLM6243948"></a>
 
@@ -447,7 +495,7 @@ Model Work Health and Safety Regulations (Aust) r 545
 
 #### 22 Conditions on designations of major hazard facilities
 
-(1) WorkSafe may impose any conditions it considers reasonably appropriate on a designation made under—
+(1) For the purpose of [section 208](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544172) of the Act, WorkSafe may impose any conditions it considers reasonably appropriate on a designation made under—
 
 - (a) [regulation 19](#DLM6243953) (mandatory designation as major hazard facility); or
 - (b) [regulation 20](#DLM6243954) (discretionary designation of lower tier major hazard facility as upper tier major hazard facility).
@@ -460,9 +508,18 @@ Model Work Health and Safety Regulations (Aust) r 545
 - (d) the provision of additional information to WorkSafe:
 - (e) if the operator is any other person, the qualifications or duties, or both, of any officer of the operator.
 
+(2A) For the purpose of [section 208](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544172) of the Act, it is a condition of the designation of a facility or proposed facility that the operator must provide any notification required by [regulation 74](#DLM6949349).
+
 (3) The operator of a major hazard facility in relation to which any conditions are imposed under this regulation must ensure that the conditions are complied with.
 
 Model Work Health and Safety Regulations (Aust) r 544
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22(1): amended, on 1 September 2016, by [regulation 9(1)](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907714) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+- Regulation 22(2A): inserted, on 1 September 2016, by [regulation 9(2)](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907714) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 <a id="DLM6243961"></a>
 
@@ -1002,12 +1059,20 @@ Model Work Health and Safety Regulations (Aust) r 549(2)
 - (a) for a proposed facility, at least 6 months before the date on which the operator intends to commence operating the facility or by any later date that WorkSafe specifies in writing; or
 - (b) for an existing upper tier major hazard facility, in accordance with [clause 2](#DLM6666401) of Schedule 1 or by any later date that WorkSafe specifies in writing.
 
+(3A) The safety case given to WorkSafe must be accompanied by the relevant fee for assessing the safety case under [regulation 70](#DLM6949323).
+
 (4) An operator who contravenes subclause (1) or (3) commits an offence and is liable on conviction,—
 
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
 SR 2013/208 [rr 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md), [27](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md); Model Work Health and Safety Regulations (Aust) r 561
+
+<details><summary>Amendment history</summary>
+
+- Regulation 45(3A): inserted, on 1 September 2016, by [regulation 10](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907715) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 <a id="DLM6243986"></a>
 
@@ -1050,7 +1115,9 @@ SR 2013/208 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 #### 48 WorkSafe must notify operator of decision
 
-(1) As soon as practicable and within 4 months of receiving a safety case or an amended safety case, WorkSafe must—
+(1AA) WorkSafe must assess a safety case that is given to WorkSafe, along with the relevant fee, in accordance with [regulation 45](#DLM6243985).
+
+(1) As soon as practicable and within 4 months of receiving a safety case or an amended safety case and the relevant fee, WorkSafe must—
 
 - (a) accept the safety case; or
 - (b) accept the safety case subject to conditions or limitations; or
@@ -1067,6 +1134,13 @@ SR 2013/208 [r 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) give the operator a proposed timetable for WorkSafe’s consideration of, and decision on, the safety case or amended safety case.
 
 SR 2013/208 [r 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 48(1AA): inserted, on 1 September 2016, by [regulation 11(1)](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907716) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+- Regulation 48(1): amended, on 1 September 2016, by [regulation 11(2)](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907716) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 <a id="DLM6243990"></a>
 
@@ -1131,6 +1205,8 @@ SR 2013/208 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 (2) If any of subclause (1)(a) to (f) applies, a revised safety case must be given to WorkSafe as soon as practicable.
 
+(2A) The revised safety case given to WorkSafe must be accompanied by the relevant fee for assessing the revised safety case under [regulation 70](#DLM6949323).
+
 (3) WorkSafe may agree, in writing, that the revised safety case may take the form of revisions to a part or specified parts of the accepted safety case.
 
 (4) An operator who contravenes subclause (1) or (2) commits an offence and is liable on conviction,—
@@ -1140,11 +1216,19 @@ SR 2013/208 [r 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/208 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 52(2A): inserted, on 1 September 2016, by [regulation 12](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907717) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
 <a id="DLM6243997"></a>
 
 #### 53 WorkSafe may request revised safety case
 
 (1) The operator of an upper tier major hazard facility in respect of which there is an accepted safety case must prepare a revised safety case and give it to WorkSafe if WorkSafe so requests in writing.
+
+(1A) The revised safety case given to WorkSafe must be accompanied by the relevant fee for assessing the revised safety case under [regulation 70](#DLM6949323).
 
 (2) Without limiting subclause (1), WorkSafe may request a revised safety case if—
 
@@ -1187,11 +1271,19 @@ SR 2013/208 [r 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 
 SR 2013/208 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 53(1A): inserted, on 1 September 2016, by [regulation 13](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907718) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
 <a id="DLM6243998"></a>
 
 #### 54 Duty to give revised safety case within 5 years
 
 (1) The operator of an upper tier major hazard facility in respect of which there is an accepted safety case must prepare a revised safety case and give it to WorkSafe no later than 5 years after the date on which a safety case for the upper tier major hazard facility was accepted.
+
+(1A) The revised safety case given to WorkSafe must be accompanied by the relevant fee for assessing the revised safety case under [regulation 70](#DLM6949323).
 
 (2) WorkSafe may extend the period within which an operator must give a revised safety case if a revised safety case has been accepted within the 5-year period.
 
@@ -1203,6 +1295,12 @@ SR 2013/208 [r 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/sec
 - (b) for any other person, to a fine not exceeding $50,000.
 
 SR 2013/208 [r 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 54(1A): inserted, on 1 September 2016, by [regulation 14](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907719) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
 
 <a id="DLM6244000"></a>
 
@@ -1514,6 +1612,141 @@ Model Work Health and Safety Regulations (Aust) r 573
 - (a) for an individual, to a fine not exceeding $6,000:
 - (b) for any other person, to a fine not exceeding $30,000.
 
+### Fees and levies
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949323"></a>
+
+#### 70 Fees for safety case assessment
+
+(1) The fee for assessing the safety case for a facility for the purpose of WorkSafe making a decision under [regulation 48(1)](#DLM6243989) is the relevant fee specified in the second column of [Part 1](#DLM6949357) of Schedule 8, unless subclause (3) applies.
+
+(2) The fee for assessing a revised safety case for the facility for the purpose of WorkSafe making a decision under [regulation 55](#DLM6244000) is the relevant fee specified in the second column of [Part 2](#DLM6949359) of Schedule 8, unless subclause (3) applies.
+
+(3) If an operator operates more than 1 upper tier facility under safety management systems that are substantially the same,—
+
+- (a) the full fee specified in [Part 1](#DLM6949357) or [2](#DLM6949359) of Schedule 8 applies to one of those major hazard facilities; and
+- (b) the discounted fee specified in [Part 1](#DLM6949357) or [2](#DLM6949359) of Schedule 8 applies to each of the other major hazard facilities.
+
+(4) In subclause (3)(a), the major hazard facility to which the full fee applies is that facility, or one of those facilities, operated by the operator to which the highest fee under [Part 1](#DLM6949357) or [Part 2](#DLM6949359) of Schedule 8 applies.
+
+**Example**
+
+**Example 1**
+
+If the operator operates 1 or more Type 3 upper tier major hazard facilities under safety management systems that are substantially the same, that Type 3 upper tier major hazard facility (or one of those Type 3 major hazard facilities) is the facility to which the full fee applies.
+
+**Example**
+
+**Example 2**
+
+If the operator operates two Type 2 and two Type 1 upper tier major hazard facilities under safety management systems that are substantially the same, one of the Type 2 upper tier major hazard facilities is the facility to which the full fee applies.
+
+(5) The amounts of fees in [Parts 1](#DLM6949357) and [2](#DLM6949359) of Schedule 8 are exclusive of any goods and services tax payable.
+
+(6) The amount of any unpaid fee is recoverable in any court of competent jurisdiction as a debt due to WorkSafe.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 70: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949390"></a>
+
+#### 71 WorkSafe may refund safety case assessment fee
+
+WorkSafe may refund a fee paid under [regulation 70](#DLM6949323) if the operator of the major hazard facility withdraws the safety case or revised safety case before WorkSafe begins assessing it.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 71: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949332"></a>
+
+#### 72 Payment of annual levy
+
+(1) The operator of a major hazard facility or of a proposed facility who has been given a certificate of the designation of the facility under [Part 2](#DLM6243944) must pay to WorkSafe the relevant annual levy prescribed by this regulation.
+
+(2) The operator of a proposed facility referred to in subclause (1) is not required to pay an annual levy under this regulation until specified hazardous substances are for the first time present at the facility in a quantity that is equal to or exceeds the lower threshold quantity.
+
+(3) The amount of annual levy payable is the relevant amount specified in [Part 3](#DLM6949369) of Schedule 8.
+
+(4) The amounts of levies in [Part 3](#DLM6949369) of Schedule 8 are exclusive of any goods and services tax payable.
+
+(5) The levy is due on 1 July of each year and must be paid by 1 August of each year, except in the first year of operation as a designated major hazard facility.
+
+(6) In the first year of operation of a designated major hazard facility, the levy to be paid—
+
+- (a) is the amount calculated by WorkSafe in accordance with the following formula:
+
+  $L1 = $A × (M÷12)
+
+  $L1 is the amount of levy payable in the first year of operation
+
+  $A is the relevant amount of annual levy specified in [Part 3](#DLM6949369) of Schedule 8
+
+  M is the number of full months between the date on which designation of the facility takes effect (as stated in a certificate under [regulation 21](#DLM6243959)) and the following 1 July; and
+
+- (b) must be paid no later than 1 month after the date of WorkSafe’s invoice for the levy.
+
+(7) WorkSafe may, on request by an operator, extend the time by which an annual levy must be paid.
+
+(8) WorkSafe must—
+
+- (a) account separately for each levy payment received; and
+- (b) pay each levy payment into a Crown Bank Account.
+
+(9) The amount of any unpaid levy is recoverable in any court of competent jurisdiction as a debt due to WorkSafe on behalf of the Crown.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949394"></a>
+
+#### 73 Review of fees and annual levies
+
+(1) The Minister must commence a review of the amounts of fees under [regulation 70](#DLM6949323) and levies under [regulation 72](#DLM6949332) by 1 September 2021.
+
+(2) Nothing in subclause (1) prevents the Minister from reviewing the fees and levies at any other time.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 73: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949349"></a>
+
+#### 74 Duty to notify of certain changes to major hazard facility
+
+(1) The operator of a major hazard facility must notify WorkSafe if a purpose or use of any specified hazardous substance at the facility changes in a way that has the effect of changing the facility from one type of major hazard facility referred to in [Schedule 8](#DLM6949355) to another type of major hazard facility referred to in that schedule.
+
+(2) For the purpose of [regulation 72(2)](#DLM6949332), an operator of a proposed facility who has notified WorkSafe under [regulation 13](#DLM6243947) must notify WorkSafe when specified hazardous substances are for the first time present at the facility in a quantity that is equal to or exceeds the lower threshold quantity.
+
+(3) Notification under subclause (1) or (2) must be given—
+
+- (a) as soon as practicable after the operator becomes aware, or ought reasonably to have become aware, of the circumstances giving rise to the obligation to notify; and
+- (b) in the manner and form required by WorkSafe.
+
+(4) Notification under subclause (2) must specify the date on which the quantity of specified hazardous substances present at the facility is equal to or exceeds the lower threshold quantity.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 74: inserted, on 1 September 2016, by [regulation 15](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907720) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
 <a id="DLM6666412"></a>
 
 ## Schedule 1 Transitional, savings, and related provisions
@@ -1562,6 +1795,41 @@ rr [11](#DLM6666411), [43](#DLM6243984)
 (7) If this clause applies, [regulation 48](#DLM6243989) does not apply.
 
 SR 2013/208 [r 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/208-health-and-safety-in-employment-petroleum-exploration-and-extraction.md)
+
+<a id="DLM6949397"></a>
+
+## Part 2 Provisions relating to Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 September 2016, by [regulation 16](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907731) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949399"></a>
+
+#### 3 Interpretation
+
+In this Part, **commencement date** means 1 September 2016.
+
+<a id="DLM6949602"></a>
+
+#### 4 Existing facilities not yet designated
+
+(1) This clause applies to—
+
+- (a) a facility for which notification was given under [regulation 12(1)](#DLM6243946) as in force immediately before the commencement date, but which has not yet been designated; and
+- (b) a facility to which [regulation 12(1)](#DLM6243946) applies where the operator has not given notification in time to comply with that provision.
+
+(2) [Regulation 11A](#DLM6949344) does not apply to the facility between the date of notification and the date on which designation of the facility takes effect (as stated in a certificate under [regulation 21](#DLM6243959)).
+
+<a id="DLM6949603"></a>
+
+#### 5 Levy for major hazard facility already designated
+
+(1) This clause applies to an existing major hazard facility the designation of which takes effect (as stated in a certificate under [regulation 21](#DLM6243959)) before the commencement date.
+
+(2) The calculation under [regulation 72(6)](#DLM6949332) of the amount of levy payable in the first year of operation of the major hazard facility must not take into account the period before the commencement date during which the facility was designated.
 
 <a id="DLM6244015"></a>
 
@@ -2056,86 +2324,94 @@ rr [5](#DLM6698514), [6](#DLM6698516), [7](#DLM6698517), [8](#DLM6698518), [26](
     - (ii) if it is not reasonably practicable to eliminate the risk of a major incident occurring, minimise the risk to the extent that is reasonably practicable; and
   - (d) in the event of a major incident occurring, the control measures to be implemented by the operator will minimise the incident’s magnitude and the severity of health and safety consequences to the extent that is reasonably practicable.
 
+<a id="DLM6949355"></a>
+
+## Schedule 8 Fees and levies
+
+[rr 70](#DLM6949323), [72](#DLM6949332)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8: inserted, on 1 September 2016, by [regulation 17](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907732) of the Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016 (LI 2016/174).
+
+</details>
+
+<a id="DLM6949605"></a>
+
+#### 1 Interpretation
+
+(1) In this schedule, a major hazard facility is a **Type 1** major hazard facility if 1 or more of the following apply:
+
+- (a) every specified hazardous substance is only present or likely to be present for 1 or more of the following purposes:
+  - (i) storage:
+  - (ii) repacking:
+  - (iii) distribution:
+- (b) every specified hazardous substance is only circulated in a closed circuit (including a refrigeration system):
+- (c) every specified hazardous substance is only used in a way that immediately consumes or dilutes the substance so that it ceases to be a specified hazardous substance.
+
+(2) In this schedule, a major hazard facility is a **Type 2** major hazard facility if it is neither Type 1 nor Type 3.
+
+(3) In this schedule, a major hazard facility is a **Type 3** major hazard facility if the specified hazardous substances present or likely to be present are used in a complex process that results in a physical or chemical change to the substances.
+
+(4) In subclause (3), a **complex process** includes the following:
+
+- (a) multiple processes (other than the processes set out in subclause (1)):
+- (b) 1 or more chemical reactions:
+- (c) 1 or more processes at high or low temperature.
+
+<a id="DLM6949357"></a>
+
+### Part 1 Fees for assessment of new safety case
+
+| **Type of upper tier major hazard facility** | **Fee ($)** | **Discounted fee for each additional facility ($)** |
+| --- | --- | --- |
+| Type 1 | 45,000 | 36,000 |
+| Type 2 | 56,000 | 44,800 |
+| Type 3 | 67,000 | 54,000 |
+
+<a id="DLM6949359"></a>
+
+### Part 2 Fees for assessment of revised safety case
+
+| **Type of upper tier major hazard facility** | **Fee ($)** | **Discounted fee for each additional facility ($)** |
+| --- | --- | --- |
+| Type 1 | 20,000 | 16,000 |
+| Type 2 | 25,000 | 20,000 |
+| Type 3 | 30,000 | 24,000 |
+
+<a id="DLM6949369"></a>
+
+### Part 3 Annual levies for major hazard facility
+
+| **Category of major hazard facility** | **Levy ($)** |
+| --- | --- |
+| Lower tier major hazard facility—Type 1 | 12,500 |
+| Lower tier major hazard facility—Type 2 | 15,000 |
+| Lower tier major hazard facility—Type 3 | 18,000 |
+| Upper tier major hazard facility—Type 1 | 23,000 |
+| Upper tier major hazard facility—Type 2 | 28,000 |
+| Upper tier major hazard facility—Type 3 | 34,000 |
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6244038"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations, which come into force on 4 April 2016, are made under the [Health and Safety at Work Act 2015](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976602) (the **Act**).
-
-These regulations deal with matters relating to the health and safety of people involved in the operation of, and local communities located near, major hazard facilities. Broadly, there are 2 categories of major hazard facilities under these regulations: lower tier major hazard facilities and upper tier major hazard facilities. WorkSafe New Zealand (**WorkSafe**) has functions under these regulations to designate major hazard facilities into either of the 2 categories. These regulations provide for threshold quantities of specified hazardous substances and methods of determining whether a facility is a lower tier major hazard facility or an upper tier major hazard facility, calculated on the basis of quantities of 1 or more specified hazardous substances that a facility contains.
-
-*[Part 1](#DLM6698535)* (*[regulations 3 to 11](#DLM6243906)*)—
-
-- provides the extent of application of these regulations (*[regulation 3](#DLM6243906)*):
-- defines or refers to the terms that are used or defined in these regulations (*[regulations 4 to 10](#DLM6243907)*):
-- refers, in *[regulation 11](#DLM6666411)*, to *[Schedule 1](#DLM6666412)*, which deals with transitional, savings, and related provisions.
-
-*[Part 2](#DLM6243944)* (*[regulations 12 to 25](#DLM6243946)*) provides—
-
-- the duties of operators in relation to notification to WorkSafe in relation to facilities and proposed facilities (*[regulations 12 to 14](#DLM6243946)*) and proposed changes in operators (*[regulation 17](#DLM6243958)*):
-- WorkSafe’s functions and obligations in relation to assessing notifications (*[regulation 15](#DLM6243951)*), reviewing facilities (*[regulation 16](#DLM6243952)*), and reviewing the suitability of operators (*[regulation 18](#DLM6243957)*):
-- the designation process for major hazard facilities as lower tier major hazard facilities and upper tier major hazard facilities (*[regulations 19 to 24](#DLM6243953)*):
-- the criteria that WorkSafe must be satisfied have been met before granting an exemption under [section 220](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM6544175) of the Act (*[regulation 25](#DLM6722506)*).
-
-*[Part 3](#DLM6243963)* (*[regulations 26 to 29](#DLM6243964)*) provides—
-
-- the categories and names of specified hazardous substances (as set out in *[Schedule 2](#DLM6244015)*):
-- the methods of calculating threshold quantities of specified hazardous substances.
-
-*[Part 4](#DLM6243971)* (*[regulations 30 to 39](#DLM6243974)*) provides the duties of operators and is divided into 3 subparts.
-
-*[Subpart 1](#DLM6670300)* (*[regulations 30 to 35](#DLM6243974)*) provides the duties of all major hazard facility operators, including—
-
-- the duty to implement control measures (*[regulation 30](#DLM6243974)*):
-- the duty to prepare and test an emergency plan (*[regulations 31](#DLM6243977) and [32](#DLM6243978)* and matters to be included in an emergency plan as set out in *[Schedule 3](#DLM6244029)*):
-- the duty to notify notifiable incidents (*[regulation 34](#DLM6284502)*) and specifies the types of incidents arising out of, or in connection with, a major hazard facility that are notifiable incidents, under [section 24(1)(m)](../../../act/public/2015/70-health-and-safety-at-work-act-2015.md#DLM5976877) of the Act, in a major hazard facility (*[regulation 33](#DLM6698541)* and information required in a notice of a notifiable incident as set out in *[Schedule 4](#DLM6413507)*):
-- the duty to undertake ongoing review of emergency plans, safety assessments, major accident prevention policies, safety management systems, and safety cases (*[regulation 35](#DLM6243994)*).
-
-*[Subpart 2](#DLM6670303)* (*[regulations 36](#DLM6670304) and [37](#DLM6708904)*) provides the duties of operators of lower tier major hazard facilities, including—
-
-- the duty to prepare and implement a major accident prevention policy by establishing a safety management system (*[regulation 36](#DLM6670304)* and matters to be included in a safety management system as set out in *[Schedule 5](#DLM6244020)*):
-- the duty to retain records of a major accident prevention policy (*[regulation 37](#DLM6708904)*).
-
-*[Subpart 3](#DLM6670302)* (*[regulations 38](#DLM6243973) and [39](#DLM6243976)*) provides the duties of operators of upper tier major hazard facilities, including—
-
-- the duty to conduct a safety assessment (*[regulation 38](#DLM6243973)*):
-- the duty to establish and implement a safety management system (*[regulation 39](#DLM6243976)* and matters to be included in a safety management system as set out in *[Schedule 5](#DLM6244020)*).
-
-*[Part 5](#DLM6350801)* (*[regulations 40 to 59](#DLM6243980)*) deals with design notices and safety cases for upper tier major hazard facilities and is divided into 2 subparts.
-
-*[Subpart 1](#DLM6350802)* (*[regulations 40 to 42](#DLM6243980)*) includes various duties of operators in relation to giving design notices, including information required in design notices as set out in *[Schedule 6](#DLM6244035)*, and the obligations of WorkSafe on receipt of design notices.
-
-*[Subpart 2](#DLM6350803)* (*[regulations 43 to 59](#DLM6243984)*) includes general and specific duties of operators in relation to safety cases, including information required in safety cases as set out in *[Schedule 7](#DLM6244036)*, and WorkSafe’s powers and obligations in relation to safety cases.
-
-*[Part 6](#DLM6432317)* (*[regulations 60 to 64](#DLM6432318)*) deals with reviews and appeals, including—
-
-- reviews of specific decisions following application to WorkSafe (*[regulation 60](#DLM6432318)*):
-- the process for applying for a review by WorkSafe (*[regulation 61](#DLM6432319)*):
-- appeals to a District Court against any review decision made by WorkSafe (*[regulation 64](#DLM6432322)*).
-
-*[Part 7](#DLM6244004)* (*[regulations 65 to 69](#DLM6427006)*) contains miscellaneous provisions, including—
-
-- the duty of operators to engage with workers (*[regulation 65](#DLM6427006)*):
-- the duty of operators to provide general information to the local community (*[regulation 66](#DLM6350806)*):
-- the duty of operators to notify the local community and the local authority in event of a major incident (*[regulation 67](#DLM6244005)*):
-- the duty of WorkSafe to provide information to the public in relation to the major hazard facilities (*[regulation 68](#DLM6352301)*).
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced regulatory impact statements on 15 July 2013 and 21 September 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-Copies of these regulatory impact statements can be found at—
-
-- http://www.mbie.govt.nz/publications-research/publications/health-and-safety/ris-full-cost-recovery-regulatory-functions-mhf.pdf/view
-- http://www.mbie.govt.nz/info-services/employment-skills/workplace-health-and-safety-reform/document-and-image-library/ris-cabinet-paper-phase-one-regulations.pdf
-- http://www.treasury.govt.nz/publications/informationreleases/ris
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 18 February 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Health and Safety at Work (Major Hazard Facilities) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Health and Safety at Work (Major Hazard Facilities) Amendment Regulations 2016](174-health-and-safety-at-work-major-hazard-facilities-amendment-regulations-2016.md#DLM6907700) (LI 2016/174)
