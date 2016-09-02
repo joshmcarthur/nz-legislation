@@ -10,9 +10,9 @@ gazetted: "2004-10-21"
 
 # Gambling (Class 4 Net Proceeds) Regulations 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2015-03-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/365-gambling-class-4-net-proceeds-regulations-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/365/en/2016-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 March 2015
+**Version as at:** 2 September 2016
 
 Silvia Cartwright, Governor-General
 
@@ -183,11 +183,7 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 
 #### 10 Minimum amount for authorised purposes
 
-(1) For the purposes of [section 114(1)(a)](../../../act/public/2003/51-gambling-act-2003.md#DLM208681) of the Act, the minimum amount for a corporate society that is a licence holder, for any of its financial years that start after 3 September 2014, is an amount equivalent to,—
-
-- (a) for its first and second such financial years, 40% of the specified amount:
-- (b) for its third and fourth such financial years, 41% of the specified amount:
-- (c) for its fifth and later such financial years, 42% of the specified amount.
+(1) For the purposes of [section 114(1)(a)](../../../act/public/2003/51-gambling-act-2003.md#DLM208681) of the Act, the minimum amount for a corporate society that is a licence holder, for each of its financial years, is an amount equivalent to 40% of the specified amount.
 
 (2) **Specified amount**, in subclause (1), means the licence holder’s gross proceeds (as defined in [regulation 3(1)](#DLM294049)) for the financial year, excluding goods and services tax.
 
@@ -198,6 +194,7 @@ A licence holder must ensure that, in respect of gambling equipment used to cond
 <details><summary>Amendment history</summary>
 
 - Regulation 10: replaced, on 4 September 2014, by [regulation 4](../2014/264-gambling-class-4-net-proceeds-amendment-regulations-2014.md#DLM6213607) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2014 (LI 2014/264).
+- Regulation 10(1): replaced, on 2 September 2016, by [regulation 4](../2016/136-gambling-class-4-net-proceeds-amendment-regulations-2016.md#DLM6859108) of the Gambling (Class 4 Net Proceeds) Amendment Regulations 2016 (LI 2016/136).
 
 </details>
 
@@ -381,6 +378,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Gambling (Class 4 Net Proceeds) Amendment Regulations 2016](../2016/136-gambling-class-4-net-proceeds-amendment-regulations-2016.md#DLM6859100) (LI 2016/136)
 
 Gambling Amendment Act 2015 (2015 No 3): [section 130](../../../act/public/2015/3-gambling-amendment-act-2015.md#DLM1170778)
 
