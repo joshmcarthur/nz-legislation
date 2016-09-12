@@ -9,7 +9,7 @@ assent: "2016-09-12"
 
 # Housing Legislation Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/41-housing-legislation-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/41-housing-legislation-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/41-housing-legislation-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/41/en/2016-09-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/41-housing-legislation-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/41-housing-legislation-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/41-housing-legislation-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/41/en/2016-09-12B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 12 September 2016
 
@@ -207,7 +207,7 @@ This Part amends the [Housing Act 1955](../1955/51-housing-act-1955.md#DLM291039
 
 #### 10 Section 15 amended (Disposal of State housing land by sale or lease)
 
-In [section 15](../1955/51-housing-act-1955.md#DLM291098), insert as subsections (2) and (3):
+In [section 15](../1955/51-housing-act-1955.md#DLM291098), insert as subsections (2) to (4):
 
 > (2) To avoid doubt, sections 40 to 42 of the Public Works Act 1981 do not apply (and have never applied) to the disposal of State housing land if the land is disposed of as 1 or more of the following:
 >
@@ -228,4 +228,4 @@ In [section 15](../1955/51-housing-act-1955.md#DLM291098), insert as subsections
 
 2016-09-12 Royal assent
 
-This Act is administered by the Ministry of Business, Innovation, and Employment.
+This Act is administered by the Ministry of Housing and Urban Development.
