@@ -9,9 +9,9 @@ assent: "2013-09-13"
 
 # Housing Accords and Special Housing Areas Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2015-01-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/72-housing-accords-and-special-housing-areas-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/72/en/2016-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 January 2015
+**Version as at:** 15 September 2016
 
 **Assent:** 13 September 2013
 
@@ -49,21 +49,28 @@ This Act comes into force on 16 September 2013.
 
 #### 3 Repeal
 
-(1) [Sections 16](#DLM5204782) and [17](#DLM5204783) are repealed on the close of 16 September 2016.
+(1) [Sections 16](#DLM5204782) and [17](#DLM5204783) are repealed on the close of 16 September 2019.
 
-(2) The rest of this Act is repealed on the close of 16 September 2018.
+(2) The rest of this Act is repealed on the close of 16 September 2021.
 
-2016-09-17
+2019-09-17
 
 [Housing Accords and Special Housing Areas Act 2013](#DLM5369000)
 
 see section 3(1)
 
-2018-09-17
+2021-09-17
 
 [Housing Accords and Special Housing Areas Act 2013](#DLM5369000)
 
 see section 3(2)
+
+<details><summary>Amendment history</summary>
+
+- Section 3(1): amended, on 15 September 2016, by [section 4(1)](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949219) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 3(2): amended, on 15 September 2016, by [section 4(2)](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949219) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
 
 <a id="DLM5204729"></a>
 
@@ -350,9 +357,20 @@ This Act binds the Crown.
   - (i) the territorial authority and the Minister have been parties to a housing accord and the accord has been terminated; or
   - (ii) the Minister, after endeavouring to negotiate in good faith with the territorial authority in an attempt to conclude a housing accord, has been unable to reach an agreement with that territorial authority.
 
+(4A) For the purpose of defining the boundaries of a special housing area, an Order in Council under this section may incorporate a map, plan, or similar document prepared or issued by any person or body.
+
+(4B) [Sections 52 to 55](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 apply in relation to material incorporated under subsection (4A) as if it were incorporated under [section 49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
 (5) The Minister has no obligation to recommend the making of an Order in Council under this section, even if the Minister is satisfied that all criteria for making a recommendation are met.
 
 (6) The chief executive must, as soon as practicable after an Order in Council is made under this section, notify each local authority in whose district or region the special housing area falls of the making of the Order in Council.
+
+<details><summary>Amendment history</summary>
+
+- Section 16(4A): inserted, on 15 September 2016, by [section 5](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949220) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 16(4B): inserted, on 15 September 2016, by [section 5](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949220) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
 
 <a id="DLM5204783"></a>
 
@@ -368,190 +386,60 @@ This Act binds the Crown.
 
 #### 18 Disestablishing special housing areas
 
-(1) Every Order in Council made under [section 16](#DLM5204782) is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+(1) A special housing area is disestablished,—
 
-(2) An Order in Council revoking an order made under [section 16](#DLM5204782) may only be made before the close of 16 September 2016 on the recommendation of the Minister.
+- (a) if the Order in Council establishing it was notified in the *Gazette* on or before 15 September 2015, on 16 September 2016; or
+- (b) if the Order in Council establishing it was notified in the *Gazette* after 15 September 2015 but before 16 September 2016, on the expiry of 12 months from the date on which that Order was notified; or
+- (c) if the Order in Council establishing it is notified in the *Gazette* on or after 16 September 2016, on 16 September 2019.
 
-(3) The Minister must, and may only, recommend the making of a revocation order under subsection (2) if—
+(2) However, the Governor-General may, by Order in Council made on the recommendation of the Minister (a **disestablishment order**), disestablish a special housing area before it is disestablished by subsection (1).
 
-- (a) 1 or both of the following apply:
-  - (i) the Minister is satisfied that the special housing area no longer meets the criteria in [section 16(3)](#DLM5204782):
-  - (ii) the region or district that the special housing area is in ceases to be a scheduled region or district; and
-- (b) the Minister, not less than 3 months before the date on which the revocation order is to come into force, has given public notice that the special housing area is intended to be disestablished on that date.
+(3) The Minister must recommend the making of a disestablishment order for a special housing area if—
 
-2016-09-17
+- (a) the region or district that the area is in ceases to be a scheduled region or district; or
+- (b) the Minister is satisfied that the area no longer meets the criteria in [section 16(3)](#DLM5204782).
 
-[Housing Accords and Special Housing Areas (Wellington—New December 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/306-housing-accords-and-special-housing-areas-wellingtonnew-december-2015-areas.md)
+(4) The Minister may recommend the making of a disestablishment order for a special housing area if—
 
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+- (a) 12 months have expired from the date on which the Order in Council establishing the area was notified in the *Gazette*; and
+- (b) no application has been made under [Part 2](#DLM5204786) for a resource consent, plan change, or variation of a proposed plan in relation to the special housing area; and
+- (c) the Minister is satisfied that it is appropriate to do so having regard to the purpose of this Act.
 
-2016-09-17
+(5) Before recommending the making of a disestablishment order, the Minister must give public notice of the intention to disestablish the special housing area.
 
-[Housing Accords and Special Housing Areas (Auckland—New December 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/305-housing-accords-and-special-housing-areas-aucklandnew-december-2015-areas-order.md)
+(6) The notice must be given not less than 3 months before the date on which the disestablishment is proposed to occur.
 
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+(7) The Minister must not recommend the making of a disestablishment order except under subsection (3) or (4).
 
-2016-09-17
+<details><summary>Amendment history</summary>
 
-[Housing Accords and Special Housing Areas (Auckland—New October 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/249-housing-accords-and-special-housing-areas-aucklandnew-october-2015-areas-order.md)
+- Section 18: replaced, on 15 September 2016, by [section 6](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949221) of the Housing Legislation Amendment Act 2016 (2016 No 41).
 
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+</details>
 
-2016-09-17
+<a id="DLM6964707"></a>
 
-[Housing Accords and Special Housing Areas (Tauranga—New October 2015 Area) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/250-housing-accords-and-special-housing-areas-tauranganew-october-2015-area-order.md)
+#### 18A Amending special housing areas to excise land if no development progress
 
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+(1) This section applies in relation to a special housing area if—
 
-2016-09-17
+- (a) the Order in Council establishing the area is notified in the *Gazette* on or after 16 September 2016; and
+- (b) 12 months have expired from the date on which that order was notified; and
+- (c) in relation to some or all of the land in the special housing area, no application has been made under [Part 2](#DLM5204786) for a resource consent, plan change, or variation of a proposed plan.
 
-[Housing Accords and Special Housing Areas (Auckland) Order 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/446-housing-accords-and-special-housing-areas-auckland-order-2013.md)
+(2) The Governor-General may, by Order in Council made on the recommendation of the Minister (an **area reduction order**), amend the Order in Council that established the special housing area to change the boundaries of the area so that some or all of the land referred to in subsection (1)(c) is excised from the special housing area.
 
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+(3) The Minister may recommend the making of an area reduction order only if the Minister is satisfied that it is appropriate to do so having regard to the purpose of this Act.
 
-2016-09-17
+(4) [Section 16(2), (3), and (4A) to (6)](#DLM5204782) applies to an area reduction order as if the references in those subsections to the proposed special housing area were references to the area that will remain in the special housing area after the area reduction order is made.
 
-[Housing Accords and Special Housing Areas (Auckland—New September 2014 Areas) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/318-housing-accords-and-special-housing-areas-aucklandnew-september-2014-areas.md)
+(5) [Section 16(4)](#DLM5204782) does not apply to an area reduction order.
 
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+<details><summary>Amendment history</summary>
 
-2016-09-17
+- Section 18A: inserted, on 15 September 2016, by [section 6](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949221) of the Housing Legislation Amendment Act 2016 (2016 No 41).
 
-[Housing Accords and Special Housing Areas (Wellington) Order 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/349-housing-accords-and-special-housing-areas-wellington-order-2014.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Auckland—New January 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/10-housing-accords-and-special-housing-areas-aucklandnew-january-2015-areas-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Tauranga City) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/11-housing-accords-and-special-housing-areas-tauranga-city-order-2015.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Western Bay of Plenty District) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/49-housing-accords-and-special-housing-areas-western-bay-of-plenty-district-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Queenstown) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/136-housing-accords-and-special-housing-areas-queenstown-order-2015.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Auckland—New June 2015 Area) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/165-housing-accords-and-special-housing-areas-aucklandnew-june-2015-area-order-2015.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Tauranga—New June 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/163-housing-accords-and-special-housing-areas-tauranganew-june-2015-areas-order-2015.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Wellington—New June 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/164-housing-accords-and-special-housing-areas-wellingtonnew-june-2015-areas-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Auckland—New August 2015 Areas) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/192-housing-accords-and-special-housing-areas-aucklandnew-august-2015-areas-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Auckland—New February 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/5-housing-accords-and-special-housing-areas-aucklandnew-february-2016-areas-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Nelson) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/6-housing-accords-and-special-housing-areas-nelson-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Selwyn District) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/7-housing-accords-and-special-housing-areas-selwyn-district-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Tauranga—New February 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/8-housing-accords-and-special-housing-areas-tauranganew-february-2016-area-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Wellington—New March 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/65-housing-accords-and-special-housing-areas-wellingtonnew-march-2016-area-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Tauranga—New March 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/66-housing-accords-and-special-housing-areas-tauranganew-march-2016-area-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Auckland—New May 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/92-housing-accords-and-special-housing-areas-aucklandnew-may-2016-areas-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Tauranga—New May 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/93-housing-accords-and-special-housing-areas-tauranganew-may-2016-areas-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Wellington—New May 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/94-housing-accords-and-special-housing-areas-wellingtonnew-may-2016-area-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Nelson—New May 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/95-housing-accords-and-special-housing-areas-nelsonnew-may-2016-area-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Queenstown—New May 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/96-housing-accords-and-special-housing-areas-queenstownnew-may-2016-area-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Queenstown—New June 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/142-housing-accords-and-special-housing-areas-queenstownnew-june-2016-areas-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Queenstown—New July 2016 Area) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/160-housing-accords-and-special-housing-areas-queenstownnew-july-2016-area-order.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
-
-2016-09-17
-
-[Housing Accords and Special Housing Areas (Nelson—New July 2016 Areas) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/171-housing-accords-and-special-housing-areas-nelsonnew-july-2016-areas-order-2016.md)
-
-Refer to 18(1): Every Order in Council made under section 16 is revoked on the close of 16 September 2016, unless earlier revoked, and the special housing area declared by that order is disestablished at the same time that each order is revoked.
+</details>
 
 <a id="DLM5204786"></a>
 
@@ -1414,6 +1302,13 @@ If the authorised agency's decision is to approve the plan change or variation t
 
 (1) This section applies if a request for a plan change or variation to a proposed plan under this subpart (**process A**) relates to an area in a plan or proposed plan that is simultaneously subject to a proposed plan, plan change, or variation process in accordance with [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991 or [Part 4](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM5600613) of the Local Government (Auckland Transitional Provisions) Act 2010 (**process B**).
 
+(1A) However, this section does not apply if—
+
+- (a) process B is a proposed plan process—
+  - (i) under [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686) of the Resource Management Act 1991 that was commenced under [clause 2](../1991/69-resource-management-act-1991.md#DLM240693) of that Schedule; or
+  - (ii) under [Part 4](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM5600613) of the Local Government (Auckland Transitional Provisions) Act 2010; and
+- (b) process B results in the proposed plan becoming operative in relation to the area before process A is completed.
+
 (2) From the day after the date on which a plan change or variation to a proposed plan becomes operative in relation to the area in accordance with process A, or a proposed plan, plan change, or variation to a proposed plan becomes operative in relation to the area in accordance with process B, whichever process first results in a proposed plan, plan change, or variation becoming operative (the **deciding process**),—
 
 - (a) any of the following that relate to the other process must, insofar as the matters covered in them were considered and determined by the deciding process or are inconsistent with the decision made in the deciding process, be treated as having been withdrawn by the person who made the request or the submission (the **submitter**) or proposed the plan, plan change, or variation:
@@ -1424,6 +1319,104 @@ If the authorised agency's decision is to approve the plan change or variation t
   - (ii) not take further action in relation to the area in subsection (1) under the other process in relation to any matter that was considered and determined as part of the deciding process.
 
 (3) No compensation is payable by the Crown or an authorised agency to any person for any loss or damage arising from the application of this section.
+
+<details><summary>Amendment history</summary>
+
+- Section 75(1A): inserted, on 15 September 2016, by [section 7](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949226) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
+
+<a id="DLM6964756"></a>
+
+### Subpart 3A Applications and requests made during development of new plan
+
+<details><summary>Amendment history</summary>
+
+- Subpart 3A: inserted, on 15 September 2016, by [section 8](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949227) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
+
+<a id="DLM6964719"></a>
+
+#### 75A Interpretation
+
+(1) In this subpart, unless the context otherwise requires,—
+
+**finally decided** has the meaning given in subsection (2)
+
+**originally notified version** of a proposed new plan, means the version of the proposed new plan that was notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991, or under that clause 5 as applied by [section 123](../2010/37-local-government-auckland-transitional-provisions-act-2010.md#DLM5600661) of the Local Government (Auckland Transitional Provisions) Act 2010
+
+**proposed new plan** means—
+
+- (a) the proposed Auckland combined plan; or
+- (b) any other new plan proposed by an authorised agency and notified under [clause 5](../1991/69-resource-management-act-1991.md#DLM241213) of Schedule 1 of the Resource Management Act 1991 (and does not include a proposed change to an existing plan)
+
+**time-of-application version** of a proposed new plan, in relation to an application for a resource consent, means the originally notified version of the proposed new plan as amended by any amendment made to it before the application was made
+
+**time-of-request version** of a proposed new plan, in relation to a request for a plan change or variation of a proposed plan, means the originally notified version of the proposed new plan as amended by any amendment made to it before the request was made.
+
+(2) In this subpart, an application or request is **finally decided** if the authorised agency has decided the application or request and 1 of the following applies:
+
+- (a) there is no right of appeal or objection against the decision:
+- (b) there is a right of appeal or objection against the decision but no appeal or objection is lodged within the time allowed for doing so:
+- (c) if 1 or more appeals or objections are lodged against the decision, all of them (and any subsequent appeals) have been withdrawn or decided.
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 15 September 2016, by [section 8](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949227) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
+
+<a id="DLM6964731"></a>
+
+#### 75B Requests for plan changes and variation of proposed plan and concurrent applications
+
+(1) This section applies if—
+
+- (a) an authorised agency has notified a proposed new plan; and
+- (b) after the proposed new plan was notified, a request was made under [section 61](#DLM5204835) for—
+  - (i) a change to a plan that will be replaced by the new plan (if the new plan becomes operative); or
+  - (ii) a variation of the proposed new plan; and
+- (c) the proposed new plan (or the part of it that is relevant to the request) becomes operative; and
+- (d) when it becomes operative, the request has not been finally decided.
+
+(2) However, this section does not apply if the person who made the request notifies the authorised agency in writing that the person does not want this section to apply.
+
+(3) The request and all concurrent applications for resource consents (and any subsequent appeals or objections) must be dealt with and decided as if—
+
+- (a) the request were a request for a change to an operative plan; and
+- (b) the applications were applications relating to an operative plan; and
+- (c) the time-of-request version of the proposed new plan were the relevant operative plan.
+
+(4) However, if the authorised agency’s decision is to approve the request, the references in [section 73](#DLM5204847) to the plan or the proposed plan are taken to be references to the plan that is in fact the operative plan at the time the requested plan change or variation becomes operative.
+
+<details><summary>Amendment history</summary>
+
+- Section 75B: inserted, on 15 September 2016, by [section 8](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949227) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
+
+<a id="DLM6964732"></a>
+
+#### 75C Applications for resource consents (other than concurrent applications)
+
+(1) This section applies if—
+
+- (a) an authorised agency has notified a proposed new plan; and
+- (b) after the proposed new plan was notified, an application for a resource consent was made under [section 25](#DLM5204794); and
+- (c) the application is not a concurrent application made in conjunction with a request to which [section 75B](#DLM6964731) applies; and
+- (d) the proposed new plan (or the part of it that is relevant to the application) becomes operative; and
+- (e) when it becomes operative, the application has not been finally decided.
+
+(2) However, this section does not apply if the applicant for the resource consent notifies the authorised agency in writing that the applicant does not want this section to apply.
+
+(3) The application (and any subsequent appeals or objections) must be dealt with and determined as if the time-of-application version of the proposed new plan were the relevant operative plan.
+
+<details><summary>Amendment history</summary>
+
+- Section 75C: inserted, on 15 September 2016, by [section 8](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949227) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+
+</details>
 
 <a id="DLM5204856"></a>
 
@@ -1862,6 +1855,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Housing Legislation Amendment Act 2016 (2016 No 41): [Part 1](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949216)
 
 [Housing Accords and Special Housing Areas (Schedule 1) Order (No 2) 2014](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/388-housing-accords-and-special-housing-areas-schedule-1-order-no-2-2014.md) (LI 2014/388)
 
