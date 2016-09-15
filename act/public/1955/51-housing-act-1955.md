@@ -9,9 +9,9 @@ assent: "1955-10-20"
 
 # Housing Act 1955
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2016-02-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1955/51-housing-act-1955.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1955/51-housing-act-1955.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1955/51-housing-act-1955.md) · [Official version](https://www.legislation.govt.nz/act/public/1955/51/en/2016-09-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 25 February 2016
+**Version as at:** 15 September 2016
 
 **Assent:** 21 October 1955
 
@@ -281,13 +281,35 @@ The Corporation may from time to time, upon such terms as it thinks fit, acquire
 
 #### 15 Disposal of State housing land by sale or lease
 
-Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by the Corporation.
+(1) Subject as hereafter provided in this Act, any State housing land and any buildings or chattels held for State housing purposes may be disposed of by way of sale, lease, or tenancy by the Corporation.
+
+(2) To avoid doubt, [sections 40 to 42](../1981/35-public-works-act-1981.md#DLM46055) of the Public Works Act 1981 do not apply (and have never applied) to the disposal of State housing land if the land is disposed of as 1 or more of the following:
+
+- (a) land with dwellings and ancillary commercial buildings erected on it:
+- (b) land as sites for dwellings and ancillary commercial buildings:
+- (c) land for schemes of development and subdivision into sites for dwellings and ancillary commercial buildings:
+- (d) land for motorways, roads, streets, access ways, service lanes, reserves, pumping stations, drainage and water works, river and flood protection works, and other works that are either or both of the following:
+  - (i) for the benefit of State housing land or occupiers of that land:
+  - (ii) on, or for the benefit of, land referred to in paragraphs (a) to (c) or occupiers of that land.
+
+(3) Subsection (2) does not affect any right of first refusal that a person or group of persons has in relation to the land under any Treaty of Waitangi claims settlement or collective redress Act or deed.
+
+(4) Subsections (2) and (3) and this subsection are repealed on 15 September 2026.
 
 1919 No 32 ss 12, 25; 1937 No 20 s 6
 
+2026-09-15
+
+[Housing Act 1955](#DLM291039)
+
+Subsections (2)–(4) of this section are repealed on 15 September 2026.
+
 <details><summary>Amendment history</summary>
 
-- Section 15: amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 15(1): amended, on 19 October 1965, by [section 45(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1965/47-state-advances-corporation-act-1965.md) of the State Advances Corporation Act 1965 (1965 No 47).
+- Section 15(2): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 15(3): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
+- Section 15(4): inserted, on 15 September 2016, by [section 10](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949246) of the Housing Legislation Amendment Act 2016 (2016 No 41).
 
 </details>
 
@@ -1009,6 +1031,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Housing Legislation Amendment Act 2016 (2016 No 41): [Part 2](../2016/41-housing-legislation-amendment-act-2016.md#DLM6949243)
 
 [Housing Amendment Act 2016](../2016/3-housing-amendment-act-2016.md#DLM6516702) (2016 No 3)
 
