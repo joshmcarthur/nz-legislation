@@ -2,17 +2,17 @@
 title: "Misuse of Drugs Regulations 1977"
 work: "secondary-legislation/pco-drafted/1977/37"
 number: "SR 1977/37"
-made: "1977-03-08"
-gazetted: "1977-03-10"
+made: "1977-03-07"
+gazetted: "1977-03-09"
 ---
 
 <a id="DLM54839"></a>
 
 # Misuse of Drugs Regulations 1977
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1977/37-misuse-of-drugs-regulations-1977.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1977/37/en/2016-09-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 20 September 2016
 
 Denis Blundell, Governor-General
 
@@ -76,7 +76,7 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **dealer's licence** means a licence authorising a person to deal in controlled drugs
 
-**designated prescriber nurse** means a nurse who—
+**designated prescriber nurse** means a registered nurse who—
 
 - (a) is a designated prescriber; and
 - (b) is acting within his or her scope of practice
@@ -102,8 +102,6 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **name**, in relation to a controlled drug, means the name, if any, by which the controlled drug is for the time being called in any Schedule of the Act; and **named** has a corresponding meaning
 
-**nurse** means a health practitioner who is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing whose scope of practice permits the performance of general nursing functions
-
 **officer** means a person for the time being authorised by the Minister to exercise the powers referred to in [section 19(1)](../../../act/public/1975/116-misuse-of-drugs-act-1975.md#DLM436439) of the Act
 
 **partially exempted drug** means a controlled drug that is either of the following:
@@ -119,7 +117,12 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 
 **practitioner** means a medical practitioner, dentist, or veterinarian
 
-**principal display panel** means the part of a label that is most likely to be displayed, presented, shown, or examined under ordinary or customary conditions of display for retail sale, and, if such likelihood is equal in respect of 2 or more panels, means every such panel.
+**principal display panel** means the part of a label that is most likely to be displayed, presented, shown, or examined under ordinary or customary conditions of display for retail sale, and, if such likelihood is equal in respect of 2 or more panels, means every such panel
+
+**registered nurse** means a health practitioner who—
+
+- (a) is, or is deemed to be, registered with the Nursing Council of New Zealand continued by [section 114(1)(a)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM204329) of the Health Practitioners Competence Assurance Act 2003 as a practitioner of the profession of nursing and whose scope of practice permits the performance of registered nurse functions; and
+- (b) holds a current practising certificate.
 
 (2) Any power conferred on the Director-General by these regulations may be exercised by any officer of the Ministry of Health nominated by the Director-General for the purpose subject to the general control of the Director-General.
 
@@ -129,13 +132,14 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 - Regulation 2(1) **dentist**: revoked, on 1 July 2014, by [regulation 4(1)(a)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **designated pharmacist prescriber**: revoked, on 1 July 2014, by [regulation 4(1)(b)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **designated prescriber nurse**: replaced, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 2(1) **designated prescriber nurse**: amended, on 20 September 2016, by [regulation 4(1)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 2(1) **designated prescriber pharmacist**: inserted, on 1 July 2014, by [regulation 4(2)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **hospital**: replaced, on 1 October 2002, by [section 58(3)](../../../act/public/2001/93-health-and-disability-services-safety-act-2001.md#DLM120905) of the Health and Disability Services (Safety) Act 2001 (2001 No 93).
 - Regulation 2(1) **industrial hemp**: inserted, on 1 August 2006, by [regulation 4](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390351) of the Misuse of Drugs Amendment Regulations 2006 (SR 2006/164).
 - Regulation 2(1) **manager**: inserted, on 1 July 1993, by regulation 2(1) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 2(1) **medical practitioner**: revoked, on 1 July 2014, by [regulation 4(1)(d)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **midwife**: revoked, on 1 July 2014, by [regulation 4(1)(e)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
-- Regulation 2(1) **nurse**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2(1) **nurse**: revoked, on 20 September 2016, by [regulation 4(2)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 2(1) **partially exempted drug**: replaced, on 15 October 2004, by [regulation 3](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287559) of the Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations 2004 (SR 2004/315).
 - Regulation 2(1) **pharmacist**: revoked, on 1 July 2014, by [regulation 4(1)(f)](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156035) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 2(1) **pharmacy**: inserted, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
@@ -144,6 +148,7 @@ Pursuant to the [Misuse of Drugs Act 1975](../../../act/public/1975/116-misuse-o
 - Regulation 2(1) **practitioner**: amended, on 22 December 2005, pursuant to [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659) of the Veterinarians Act 2005 (2005 No 126).
 - Regulation 2(1) **private hospital**: revoked, on 1 July 1993, by regulation 2(2) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 2(1) **registered midwife**: revoked, on 18 September 2004, by [section 175(3)](../../../act/public/2003/48-health-practitioners-competence-assurance-act-2003.md#DLM205009) of the Health Practitioners Competence Assurance Act 2003 (2003 No 48).
+- Regulation 2(1) **registered nurse**: inserted, on 20 September 2016, by [regulation 4(3)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870423) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 2(2): amended, on 1 July 1993, by regulation 2(3) of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 
 </details>
@@ -626,8 +631,8 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 (4) No designated prescriber nurse may (within the authority given by [regulation 12A(1)(a)](#DLM55345)) give a prescription for the supply of a controlled drug—
 
 - (a) otherwise than for the treatment of a patient under the designated prescriber nurse’s care; and
-- (b) in circumstances that are not cases of emergency; and
-- (c) in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 3 days.
+- (b) *\[Revoked\]*
+- (c) in any quantity greater than the quantity reasonably required for the treatment of the patient for a period of 7 days.
 
 (4A) *\[Revoked\]*
 
@@ -659,6 +664,8 @@ Without prejudice to any provision of [section 8(2)](../../../act/public/1975/11
 - Regulation 21(1): amended, on 1 July 1993, by regulation 5 of the Misuse of Drugs Regulations 1977, Amendment No 10 (SR 1993/157).
 - Regulation 21(3): replaced, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(4): replaced, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
+- Regulation 21(4)(b): revoked, on 20 September 2016, by [regulation 5(1)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870428) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
+- Regulation 21(4)(c): amended, on 20 September 2016, by [regulation 5(2)](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870428) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 - Regulation 21(4A): revoked, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(4B): revoked, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
 - Regulation 21(4C): revoked, on 1 July 2014, by [regulation 7](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156054) of the Misuse of Drugs Amendment Regulations 2014 (LI 2014/199).
@@ -1485,68 +1492,56 @@ The regulations specified in [Schedule 2](#DLM56109) are hereby revoked.
 
 ## Schedule 1A Controlled drugs that designated prescriber nurses may prescribe in certain circumstances
 
-[r 12A(1)](#DLM55345)
+[r 12A(1)(a)](#DLM55345)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1A: replaced, on 1 November 2005, by [regulation 4](../2005/267-misuse-of-drugs-amendment-regulations-2005.md#DLM350371) of the Misuse of Drugs Amendment Regulations 2005 (SR 2005/267).
+- Schedule 1A: replaced, on 20 September 2016, by [regulation 4](../2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md#DLM6918608) of the Misuse of Drugs Amendment Regulations (No 2) 2016 (LI 2016/185).
 
 </details>
 
-A reference in this schedule to a substance is a reference to the substance in every compound, form, mixture, preparation, or substance that the substance is a controlled drug under the Act.
+Alprazolam
 
-- (1) Alfentanil
-- (2) Alprazolam
-- (3) Amphetamine
-- (4) Bromazepam
-- (5) Buprenorphine
-- (6) Chlordiazepoxide
-- (7) Clobazam
-- (8) Clonazepam
-- (9) Clorazepate
-- (10) Cocaine
-- (11) Codeine
-- (12) Dextromoramide
-- (13) Diazepam
-- (14) Dihydrocodeine
-- (15) Diphenoxylate
-- (16) Dipipanone
-- (17) Ephedrine
-- (18) Fentanyl
-- (19) Flurazepam
-- (20) Hydromorphone
-- (21) Loprazolam
-- (22) Lorazepam
-- (23) Lormetazepam
-- (24) Meprobamate
-- (25) Methadone
-- (26) Methylphenidate
-- (27) Midazolam
-- (28) Morphine
-- (29) Nabilone
-- (30) Nitrazepam
-- (31) Oxazepam
-- (32) Oxycodone
-- (33) Oxymorphone
-- (34) Pethidine
-- (35) Phenazocine
-- (36) Pholcodine
-- (37) Propoxyphene
-- (38) Pseudoephedrine
-- (39) Remifentanil
-- (40) Sufentanil
-- (41) Temazepam
-- (42) Triazolam
+Buprenorphine, transdermal only
+
+Buprenorphine with naloxone, sublingual only
+
+Clonazepam, for anxiety and panic disorder only
+
+Codeine
+
+Diazepam, oral only
+
+Dihydrocodeine
+
+Fentanyl, transdermal only
+
+Lorazepam
+
+Lormetazepam
+
+Methadone, oral only
+
+Morphine
+
+Nitrazepam
+
+Oxazepam
+
+Temazepam
+
+Triazolam
 
 <a id="DLM5461161"></a>
 
 ## Schedule 1B Controlled drugs that designated pharmacist prescribers may prescribe
 
-[r 12C](#DLM5461107)
+[r 12A(1)(b)](#DLM55345)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1B: inserted, on 4 July 2013, by [regulation 16](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227723) of the Misuse of Drugs Amendment Regulations 2013 (SR 2013/238).
+- Schedule 1B heading: amended, on 20 September 2016, by [regulation 7](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870429) of the Misuse of Drugs Amendment Regulations 2016 (LI 2016/139).
 
 </details>
 
@@ -1695,6 +1690,10 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Misuse of Drugs Amendment Regulations (No 2) 2016](../2016/185-misuse-of-drugs-amendment-regulations-no-2-2016.md#DLM6918614) (LI 2016/185)
+
+[Misuse of Drugs Amendment Regulations 2016](../2016/139-misuse-of-drugs-amendment-regulations-2016.md#DLM6870415) (LI 2016/139)
+
 [Misuse of Drugs Amendment Regulations 2014](../2014/199-misuse-of-drugs-amendment-regulations-2014.md#DLM6156028) (LI 2014/199)
 
 [Misuse of Drugs Amendment Regulations 2013](../2013/238-misuse-of-drugs-amendment-regulations-2013.md#DLM5227700) (SR 2013/238)
@@ -1708,8 +1707,6 @@ Policing Act 2008 (2008 No 72): [section 116(a)(ii)](../../../act/public/2008/72
 [Misuse of Drugs Amendment Regulations 2006](../2006/164-misuse-of-drugs-amendment-regulations-2006.md#DLM390342) (SR 2006/164)
 
 Veterinarians Act 2005 (2005 No 126): [section 95](../../../act/public/2005/126-veterinarians-act-2005.md#DLM364659)
-
-[Misuse of Drugs Amendment Regulations 2005](../2005/267-misuse-of-drugs-amendment-regulations-2005.md#DLM350362) (SR 2005/267)
 
 [Misuse of Drugs (Ephedrine and Pseudoephedrine) Amendment Regulations](../2004/315-misuse-of-drugs-ephedrine-and-pseudoephedrine-amendment-regulations-2004.md#DLM287552) 2004 (SR 2004/315)
 
