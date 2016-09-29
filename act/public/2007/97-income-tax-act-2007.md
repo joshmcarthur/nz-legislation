@@ -9,9 +9,9 @@ assent: "2007-11-01"
 
 # Income Tax Act 2007
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/97-income-tax-act-2007.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2007/97-income-tax-act-2007.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2007/97-income-tax-act-2007.md) · [Official version](https://www.legislation.govt.nz/act/public/2007/97/en/2016-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 29 September 2016
 
 **Assent:** 1 November 2007
 
@@ -28738,7 +28738,7 @@ acquire, amount, associated person, deduction, depreciation loss, own, petroleum
 - (c) section EG 19(5) of the Income Tax Act 1994:
 - (d) the provision described in [section EZ 22(4)](#DLM1516058) (Base value and total deductions in [section EE 56](#DLM1514702): before 1 April 1995).
 
-**Treatment of assets not available for use**
+**Second amount for purposes of subsection (1)**
 
 (3) The amount is all deductions for amounts of depreciation loss, calculated using the method described in subsection (4), that, in the period described in subsection (5),—
 
@@ -107067,9 +107067,16 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 #### 1 Income threshold
 
-(1) The threshold income for an applicant who is not a member of a group of applicants is $80,000.
+(1) The threshold income for an applicant who is not a member of a group of applicants is $85,000.
 
-(2) The threshold income for the members of a group of applicants is $120,000 in total for the group.
+(2) The threshold income for the members of a group of applicants is $130,000 in total for the group.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 34 clause 1(1): amended (with effect on 1 August 2016), on 29 September 2016, by [regulation 3(2)](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958720) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+- Schedule 34 clause 1(2): amended (with effect on 1 August 2016), on 29 September 2016, by [regulation 3(3)](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958720) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+
+</details>
 
 <a id="DLM6765536"></a>
 
@@ -107079,9 +107086,17 @@ Zonta International District 16 (New Zealand) Charitable Trust
 
 (2) The threshold asset value for an applicant who has been a land owner before applying for assistance from the entity in a proposed purchase is—
 
-- (a) $110,000, if the proposed purchase is of an estate in land in Auckland:
-- (b) $90,000, if the proposed purchase is of an estate in land in Hamilton City, Tauranga City, Western Bay of Plenty District, Kapiti Coast District, Porirua City, Upper Hutt City, Hutt City, Wellington City, Nelson City, Tasman District, Waimakariri District, Christchurch City, Selwyn District, or Queenstown Lakes District:
-- (c) $70,000, if the proposed purchase is of an estate in land in a geographical area of New Zealand not listed in paragraphs (a) and (b).
+- (a) $120,000, if the proposed purchase is of an estate in land in Auckland:
+- (b) $100,000, if the proposed purchase is of an estate in land in Hamilton City, Tauranga City, Western Bay of Plenty District, Kapiti Coast District, Porirua City, Upper Hutt City, Hutt City, Wellington City, Nelson City, Tasman District, Waimakariri District, Christchurch City, Selwyn District, or Queenstown Lakes District:
+- (c) $80,000, if the proposed purchase is of an estate in land in a geographical area of New Zealand not listed in paragraphs (a) and (b).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 34 clause 2(2)(a): amended (with effect on 1 August 2016), on 29 September 2016, by [regulation 3(4)](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958720) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+- Schedule 34 clause 2(2)(b): amended (with effect on 1 August 2016), on 29 September 2016, by [regulation 3(5)](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958720) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+- Schedule 34 clause 2(2)(c): amended (with effect on 1 August 2016), on 29 September 2016, by [regulation 3(6)](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958720) of the Taxation (Thresholds for Community Housing Entities) Regulations 2016 (LI 2016/220).
+
+</details>
 
 <a id="DLM6765537"></a>
 
@@ -122681,6 +122696,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Taxation (Thresholds for Community Housing Entities) Regulations 2016](../../../secondary-legislation/pco-drafted/2016/220-taxation-thresholds-for-community-housing-entities-regulations-2016.md#DLM6958714) (LI 2016/220)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 1](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516014)
 
