@@ -10,9 +10,19 @@ gazetted: "2006-08-03"
 
 # Resource Management (Project Aqua Network Utility Operation) Regulations Revocation Order 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/212/en/2007-09-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2006/212-resource-management-project-aqua-network-utility-operation-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2006/212/en/2016-09-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 29 September 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this eprint. See the notes at the end of this eprint for further details.
 
 This order is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Resource Management (Project Aqua Network Utility Operation) Regulations Revocation Order 2006: revoked, on 29 September 2016, by [regulation 5](../2016/195-resource-management-network-utility-operations-regulations-2016.md#DLM6927725) of the Resource Management (Network Utility Operations) Regulations 2016 (LI 2016/195).
+
+</details>
 
 <a id="DLM399693"></a>
 
@@ -54,6 +64,20 @@ This order, which comes into force on the 28th day after the date of its notific
 
 The regulations were made to establish Project Aqua as a network utility operation. Now that Project Aqua is no longer to proceed, the regulations are no longer required.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 August 2006.
+
+**Eprint notes**
+
+### 1 General
+
+This is an eprint of the Resource Management (Project Aqua Network Utility Operation) Regulations Revocation Order 2006 that incorporates all the amendments to those regulations as at the date of the last amendment to it.
+
+### 2 About this eprint
+
+This eprint is not an official version of the legislation under [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012.
+
+### 3 Amendments incorporated in this eprint
+
+Resource Management (Network Utility Operations) Regulations 2016 (LI 2016/195): [regulation 5](../2016/195-resource-management-network-utility-operations-regulations-2016.md#DLM6927725)
