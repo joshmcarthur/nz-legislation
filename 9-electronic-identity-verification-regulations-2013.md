@@ -10,9 +10,9 @@ gazetted: "2013-02-21"
 
 # Electronic Identity Verification Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2015-08-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/9-electronic-identity-verification-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/9/en/2016-09-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 August 2015
+**Version as at:** 30 September 2016
 
 Jerry Mateparae, Governor-General
 
@@ -68,7 +68,9 @@ The following are declared to be participating agencies for the purposes of the 
 - (g) every holder of a market services licence within the meaning of [section 6(1)](../../../act/public/2013/104-non-bank-deposit-takers-act-2013.md#DLM3918991) of the Financial Markets Conduct Act 2013:
 - (h) every authorised financial adviser within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
 - (i) every qualifying financial entity within the meaning of [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md) of the Financial Advisers Act 2008:
-- (j) each of the bodies listed in [Schedule 1](#DLM5025513).
+- (j) every registered establishment within the meaning of [section 159(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) of the Education Act 1989:
+- (k) every industry training organisation within the meaning of [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1992/55-industry-training-act-1992.md) of the Industry Training and Apprenticeships Act 1992:
+- (l) each of the bodies listed in [Schedule 1](#DLM5025513).
 
 <details><summary>Amendment history</summary>
 
@@ -78,7 +80,9 @@ The following are declared to be participating agencies for the purposes of the 
 - Regulation 4(g): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 - Regulation 4(h): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
 - Regulation 4(i): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
-- Regulation 4(j): inserted, on 24 July 2014, by [regulation 4](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151119) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
+- Regulation 4(j): replaced, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(k): inserted, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
+- Regulation 4(l): inserted, on 30 September 2016, by [regulation 4](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962818) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
 
 </details>
 
@@ -124,21 +128,30 @@ The following are declared to be agencies for the purposes of [Schedule 1](../..
 
 ## Schedule 1 Other participating agencies
 
-[r 4(e)](#DLM5025524)
+[r 4(l)](#DLM5025524)
 
 <details><summary>Amendment history</summary>
 
 - Schedule 1: replaced, on 28 March 2014, by [regulation 6](../2014/62-electronic-identity-verification-amendment-regulations-2014.md#DLM5932909) of the Electronic Identity Verification Amendment Regulations 2014 (LI 2014/62).
+- Schedule 1 heading: amended, on 30 September 2016, by [regulation 5](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962819) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
 
 </details>
 
 Auckland District Law Society Incorporated
 
+Catalex Limited
+
+Computershare Investor Services Limited
+
 Consumer Financial Distribution Limited
+
+CV Check (NZ) Limited
 
 Cybertalk Limited
 
 Datacom Payment Manager Limited
+
+Employrite Co Limited
 
 European Financial Services Limited
 
@@ -155,6 +168,8 @@ KlickEx Corporation Limited
 Laidlaw College Incorporated
 
 Medi-map Limited
+
+Nest Kids and Co Limited
 
 New Zealand Racing Board
 
@@ -182,6 +197,8 @@ Real Estate Institute of New Zealand Incorporated
 
 Real Finance Limited
 
+Royal New Zealand Foundation of the Blind Incorporated
+
 SafeKiwi (New Zealand) Limited
 
 Secured Signing Limited
@@ -189,6 +206,8 @@ Secured Signing Limited
 Snapper Services Limited
 
 Spark Foundation
+
+Staffchecks Limited
 
 Talentwire Limited
 
@@ -198,6 +217,7 @@ Youchooze IT Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 30 September 2016, by [regulation 6](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962805) of the Electronic Identity Verification Amendment Regulations 2016 (LI 2016/221).
 - Schedule 1: amended, on 28 August 2015, by [regulation 4](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557308) of the Electronic Identity Verification Amendment Regulations (No 2) 2015 (LI 2015/203).
 - Schedule 1: amended, on 2 April 2015, by [regulation 4](../2015/44-electronic-identity-verification-amendment-regulations-2015.md#DLM6387908) of the Electronic Identity Verification Amendment Regulations 2015 (LI 2015/44).
 - Schedule 1: amended, on 24 July 2014, by [regulation 5](../2014/211-electronic-identity-verification-amendment-regulations-no-2-2014.md#DLM6151106) of the Electronic Identity Verification Amendment Regulations (No 2) 2014 (LI 2014/211).
@@ -245,6 +265,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Electronic Identity Verification Amendment Regulations 2016](../2016/221-electronic-identity-verification-amendment-regulations-2016.md#DLM6962810) (LI 2016/221)
 
 [Electronic Identity Verification Amendment Regulations (No 2) 2015](../2015/203-electronic-identity-verification-amendment-regulations-no-2-2015.md#DLM6557300) (LI 2015/203)
 
