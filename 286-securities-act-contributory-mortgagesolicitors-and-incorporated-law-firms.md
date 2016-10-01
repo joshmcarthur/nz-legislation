@@ -10,7 +10,21 @@ gazetted: "2013-06-27"
 
 # Securities Act (Contributory Mortgage—Solicitors and Incorporated Law Firms) Exemption Notice 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/286-securities-act-contributory-mortgagesolicitors-and-incorporated-law-firms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/286-securities-act-contributory-mortgagesolicitors-and-incorporated-law-firms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/286-securities-act-contributory-mortgagesolicitors-and-incorporated-law-firms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/286/en/2013-06-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/286-securities-act-contributory-mortgagesolicitors-and-incorporated-law-firms.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/286-securities-act-contributory-mortgagesolicitors-and-incorporated-law-firms.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/286-securities-act-contributory-mortgagesolicitors-and-incorporated-law-firms.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/286/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2016
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This notice is administered by the Financial Markets Authority.
+
+<details><summary>Amendment history</summary>
+
+- Securities Act (Contributory Mortgage—Solicitors and Incorporated Law Firms) Exemption Notice 2013: revoked, on the close of 30 September 2016, by [clause 3](#DLM5299033).
+
+</details>
 
 Pursuant to [sections 70B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) and [70D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1978/103-securities-act-1978.md) of the Securities Act 1978, the Financial Markets Authority gives the following notice (to which is appended a [statement of reasons](#DLM5299002) of the Financial Markets Authority).
 
@@ -111,8 +125,24 @@ The Financial Markets Authority, after satisfying itself as to the matters set o
 - additionally, as solicitors may now practise in incorporated law firms, the Financial Markets Authority considers that it is appropriate that the exemptions also apply to incorporated law firms undertaking contributory mortgage lending on the same basis as an exemption is granted to solicitors practising in sole practice or in partnership:
 - in summary, the Financial Markets Authority considers that, with these changes, the exemptions will not cause significant detriment to subscribers who are members of the public in New Zealand who invest in contributory mortgages offered by solicitors or incorporated law firms. Further, the exemptions provide an adequate opportunity for solicitors and incorporated law firms to assess whether they wish to continue to offer and manage contributory mortgages, taking into account their obligations under the [Financial Advisers Act 2008](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/91-financial-advisers-act-2008.md), the [Financial Service Providers (Registration and Dispute Resolution) Act 2008](../../../act/public/2008/97-financial-service-providers-registration-and-dispute-resolution-act-2008.md#DLM1109400), and the Financial Markets Conduct Bill, when enacted. Having regard to the time required for a contributory mortgage broker to transition out of managing an existing mortgage book, the grant of the exemptions until 30 September 2016 gives time for a proper assessment to be made and, if considered desirable, the necessary transition to occur. The Financial Markets Authority considers this extension is not longer than is reasonably necessary to enable this assessment to be made and the necessary transition to occur, and that in these circumstances the exemptions are not broader than is reasonably necessary to address the matters that gave rise to the exemptions.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 27 June 2013.
 
-This notice is administered by the Financial Markets Authority.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Securities Act (Contributory Mortgage—Solicitors and Incorporated Law Firms) Exemption Notice 2013 that incorporates all the amendments to that notice as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Securities Act (Contributory Mortgage—Solicitors and Incorporated Law Firms) Exemption Notice 2013 (SR 2013/286): [clause 3](#DLM5299033)
