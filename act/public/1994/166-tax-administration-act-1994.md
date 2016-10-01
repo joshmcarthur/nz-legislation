@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 1 October 2016
 
 **Assent:** 20 December 1994
 
@@ -17581,7 +17581,8 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 - (c) knowingly provides altered, false, incomplete, or misleading information (including tax returns and tax forms) to the Commissioner or any other person in respect of a tax law or a matter or thing relating to a tax law; or
 - (d) knowingly applies or permits the application of the amount of a deduction or withholding of tax made or deemed made under a tax law for any purpose other than in payment to the Commissioner; or
 - (e) knowingly does not make a deduction or withholding of tax required to be made by a tax law; or
-- (f) knowingly issues 2 tax invoices (as defined in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) in respect of the same taxable supply.
+- (f) knowingly issues 2 tax invoices (as defined in the [Goods and Services Tax Act 1985](../1985/141-goods-and-services-tax-act-1985.md#DLM81034)) in respect of the same taxable supply; or
+- (g) in relation to a recipient of a supply of remote services from a non-resident supplier, and for the purposes of avoiding the payment of goods and services tax, knowingly provides altered, false, or misleading information relating to their residence in New Zealand or their status as a registered person.
 
 (2) No person may be convicted of an offence against subsection (1)(b) for knowingly not providing information (other than tax returns and tax forms) to the Commissioner if the person proves that, as and when the person was required by the Commissioner to provide the information—
 
@@ -17615,9 +17616,9 @@ A non-electronic filing penalty under [section 139AA](#DLM356131) is due and pay
 
 (8) A person who is convicted of a knowledge offence against subsection (1)(d), where the offence does not relate to—
 
-- (a) [section 157](#DLM358330) of this Act; or
+- (a) [section 157](#DLM356984) of this Act; or
 - (b) [section 43](../1985/141-goods-and-services-tax-act-1985.md#DLM84542) of the Goods and Services Tax Act 1985; or
-- (c) another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, [section 157](#DLM358330) of this Act,—
+- (c) another tax law specifying obligations in relation to withholdings or deductions of tax that operates by incorporating, or by reference to, [section 157](#DLM356984) of this Act,—
 
 is liable on each occasion the person is convicted of that type of offence to—
 
@@ -17632,6 +17633,7 @@ is liable on each occasion the person is convicted of that type of offence to—
 - Section 143A: inserted, on 26 July 1996, by [section 43](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392996) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
 - Section 143A(1)(a): amended, on 29 August 2011, by [section 183](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389031) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 143A(1)(ab): inserted, on 1 July 2014, by [section 175](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736263) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 143A(1)(g): inserted, on 1 October 2016, by [section 83](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786618) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 143A(2): replaced, on 25 November 2003, by [section 134](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232915) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 143A(3): repealed (with effect on 30 June 2009), on 6 October 2009 (applying for all income years beginning on or after 1 July 2009), by [section 687(1)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401684) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 143A(5)(a): replaced, on 1 April 2008 (effective for 2008–09 income year and later income years, unless the context requires otherwise), by [section ZA 2](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
