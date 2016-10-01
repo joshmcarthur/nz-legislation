@@ -10,7 +10,9 @@ gazetted: "2016-06-09"
 
 # Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2016-06-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/128-residential-tenancies-smoke-alarms-and-insulation-regulations-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/128/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 1 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 7th day of June 2016
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These regulations are administered by the Ministry of Business, Innovation, and Employment.
 
 These regulations are made under [sections 138A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866584) and [138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the Residential Tenancies Act 1986 on the advice and with the consent of the Executive Council.
 
@@ -70,7 +78,7 @@ These regulations are the Residential Tenancies (Smoke Alarms and Insulation) Re
 
 **manufacturer’s instructions**, in relation to any item, includes any specification, instruction, recommendation, or other information relating to the item that is provided, or otherwise made available, in any way to buyers, installers, or users of the item by or on behalf of the manufacturer of the item
 
-**NZS 4246:2006** means New Zealand Standard NZS 4246:2006 (Energy Efficiency – Installing Insulation in Residential Buildings)
+**NZS 4246:2016** means New Zealand Standard NZS 4246:2016 (Energy efficiency—Installing bulk thermal insulation in residential buildings)
 
 **qualifying smoke alarm** is to be read in accordance with [regulation 7](#DLM6856236)
 
@@ -83,6 +91,13 @@ These regulations are the Residential Tenancies (Smoke Alarms and Insulation) Re
 (2) For the purposes of the definition of *R*-value in subclause (1), **thermal resistance** is resistance to heat flow. It is equal to the air temperature difference (°C) needed to produce unit heat flux (W/m<sup>2</sup>) through unit area (m<sup>2</sup>) under steady conditions. The units are °Cm<sup>2</sup>/W.
 
 (3) In these regulations, references to a smoke alarm or insulation being originally installed are, if the smoke alarm or insulation has been reinstalled on 1 or more occasions, references to the smoke alarm or insulation being reinstalled on that occasion or on the last of those occasions (as the case may be).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(1) **NZS 4246:2006**: revoked, on 1 October 2016, by [regulation 4](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965807) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+- Regulation 3(1) **NZS 4246:2016**: inserted, on 1 October 2016, by [regulation 4](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965807) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
 
 <a id="DLM6856230"></a>
 
@@ -297,7 +312,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 - (a) when the insulation was originally installed, the insulation, as a product, had the following *R*-value (at least):
   - (i) 2.9, if the premises are located in zone 1 or zone 2:
   - (ii) 3.3, if the premises are located in zone 3; and
-- (b) upon the completion of the original installation of the insulation, if that occurred on or after 1 July 2016, the original installation accorded with NZS 4246:2006 (so far as that standard was relevant to the original installation); and
+- (b) upon the completion of the original installation of the insulation, if that occurred on or after 1 July 2016, the original installation accorded with NZS 4246:2016 (so far as that standard was relevant to the original installation); and
 - (c) the insulation is currently in a reasonable condition (or better).
 
 (2) Subclause (3) applies for the purposes of subclause (1)(a) if—
@@ -315,6 +330,12 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 - (b) adding those *R*-values together.
 
 (6) This regulation is subject to [regulation 13](#DLM6856256).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(1)(b): amended, on 1 October 2016, by [regulation 5](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965811) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
 
 <a id="DLM6856256"></a>
 
@@ -373,7 +394,7 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 (1) For the purposes of [regulation 14(3)](#DLM6856261), the underfloor insulation is **qualifying underfloor insulation** if,—
 
 - (a) when the insulation was originally installed, the insulation, as a product, had the *R*-value of 1.3 (at least); and
-- (b) upon the completion of the original installation of the insulation, if that occurred on or after 1 July 2016, the original installation accorded with NZS 4246:2006 (so far as that standard was relevant to the original installation); and
+- (b) upon the completion of the original installation of the insulation, if that occurred on or after 1 July 2016, the original installation accorded with NZS 4246:2016 (so far as that standard was relevant to the original installation); and
 - (c) the insulation is currently in a reasonable condition (or better).
 
 (2) Subclause (3) applies for the purposes of subclause (1)(a) if—
@@ -391,6 +412,12 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 - (b) adding those *R*-values together.
 
 (6) This regulation is subject to [regulation 16](#DLM6856264).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(1)(b): amended, on 1 October 2016, by [regulation 6](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965812) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
 
 <a id="DLM6856264"></a>
 
@@ -544,11 +571,18 @@ The transitional, savings, and related provisions set out in [Schedule 1](#DLM68
 
 <a id="DLM6856290"></a>
 
-#### 22 Insulation work during tenancy to be carried out in accordance with NZS 4246:2006
+#### 22 Insulation work during tenancy to be carried out in accordance with NZS 4246:2016
 
 (1) The requirement set out in subclause (2) is imposed on all landlords for the purposes of [sections 45(1)(bb) and (bc)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM95099) and [66I(1)(bb)](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM3283910) of the Act.
 
-(2) Any work in respect of insulation that is carried out during the tenancy in connection with any ceilings or suspended floors that are at the premises must be carried out in accordance with NZS 4246:2006 (so far as that standard is relevant to the work).
+(2) Any work in respect of insulation that is carried out during the tenancy in connection with any ceilings or suspended floors that are at the premises must be carried out in accordance with NZS 4246:2016 (so far as that standard is relevant to the work).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 22 heading: amended, on 1 October 2016, by [regulation 7(1)](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965813) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+- Regulation 22(2): amended, on 1 October 2016, by [regulation 7(2)](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965813) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
 
 <a id="DLM6856291"></a>
 
@@ -726,90 +760,62 @@ In relation to a tenancy, other than an income-related rent tenancy, that commen
 
 In relation to a tenancy that commences before 1 July 2016, in [regulation 24(4)](#DLM6856293), the reference to the commencement of the tenancy is to be read as a reference to the beginning of 1 July 2016.
 
+<a id="DLM6976914"></a>
+
+## Part 2 Provisions relating to Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 2: inserted, on 1 October 2016, by [regulation 8](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965814) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
+
+<a id="DLM6976915"></a>
+
+#### 9 Existing tenancies
+
+(1) A provision of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 applies to a tenancy whether the tenancy commences before, on, or after 1 October 2016.
+
+(2) This clause is subject to [clause 10](#DLM6976916).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 9: inserted, on 1 October 2016, by [regulation 8](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965814) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
+
+<a id="DLM6976916"></a>
+
+#### 10 Regulations 5 and 6 of Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 not to apply to insulation installed before 1 October 2016
+
+[Regulations 5](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965811) and [6](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965812) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 do not apply to insulation installed before 1 October 2016.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 clause 10: inserted, on 1 October 2016, by [regulation 8](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965814) of the Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016 (LI 2016/219).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6856314"></a>
-
-## Explanatory note
-
-*This note is not part of the regulations, but is intended to indicate their general effect.*
-
-These regulations are made under [sections 138A](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866584) and [138B](../../../act/public/1986/120-residential-tenancies-act-1986.md#DLM6866586) of the Residential Tenancies Act 1986 (the **Act**). Sections 138A and 138B were both inserted into the Act by the Residential Tenancies Amendment Act 2016 (the **Amendment Act**).
-
-Section 138A of the Act allows regulations to be made imposing requirements on landlords and tenants in respect of smoke alarms.
-
-Section 138B of the Act allows regulations to be made imposing requirements on landlords in respect of insulation.
-
-The requirements in respect of smoke alarms are set out in *[Part 1](#DLM6856231)*, which comes into force on 1 July 2016.
-
-The requirements in respect of insulation are set out in *[Part 2](#DLM6856250)*. *Part 2* comes into force as follows:
-
-- *[subpart 1](#DLM6856251)* comes into force on 1 July 2016 for income-related rent tenancies (as defined in *[regulation 3](#DLM6856206)*) and on 1 July 2019 for all other tenancies (including all boarding house tenancies):
-- *[subpart 2](#DLM6856289)* comes into force on 1 July 2016:
-- *[subpart 3](#DLM6856294)* comes into force on 1 July 2019, except *[regulations 27](#DLM6856297) and [29](#DLM6856299)*, which come into force on 1 October 2019.
-
-This staged approach to commencement is in line with the staged approach to commencement provided for in the Amendment Act.
-
-*[Schedule 1](#DLM6856300)* contains transitional, savings, and related provisions. These provisions need to be referred to when reading *[Parts 1](#DLM6856231) and [2](#DLM6856250)*. *Schedule 1* comes into force on 1 July 2016, except *[clauses 5](#DLM6856309) and [7](#DLM6856311)*, which come into force on 1 July 2019.
-
-<a id="DLM6856317"></a>
-
-### 1 Smoke alarms
-
-1
-
-**Landlords’ responsibilities**
-
-*[Regulations 5 to 7](#DLM6856233)* require landlords to ensure that smoke alarms are installed at certain locations at the premises throughout the tenancy and set out technical and other requirements that the smoke alarms must meet.
-
-*[Regulation 8](#DLM6856244)* modifies the requirements of *regulations 5 to 7* where a hard-wired smoke alarm system is installed at the premises.
-
-2
-
-**Tenants’ responsibilities**
-
-*[Regulations 9](#DLM6856248) and [10](#DLM6856249)* require tenants to replace worn-out batteries contained in smoke alarms that are installed at the premises or, in the case of a boarding house tenancy, that are installed in the tenant’s boarding room. This does not affect the landlord’s responsibility for ensuring that a smoke alarm has all necessary batteries at the beginning of the tenancy or when the alarm is originally installed at the premises (if later). The requirements do not apply to back-up batteries contained in hard-wired smoke alarms.
-
-<a id="DLM6856320"></a>
-
-### 2 Insulation
-
-1
-
-**Ceiling and underfloor insulation required**
-
-*[Regulations 11 to 13](#DLM6856253)* require landlords to ensure that, throughout the tenancy, ceiling insulation is installed for ceilings of habitable spaces at the premises and set out requirements in relation to the insulation’s thermal resistance and condition (*see also [regulation 17](#DLM6856269)*).
-
-*[Regulations 14 to 16](#DLM6856261)* require landlords to ensure that, throughout the tenancy, underfloor insulation is installed for suspended floors of habitable spaces at the premises and set out requirements in relation to the insulation’s thermal resistance and condition (*see also [regulation 17](#DLM6856269)*).
-
-*[Regulations 18 to 21](#DLM6856272)* set out exceptions to the requirements in respect of ceiling and underfloor insulation, including an exception that covers circumstances in which it is not reasonably practicable for insulation to be installed.
-
-2
-
-**Other requirements**
-
-*[Regulation 22](#DLM6856290)* requires the landlord to ensure that any work in respect of ceiling or underfloor insulation that is carried out during the tenancy is carried out in accordance with New Zealand Standard NZS 4246:2006 (Energy Efficiency – Installing Insulation in Residential Buildings).
-
-*[Regulation 23](#DLM6856291)* requires certain landlords to ensure that any ceiling or underfloor insulation that is installed during the tenancy meets certain requirements in relation to thermal resistance.
-
-*[Regulation 24](#DLM6856293)* prohibits the installation of electrically conductive ceiling or underfloor insulation.
-
-3
-
-**Amendments to subpart 2**
-
-*[Subpart 3](#DLM6856294)* makes amendments to *[subpart 2](#DLM6856289)* in consequence of the staged approach to commencement in the Amendment Act.
-
-**Regulatory impact statement**
-
-The Ministry of Business, Innovation, and Employment produced a regulatory impact statement on 23 June 2015 to help inform the decisions taken by the Government relating to the contents of this instrument.
-
-A copy of this regulatory impact statement can be found at—
-
-- http://www.mbie.govt.nz/publications-research/publications/housing-and-property/ris-smoke-alarms-insulation-residential-rental-properties.pdf/view
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 June 2016.
 
-These regulations are administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Residential Tenancies (Smoke Alarms and Insulation) Regulations 2016 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Residential Tenancies (Smoke Alarms and Insulation) Amendment Regulations 2016](219-residential-tenancies-smoke-alarms-and-insulation-amendment-regulations-2016.md#DLM6965799) (LI 2016/219)
