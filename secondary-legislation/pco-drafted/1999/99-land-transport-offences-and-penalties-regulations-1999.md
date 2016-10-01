@@ -10,9 +10,9 @@ gazetted: "1999-04-01"
 
 # Land Transport (Offences and Penalties) Regulations 1999
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2015-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1999/99-land-transport-offences-and-penalties-regulations-1999.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1999/99/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2015
+**Version as at:** 1 October 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -405,6 +405,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 | 10.4(b)(ii) | Driver or operator of road vehicle transporting dangerous goods must ensure vehicle is securely loaded | 3,500 | 15,000 | 750 | 2,500 |
 | 10.4(b)(iii) | Driver or operator of road vehicle transporting dangerous goods must ensure required emergency response information is carried | 2,500 | 10,000 | 500 | 1,000 |
 | 10.4(b)(iv) | Driver or operator of road vehicle transporting dangerous goods must ensure vehicle stops at railway level crossings | 2,500 | 10,000 | 500 | 1,000 |
+| 10.4(b)(v) | Driver or operator of road vehicle transporting dangerous goods must ensure traffic signs indicating prohibitions or restrictions on the transport of dangerous goods are complied with | 2,500 | 10,000 | 500 | 1,000 |
 | 10.4(c) | Driver or operator of road vehicle transporting dangerous goods must have undergone specific training on the transport of dangerous goods | 2,500 | 10,000 | 500 | 1,000 |
 | Section 10.4(d)(ii) | Driver or operator of road vehicle transporting dangerous goods must ensure that driver has current approved handler test certificate if required in section 9.2(1), unless section 10.4(d)(i) is complied with | 1,000 | 1,000 | 400 | 400 |
 | 10.4(da) | Driver or operator of road vehicle transporting dangerous goods must ensure driver is supervised by a person who holds a current dangerous goods endorsement on his or her driver licence | 1,000 | 1,000 | 400 | 400 |
@@ -1019,6 +1020,7 @@ For the purpose of [section 167(1)(i)](../../../act/public/1998/110-land-transpo
 
 <details><summary>Amendment history</summary>
 
+- Schedule 1: amended, on 1 October 2016, by [regulation 4](../2016/197-land-transport-offences-and-penalties-amendment-regulations-2016.md#DLM6917713) of the Land Transport (Offences and Penalties) Amendment Regulations 2016 (LI 2016/197).
 - Schedule 1: amended, on 8 July 2015, by [regulation 7(1)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 - Schedule 1: amended, on 8 July 2015, by [regulation 7(2)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
 - Schedule 1: amended, on 8 July 2015, by [regulation 7(3)](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481645) of the Land Transport (Offences and Penalties) Amendment Regulations 2015 (LI 2015/110).
@@ -2286,6 +2288,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Land Transport (Offences and Penalties) Amendment Regulations 2016](../2016/197-land-transport-offences-and-penalties-amendment-regulations-2016.md#DLM6917705) (LI 2016/197)
 
 [Land Transport (Offences and Penalties) Amendment Regulations 2015](../2015/110-land-transport-offences-and-penalties-amendment-regulations-2015.md#DLM6481829) (LI 2015/110)
 
