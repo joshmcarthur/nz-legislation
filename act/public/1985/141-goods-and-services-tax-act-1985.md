@@ -9,9 +9,9 @@ assent: "1985-12-03"
 
 # Goods and Services Tax Act 1985
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2016-06-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/141-goods-and-services-tax-act-1985.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1985/141-goods-and-services-tax-act-1985.md) · [Official version](https://www.legislation.govt.nz/act/public/1985/141/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 2 June 2016
+**Version as at:** 1 October 2016
 
 **Assent:** 3 December 1985
 
@@ -53,7 +53,7 @@ An Act to make provision for the imposition and collection of goods and services
 
 (1) In this Act, other than in [section 12](#DLM83048), unless the context otherwise requires,—
 
-**adjustment period**, for a supply of goods or services to which [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3C) to (3J)](#DLM83479), and [21 to 21H](#DLM83898) apply, means a first or subsequent adjustment period referred to in [section 21G(2)](#DLM83947)
+**adjustment period**, for a supply of goods or services to which [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3C) to (3J) and (3JC)](#DLM83479), and [21 to 21H](#DLM83898) apply, means a first or subsequent adjustment period referred to in [section 21G(2)](#DLM83947)
 
 **apply**, for a mode of communication, has the meaning set out in [section 14C](../1994/166-tax-administration-act-1994.md#DLM350165) of the Tax Administration Act 1994
 
@@ -128,6 +128,12 @@ as the context requires; and any variant of the word **challenge** is to have a 
   - (iii) despite paragraph (a)(ii), a residential unit in a retirement village or rest home when the consideration paid or payable for the supply of accommodation in the unit is for the right to occupy the unit; and
 - (c) excludes a commercial dwelling
 
+**electronic marketplace**—
+
+- (a) means a marketplace that is operated by electronic means through which a person (the underlying supplier) makes a supply of remote services by electronic means through another person (the operator of the marketplace) to a third person (the recipient); and
+- (b) includes a website, internet portal, gateway, store, distribution platform, or other similar marketplace; and
+- (c) does not include a marketplace that solely processes payments
+
 **emissions unit** means a unit as defined in [section 4(1)](../2002/40-climate-change-response-act-2002.md#DLM158592) of the Climate Change Response Act 2002
 
 **exempt supply** means a supply that is exempt from tax pursuant to [section 14](#DLM83078)
@@ -145,7 +151,7 @@ as the context requires; and any variant of the word **challenge** is to have a 
 - (b) all of the goods and services that are necessary for the continued operation of that taxable activity or that part of a taxable activity are supplied to the recipient; and
 - (c) the supplier carries on, or is to carry on, that taxable activity or that part of a taxable activity up to the time of its transfer to the recipient
 
-**goods** means all kinds of personal or real property; but does not include choses in action, money or a product that is transmitted by a non-resident to a resident by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
+**goods** means all kinds of personal or real property; but does not include choses in action, money or a product that is transmitted by means of a wire, cable, radio, optical or other electromagnetic system or by means of a similar technical system
 
 **hire**, in relation to goods, includes a letting on any terms, including a lease
 
@@ -200,6 +206,11 @@ provided that nothing in this definition shall apply to any insurance specified 
 
 **loyalty programme** means a consumer incentive scheme under which a customer can obtain loyalty points that are redeemable for goods or services
 
+**marketplace** means—
+
+- (a) an electronic marketplace:
+- (b) a marketplace approved under [section 60D](#DLM6977016) as a supplier of remote services
+
 **member** includes a partner, a joint venturer, a trustee, or a member of an unincorporated body
 
 **money** includes—
@@ -246,11 +257,11 @@ whether of New Zealand or any other country, but does not include a collector's 
 
 **partnership** and **partner** have the meanings set out in the [Partnership Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/139-partnership-act-1908.md)
 
-**percentage actual use** is defined in [section 21G(1)(a)](#DLM83947) for the purposes of [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), and [21 to 21H](#DLM83898)
+**percentage actual use** is defined in [section 21G(1)(a)](#DLM83947) for the purposes of [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3JC)](#DLM83479), [20G](#DLM5499529), and [21 to 21H](#DLM83898)
 
-**percentage difference** is defined in [section 21G(1)(c)](#DLM83947) for the purposes of [sections 21 to 21H](#DLM83898)
+**percentage difference** is defined in [section 21G(1)(c)](#DLM83947) for the purposes of [sections 20G](#DLM5499529) and [21 to 21H](#DLM83898)
 
-**percentage intended use** is defined in [section 21G(1)(b)](#DLM83947) for the purposes of [sections 8(4B)(b)](#DLM82299), [20(3H)](#DLM83479), and [21 to 21H](#DLM83898)
+**percentage intended use** is defined in [section 21G(1)(b)](#DLM83947) for the purposes of [sections 8(4B)(b)](#DLM82299), [20(3H)](#DLM83479), 20(3JC), [20G](#DLM5499529), and [21 to 21H](#DLM83898)
 
 **person** includes a company, an unincorporated body of persons, a public authority, and a local authority
 
@@ -281,6 +292,11 @@ whether of New Zealand or any other country, but does not include a collector's 
 **registered person** means a person who is registered or is liable to be registered under this Act
 
 **registration number**, in relation to any registered person, means the number allocated to that registered person for the purposes of this Act
+
+**remote services** means a service that, at the time of the performance of the service, has no necessary connection between—
+
+- (a) the place where the service is physically performed; and
+- (b) the location of the recipient of the services
 
 **request**, for a mode of communication, has the meaning set out in [section 14B](../1994/166-tax-administration-act-1994.md#DLM350162) of the Tax Administration Act 1994
 
@@ -376,6 +392,7 @@ where—
 - Section 2(1): amended, on 1 October 2000 (applying on and after 10 October 1996), by [section 82(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **additional tax**: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(1)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **adjustment period**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(2)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **adjustment period**: amended, on 1 October 2016, by [section 52(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **apply**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **ask**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **associated persons**: repealed, on 10 October 2000 (applying on 10 October 2000), by [section 82(3)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -399,9 +416,11 @@ where—
 - Section 2(1) **dwelling**: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123418) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **dwelling** paragraph (b)(ii): amended (with effect on 1 April 2011), on 30 June 2014, by [section 185(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736287) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 2(1) **dwelling** paragraph (b)(iii): inserted (with effect on 1 April 2011 and applying for the 2011–12 and later income years, but not applying to a person in relation to a tax position taken by them in the period from 1 April 2011 to 31 March 2015 and relating to tax treatment of a residential unit in a rest home or retirement village and relying on the definitions of commercial dwelling and dwelling as they were before the amendments made by section 185(1) and (2)), on 30 June 2014, by [section 185(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736287) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 2(1) **electronic marketplace**: inserted, on 1 October 2016, by [section 52(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **emissions unit**: substituted (with effect on 1 January 2009), on 6 October 2009, by [section 704(2)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
 - Section 2(1) **fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 2(1) **going concern**: inserted, on 10 April 1995 (applying with respect to supplies made pursuant to a contract or agreement entered into on or after 10 April 1995), by section 2(1) of the Goods and Services Tax Amendment Act 1995 (1995 No 22).
+- Section 2(1) **goods**: amended, on 1 October 2016, by [section 52(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **goods**: amended, on 1 January 2005, by [section 140(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232924) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 2(1) **hire purchase agreement**: inserted, on 1 April 2005, by [section 139](../2003/52-credit-contracts-and-consumer-finance-act-2003.md#DLM213532) of the Credit Contracts and Consumer Finance Act 2003 (2003 No 52).
 - Section 2(1) **hire purchase agreement**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -421,6 +440,7 @@ where—
 - Section 2(1) **local authority** paragraph (b)(viii): amended (with effect on 1 November 2010), on 2 November 2012, by [section 207(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **local authority** paragraph (b)(ix): inserted (with effect on 1 November 2010), on 2 November 2012, by [section 207(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986013) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 2(1) **loyalty programme**: inserted, on 6 October 2009, by [section 704(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1401698) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 2(1) **marketplace**: inserted, on 1 October 2016, by [section 52(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **member**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(5)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **name**: inserted, on 13 March 1992, by section 2 of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
 - Section 2(1) **new fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -436,8 +456,11 @@ where—
 - Section 2(1) **partnership** and **partner**: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 82(6)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70851) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 2(1) **penal tax**: repealed, on 26 July 1996 (applying with respect to tax obligations, liabilities, and rights that are to be performed under or arise in relation to supplies made in respect of taxable periods commencing on or after 1 April 1997 (unless necessary for the enforcement of other provisions in this Act)), by [section 2(4)](../1996/59-goods-and-services-tax-amendment-act-1996.md#DLM393227) of the Goods and Services Tax Amendment Act 1996 (1996 No 59).
 - Section 2(1) **percentage actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **percentage actual use**: amended, on 1 October 2016, by [section 52(6)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **percentage difference**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **percentage difference**: amended, on 1 October 2016, by [section 52(7)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **percentage intended use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 2(1) **percentage intended use**: amended, on 1 October 2016, by [section 52(8)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **previous actual use**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(6)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **principal place of residence**: inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 4(7)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123439) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 2(1) **principal place of residence**: amended (with effect from 1 April 2011), on 29 August 2011, by [section 235(1)(c)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819781) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
@@ -449,6 +472,7 @@ where—
 - Section 2(1) **Railways assets and liabilities, Railways assets**, and **Railways liabilities**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **Railways vesting**: inserted (with effect on 31 December 2012), on 17 July 2013, by [section 120(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166115) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 2(1) **refiner of fine metal**: inserted (with effect on 3 December 1985), on 8 August 1986, by section 2(9) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 2(1) **remote services**: inserted, on 1 October 2016, by [section 52(9)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656267) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 2(1) **request**: inserted, on 2 June 2016, by [section 182](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 2(1) **resident**: amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 2(1) **resident** proviso: substituted (with effect on 3 December 1985), on 8 August 1986, by section 2(6) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -878,7 +902,9 @@ that payment shall be deemed to be consideration for a supply of goods and servi
 - (a) for gambling, by the person, society, licensed promoter, or organiser who under the [Gambling Act 2003](../2003/51-gambling-act-2003.md#DLM207496) conducts the gambling:
 - (b) for a prize competition, by the person who conducts the prize competition.
 
-(11) For the purposes of subsection (10)—
+(10B) For the purposes of this Act, when a person who is resident in New Zealand pays an amount of money to participate in gambling or in a prize competition through a supply of remote services that are physically performed outside New Zealand, the payment is treated as a payment for a supply of services by the person who conducts the gambling or prize competition, as applicable.
+
+(11) For the purposes of subsections (10) and (10B)—
 
 - (a) the terms **gambling**, **New Zealand lottery**, **licensed promoter**, and **society** have the meanings set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003:
 - (b) the term **organiser** means the New Zealand Lotteries Commission continued by [section 236](../2003/51-gambling-act-2003.md#DLM209730) of the Gambling Act 2003.
@@ -931,7 +957,8 @@ provided that this subsection shall not apply in respect of any payment received
 
 - (a) the supply of that contract of insurance is not a supply charged with tax pursuant to [section 8(1)](#DLM82299); or
 - (b) that payment is in respect of an entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)); or
-- (c) the supply of the contract of insurance is a supply that is chargeable with tax only because [sections 5B](#DLM82288) and [8(4B)](#DLM82299) apply to it.
+- (c) the supply of the contract of insurance is a supply that is chargeable with tax only because [sections 5B](#DLM82288) and [8(4B)](#DLM82299) apply to it; or
+- (d) the supply of the contract of insurance is a supply of remote services that is zero-rated under [section 11A(1)(x)](#DLM83012).
 
 (13A) For the purposes of this Act, if a registered person receives any refund of excise duty or excise-equivalent duty paid out of a Crown Bank Account under [section 41](../2003/118-land-transport-management-act-2003.md#DLM227543) of the Land Transport Management Act 2003, that refund is, to the extent that it relates to excise duty or excise-equivalent duty incurred for the principal purpose of making taxable supplies, deemed to be consideration received for a supply of services by that registered person in the course or furtherance of that person's taxable activity.
 
@@ -984,6 +1011,16 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 
 (26) A supply under subsection (25) is treated for tax purposes in the same way as the supply to which the amount charged for the late payment relates.
 
+(27) The Commissioner may treat a person resident in New Zealand who receives a supply of remote services to which [section 8(3)(c)](#DLM82299) applies as if they were making a supply of services that is chargeable with tax under section 8(1) if—
+
+- (a) the person has, for the purposes of avoiding the payment of tax, knowingly notified a fact or provided information under [section 8B(6)](#DLM6977053) that is altered, false, or misleading; and
+- (b) after the date on which the services have been physically performed, it is found that the notification or provision of information has led to the supply being treated as—
+  - (i) zero-rated under [section 11A(1)(x)](#DLM83012); or
+  - (ii) not being a service supplied in New Zealand; and
+- (c) either—
+  - (i) the act of the person described in paragraph (a) is a repeated occurrence:
+  - (ii) the amount of tax that was not charged on the supply through the act described in paragraph (a) is substantial.
+
 <details><summary>Amendment history</summary>
 
 - Section 5(2): substituted, on 19 December 1989, by section 4(1) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
@@ -1024,7 +1061,9 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(8): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 5(9): repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 5(10): replaced, on 17 July 2013, by [section 121(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166118) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 5(10B): inserted, on 1 October 2016, by [section 53(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(11): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
+- Section 5(11): amended, on 1 October 2016, by [section 53(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(11A): repealed, on 1 August 1990, by [section 3(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213000) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 5(11B): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 5(11C): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
@@ -1051,6 +1090,8 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(13) proviso paragraph (b): amended (with effect on 1 January 2005), on 2 November 2012, by [section 209(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(13) proviso paragraph (b): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 5(13) proviso paragraph (c): inserted (with effect on 1 January 2005), on 2 November 2012, by [section 209(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 5(13) proviso paragraph (c): amended, on 1 October 2016, by [section 53(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 5(13) proviso paragraph (d): inserted, on 1 October 2016, by [section 53(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 5(13A): substituted, on 13 November 2003, by [section 90](../2003/118-land-transport-management-act-2003.md#DLM228040) of the Land Transport Management Act 2003 (2003 No 118).
 - Section 5(13A): amended, on 25 January 2005, pursuant to [section 65R(3)](../1989/44-public-finance-act-1989.md#DLM162942) of the Public Finance Act 1989 (1989 No 44).
 - Section 5(13B): inserted, on 2 September 1996 (applying to supplies made on or after 1 October 1986), by [section 52(1)](../1996/159-taxation-remedial-provisions-act-1996.md#DLM407441) of the Taxation (Remedial Provisions) Act 1996 (1996 No 159).
@@ -1069,6 +1110,7 @@ will, for the avoidance of doubt but subject to subsections (17), (18), and (19)
 - Section 5(24): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 6(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123438) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 5(25): inserted (with effect on 1 April 2003), on 2 November 2012, by [section 209(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 5(26): inserted (with effect on 1 April 2003), on 2 November 2012, by [section 209(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986016) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 5(27): inserted, on 1 October 2016, by [section 53(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656276) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -1165,14 +1207,15 @@ This Act shall bind the Crown.
 
 (2F) For the purposes of subsections (2B) and (2C), services that consist of the facilitation of inbound tour operations means the services that a registered person provides in packaging 1 or more domestic tourism products and services in New Zealand and selling them outside New Zealand to a non-resident person. The tourism products and services may include accommodation, meals, transport, and other activities.
 
-(3) Despite subsection (2), goods and services are treated as being supplied in New Zealand if the supplier is a non-resident and either—
+(3) Despite subsection (2), goods and services are treated as being supplied in New Zealand if the supplier is a non-resident and—
 
 - (a) the goods are in New Zealand at the time of the supply; or
-- (b) the services are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed.
+- (b) the services are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed; or
+- (c) the services are remote services supplied to a person resident in New Zealand, other than services that are physically performed in New Zealand by a person who is in New Zealand at the time the services are performed.
 
-(4) Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier and the recipient of the supply agree that this subsection will not apply to the supply.
+(4) Despite subsection (3), if a supplier who is a non-resident supplies goods and services, to which subsection (3)(a) or (b) would apply but for this subsection, to a registered person for the purposes of carrying on the registered person's taxable activity, the goods and services are treated as being supplied outside New Zealand unless the supplier and the recipient of the supply agree that this subsection will not apply to the supply.
 
-(4B) Despite subsection (2), a supply of services that is not treated as being made in New Zealand by subsections (3)(b) and (4) is treated as being made in New Zealand if—
+(4B) Despite subsection (2), a supply of services that is treated as not being made in New Zealand by subsections (4) or (4D) is treated as being made in New Zealand if—
 
 - (a) the services are supplied by a non-resident to a resident; and
 - (b) the recipient of the supply—
@@ -1182,7 +1225,9 @@ This Act shall bind the Crown.
 
 (4C) An allocation of costs by a non-resident to a resident is treated as being a supply of services that satisfies [section 8(4B)(a)](#DLM82299) and (c), and the amount provided to the non-resident by the resident under the allocation is treated as being the consideration for the supply.
 
-(5) Subsections (3), (4) and (4B) do not apply to supplies of telecommunications services.
+(4D) Despite subsection (3), if a non-resident supplier supplies remote services to which subsection (3)(c) would apply but for this subsection to a registered person for the purposes of carrying on the registered person’s taxable activity, the services are treated as being supplied outside New Zealand unless the supplier chooses to treat the supply as made in New Zealand.
+
+(5) Subsections (3), (4), (4B), and (4D) do not apply to supplies of telecommunications services.
 
 (6) Despite subsection (2), telecommunications services are treated as being supplied in New Zealand if the supplier is a non-resident and a person, physically in New Zealand, initiates the supply from a telecommunications supplier, whether or not the person initiates the supply on behalf of another person.
 
@@ -1211,14 +1256,21 @@ This Act shall bind the Crown.
 - Section 8(2E): amended, on 2 June 2016, by [section 184](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516238) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 8(2F): inserted (with effect on 1 July 2007), on 8 December 2009, by [section 146](../2009/63-taxation-consequential-rate-alignment-and-remedial-matters-act-2009.md#DLM2586227) of the Taxation (Consequential Rate Alignment and Remedial Matters) Act 2009 (2009 No 63).
 - Section 8(3): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(3): amended, on 1 October 2016, by [section 54(1)(a)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(3): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(3)(b): amended, on 1 October 2016, by [section 54(1)(b)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 8(3)(c): inserted, on 1 October 2016, by [section 54(1)(c)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(4): amended, on 1 October 2016, by [section 54(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4): amended, on 25 November 2003, by [section 146(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(4B): inserted, on 1 January 2005, by [section 146(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4B): amended, on 1 October 2016, by [section 54(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(4B)(b): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 7(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123439) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 8(4B)(b)(ii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 210](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986017) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 8(4C): inserted, on 1 January 2005, by [section 146(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 8(4D): inserted, on 1 October 2016, by [section 54(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(5): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
+- Section 8(5): amended, on 1 October 2016, by [section 54(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656277) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 8(5): amended, on 1 January 2005, by [section 146(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 8(6): added, on 1 July 2003, by [section 154](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187115) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 8(6): amended, on 25 November 2003, by [section 146(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232933) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -1247,6 +1299,54 @@ This Act shall bind the Crown.
 
 </details>
 
+<a id="DLM6977053"></a>
+
+#### 8B Remote services: determining residence and status of recipients
+
+(1) Subsection (2) applies to determine whether a supply is made in New Zealand under [section 8(3)(c)](#DLM82299), or for the purposes of [sections 10(14B)](#DLM82442), [11A(1)(j)](#DLM83012), and [60C](#DLM6977012), when remote services are supplied to a person resident in New Zealand.
+
+(2) A supplier must treat the recipient of the supply as a person resident in New Zealand if 2 of the following items are non-contradictory and support the conclusion that the person is resident in New Zealand:
+
+- (a) the person’s billing address:
+- (b) the internet protocol address of the device used by the person or another geolocation method:
+- (c) the person’s bank details, including the account the person uses for payment or the billing address held by the bank:
+- (d) the mobile country code of the international mobile subscriber identity stored on the subscriber identity module card used by the person:
+- (e) the location of the person’s fixed land line through which the service is supplied to them:
+- (f) other commercially relevant information.
+
+(3) For the purposes of subsection (2),—
+
+- (a) if, in addition to having 2 non-contradictory items from the list in subsection (2) supporting residence in New Zealand, a supplier also has at least 2 non-contradictory items that support residence in a country other than New Zealand, the supplier must choose the evidence that is more reliable to determine a recipient’s residence:
+- (b) the Commissioner may prescribe the use of another method to determine a recipient’s residence, or may agree with the supplier on the use of another method, if a supplier is unable to establish a recipient’s residence by 2 non-contradictory items from the list in subsection (2).
+
+(4) In prescribing or agreeing to the use of an alternative method under subsection (3)(b), the Commissioner may take into account the following:
+
+- (a) the nature of the supply, including, for example,—
+  - (i) whether the supply is made in a low-value high-volume digital context:
+  - (ii) whether the supply is a single instance or a supply made as part of a continuing relationship between the recipient and the supplier:
+- (b) the availability to the supplier of information about the recipient’s residence.
+
+(5) Subsection (6) applies to determine the treatment of a supply to a registered person of remote services described in [section 8(3)(c)](#DLM82299) when section 8(4) applies, and for the purposes of [sections 11A(1)(j)](#DLM83012) and [60C](#DLM6977012).
+
+(6) Having established the New Zealand residence of a recipient of a supply of services under subsection (2), a supplier must treat the recipient as not being a registered person unless the recipient—
+
+- (a) notifies the supplier that they are a registered person:
+- (b) provides their registration number or New Zealand business number.
+
+(7) For the purposes of subsection (6), the Commissioner may prescribe the use of another method to determine whether the supply is made to a registered person, or may agree with the supplier on the use of another method to determine whether the supply is made to a registered person.
+
+(8) In prescribing or agreeing to the use of an alternative method under subsection (7), the Commissioner may take into account the following:
+
+- (a) the nature of the supply, including, for example, whether the supply is of services that are purchased only by a registered person in the course or furtherance of their taxable activity:
+- (b) the value of the supply, including, for example, whether the supply is of a value that would be expected to be received only by a registered person in the course or furtherance of their taxable activity:
+- (c) the terms and conditions related to the provision of the services, including, for example, whether the supply is of services that may be licensed for use by a registered person.
+
+<details><summary>Amendment history</summary>
+
+- Section 8B: inserted, on 1 October 2016, by [section 55](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656278) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
 <a id="DLM82419"></a>
 
 #### 9 Time of supply
@@ -1269,7 +1369,7 @@ This Act shall bind the Crown.
   provided that in any case in which a supply of services is deemed to take place pursuant to the proviso to that subsection, that supply of services shall be deemed to take place at the time that the layby sale is cancelled pursuant to [section 36F](../1986/121-fair-trading-act-1986.md#DLM6156626) or [36G](../1986/121-fair-trading-act-1986.md#DLM6156628) of the Fair Trading Act 1986:
 
 - (d) where that supply is deemed to be made pursuant to [section 5(8)](#DLM81877), when and to the extent that the amount of the money is dealt with as specified in that section:
-- (e) if the supply is made under [section 5(10)](#DLM81877),—
+- (e) if the supply is made under [section 5(10) or (10B)](#DLM81877),—
   - (i) for an amount of money paid by a person to participate in gambling (including a New Zealand lottery), on the date on which the first drawing or determination of a result commences, but this subparagraph does not apply to an instant game that is a **New Zealand lottery** or **gambling** played by means of a gaming machine as defined in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003:
   - (ii) for an amount of money paid by a person to participate in a prize competition on the date on which the first drawing or determination of the prize competition commences:
 - (f) where the supply is for a consideration in money received by the supplier by means of any machine, meter, or other device operated by a coin or token, at the time any such coin or token is taken from that machine, meter, or other device by or on behalf of the supplier:
@@ -1325,6 +1425,7 @@ This Act shall bind the Crown.
 - Section 9(2)(c) proviso: amended, on 17 June 2014, by [section 41(2)](../2013/143-fair-trading-amendment-act-2013.md#DLM3673107) of the Fair Trading Amendment Act 2013 (2013 No 143).
 - Section 9(2)(d): substituted (with effect on 3 December 1985), on 8 August 1986, by section 7(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 9(2)(e): replaced, on 17 July 2013, by [section 122](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166119) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 9(2)(e): amended, on 1 October 2016, by [section 56](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656280) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 9(2)(g): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 9(2)(g): amended, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 8(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123440) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 9(2)(h): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 8(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123440) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
@@ -1475,6 +1576,21 @@ amounts received − prizes
 
 *(b)* **prizes** is the total amount of all prizes paid and payable in money in relation to the supply.
 
+(14B) If a supply of services is treated as having been made under [section 5(10B)](#DLM81877), the consideration for the supply is calculated using the formula—
+
+amounts received from residents − prizes paid to residents.
+
+(14C) In the formula in subsection (14B),—
+
+- (a) **amounts received from residents** is the total amount in money received in relation to the supply by the non-resident person who conducts the gambling or the prize competition, as applicable, from all persons resident in New Zealand:
+- (b) **prizes paid to residents** is the total amount of all prizes paid and payable in money to persons resident in New Zealand in relation to the supply.
+
+(14D) If amounts of consideration calculated under subsection (14B) for all of the non-resident’s supplies of gambling or prize competitions for a taxable period are added together (the **total consideration**), and the total consideration is a negative amount, then the negative amount may be used to reduce a corresponding positive amount of total consideration for the next taxable period.
+
+(14E) If, after the use of the negative amount described in subsection (14D), an excess negative amount remains, the excess amount may be used to reduce a positive amount of total consideration in the immediately following taxable period.
+
+(14F) Subsection (14E) continues to apply until the excess amount is extinguished.
+
 (15) For the purposes of subsection (14), the terms **gambling** and **New Zealand lottery** have the meanings set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
 
 (15A) If a supply is treated as having been made under [section 5(11B)](#DLM81877), the consideration in money for the supply (less any amount paid out by the casino as winnings in respect of gambling or for the redemption of chips) must be treated—
@@ -1484,7 +1600,7 @@ amounts received − prizes
 
 (15B) For the purposes of subsection (15A), the terms **casino venue**, **chip**, and **gambling** have the meanings set out in [section 4(1)](../2003/51-gambling-act-2003.md#DLM207804) of the Gambling Act 2003.
 
-(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007 as the supplier, or who is treated by [section 56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by [sections 5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, the value of the supply is determined as if the consideration for the supply did not include—
+(15C) If a non-resident makes a supply of services to a resident who is a member of the same group of companies under [section IA 6](../2007/97-income-tax-act-2007.md#DLM1517703) of the Income Tax Act 2007 as the supplier, or who is treated by [section 56B](#DLM84891) as being a separate person from the supplier, and the supply is treated by [sections 5B](#DLM82288) and [8(4B)](#DLM82299) as being made in New Zealand by the recipient of the supply, or [section 20(3JC)](#DLM83479) applies, the value of the supply is determined as if the consideration for the supply did not include—
 
 - (a) the amount of the consideration for the supply that represents salary or wages paid to an employee of—
   - (i) the non-resident:
@@ -1556,10 +1672,16 @@ amounts received − prizes
 - Section 10(12A): repealed, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 10(13): substituted, on 1 August 2003, by [section 69(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) of the Racing Act 2003 (2003 No 3).
 - Section 10(14): replaced, on 17 July 2013, by [section 123](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166120) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 10(14B): inserted, on 1 October 2016, by [section 57(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14C): inserted, on 1 October 2016, by [section 57(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14D): inserted, on 1 October 2016, by [section 57(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14E): inserted, on 1 October 2016, by [section 57(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 10(14F): inserted, on 1 October 2016, by [section 57(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(15): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15A): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15B): substituted, on 1 July 2004, by [section 374](../2003/51-gambling-act-2003.md#DLM210735) of the Gambling Act 2003 (2003 No 51).
 - Section 10(15C): inserted, on 1 January 2005, by [section 148(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232935) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 10(15C): amended, on 1 October 2016, by [section 57(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656281) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 10(15C): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(15C)(a)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
 - Section 10(15C)(b)(ii): amended, on 1 April 2008 (effective for 2008–09 income year and later income years, except when the context requires otherwise), by [section ZA 2(1)](../2007/97-income-tax-act-2007.md#DLM1523176) of the Income Tax Act 2007 (2007 No 97).
@@ -1777,7 +1899,7 @@ amounts received − prizes
 - (g) the services are supplied to overseas postal organisations for the delivery in New Zealand of postal articles mailed outside New Zealand; or
 - (h) the services are supplied directly in connection with goods supplied from outside New Zealand and whose destination is outside New Zealand, including stores for craft, only if the goods are not removed from the ship or aircraft in which they arrived while the ship or aircraft is in New Zealand; or
 - (i) the services are supplied directly in connection with goods referred to in [section 116](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996; or
-- (j) the services are physically performed outside New Zealand or are the arranging of services that are physically performed outside New Zealand; or
+- (j) the services are physically performed outside New Zealand or are the arranging of services that are physically performed outside New Zealand, other than a supply of remote services provided to a person resident in New Zealand who is not a registered person; or
 - (k) subject to subsection (2), the services are supplied to a person who is a non-resident and who is outside New Zealand at the time the services are performed, not being services which are—
   - (i) supplied directly in connection with—
     - (A) land situated in New Zealand or any improvement to the land; or
@@ -1818,7 +1940,8 @@ amounts received − prizes
 - (w) the supply is a sale or other disposal of services that are a unit—
   - (i) issued by reference to the sequestration, or avoidance of emission, of human-induced greenhouse gases; and
   - (ii) other than an emissions unit; and
-  - (iii) verified to an internationally recognised standard.
+  - (iii) verified to an internationally recognised standard; or
+- (x) the services are remote services to which [section 8(3)(c)](#DLM82299) applies that are provided to a registered person and the supplier has chosen under section 8(4D) to treat the supply as made in New Zealand.
 
 (1B) Subsection (1)(j) does not apply to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand unless the nature of the services is such that the services can be physically received at no time and place other than the time and place at which the services are physically performed.
 
@@ -1842,6 +1965,8 @@ amounts received − prizes
 
 (6) The availability of a deduction under subsection (1)(q) and (r) must be determined using a method allowed by [section 20E](#DLM83892).
 
+(7) Subsection (1)(x) does not apply to a supply of services for which the supplier subsequently makes an election under [section 24(5B)](#DLM83975).
+
 <details><summary>Amendment history</summary>
 
 - Section 11A: inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 90(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM70886) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
@@ -1849,6 +1974,7 @@ amounts received − prizes
 - Section 11A(1)(bb): inserted, on 26 March 2003, by [section 156(1)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187118) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(1)(cb): inserted, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(d): amended, on 25 November 2003 (applying to supplies made on or after 25 November 2003), by [section 149(2)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 11A(1)(j): amended, on 1 October 2016, by [section 58(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656283) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 11A(1)(k): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(l): amended, on 25 November 2003, by [section 149(3)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(1)(m): substituted, on 25 November 2003, by [section 149(4)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
@@ -1866,6 +1992,8 @@ amounts received − prizes
 - Section 11A(1)(u): substituted (with effect on 1 July 2010), on 21 December 2010, by [section 11](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3425500) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 11A(1)(v): repealed (with effect on 1 July 2010), on 7 September 2010, by [section 191(2)](../2010/109-taxation-annual-rates-trans-tasman-savings-portability-kiwisaver-and-remedial.md#DLM3186465) of the Taxation (Annual Rates, Trans-Tasman Savings Portability, KiwiSaver, and Remedial Matters) Act 2010 (2010 No 109).
 - Section 11A(1)(w): added, on 1 April 2010, by [section 710(3)](../2009/34-taxation-international-taxation-life-insurance-and-remedial-matters-act-2009.md#DLM1914433) of the Taxation (International Taxation, Life Insurance, and Remedial Matters) Act 2009 (2009 No 34).
+- Section 11A(1)(w)(iii): amended, on 1 October 2016, by [section 58(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656283) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 11A(1)(x): inserted, on 1 October 2016, by [section 58(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656283) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 11A(1B): substituted, on 1 January 2005, by [section 145(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
 - Section 11A(2): amended, on 25 November 2003, by [section 149(7)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(3): amended, on 17 October 2002 (applying on and after 1 August 2002), by [section 100(2)](../2002/32-taxation-relief-refunds-and-miscellaneous-provisions-act-2002.md#DLM149770) of the Taxation (Relief, Refunds and Miscellaneous Provisions) Act 2002 (2002 No 32).
@@ -1873,6 +2001,7 @@ amounts received − prizes
 - Section 11A(4)(b): amended, on 25 November 2003, by [section 149(7)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232936) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 11A(5): added, on 1 July 2003, by [section 156(2)](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187118) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 11A(6): added, on 1 January 2005, by [section 145(2)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326442) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
+- Section 11A(7): inserted, on 1 October 2016, by [section 58(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656283) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -2136,10 +2265,13 @@ by reference to the value of the goods as determined under subsection (2).
   - (iii) the replacement of plant or a capital asset used in a taxable activity carried on by the person:
 - (c) the Governor-General, from time to time, may declare by Order in Council another amount as the limit applying to the value of a person's taxable supplies.
 
+(6) Despite subsections (1) to (4), the taxable period of a non-resident supplier whose only supplies are supplies of remote services to which [section 8(3)(c)](#DLM82299) applies, is a 6-month period. However, the supplier may apply to the Commissioner to pay on the basis of a 2-month period.
+
 <details><summary>Amendment history</summary>
 
 - Section 15: substituted, on 1 October 2007, by [section 291(1)](../2006/3-taxation-depreciation-payment-dates-alignment-fbt-and-miscellaneous-provisions.md#DLM370731) of the Taxation (Depreciation, Payment Dates Alignment, FBT, and Miscellaneous Provisions) Act 2006 (2006 No 3).
 - Section 15(2)(a): amended, on 30 March 2009, by [section 25](../2009/5-taxation-business-tax-measures-act-2009.md#DLM1825921) of the Taxation (Business Tax Measures) Act 2009 (2009 No 5).
+- Section 15(6): inserted, on 1 October 2016, by [section 59(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656284) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -2641,9 +2773,13 @@ provided that where a tax invoice or debit note or credit note in relation to th
   - (iv) shall not apply where that payment results from a supply of goods and services to that other person where those goods are situated outside New Zealand or those services are physically performed outside New Zealand at the time of that supply:
   - (iva) does not apply if the payment is made to a person who, on the date the payment is made, is not a registered person and is a non-resident:
   - (v) does not apply where that payment is made in respect of any entitlement for any loss of earnings (being earnings within the meaning of the Accident Compensation Act 1982 or the Accident Rehabilitation and Compensation Insurance Act 1992 or the Accident Insurance Act 1998 or the [Accident Compensation Act 2001](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM99493)):
-  - (vi) does not apply to the supply of a contract of insurance when the supplier is not required to account for output tax on the supply; and
+  - (vi) does not apply to the supply of a contract of insurance when the supplier is not required to account for output tax on the supply:
+  - (vii) does not apply to the supply of a contract of insurance that is zero-rated under [section 11A(1)(x)](#DLM83012); and
 - (da) *\[Repealed\]*
 - (db) an amount equal to the tax fraction of the payment of a recovered amount to which [section 5(13B)](#DLM81877) applies; and
+- (dc) an amount of output tax charged on a supply of remote services to the extent that the supplier has, in relation to the supply, incurred liability for, returned, and paid a consumption tax in another country or territory, when the remote services are—
+  - (i) physically performed in New Zealand; and
+  - (ii) supplied to a non-resident person in New Zealand who is not a registered person; and
 - (e) any amount calculated under [sections 21D(1)](#DLM83936) and (3)(a), and [21F](#DLM83944); and
 - (ea) *\[Repealed\]*
 - (f) any amount of input tax in relation to any supply in respect of which paragraph (a) of, or the proviso to, subsection (2) has operated to deny a deduction of input tax, and that registered person has obtained, during the taxable period, a tax invoice in relation to that supply; and
@@ -2716,6 +2852,16 @@ full input tax deduction × percentage intended use.
   - (iii) account for input tax for the amount calculated under subsections (3G) and (3H); and
 - (b) make adjustments under [section 20G(4) and (5)](#DLM5499529) in relation to the taxable supply referred to in paragraph (a).
 
+(3JC) For a supply of remote services to which [section 11A(1)(j) or (x)](#DLM83012) applies, if the recipient of the supply—
+
+- (a) estimates at the time of acquisition that the percentage intended use of the services is less than 95%, then the recipient must, on acquisition—
+  - (i) identify the nominal amount of tax (the **nominal GST component**) that would be chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in [section 8(1)](#DLM82299); and
+  - (ii) based on the percentage intended use of the services, account for output tax under subsection (4) for the proportion of the nominal GST component for any non-taxable use of the services:
+- (b) determines at the end of an adjustment period that the percentage actual use of the services is less than 95%, then the recipient must, at the end of the adjustment period—
+  - (i) identify the nominal GST component that would have been chargeable on the value of the supply, as if the value were equal to the consideration charged for the supply, at the rate set out in [section 8(1)](#DLM82299); and
+  - (ii) based on their percentage actual use of the services, account for output tax under subsection (4) for the proportion of the nominal GST component for any non-taxable use of the services:
+- (c) is required to account for output tax under paragraph (a) or (b), then the recipient must, for later adjustment periods, make adjustments under the apportionment rules set out in [sections 20G](#DLM5499529) and [21 to 21H](#DLM83898) in relation to the taxable supply referred to in paragraph (a) or (b).
+
 (3K) For the purposes of subsections (3) and (3C), and the definitions of **percentage actual use** and **percentage intended use** in [section 21G(1)](#DLM83947), to the extent to which a non-profit body that is resident in New Zealand uses goods or services other than for making exempt supplies, the goods or services are treated as being used for making taxable supplies.
 
 (3L) For the purposes of subsection (3), for a non-resident person who is registered under [section 54B](#DLM6032729), input tax may be deducted only to the extent to which the goods or services are used for, or are available for use in, making taxable supplies, treating all the supplies made by the person as if they were made and received in New Zealand.
@@ -2739,6 +2885,10 @@ full input tax deduction × percentage intended use.
 - (c) in the case of a registered person who is required to account for tax payable under [section 21D(1)](#DLM83936) and (3)(b), for the relevant adjustment period.
 
 (4B) A person who is treated under [section 5(23)](#DLM81877) as a supplier of goods under [section 11(1)(mb)](#DLM82734) is denied a deduction under subsection (3) in relation to the supply. However, this subsection does not apply to a person required to account for tax under section 5(23) who is either a registered person or later becomes a registered person and uses the relevant goods for making taxable supplies.
+
+(4C) For a supply of remote services to which [section 8(3)(c)](#DLM82299) applies, a recipient of the supply is denied a deduction of input tax in relation to the supply unless the recipient has obtained a tax invoice under [section 24(5B)](#DLM83975).
+
+(4D) Subsection (4C) does not apply to a supply of remote services that is treated by [section 5B](#DLM82288) as being made by the recipient and the recipient has accounted for the output tax charged on the supply.
 
 (5) If, in relation to any taxable period and any registered person, the total amount that may be deducted under subsection (3) exceeds the aggregate amount of the output tax of that registered person attributable to that taxable period, the amount of the excess shall, subject to this Act, be refunded to that registered person by the Commissioner pursuant to [section 46](#DLM84577).
 
@@ -2788,8 +2938,11 @@ full input tax deduction × percentage intended use.
 - Section 20(3)(d) proviso subparagraph (v): amended, on 3 March 2010, pursuant to [section 5(1)(b)](../2010/1-accident-compensation-amendment-act-2010.md#DLM2773701) of the Accident Compensation Amendment Act 2010 (2010 No 1).
 - Section 20(3)(d) proviso subparagraph (v): amended, on 1 April 2002, by [section 338](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM104118) of the Accident Compensation Act 2001 (2001 No 49).
 - Section 20(3)(d) proviso subparagraph (vi): inserted (with effect on 1 January 2005), on 2 November 2012, by [section 214(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986020) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 20(3)(d) proviso subparagraph (vi): amended, on 1 October 2016, by [section 60(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(3)(d) proviso subparagraph (vii): inserted, on 1 October 2016, by [section 60(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)(da): repealed, on 1 August 1990, by [section 8(1)](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM213007) of the Goods and Services Tax Amendment Act 1990 (1990 No 64).
 - Section 20(3)(db): inserted, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(4)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
+- Section 20(3)(dc): inserted, on 1 October 2016, by [section 60(3)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3)(e): substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(2)](#DLM83078) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3)(ea): repealed, on 10 October 2000 (applying on 10 October 2000), by [section 99(7)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 - Section 20(3)(g): added, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 11(2) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -2816,6 +2969,7 @@ full input tax deduction × percentage intended use.
 - Section 20(3J)(a)(iii): amended (with effect on 1 April 2011), on 2 November 2012, by [section 214(3)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986020) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 20(3J)(b): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 130(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 20(3JB): inserted (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 130(4)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 20(3JC): inserted, on 1 October 2016, by [section 60(4)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(3K): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(3)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(3K): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by [section 190(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736300) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 20(3K): amended, on 1 April 2014, by [section 130(5)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166129) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -2831,6 +2985,8 @@ full input tax deduction × percentage intended use.
 - Section 20(4)(c): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(4)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 14(5)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123445) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 20(4B): amended (with effect on 1 April 2011 and applying to supplies made on or after 1 April 2011), on 30 June 2014, by [section 190(3)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736300) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
+- Section 20(4C): inserted, on 1 October 2016, by [section 60(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 20(4D): inserted, on 1 October 2016, by [section 60(5)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656285) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 20(5): amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 99(9)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71220) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
 
 </details>
@@ -3311,7 +3467,7 @@ full input tax deduction − actual deduction.
 
 #### 21G Definitions and requirements for apportioned supplies and adjustment periods
 
-(1) For the purposes of this section and [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3H)](#DLM83479), [20G](#DLM5499529), [21 to 21F](#DLM83898), and [21H](#DLM83952),—
+(1) For the purposes of this section and [sections 8(4B)(b)](#DLM82299), [9(2)(h)](#DLM82419), [20(3H) and (3JC)](#DLM83479), [20G](#DLM5499529), [21 to 21F](#DLM83898), and [21H](#DLM83952),—
 
 - (a) **percentage actual use**, for a registered person and an adjustment period,—
   - (i) means the extent to which the goods or services are actually used by the person for making taxable supplies; and
@@ -3357,6 +3513,7 @@ full input tax deduction − actual deduction.
 <details><summary>Amendment history</summary>
 
 - Section 21G: substituted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 15(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123449) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 21G(1): amended, on 1 October 2016, by [section 61](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656286) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 21G(1): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 134(1)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166136) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(2): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 134(2)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166136) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 21G(4): amended (with effect on 1 April 2013, applying in relation to supplies of goods other than land or improvements to land made on or after 1 April 2014; for supplies of land or improvements to land, applying from 17 July 2013), on 17 July 2013, by [section 134(3)](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166136) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
@@ -3612,9 +3769,29 @@ provided that where a tax invoice is issued pursuant to this subsection any tax 
 - (d) a description of the goods and services supplied:
 - (e) the consideration for the supply and a statement that it includes a charge in respect of tax:
 
-provided that this subsection shall not apply to a supply that is charged with tax pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035) or [11B](#DLM83039).
+provided that this subsection does not apply to a supply—
 
-(5) Notwithstanding any other provision of this Act, a supplier shall not be required to provide a tax invoice if the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare).
+- (f) that is charged with tax pursuant to [section 11](#DLM82734), [11A](#DLM83012), [11AB](#DLM83035), or [11B](#DLM83039):
+- (g) for which a supplier made an election under subsection (5B).
+
+(5) Notwithstanding any other provision of this Act, a supplier is not required to provide a tax invoice if—
+
+- (a) the consideration in money for a supply does not exceed $50 (or such greater amount as the Governor-General may, from time to time, by Order in Council declare):
+- (b) the supplier is a non-resident supplier of remote services to which [section 8(3)(c)](#DLM82299) applies.
+
+(5B) Despite subsection (5), a supplier may choose to provide a tax invoice to the recipient of the services if—
+
+- (a) the supplier is a non-resident supplier of remote services to which [section 8(3)(c)](#DLM82299) applies, and—
+  - (i) [section 8(4)](#DLM82299) was incorrectly applied to the treatment of the supply, so that the services were treated as being supplied in New Zealand when they should have been treated as being supplied outside New Zealand; or
+  - (ii) [section 11A(1)(x)](#DLM83012) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been; and
+- (b) the consideration in money for the supply, in New Zealand currency as at the time of the supply, does not exceed $1,000; and
+- (c) the recipient—
+  - (i) notifies the supplier that they are a registered person:
+  - (ii) provides their registration number or New Zealand business number to the supplier.
+
+(5C) Subsection (5B) does not apply to the supply of a contract of insurance.
+
+(5D) If an election is made under subsection (5B) in circumstances where [section 8(4)](#DLM82299) was incorrectly applied to the treatment of the supply, the supplier and the recipient are treated as agreeing that section 8(4) will not apply to the supply.
 
 (6) Where the Commissioner is satisfied that there are or will be sufficient records available to establish the particulars of any supply or class of supplies, and that it would be impractical to require that a tax invoice be issued pursuant to this section, the Commissioner may determine that, subject to any conditions that the Commissioner may consider necessary,—
 
@@ -3662,9 +3839,11 @@ provided that this subsection shall not require that recipient to keep such reco
 - Section 24(3)(b): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(3)(d): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(4): amended, on 10 October 2000 (applying on and after 1 October 2000), by [section 102(1)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 24(4) proviso: amended, on 1 July 2003, by [section 159](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187122) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
-- Section 24(4) proviso: amended, on 10 October 2000 (applying on and after 10 October 2000), by [section 102(2)](../2000/39-taxation-gst-and-miscellaneous-provisions-act-2000.md#DLM71236) of the Taxation (GST and Miscellaneous Provisions) Act 2000 (2000 No 39).
-- Section 24(5): amended, on 8 August 1990 (applying with respect to taxable supplies made on or after 1 October 1990), by section 7(1)(b) of the Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93).
+- Section 24(4) proviso: replaced, on 1 October 2016, by [section 62(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5): replaced, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5B): inserted, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5C): inserted, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 24(5D): inserted, on 1 October 2016, by [section 62(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656287) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 24(6): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 24(6A): inserted, on 19 December 1989, by section 11(4) of the Goods and Services Tax Amendment Act (No 2) 1989 (1989 No 152).
 - Section 24(7): amended (with effect on 3 December 1985), on 8 August 1986, by section 19(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -3719,7 +3898,7 @@ provided that this subsection shall not require that recipient to keep such reco
 
 #### 24B Records to be kept by recipient of imported services
 
-A registered person who receives a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand must maintain sufficient records of the supply to enable the following particulars to be ascertained:
+A registered person who receives a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand, or who is required to account for output tax under [section 20(3JC)](#DLM83479), must maintain sufficient records of the supply to enable the following particulars to be ascertained:
 
 - (a) the name and address of the supplier:
 - (b) the date on which, or the period during which, the supply was received:
@@ -3732,6 +3911,7 @@ A registered person who receives a supply of services that is treated by [sectio
 <details><summary>Amendment history</summary>
 
 - Section 24B: inserted, on 1 January 2005, by [section 158](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232952) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 24B: amended, on 1 October 2016, by [section 63](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656288) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -3743,7 +3923,11 @@ A registered person who receives a supply of services that is treated by [sectio
 
 - (a) that supply of goods and services has been cancelled; or
 - (aa) the nature of that supply of goods and services has been fundamentally varied or altered; or
+- (aab) [section 8(4)](#DLM82299) was incorrectly applied to the treatment of the supply, so that the services were treated as having been supplied in New Zealand when they should have been treated as being supplied outside New Zealand, for a supply—
+  - (i) made by a non-resident supplier of services to which [section 8(3)(c)](#DLM82299) applies; and
+  - (ii) for which no election was subsequently made under [section 24(5B)](#DLM83975); or
 - (ab) [section 11(1)(mb)](#DLM82734) was incorrectly applied to the treatment of the supply, so that the supply was either zero-rated when it should not have been, or not zero-rated when it should have been; or
+- (abb) [section 11A(1)(x)](#DLM83012) was incorrectly applied to the treatment of the supply, so that the supply was not zero-rated when it should have been, and the supplier did not subsequently make an election under [section 24(5B)](#DLM83975); or
 - (b) the previously agreed consideration for that supply of goods and services has been altered, whether due to the offer of a discount or otherwise; or
 - (c) the goods and services or part of those goods and services supplied have been returned to the supplier,—
 
@@ -3822,7 +4006,9 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 <details><summary>Amendment history</summary>
 
 - Section 25(1)(aa): inserted (with effect on 3 December 1985), on 8 August 1986, by section 20(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 25(1)(aab): inserted, on 1 October 2016, by [section 64(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656289) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 25(1)(ab): inserted, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 17(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3353305) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 25(1)(abb): inserted, on 1 October 2016, by [section 64(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656289) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 25(2)(a): amended, on 21 June 2005, by [section 157](../2005/79-taxation-base-maintenance-and-miscellaneous-provisions-act-2005.md#DLM356094) of the Taxation (Base Maintenance and Miscellaneous Provisions) Act 2005 (2005 No 79).
 - Section 25(2)(b): amended, on 25 November 2003, by [section 159(1)](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232954) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 25(3)(a)(ii): amended, on 24 March 1988 (applying to supplies made on or after 24 March 1988), by section 12 of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
@@ -3857,7 +4043,8 @@ the Commissioner may determine in respect of any recipient, or class or classes 
   - (i) the supply of services has been cancelled:
   - (ii) the nature of the supply of services has been fundamentally varied or altered:
   - (iii) the previously agreed consideration for the supply of services has been altered, whether due to the offer of a discount or otherwise:
-  - (iv) the services or part of the services supplied have been returned to the non-resident; and
+  - (iv) the services or part of the services supplied have been returned to the non-resident:
+  - (v) the supplier has provided the recipient with a tax invoice under [section 24(5B)](#DLM83975); and
 - (b) an incorrect return has been made for the taxable period for which output tax on the supply is attributable.
 
 (2) A person who has accounted for an incorrect amount of output tax must make an adjustment to the calculation of tax payable in the return for the taxable period in which it becomes apparent that the amount of output tax was incorrect, and if the output tax properly charged on the supply is—
@@ -3873,6 +4060,8 @@ the Commissioner may determine in respect of any recipient, or class or classes 
 <details><summary>Amendment history</summary>
 
 - Section 25AA: inserted, on 1 January 2005, by [section 160](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232955) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 25AA(1)(a)(iv): amended, on 1 October 2016, by [section 65(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656290) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 25AA(1)(a)(v): inserted, on 1 October 2016, by [section 65(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656290) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -4529,6 +4718,8 @@ provided that any such person shall not become liable where the Commissioner is 
 
 (1B) For the purposes of determining under subsection (1) the liability of a unit title body corporate to be registered, the value of a supply of a service made by the body corporate to a member is not included in the total value of supplies made in New Zealand by the body corporate.
 
+(1C) For the purposes of subsection (1), if the person is a non-resident supplier of remote services to which [section 8(3)(c)](#DLM82299) applies, then in determining whether the person is liable to be registered, the person may use a fair and reasonable method of converting foreign currency amounts into New Zealand currency amounts.
+
 (2) Every person who, by virtue of subsection (1), becomes liable to be registered shall apply to the Commissioner in the prescribed form for registration under this Act, within 21 days of becoming so liable, and provide the Commissioner with such further particulars as the Commissioner may require for the purpose of registering that person.
 
 (3) Notwithstanding subsections (1) and (2), every person who satisfies the Commissioner that, on or after 1 October 1986,—
@@ -4563,6 +4754,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 - Section 51(1)(e): added, on 1 July 2003, by [section 160](../2003/5-taxation-maori-organisations-taxpayer-compliance-and-miscellaneous-provisions.md#DLM187123) of the Taxation (Maori Organisations, Taxpayer Compliance and Miscellaneous Provisions) Act 2003 (2003 No 5).
 - Section 51(1)(e): amended, on 25 November 2003, by [section 162](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232958) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
 - Section 51(1B): inserted (with effect on 1 October 1986), on 24 February 2016, by [section 281(1)](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392014) of the Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1).
+- Section 51(1C): inserted, on 1 October 2016, by [section 66](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786611) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 51(4)(a): amended, on 1 April 2014, by [section 137](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5256425) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 51(4)(b): amended, on 24 March 1988 (applying to every person who becomes liable to be registered under this Act on or after 24 March 1988), by section 15(1) of the Goods and Services Tax Amendment Act 1988 (1988 No 7).
 - Section 51(5): amended, on 2 June 2016, by [section 191](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516245) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
@@ -4600,6 +4792,8 @@ may apply to the Commissioner in the prescribed form for registration under this
 - (a) the person seeks cancellation of their registration by the end of the taxable period in which they have accounted for the output tax under [section 5(23)](#DLM81877); or
 - (b) the Commissioner so determines, on application by the person.
 
+(7) For the purposes of this Act, in relation to a supply of remote services to which [section 8(3)(c)](#DLM82299) applies, a recipient who is treated as a supplier under [section 5(27)](#DLM81877) is treated as registered from the date on which the services are physically performed.
+
 <details><summary>Amendment history</summary>
 
 - Section 51B: inserted, on 21 December 2004 (applying for taxable periods beginning on or after 1 April 2005), by [section 158(1)](../2004/111-taxation-venture-capital-and-miscellaneous-provisions-act-2004.md#DLM326457) of the Taxation (Venture Capital and Miscellaneous Provisions) Act 2004 (2004 No 111).
@@ -4608,6 +4802,7 @@ may apply to the Commissioner in the prescribed form for registration under this
 - Section 51B(4): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(5): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
 - Section 51B(6): added, on 1 April 2011 (applying to supplies made on or after 1 April 2011), by [section 19(1)](../2010/130-taxation-gst-and-remedial-matters-act-2010.md#DLM3123474) of the Taxation (GST and Remedial Matters) Act 2010 (2010 No 130).
+- Section 51B(7): inserted, on 1 October 2016, by [section 67](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656291) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -4704,7 +4899,7 @@ The obligations and liabilities under this Act of any person in respect of anyth
 
 <a id="DLM6032729"></a>
 
-#### 54B Non-residents: registration
+#### 54B Requirements for registration for certain non-resident suppliers
 
 (1) Despite [section 51(3)](#DLM84824), the Commissioner may register a person who is a non-resident and has not become liable to be registered under section 51(1) if the Commissioner is satisfied that the person meets the following requirements:
 
@@ -4727,12 +4922,13 @@ The obligations and liabilities under this Act of any person in respect of anyth
 <details><summary>Amendment history</summary>
 
 - Section 54B: inserted, on 1 April 2014, by [section 141](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166140) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 54B heading: replaced, on 1 October 2016, by [section 68](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656292) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
 <a id="DLM6032730"></a>
 
-#### 54C Non-residents: cancellation of registration
+#### 54C Cancellation of registration of certain non-resident suppliers
 
 (1) [Section 52](#DLM84836) applies to the cancellation of registration of a non-resident person registered under [section 54B](#DLM6032729) as modified by this section.
 
@@ -4749,6 +4945,7 @@ The obligations and liabilities under this Act of any person in respect of anyth
 <details><summary>Amendment history</summary>
 
 - Section 54C: inserted, on 1 April 2014, by [section 141](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166140) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
+- Section 54C heading: replaced, on 1 October 2016, by [section 69](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656293) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 54C(3)(a): amended (with effect on 1 April 2014), on 30 June 2014, by [section 195(1)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736312) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 - Section 54C(3)(b): amended (with effect on 1 April 2014), on 30 June 2014, by [section 195(2)](../2014/39-taxation-annual-rates-employee-allowances-and-remedial-matters-act-2014.md#DLM5736312) of the Taxation (Annual Rates, Employee Allowances, and Remedial Matters) Act 2014 (2014 No 39).
 
@@ -4901,7 +5098,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 
 #### 56B Branches and divisions in relation to certain imported services
 
-(1) This section applies to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand.
+(1) This section applies to a supply of services that is treated by [section 8(4B)](#DLM82299) as being made in New Zealand, or in relation to which an output tax liability under [section 20(3JC)](#DLM83479) arises.
 
 (2) If a person carries on activities both inside and outside New Zealand through branches or divisions—
 
@@ -4917,6 +5114,7 @@ the Commissioner may deem those registered persons to be members of a group, and
 <details><summary>Amendment history</summary>
 
 - Section 56B: inserted, on 1 January 2005, by [section 165](../2003/122-taxation-gst-trans-tasman-imputation-and-miscellaneous-provisions-act-2003.md#DLM232961) of the Taxation (GST, Trans-Tasman Imputation and Miscellaneous Provisions) Act 2003 (2003 No 122).
+- Section 56B(1): amended, on 1 October 2016, by [section 70](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656294) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -5032,10 +5230,22 @@ provided that if it is done by any official or committee member, referred to in 
 
 provided that, where that supply is a taxable supply, that agent, being a registered person, may, notwithstanding anything in this Act, issue a tax invoice or a credit note or a debit note in relation to that supply as if that agent had made a taxable supply, and to the extent that that tax invoice or credit note or debit note relates to that supply, that principal shall not also issue, as the case may be, a tax invoice or a credit note or a debit note.
 
+(1A) Despite subsection (1), subsection (1AB) applies to an agent who—
+
+- (a) is resident in New Zealand; and
+- (b) makes supplies of remote services to a person resident in New Zealand for and on behalf of a non-resident principal.
+
+(1AB) The principal and the agent may agree that the agent, and not the principal, is treated as making the supply in the course and furtherance of a taxable activity carried on by them.
+
 (1B) Despite subsection (1), when a principal and their agent agree, and record their agreement in a document, either in relation to a particular supply or for a type of supply, that this subsection applies to a supply of goods or services, the supply is treated for the purposes of the Act as 2 separate supplies, being—
 
 - (a) a supply of goods and services from the principal to the agent; and
 - (b) a supply of those goods and services from the agent to the recipient, treating the agent as if they were the principal for the purpose of the supply.
+
+(1C) For the purposes of [sections 60C](#DLM6977012) and [60D](#DLM6977016), an operator of a marketplace and a resident supplier who makes supplies of services to recipients through the marketplace may treat a supply as 2 separate supplies, being—
+
+- (a) a supply of services from the underlying supplier to the operator of the marketplace; and
+- (b) a supply of those services from the operator of the marketplace to the recipient, treating the operator as if they were the underlying supplier of the services.
 
 (2) Subject to this section, for the purposes of this Act, where any registered person makes a taxable supply of goods and services to an agent who is acting on behalf of another person who is the principal for the purposes of that supply, that supply shall be deemed to be made to that principal and not to that agent:
 
@@ -5071,8 +5281,11 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 <details><summary>Amendment history</summary>
 
 - Section 60(1): substituted (with effect on 3 December 1985), on 8 August 1986, by section 31(1) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 60(1A): inserted, on 1 October 2016, by [section 71(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656295) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+- Section 60(1AB): inserted, on 1 October 2016, by [section 71(1)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656295) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60(1B): inserted, on 17 July 2013, by [section 143](../2013/52-taxation-livestock-valuation-assets-expenditure-and-remedial-matters-act-2013.md#DLM5166144) of the Taxation (Livestock Valuation, Assets Expenditure, and Remedial Matters) Act 2013 (2013 No 52).
 - Section 60(1B): amended, on 2 June 2016, by [section 199](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516253) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 60(1C): inserted, on 1 October 2016, by [section 71(2)](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656295) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 60(2) proviso: amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(a) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(3): amended (with effect on 3 December 1985), on 8 August 1986, by section 31(2)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 60(6): added (with effect on 3 December 1985), on 8 August 1986, by section 31(3) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
@@ -5109,6 +5322,62 @@ this Act shall, where that agent and that principal agree, have effect as if tha
 - Section 60B(4): amended, on 2 June 2016, by [section 200](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516254) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 60B(5): repealed (with effect on 1 April 2011), on 2 November 2012, by [section 224(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986030) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 60B(6): amended (with effect on 1 April 2011), on 2 November 2012, by [section 224(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM3986030) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+
+</details>
+
+<a id="DLM6977012"></a>
+
+#### 60C Electronic marketplaces
+
+(1) Subsection (2) applies when—
+
+- (a) a supply of remote services is made through an electronic marketplace; and
+- (b) the marketplace is operated by a non-resident person; and
+- (c) the supply is made to a person resident in New Zealand.
+
+(2) The operator of the marketplace is treated as making the supply in the course or furtherance of a taxable activity. But this subsection does not apply if—
+
+- (a) the documentation provided to the recipient identifies the supply as made by the underlying supplier and not the marketplace; and
+- (b) the underlying supplier and the operator of the marketplace have agreed that the supplier is liable for the payment of tax; and
+- (c) the marketplace does not—
+  - (i) authorise the charge to the recipient; or
+  - (ii) authorise the delivery of the supply to the recipient; or
+  - (iii) set the terms and conditions under which the supply is made.
+
+(3) If, in relation to a single supply of remote services, more than 1 operator of an electronic marketplace is liable for tax on the supply, the first operator that authorises a charge or receives consideration for the supply is treated as making the supply. If no operator exists that meets this requirement, the first operator that authorises delivery of the supply is treated as making the supply.
+
+(4) This section overrides [section 60(1)](#DLM85221).
+
+<details><summary>Amendment history</summary>
+
+- Section 60C: inserted, on 1 October 2016, by [section 72](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656296) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
+
+</details>
+
+<a id="DLM6977016"></a>
+
+#### 60D Approved marketplaces
+
+(1) This section applies when—
+
+- (a) a supply of remote services is made through a marketplace other than an electronic marketplace; and
+- (b) the marketplace is operated by a non-resident person; and
+- (c) the supply is made to a person resident in New Zealand.
+
+(2) On application by the operator of the marketplace, the Commissioner may agree to treat the operator, and not the underlying supplier, as making the supply in the course or furtherance of a taxable activity.
+
+(3) In the exercise of the discretion referred to in subsection (2), the Commissioner may take into account the following:
+
+- (a) whether the marketplace is best placed to determine whether the recipient of the supply of remote services—
+  - (i) is resident in New Zealand:
+  - (ii) is a registered person:
+- (b) whether the number of underlying suppliers to the marketplace means that return requirements are better satisfied by the marketplace rather than the individual underlying suppliers.
+
+(4) This section overrides [section 60(1)](#DLM85221).
+
+<details><summary>Amendment history</summary>
+
+- Section 60D: inserted, on 1 October 2016, by [section 72](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656296) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -5401,6 +5670,11 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 (3E) The agent must maintain sufficient records in relation to the undisclosed principal to enable the name, address, and, if the principal is a registered person or expects to be a registered person, the registration number of the principal to be ascertained.
 
+(3F) Subsection (3BA) does not apply to require a non-resident supplier whose only supplies are supplies of remote services to which [section 8(3)(c)](#DLM82299) applies, to keep and retain records—
+
+- (a) in English or in a language authorised by the Commissioner; or
+- (b) at a place in New Zealand or at a place outside New Zealand authorised by the Commissioner.
+
 (4) This section shall not require the retention of any records—
 
 - (a) in respect of which the Commissioner has given notice that retention is not required:
@@ -5441,6 +5715,7 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 - Section 75(3D): amended (with effect on 1 April 2011), on 2 November 2012, by [section 225(1)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505231) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
 - Section 75(3E): inserted (with effect on 1 April 2011), on 29 August 2011 (applying to supplies made on or after 1 April 2011), by [section 243(2)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3819802) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 75(3E): amended (with effect on 1 April 2011), on 2 November 2012, by [section 225(2)](../2012/88-taxation-annual-rates-returns-filing-and-remedial-matters-act-2012.md#DLM4505231) of the Taxation (Annual Rates, Returns Filing, and Remedial Matters) Act 2012 (2012 No 88).
+- Section 75(3F): inserted, on 1 October 2016, by [section 73](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656298) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 - Section 75(4)(a): amended, on 2 June 2016, by [section 201(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516255) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
 - Section 75(4)(b): amended (with effect on 1 July 1994), on 14 September 1994, by [section 9](../1994/77-goods-and-services-tax-amendment-act-1994.md#DLM333521) of the Goods and Services Amendment Act 1994 (1994 No 77).
 - Section 75(5): added, on 1 April 1992, by section 10(2) of the Goods and Services Tax Amendment Act 1992 (1992 No 2).
@@ -5524,13 +5799,25 @@ the deduction shall be available to, or tax will be charged to, the amalgamated 
 
 <a id="DLM85296"></a>
 
-#### 77 New Zealand currency
+#### 77 New Zealand or foreign currency
 
-For the purposes of this Act, all amounts of money shall be expressed in terms of New Zealand currency, and in any case where and to the extent that any such amount is consideration in money for a supply, that amount shall be expressed in terms of New Zealand currency as at the time of that supply.
+(1) All amounts of money must, for the purposes of this Act, be expressed in terms of New Zealand currency, and in any case where and to the extent that any such amount is consideration in money for a supply, that amount must be expressed in terms of New Zealand currency as at the time of that supply.
+
+(2) Despite subsection (1), a non-resident supplier of remote services to which [section 8(3)(c)](#DLM82299) applies may choose to express the amount of consideration in money for their supplies in a foreign currency as at the time of supply.
+
+(3) A non-resident supplier which makes an election under subsection (2) must, in a return, choose to convert foreign currency amounts into New Zealand currency amounts on—
+
+- (a) the last day of the relevant taxable period; or
+- (b) the earlier of—
+  - (i) the date the supplier files their return for the relevant period:
+  - (ii) the due date for filing their return for the relevant period; or
+- (c) another date agreed between the supplier and the Commissioner.
+
+(4) A non-resident supplier may not revoke an election under subsection (2) or (3) until at least 24 months after making the election, unless the Commissioner agrees otherwise.
 
 <details><summary>Amendment history</summary>
 
-- Section 77: amended (with effect on 3 December 1985), on 8 August 1986, by section 33 of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+- Section 77: replaced, on 1 October 2016, by [section 74](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656299) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -6234,6 +6521,30 @@ provided that the time when that supply is made shall be determined solely by re
 - Section 85(1) **non-reviewable contract** paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(b) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 85(1) **non-reviewable contract** paragraph (c): amended (with effect on 3 December 1985), on 8 August 1986, by section 37(1)(c) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
 - Section 85(1) **reviewable contract**: substituted (with effect on 3 December 1985), on 8 August 1986, by section 37(2) of the Goods and Services Tax Amendment Act 1986 (1986 No 43).
+
+</details>
+
+<a id="DLM6977092"></a>
+
+#### 85B Certain contracts entered into before 1 October 2016
+
+(1) This section applies to a supply of remote services when—
+
+- (a) the contract under which the supply is made is for a fixed term that starts before 1 October 2016 and ends after that date; and
+- (b) the contract provides for periodic payments that are treated under [section 9(3)(a)](#DLM82419) as successive supplies; and
+- (c) under the contract, the consideration for the supply is set or reviewed for periods of 396 days or less during the term of the contract; and
+- (d) [section 8(3)(c)](#DLM82299) would apply in relation to the supply in the absence of this section.
+
+(2) Despite [section 9(3)(a)](#DLM82419), for the period described in subsection (3), the supplier of the remote services may choose to treat the periodic payments as not successively supplied for successive parts of the period of the contract. The election is made in a return for the relevant taxable period.
+
+(3) The period starts on 1 October 2016 and ends on the earlier of—
+
+- (a) the date on which the term of the contract ends; and
+- (b) the date that is 396 days after the date on which the contract was entered into.
+
+<details><summary>Amendment history</summary>
+
+- Section 85B: inserted, on 1 October 2016, by [section 75](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6786613) of the Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21).
 
 </details>
 
@@ -7025,6 +7336,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [sections 182–207](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6786824)
 
+Taxation (Residential Land Withholding Tax, GST on Online Services, and Student Loans) Act 2016 (2016 No 21): [Part 3](../2016/21-taxation-residential-land-withholding-tax-gst-on-online-services-and-student.md#DLM6656265)
+
 Taxation (Annual Rates for 2015–16, Research and Development, and Remedial Matters) Act 2016 (2016 No 1): [sections 273–282](../2016/1-taxation-annual-rates-for-201516-research-and-development-and-remedial-matters.md#DLM6392004)
 
 [Taxation (Social Housing Reform) Act 2015](../2015/51-taxation-social-housing-reform-act-2015.md#DLM6485419) (2015 No 51)
@@ -7178,8 +7491,6 @@ Goods and Services Tax Amendment Act 1992 (1992 No 2)
 [Goods and Services Tax Amendment Act (No 3) 1991](../1991/48-goods-and-services-tax-amendment-act-no-3-1991.md#DLM229831) (1991 No 48)
 
 Goods and Services Tax Amendment Act 1991 (1991 No 11)
-
-Goods and Services Tax Amendment Act (No 2) 1990 (1990 No 93)
 
 [Goods and Services Tax Amendment Act 1990](../1990/64-goods-and-services-tax-amendment-act-1990.md#DLM212692) (1990 No 64)
 
