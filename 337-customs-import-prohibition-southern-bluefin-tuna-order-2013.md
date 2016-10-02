@@ -10,9 +10,9 @@ gazetted: "2013-08-29"
 
 # Customs Import Prohibition (Southern Bluefin Tuna) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/337/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/337-customs-import-prohibition-southern-bluefin-tuna-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/337/en/2016-10-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 2 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -27,6 +27,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This order is administered by the New Zealand Customs Service.
+
+<details><summary>Amendment history</summary>
+
+- Customs Import Prohibition (Southern Bluefin Tuna) Order 2013: expired, on the close of 1 October 2016, by [clause 3](#DLM5550209).
+
+</details>
 
 Pursuant to [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and being of the opinion that the prohibition effected by this order is necessary in the public interest, makes the following order.
 
@@ -128,3 +134,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 ### 4 Amendments incorporated in this reprint
 
 Subordinate Legislation (Confirmation and Validation) Act 2014 (2014 No 70): [section 9(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2014/70-subordinate-legislation-confirmation-and-validation-act-2014.md)
+
+Customs Import Prohibition (Southern Bluefin Tuna) Order 2013 (SR 2013/337): [clause 3](#DLM5550209)
