@@ -9,11 +9,19 @@ assent: "2015-10-20"
 
 # Gambling Amendment Act (No 2) 2015
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/90-gambling-amendment-act-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/90-gambling-amendment-act-no-2-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/90-gambling-amendment-act-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/90/en/2015-10-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/90-gambling-amendment-act-no-2-2015.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2015/90-gambling-amendment-act-no-2-2015.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2015/90-gambling-amendment-act-no-2-2015.md) · [Official version](https://www.legislation.govt.nz/act/public/2015/90/en/2016-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 3 October 2016
 
 **Assent:** 20 October 2015
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,6 +40,12 @@ This Act is the Gambling Amendment Act (No 2) 2015.
 (2) [Sections 7](#DLM6468301), [16](#DLM6117632), [21](#DLM6117634), [22](#DLM6117635), [24](#DLM6117650), and [25](#DLM6117651) come into force on a date to be appointed by the Governor-General by Order in Council, and 1 or more orders may be made appointing different dates for different provisions.
 
 (3) If any provision referred to in subsection (2) has not earlier been brought into force under that subsection, it comes into force 1 year after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(2): sections 7, 16, 21, 22, 24, and 25 brought into force, on 3 October 2016, by the [Gambling Amendment Act (No 2) 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/192-gambling-amendment-act-no-2-2015-commencement-order-2016.md#DLM6917808) (LI 2016/192).
+
+</details>
 
 <a id="DLM6117618"></a>
 
@@ -507,20 +521,20 @@ Before [Schedule 1](../2003/51-gambling-act-2003.md#DLM210739), insert the Sched
 >
 > Section 235A of the principal Act as inserted by section 28 of the Gambling Amendment Act (No 2) 2015 applies to decisions by the Secretary made on or after the commencement of that section 28, but does not apply to decisions made before that commencement.
 
-**Legislative history**
+**Reprints notes**
 
-2014-05-21 Introduction (Bill 216–1)
+### 1 General
 
-2014-11-06 First reading and referral to Government Administration Committee
+This is a reprint of the Gambling Amendment Act (No 2) 2015 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-05-11 Reported from Government Administration Committee (Bill 216–2)
+### 2 Legal status
 
-2015-06-04 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2015-09-24 Committee of the whole House (Bill 216–3)
+### 3 Editorial and format changes
 
-2015-10-15 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2015-10-20 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Internal Affairs.
+[Gambling Amendment Act (No 2) 2015 Commencement Order 2016](../../../secondary-legislation/pco-drafted/2016/192-gambling-amendment-act-no-2-2015-commencement-order-2016.md#DLM6917808) (LI 2016/192)
