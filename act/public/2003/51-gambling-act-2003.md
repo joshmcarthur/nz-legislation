@@ -9,9 +9,9 @@ assent: "2003-09-18"
 
 # Gambling Act 2003
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/51-gambling-act-2003.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2003/51-gambling-act-2003.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2003/51-gambling-act-2003.md) · [Official version](https://www.legislation.govt.nz/act/public/2003/51/en/2016-10-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 3 October 2016
 
 **Assent:** 18 September 2003
 
@@ -1097,7 +1097,9 @@ A licence issued under section 8 of the Gaming and Lotteries Act 1977 (except fo
 In this Act, **class 4 gambling** is gambling that satisfies the following criteria:
 
 - (a) the net proceeds from the gambling are applied to, or distributed for, authorised purposes; and
-- (b) no commission is paid to, or received by, a person for conducting the gambling; and
+- (b) either—
+  - (i) no commission is paid to or received by a person for conducting the gambling; or
+  - (ii) the only commission that is paid to or received by a person for conducting the gambling is a commission payment to a venue operator that complies with regulations made under [section 371(1)(dd)](#DLM210732); and
 - (c) there are game rules for the gambling; and
 - (d) the gambling, and the conduct of the gambling, satisfies relevant game rules; and
 - (e) either—
@@ -1107,6 +1109,7 @@ In this Act, **class 4 gambling** is gambling that satisfies the following crite
 <details><summary>Amendment history</summary>
 
 - Section 30: replaced, on 3 March 2015, by [section 16](../2015/3-gambling-amendment-act-2015.md#DLM1170658) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 30(b): replaced, on 3 October 2016, by [section 7](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6468301) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
 </details>
 
@@ -2240,7 +2243,7 @@ A class 4 operator’s licence is not transferable.
 - (a) a schedule signed by the venue manager and the venue operator setting out—
   - (i) the full name, date of birth, and contact details of the venue manager; and
   - (ii) the gambling-related duties and responsibilities of the venue manager; and
-- (b) an itemised list of costs associated with the operation of class 4 gambling at the venue; and
+- (b) the payments to be made by the holder of the class 4 venue licence to the venue operator, which must be payments that comply with regulations made under [section 371(1)(dd)](#DLM210732) or, if no such regulations are in force, payments in respect of an itemised list of costs associated with the operation of class 4 gambling at the venue; and
 - (c) the expiry date of the venue agreement.
 
 (2) A class 4 venue agreement must be signed by the holder of, or applicant for, the class 4 venue licence and the venue operator.
@@ -2248,6 +2251,12 @@ A class 4 operator’s licence is not transferable.
 (3) The expiry date of a class 4 venue agreement may be overridden by anything to the contrary in this Act, game rules, minimum standards, or licence conditions but, in any case, must not be later than 3 years after the date of the venue agreement.
 
 (4) Approval of a class 4 venue agreement lapses if the corporate society ceases to hold a class 4 operator’s licence or a class 4 venue licence for that venue.
+
+<details><summary>Amendment history</summary>
+
+- Section 69(1)(b): replaced, on 3 October 2016, by [section 16](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117632) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+
+</details>
 
 <a id="DLM6399614"></a>
 
@@ -3317,6 +3326,8 @@ On request from a territorial authority, the Secretary must provide—
 - (a) an itemised statement of the application or distribution of net proceeds from class 4 gambling to or for authorised purposes; and
 - (b) financial statements prepared in accordance with generally accepted accounting practice.
 
+(1A) The financial statements included in the annual report must comply with regulations made under [section 371(1)(dc)](#DLM210732).
+
 (2) In this section,—
 
 **financial statements** has the same meaning as in [section 6](../2013/101-financial-reporting-act-2013.md#DLM4632890) of the Financial Reporting Act 2013
@@ -3327,6 +3338,7 @@ On request from a territorial authority, the Secretary must provide—
 
 - Section 108: replaced, on 1 April 2014, by [section 90](../2013/102-financial-reporting-amendments-to-other-enactments-act-2013.md#DLM5740468) of the Financial Reporting (Amendments to Other Enactments) Act 2013 (2013 No 102).
 - Section 108(1)(a): amended, on 3 March 2015, by [section 64](../2015/3-gambling-amendment-act-2015.md#DLM1170697) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 108(1A): inserted, on 3 October 2016, by [section 21](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117634) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
 </details>
 
@@ -3411,24 +3423,63 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 - (b) the names of the persons who hold office in the corporate society and a brief summary of their background; and
 - (c) the process that the corporate society follows for dealing with complaints regarding distribution of net proceeds.
 
-(4) A corporate society must publish at least annually, or more frequently if specified in regulations made under [section 114](#DLM208681),—
+(4) A corporate society must publish at least annually, or at any shorter intervals specified by regulations, a statement that discloses the following matters:
 
-- (a) details of all applications received from persons or groups in the community for grants of net proceeds from class 4 gambling during that year and whether the applications have been accepted or declined; and
-- (b) the amount of net proceeds from class 4 gambling granted, if any, in each case; and
-- (c) the results of the corporate society’s annual review of the criteria, methods, systems, and policies it uses for considering the distribution of net proceeds from class 4 gambling.
+- (a) details of all applications received from applicants during the reporting period:
+- (b) details disclosing, for each application that has been determined during the reporting period,—
+  - (i) whether it has been accepted in full or declined in full:
+  - (ii) whether it has been accepted in part and declined in part:
+  - (iii) if it has been declined in full or in part, the reasons for that decision:
+- (c) every amount of net proceeds from class 4 gambling distributed in the reporting period and the applicant to whom that amount relates:
+- (d) any interest that any member of a corporate society's net proceeds committee has in any applicant who is a recipient of a grant that—
+  - (i) has been made by that committee; and
+  - (ii) is required to be disclosed under paragraph (c):
+- (e) the results of the corporate society’s annual review of the criteria, methods, systems, and policies it uses for considering the distribution of net proceeds from class 4 gambling:
+- (f) any other matters prescribed by regulations.
+
+(4A) For the purposes of subsection (4)(d), a member of a corporate society's net proceeds committee has an **interest** in a recipient of a grant (a **recipient**) if—
+
+- (a) the member may derive a financial benefit from the grant or may have a financial interest in the recipient; or
+- (b) the member is a part of the immediate family of the recipient; or
+- (c) where the recipient is an organisation, club, society, or association, the member is—
+  - (i) an officer or a member of the recipient; or
+  - (ii) a part of the immediate family of an officer or a member of the recipient; or
+- (d) the member is, or has been, the recipient's lawyer or is under a professional obligation to the recipient in another professional capacity; or
+- (e) the member is, or has been, employed by the recipient, or is, or has been, indebted to the recipient, or is, or has been, involved in business or financial dealings with the recipient; or
+- (f) the member is otherwise connected or involved with the recipient in a way that can reasonably be perceived as having influenced the decision to make the grant to the recipient.
+
+(4B) A corporate society must, in accordance with the regulations, provide the Secretary with an electronic version of every statement published under subsection (4).
 
 (5) A corporate society that fails to comply with this section commits an offence and is liable on conviction to a fine not exceeding $5,000.
 
-(6) For the purposes of this section, **publish** means—
+(6) In this section,—
 
-- (a) publish in at least 1 newspaper; and
-- (b) as specified by regulations made under [section 114](#DLM208681).
+**applicant** means persons or groups who have applied to the corporate society for grants of net proceeds from class 4 gambling
+
+**net proceeds committee** means a committee established under the regulations to make decisions on the application or distribution of net proceeds to or for an authorised purpose specified in the licence
+
+**part of the immediate family**, in relation to an officer or a member of a corporate society's net proceeds committee, means a person—
+
+- (a) who is the member's—
+  - (i) spouse, civil union partner, or de facto partner; or
+  - (ii) parent, child, sister, or brother; or
+- (b) who is the parent, child, sister, or brother of the member’s spouse, civil union partner, or de facto partner
+
+**publish** means to publish in accordance with the regulations
+
+**regulations** means regulations made under [section 114](#DLM208681)
+
+**reporting period**, in relation to a statement of any kind required to be published under subsection (4), means the period prescribed by the regulations for a statement of that kind.
 
 <details><summary>Amendment history</summary>
 
 - Section 110(1): amended, on 3 March 2015, by [section 66(1)](../2015/3-gambling-amendment-act-2015.md#DLM1170699) of the Gambling Amendment Act 2015 (2015 No 3).
 - Section 110(3)(c): amended, on 3 March 2015, by [section 66(2)](../2015/3-gambling-amendment-act-2015.md#DLM1170699) of the Gambling Amendment Act 2015 (2015 No 3).
+- Section 110(4): replaced, on 3 October 2016, by [section 22(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117635) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 110(4A): inserted, on 3 October 2016, by [section 22(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117635) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
+- Section 110(4B): inserted, on 3 October 2016, by [section 22(1)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117635) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 110(5): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 110(6): replaced, on 3 October 2016, by [section 22(2)](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117635) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
 </details>
 
@@ -3569,10 +3620,13 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 
 (1) The payment of, or receipt of, commission by any person for conducting class 4 gambling is prohibited.
 
+(1A) Subsection (1) does not apply to commission payments made to a venue operator if the payment complies with regulations made under [section 371(1)(dd)](#DLM210732).
+
 (2) A person who contravenes subsection (1) commits an offence and is liable on conviction to a fine not exceeding $10,000.
 
 <details><summary>Amendment history</summary>
 
+- Section 115(1A): inserted, on 3 October 2016, by [section 24](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117650) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 - Section 115(2): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -3596,40 +3650,35 @@ A corporate society that mainly or wholly distributes net proceeds to the commun
 
 <a id="DLM208683"></a>
 
-#### 116 Secretary may limit or exclude costs of corporate society
+#### 116 Secretary may limit or exclude operating costs of corporate society
 
 (1) The Secretary may, by notice in the *Gazette*,—
 
-- (a) set limits on, or exclude, the costs that may be incurred by a corporate society that conducts class 4 gambling:
+- (a) set limits on, or exclude, the operating costs that may be incurred by a corporate society that conducts class 4 gambling:
 - (b) set the rates of depreciation for gambling assets acquired by a corporate society in respect of class 4 gambling.
 
-(2) The costs that may be limited or excluded by the Secretary include the following:
+(2) A notice under subsection (1) may apply to specified licence holders or to classes of licence holder.
 
-- (a) costs associated with the class 4 venue, including salary or wages paid to a key person or another person for work associated with class 4 gambling at the venue, whether or not they are costs identified in the class 4 venue agreement:
-- (b) costs associated with repairing and maintaining gambling equipment:
-- (c) costs of operating the corporate society, including fees, salary, expenses, or other payments to a key person or another person involved in operating the corporate society.
-
-(3) A notice under subsection (1) may apply—
-
-- (a) to specified licence holders or classes of licence holder; or
-- (b) in respect of specified venues or classes of venue; or
-- (c) in respect of specified gambling equipment or classes of gambling equipment; or
-- (d) in respect of specified games or classes of games.
-
-(4) A limit may be expressed in any way that the Secretary considers appropriate, including the following:
+(3) A limit may be expressed in any way that the Secretary considers appropriate, for example,—
 
 - (a) as a specific amount:
 - (b) as a percentage:
 - (c) as an amount for each gaming machine.
 
-(5) A contract or other arrangement or obligation entered into by a corporate society, whether before or after the passage of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
+(4) A contract or other arrangement or obligation entered into by a corporate society, whether before or after the enactment of this Act, that does not comply with limits set under subsection (1) is an illegal contract for the purposes of the [Illegal Contracts Act 1970](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1970/129-illegal-contracts-act-1970.md).
 
-(6) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+(5) A notice given under subsection (1) is a disallowable instrument, but not a legislative instrument, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+
+(6) In this section, **operating costs**—
+
+- (a) includes the following:
+  - (i) costs of operating the corporate society, including fees, salary, expenses, or any other payments to a key person, to a management services provider, or to another person involved in operating the corporate society:
+  - (ii) costs associated with repairing and maintaining gambling equipment; but
+- (b) does not include any payment made to a venue operator.
 
 <details><summary>Amendment history</summary>
 
-- Section 116(1): replaced, on 3 March 2015, by [section 71](../2015/3-gambling-amendment-act-2015.md#DLM6174135) of the Gambling Amendment Act 2015 (2015 No 3).
-- Section 116(6): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+- Section 116: replaced, on 3 October 2016, by [section 25](../2015/90-gambling-amendment-act-no-2-2015.md#DLM6117651) of the Gambling Amendment Act (No 2) 2015 (2015 No 90).
 
 </details>
 
@@ -7648,12 +7697,6 @@ Every holder of a class 4 venue licence or casino operator’s licence must,—
 (4) *\[Repealed\]*
 
 (5) *\[Repealed\]*
-
-2017-06-30
-
-[Gambling (Problem Gambling Levy) Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/120-gambling-problem-gambling-levy-regulations-2016.md)
-
-These regulations are revoked at 30 June 2017, unless earlier confirmed by an Act of Parliament.
 
 <details><summary>Amendment history</summary>
 
