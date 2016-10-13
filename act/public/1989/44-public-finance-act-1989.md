@@ -9,9 +9,9 @@ assent: "1989-07-26"
 
 # Public Finance Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2016-03-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/44-public-finance-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/44-public-finance-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/44-public-finance-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/44/en/2016-10-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 March 2016
+**Version as at:** 13 October 2016
 
 **Assent:** 26 July 1989
 
@@ -6057,15 +6057,16 @@ This Part is repealed 4 years after the commencement date.
 
 Genesis Energy Limited
 
-Meridian Energy Limited
+Mercury NZ Limited
 
-Mighty River Power Limited
+Meridian Energy Limited
 
 <details><summary>Amendment history</summary>
 
+- Schedule 5: amended, on 13 October 2016, by [clause 3(1)](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925697) of the Public Finance (Mercury NZ Limited) Order 2016 (LI 2016/204).
+- Schedule 5: amended, on 13 October 2016, by [clause 3(2)](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925697) of the Public Finance (Mercury NZ Limited) Order 2016 (LI 2016/204).
 - Schedule 5: amended, on 7 March 2014, by [section 8(2)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 - Schedule 5: amended, on 30 August 2013, by [section 8(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
-- Schedule 5: amended, on 8 March 2013, by [section 8(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325) of the State-Owned Enterprises Amendment Act 2012 (2012 No 44).
 
 </details>
 
@@ -6184,6 +6185,8 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
+[Public Finance (Mercury NZ Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/204-public-finance-mercury-nz-limited-order-2016.md#DLM6925691) (LI 2016/204)
+
 [Public Finance (Ōtākaro Limited) Order 2016](../../../secondary-legislation/pco-drafted/2016/37-public-finance-otakaro-limited-order-2016.md#DLM6739480) (LI 2016/37)
 
 [Public Finance (Road Safety Trust) Order 2015](../../../secondary-legislation/pco-drafted/2015/147-public-finance-road-safety-trust-order-2015.md#DLM6503600) (LI 2015/147)
@@ -6214,7 +6217,7 @@ Legislation Act 2012 (2012 No 119): [section 77(3)](https://github.com/joshmcart
 
 [Public Finance (Mixed Ownership Model) Amendment Act 2012](../2012/45-public-finance-mixed-ownership-model-amendment-act-2012.md#DLM4538207) (2012 No 45)
 
-State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8(1)–(4)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
+State-Owned Enterprises Amendment Act 2012 (2012 No 44): [section 8(1)–(3)](../2012/44-state-owned-enterprises-amendment-act-2012.md#DLM4326325)
 
 [Public Finance (Southern Response Earthquake Services Limited) Order 2012](../../../secondary-legislation/pco-drafted/2012/70-public-finance-southern-response-earthquake-services-limited-order-2012.md#DLM4414000) (SR 2012/70)
 
