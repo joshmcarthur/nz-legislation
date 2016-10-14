@@ -10,9 +10,9 @@ gazetted: "2016-06-30"
 
 # Local Government Elected Members (2016/17) (Certain Local Authorities) Determination 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/158/en/2016-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/158/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2016
+**Version as at:** 14 October 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -759,7 +759,7 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | **Mayoral car** |
 | N/A |
 
-<a id="DLM6880884"></a>
+<a id="DLM6990000"></a>
 
 ### Christchurch City Council
 
@@ -774,77 +774,68 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | **Mayoral car** |
 | N/A |
 
-<a id="DLM6880887"></a>
+<a id="DLM6990003"></a>
 
-##### Akaroa–Wairewa Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 26,200 |
-| Member | 17,500 |
-
-<a id="DLM6880889"></a>
-
-##### Burwood–Pegasus Community Board
+##### Banks Peninsula Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 38,500 |
-| Member | 25,700 |
+| Chairperson | 18,737 |
+| Member | 9,368 |
 
-<a id="DLM6880891"></a>
+<a id="DLM6990005"></a>
 
-##### Fendalton–Waimairi Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 38,500 |
-| Member | 25,700 |
-
-<a id="DLM6880893"></a>
-
-##### Hagley–Ferrymead Community Board
+##### Coastal–Burwood Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 38,500 |
-| Member | 25,700 |
+| Chairperson | 44,863 |
+| Member | 22,432 |
 
-<a id="DLM6880895"></a>
+<a id="DLM6990007"></a>
 
-##### Lyttelton–Mt Herbert Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 26,200 |
-| Member | 17,500 |
-
-<a id="DLM6880897"></a>
-
-##### Riccarton–Wigram Community Board
+##### Fendalton–Waimairi–Harewood Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 38,500 |
-| Member | 25,700 |
+| Chairperson | 44,254 |
+| Member | 22,127 |
 
-<a id="DLM6880899"></a>
+<a id="DLM6990009"></a>
 
-##### Shirley–Papanui Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 38,500 |
-| Member | 25,700 |
-
-<a id="DLM6880901"></a>
-
-##### Spreydon–Heathcote Community Board
+##### Halswell–Hornby–Riccarton Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 38,500 |
-| Member | 25,700 |
+| Chairperson | 46,690 |
+| Member | 23,345 |
+
+<a id="DLM6990011"></a>
+
+##### Linwood–Central–Heathcote Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 46,690 |
+| Member | 23,345 |
+
+<a id="DLM6990013"></a>
+
+##### Papanui–Innes Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 44,863 |
+| Member | 22,432 |
+
+<a id="DLM6990015"></a>
+
+##### Spreydon–Cashmere Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 44,863 |
+| Member | 22,432 |
 
 <a id="DLM6880903"></a>
 
@@ -2463,32 +2454,41 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | **Mayoral car** |
 | N/A |
 
-<a id="DLM6881223"></a>
+<a id="DLM6990018"></a>
 
-##### Kaiapoi Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 14,688 |
-| Member | 7,344 |
-
-<a id="DLM6881225"></a>
-
-##### Rangiora Community Board
+##### Kaiapoi–Tuahiwi Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 15,912 |
-| Member | 7,956 |
+| Chairperson | 16,602 |
+| Member | 8,301 |
 
-<a id="DLM6881227"></a>
+<a id="DLM6990020"></a>
 
-##### Woodend–Ashley Community Board
+##### Oxford–Ohoka Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 14,484 |
-| Member | 7,242 |
+| Chairperson | 15,640 |
+| Member | 7,820 |
+
+<a id="DLM6990022"></a>
+
+##### Rangiora–Ashley Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 21,414 |
+| Member | 10,707 |
+
+<a id="DLM6990024"></a>
+
+##### Woodend–Sefton Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 13,716 |
+| Member | 6,858 |
 
 <a id="DLM6881229"></a>
 
@@ -2850,6 +2850,8 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 14 October 2016, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 14 October 2016, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
 - Schedule 2: amended (with effect on 1 July 2016), on 1 September 2016, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
 - Schedule 2: amended (with effect on 1 July 2016), on 1 September 2016, by [clause 4(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
 
