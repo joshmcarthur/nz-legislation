@@ -9,9 +9,9 @@ assent: "2011-10-17"
 
 # Criminal Procedure Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2016-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/81-criminal-procedure-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/81-criminal-procedure-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/81/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2016
+**Version as at:** 14 October 2016
 
 **Assent:** 17 October 2011
 
@@ -3849,11 +3849,18 @@ For the purposes of this subpart, **publication** means publication in the conte
 
 - (a) any person assisting with the administration of the sentence imposed on the person or with the rehabilitation of the person; or
 - (b) any Police employee, or any officer or employee of the Department of Corrections or of the Ministry of Justice, who requires the information for the purposes of his or her official duties; or
+- (ba) any specified agency, corresponding Registrar, corresponding overseas agency, or affected person within the meaning of the [Child Protection (Child Sex Offender Government Agency Registration) Act 2016](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463902) in accordance with [sections 43 to 45](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464026) of that Act; or
 - (c) any person who is conducting or proposing to conduct a public prosecution against the person for an offence, and who requires the information for the purposes of—
   - (i) deciding whether or not to commence proceedings; or
   - (ii) conducting that public prosecution.
 
 1985 No 120 [s 141](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 209(2)(ba): inserted, on 14 October 2016, by [section 60](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922408) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
+
+</details>
 
 <a id="DLM3360361"></a>
 
@@ -5795,6 +5802,24 @@ No sentence may be suspended just because a person files a notice of appeal or n
 
 1961 No 43 [s 399(4G), (4H)](../1961/43-crimes-act-1961.md#DLM332144)
 
+<a id="DLM6985108"></a>
+
+#### 348A How appeal affects registration orders
+
+(1) On a conviction to which an appeal relates where the court appealed from made a registration order under [section 9](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463978) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 in respect of the convicted person, the reporting period ceases to run on the day on which notice of appeal or of application for leave to appeal is filed.
+
+(2) The reporting period resumes from the date on which—
+
+- (a) the appeal is dismissed or abandoned; or
+- (b) leave to appeal is refused; or
+- (c) the appeal is decided, if neither the registration order nor the conviction on which it was imposed is set aside.
+
+<details><summary>Amendment history</summary>
+
+- Section 348A: inserted, on 14 October 2016, by [section 61](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922409) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
+
+</details>
+
 <a id="DLM3360554"></a>
 
 #### 349 Fine recovery not to be enforced pending contempt appeal
@@ -7077,8 +7102,8 @@ OIC SR 2013/162 2013-07-01
 
 | **Section** | **Offence** |
 | --- | --- |
-| [Section 4](../2004/16-maritime-security-act-2004.md#DLM241606) | Crimes relating to ships |
-| [Section 5](../2004/16-maritime-security-act-2004.md#DLM241607) | Crimes relating to fixed platforms |
+| [Section 4](../1999/56-maritime-crimes-act-1999.md#DLM28233) | Crimes relating to ships |
+| [Section 5](../1999/56-maritime-crimes-act-1999.md#DLM28234) | Crimes relating to fixed platforms |
 
 <a id="DLM3360736"></a>
 
@@ -16351,6 +16376,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): [sections 60](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922408), [61](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6922409)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
