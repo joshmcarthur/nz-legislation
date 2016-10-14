@@ -9,9 +9,9 @@ assent: "2004-06-03"
 
 # Corrections Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/50-corrections-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/50-corrections-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/50-corrections-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/50/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 14 October 2016
 
 **Assent:** 3 June 2004
 
@@ -4953,7 +4953,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (3) The purposes for which personal information about a child sex offender may be disclosed under an information sharing agreement between specified agencies are:
 
-- (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order:
+- (a) to monitor compliance by the child sex offender with his or her release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, conditions of an extended supervision order, restrictions related to a public protection order under the [Public Safety (Public Protection Orders) Act 2014](../2014/68-public-safety-public-protection-orders-act-2014.md#DLM4751001), or requirements of a protective supervision order under the Public Safety (Public Protection Orders) Act 2014:
 - (b) to manage the risk that the offender may commit further sexual offences against children:
 - (c) to identify any increased risk that the offender may breach his or her conditions or will commit further sexual offences against children:
 - (d) to facilitate the reintegration of the offender into the community.
@@ -4964,6 +4964,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 - Section 182A: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
 - Section 182A(3)(a): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
+- Section 182A(3)(a): amended, on 14 October 2016, by [section 57](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464044) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
 - Section 182A(4): inserted, on 3 April 2009, by [section 33](../2009/3-corrections-amendment-act-2009.md#DLM1098381) of the Corrections Amendment Act 2009 (2009 No 3).
 
 </details>
@@ -4974,7 +4975,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 
 (1) For the purposes of [section 182A](#DLM296579), **child sex offender** means a person who—
 
-- (a) has been convicted of a relevant offence as defined in [section 107B(1)](../2002/10-parole-act-2002.md#DLM139607) of the Parole Act 2002 (other than where the offence is one referred to in section 107B(3) (pornography offences)); and
+- (a) has been convicted of a qualifying offence or a corresponding offence as defined in [section 4](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6463920) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016; and
 - (b) whose sentence for the relevant offence has not been quashed or otherwise set aside; and
 - (c) who is subject to release conditions (including conditions imposed under [section 93](../2002/9-sentencing-act-2002.md#DLM136469) of the Sentencing Act 2002), detention conditions (if the offender is serving a sentence of imprisonment on home detention), conditions of a sentence of supervision, intensive supervision, community detention, or home detention (imposed under [section 80A](../2002/9-sentencing-act-2002.md#DLM136401) of the Sentencing Act 2002), post-detention conditions of a sentence of home detention, or conditions of an extended supervision order.
 
@@ -4986,6 +4987,7 @@ The information referred to in [section 180A(1)](#DLM1275302) is, for each priso
 <details><summary>Amendment history</summary>
 
 - Section 182B: inserted, on 7 July 2004, by [section 14(5)](67-parole-extended-supervision-amendment-act-2004.md#DLM304525) of the Parole (Extended Supervision) Amendment Act 2004 (2004 No 67).
+- Section 182B(1)(a): replaced, on 14 October 2016, by [section 58](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464045) of the Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42).
 - Section 182B(1)(c): replaced, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 - Section 182B(2)(a): amended, on 1 October 2007, by [section 58](../2007/27-sentencing-amendment-act-2007.md#DLM411004) of the Sentencing Amendment Act 2007 (2007 No 27).
 
@@ -6384,7 +6386,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 *Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md)*.
 
-<a id="DLM1827005"></a>
+<a id="DLM297181"></a>
 
 ## Schedule 2 Amendments to other Acts
 
@@ -6514,7 +6516,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 #### Extradition Act 1999 (1999 No 55)
 
-*Amendment(s) incorporated in the Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](../1999/55-extradition-act-1999.md#DLM25627)*.
 
 <a id="DLM1827027"></a>
 
@@ -6580,7 +6582,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 #### International War Crimes Tribunal Act 1995 (1995 No 27)
 
-*Amendment(s) incorporated in the Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](../2000/26-international-crimes-and-international-criminal-court-act-2000.md#DLM63090)*.
 
 <a id="DLM1827038"></a>
 
@@ -6676,13 +6678,13 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 #### Sale of Liquor Act 1989 (1989 No 63)
 
-*Amendment(s) incorporated in the Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/63-sale-of-liquor-act-1989.md)*.
 
 <a id="DLM1827054"></a>
 
 #### Sentencing Act 2002 (2002 No 9)
 
-*Amendment(s) incorporated in the Act(s)*.
+*Amendment(s) incorporated in the [Act(s)](../2002/9-sentencing-act-2002.md#DLM135341)*.
 
 <a id="DLM1827055"></a>
 
@@ -6834,7 +6836,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 [s 208](#DLM297138)
 
-<a id="DLM1827078"></a>
+<a id="DLM298003"></a>
 
 ### Part 1 Enactments repealed
 
@@ -6902,7 +6904,7 @@ Any drug and alcohol strategy issued under section 36B of the Penal Institutions
 
 #### Penal Institutions Act 1954 (1954 No 51)
 
-<a id="DLM1827090"></a>
+<a id="DLM298016"></a>
 
 ### Part 2 Regulations revoked
 
@@ -6947,6 +6949,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Child Protection (Child Sex Offender Government Agency Registration) Act 2016 (2016 No 42): [sections 57](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464044), [58](../2016/42-child-protection-child-sex-offender-government-agency-registration-act-2016.md#DLM6464045)
 
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 29](../2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010250)
 
