@@ -9,9 +9,9 @@ assent: "2010-04-12"
 
 # Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2016-05-10/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/12/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 10 May 2016
+**Version as at:** 14 October 2016
 
 **Assent:** 12 April 2010
 
@@ -22,6 +22,12 @@ Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 This Act is administered by the Ministry for the Environment.
+
+<details><summary>Amendment history</summary>
+
+- Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010: repealed, on the close of 13 October 2016, by [section 6](#DLM2850364).
+
+</details>
 
 The Parliament of New Zealand enacts as follows:
 
@@ -1296,3 +1302,5 @@ Editorial and format changes to reprints are made using the powers under [sectio
 Environment Canterbury (Transitional Governance Arrangements) Act 2016 (2016 No 20): Part 4 [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md)
 
 [Environment Canterbury (Temporary Commissioners and Improved Water Management) Amendment Act 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/6-environment-canterbury-temporary-commissioners-and-improved-water-management.md) (2013 No 6)
+
+Environment Canterbury (Temporary Commissioners and Improved Water Management) Act 2010 (2010 No 12): [section 6](#DLM2850364)
