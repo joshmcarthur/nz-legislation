@@ -10,9 +10,9 @@ gazetted: "2016-06-30"
 
 # Local Government Elected Members (2016/17) (Certain Local Authorities) Determination 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/158/en/2016-10-14/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/158-local-government-elected-members-2016-17-certain-local-authorities.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/158/en/2016-10-15/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 14 October 2016
+**Version as at:** 15 October 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
@@ -889,15 +889,6 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | **Mayoral car** |
 | Full private use |
 
-<a id="DLM6880913"></a>
-
-##### Chalmers Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 15,631 |
-| Member | 7,816 |
-
 <a id="DLM6880915"></a>
 
 ##### Mosgiel–Taieri Community Board
@@ -942,6 +933,15 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | --- | --- |
 | Chairperson | 15,225 |
 | Member | 7,613 |
+
+<a id="DLM7002036"></a>
+
+##### West Harbour Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 15,631 |
+| Member | 7,816 |
 
 <a id="DLM6880925"></a>
 
@@ -1700,9 +1700,8 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | Standing Committee Chairperson (2) | 46,012 |
 | Councillor | 35,394 |
 
-|  |
-| --- |
 | **Mayoral car** |
+| --- |
 | Full private use |
 
 <a id="DLM6881072"></a>
@@ -1809,8 +1808,17 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 11,220 |
-| Member | 5,610 |
+| Chairperson | 12,272 |
+| Member | 6,136 |
+
+<a id="DLM7002038"></a>
+
+##### Rotorua Rural Community Board
+
+| **Office** | **Annual salary ($)** |
+| --- | --- |
+| Chairperson | 13,716 |
+| Member | 6,858 |
 
 <a id="DLM6881093"></a>
 
@@ -1982,9 +1990,8 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | Councillor/Committee member (1) | 19,789 |
 | Councillor | 16,789 |
 
-|  |
-| --- |
 | **Mayoral car** |
+| --- |
 | Mayoral use only |
 
 <a id="DLM6881128"></a>
@@ -2761,15 +2768,6 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | Chairperson | 7,585 |
 | Member | 3,793 |
 
-<a id="DLM6881282"></a>
-
-##### Ōhope Beach Community Board
-
-| **Office** | **Annual salary ($)** |
-| --- | --- |
-| Chairperson | 7,380 |
-| Member | 3,690 |
-
 <a id="DLM6881284"></a>
 
 ##### Rangitāiki Community Board
@@ -2788,14 +2786,14 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 | Chairperson | 7,585 |
 | Member | 3,793 |
 
-<a id="DLM6881288"></a>
+<a id="DLM7002039"></a>
 
-##### Whakatāne Community Board
+##### Whakatāne–Ōhope Community Board
 
 | **Office** | **Annual salary ($)** |
 | --- | --- |
-| Chairperson | 10,865 |
-| Member | 5,433 |
+| Chairperson | 16,450 |
+| Member | 8,225 |
 
 <a id="DLM6881290"></a>
 
@@ -2850,6 +2848,14 @@ The [Local Government Elected Members (2015/16) (Certain Local Authorities) Dete
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2: amended, on 15 October 2016, by [clause 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(10)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(10)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
+- Schedule 2: amended, on 15 October 2016, by [clause 4(11)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
 - Schedule 2: amended, on 14 October 2016, by [clause 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
 - Schedule 2: amended, on 14 October 2016, by [clause 4(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
 - Schedule 2: amended (with effect on 1 July 2016), on 1 September 2016, by [clause 4(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/200-local-government-elected-members-2016-17-certain-local-authorities-amendment.md) of the Local Government Elected Members (2016/17) (Certain Local Authorities) Amendment Determination 2016 (LI 2016/200).
