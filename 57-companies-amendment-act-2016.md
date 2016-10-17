@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # Companies Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/57-companies-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/57-companies-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/57-companies-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/57/en/2016-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/57-companies-amendment-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/57-companies-amendment-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/57-companies-amendment-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/57/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -102,7 +102,7 @@ After [Schedule 10](../1993/105-companies-act-1993.md#DLM6183140), insert the Sc
 
 (1) This section amends the [Crown Entities Act 2004](../2004/115-crown-entities-act-2004.md#DLM329630).
 
-(2) In the heading to [section 177](../2004/115-crown-entities-act-2004.md#DLM330586), replace “**Judicature Act 1908**” with “**Senior Courts Act 2016**”.
+(2) In the heading to [section 177](../2004/115-crown-entities-act-2004.md#DLM330586), replace “**Judicature Act 1908**” with “**Companies Act 1993**”.
 
 (3) In [section 177](../2004/115-crown-entities-act-2004.md#DLM330586), replace “sections 17A to 17E of the Judicature Act 1908 apply” with “section 240B of the Companies Act 1993 applies”.
 
