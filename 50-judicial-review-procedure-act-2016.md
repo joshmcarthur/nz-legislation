@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # Judicial Review Procedure Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/50-judicial-review-procedure-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/50/en/2016-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/50-judicial-review-procedure-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/50-judicial-review-procedure-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/50/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -552,6 +552,8 @@ In [section 9(1)(b)](../1987/174-local-government-official-information-and-meeti
 In [section 32(4)(a)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123045), replace “section 8 of the Judicature Amendment Act 1972” with “section 15 of the Judicial Review Procedure Act 2016”.
 
 In [section 32(4)(b)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123045), replace “section 8 of the Judicature Amendment Act 1972” with “section 15 of the Judicial Review Procedure Act 2016”.
+
+In [section 37(a)](../1987/174-local-government-official-information-and-meetings-act-1987.md#DLM123050), replace “section 4(1) of the Judicature Amendment Act 1972” with “section 8 of the Judicial Review Procedure Act 2016”.
 
 <a id="DLM6942179"></a>
 
