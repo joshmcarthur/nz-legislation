@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -3726,8 +3726,6 @@ In [section 18A(1)](../1948/50-land-valuation-court-act-1948.md#DLM249281), repl
 
 In [section 17(5)](../1936/31-law-reform-act-1936.md#DLM219807), replace “Section 94 of the Judicature Act 1908” with “Section 99 of the District Court Act 2016”.
 
-In section 94(5), replace “Section 94 of the Judicature Act 1908” with “Section 99 of the District Court Act 2016”.
-
 <a id="DLM5760406"></a>
 
 #### Lawyers and Conveyancers Act 2006 (2006 No 1)
@@ -3748,7 +3746,7 @@ In [section 276(a)](../2006/1-lawyers-and-conveyancers-act-2006.md#DLM367338), r
 
 #### Legislation Act 2012 (2012 No 119)
 
-In the [Schedule](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), repeal the item relating to the Judicature Act 1908.
+In [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md), repeal the item relating to the Judicature Act 1908.
 
 <a id="DLM5760408"></a>
 
