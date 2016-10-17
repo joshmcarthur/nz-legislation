@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17D/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -3468,9 +3468,9 @@ In [section 318(4)](../2011/81-criminal-procedure-act-2011.md#DLM3865792), repla
 
 In [section 325(3)](../2011/81-criminal-procedure-act-2011.md#DLM3360521), replace “section 15(2) of the Supreme Court Act 2003” with “section 76 of the Senior Courts Act 2016”.
 
-In [section 333(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360533), after , insert “(of whom at least 1 must hold office under section 45 of the Senior Courts Act 2016)”.
+In [section 333(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360533), after “Judges of the Court of Appeal”, insert “(of whom at least 1 must hold office under section 45 of the Senior Courts Act 2016)”.
 
-In [section 333(2) and (4)](../2011/81-criminal-procedure-act-2011.md#DLM3360533), after , insert “(whether holding office under section 45 or 48 of the Senior Courts Act 2016)” in each place.
+In [section 333(2) and (4)](../2011/81-criminal-procedure-act-2011.md#DLM3360533), after “Judge of the Court of Appeal”, insert “(whether holding office under section 45 or 48 of the Senior Courts Act 2016)” in each place.
 
 In [section 386(1)](../2011/81-criminal-procedure-act-2011.md#DLM3360605), replace “section 51C of the Judicature Act 1908” with “section 148 of the Senior Courts Act 2016”.
 
