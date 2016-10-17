@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2016-10-17C/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -4142,7 +4142,7 @@ In [section 162(1)](../2001/49-injury-prevention-rehabilitation-and-compensation
 
 Replace [section 162(5)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM101857) with:
 
-> (5) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
+> (5) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
 
 In [section 328(b)](../2001/49-injury-prevention-rehabilitation-and-compensation-act-2001.md#DLM103494), replace “District Courts” with “the District Court”.
 
@@ -4174,7 +4174,7 @@ In [section 13(1)](../1973/119-admiralty-act-1973.md#DLM411670), replace “a Di
 
 Replace [section 13(1A)](../1973/119-admiralty-act-1973.md#DLM411670) with:
 
-> (1A) The High Court Rules and sections 125 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
+> (1A) The High Court Rules 2016 and sections 125 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942700"></a>
 
@@ -4263,7 +4263,7 @@ In [section 154(1AA)](../1999/93-animal-products-act-1999.md#DLM35782), replace 
 
 Replace [section 154(2)](../1999/93-animal-products-act-1999.md#DLM35782) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
 
 In [section 157](../1999/93-animal-products-act-1999.md#DLM35789), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
@@ -4293,7 +4293,7 @@ In [section 153(1AA)](../1999/142-animal-welfare-act-1999.md#DLM51294), replace 
 
 Replace [section 153(2)](../1999/142-animal-welfare-act-1999.md#DLM51294) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
 
 In [section 156](../1999/142-animal-welfare-act-1999.md#DLM51901), replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
@@ -4683,7 +4683,7 @@ In [section 143(3)](../2004/90-care-of-children-act-2004.md#DLM317976), replace 
 
 Replace [section 143(4)](../2004/90-care-of-children-act-2004.md#DLM317976) with:
 
-> (4) The High Court Rules and sections 125 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
+> (4) The High Court Rules 2016 and sections 125 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under this section as if it were an appeal under section 124 of that Act.
 
 In [section 143(5)](../2004/90-care-of-children-act-2004.md#DLM317976), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -4831,7 +4831,7 @@ In [section 120(1)](../1991/142-child-support-act-1991.md#DLM255391), replace �
 
 Replace [section 120(1A)](../1991/142-child-support-act-1991.md#DLM255391) with:
 
-> (1A) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (1A) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 120(2)](../1991/142-child-support-act-1991.md#DLM255391), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -4839,7 +4839,7 @@ In [section 120(3)](../1991/142-child-support-act-1991.md#DLM255391), replace �
 
 Replace [section 120(3A)](../1991/142-child-support-act-1991.md#DLM255391) with:
 
-> (3A) The High Court Rules and sections 127 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under section 124 of that Act.
+> (3A) The High Court Rules 2016 and sections 127 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (3) as if it were an appeal under section 124 of that Act.
 
 In [section 123(2)](../1991/142-child-support-act-1991.md#DLM256003), replace “Family Courts” with “Family Court”.
 
@@ -5143,7 +5143,7 @@ In [section 341(3)](../1989/24-children-young-persons-and-their-families-act-198
 
 Replace [section 346(1)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154079) with:
 
-> (1) The High Court Rules and sections 126 to 129 of the District Court Act 2016, with all necessary modifications, apply to an appeal under section 341 as if it were an appeal under section 124 of that Act.
+> (1) The High Court Rules 2016 and sections 126 to 129 of the District Court Act 2016, with all necessary modifications, apply to an appeal under section 341 as if it were an appeal under section 124 of that Act.
 
 In [section 346(2)](../1989/24-children-young-persons-and-their-families-act-1989.md#DLM154079), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -5304,7 +5304,7 @@ In [section 66(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act
 
 Replace [section 69(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942743"></a>
 
@@ -6424,7 +6424,7 @@ In [section 81(2A)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide
 
 Replace [section 91(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 91(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/86-domestic-violence-act-1995.md), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -6516,7 +6516,7 @@ In [section 14(1)](../1992/122-electricity-act-1992.md#DLM282432), replace “a 
 
 Replace [section 14(1A)](../1992/122-electricity-act-1992.md#DLM282432) with:
 
-> (1A) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (1A) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 14(2)](../1992/122-electricity-act-1992.md#DLM282432), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -6981,7 +6981,7 @@ In [section 174(1AA)](../1980/94-family-proceedings-act-1980.md#DLM41865), repla
 
 Replace [section 174(1B)](../1980/94-family-proceedings-act-1980.md#DLM41865) with:
 
-> (1B) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (1B) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 174(2)](../1980/94-family-proceedings-act-1980.md#DLM41865), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -7015,7 +7015,7 @@ In [section 15(1AA)](../1955/88-family-protection-act-1955.md#DLM292017), replac
 
 Replace [section 15(1A)](../1955/88-family-protection-act-1955.md#DLM292017) with:
 
-> (1A) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (1A) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 15(2)](../1955/88-family-protection-act-1955.md#DLM292017), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -7178,7 +7178,7 @@ Replace [section 363(1)](../2014/32-food-act-2014.md#DLM3400901) with:
 
 Replace [section 364(2)](../2014/32-food-act-2014.md#DLM3400903) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942863"></a>
 
@@ -7234,7 +7234,7 @@ In [section 14(3)](../1992/124-gas-act-1992.md#DLM285756), replace “any Distri
 
 Replace [section 15(1A)](../1992/124-gas-act-1992.md#DLM285757) with:
 
-> (1A) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (1A) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 15(2)](../1992/124-gas-act-1992.md#DLM285757), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -7300,7 +7300,7 @@ In [section 81A](../1956/47-superannuation-act-1956.md#DLM447401), definition of
 
 Replace [section 17(2)](../2010/122-governor-general-act-2010.md#DLM2999138) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942876"></a>
 
@@ -7328,7 +7328,7 @@ In [section 34(1AA)](../1997/92-harassment-act-1997.md#DLM417778), replace “a 
 
 Replace [section 34(2)](../1997/92-harassment-act-1997.md#DLM417778) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 34(3)](../1997/92-harassment-act-1997.md#DLM417778), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -7639,7 +7639,7 @@ In [section 133(1)](../2003/116-intellectual-disability-compulsory-care-and-reha
 
 Replace [section 133(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225982) with:
 
-> (2) The High Court Rules and sections 126 to 128 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 128 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 133(3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225982), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -7809,7 +7809,7 @@ In [section 143(2)](../2003/118-land-transport-management-act-2003.md#DLM5285450
 
 Replace [section 144(2)](../2003/118-land-transport-management-act-2003.md#DLM5285451) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942922"></a>
 
@@ -7833,7 +7833,7 @@ In [section 5A(1AA)](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM
 
 Replace [section 5A(1A)](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258729) with:
 
-> (1A) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (1A) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 5A(1B)](../1949/33-law-reform-testamentary-promises-act-1949.md#DLM258729), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -8135,7 +8135,7 @@ In the heading to [section 77](../1981/118-medicines-act-1981.md#DLM56077), repl
 
 Replace [section 46(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) with:
 
-> (6) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (5) as if it were an appeal under section 124 of that Act.
+> (6) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (5) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942952"></a>
 
@@ -8273,7 +8273,7 @@ In the [Schedule](../2006/18-new-zealand-sign-language-act-2006.md#DLM372793), r
 
 In the [Schedule](../2006/18-new-zealand-sign-language-act-2006.md#DLM372793), replace the item relating to Disputes Tribunals with:
 
-> The Dispute Tribunal established under the Disputes Tribunal Act 1988
+> The Disputes Tribunal established under the Disputes Tribunal Act 1988
 
 <a id="DLM6942964"></a>
 
@@ -8493,7 +8493,7 @@ In [section 39(1)](../1976/166-matrimonial-property-act-1976.md#DLM441697), repl
 
 Replace [section 39(3)](../1976/166-matrimonial-property-act-1976.md#DLM441697) with:
 
-> (3) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (2) as if it were an appeal under section 124 of that Act.
+> (3) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (2) as if it were an appeal under section 124 of that Act.
 
 In [section 39(4)](../1976/166-matrimonial-property-act-1976.md#DLM441697), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -8563,7 +8563,7 @@ Replace [section 80(a)](../1988/4-protection-of-personal-and-property-rights-act
 
 Replace [section 83(3)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127516) with:
 
-> (3) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) or (2) as if it were an appeal under section 124 of that Act.
+> (3) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) or (2) as if it were an appeal under section 124 of that Act.
 
 In [section 83(4)](../1988/4-protection-of-personal-and-property-rights-act-1988.md#DLM127516), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -8598,7 +8598,7 @@ In [section 240(4)](../1981/35-public-works-act-1981.md#DLM48381), replace “se
 
 #### [Racing Act 2003](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md) (2003 No 3)
 
-In [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), replace “a District Court” with “the District Court”.
+In Schedule 3, [clause 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/3-racing-act-2003.md), replace “a District Court” with “the District Court”.
 
 <a id="DLM6942996"></a>
 
@@ -8612,7 +8612,7 @@ In [section 69(2)(c)](../2005/37-railways-act-2005.md#DLM342651), replace “the
 
 Replace [section 71(2)](../2005/37-railways-act-2005.md#DLM342653) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 78(1)(a)](../2005/37-railways-act-2005.md#DLM342663), replace “a District Court” with “the District Court”.
 
@@ -8628,7 +8628,7 @@ In [section 89(4)](../2005/37-railways-act-2005.md#DLM342682), replace “a Dist
 
 Replace [section 90(2)](../2005/37-railways-act-2005.md#DLM342683) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6942997"></a>
 
@@ -8794,7 +8794,7 @@ In [section 69(3)](../2012/1-road-user-charges-act-2012.md#DLM3395039), replace 
 
 Replace [section 70(2)](../2012/1-road-user-charges-act-2012.md#DLM3395041) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules 2016 and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 <a id="DLM6943006"></a>
 
@@ -8816,7 +8816,7 @@ In [section 328(1)](../2012/120-sale-and-supply-of-alcohol-act-2012.md#DLM333986
 
 In [section 3(1)](../2012/24-search-and-surveillance-act-2012.md#DLM2136542), definition of **District Court Judge**, replace “the District Courts Act 1947” with “the District Court Act 2016”.
 
-In [section 37(1)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM2136683), replace “a District Court were a reference to the District Court” with “the District Court were a reference to a District Court”.
+In [section 37(1)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM2136683), replace “a District Court were a reference to a District Court” with “the District Court were a reference to the District Court”.
 
 In [section 52(1)(c)](../2012/24-search-and-surveillance-act-2012.md#DLM2136705), replace “a District Court were a reference to a District Court” with “the District Court were a reference to the District Court”.
 
@@ -8994,7 +8994,7 @@ Replace [section 26(2) and (3)](../1996/22-submarine-cables-and-pipelines-protec
 
 > (2) Where the property does not exceed $350,000 in value, the application must be by way of originating application made to the District Court, and the rules relating to the practice and procedure of the District Court for the time being in force under the District Court Act 2016 apply to the application.
 >
-> (3) Where the property exceeds $350,000 in value, the application must be by way of originating application made to the High Court, and the High Court Rules apply with respect to the application.
+> (3) Where the property exceeds $350,000 in value, the application must be by way of originating application made to the High Court, and the High Court Rules 2016 apply with respect to the application.
 
 In [section 32(3)](../1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375890), replace “\$200,000” with “\$350,000”.
 
