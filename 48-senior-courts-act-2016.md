@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # Senior Courts Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/48-senior-courts-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/48-senior-courts-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/48-senior-courts-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/48/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -4416,7 +4416,7 @@ In [rule 3(1)](../../../secondary-legislation/pco-drafted/2005/69-court-of-appea
 
 In [rule 11(2)](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md#DLM319785), replace “High Court Rules” with “High Court Rules 2016”.
 
-In [rule 11(3)(b)](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md#DLM319785), replace “High Court Rules” with “High Court Rules 2016”.
+In [rule 11(3)(b)](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md#DLM319785), replace “rule 521 of the High Court Rules” with “rule 9.85 of the High Court Rules 2016”.
 
 In [rule 35(5)](../../../secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md#DLM320323), replace “High Court Rules” with “High Court Rules 2016”.
 
@@ -4536,7 +4536,7 @@ In Schedule 1, [form C 15](../../../secondary-legislation/pco-drafted/2016/225-h
 
 In Schedule 1, [form C 16](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6953292), note, definition of **working day**, after paragraph (a), insert:
 
-> - (b) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
+> - (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 
 <a id="DLM6926158"></a>
 
