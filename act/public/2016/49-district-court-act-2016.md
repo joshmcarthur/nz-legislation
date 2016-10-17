@@ -9,7 +9,7 @@ assent: "2016-10-17"
 
 # District Court Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2016-10-17/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/49-district-court-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/49-district-court-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/49-district-court-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/49/en/2016-10-17B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
 **Assent:** 17 October 2016
 
@@ -2099,7 +2099,7 @@ A judgment or an order for the delivery of specific chattels may be enforced, by
   - (i) the judgment or order records that the parties have agreed to enforce the payment of money specified in the judgment or order by way of an attachment order made under this Act; and
   - (ii) subsection (3) is complied with.
 
-(3) The subsection is complied with if—
+(3) This subsection is complied with if—
 
 - (a) the judgment or order was given or made at or following a hearing at which both parties were present; and
 - (b) the party ordered to pay money consented to the payment of the money being enforced by way of an attachment order; and
@@ -3765,7 +3765,7 @@ The Governor-General may, by Order in Council, make regulations for all or any o
 
 <a id="DLM6942641"></a>
 
-#### 237 Sharing of permitted information with other departments
+#### 237 Sharing of permitted information with other agencies
 
 (1) This section applies to permitted information specified in [Part B](#DLM6942688) of the items relating to court information in Schedule 1, regardless of whether the information is controlled by the judiciary.
 
@@ -3934,7 +3934,7 @@ After [section 1](../1980/161-family-courts-act-1980.md#DLM42258), insert:
 > The purpose of this Act is to—
 >
 > - (a) establish a Family Court as a division of the District Court; and
-> - (b) provide for the consultation, jurisdiction, powers, and procedures of the Family Court.
+> - (b) provide for the constitution, jurisdiction, powers, and procedures of the Family Court.
 
 ### Family Courts Rules 2002 renamed and amended
 
@@ -7639,7 +7639,7 @@ In [section 133(1)](../2003/116-intellectual-disability-compulsory-care-and-reha
 
 Replace [section 133(2)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225982) with:
 
-> (2) The High Court Rules and sections 126 to 130 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
+> (2) The High Court Rules and sections 126 to 128 of the District Court Act 2016, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under section 124 of that Act.
 
 In [section 133(3)](../2003/116-intellectual-disability-compulsory-care-and-rehabilitation-act-2003.md#DLM225982), replace “section 74(1) of the District Courts Act 1947” with “section 126(1) of the District Court Act 2016”.
 
@@ -8185,7 +8185,7 @@ In [section 14(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 
 In [section 14(1)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), replace “section 37 of the District Courts Act 1947, that a District Court shall have” with “section 81 of the District Court Act 2016, that the District Court has”.
 
-In [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), replace “section 43 of the District Courts Act 1947, an application made to a District Court” with “section 86 of the District Court Act 2016, an application made to the District Court”.
+In [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), replace “section 43 of the District Courts Act 1947, an application made to a District Court” with “sections 86 to 89 of the District Court Act 2016, an application made to the District Court”.
 
 In the heading to [section 14A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1969/41-minors-contracts-act-1969.md), replace “**Disputes Tribunals**” with “**Disputes Tribunal**”.
 
