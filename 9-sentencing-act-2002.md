@@ -9,9 +9,9 @@ assent: "2002-05-05"
 
 # Sentencing Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/9-sentencing-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/9-sentencing-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/9-sentencing-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/9/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 5 May 2002
 
@@ -6052,7 +6052,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (6) For the purposes of subsection (1),—
 
-- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the High Court Rules:
+- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800):
 - (b) if the order was made in the High Court, the appeal must be brought in the Court of Appeal in accordance with the rules of court governing civil appeals to that court.
 
 <details><summary>Amendment history</summary>
@@ -6068,6 +6068,7 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 - Section 129E(1)(h): inserted, on 1 August 2012, by [section 19(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 129E(2)(b): amended, on 1 August 2012, by [section 19(2)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 129E(5)(a): amended, on 1 August 2012, by [section 19(3)](../2011/47-sentencing-amendment-act-2011.md#DLM3558531) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129E(6)(a): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -6090,12 +6091,13 @@ If an offender is disqualified from holding or obtaining a driver licence by an 
 
 (6) For the purposes of subsection (1),—
 
-- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the High Court Rules:
+- (a) if the order was made in a District Court, the appeal must be brought in the High Court in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800):
 - (b) if the order was made in the High Court, the appeal must be brought in the Court of Appeal in accordance with the rules of court governing civil appeals to that court.
 
 <details><summary>Amendment history</summary>
 
 - Section 129EA: inserted, on 1 August 2012, by [section 20](../2011/47-sentencing-amendment-act-2011.md#DLM3558532) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 129EA(6)(a): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -6507,7 +6509,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 
 (2) The following provisions apply to every summons issued under subsection (1) so far as they are applicable and with the necessary modifications:
 
-- (a) the provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to interpleader by an officer executing a writ or other order; or
+- (a) the provisions of the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) relating to interpleader by an officer executing a writ or other order; or
 - (b) as the case may require, [section 94](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947.
 
 1985 No 120 [s 87(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1985/120-criminal-justice-act-1985.md)
@@ -6517,6 +6519,7 @@ If, under [section 129A](#DLM2602502) or [136(4)](#DLM136865), the court orders 
 - Section 139 heading: amended, on 1 August 2012, by [section 32(1)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 139(1): amended, on 1 August 2012, by [section 32(2)(a)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
 - Section 139(1): amended, on 1 August 2012, by [section 32(2)(b)](../2011/47-sentencing-amendment-act-2011.md#DLM3558541) of the Sentencing Amendment Act 2011 (2011 No 47).
+- Section 139(2)(a): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -8094,6 +8097,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Health and Safety at Work Act 2015 (2015 No 70): [section 232](../2015/70-health-and-safety-at-work-act-2015.md#DLM5977236)
 
