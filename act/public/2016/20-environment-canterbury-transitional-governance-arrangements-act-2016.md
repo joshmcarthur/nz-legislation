@@ -9,11 +9,19 @@ assent: "2016-05-09"
 
 # Environment Canterbury (Transitional Governance Arrangements) Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/20/en/2016-05-09/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/20-environment-canterbury-transitional-governance-arrangements-act-2016.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/20/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2016
 
 **Assent:** 9 May 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry for the Environment.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -401,7 +409,13 @@ In considering any proposed fresh water plan or regional policy statement during
 
 (1) [Sections 300 to 307](../1991/69-resource-management-act-1991.md#DLM238277) of the RMA apply to an appeal under [section 25](#DLM6567491), with any necessary modifications including, in particular, treating every reference to the Environment Court or the Registrar of that court as if it were a reference to Environment Canterbury.
 
-(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) apply if a procedural matter is not provided for by or under those sections.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply if a procedural matter is not provided for by or under those sections.
+
+<details><summary>Amendment history</summary>
+
+- Section 26(2): amended, on 18 October 2016, by [section 183(c)](48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6567493"></a>
 
@@ -761,9 +775,15 @@ The Environment Court has no jurisdiction under this schedule and no person may 
 
 (1) [Sections 300 to 307](../1991/69-resource-management-act-1991.md#DLM238277) of the RMA apply to an appeal under [clause 4](#DLM6567532), with any necessary modifications including, in particular, treating every reference to the Environment Court or the Registrar of that court as if it were a reference to Environment Canterbury.
 
-(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) apply if a procedural matter is not provided for by or under those sections.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply if a procedural matter is not provided for by or under those sections.
 
 2010 No 12 [s 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/12-environment-canterbury-temporary-commissioners-and-improved-water-management.md)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 2 clause 5(2): amended, on 18 October 2016, by [section 183(c)](48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6567534"></a>
 
@@ -927,20 +947,20 @@ To enable present and future generations to gain the greatest social, economic, 
 | Water resources are used sustainably to enhance quality of life:<br>- where water is abstracted, it is used effectively and efficiently:<br>- land use, industry, and business practices to not adversely impact on natural water quality:<br>- discharges to waterways are minimised and do not compromise quality: |
 | - land use practices are monitored and best practice approaches are required:<br>- agricultural stock is excluded from all waterways in catchments where irrigated farming is practised and all lowland streams:<br>- where acclimatised wildlife in lowland streams cause contamination, they are appropriately managed:<br>- degraded waahi taonga are enhanced to restore tangata whenua cultural wellbeing. |
 
-**Legislative history**
+**Reprints notes**
 
-2015-08-26 Introduction (Bill 60–1)
+### 1 General
 
-2015-10-13 First reading and referral to Local Government and Environment Committee
+This is a reprint of the Environment Canterbury (Transitional Governance Arrangements) Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2016-02-15 Reported from Local Government and Environment Committee (Bill 60–2)
+### 2 Legal status
 
-2016-03-10 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-04-05 Committee of the whole House (Bill 60–3)
+### 3 Editorial and format changes
 
-2016-05-05 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-05-09 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry for the Environment.
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](48-senior-courts-act-2016.md#DLM5759564)
