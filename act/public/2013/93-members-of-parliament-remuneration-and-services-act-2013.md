@@ -9,9 +9,9 @@ assent: "2013-11-18"
 
 # Members of Parliament (Remuneration and Services) Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2015-03-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/93-members-of-parliament-remuneration-and-services-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/93/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 March 2015
+**Version as at:** 18 October 2016
 
 **Assent:** 18 November 2013
 
@@ -872,11 +872,17 @@ A statement setting out, in respect of each former member of Parliament and his 
 
 (5) If a person who claims to be entitled to an annuity or payment referred to in this section is dissatisfied with a decision made by an authorised person under subsection (1), he or she may appeal against the decision to the High Court.
 
-(6) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
+(6) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (5) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
 
 (7) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or a decision of the High Court on an appeal under subsection (5).
 
 1979 No 33 [s 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 46(6): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM4034623"></a>
 
@@ -901,8 +907,6 @@ A statement setting out, in respect of each former member of Parliament and his 
 > **qualifying electoral candidate** has the same meaning as in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
 >
 > **Remuneration Authority** has the same meaning as in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
-
-.
 
 <a id="DLM4034630"></a>
 
@@ -938,8 +942,6 @@ A statement setting out, in respect of each former member of Parliament and his 
 [Section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/17-parliamentary-service-act-2000.md) is amended by repealing paragraph (d) and substituting the following paragraph:
 
 > - (d) to provide for regular and independent reviews of the amounts appropriated in Appropriation Acts for services and funding to support the parliamentary operations of members of Parliament, parties, and qualifying electoral candidates:
-
-.
 
 <a id="DLM4034634"></a>
 
@@ -1064,8 +1066,6 @@ A statement setting out, in respect of each former member of Parliament and his 
 (2) [Section 16(1)(a)](../1977/110-higher-salaries-commission-act-1977.md#DLM16152) is amended by adding the following subparagraph:
 
 > - (iv) the General Manager of the Parliamentary Service; and
-
-.
 
 <a id="DLM4034648"></a>
 
@@ -1272,7 +1272,9 @@ The persons in the first column, at the times specified in the second column, ar
   - (ii) if the former member travels premium economy, business class, or other class above economy (however that class may be described), the rebate must be calculated on the equivalent economy-class fare for the journey undertaken:
 - (g) in the case of international travel, the fare used may be an economy, a discounted, or a business-class fare and the rebate is calculated on the basis of whichever fare is used.
 
-| **Table of rebates applicable**<br>**Number of complete Parliaments through which former member served** | **Percentage of fare payable (%)** |
+**Table of rebates applicable**
+
+| **Number of complete Parliaments through which former member served** | **Percentage of fare payable (%)** |
 | --- | --- |
 | Less than 2 | Nil |
 | 2 | If former member has served as a Speaker or as a Minister (not including Parliamentary Under-Secretary): 50<br>Other cases: nil |
@@ -1413,8 +1415,6 @@ Definition of **salary** in [section 82(1)](../1956/47-superannuation-act-1956.m
 >
 > exempt income, family member, pay, qualifying electoral candidate
 
-.
-
 [Section CX 12](../2007/97-income-tax-act-2007.md#DLM1513356): repeal and substitute:
 
 > #### CX 12 Services for members and former members of Parliament
@@ -1429,8 +1429,6 @@ Definition of **salary** in [section 82(1)](../1956/47-superannuation-act-1956.m
 >
 > exempt income, fringe benefit
 
-.
-
 [Section CX 33B](../2007/97-income-tax-act-2007.md#DLM5493720): omit “Civil List Act 1979” and substitute “Members of Parliament (Remuneration and Services) Act 2013”.
 
 Section YA 1: insert in their appropriate alphabetical order:
@@ -1438,8 +1436,6 @@ Section YA 1: insert in their appropriate alphabetical order:
 > **family member** means a family member as defined in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
 >
 > **qualifying electoral candidate** means a qualifying electoral candidate as defined in section 5 of the Members of Parliament (Remuneration and Services) Act 2013
-
-.
 
 <a id="DLM5719322"></a>
 
@@ -1478,5 +1474,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Remuneration Authority (Members of Parliament Remuneration) Amendment Act 2015 (2015 No 5): [Part 2](../2015/5-remuneration-authority-members-of-parliament-remuneration-amendment-act-2015.md#DLM6412225)
