@@ -10,9 +10,9 @@ gazetted: "2005-03-24"
 
 # Court of Appeal (Civil) Rules 2005
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2014-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2005/69-court-of-appeal-civil-rules-2005.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2005/69/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2014
+**Version as at:** 18 October 2016
 
 Silvia Cartwright, Governor-General
 
@@ -76,6 +76,7 @@ These rules come into force on 1 May 2005.
 **working day** means a day that is not—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, or Waitangi Day; or
+- (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; or
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
 
 (2) In any judgment, order, direction, or other document forming part of any proceeding, unless the context otherwise requires,—
@@ -83,6 +84,12 @@ These rules come into force on 1 May 2005.
 **month** means a calendar month
 
 **working day** has the meaning given by subclause (1).
+
+<details><summary>Amendment history</summary>
+
+- Rule 3(1) **working day** paragraph (ab): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM319776"></a>
 
@@ -243,14 +250,21 @@ SR 2004/199 [r 10](../2004/199-supreme-court-rules-2004.md#DLM270843)
 
 (1) Affidavits made in matters heard or pending in the court or tribunal of first instance or in the court appealed from may be used in the Court of Appeal.
 
-(2) The provisions of the High Court Rules concerning affidavits apply, with any necessary modifications, to affidavits in the Court of Appeal.
+(2) The provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) concerning affidavits apply, with any necessary modifications, to affidavits in the Court of Appeal.
 
 (3) Affidavits in the Court of Appeal may be sworn before—
 
 - (a) the Registrar; or
-- (b) any of the persons authorised to take affidavits under [rule 521](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (b) any of the persons authorised to take affidavits under [rule 9.85](../2016/225-high-court-rules-2016.md#DLM6951971) of the High Court Rules 2016.
 
 SR 1997/180 r 16
+
+<details><summary>Amendment history</summary>
+
+- Rule 11(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 11(3)(b): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM319786"></a>
 
@@ -839,7 +853,7 @@ SR 1997/180 r 8
 
 where—
 
-- (a) is the daily recovery rate for category 3 proceedings that is specified in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (a) is the daily recovery rate for category 3 proceedings that is specified in [Schedule 2](../2016/225-high-court-rules-2016.md#DLM6953317) of the High Court Rules 2016.
 
 (6) However, the Registrar may, on application, if satisfied that the circumstances warrant it, make an order—
 
@@ -865,6 +879,12 @@ where—
 - (c) the respondent were references to the respondent on the cross-appeal.
 
 SR 1997/180 r 11
+
+<details><summary>Amendment history</summary>
+
+- Rule 35(5): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM320325"></a>
 
@@ -1211,11 +1231,17 @@ SR 2004/199 [r 39](../2004/199-supreme-court-rules-2004.md#DLM270878)
 
 - (a) oral examination in Court; or
 - (b) affidavit; or
-- (c) depositions taken before an examiner or examiners in accordance with [rules 369 to 376](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (c) depositions taken before an examiner or examiners in accordance with [rules 9.17 to 9.25](../2016/225-high-court-rules-2016.md#DLM6951869) of the High Court Rules 2016.
 
 (2) The parties and their counsel are entitled to be present at, and take part in, the examination of a witness.
 
 SR 1997/180 r 24; SR 2004/199 [r 40](../2004/199-supreme-court-rules-2004.md#DLM270880)
+
+<details><summary>Amendment history</summary>
+
+- Rule 45(1)(c): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM320337"></a>
 
@@ -1405,7 +1431,7 @@ Subject to the overriding discretion conferred on the Court by [rule 53](#DLM320
 - (f) an award of costs should not exceed the costs incurred by the party claiming costs:
 - (g) so far as possible, the determination of costs should be predictable and expeditious.
 
-1908 No 89 Schedule 2 [r 47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 47
 
 <details><summary>Amendment history</summary>
 
@@ -1424,7 +1450,7 @@ Subject to the overriding discretion conferred on the Court by [rule 53](#DLM320
 
 (2) The Court or a Judge may at any time determine in advance the applicable category in relation to an appeal.
 
-1908 No 89 Schedule 2 [r 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 48
 
 <details><summary>Amendment history</summary>
 
@@ -1438,18 +1464,21 @@ Subject to the overriding discretion conferred on the Court by [rule 53](#DLM320
 
 (1) For the purposes of [rule 53A(c)](#DLM1409919), the following are the appropriate daily recovery rates for the categories of appeal referred to in [rule 53B](#DLM1409920):
 
-- (a) for a standard appeal, the current rate for a category 2 proceeding in the High Court, as set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules:
-- (b) for a complex appeal, the current rate for a category 3 proceeding in the High Court, as set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, together with any uplift of up to 50% that the Court considers appropriate.
+- (a) for a standard appeal, the current rate for a category 2 proceeding in the High Court, as set out in [Schedule 2](../2016/225-high-court-rules-2016.md#DLM6953317) of the High Court Rules 2016:
+- (b) for a complex appeal, the current rate for a category 3 proceeding in the High Court, as set out in [Schedule 2](../2016/225-high-court-rules-2016.md#DLM6953317) of the High Court Rules 2016, together with any uplift of up to 50% that the Court considers appropriate.
 
-(2) If the rate for a category 2 or 3 proceeding in the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) is altered by amendment to the High Court Rules, the new rate applies under these rules on and from the date the alteration comes into force.
+(2) If the rate for a category 2 or 3 proceeding in the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) is altered by amendment to the High Court Rules 2016, the new rate applies under these rules on and from the date the alteration comes into force.
 
 (3) The appropriate daily recovery rates are calculated, in accordance with the principle referred to in [rule 53A(d)](#DLM1409919), on the basis of being two-thirds of the actual daily rates referred to in that paragraph.
 
-1908 No 89 Schedule 2 [r 48A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 48A
 
 <details><summary>Amendment history</summary>
 
 - Rule 53C: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53C(1)(a): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 53C(1)(b): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 53C(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1467,7 +1496,7 @@ Subject to the overriding discretion conferred on the Court by [rule 53](#DLM320
 - (a) to band A, if a normal amount of time for the particular step is considered reasonable; or
 - (b) to band B, if a comparatively large amount of time for the particular step is considered reasonable.
 
-1908 No 89 Schedule 2 [r 48B](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 48B
 
 <details><summary>Amendment history</summary>
 
@@ -1508,13 +1537,14 @@ Subject to the overriding discretion conferred on the Court by [rule 53](#DLM320
 
 (5) If the Court makes a taxation order, the taxation must be carried out by the Registrar.
 
-(6) [Rules 54 to 59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules apply to any such taxation, with all necessary modifications.
+(6) [Rules 14.18 to 14.23](../2016/225-high-court-rules-2016.md#DLM6952131) of the High Court Rules 2016 apply to any such taxation, with all necessary modifications.
 
-1908 No 89 Schedule 2 [r 48C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 48C
 
 <details><summary>Amendment history</summary>
 
 - Rule 53E: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53E(6): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1536,7 +1566,7 @@ Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order f
   - (iv) failing, without reasonable justification, to accept an offer to settle or dispose of the appeal; or
 - (g) some other reason exists which justifies the Court refusing costs or reducing costs despite the principle that the determination of costs should be predictable and expeditious.
 
-1908 No 89 Schedule 2 [r 48D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 48D
 
 <details><summary>Amendment history</summary>
 
@@ -1578,13 +1608,14 @@ Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order f
 (2) If the Court orders party A to pay party B usual disbursements, the order—
 
 - (a) encompasses—
-  - (i) party B’s disbursements as defined in [rule 48H(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules; and
+  - (i) party B’s disbursements as defined in [rule 14.12(1)](../2016/225-high-court-rules-2016.md#DLM6952120) of the High Court Rules 2016; and
   - (ii) party B’s counsel’s reasonable travelling and accommodation expenses; and
 - (b) is taken to empower the Registrar to fix the types and amounts of disbursements if the parties are unable to agree on them.
 
 <details><summary>Amendment history</summary>
 
 - Rule 53H: inserted, on 1 July 2008, by [rule 8](../2008/141-court-of-appeal-civil-amendment-rules-no-2-2008.md#DLM1341112) of the Court of Appeal (Civil) Amendment Rules (No 2) 2008 (SR 2008/141).
+- Rule 53H(2)(a)(i): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1594,7 +1625,7 @@ Despite [rules 53A to 53D](#DLM1409919), the Court may refuse to make an order f
 
 The liability of each of 2 or more parties ordered to pay costs is joint and several, unless the Court otherwise directs.
 
-1908 No 89 Schedule 2 [r 50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+1908 No 89 Schedule 2 r 50
 
 <details><summary>Amendment history</summary>
 
@@ -1863,6 +1894,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Court of Appeal (Civil) Amendment Rules 2014](../2014/126-court-of-appeal-civil-amendment-rules-2014.md#DLM5956004) (LI 2014/126)
 
