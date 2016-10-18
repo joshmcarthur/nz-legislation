@@ -9,9 +9,9 @@ assent: "2010-11-22"
 
 # Governor-General Act 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/122-governor-general-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/122-governor-general-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/122-governor-general-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/122/en/2015-03-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/122-governor-general-act-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2010/122-governor-general-act-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2010/122-governor-general-act-2010.md) · [Official version](https://www.legislation.govt.nz/act/public/2010/122/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 26 March 2015
+**Version as at:** 18 October 2016
 
 **Assent:** 22 November 2010
 
@@ -273,11 +273,17 @@ If the Chief Justice, or the next most senior Judge of the New Zealand judiciary
 
 (1) If a person who claims to be entitled to an annuity under [section 9](#DLM2999126) is dissatisfied with a decision made by an authorised person under [section 16](#DLM2999137), he or she may appeal against the decision to the High Court.
 
-(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 apply, with all necessary modifications, to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act against a decision of a District Court.
 
 (3) The provisions of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to appeals to the Court of Appeal against a decision of the High Court apply to an order or decision of the High Court on an appeal under subsection (1).
 
 1979 No 33 [s 27(5)–(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1979/33-civil-list-act-1979.md)
+
+<details><summary>Amendment history</summary>
+
+- Section 17(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Amendments to Civil List Act 1979
 
@@ -354,8 +360,6 @@ If the Chief Justice, or the next most senior Judge of the New Zealand judiciary
 
 > - (aa) salary made to the Governor-General:
 
-.
-
 (3) [Section RD 5](../2007/97-income-tax-act-2007.md#DLM1519947) is amended by inserting the following subsection after subsection (5):
 
 > (5B) A payment to a person made under section 7 of the Governor-General Act 2010 is included in the salary and wages of that person.
@@ -414,6 +418,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Governor-General Amendment Act 2015](../2015/14-governor-general-amendment-act-2015.md#DLM6402902) (2015 No 14)
 
