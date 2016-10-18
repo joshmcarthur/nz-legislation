@@ -9,9 +9,9 @@ assent: "2006-08-29"
 
 # Coroners Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-07-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/38-coroners-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/38-coroners-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/38-coroners-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/38/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 July 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 29 August 2006
 
@@ -953,7 +953,13 @@ In deciding whether to direct a post-mortem under [section 31](#DLM377553), a co
 
 (4) In calculating the 48-hour period in subsection (3), hours count only if they are hours of working days.
 
-(5) An objection under subsection (3) is lodged by originating application in the manner provided by the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+(5) An objection under subsection (3) is lodged by originating application in the manner provided by the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) (as defined in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908).
+
+<details><summary>Amendment history</summary>
+
+- Section 34(5): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM377557"></a>
 
@@ -971,11 +977,17 @@ In deciding whether to direct a post-mortem under [section 31](#DLM377553), a co
 - (b) forward the objection and any other relevant documents without delay to the Registrar at the place where the application is to be dealt with; and
 - (c) without delay, inform every party to the proceeding of the action taken under this section.
 
-(5) Subsections (3) and (4) apply in substitution for any provision of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) relating to the transfer of notices of application filed at a time when a Judge is not present.
+(5) Subsections (3) and (4) apply in substitution for any provision of the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) relating to the transfer of notices of application filed at a time when a Judge is not present.
 
 (6) The High Court must either uphold the objection, or dismiss it by ordering that the coroner may direct under [section 31](#DLM377553) that the post-mortem be performed.
 
 2001 No 31 [ss 9](../2001/31-habeas-corpus-act-2001.md#DLM91784), [10](../2001/31-habeas-corpus-act-2001.md#DLM91785)
+
+<details><summary>Amendment history</summary>
+
+- Section 35(5): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM377559"></a>
 
@@ -3569,7 +3581,7 @@ Definition of **coroner's order** in [section 2](https://github.com/joshmcarthur
 
 #### Corrections Act 2004 (2004 No 50)
 
-[Schedule 2](../2004/50-corrections-act-2004.md#DLM1827005): repeal so much as relates to the Coroners Act 1988.
+[Schedule 2](../2004/50-corrections-act-2004.md#DLM297181): repeal so much as relates to the Coroners Act 1988.
 
 Part 1 of [Schedule 4](../2004/50-corrections-act-2004.md#DLM298002): repeal so much as relates to the Coroners Act 1988.
 
@@ -3714,6 +3726,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Coroners Amendment Act 2016](../2016/29-coroners-amendment-act-2016.md#DLM6223402) (2016 No 29)
 
