@@ -9,9 +9,9 @@ assent: "2006-11-07"
 
 # Insolvency Act 2006
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/55-insolvency-act-2006.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2006/55-insolvency-act-2006.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2006/55-insolvency-act-2006.md) · [Official version](https://www.legislation.govt.nz/act/public/2006/55/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 7 November 2006
 
@@ -555,7 +555,7 @@ In [sections 31 to 34](#DLM385905), **execution process** means any of the follo
   - (ii) a writ of attachment:
 - (b) obtaining a garnishee order in favour of a judgment creditor under [rule 638](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992:
 - (c) obtaining an order that a judgment creditor may sue a subdebtor under [rule 639(2)(c)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992:
-- (d) having an interim charging order made final under [rule 17.59](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules:
+- (d) having an interim charging order made final under [rule 17.59](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952332) of the High Court Rules 2016:
 - (e) beginning or continuing proceedings in any court for the appointment of a receiver of any property, except an application for the appointment of the Assignee as receiver and manager under [section 50](#DLM385933):
 - (f) exercising any power of re-entry under a lease, or any power terminating a lease:
 - (g) seizing or selling any property by way of distress for rent.
@@ -567,6 +567,7 @@ In [sections 31 to 34](#DLM385905), **execution process** means any of the follo
 - Section 35(b): amended, on 3 December 2007, pursuant to [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 (SR 1992/109).
 - Section 35(c): amended, on 3 December 2007, pursuant to [rule 676](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md) of the District Courts Rules 1992 (SR 1992/109).
 - Section 35(d): substituted, on 7 July 2010, by [section 4](../2010/69-insolvency-amendment-act-2010.md#DLM3042605) of the Insolvency Amendment Act 2010 (2010 No 69).
+- Section 35(d): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -7514,6 +7515,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Insolvency (CPI Adjustments) Amendment Order 2016](../../../secondary-legislation/pco-drafted/2016/33-insolvency-cpi-adjustments-amendment-order-2016.md#DLM6735821) (LI 2016/33)
 
