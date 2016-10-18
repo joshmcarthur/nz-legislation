@@ -9,9 +9,9 @@ assent: "2004-11-21"
 
 # Care of Children Act 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/90-care-of-children-act-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2004/90-care-of-children-act-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2004/90-care-of-children-act-2004.md) · [Official version](https://www.legislation.govt.nz/act/public/2004/90/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 21 November 2004
 
@@ -2505,9 +2505,15 @@ Nothing in [section 81](#DLM317673) prevents a court from receiving evidence of 
 If an application under either [sections 56](#DLM317622) and [81](#DLM317673) or [section 87](#DLM317679) is heard in a District Court,—
 
 - (a) the evidence of a person beyond New Zealand may be taken in accordance with the rules of the High Court covering the examination of witnesses beyond New Zealand; and
-- (b) the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), as far as they are applicable and with all necessary modifications, apply accordingly.
+- (b) the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), as far as they are applicable and with all necessary modifications, apply accordingly.
 
 1968 No 63 s 22H
+
+<details><summary>Amendment history</summary>
+
+- Section 88(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM317681"></a>
 
@@ -3798,7 +3804,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
   - (iii) [section 133](#DLM317963) to obtain a written cultural report, medical report, psychiatric report, or psychological report; or
 - (c) a direction under [section 7A(6)](#DLM6027320) that the parties may, or may not, be represented at a settlement conference.
 
-(4) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(4) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 73 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under this section as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (5) On the *ex parte* application of the appellant, the Family Court or District Court (as the case may be) may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -3811,6 +3817,7 @@ The court may dismiss proceedings before it under this Act if it is satisfied—
 - Section 143(2): amended, on 31 March 2014, by [section 36(1)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 143(3): amended, on 31 March 2014, by [section 36(2)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
 - Section 143(3A): inserted, on 31 March 2014, by [section 36(3)](../2013/74-care-of-children-amendment-act-no-2-2013.md#DLM5574214) of the Care of Children Amendment Act (No 2) 2013 (2013 No 74).
+- Section 143(4): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4745,6 +4752,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Children, Young Persons, and Their Families (Vulnerable Children) Amendment Act 2014 (2014 No 41): [section 43](../2014/41-children-young-persons-and-their-families-vulnerable-children-amendment-act-2014.md#DLM6110589)
 
