@@ -9,9 +9,9 @@ assent: "2002-03-30"
 
 # Local Government (Rating) Act 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2014-07-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/6-local-government-rating-act-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2002/6-local-government-rating-act-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2002/6-local-government-rating-act-2002.md) · [Official version](https://www.legislation.govt.nz/act/public/2002/6/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 July 2014
+**Version as at:** 18 October 2016
 
 **Assent:** 30 March 2002
 
@@ -1499,7 +1499,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 
 #### 66 Registration of charging order for judgment for rates
 
-(1) Despite rule 578 of the High Court Rules, a charging order issued under rule 567 or rule 568 for a judgment for rates, and registered against a rating unit under rule 574, continues in force until a memorandum of satisfaction is registered under rule 577.
+(1) Despite [rule 17.52](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952324) of the High Court Rules 2016, a charging order issued under [rule 17.41](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952312) or [17.42](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952313) for a judgment of rates, and registered against a rating unit under [rule 17.48](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952320), continues in force until a memorandum of satisfaction is registered under [rule 17.51](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6952323).
 
 (2) The [Limitation Act 2010](../2010/110-limitation-act-2010.md#DLM2033100) applies to subsection (1).
 
@@ -1513,6 +1513,7 @@ A person must not refuse to pay rates on the ground that the rates are invalid u
 
 <details><summary>Amendment history</summary>
 
+- Section 66(1): replaced, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 66(2): amended, on 1 January 2011, by [section 58](../2010/110-limitation-act-2010.md#DLM2033287) of the Limitation Act 2010 (2010 No 110).
 
 </details>
@@ -3519,7 +3520,7 @@ The common marine and coastal area, including any customary marine title area, w
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 23: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 Part 1 clause 23: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -3531,7 +3532,7 @@ The bed of Te Whaanga Lagoon in the Chatham Islands.
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 24: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 Part 1 clause 24: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 
 </details>
 
@@ -3547,7 +3548,7 @@ Structures that are—
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1 Part 1 clause 25: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the  Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
+- Schedule 1 Part 1 clause 25: added, on 1 April 2011, by [section 128](../2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213476) of the Marine and Coastal Area (Takutai Moana) Act 2011 (2011 No 3).
 - Schedule 1 Part 1 clause 25(b): amended, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 - Schedule 1 Part 1 clause 25(c): inserted, on 28 July 2014, by [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949) of the Te Urewera Act 2014 (2014 No 51).
 
@@ -4717,6 +4718,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Urewera Act 2014 (2014 No 51): [section 138](../2014/51-te-urewera-act-2014.md#DLM6183949)
 
