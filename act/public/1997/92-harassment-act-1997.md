@@ -9,9 +9,9 @@ assent: "1997-12-01"
 
 # Harassment Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2015-07-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/92-harassment-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/92-harassment-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/92-harassment-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/92/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 July 2015
+**Version as at:** 18 October 2016
 
 **Assent:** 1 December 1997
 
@@ -723,7 +723,7 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 
 (1) A party to proceedings in which there is made a decision to which subsection (1AA) applies may appeal to the High Court against the decision.
 
-(2) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(2) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (3) On the *ex parte* application of the appellant, the Family Court or District Court (as the case requires) may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -738,6 +738,7 @@ In any proceedings under this Act (other than criminal proceedings), and whether
 - Section 34(1AA): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 34(1): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 34(2): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 34(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 34(3): substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 34(3A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 34(4): repealed, on 1 January 2004, by [section 48(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
@@ -951,6 +952,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Harmful Digital Communications Act 2015 (2015 No 63): Part 2 [subpart 2](../2015/63-harmful-digital-communications-act-2015.md#DLM5711872)
 
