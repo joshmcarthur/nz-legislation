@@ -10,9 +10,9 @@ gazetted: "2002-09-19"
 
 # Family Courts Rules 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2015-09-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/261-family-courts-rules-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/261/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 September 2015
+**Version as at:** 18 October 2016
 
 Silvia Cartwright, Governor-General
 
@@ -215,7 +215,7 @@ A rule in the [District Courts Rules 2014](../2014/179-district-courts-rules-201
 
 **fee** means a court fee prescribed by the [Family Courts Fees Regulations 2009](../2009/88-family-courts-fees-regulations-2009.md#DLM1847800)
 
-**HCRs** or **High Court Rules** means the rules from time to time set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as amended from time to time)
+**HCRs** or **High Court Rules** means the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800)
 
 **incapacitated person** means a person who, by reason of physical, intellectual, or mental impairment, whether temporary or permanent, is—
 
@@ -298,6 +298,7 @@ SR 1992/109 [r 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/seco
 - Rule 8(1) **DCRs**: replaced, on 1 July 2014, by [rule 5(1)](../2014/180-family-courts-amendment-rules-no-4-2014.md#DLM6095308) of the Family Courts Amendment Rules (No 4) 2014 (LI 2014/180).
 - Rule 8(1) **fee**: inserted, on 1 March 2014, by [rule 4(1)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **HCRs** or **High Court Rules**: inserted, on 1 November 2009, by [rule 4(1)](../2009/292-family-courts-amendment-rules-no-2-2009.md#DLM2374307) of the Family Courts Amendment Rules (No 2) 2009 (SR 2009/292).
+- Rule 8(1) **HCRs** or **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 8(1) **incapacitated person**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
 - Rule 8(1) **lawyer**: replaced, on 1 March 2014, by [rule 4(2)](../2014/3-family-courts-amendment-rules-2014.md#DLM5883458) of the Family Courts Amendment Rules 2014 (LI 2014/3).
 - Rule 8(1) **litigation guardian**: inserted, on 7 August 2008, by [rule 4(1)](../2008/207-family-courts-amendment-rules-2008.md#DLM1425807) of the Family Courts Amendment Rules 2008 (SR 2008/207).
@@ -11182,7 +11183,7 @@ I certify that, before \[*full name(s)*\] signed the consent set out above, I fu
 
 We (*or* I), \[*full name(s)*\], of \[*address*\], \[*occupation*\], the parents (*or* the mother *or* the father *or* the guardian) of \[*full name*\], a \[*sex*\] child, born at \[*place*\] on \[*date*\], consent to an order being made for the adoption of that child by the applicant or applicants named in Application No \[*specify number*\] (*or* the person(s) who are (*or* is) entitled to receive that child for adoption in accordance with an approval that was given on \[*date*\] by \[*full name*\], a social worker), \*subject to the following conditions in relation to the religious denominations and practice of the applicants or any applicant or as to the religious denominations in which the applicant or applicants intend to bring up the child: \[*set out conditions*\].
 
-\*\[*[If required under rule 245(1)(a)](#DLM147531)*,\] a copy of the entry in the register of births relating to the said child is annexed.
+\*\[*If required under [rule 245(1)(a)](#DLM147531)*,\] a copy of the entry in the register of births relating to the said child is annexed.
 
 |  |
 | --- |
@@ -22629,6 +22630,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Family Courts Amendment Rules 2015](../2015/155-family-courts-amendment-rules-2015.md#DLM6512741) (LI 2015/155)
 
