@@ -9,9 +9,9 @@ assent: "1991-07-22"
 
 # Resource Management Act 1991
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-07-05/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/69-resource-management-act-1991.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1991/69-resource-management-act-1991.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1991/69-resource-management-act-1991.md) · [Official version](https://www.legislation.govt.nz/act/public/1991/69/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 5 July 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 22 July 1991
 
@@ -9906,7 +9906,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 
 - (a) every reference to the Environment Court in those sections must be read as a reference to the board of inquiry; and
 - (b) those sections must be read with any other necessary modifications; and
-- (c) the High Court Rules apply if a procedural matter is not dealt with in the sections.
+- (c) the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) apply if a procedural matter is not dealt with in the sections.
 
 (4) If the appeal is from a decision of the Environment Court, [section 299](#DLM238272) applies to the appeal.
 
@@ -9926,6 +9926,7 @@ If the Minister makes a direction under [section 142(2)](#DLM235402) or [147(1)(
 <details><summary>Amendment history</summary>
 
 - Section 149V: inserted, on 1 October 2009, by [section 100](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2349300) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 149V(3)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -16932,12 +16933,13 @@ The Environment Court shall continue to have a seal, and a document to which the
 
 (1) A party to a proceeding before the Environment Court under this Act or any other enactment may appeal on a question of law to the High Court against any decision, report, or recommendation of the Environment Court made in the proceeding.
 
-(2) The appeal must be made in accordance with the High Court Rules, except to any extent that those rules are inconsistent with [sections 300 to 307](#DLM238277).
+(2) The appeal must be made in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), except to any extent that those rules are inconsistent with [sections 300 to 307](#DLM238277).
 
 <details><summary>Amendment history</summary>
 
 - Section 299: replaced, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
 - Section 299(1): amended, on 1 October 2009, by [section 150](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218797) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 299(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -17311,7 +17313,7 @@ Person C must tell the court if person C—
 
 (1) A person who obtains a declaration under [section 308G](#DLM2421554) may bring proceedings for damages in the High Court against the person against whom the Environment Court made the declaration.
 
-(2) The proceedings must be brought in accordance with the High Court Rules.
+(2) The proceedings must be brought in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
 (3) The proceedings must be commenced within 6 years after the declaration is made.
 
@@ -17320,6 +17322,7 @@ Person C must tell the court if person C—
 <details><summary>Amendment history</summary>
 
 - Section 308I: inserted, on 1 October 2009, by [section 135](../2009/31-resource-management-simplifying-and-streamlining-amendment-act-2009.md#DLM2218771) of the Resource Management (Simplifying and Streamlining) Amendment Act 2009 (2009 No 31).
+- Section 308I(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -25039,6 +25042,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Hineuru Claims Settlement Act 2016 (2016 No 33): [section 46](../2016/33-hineuru-claims-settlement-act-2016.md#DLM6491800)
 
