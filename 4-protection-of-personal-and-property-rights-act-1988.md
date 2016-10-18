@@ -2,16 +2,16 @@
 title: "Protection of Personal and Property Rights Act 1988"
 work: "act/public/1988/4"
 number: "1988 No 4"
-assent: "1988-03-12"
+assent: "1988-03-11"
 ---
 
 <a id="DLM126527"></a>
 
 # Protection of Personal and Property Rights Act 1988
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2015-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1988/4-protection-of-personal-and-property-rights-act-1988.md) · [Official version](https://www.legislation.govt.nz/act/public/1988/4/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2015
+**Version as at:** 18 October 2016
 
 **Assent:** 12 March 1988
 
@@ -1634,7 +1634,7 @@ When a court makes a personal order or a property order, it shall state in the o
 
 (2) If the court makes an interlocutory or interim order, a party to the proceedings or the person in respect of whom the application was made may, with the leave of the court, appeal to the High Court against the order.
 
-(3) The High Court Rules and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) or subsection (2) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) or subsection (2) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (4) On the *ex parte* application of the appellant, the court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -1643,6 +1643,7 @@ When a court makes a personal order or a property order, it shall state in the o
 <details><summary>Amendment history</summary>
 
 - Section 83: substituted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 83(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -1650,11 +1651,12 @@ When a court makes a personal order or a property order, it shall state in the o
 
 #### 83A Procedure on appeal to High Court
 
-The High Court Rules and [sections 75 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under [section 83](#DLM127516).
+The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 75 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under [section 83](#DLM127516).
 
 <details><summary>Amendment history</summary>
 
-- Sections 83A: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 83A: substituted, on 1 January 2004, by [section 48(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2003/53-supreme-court-act-2003.md) of the Supreme Court Act 2003 (2003 No 53).
+- Section 83A: amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -2681,7 +2683,7 @@ In this Part,—
 
 (1) This section applies where money or damages are claimed by or on behalf of a specified person, whether alone or in conjunction with another person.
 
-(2) If the claim is not the subject of proceedings before a court, an agreement for the comprise or settlement of the claim entered into by the specified person, or on his or her behalf by a person who, in the opinion of a court, is a fit and proper person to do so, is binding on the specified person if the agreement, or a release of the claim, is in writing and is approved by the court under [section 108C](#DLM127584).
+(2) If the claim is not the subject of proceedings before a court, an agreement for the compromise or settlement of the claim entered into by the specified person, or on his or her behalf by a person who, in the opinion of a court, is a fit and proper person to do so, is binding on the specified person if the agreement, or a release of the claim, is in writing and is approved by the court under [section 108C](#DLM127584).
 
 (3) If the claim has not been compromised or settled in accordance with subsection (2), and has become the subject of proceedings before a court, a settlement, compromise, or payment, or acceptance of money paid into court, whenever entered into or made, is valid so far as it relates to the specified person's claim only with the approval of the court under [section 108C](#DLM127584).
 
@@ -3004,9 +3006,9 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
   provided that the manager shall not, without the consent of the court, exchange any freehold or leasehold land in any case where the value (as determined in accordance with [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1956/61-trustee-act-1956.md) of the Trustee Act 1956) of the land or of the share or interest of the person therein exceeds the specified sum:
 
 - (p) subdivide any freehold or leasehold land belonging to the person subject to a property order or in which the person has any share or interest, and construct, dedicate, make, and maintain, or contribute money towards the construction, dedication, making and maintenance of roads, streets, access ways, service lanes, footpaths, and reserves, and sewerage, water, electricity, drainage, and other works (whether on land belonging to the person or elsewhere), and do all such other things and make all such other payments as are required by any law or bylaw relating to subdivisions or as the manager thinks are necessary or are likely to be beneficial to the person or to his or her estate or to any part of it:
-- (q) grant, reserve, or acquire easements and *profits a prendre*, and enter into party wall agreements and agreements that relate to fencing, or to which [section 4](../1978/50-fencing-act-1978.md#DLM21850) of the Fencing Act 1978 applies, and execute all necessary documents to give effect thereto:
+- (q) grant, reserve, or acquire easements and *profits à prendre*, and enter into party wall agreements and agreements that relate to fencing, or to which [section 4](../1978/50-fencing-act-1978.md#DLM21850) of the Fencing Act 1978 applies, and execute all necessary documents to give effect thereto:
 - (r) let or sublet or lease or sublease any property of the person subject to a property order for such term, at such rent (with or without a fine, premium, or foregift) and on and subject to such covenants and conditions as the manager thinks fit, with power at any time to reduce the rent or otherwise vary or modify the terms, and with further power—
-  - (i) to grant to a lessee or sublessee a right of renewal for on or more terms at a rent to be fixed or made ascertainable in a manner specified in the original lease or sublease:
+  - (i) to grant to a lessee or sublessee a right of renewal for one or more terms at a rent to be fixed or made ascertainable in a manner specified in the original lease or sublease:
   - (ii) to grant a lease with an optional or compulsory purchasing clause:
   - (iii) to grant to a lessee or sublessee a right to claim compensation for improvements made or to be made by the lessee or sublessee in, upon, or about the property that is leased or subleased:
 
@@ -3042,7 +3044,7 @@ Subject to the terms of the property order (or, in a case where a trustee corpor
 
 #### 2
 
-For the purpose of exercising the powers conferred by this Act, where appropriate, a manager may execute, give, and do all such assurances, notices, and things as the manager considers necessary for or reasonable incidental to the exercise of a power or the doing of an act or thing that the manager is authorised to exercise or do as a manager; and all assurances, notices, and things so executed, given, or done shall have the same force and effect as if executed, given, or done by the person who subject to a property order and as if the person had not been so subject.
+For the purpose of exercising the powers conferred by this Act, where appropriate, a manager may execute, give, and do all such assurances, notices, and things as the manager considers necessary for or reasonable incidental to the exercise of a power or the doing of an act or thing that the manager is authorised to exercise or do as a manager; and all assurances, notices, and things so executed, given, or done shall have the same force and effect as if executed, given, or done by the person who is subject to a property order and as if the person had not been so subject.
 
 <a id="DLM128121"></a>
 
@@ -3211,6 +3213,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Financial Reporting Amendment Act 2014 (2014 No 64): [section 17](../2014/64-financial-reporting-amendment-act-2014.md#DLM6188335)
 
