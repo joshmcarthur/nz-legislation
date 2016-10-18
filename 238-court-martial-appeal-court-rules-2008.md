@@ -10,7 +10,9 @@ gazetted: "2008-08-07"
 
 # Court Martial Appeal Court Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/238/en/2008-08-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/238-court-martial-appeal-court-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/238/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2016
 
 Anand Satyanand, Governor-General
 
@@ -20,7 +22,13 @@ At Wellington this 4th day of August 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Pursuant to [section 26](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283411) of the Court Martial Appeals Act 1953 and section 51C of the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the New Zealand Defence Force.
+
+Pursuant to [section 26](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283411) of the Court Martial Appeals Act 1953 and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
 **Rules**
 
@@ -46,7 +54,7 @@ These rules come into force on 1 July 2009.
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means the Court Martial Appeals Act 1953
+**Act** means the [Court Martial Appeals Act 1953](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM282966)
 
 **appeal on the papers** means an appeal to be disposed of by way of hearing on the papers under [section 12](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283275) of the Act
 
@@ -80,7 +88,7 @@ These rules come into force on 1 July 2009.
 
 #### 5 Forms
 
-The forms set out in the Schedule are the forms to be used for matters under the Act to which those forms relate.
+The forms set out in the [Schedule](#DLM1454788) are the forms to be used for matters under the Act to which those forms relate.
 
 <a id="DLM1454744"></a>
 
@@ -92,13 +100,13 @@ The forms set out in the Schedule are the forms to be used for matters under the
 
 #### 6 Notice of appeal and notice of application for leave to appeal
 
-(1) An appeal by an accused under [section 6](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283238) of the Act must be brought by notice of appeal in form 1.
+(1) An appeal by an accused under [section 6](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283238) of the Act must be brought by notice of appeal in [form 1](#DLM1454789).
 
-(2) An application by an accused for leave to appeal under [section 7](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283240) of the Act must be made by notice of application for leave to appeal in form 2.
+(2) An application by an accused for leave to appeal under [section 7](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283240) of the Act must be made by notice of application for leave to appeal in [form 2](#DLM1454790).
 
-(3) A general appeal must be brought by notice of appeal in form 3.
+(3) A general appeal must be brought by notice of appeal in [form 3](#DLM1454791).
 
-(4) The Director of Military Prosecutions must bring the following by notice of appeal or notice of application for leave to appeal (as the case requires) in form 4:
+(4) The Director of Military Prosecutions must bring the following by notice of appeal or notice of application for leave to appeal (as the case requires) in [form 4](#DLM1454792):
 
 - (a) an appeal under [section 6](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283238) of the Act:
 - (b) an application for leave to appeal under [section 7](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283240) of the Act:
@@ -234,7 +242,7 @@ If a ground of appeal is that a different sentence should have been imposed on t
 
 - (a) the statement of facts or evidence on which the sentence imposed on the co-offender was based:
 - (b) information submitted to the Judge under [section 21](../../../act/public/2002/39-victims-rights-act-2002.md#DLM157879) of the Victims’ Rights Act 2002 for the sentencing of the co-offender:
-- (c) the evidence admitted by the Court Martial in respect of the co-offender under rules 113 and 114 of the Armed Forces Discipline Rules of Procedure 2008:
+- (c) the evidence admitted by the Court Martial in respect of the co-offender under [rules 113](237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462112) and [114](237-armed-forces-discipline-rules-of-procedure-2008.md#DLM1462114) of the Armed Forces Discipline Rules of Procedure 2008:
 - (d) the Judge’s sentencing remarks in respect of the co-offender.
 
 (4) The Registrar must include the following material in the preliminary case on appeal or, if the preliminary case on appeal has been prepared, in a supplementary case on appeal:
@@ -289,15 +297,21 @@ On receiving an application for extension of time under [rule 11](#DLM1454024) o
 
 #### 22 Examination of witnesses otherwise than before court
 
-(1) If the court orders the examination of witnesses to be conducted otherwise than before the court, the examination must, subject to any special directions the court may give, be conducted so far as is reasonably practicable in the same manner as the examination of witnesses by an examiner under the High Court Rules.
+(1) If the court orders the examination of witnesses to be conducted otherwise than before the court, the examination must, subject to any special directions the court may give, be conducted so far as is reasonably practicable in the same manner as the examination of witnesses by an examiner under the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800).
 
 (2) The parties or their counsel are entitled to be present at, and take part in, the examination of any witness.
+
+<details><summary>Amendment history</summary>
+
+- Rule 22(1): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM1454756"></a>
 
 #### 23 Registrar may issue witness subpoenas
 
-The Registrar may issue a writ of subpoena in the name of the court if the court makes an order under section 11(1)(c) of the Act to secure the attendance of a person as a witness either before—
+The Registrar may issue a writ of subpoena in the name of the court if the court makes an order under [section 11(1)(c)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283273) of the Act to secure the attendance of a person as a witness either before—
 
 - (a) the court; or
 - (b) any officer of the court or any other person appointed by the court for that purpose.
@@ -455,7 +469,7 @@ An appeal on the papers must be conducted by 3 Judges and may take the form of e
 
 #### 33 Refusal of 1 Judge to exercise certain powers of court
 
-(1) If a Judge refuses an application for the exercise of any of the powers of the court specified in section [25(1)(a)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283410) to (c) of the Act, the Registrar must, at the same time as giving notice of the Judge’s decision, inform the party of his or her right under [section 25(2)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283410) of the Act to request that the application be determined by the court.
+(1) If a Judge refuses an application for the exercise of any of the powers of the court specified in [section 25(1)(a) to (c)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283410) of the Act, the Registrar must, at the same time as giving notice of the Judge’s decision, inform the party of his or her right under [section 25(2)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283410) of the Act to request that the application be determined by the court.
 
 (2) A request that the application be determined by the court must be made—
 
@@ -488,7 +502,7 @@ Every judgment, minute, or direction must identify on the face of it the Judge o
 
 (3) If the notice is signed by the appellant personally, the appellant’s signature must be witnessed and the witness must add the witness’s address and description after the witness’s signature.
 
-(4) A notice under this rule must be in form 5.
+(4) A notice under this rule must be in [form 5](#DLM1454793).
 
 <a id="DLM1454772"></a>
 
@@ -515,7 +529,7 @@ Before an order is made by the court under [section 19(2)](../../../act/public/1
   - (i) the close of the day on which the application for leave to appeal is refused; or
   - (ii) if leave to appeal is granted, the close of the day on which the appeal is determined or abandoned; or
 - (c) if an appeal against the order is determined by the Court of Appeal, until the expiry of the 20-working-day period within which an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Act must be made; or
-- (d) if an application to the Supreme Court for leave to appeal under section 10A of the Act against the decision of the Court of Appeal is made within the 20-working-day period,—
+- (d) if an application to the Supreme Court for leave to appeal under [section 10A](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283267) of the Act against the decision of the Court of Appeal is made within the 20-working-day period,—
   - (i) the close of the day on which the application for leave to appeal is refused; or
   - (ii) if leave to appeal is granted, until the close of the day on which the appeal is determined or abandoned.
 
@@ -655,7 +669,7 @@ The performance of any duty imposed on any person under the Act or these rules m
 
 #### 50 Cases not provided for in rules
 
-In any matter not expressly provided for by these rules, the court may give any direction that it thinks is best calculated to carry out the purposes of the Act, the Court Martial Act 2007, or the Armed Forces Discipline Act 1971.
+In any matter not expressly provided for by these rules, the court may give any direction that it thinks is best calculated to carry out the purposes of the Act, the [Court Martial Act 2007](../../../act/public/2007/101-court-martial-act-2007.md#DLM1001889), or the [Armed Forces Discipline Act 1971](../../../act/public/1971/53-armed-forces-discipline-act-1971.md#DLM401062).
 
 <a id="DLM1454785"></a>
 
@@ -687,7 +701,7 @@ In any matter not expressly provided for by these rules, the court may give any 
 
 #### 53 Form of warrant to arrest appellant absconding or breaching bail condition
 
-A warrant issued pursuant to [section 20B](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283296) of the Act for the arrest of an appellant who has been released on bail must be in form 6.
+A warrant issued pursuant to [section 20B](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283296) of the Act for the arrest of an appellant who has been released on bail must be in [form 6](#DLM1454794).
 
 <a id="DLM1454787"></a>
 
@@ -713,7 +727,7 @@ A warrant issued pursuant to [section 20B](../../../act/public/1953/100-courts-m
 
 [r 6(1)](#DLM1454009)
 
-Section 6(2), Court Martial Appeals Act 1953
+[Section 6(2)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283238), Court Martial Appeals Act 1953
 
 In the Court Martial Appeal Court
 
@@ -734,7 +748,7 @@ Date of decision:
 
 ###### To the Registrar of the Court Martial Appeal Court
 
-I, the appellant named above, give you notice under section 6(2) of the Court Martial Appeals Act 1953 that I wish to appeal to the Court Martial Appeal Court against the bail decision described above on the grounds set out below, and I give answers as follows to the following questions:
+I, the appellant named above, give you notice under [section 6(2)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283238) of the Court Martial Appeals Act 1953 that I wish to appeal to the Court Martial Appeal Court against the bail decision described above on the grounds set out below, and I give answers as follows to the following questions:
 
 |  |  |  |
 | --- | --- | --- |
@@ -758,7 +772,7 @@ Signature of appellant:
 
 [r 6(2)](#DLM1454009)
 
-Section 7, Court Martial Appeals Act 1953
+[Section 7](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283240), Court Martial Appeals Act 1953
 
 In the Court Martial Appeal Court
 
@@ -791,7 +805,7 @@ Signature of applicant:
 
 [r 6(3)](#DLM1454009)
 
-Section 9(1), Court Martial Appeals Act 1953
+[Section 9(1)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283242), Court Martial Appeals Act 1953
 
 In the Court Martial Appeal Court
 
@@ -841,7 +855,7 @@ Signature of appellant:
 
 [r 6(4)](#DLM1454009)
 
-Sections 6, 7, and 9(2), Court Martial Appeals Act 1953
+[Sections 6](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283238), [7](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283240), and [9(2)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM283242), Court Martial Appeals Act 1953
 
 In the Court Martial Appeal Court
 
@@ -912,7 +926,7 @@ Description:
 
 [r 53](#DLM1454718)
 
-Section 20B, Court Martial Appeals Act 1953
+[Section 20B](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM2094615), Court Martial Appeals Act 1953
 
 **To** every constable
 
@@ -920,14 +934,14 @@ and
 
 **To** every provost officer
 
-\*On \[*date*\] a sworn complaint was made that \[*full name*\], of \[*address*\] (the **appellant**), at \[*place*\] on \[*date*\], has engaged in behaviour of a kind described in section 20B(1)(a) of the Court Martial Appeals Act 1953, namely that the appellant—
+\*On \[*date*\] a sworn complaint was made that \[*full name*\], of \[*address*\] (the **appellant**), at \[*place*\] on \[*date*\], has engaged in behaviour of a kind described in [section 20B(1)(a)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM2094615) of the Court Martial Appeals Act 1953, namely that the appellant—
 
 - (a) has absconded or is about to abscond for the purpose of evading justice; or
 - (b) has contravened or failed to comply with a condition of bail.
 
 **or**
 
-\*On \[*date*\] a complaint was made that \[*full name*\], of \[*address*\] (the **appellant**), engaged in behaviour of a kind described in section 20B(1)(b) of the Court Martial Appeals Act 1953, namely that the appellant did not attend personally at the time and place specified in the grant of bail.
+\*On \[*date*\] a complaint was made that \[*full name*\], of \[*address*\] (the **appellant**), engaged in behaviour of a kind described in [section 20B(1)(b)](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM2094615) of the Court Martial Appeals Act 1953, namely that the appellant did not attend personally at the time and place specified in the grant of bail.
 
 |  |
 | --- |
@@ -935,7 +949,7 @@ and
 
 I am satisfied that there are grounds for the issue of a warrant to arrest the appellant.
 
-I direct you to arrest the appellant and bring him or her before a Judge of the Court Martial Appeal Court as soon as possible under section 20C of the Court Martial Appeals Act 1953.
+I direct you to arrest the appellant and bring him or her before a Judge of the Court Martial Appeal Court as soon as possible under [section 20C](../../../act/public/1953/100-courts-martial-appeals-act-1953.md#DLM2094616) of the Court Martial Appeals Act 1953.
 
 For the purpose of executing this warrant, the member of the police, the provost officer, or a person lawfully exercising the authority under or on behalf of a provost officer, may at any time enter on to any premises, by force if necessary, if the member of the police, the provost officer, or the person lawfully exercising authority under or on behalf of a provost officer has reasonable grounds to believe that the appellant released on bail is on those premises.
 
@@ -947,16 +961,24 @@ Signature:
 
 Michael Webster,<br>for Clerk of the Executive Council.
 
-<a id="DLM1454796"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 July 2009, set out the rules of procedure of the Court Martial Appeal Court. They replace the Courts-Martial Appeal Rules 1954 and provide for procedural matters arising from the Court Martial Appeals Amendment Act 2007. Most of the provisions of the rules are in substantially the same terms as the Court of Appeal (Criminal) Rules 2001.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 7 August 2008.
 
-These rules are administered by the New Zealand Defence Force.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Court Martial Appeal Court Rules 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
