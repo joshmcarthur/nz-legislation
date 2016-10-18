@@ -9,9 +9,9 @@ assent: "1957-10-23"
 
 # Summary Proceedings Act 1957
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1957/87-summary-proceedings-act-1957.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1957/87-summary-proceedings-act-1957.md) · [Official version](https://www.legislation.govt.nz/act/public/1957/87/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 24 October 1957
 
@@ -1783,7 +1783,7 @@ Where a document is served on any person who is a Maori within the meaning of Te
 - (d) set aside or modify the order:
 - (e) make any other order as to costs or otherwise that the Judge or Registrar considers appropriate in the circumstances.
 
-(3) If a Registrar considering an application under subsection (1)(a) is satisfied that any of subparagraphs (i) or (iv) to (vii) of subsection (1)(a) applies, the Registrar must not exercise the power conferred by subsection (2)(a) or (b) except with the consent of the informant.
+(3) If a Registrar considering an application under subsection (1)(a) is satisfied that any of subparagraphs (i) or (iv) to (vii) of subsection (1)(a) apply, the Registrar must not exercise the power conferred by subsection (2)(a) or (b) except with the consent of the informant.
 
 (4) A Registrar may not exercise the power conferred by subsection (2)(d) except where the application is made under subsection (1)(a)(viii) or (1)(b).
 
@@ -3101,11 +3101,12 @@ If a defendant is arrested under a warrant for arrest issued for the purpose of 
 (4) Action to enforce the order deemed to have been made under subsection (1) must be taken—
 
 - (a) under the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) and the [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md) unless that order is removed into the High Court; or
-- (b) under the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) if that order is removed into the High Court.
+- (b) under the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) if that order is removed into the High Court.
 
 <details><summary>Amendment history</summary>
 
 - Section 88A: replaced, on 13 February 2012, by [section 27](../2011/32-summary-proceedings-amendment-act-2011.md#DLM3558631) of the Summary Proceedings Amendment Act 2011 (2011 No 32).
+- Section 88A(4)(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -7575,6 +7576,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Employment Relations Amendment Act 2016 (2016 No 9): [section 39](../2016/9-employment-relations-amendment-act-2016.md#DLM6774246)
 
