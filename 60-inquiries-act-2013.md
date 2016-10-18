@@ -9,11 +9,19 @@ assent: "2013-08-26"
 
 # Inquiries Act 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2013-08-26/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/60-inquiries-act-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2013/60-inquiries-act-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2013/60-inquiries-act-2013.md) · [Official version](https://www.legislation.govt.nz/act/public/2013/60/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2016
 
 **Assent:** 26 August 2013
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Department of Internal Affairs.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -421,7 +429,13 @@ An inquiry may delegate in writing to an officer of the inquiry the powers of th
 
 (1) Unless a witness has consented to service by another means, a summons must be served personally on that witness by delivering a sealed copy of the summons to the witness not later than 24 hours before the witness must attend the inquiry.
 
-(2) Despite subsection (1), an inquiry may direct substituted service in accordance with the High Court Rules.
+(2) Despite subsection (1), an inquiry may direct substituted service in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
+
+<details><summary>Amendment history</summary>
+
+- Section 24(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM1566165"></a>
 
@@ -740,8 +754,6 @@ Definition of **other investigating authority** in [section 9](../2006/38-corone
 
 > - (o) an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-.
-
 <a id="DLM1566197"></a>
 
 #### [Health Practitioners Competence Assurance Act 2003](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203311) (2003 No 48)
@@ -749,8 +761,6 @@ Definition of **other investigating authority** in [section 9](../2006/38-corone
 Definition of **investigation** in [section 53](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203835): insert after paragraph (a):
 
 > - (aa) an inquiry to which section 6 of the Inquiries Act 2013 applies:
-
-.
 
 [Section 61(1)](../2003/48-health-practitioners-competence-assurance-act-2003.md#DLM203862): add:
 
@@ -766,8 +776,6 @@ Paragraph (c) of the definition of **legal proceedings** in [section 2](https://
 >   - (i) a commission of inquiry under the Commissions of Inquiry Act 1908; or
 >   - (ii) a tribunal or other body having any of the powers of a commission of inquiry under any other enactment; or
 >   - (iii) an inquiry to which section 6 of the Inquiries Act 2013 applies
-
-.
 
 <a id="DLM1566200"></a>
 
@@ -788,8 +796,6 @@ Paragraph (c) of the definition of **legal proceedings** in [section 4](../2006/
 >   - (ii) a tribunal or other body having any of the powers of a commission of inquiry under any other enactment; or
 >   - (iii) an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-.
-
 <a id="DLM1566202"></a>
 
 #### [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) (1982 No 156)
@@ -800,13 +806,9 @@ Definition of **official information** in [section 2(1)](../1982/156-official-in
 >   - (i) any matter subject to an order under section 15(1)(a) of the Inquiries Act 2013; or
 >   - (ii) documents referred to in section 32(2)(b) of the Inquiries Act 2013; and
 
-.
-
 [Section 2(6)](../1982/156-official-information-act-1982.md#DLM64790): insert after paragraph (e):
 
 > - (ea) an inquiry to which section 6 of the Inquiries Act 2013 applies; or
-
-.
 
 <a id="DLM1566203"></a>
 
@@ -816,18 +818,14 @@ Paragraph (b) of the definition of **agency** in [section 2(1)](https://github.c
 
 > - (xiv) an inquiry to which section 6 of the Inquiries Act 2013 applies
 
-.
-
 [Section 55(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md): repeal and substitute:
 
 > - (b) evidence given or submissions made to—
 >   - (i) a Royal Commission; or
 >   - (ii) a commission of inquiry appointed by Order in Council under the Commissions of Inquiry Act 1908; or
->   - (iii) an inquiry to which  section 6 of the Inquiries Act 2013 applies,—
+>   - (iii) an inquiry to which section 6 of the Inquiries Act 2013 applies,—
 >
 >   at any time before the report of the Royal Commission, commission of inquiry, or inquiry, as the case may be, has been published or, in the case of evidence given or submissions made in the course of a public hearing, at any time before the report has been presented to the Governor-General or appointing Minister, as the case may be; or
-
-.
 
 <a id="DLM1566204"></a>
 
@@ -837,20 +835,20 @@ Definition of **proceedings** in [section 14A](../1990/99-transport-accident-inv
 
 > - (f) an inquiry to which section 6 of the Inquiries Act 2013 applies.
 
-**Legislative history**
+**Reprints notes**
 
-2008-09-29 Introduction (Bill 283–1)
+### 1 General
 
-2009-07-28 First reading and referral to Government Administration Committee
+This is a reprint of the Inquiries Act 2013 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2009-11-20 Reported from Government Administration Committee (Bill 283–2)
+### 2 Legal status
 
-2013-08-20 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2013-08-21 Committee of the whole House (Bill 283–3)
+### 3 Editorial and format changes
 
-2013-08-22 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2013-08-26 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Department of Internal Affairs.
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
