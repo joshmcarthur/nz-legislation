@@ -9,9 +9,9 @@ assent: "1997-11-21"
 
 # Agricultural Compounds and Veterinary Medicines Act 1997
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1997/87-agricultural-compounds-and-veterinary-medicines-act-1997.md) · [Official version](https://www.legislation.govt.nz/act/public/1997/87/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 21 November 1997
 
@@ -2479,11 +2479,12 @@ If the Director-General is required to consult a person or a category or class o
 
 may appeal against the decision of the Director-General to the High Court on a question of law.
 
-(2) Any report and recommendation of the Director-General is deemed to be a decision for the purposes of [Part 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, except to the extent that those rules are inconsistent with [sections 47 to 53](#DLM415120).
+(2) Any report and recommendation of the Director-General is deemed to be a decision for the purposes of [Part 10](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6951976) of the High Court Rules 2016, except to the extent that those rules are inconsistent with [sections 47 to 53](#DLM415120).
 
 <details><summary>Amendment history</summary>
 
 - Section 46(1)(ab): inserted, on 18 October 2007, by [section 29](../2007/93-agricultural-compounds-and-veterinary-medicines-amendment-act-2007.md#DLM970136) of the Agricultural Compounds and Veterinary Medicines Amendment Act 2007 (2007 No 93).
+- Section 46(2): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -4464,6 +4465,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Legislation (Confirmable Instruments) Amendment Act 2015 (2015 No 120): [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/120-legislation-confirmable-instruments-amendment-act-2015.md)
 
