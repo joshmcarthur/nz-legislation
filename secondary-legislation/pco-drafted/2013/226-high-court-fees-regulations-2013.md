@@ -10,9 +10,9 @@ gazetted: "2013-05-23"
 
 # High Court Fees Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2014-12-07/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/226-high-court-fees-regulations-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/226/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 7 December 2014
+**Version as at:** 18 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -85,11 +85,11 @@ In these regulations, unless the context otherwise requires,—
 
 **actual hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the [fees table](#DLM5196180) in respect of the actual hearing time
 
-**appeal** means an appeal under [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules, and **appellant** has a corresponding meaning
+**appeal** means an appeal under [Part 20](../2016/225-high-court-rules-2016.md#DLM6952429) or [26](../2016/225-high-court-rules-2016.md#DLM6952796) of the High Court Rules 2016, and **appellant** has a corresponding meaning
 
 **court** means the High Court
 
-**document** has the meaning given in [HCR 1.3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
+**document** has the meaning given in [HCR 1.3(1)](../2016/225-high-court-rules-2016.md#DLM6951106)
 
 **estimated hearing fee** means any fee payable under item 18, 19, or 20 (as applicable) of the [fees table](#DLM5196180) in respect of the estimated hearing time
 
@@ -97,13 +97,13 @@ In these regulations, unless the context otherwise requires,—
 
 **exempt application** means—
 
-- (a) an appeal or a reference filed under [Part 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules:
+- (a) an appeal or a reference filed under [Part 21](../2016/225-high-court-rules-2016.md#DLM6952478) of the High Court Rules 2016:
 - (b) an application for a writ of habeas corpus:
 - (c) an application under [section 84](../../../act/public/1992/46-mental-health-compulsory-assessment-and-treatment-act-1992.md#DLM263809) of the Mental Health (Compulsory Assessment and Treatment) Act 1992
 
 **exempt interlocutory application** means—
 
-- (a) an application for an order declaring that the solicitor on record for a party to a proceeding has ceased to be the solicitor on record for the party in that proceeding ([HCR 5.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)):
+- (a) an application for an order declaring that the solicitor on record for a party to a proceeding has ceased to be the solicitor on record for the party in that proceeding ([HCR 5.41](../2016/225-high-court-rules-2016.md#DLM6951452)):
 - (b) an interlocutory application for review of a Registrar's decision:
 - (c) an interlocutory application relating to an exempt application
 
@@ -111,7 +111,7 @@ In these regulations, unless the context otherwise requires,—
 
 **HCR** means High Court rule
 
-**High Court Rules** means the rules set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Act
+**High Court Rules** means the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800)
 
 **initiating document**—
 
@@ -119,11 +119,11 @@ In these regulations, unless the context otherwise requires,—
 - (b) does not include—
   - (i) an application for leave to commence proceedings:
   - (ii) an application for leave to appeal:
-  - (iii) an interlocutory application under [HCR 19.5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) requesting permission to commence a proceeding by originating application:
-  - (iv) an interlocutory application under [HCR 19.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) commencing a proceeding:
+  - (iii) an interlocutory application under [HCR 19.5](../2016/225-high-court-rules-2016.md#DLM6952411) requesting permission to commence a proceeding by originating application:
+  - (iv) an interlocutory application under [HCR 19.6](../2016/225-high-court-rules-2016.md#DLM6952414) commencing a proceeding:
   - (v) a caveat:
   - (vi) an application for directions as to service:
-  - (vii) an application relating to identification of the proper registry ([HCR 5.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md))
+  - (vii) an application relating to identification of the proper registry ([HCR 5.1](../2016/225-high-court-rules-2016.md#DLM6951394))
 
 **item** means a matter described in the third column, and with the reference number given in the second column, of the [fees table](#DLM5196180)
 
@@ -131,7 +131,15 @@ In these regulations, unless the context otherwise requires,—
 
 **scheduling fee** means the fee (if any) payable under item 17 of the [fees table](#DLM5196180) in respect of an application or proceeding
 
-**working day** has the meaning given in [HCR 1.3(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+**working day** has the meaning given in [HCR 1.3(1)](../2016/225-high-court-rules-2016.md#DLM6951106).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4 **appeal**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Regulation 4 **exempt application** paragraph (a): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Regulation 4 **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Prescribed fees
 
@@ -222,7 +230,7 @@ For the purposes of [section 194(1)(c)](../../../act/public/2007/91-property-law
   - (i) 45 working days before the scheduled hearing date; or
   - (ii) if the Registrar gives less than 45 working days' notice of the scheduled hearing date, the date specified by the Registrar.
 
-(4) In subclauses (1) to (3), **specified proceeding** means an interlocutory application, a bankruptcy proceeding, or a proceeding to which [Part 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (originating applications) or [Part 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (company liquidation) of the High Court Rules applies.
+(4) In subclauses (1) to (3), **specified proceeding** means an interlocutory application, a bankruptcy proceeding, or a proceeding to which [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) or [Part 31](../2016/225-high-court-rules-2016.md#DLM6952973) (company liquidation) of the High Court Rules applies.
 
 (5) If 2 or more proceedings are to be heard together, scheduling fees (if any) and hearing fees must be paid in respect of each proceeding unless the court otherwise directs.
 
@@ -501,14 +509,14 @@ The following regulations are revoked:
 | **Category** |  | **Item** | **Matter for which fee is payable** |  | **Fee ($)** |
 | --- | --- | --- | --- | --- | --- |
 | *Documents initiating proceedings (including appeals)* |  | 1 | Filing an exempt application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
-|  | 2 |  | Filing an application to put a company into liquidation to which [Part 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules applies |  | 540 |
-|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or<br>- (b) a proceeding to which [Part 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (applications in equity and under statutes), [Part 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (originating applications) (other than an application for habeas corpus), or [Part 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
+|  | 2 |  | Filing an application to put a company into liquidation to which [Part 31](../2016/225-high-court-rules-2016.md#DLM6952973) of the High Court Rules applies |  | 540 |
+|  | 3 |  | Filing an initiating document (as defined in [regulation 4](#DLM5196107)) that commences—<br>- (a) an application for review under [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972; or<br>- (b) a proceeding to which [Part 18](../2016/225-high-court-rules-2016.md#DLM6952370) (applications in equity and under statutes), [Part 19](../2016/225-high-court-rules-2016.md#DLM6952397) (originating applications) (other than an application for habeas corpus), or [Part 30](../2016/225-high-court-rules-2016.md#DLM6952967) (judicial review), but no other Part, of the High Court Rules applies; or<br>- (c) an appeal or cross-appeal to the court under any enactment |  | 540 |
 |  | 4 |  | Filing any other initiating document (as defined in [regulation 4](#DLM5196107)), unless a different filing fee is prescribed for that document elsewhere in the fees table |  | 1,350 |
 |  | 5 |  | Filing a statement of claim between defendants |  | 110 |
 |  | 6 |  | Filing an amended statement of claim |  | 110 |
 |  |  |  |  |  |  |
 | *Interlocutory applications* |  | 7 | Filing an exempt interlocutory application (as defined in [regulation 4](#DLM5196107)) |  | no fee |
-|  | 8 |  | Filing an application on notice for summary judgment ([HCR 12.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | no fee |
+|  | 8 |  | Filing an application on notice for summary judgment ([HCR 12.4](../2016/225-high-court-rules-2016.md#DLM6952073)) |  | no fee |
 |  | 9 |  | Filing any other interlocutory application (unless a different filing fee is prescribed for that application elsewhere in the fees table—*see* items 35(b), 64A, and 64B) as follows: |  |  |
 |  |  |  | - (a) application without notice |  | 200 |
 |  |  |  | - (b) application on notice relating to a proceeding to which item 2, 3, 46, or 48 applies |  | 200 |
@@ -526,7 +534,7 @@ The following regulations are revoked:
 |  |  |  | - (a) in the case of a notice of opposition against an exempt application or an exempt interlocutory application |  | no fee |
 |  |  |  | - (b) in the case of a notice of opposition against an interlocutory application for summary judgment |  | 110 |
 |  |  |  | - (c) in any other case (unless a different filing fee is prescribed for that notice of opposition elsewhere in the fees table—*see* item 49) |  | 110 |
-|  |  | 15 | Filing an appearance ([HCR 5.49](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [5.50](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [5.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 110 |
+|  |  | 15 | Filing an appearance ([HCR 5.49](../2016/225-high-court-rules-2016.md#DLM6951468), [5.50](../2016/225-high-court-rules-2016.md#DLM6951471), [5.51](../2016/225-high-court-rules-2016.md#DLM6951472)) |  | 110 |
 |  |  | 16 | Filing a third or subsequent party notice |  | 110 |
 |  |  |  |  |  |  |
 | *Scheduling* |  | 17 | For scheduling the hearing date for an application or proceeding,— |  |  |
@@ -541,43 +549,43 @@ The following regulations are revoked:
 |  |  |  |  |  |  |
 | *Judicial settlement conferences* |  | 21 | Judicial settlement conference |  | 640 |
 |  |  |  |  |  |  |
-| *Enforcing judgments* |  | 22 | Issuing an order for examination ([HCR 17.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 400 |
-|  | 23 |  | Issuing an order that money owing under a judgment be paid by instalments ([HCR 17.17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 200 |
-|  | 24 |  | Issuing an attachment order ([HCR 17.33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 200 |
-|  |  | 25 | Issuing a charging order with leave ([HCR 17.41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 200 |
-|  |  | 26 | Issuing a charging order without leave ([HCR 17.42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 200 |
-|  |  | 27 | Issuing a sale order ([HCR 17.63](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
+| *Enforcing judgments* |  | 22 | Issuing an order for examination ([HCR 17.12](../2016/225-high-court-rules-2016.md#DLM6952265)) |  | 400 |
+|  | 23 |  | Issuing an order that money owing under a judgment be paid by instalments ([HCR 17.17](../2016/225-high-court-rules-2016.md#DLM6952270)) |  | 200 |
+|  | 24 |  | Issuing an attachment order ([HCR 17.33](../2016/225-high-court-rules-2016.md#DLM6952296)) |  | 200 |
+|  |  | 25 | Issuing a charging order with leave ([HCR 17.41](../2016/225-high-court-rules-2016.md#DLM6952312)) |  | 200 |
+|  |  | 26 | Issuing a charging order without leave ([HCR 17.42](../2016/225-high-court-rules-2016.md#DLM6952313)) |  | 200 |
+|  |  | 27 | Issuing a sale order ([HCR 17.63](../2016/225-high-court-rules-2016.md#DLM6952337)) |  | 1,500 |
 |  |  | 28 | Selling property under a sale order |  | 500 |
 |  |  | 29 | Filing an application for an order protecting a secured party's interests |  | no fee |
-|  |  | 30 | Issuing a possession order ([HCR 17.81](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
-|  |  | 31 | Issuing a combined sale and possession order ([HCR 17.82](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
-|  |  | 32 | Issuing an arrest order (where a party does not comply with an original court order) ([HCR 17.84](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
-|  |  | 33 | Issuing a sequestration order ([HCR 17.87](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
-|  |  | 34 | Issuing an order to arrest and imprison an absconding debtor under section 55 of the Judicature Act 1908 ([HCR 17.88](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
+|  |  | 30 | Issuing a possession order ([HCR 17.81](../2016/225-high-court-rules-2016.md#DLM6952355)) |  | 1,500 |
+|  |  | 31 | Issuing a combined sale and possession order ([HCR 17.82](../2016/225-high-court-rules-2016.md#DLM6952356)) |  | 1,500 |
+|  |  | 32 | Issuing an arrest order (where a party does not comply with an original court order) ([HCR 17.84](../2016/225-high-court-rules-2016.md#DLM6952359)) |  | 1,500 |
+|  |  | 33 | Issuing a sequestration order ([HCR 17.87](../2016/225-high-court-rules-2016.md#DLM6952363)) |  | 1,500 |
+|  |  | 34 | Issuing an order to arrest and imprison an absconding debtor under section 55 of the Judicature Act 1908 ([HCR 17.88](../2016/225-high-court-rules-2016.md#DLM6952365)) |  | 1,500 |
 |  |  |  |  |  |  |
 | *Probate and administration* |  | 35 | Filing any of the following:<br>- (a) an application in common form for probate or letters of administration:<br>- (b) an application relating to a deceased person’s estate made prior or subsequent to a grant of administration:<br>- (c) an application for an order that is made under [section 14](../../../act/public/2007/36-wills-act-2007.md#DLM413522) or [31](../../../act/public/2007/36-wills-act-2007.md#DLM413543), or for the purpose of [section 18](../../../act/public/2007/36-wills-act-2007.md#DLM413528), of the Wills Act 2007 |  | 200 |
-|  |  | 36 | Sealing a grant of administration obtained by way of an application under [HCR 27.4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) or [27.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) |  | no fee |
-|  |  | 37 | Sealing an exemplification of administration ([HCR 27.33(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 50 |
-|  |  | 38 | Sealing a duplicate of a grant of administration ([HCR 27.33(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 50 |
-|  |  | 39 | Sealing and certifying a copy or photocopy of a grant of administration ([HCR 27.33(2)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 50 |
+|  |  | 36 | Sealing a grant of administration obtained by way of an application under [HCR 27.4](../2016/225-high-court-rules-2016.md#DLM6952857) or [27.6](../2016/225-high-court-rules-2016.md#DLM6952861) |  | no fee |
+|  |  | 37 | Sealing an exemplification of administration ([HCR 27.33(1)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 50 |
+|  |  | 38 | Sealing a duplicate of a grant of administration ([HCR 27.33(2)(a)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 50 |
+|  |  | 39 | Sealing and certifying a copy or photocopy of a grant of administration ([HCR 27.33(2)(b)](../2016/225-high-court-rules-2016.md#DLM6952899)) |  | 50 |
 |  |  | 40 | Issuing a certificate of administration under [section 18](../../../act/public/1969/52-administration-act-1969.md#DLM392821) of the Administration Act 1969 |  | 30 |
 |  |  | 41 | Resealing, under [section 71](../../../act/public/1969/52-administration-act-1969.md#DLM393093) of the Administration Act 1969, probate or letters of administration granted by an overseas court |  | 50 |
 |  |  | 42 | Filing an election to administer under [Part 6](../../../act/public/2001/100-public-trust-act-2001.md#DLM124015) of the Public Trust Act 2001, [Part 3](../../../act/public/1967/35-trustee-companies-act-1967.md#DLM381710) of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 30 |
 |  |  | 43 | Issuing a certified copy of an election to administer filed under Part 6 of the Public Trust Act 2001, Part 3 of the Trustee Companies Act 1967, or [section 12A](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282065) or [12B](../../../act/public/1953/95-maori-trustee-act-1953.md#DLM282072) of the Māori Trustee Act 1953 |  | 30 |
-|  |  | 44 | Searching or inspecting a document or a court file that relates to an application or action for a grant of administration under the [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md#DLM392629) or to a proceeding for the recall of any such grant ([HCR 3.7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)),— |  |  |
+|  |  | 44 | Searching or inspecting a document or a court file that relates to an application or action for a grant of administration under the [Administration Act 1969](../../../act/public/1969/52-administration-act-1969.md#DLM392629) or to a proceeding for the recall of any such grant ([HCR 3.7(2)](../2016/225-high-court-rules-2016.md#DLM6951264)),— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 55 to search or inspect the formal court record in relation to the grant |  | no fee |
 |  |  |  | - (b) in any other case |  | 30 |
 |  |  |  | **Note**: On payment of a fee for this item, no further fee is payable for obtaining 1 or more copies of the document, or any document on the court file, as the case may be (*see* item 53(b)) |  |  |
 |  |  | 45 | Supplying a copy of a will,— |  |  |
 |  |  |  | - (a) if a fee has been paid under item 44 in respect of the will |  | no fee |
 |  |  |  | - (b) in any other case |  | 20 |
-| *Bankruptcy* |  | 46 | Filing a request for issue of a bankruptcy notice ([HCR 24.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 200 |
+| *Bankruptcy* |  | 46 | Filing a request for issue of a bankruptcy notice ([HCR 24.8](../2016/225-high-court-rules-2016.md#DLM6952642)) |  | 200 |
 |  |  | 47 | *\[Revoked\]* |  |  |
-|  |  | 48 | Filing a creditor’s application for adjudication ([HCR 24.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 500 |
-|  |  | 49 | Filing a notice of opposition to application for adjudication ([HCR 24.18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 110 |
+|  |  | 48 | Filing a creditor’s application for adjudication ([HCR 24.11](../2016/225-high-court-rules-2016.md#DLM6952650)) |  | 500 |
+|  |  | 49 | Filing a notice of opposition to application for adjudication ([HCR 24.18](../2016/225-high-court-rules-2016.md#DLM6952658)) |  | 110 |
 |  |  | 50 | Sealing an order for bankruptcy |  | 50 |
 |  |  |  |  |  |  |
-| *Administrative fees* |  | 51 | Sealing the original copy of any judgment ([HCR 11.11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)), order (other than an order to which item 60 applies), or letter of request ([HCR 9.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 50 |
+| *Administrative fees* |  | 51 | Sealing the original copy of any judgment ([HCR 11.11](../2016/225-high-court-rules-2016.md#DLM6952047)), order (other than an order to which item 60 applies), or letter of request ([HCR 9.26](../2016/225-high-court-rules-2016.md#DLM6951879)) |  | 50 |
 |  | 52 |  | Issuing a certified copy of— |  |  |
 |  |  |  | - (a) any document that is part of the formal court record or on the court file |  | 50 |
 |  |  |  | - (b) any Registrar’s certificate |  | 50 |
@@ -592,11 +600,11 @@ The following regulations are revoked:
 |  |  |  | - (a) for the first copy that is provided to a party to the proceeding or that party's counsel |  | no fee |
 |  |  |  | - (b) where paragraph (a) does not apply |  | 30 |
 |  |  |  |  |  |  |
-| *Searching and accessing court records* |  | 55 | Searching or inspecting the formal court record ([HCR 3.7(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md),— |  |  |
+| *Searching and accessing court records* |  | 55 | Searching or inspecting the formal court record ([HCR 3.7(1)](../2016/225-high-court-rules-2016.md#DLM6951264),— |  |  |
 |  |  |  | - (a) for the first name or case searched |  | 30 |
 |  |  |  | - (b) for each additional name or case searched |  | 5 |
 |  |  | 56 | Requesting access to a document or court file as follows: |  |  |
-|  |  |  | - (a) if the request is made by a party to a proceeding or that party's counsel ([HCR 3.8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) in respect of a document or court file relating to the proceeding |  | no fee |
+|  |  |  | - (a) if the request is made by a party to a proceeding or that party's counsel ([HCR 3.8](../2016/225-high-court-rules-2016.md#DLM6951266)) in respect of a document or court file relating to the proceeding |  | no fee |
 |  |  |  | - (b) if a fee has been paid under item 55(a) in respect of the court file or the formal court record |  | no fee |
 |  |  |  | - (c) in any other case |  | 30 |
 |  |  |  |  |  |  |
@@ -620,9 +628,9 @@ The following regulations are revoked:
 |  |  |  |  |  |  |
 | *Mortgagee sales under [Property Law Act 2007](../../../act/public/2007/91-property-law-act-2007.md#DLM968961)* |  | 67 | Application for Registrar to conduct a sale for a vendor mortgagee under [section 187](../../../act/public/2007/91-property-law-act-2007.md#DLM969371) of the Property Law Act 2007<br>**Note**: For the minimum and maximum commission that is payable, if the land is sold, by the vendor mortgagee to the Registrar under [section 194(1)(c)](../../../act/public/2007/91-property-law-act-2007.md#DLM969379) of that Act, *see* [regulation 8](#DLM5196148) |  | 1,500 |
 |  |  |  |  |  |  |
-| *Admiralty* |  | 68 | Filing an application for the issue of a warrant of arrest (of property) ([HCR 25.34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 1,500 |
-|  |  | 69 | Filing a request for a commission for the appraisement and sale of any property ([HCR 25.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 2,000 |
-|  |  | 70 | Selling property under a commission for sale ([HCR 25.51](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)) |  | 500 |
+| *Admiralty* |  | 68 | Filing an application for the issue of a warrant of arrest (of property) ([HCR 25.34](../2016/225-high-court-rules-2016.md#DLM6952770)) |  | 1,500 |
+|  |  | 69 | Filing a request for a commission for the appraisement and sale of any property ([HCR 25.51](../2016/225-high-court-rules-2016.md#DLM6952789)) |  | 2,000 |
+|  |  | 70 | Selling property under a commission for sale ([HCR 25.51](../2016/225-high-court-rules-2016.md#DLM6952789)) |  | 500 |
 
 <details><summary>Amendment history</summary>
 
@@ -659,6 +667,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Veterans’ Support Act 2014 (2014 No 56): [section 278](../../../act/public/2014/56-veterans-support-act-2014.md#DLM5546587)
 
