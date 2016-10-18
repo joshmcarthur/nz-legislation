@@ -10,9 +10,9 @@ gazetted: "2008-10-09"
 
 # Constituency Election Petition Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/383/en/2013-02-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/383-constituency-election-petition-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/383/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 February 2013
+**Version as at:** 18 October 2016
 
 Anand Satyanand, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 6th day of October 2008
 
 Present:<br>His Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These rules are administered by the Ministry of Justice.
 
@@ -56,7 +56,7 @@ In these rules, unless the context otherwise requires,—
 
 **court** means the High Court
 
-**High Court Rules** means the High Court Rules in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as substituted by section 8(1) of the Judicature (High Court Rules) Amendment Act 2008)
+**High Court Rules** means the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800)
 
 **petition** means an election petition presented or allowed to be heard under [section 229](../../../act/public/1993/87-electoral-act-1993.md#DLM310428) of the Act
 
@@ -67,6 +67,12 @@ In these rules, unless the context otherwise requires,—
 **working days** has the same meaning as in the High Court Rules.
 
 1908 No 89 Schedule 2 [r 796](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (SR 1998/325)
+
+<details><summary>Amendment history</summary>
+
+- Rule 3 **High Court Rules**: replaced, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM1647222"></a>
 
@@ -82,20 +88,20 @@ These rules apply to the determination of a petition under [sections 230](../../
 
 (1) The following rules of the High Court Rules do not apply:
 
-- (a) [rule 1.10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (how security to be given):
-- (b) [rules 4.46](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) to 4.54 (change of parties by death, etc):
-- (c) [rule 5.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (proper registry of the court):
-- (d) [rule 5.22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (notice of proceeding to be filed with statement of claim):
-- (e) [rule 5.23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (requirements as to notice of proceeding):
-- (f) [rule 5.25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (proceeding commenced by filing statement of claim):
-- (g) [rule 5.45](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (power to make order for security for costs):
-- (h) [rule 5.47](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (filing and service of statement of defence):
-- (i) [rule 5.48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (requirements of a statement of defence):
-- (j) [rules 7.6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), [7.13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), and [7.16](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) (allocation of key dates, etc):
-- (k) [rule 10.1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (place of trial):
-- (l) [rule 10.3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (method of trial):
-- (m) [Part 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (summary judgment procedure):
-- (n) [Part 15 subpart 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2008/90-judicature-high-court-rules-amendment-act-2008.md) (discontinuance).
+- (a) [rule 1.10](../2016/225-high-court-rules-2016.md#DLM6951202) (how security to be given):
+- (b) [rules 4.46 to 4.54](../2016/225-high-court-rules-2016.md#DLM6951361) (change of parties by death, etc):
+- (c) [rule 5.1](../2016/225-high-court-rules-2016.md#DLM6951394) (proper registry of the court):
+- (d) [rule 5.22](../2016/225-high-court-rules-2016.md#DLM6951423) (notice of proceeding to be filed with statement of claim):
+- (e) [rule 5.23](../2016/225-high-court-rules-2016.md#DLM6951424) (requirements as to notice of proceeding):
+- (f) [rule 5.25](../2016/225-high-court-rules-2016.md#DLM6951428) (proceeding commenced by filing statement of claim):
+- (g) [rule 5.45](../2016/225-high-court-rules-2016.md#DLM6951460) (power to make order for security for costs):
+- (h) [rule 5.47](../2016/225-high-court-rules-2016.md#DLM6951465) (filing and service of statement of defence):
+- (i) [rule 5.48](../2016/225-high-court-rules-2016.md#DLM6951467) (requirements of a statement of defence):
+- (j) [rules 7.6](../2016/225-high-court-rules-2016.md#DLM6951600), [7.7](../2016/225-high-court-rules-2016.md#DLM6951602), [7.12](../2016/225-high-court-rules-2016.md#DLM6951612), [7.13](../2016/225-high-court-rules-2016.md#DLM6951614), and [7.16](../2016/225-high-court-rules-2016.md#DLM6951621) (allocation of key dates, etc):
+- (k) [rule 10.1](../2016/225-high-court-rules-2016.md#DLM6951978) (place of trial):
+- (l) [rule 10.3](../2016/225-high-court-rules-2016.md#DLM6951982) (method of trial):
+- (m) [Part 12](../2016/225-high-court-rules-2016.md#DLM6952068) (summary judgment procedure):
+- (n) Part 15 [subpart 4](../2016/225-high-court-rules-2016.md#DLM6952177) (discontinuance).
 
 (2) The High Court Rules, other than the rules listed in subclause (1), and the general practice of the court apply unless they are modified by or inconsistent with the Act or these rules.
 
@@ -667,54 +673,27 @@ Signature:
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 9 October 2008.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Constituency Election Petition Rules 2008. The reprint incorporates all the amendments to the rules as at 4 February 2013, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Constituency Election Petition Rules 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Constituency Election Petition Amendment Rules 2012](../2012/403-constituency-election-petition-amendment-rules-2012.md#DLM4895642) (SR 2012/403)
 
