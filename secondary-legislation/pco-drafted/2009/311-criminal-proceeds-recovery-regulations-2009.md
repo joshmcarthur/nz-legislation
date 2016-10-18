@@ -10,9 +10,9 @@ gazetted: "2009-10-22"
 
 # Criminal Proceeds (Recovery) Regulations 2009
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/311/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2009/311-criminal-proceeds-recovery-regulations-2009.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2009/311/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2016
+**Version as at:** 18 October 2016
 
 Anand Satyanand, Governor-General
 
@@ -337,7 +337,7 @@ and
   - (c) there is a risk of the proposed restrained property being destroyed, disposed of, altered, or concealed if notice were given to any or all of the persons who, to the applicant's knowledge, have an interest in the proposed restrained property (including, if applicable, the respondent).
 - (4) The application is made in reliance on [sections 22](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451133) and \[*specify section 24 or 25 or both*\] of the Criminal Proceeds (Recovery) Act 2009 \[*and specify any other enactment, principle of law, or judicial decision relied on*\].
 
-As required by rule 19.10(1)(e) of the High Court Rules/[rule 20.17(e)](../2014/179-district-courts-rules-2014.md#DLM4909103) of the District Courts Rules 2014\*, I certify that this application complies with the rules.
+As required by [rule 19.10(1)(e)](../2016/225-high-court-rules-2016.md#DLM6952420) of the High Court Rules 2016/[rule 20.17(e)](../2014/179-district-courts-rules-2014.md#DLM4909103) of the District Courts Rules 2014\*, I certify that this application complies with the rules.
 
 |  |
 | --- |
@@ -355,6 +355,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 2: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Schedule form 2: amended, on 1 July 2014, by [regulation 4](../2014/159-criminal-proceeds-recovery-amendment-regulations-2014.md#DLM5955613) of the Criminal Proceeds (Recovery) Amendment Regulations 2014 (LI 2014/159).
 
 </details>
@@ -469,7 +470,7 @@ and
 
 - (4) The application is made in reliance on sections 22 and [26](../../../act/public/2009/8-criminal-proceeds-recovery-act-2009.md#DLM1451141) of the Criminal Proceeds (Recovery) Act 2009 \[*and specify any particular provision of any other enactment, principle of law, or judicial decision relied on*\].
 
-As required by rule 19.10(1)(e) of the High Court Rules/[rule 20.17(e)](../2014/179-district-courts-rules-2014.md#DLM4909103) of the District Courts Rules 2014\*, I certify that this application complies with the rules.
+As required by [rule 19.10(1)(e)](../2016/225-high-court-rules-2016.md#DLM6952420) of the High Court Rules 2016/[rule 20.17(e)](../2014/179-district-courts-rules-2014.md#DLM4909103) of the District Courts Rules 2014\*, I certify that this application complies with the rules.
 
 |  |
 | --- |
@@ -487,6 +488,7 @@ Signature:
 
 <details><summary>Amendment history</summary>
 
+- Schedule form 4: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Schedule form 4: amended, on 1 July 2014, by [regulation 5](../2014/159-criminal-proceeds-recovery-amendment-regulations-2014.md#DLM5955614) of the Criminal Proceeds (Recovery) Amendment Regulations 2014 (LI 2014/159).
 
 </details>
@@ -1936,6 +1938,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Criminal Proceeds (Recovery) Amendment Regulations 2016](../2016/36-criminal-proceeds-recovery-amendment-regulations-2016.md#DLM6735606) (LI 2016/36)
 
