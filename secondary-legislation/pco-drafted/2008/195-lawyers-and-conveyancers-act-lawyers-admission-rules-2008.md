@@ -10,7 +10,9 @@ gazetted: "2008-07-03"
 
 # Lawyers and Conveyancers Act (Lawyers: Admission) Rules 2008
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/195-lawyers-and-conveyancers-act-lawyers-admission-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/195-lawyers-and-conveyancers-act-lawyers-admission-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/195-lawyers-and-conveyancers-act-lawyers-admission-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/195/en/2008-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2008/195-lawyers-and-conveyancers-act-lawyers-admission-rules-2008.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2008/195-lawyers-and-conveyancers-act-lawyers-admission-rules-2008.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2008/195-lawyers-and-conveyancers-act-lawyers-admission-rules-2008.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2008/195/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,12 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 30th day of June 2008
 
 Present:<br>Her Excellency the Administrator of the Government in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
 
 Pursuant to [section 54](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365773) of the Lawyers and Conveyancers Act 2006 and [section 51C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and with the concurrence of the Right Honourable the Chief Justice and at least 2 other members of the Rules Committee (of whom at least 1 was a Judge of the High Court), makes the following rules.
 
@@ -58,7 +66,7 @@ These rules come into force on 1 August 2008.
 
 **certificate of completion** means a document, issued by the NZCLE and signed by the chief executive of the NZCLE or his or her delegate (as described in [section 50(2)](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365769) of the Act), that is evidence that the holder has all the qualifications for admission that are prescribed or required by the NZCLE
 
-**High Court Rules** means the High Court Rules set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
+**High Court Rules** means the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800)
 
 **Law Society** means the New Zealand Law Society continued by [section 63](../../../act/public/2006/1-lawyers-and-conveyancers-act-2006.md#DLM365784) of the Act
 
@@ -69,6 +77,12 @@ These rules come into force on 1 August 2008.
 (2) A reference to a numbered form is a reference to that form as set out in the [Schedule](#DLM1386734).
 
 (3) Any term that is defined in the Act and used, but not defined, in these rules has the meaning given in the Act.
+
+<details><summary>Amendment history</summary>
+
+- Rule 4(1) **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM1386724"></a>
 
@@ -240,13 +254,19 @@ I, \[*full name and address of counsel moving admission*\], apply for \[*full na
 | --- |
 | \*Select one. |
 
-I certify that this application complies with the High Court Rules and the Lawyers and Conveyancers Act (Lawyers: Admission) Rules 2008.
+I certify that this application complies with the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) and the Lawyers and Conveyancers Act (Lawyers: Admission) Rules 2008.
 
 <a id="DLM1386742"></a>
 
 ###### Date:
 
 Signature of counsel moving admission:
+
+<details><summary>Amendment history</summary>
+
+- Schedule form LA 1: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM1386743"></a>
 
@@ -489,18 +509,24 @@ Sealed: \[*date*\]
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM1386775"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 1 August 2008, set out the rules and associated forms relating to admission as a barrister and solicitor of the High Court under the Lawyers and Conveyancers Act 2006.
-
-The rules include transitional rules so that candidates who have applied for admission under the Law Practitioners Act 1982 may rely on their applications for the purpose of admission under the Lawyers and Conveyancers Act 2006.
-
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 3 July 2008.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Lawyers and Conveyancers Act (Lawyers: Admission) Rules 2008 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
