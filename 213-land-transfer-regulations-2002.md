@@ -10,9 +10,9 @@ gazetted: "2002-07-25"
 
 # Land Transfer Regulations 2002
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2011-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2002/213-land-transfer-regulations-2002.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2002/213/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2011
+**Version as at:** 18 October 2016
 
 Silvia Cartwright, Governor-General
 
@@ -22,9 +22,9 @@ At Wellington this 23rd day of July 2002
 
 Present:<br>Her Excellency the Governor-General in Council
 
-Changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in this reprint.
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
-A general outline of these changes is set out in the notes at the end of this reprint, together with other explanatory material about this reprint.
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
 These regulations are administered by Land Information New Zealand.
 
@@ -862,7 +862,7 @@ The following table describes, for the purposes of [regulation 4(2)(a)](#DLM1380
 | - (a) discharge of mortgage (includes discharge of encumbrance) | [Section 111](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of Act |
 | - (b) discharge of family benefit charge | [Section 14(3) or (4)](../../../act/public/1964/32-family-benefits-home-ownership-act-1964.md#DLM351983), Family Benefits (Home Ownership) Act 1964 |
 | - (c) discharge of charging order | [Rule 599](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1992/109-district-courts-rules-1992.md), District Courts Rules 1992 |
-|  | [Rule 577](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), High Court Rules |
+|  | [Rule 17.51](../2016/225-high-court-rules-2016.md#DLM6952323), High Court Rules 2016 |
 |  | [Section 184](../../../act/public/1991/142-child-support-act-1991.md#DLM257033), Child Support Act 1991 |
 |  | Section 101, Domestic Proceedings Act 1968 |
 |  | [Section 118](../../../act/public/1980/94-family-proceedings-act-1980.md#DLM41281), Family Proceedings Act 1980 |
@@ -922,6 +922,12 @@ The following table describes, for the purposes of [regulation 4(2)(a)](#DLM1380
 | Easement for access strip | Made under [section 237B](../../../act/public/1991/69-resource-management-act-1991.md#DLM237280), Resource Management Act 1991 |
 | Covenant against transfer, lease, or other disposition | Made under [section 240](../../../act/public/1991/69-resource-management-act-1991.md#DLM237606), Resource Management Act 1991 |
 
+<details><summary>Amendment history</summary>
+
+- Schedule 1 Part 1: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM1640414"></a>
 
 ## Part 2 Restrictions on electronic instruments
@@ -950,10 +956,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -965,11 +971,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Application** |
 
 |  |
 | --- |
 | **The applicant applies** to the Registrar **to remove** the easement(s) and/or *profit(s) à prendre* scheduled below by making an entry on the register that the easement(s) and/or *profit(s) à prendre* is/are determined, extinguished, or redundant on the grounds set out in the statutory declaration in Annexure Schedule 1. |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -977,10 +991,14 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Purpose<br>(nature and extent) | Shown/document<br>number | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or*<br>in gross) |
-|  |  |  |  |
-|  |  |  |  |
-| \_\_\_\_<br>\_\_\_\_ |  |  |  |
+| Purpose<br>(nature and extent) | Shown/document<br>number | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or* in gross)<br> |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -988,10 +1006,14 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-| Full name | Full postal address |
-|  |  |
-|  |  |
-| \_\_\_\_<br>\_\_\_\_ |  |
+| Full name | <br>Full postal address |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -999,11 +1021,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Applicant |
 
 ###### Annexure Schedule 1
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |  |
 | --- | --- | --- |
@@ -1020,29 +1050,29 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |  |  |  |
 | --- | --- | --- | --- | --- |
-|  |  |  |  |  |
-| **I \_\_\_\_ solemnly and sincerely declare that:** |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
+| **I \_\_\_\_  solemnly and sincerely declare that:** |  |  |  |  |
 | 1 | I am the \[owner of the \[dominant\] \[servient\] tenement(s)\] \[grantee in gross\] referred to in the attached application. |  |  |  |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 | 2 | The \[easement(s)\] \[*profit(s) à prendre*\] referred to in the Schedule of easements and *profits à prendre* in the application \[is\] \[are\] determined, extinguished, or redundant due to the— |  |  |  |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 |  | \[separation of \[part of\] the dominant tenement from the servient tenement caused by: |  |  |  |
 |  |  | \[the subdivision shown on\*<br>\[\*\* |  | \]<br>\] |
-|  |  |  |  |  |
+|  | \_\_\_\_ |  |  |  |
 |  | \[effluxion of time\*\*\* |  |  | \] |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 |  | \[merger of\*\*\*\* |  |  | \] |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 |  | and the \[easement(s) \[*profit(s) à prendre*\] no longer \[serve(s) the dominant tenement\] \[benefit(s) the grantee in gross\]. |  |  |  |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 | 3 | Addresses for service of notice are complete and accurate to the best of my knowledge and belief. |  |  |  |
-|  |  |  |  |  |
+| \_\_\_\_ |  |  |  |  |
 | **AND I make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |  |  |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 | **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  |  | )<br>)<br>) |  |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 | **A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |  |  |
-|  |  |  |  |  |
+|  |  | \_\_\_\_ |  |  |
 
 |  |  |
 | --- | --- |
@@ -1059,10 +1089,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -1072,6 +1102,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Transferor** | *Surname(s) must be underlined*. |
@@ -1079,6 +1113,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1098,6 +1136,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Operative clause** |
 
 |  |
@@ -1106,31 +1148,33 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| \_\_\_\_ |
 
 |  |
 | --- |
-| **Attestation**  \_\_\_\_ *If the transferee or grantee is to execute this transfer, include the attestation in an Annexure Schedule.* |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
+|  |  |
+| --- | --- |
+| **Attestation** | *If the transferee or grantee is to execute this transfer, include the attestation in an Annexure Schedule.* |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Transferor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Transferor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]**<br> **of Transferor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1138,8 +1182,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Transferee |
 
 <a id="DLM138513"></a>
@@ -1150,10 +1198,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -1162,6 +1210,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1173,6 +1225,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Grant\* of easement or profit à prendre or creation or covenant** |
 
 |  |
@@ -1181,11 +1237,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |
 | --- |
@@ -1194,32 +1250,34 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Grantor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Grantor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Grantor** |  |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Grantee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
+|  | \_\_\_\_ |
 | **Signature \[common seal\]**<br>**of Grantee** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1227,9 +1285,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Grantee |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1237,9 +1303,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
 | Easement instrument | Dated | Page 2 of  \_\_\_\_  pages |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1247,10 +1321,14 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Purpose<br>(nature and extent)<br>of easement, *profit*,<br>or covenant | Shown (plan<br>reference) | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or*<br>in gross) |
-|  |  |  |  |
-|  |  |  |  |
-| \_\_\_\_<br>\_\_\_\_ |  |  |  |
+| Purpose<br>(nature and extent)<br>of easement, *profit*, <br>or covenant | Shown (plan<br>reference) | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or* in gross)<br><br> |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1262,11 +1340,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Covenant provisions**<br>*Delete phrases in \[ \] and insert memorandum number as required*.<br>*Continue in additional Annexure Schedule if required.* |
 
 |  |
 | --- |
 | The provisions applying to the specified convenants are those set out in:<br>\_\_\_\_<br>\[Memorandum number  \_\_\_\_ , registered under [section 155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952\].<br>\_\_\_\_<br>\[Annexure Schedule 2\]. |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1280,10 +1366,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -1292,6 +1378,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1303,7 +1393,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-| **Surrender\* of easement, profit à prendre, or covenant** |
+| \_\_\_\_ |
+
+|  |
+| --- |
+| **Surrender\* of easement, profit à prendre or covenant** |
 
 |  |
 | --- |
@@ -1311,11 +1405,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1324,32 +1422,34 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Grantee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Grantee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Grantee** |  |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Grantor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Grantor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Grantor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1357,9 +1457,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Grantor |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1367,9 +1475,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Easement surrender<br>instrument | Dated | Page 2 of  \_\_\_\_  pages |
+| Easement surrender instrument | Dated | Page 2 of  \_\_\_\_  pages |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1377,28 +1493,32 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Nature of easement,<br> *profit*, or covenant | Unique identifier<br>(Document number) | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or*<br>in gross) |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Nature of easement, <br>*profit*, or covenant | Unique identifier<br>(Document number) | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or* in gross) |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1412,10 +1532,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -1424,6 +1544,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1435,7 +1559,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-| **Variation\* of easement, profit à prendre, or covenant** |
+| \_\_\_\_ |
+
+|  |
+| --- |
+| **Variation\* of easement, profit à prendre or covenant** |
 
 |  |
 | --- |
@@ -1443,11 +1571,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |
 | --- |
@@ -1456,32 +1584,34 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Grantor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Grantor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Grantor** |  |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Grantee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Grantee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Grantee** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1489,9 +1619,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Grantor |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1499,9 +1637,13 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Easement variation<br>instrument | Dated | Page 2 of  \_\_\_\_  pages |
+| Easement variation instrument | Dated | Page 2 of  \_\_\_\_  pages |
 
 |  |  |
 | --- | --- |
@@ -1509,22 +1651,45 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |  |  |
 | --- | --- | --- | --- |
-| Nature of easement,<br> *profit*, or covenant | Unique identifier<br>(Document number) | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or*<br>in gross) |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
-|  |  |  |  |
+| Nature of easement, <br>*profit*, or covenant | Unique identifier<br>(Document number) | Servient tenement<br>(Identifier/CT) | Dominant tenement<br>(Identifier/CT *or* in gross) |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+| \_\_\_\_ |  |  |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
 | **Variation of terms, convenant, or conditions** | *Continue in additional Annexure Schedule if required.* |
+
+|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1538,10 +1703,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -1551,6 +1716,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Mortgagor** | *Surname(s) must be underlined*. |
@@ -1558,6 +1727,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1569,6 +1742,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Estate or interest to be mortgaged**  \_\_\_\_  *Insert, eg, fee simple, leasehold in lease number, etc.* |
 
 |  |
@@ -1577,11 +1754,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Mortgage memorandum number** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1593,6 +1778,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Operative clause** |
 
 |  |
@@ -1601,11 +1790,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1614,17 +1807,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1632,8 +1828,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Mortgagee |
 
 <a id="DLM138528"></a>
@@ -1644,22 +1844,34 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
-| **Unique identifier(s)**<br>**or C/T(s)** | All/part | \_\_\_\_<br>Area/description of part or stratum |
+| **Unique identifier(s)**<br>**or C/T(s)** | All/part | Area/description of part or stratum |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Mortgagor** | *Surname(s) must be underlined*. |
+
+|  |
+| --- |
+| \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1679,11 +1891,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Mortgage memorandum number** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1696,6 +1916,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Operative clause** |
 
 |  |
@@ -1704,11 +1928,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1717,17 +1941,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1735,8 +1962,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Mortgagee |
 
 <a id="DLM138531"></a>
@@ -1747,10 +1978,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -1760,6 +1991,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Encumbrancer** | *Surname(s) must be underlined*. |
@@ -1767,6 +2002,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1778,11 +2017,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-| **Estate or interest to be encumbered** | *Insert, eg, fee simple; leasehold in lease number, etc.* |
+| **Estate or interest to be encumbered** | *Insert, eg, fee simple, leasehold in lease number, etc.* |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1800,6 +2043,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Operative clause** | *Delete words in \[ \], as appropriate*. |
@@ -1810,31 +2057,33 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
 | **Attestation** |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Encumbrancer** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Encumbrancer** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Encumbrancer** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1842,15 +2091,23 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Encumbrancee |
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Encumbrance<br>instrument | Dated | Page 2 of  \_\_\_\_  pages |
+| Encumbrance instrument | Dated | Page 2 of  \_\_\_\_  pages |
 
 |  |  |
 | --- | --- |
@@ -1858,7 +2115,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-| 1<br>2<br>3<br>4<br>5 | Length of term<br>Payment date(s)<br>Rate(s) of interest<br>Event(s) in which the sum, annuity, or rentcharge becomes payable<br>Event(s) in which the sum, annuity, or rentcharge ceases to be payable |
+| 1 | Length of term |
+| 2 | Payment date(s) |
+| 3 | Rate(s) of interest |
+| 4 | Event(s) in which the sum, annuity, or rentcharge becomes payable |
+| 5 | Event(s) in which the sum, annuity, or rentcharge ceases to be payable |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1866,21 +2131,21 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-|  |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_ |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
-| **Modification of statutory**<br>**provisions** | *Continue in additional Annexure Schedule(s) if required.* |
+| **Modification of statutory provisions** | *Continue in additional Annexure Schedule(s) if required.* |
 
 |  |
 | --- |
-|  |
-|  |
-|  |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1894,10 +2159,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -1907,6 +2172,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Mortgagor** | *Surname(s) must be underlined*. |
@@ -1914,6 +2183,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -1925,6 +2198,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Variation\* of mortgage** |
 
 |  |
@@ -1933,11 +2210,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1946,17 +2223,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1965,17 +2245,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagee** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -1983,8 +2266,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the \[Mortgagor\] \[Mortgagee\] |
 
 |  |
@@ -1993,9 +2280,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Mortgage<br>variation<br>instrument | Dated | Page 2 of  \_\_\_\_  pages |
+| Mortgage variation instrument | Dated | Page 2 of  \_\_\_\_  pages |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2014,12 +2309,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  | with effect from | **and/or** |
 | (c) | the term of the mortgage is **\[renewed\] \[extended\] \[reduced\]** to | **and/or** |
 | (d) | the covenants, conditions, or powers contained or implied in the mortgage **are varied** as follows: |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+|  | \_\_\_\_ |  |
+|  | \_\_\_\_ |  |
+|  | \_\_\_\_ |  |
+|  | \_\_\_\_ |  |
+|  | \_\_\_\_ |  |
+|  | \_\_\_\_ |  |
 
 <a id="DLM138539"></a>
 
@@ -2029,10 +2324,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -2044,6 +2339,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Variation\* of priority and/or terms** |
 
 |  |
@@ -2052,11 +2351,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2065,44 +2364,45 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagor** |  |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagee giving priority** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\] of Mortgagee giving priority** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagee giving priority** |  |
 |  | **Signed in my presence by the Mortgagee giving priority** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagee giving priority** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Mortgagee giving priority** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2110,8 +2410,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Mortgagee taking priority |
 
 |  |
@@ -2120,9 +2424,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Mortgage<br>priority<br>instrument | Dated | Page 2 of  \_\_\_\_  pages |
+| Mortgage priority instrument | Dated | Page 2 of  \_\_\_\_  pages |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2132,13 +2444,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- | --- | --- |
 | New ranking | Mortgage number | Mortgagee(s) |
 | **First** |  |  |
-|  |  |  |
+|  |  | \_\_\_\_ |
 | **Second** |  |  |
-|  |  |  |
+|  |  | \_\_\_\_ |
 | **Third** |  |  |
-|  |  |  |
+|  |  | \_\_\_\_ |
 | **Fourth** |  |  |
-|  |  |  |
+|  |  | \_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2147,11 +2463,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | Variations of the covenants, conditions, and powers implied by [Schedule 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952: |
+
 |  |
-|  |
-|  |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2165,10 +2480,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -2178,6 +2493,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Mortgagor** | *Surname(s) must be underlined*. |
@@ -2185,6 +2504,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2196,11 +2519,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Mortgage number** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2212,11 +2543,7 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |
 | --- |
@@ -2225,17 +2552,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Mortgagee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Mortgagee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]**<br> **of Mortgagee** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2243,8 +2573,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Mortgagor |
 
 <a id="DLM138546"></a>
@@ -2255,10 +2589,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -2268,6 +2602,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Lessor** | *Surname must be underlined*. |
@@ -2275,6 +2613,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2294,11 +2636,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Lease memorandum number** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2310,11 +2660,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Rental** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2326,11 +2684,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2339,27 +2697,34 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Lessor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Lessor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
-| **Signature \[common seal\]**<br>**of Lessor** |  |
+| --- | --- |
 |  | **Signed in my presence by the Lessee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-| **Signature \[common seal\]**<br>**of Lessee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]**<br> **of Lessee** |  |
 
 |  |
 | --- |
@@ -2367,8 +2732,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Lessee |
 
 |  |
@@ -2383,10 +2752,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -2396,6 +2765,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Lessor** | *Surname must be underlined*. |
@@ -2403,6 +2776,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2414,6 +2791,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Variation\* of lease** |
 
 |  |
@@ -2422,11 +2803,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2435,32 +2816,38 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Lessor** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Lessor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Lessor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Lessee** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_ <br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Lessee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Lessee** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2468,9 +2855,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Lessee |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2478,9 +2873,17 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Lease variation<br>instrument | Dated | Page 2 of  \_\_\_\_  pages |
+| Lease variation instrument | Dated | Page 2 of  \_\_\_\_  pages |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2496,7 +2899,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **All signing parties and either their witnesses or solicitors must sign or initial in this box.** |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2510,10 +2921,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -2523,6 +2934,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Lessor** | *Surname must be underlined*. |
@@ -2530,6 +2945,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2541,6 +2960,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Surrender of lease\*** |
 
 |  |
@@ -2549,11 +2972,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2562,32 +2985,38 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Lessee** |
-|  |  |
-|  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
+|  | \_\_\_\_ <br>*Signature of witness* |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Lessee** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Lessee** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the Lessor** |
-|  |  |
-|  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
+|  | \_\_\_\_ <br>*Signature of witness* |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature \[common seal\]**<br>**of Lessor** |  |
+|  | \_\_\_\_ |
+| **Signature \[common seal\]** <br>**of Lessor** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2595,8 +3024,12 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Lessor |
 
 |  |
@@ -2611,10 +3044,14 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |  |
 | --- | --- | --- |
@@ -2623,6 +3060,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2642,6 +3083,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Application** |
 
 |  |
@@ -2650,11 +3095,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2662,13 +3111,18 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| \[Solicitor for\] the Applicant |
+| \_\_\_\_ |
 
 |  |
 | --- |
-| Annexure Schedule 1 |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \[Solicitor for\] the Applicant |
+
+###### Annexure Schedule 1
+
+|  |
+| --- |
 | Application for transmission (survivorship) |
 
 |  |
@@ -2677,40 +3131,45 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | *Insert names, addresses, and details where indicated and delete phrases in \[ \] as required.* |
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| **I,**<br>of |  |  |
-|  |  |  |
-| **and I,**<br>of |  |  |
-|  |  |  |
-|  |  |  |
-| **solemnly and sincerely declare that:** |  |  |
-|  |  |  |
-| 1 | I am/we are the survivor(s) of |  |
-|  |  |  |
-|  | deceased, a certified copy of the entry of whose death in the Register of Deaths is annexed to this schedule and marked ‘A’. |  |
-|  |  |  |
-| 2 | The deceased and the person named as \* \_\_\_\_  in the certificate(s) of title or computer register(s) referred to in the attached application were one and the same person. |  |
-|  |  |  |
-| 3 | At the time of his/her death, the deceased and I/we were registered as the proprietors as joint tenants of the estate or interest claimed in the attached application, \[in our own right and free from all trusts and equities\].<br>\[subject only to \*\* \_\_\_\_ \]. |  |
-|  |  |  |
-| 4 | I/We truly believe myself/ourselves to be entitled to be registered as proprietor(s) of the estate or interest claimed in the attached application, by virtue or my/our survivorship of the deceased. |  |
-|  |  |  |
-|  |  |  |
-| **AND I/we make this declaration** conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |
-|  |  |  |
-|  |  |  |
-| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  | )<br>)<br>) |
-|  |  |  |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |
-|  |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  | \_\_\_\_ |  |
+| **I,**<br>of |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **and I,**<br>of |  |  |  |
+|  |  | \_\_\_\_ |  |
+|  |  | \_\_\_\_ |  |
+| **solemnly and sincerely declare that:** |  |  |  |
+|  |  | \_\_\_\_ |  |
+| 1 | I am/we are the survivor(s) of |  |  |
+|  |  | \_\_\_\_ |  |
+|  | deceased, a certified copy of the entry of whose death in the Register of Deaths is annexed to this schedule and marked ‘A’. |  |  |
+|  |  | \_\_\_\_ |  |
+| 2 | The deceased and the person named as \* \_\_\_\_  in the certificate(s) of title or computer register(s) referred to in the attached application were one and the same person. |  |  |
+|  |  | \_\_\_\_ |  |
+| 3 | At the time of his/her death, the deceased and I/we were registered as the proprietors as joint tenants of the estate or interest claimed in the attached application, \[in our own right and free from all trusts and equities\].<br>\[subject only to \*\* \_\_\_\_ \]. |  |  |
+|  | \_\_\_\_ |  |  |
+| 4 | I/We truly believe myself/ourselves to be entitled to be registered as proprietor(s) of the estate or interest claimed in the attached application, by virtue or my/our survivorship of the deceased. |  |  |
+| \_\_\_\_ |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **AND I/we make this declaration** conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |  |
+|  |  | \_\_\_\_ |  |
+|  |  | \_\_\_\_ |  |
+| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  |  | )<br>)<br>) |
+|  |  | \_\_\_\_ |  |
+| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |  |
+|  |  | \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
-| \*<br>\*\* | *Insert name of deceased proprietor shown on the register*<br>*State details of any trusts or equities* |
+| \* | *Insert name of deceased proprietor shown on the register* |
+| \*\* | *State details of any trusts or equities* |
 
 <a id="DLM138559"></a>
 
@@ -2720,10 +3179,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -2732,6 +3191,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2743,11 +3206,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Estate or interest claimed** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2759,11 +3230,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2771,13 +3246,18 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| \[Solicitor for\] the Applicant(s) |
+| \_\_\_\_ |
 
 |  |
 | --- |
-| Annexure Schedule 1 |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \[Solicitor for\] the Applicant(s) |
+
+###### Annexure Schedule 1
+
+|  |
+| --- |
 | Application for transmission<br>(personal representatives) |
 
 |  |
@@ -2788,37 +3268,38 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | *Insert names, addresses, and details where indicated and delete phrases in \[ \] as required* |
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| **I,**<br>of |  |  |
-|  |  |  |
-| **and I,**<br>of |  |  |
-|  |  |  |
-| **solemnly and sincerely declare that:** |  |  |
-|  |  |  |
-| 1 | I am/we are the executor(s) of the will/administrator(s) of the estate of |  |
-|  |  |  |
-|  | deceased, by virtue of Probate/Letters of Administration \[with Will annexed\] granted to me/us by the High Court of New Zealand on<br>under number<br>a certified copy of which is annexed to this schedule and marked ‘A’. |  |
-|  |  |  |
-| 2 | The deceased and the person named as \* \_\_\_\_  in the certificate(s) of title or computer register(s) referred to in the attached application were one and the same person. |  |
-|  |  |  |
-| 3 | At the time of his/her death, the deceased was the registered proprietor of the estate or interest claimed in the application<br>\[in his/her own right and free from all trusts and equities\].<br>\[subject only to \*\* \_\_\_\_ \]. |  |
-|  |  |  |
-| 4 | I/We truly believe myself/ourselves to be entitled to be registered as proprietor(s) of the state or interest claimed in the application. |  |
-|  |  |  |
-|  |  |  |
-| **AND I/we make this declaration** conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |
-|  |  |  |
-|  |  |  |
-| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  | )<br>)<br>) |
-|  |  |  |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |
-|  |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  |  |  |
+| **I,**<br>of |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **and I,**<br>of |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **solemnly and sincerely declare that:** |  |  |  |
+|  |  | \_\_\_\_ |  |
+| 1 | I am/we are the executor(s) of the will/administrator(s) of the estate of |  |  |
+|  |  | \_\_\_\_ |  |
+|  | deceased, by virtue of Probate/Letters of Administration \[with Will annexed\] granted to me/us by the High Court of New Zealand on<br>under number<br>a certified copy of which is annexed to this schedule and marked ‘A’. |  |  |
+|  |  | \_\_\_\_ |  |
+| 2 | The deceased and the person named as \* \_\_\_\_  in the certificate(s) of title or computer register(s) referred to in the attached application were one and the same person. |  |  |
+|  |  |  |  |
+| 3 | At the time of his/her death, the deceased was the registered proprietor of the estate or interest claimed in the application<br>\[in his/her own right and free from all trusts and equities\].<br>\[subject only to \*\* \_\_\_\_ \]. |  |  |
+|  | \_\_\_\_ |  |  |
+| 4 | I/We truly believe myself/ourselves to be entitled to be registered as proprietor(s) of the state or interest claimed in the application. |  |  |
+| \_\_\_\_ |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **AND I/we make this declaration** conscientiously believing the same to be true and by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |  |
+|  |  | \_\_\_\_ |  |
+|  |  | \_\_\_\_ |  |
+| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  |  | )<br>)<br>) |
+|  |  | \_\_\_\_ |  |
+| \_\_\_\_<br>\_\_\_\_<br>**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |  |
+|  |  | \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
-| \*<br>\*\* | *Insert name of deceased proprietor shown on the register*<br>*State details of any trusts or equities* |
+| \* | *Insert name of deceased proprietor shown on the register* |
+| \*\* | *State details of any trusts or equities* |
 
 <a id="DLM138562"></a>
 
@@ -2828,10 +3309,14 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2840,6 +3325,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -2851,11 +3340,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Estate or interest claimed and grounds for claim** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2867,6 +3364,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Address for service of Caveator** |
 
 |  |
@@ -2875,11 +3376,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |  |
 | --- | --- |
@@ -2888,17 +3389,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the \[Caveator\] \[Attorney\] \[Agent\]** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature(s) \[common seal\]**<br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+|  | \_\_\_\_ |
+| **Signature(s) \[common seal\]** <br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2912,10 +3416,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -2925,6 +3429,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Caveator** | *Surname(s) must be underlined*. |
@@ -2932,6 +3440,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2943,11 +3455,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Notice** |
 
 |  |
 | --- |
 | **Take notice that the Caveator forbids** the registration of any instrument, having the effect of charging or transferring, or otherwise affecting, the estate or interest protected by this caveat, **except as stated below**, until this caveat is withdrawn by the Caveator, removed by order of the High Court, or until the same has lapsed under the provisions of [sections 145](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) or [145A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md) of the Land Transfer Act 1952. The exceptions are:<br>\_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -2959,6 +3479,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Address for service of Registered Proprietor** |
 
 |  |
@@ -2967,11 +3491,7 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |  |
 | --- | --- |
@@ -2980,17 +3500,16 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the \[Caveator\] \[Attorney\] \[Agent\]** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature(s) \[common seal\]**<br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+|  | \_\_\_\_ |
+| **Signature(s) \[common seal\]** <br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
 
 <a id="DLM138568"></a>
 
@@ -3000,10 +3519,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -3015,11 +3534,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Caveat Number** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3028,6 +3555,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3039,11 +3570,15 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3052,17 +3587,20 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the \[Caveator\] \[Attorney\] \[Agent\]** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature(s) \[common seal\]**<br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+|  | \_\_\_\_ |
+| **Signature(s) \[common seal\]** <br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -3076,10 +3614,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |
 | --- |
@@ -3088,6 +3626,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3099,11 +3641,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Estate or interest claimed and grounds for claim** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -3115,6 +3665,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Address for service of Caveator** |
 
 |  |
@@ -3123,11 +3677,7 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |  |
 | --- | --- |
@@ -3136,17 +3686,16 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the \[Caveator\] \[Attorney\] \[Agent\]** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature(s) \[common seal\]**<br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+|  | \_\_\_\_ |
+| **Signature(s) \[common seal\]** <br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
 
 <a id="DLM138574"></a>
 
@@ -3156,10 +3705,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -3168,6 +3717,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3179,11 +3732,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Estate or interest claimed and grounds for claim** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -3195,6 +3756,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Address for service of Caveator** |
 
 |  |
@@ -3203,11 +3768,7 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |  |
 | --- | --- |
@@ -3216,17 +3777,16 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |
 | --- | --- |
 |  | **Signed in my presence by the \[Caveator\] \[Attorney\] \[Agent\]** |
-|  |  |
+|  | \_\_\_\_ |
 |  | \_\_\_\_<br>*Signature of witness* |
-|  |  |
+|  | \_\_\_\_ |
 |  | *Witness to complete in BLOCK letters (unless legibly printed)* |
-|  |  |
+|  | \_\_\_\_ |
 |  | **Witness name** |
 |  | **Occupation** |
 |  | **Address** |
-|  |  |
-|  |  |
-| **Signature(s) \[common seal\]**<br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
+|  | \_\_\_\_ |
+| **Signature(s) \[common seal\]** <br>**of \[Caveator\] \[Attorney\] \[Agent\]** |  |
 
 <a id="DLM138577"></a>
 
@@ -3236,10 +3796,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -3249,13 +3809,21 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
-| **Applicant and full address of applicant**<br> **for service of notices** | *Surname(s) must be underlined*. |
+| **Applicant and full address of applicant for service of notices** | *Surname(s) must be underlined*. |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3273,6 +3841,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Application** | *Insert \*the number of years and \*\*date when possession began.* |
@@ -3283,61 +3855,73 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| \_\_\_\_ |
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Applicant |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
 | **Particulars of possession** | *Continue in additional Annexure Schedule(s) if required.* |
 
-|  |  |
-| --- | --- |
-|  |  |
-| 1 | **Period of personal possession** \[*here state period and dates*\]. |
-|  |  |
-| 2 | **Periods of prior possession claimed** \[*here state also the identity and, where applicable, the relationship and date of death of the persons through or under whom the applicant claims, and the manner in which possession was acquired by the applicant and by the persons through or under whom the applicant claims*\]. |
-|  |  |
-| 3 | **Manner of occupation** \[*here state as fully as is known or can be ascertained the nature of the occupation of all persons concerned, eg, whether it has been continuous or broken, exclusive or divided, undisputed or by whom disputed, etc*\]. |
-|  |  |
-| 4 | **Is land fenced?** \[*here state all information available regarding the fences, eg, age, extent, by whom erected, etc*\]. |
-|  |  |
-| 5 | **Have any payments by way of rent or otherwise been made or claimed?** \[*here give full particulars as to amount, dates of payment, names of payees or claimants, reason for payments, etc*\]. |
-|  |  |
+|  |  |  |
+| --- | --- | --- |
+|  |  | \_\_\_\_ |
+| 1 | **Period of personal possession** \[*here state period and dates*\]. |  |
+|  |  | \_\_\_\_ |
+| 2 | **Periods of prior possession claimed** \[*here state also the identity and, where applicable, the relationship and date of death of the persons through or under whom the applicant claims, and the manner in which possession was acquired by the applicant and by the persons through or under whom the applicant claims*\]. |  |
+|  |  | \_\_\_\_ |
+| 3 | **Manner of occupation** \[*here state as fully as is known or can be ascertained the nature of the occupation of all persons concerned, eg, whether it has been continuous or broken, exclusive or divided, undisputed or by whom disputed, etc*\]. |  |
+|  | \_\_\_\_ |  |
+| 4 | **Is land fenced?** \[*here state all information available regarding the fences, eg, age, extent, by whom erected, etc*\]. |  |
+| \_\_\_\_ |  |  |
+| 5 | **Have any payments by way of rent or otherwise been made or claimed?** \[*here give full particulars as to amount, dates of payment, names of payees or claimants, reason for payments, etc*\]. |  |
+|  |  | \_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
 | **Evidence to support application** | *Give details of anything supporting claim, eg, documentary evidence, receipts for purchase money, payment of rates and other expenses, evidence of neighbours. Continue in additional Annexure Schedule(s) if required.* |
 
-|  |  |
-| --- | --- |
-|  |  |
-| **The following evidence** supporting the claim **accompanies** this Application: |  |
-|  |  |
-| 1 | **Purposes for which land has been used** \[*here cover the whole period if possible*\]. |
-|  |  |
-| 2 | **Improvements** \[*here state what improvements are on the land and whether they were effected before or since the commencement of the period of adverse possession*\]. |
-|  |  |
-| 3 | **Acknowledgement** \[*here state whether or not the applicant or any of the applicant's predecessors in possession or their agents ever acknowledge or acknowledged the title of the registered proprietor of the land and, if so, when and in what form*\]. |
-|  |  |
-| 4 | **Disability of registered proprietors (applicable only where period of possession is less than 30 years)** \[*here state any knowledge or evidence available to establish that the registered proprietor of every estate or interest in the land is not suffering under any disability of infancy or unsoundness of mind*\]. |
-|  |  |
-| 5 | **Statutory Declarations** \[*attach as Annexure Schedules statutory declaration(s) of person(s) of good repute, having long-standing knowledge of the land*\]. |
-|  |  |
+|  |  |  |
+| --- | --- | --- |
+|  |  | \_\_\_\_ |
+| **The following evidence** supporting the claim **accompanies** this Application: |  |  |
+|  |  |  |
+| 1 | **Purposes for which land has been used** \[*here cover the whole period if possible*\]. |  |
+|  |  |  |
+| 2 | **Improvements** \[*here state what improvements are on the land and whether they were effected before or since the commencement of the period of adverse possession*\]. |  |
+|  |  | \_\_\_\_ |
+| 3 | **Acknowledgement** \[*here state whether or not the applicant or any of the applicant's predecessors in possession or their agents ever acknowledge or acknowledged the title of the registered proprietor of the land and, if so, when and in what form*\]. |  |
+|  |  |  |
+| 4 | **Disability of registered proprietors (applicable only where period of possession is less than 30 years)** \[*here state any knowledge or evidence available to establish that the registered proprietor of every estate or interest in the land is not suffering under any disability of infancy or unsoundness of mind*\]. |  |
+| \_\_\_\_ |  |  |
+| 5 | **Statutory Declarations** \[*attach as Annexure Schedules statutory declaration(s) of person(s) of good repute, having long-standing knowledge of the land*\]. |  |
+|  |  | \_\_\_\_ |
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Application for<br>certificate of title<br>on ground of<br>possession | Dated | Page 3 of  \_\_\_\_  pages |
+| Application for certificate of title on ground of possession | Dated | Page 3 of  \_\_\_\_  pages |
 
 |  |
 | --- |
@@ -3348,28 +3932,28 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | *Insert names and addresses where indicated.* |
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| **I,**<br>of |  |  |
-|  |  |  |
-| **and I,**<br>of |  |  |
-|  |  |  |
-| **solemnly and sincerely declare that:** |  |  |
-|  |  |  |
-| 1 | I am/we are the applicant in the above application. |  |
-|  |  |  |
-| 2 | To the best of my/our knowledge and belief, all the statements made in the application are true and complete. |  |
-|  |  |  |
-| 3 | I am/we are not in possession of any information not disclosed in the application, which would be adverse to the Registrar granting it.<br>\_\_\_\_<br>\_\_\_\_ |  |
-|  |  |  |
-| **AND I/we make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |
-|  |  |  |
-|  |  |  |
-| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20 \_\_\_\_<br>before me: |  | )<br>)<br>) |
-|  |  |  |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |
-|  |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+| \_\_\_\_ |  |  |  |
+| **I,**<br>of |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **and I,**<br>of |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **solemnly and sincerely declare that:** |  |  |  |
+|  |  | \_\_\_\_ |  |
+| 1 | I am/we are the applicant in the above application. |  |  |
+|  |  | \_\_\_\_ |  |
+| 2 | To the best of my/our knowledge and belief, all the statements made in the application are true and complete. |  |  |
+|  |  | \_\_\_\_ |  |
+| 3 | I am/we are not in possession of any information not disclosed in the application, which would be adverse to the Registrar granting it.<br>\_\_\_\_<br>\_\_\_\_ |  |  |
+|  | \_\_\_\_ |  |  |
+| **AND I/we make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |  |
+|  |  |  |  |
+|  |  |  |  |
+| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20 \_\_\_\_<br>before me: |  |  | )<br>)<br>) |
+|  |  | \_\_\_\_ |  |
+| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>**A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |  |
+| \_\_\_\_ |  |  |  |
 
 <a id="DLM138581"></a>
 
@@ -3379,10 +3963,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |  |
 | --- | --- | --- |
@@ -3391,6 +3975,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3402,11 +3990,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Estate or interest of Applicant** |
 
 |  |
 | --- |
 | \_\_\_\_<br>\_\_\_\_ |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3414,7 +4010,11 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
-| **The Applicant applies** to the Registrar, on the grounds set out below, to:<br>\_\_\_\_<br>\[**correct** his or her name in the register\].<br>\_\_\_\_<br>\[**enter** in the register a memorial of the change of name of the Applicant\]. |
+| **The Applicant applies** to the Registrar, on the grounds set out below, to:<br>\[**correct** his or her name in the register\].<br>\[**enter** in the register a memorial of the change of name of the Applicant\]. |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3422,12 +4022,14 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
 | The name has been:<br>\_\_\_\_<br>\[**entered** in the Register **incorrectly**, as \* \_\_\_\_  , due to an error\] \[in the instrument(s) lodged for registration\].\*\*<br>\_\_\_\_<br>\[**changed** by:\]<br>\_\_\_\_ |  |
 |  | \[statutory declaration pursuant to the provisions of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)\].<br>\_\_\_\_<br>\[deed poll executed before the coming into force of that Act\].<br>\_\_\_\_<br>\[marriage\].<br>\_\_\_\_<br>\[\*\*  \_\_\_\_ \] |
-|  |  |
+| \_\_\_\_ |  |
 | The correct/new name is shown above in the Applicant panel. |  |
-|  |  |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3435,23 +4037,25 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
 | **The following evidence**\*\* of the change of name **accompanies** this application:<br>\_\_\_\_ |  |
 |  | \[certified copy statutory declaration pursuant to the provisions of the [Births, Deaths, Marriages, and Relationships Registration Act 1995](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1995/16-births-deaths-and-marriages-registration-act-1995.md)\].<br>\_\_\_\_<br>\[certified copy deed poll executed before the coming into force of that Act\].<br>\_\_\_\_<br>\[Birth\] \[Marriage\] Certificate. |
-|  |  |
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| \_\_\_\_ |
 
 |  |
 | --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
+| --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor for\] the Applicant |
 
 |  |
@@ -3472,10 +4076,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |  |
 | --- | --- |
-|  |  |
+| \_\_\_\_ |  |
 | **Land registration district(s)** | **BARCODE** |
-|  |  |
-|  |  |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
@@ -3487,11 +4091,19 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Application** |
 
 |  |
 | --- |
 | **The Applicant applies** to the Registrar **to enter in the registers** referred to in the Schedule of estate(s) or interest(s) a memorial of the change of name of the Applicant on the grounds set out below. |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |  |
 | --- | --- |
@@ -3501,6 +4113,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | The Applicant has changed its name by resolution under the provisions of the \[[Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)\] \[[Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)\]. |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Evidence to support application** | *Delete words in \[ \] as appropriate.* |
@@ -3509,6 +4125,10 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | The statutory declaration in the Annexure Schedule and the certified copy of the certificate of incorporation in the changed name under the provisions of the \[[Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)\] \[[Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)\]. |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | **Schedule of estate(s) or interest(s)** | *Continue in additional Annexure Schedule if necessary*. |
@@ -3516,29 +4136,33 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 |  |  |  |
 | --- | --- | --- |
 | Unique identifier(s) or C/T(s) | Estate or interest | Instrument number (if any) |
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| \_\_\_\_ |  |  |
+| \_\_\_\_ |  |  |
+| \_\_\_\_ |  |  |
 
 |  |
 | --- |
-|  |
-|  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
-|  |
+| --- |
+| \_\_\_\_ |
+| \_\_\_\_ |
 | \[Solicitor\] \[Authorised Signatory\]<br>for the Applicant |
 
 ###### Annexure Schedule 1
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |  |
 | --- | --- | --- |
-| Change of name<br>(company or<br>incorporated society) | Dated | Page 2 of 3 pages |
+| Change of name (company or incorporated society) | Dated | Page 2 of 3 pages |
 
 |  |
 | --- |
@@ -3548,37 +4172,38 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- |
 | *Delete words in \[ \] as required.* |
 
-|  |  |  |
-| --- | --- | --- |
-|  |  |  |
-| **I,** \*  \_\_\_\_ , of |  |  |
-|  |  |  |
-| **solemnly and sincerely declare that:** |  |  |
-|  |  |  |
-| 1 | I am \[a director\] \[an authorised signatory\] \[the Secretary\] of \*\*. |  |
-|  |  |  |
-| 2 | I am authorised to make this declaration, having full knowledge of the matters set out below. |  |
-|  |  |  |
-| 3 | The Applicant is registered under its former name, as set out in the application, as proprietor of the estates and interests specified in the application and of all other estates and interests of which it is the registered proprietor under its former name. |  |
-|  |  |  |
-| 4 | On the  \_\_\_\_  20  \_\_\_\_  the Applicant changed its name to\*\*. |  |
-|  |  |  |
-| 5 | The change of name was delivered to and registered with the Registrar of \[Companies\] \[Incorporated Societies\] under the provisions of the \[[Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)\] \[[Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)\] and a certified copy of the Certificate of Incorporation evidencing the change of name is attached marked ‘A’. |  |
-|  |  |  |
-| 6 | To the best of my knowledge, information, and belief there is no other person entitled to any estate or interest at law or in equity affecting the estates or interests registered in the Applicant's former name set out in the application. |  |
-|  |  |  |
-| 7 | I truly believe the Applicant to be entitled to be registered as proprietor in its new name of the estates or interests referred to in the application, of which the Applicant is registered in its former name as proprietor of those estates or interests, and of all other estates and interests of which it is the registered proprietor under its former name. |  |
-|  |  |  |
-| **AND I make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |
-|  |  |  |
-| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  | )<br>)<br>) |
-|  |  |  |
-| **A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |
-|  |  |  |
+|  |  |  |  |
+| --- | --- | --- | --- |
+|  |  | \_\_\_\_ |  |
+| **I,** \*  \_\_\_\_ , of |  |  |  |
+|  |  | \_\_\_\_ |  |
+| **solemnly and sincerely declare that:** |  |  |  |
+|  |  | \_\_\_\_ |  |
+| 1 | I am \[a director\] \[an authorised signatory\] \[the Secretary\] of \*\*. |  |  |
+|  |  | \_\_\_\_ |  |
+| 2 | I am authorised to make this declaration, having full knowledge of the matters set out below. |  |  |
+|  |  | \_\_\_\_ |  |
+| 3 | The Applicant is registered under its former name, as set out in the application, as proprietor of the estates and interests specified in the application and of all other estates and interests of which it is the registered proprietor under its former name. |  |  |
+|  |  | \_\_\_\_ |  |
+| 4 | On the  \_\_\_\_  20  \_\_\_\_  the Applicant changed its name to\*\*. |  |  |
+|  | \_\_\_\_ |  |  |
+| 5 | The change of name was delivered to and registered with the Registrar of \[Companies\] \[Incorporated Societies\] under the provisions of the \[[Companies Act 1993](../../../act/public/1993/105-companies-act-1993.md#DLM319569)\] \[[Incorporated Societies Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/212-incorporated-societies-act-1908.md)\] and a certified copy of the Certificate of Incorporation evidencing the change of name is attached marked ‘A’. |  |  |
+|  | \_\_\_\_ |  |  |
+| 6 | To the best of my knowledge, information, and belief there is no other person entitled to any estate or interest at law or in equity affecting the estates or interests registered in the Applicant's former name set out in the application. |  |  |
+|  |  | \_\_\_\_ |  |
+| 7 | I truly believe the Applicant to be entitled to be registered as proprietor in its new name of the estates or interests referred to in the application, of which the Applicant is registered in its former name as proprietor of those estates or interests, and of all other estates and interests of which it is the registered proprietor under its former name. |  |  |
+|  |  | \_\_\_\_ |  |
+| **AND I make this declaration** conscientiously believing the same to be true by virtue of the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552) |  |  |  |
+|  |  |  |  |
+| **DECLARED** at<br>this \_\_\_\_  day of  \_\_\_\_ 20<br>before me: |  |  | )<br>)<br>) |
+|  |  | \_\_\_\_ |  |
+| **A person authorised to take a statutory declaration under the [Oaths and Declarations Act 1957](../../../act/public/1957/88-oaths-and-declarations-act-1957.md#DLM314552)** |  |  |  |
+|  |  | \_\_\_\_ |  |
 
 |  |  |
 | --- | --- |
-| \*<br>\*\* | *Insert name, address, and occupation*<br>*Insert new company/society name* |
+| \* | *Insert name, address, and occupation* |
+| \*\* | *Insert new company/society name* |
 
 <a id="DLM138587"></a>
 
@@ -3588,20 +4213,41 @@ The following table sets out, for the purposes of [regulation 4(2)(b)](#DLM13803
 | --- | --- | --- |
 | \* | Dated | Page of pages |
 
+|  |
+| --- |
+| \_\_\_\_ |
+
 |  |  |
 | --- | --- |
 | *\*Insert type of instrument*. | *Continue in additional Annexure Schedule, if required.* |
 
 |  |
 | --- |
-|  |
-|  |
-|  |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
 
 |  |
 | --- |
-| **If this Annexure Schedule is used as an expansion of an instrument, all signing parties and either their witnesses or solicitors must sign or initial in this box.** |
+| \_\_\_\_ |
+
+|  |
+| --- |
+| **If this Annexure Schedule is used as an expansion of an instrument, all signing parties and either their witnesses or solicitors must sign or initial in this box.**<br>\_\_\_\_ |
 
 <a id="DLM138589"></a>
 
@@ -3695,12 +4341,16 @@ The name purporting to be the signature of \[*insert name of executing party*\] 
 
 [Section 155A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1952/52-land-transfer-act-1952.md), Land Transfer Act 1952
 
+|  |  |
+| --- | --- |
+| \_\_\_\_ |  |
+| \_\_\_\_ | **BARCODE** |
+| \_\_\_\_ |  |
+| \_\_\_\_ |  |
+
 |  |
 | --- |
-|  |
-| **BARCODE** |
-|  |
-|  |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -3712,6 +4362,10 @@ The name purporting to be the signature of \[*insert name of executing party*\] 
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | **Person executing memorandum** |
 
 |  |
@@ -3720,7 +4374,15 @@ The name purporting to be the signature of \[*insert name of executing party*\] 
 
 |  |
 | --- |
+| \_\_\_\_ |
+
+|  |
+| --- |
 | The following provisions are intended for inclusion in instruments of the above class: |
+
+|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -3728,15 +4390,22 @@ The name purporting to be the signature of \[*insert name of executing party*\] 
 
 |  |
 | --- |
-| \_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
+| \_\_\_\_ |
 
 |  |
 | --- |
+| \_\_\_\_ |
+
 |  |
+| --- |
+| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 |
+
 |  |
-| **Dated** this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_ |
-|  |
-|  |
+| --- |
+| \_\_\_\_ |
 
 |  |
 | --- |
@@ -3744,7 +4413,8 @@ The name purporting to be the signature of \[*insert name of executing party*\] 
 
 |  |
 | --- |
-| **Signed by**<br>\_\_\_\_<br>For or on behalf of<br>\_\_\_\_<br>\_\_\_\_<br>\_\_\_\_ |
+| **Signed by**<br>\_\_\_\_<br>For or on behalf of<br>\_\_\_\_<br>\_\_\_\_ |
+|  |
 
 <a id="DLM138595"></a>
 
@@ -4075,54 +4745,27 @@ In the tables below, **n/a** means that the electronic or manual process (as the
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 25 July 2002.
 
-**Notes**
+**Reprints notes**
 
 ### 1 General
 
-This is a reprint of the Land Transfer Regulations 2002. The reprint incorporates all the amendments to the regulations as at 1 July 2011, as specified in the list of amendments at the end of these notes.
+This is a reprint of the Land Transfer Regulations 2002 that incorporates all the amendments to those regulations as at the date of the last amendment to them.
 
-Relevant provisions of any amending enactments that contain transitional, savings, or application provisions that cannot be compiled in the reprint are also included, after the principal enactment, in chronological order. For more information, *see* http://www.pco.parliament.govt.nz/reprints/.
+### 2 Legal status
 
-### 2 Status of reprints
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-Under [section 16D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by the amendments to that enactment. This presumption applies even though editorial changes authorised by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 have been made in the reprint.
+### 3 Editorial and format changes
 
-This presumption may be rebutted by producing the official volumes of statutes or statutory regulations in which the principal enactment and its amendments are contained.
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-### 3 How reprints are prepared
+### 4 Amendments incorporated in this reprint
 
-A number of editorial conventions are followed in the preparation of reprints. For example, the enacting words are not included in Acts, and provisions that are repealed or revoked are omitted. For a detailed list of the editorial conventions, *see* http://www.pco.parliament.govt.nz/editorial-conventions/  or Part 8 of the *Tables of New Zealand Acts and Ordinances and Statutory Regulations and Deemed Regulations in Force*.
-
-### 4 Changes made under section 17C of the Acts and Regulations Publication Act 1989
-
-[Section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 authorises the making of editorial changes in a reprint as set out in [sections 17D](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) and [17E](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of that Act so that, to the extent permitted, the format and style of the reprinted enactment is consistent with current legislative drafting practice. Changes that would alter the effect of the legislation are not permitted.
-
-A new format of legislation was introduced on 1 January 2000. Changes to legislative drafting style have also been made since 1997, and are ongoing. To the extent permitted by [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989, all legislation reprinted after 1 January 2000 is in the new format for legislation and reflects current drafting practice at the time of the reprint.
-
-In outline, the editorial changes made in reprints under the authority of [section 17C](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md) of the Acts and Regulations Publication Act 1989 are set out below, and they have been applied, where relevant, in the preparation of this reprint:
-
-- • omission of unnecessary referential words (such as “of this section” and “of this Act”)
-- • typeface and type size (Times Roman, generally in 11.5 point)
-- • layout of provisions, including:
-  - • indentation
-  - • position of section headings (eg, the number and heading now appear above the section)
-- • format of definitions (eg, the defined term now appears in bold type, without quotation marks)
-- • format of dates (eg, a date formerly expressed as “the 1st day of January 1999” is now expressed as “1 January 1999”)
-- • position of the date of assent (it now appears on the front page of each Act)
-- • punctuation (eg, colons are not used after definitions)
-- • Parts numbered with roman numerals are replaced with arabic numerals, and all cross-references are changed accordingly
-- • case and appearance of letters and words, including:
-  - • format of headings (eg, headings where each word formerly appeared with an initial capital letter followed by small capital letters are amended so that the heading appears in bold, with only the first word (and any proper nouns) appearing with an initial capital letter)
-  - • small capital letters in section and subsection references are now capital letters
-- • schedules are renumbered (eg, Schedule 1 replaces First Schedule), and all cross-references are changed accordingly
-- • running heads (the information that appears at the top of each page)
-- • format of two-column schedules of consequential amendments, and schedules of repeals (eg, they are rearranged into alphabetical order, rather than chronological).
-
-### 5 List of amendments incorporated in this reprint (most recent first)
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Land Transfer Amendment Regulations 2011](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2011/186-land-transfer-amendment-regulations-2011.md) (SR 2011/186)
 
