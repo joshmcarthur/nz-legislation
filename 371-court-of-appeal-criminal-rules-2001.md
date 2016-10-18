@@ -10,9 +10,9 @@ gazetted: "2001-12-04"
 
 # Court of Appeal (Criminal) Rules 2001
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2014-12-12/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2001/371-court-of-appeal-criminal-rules-2001.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2001/371/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 12 December 2014
+**Version as at:** 18 October 2016
 
 Silvia Cartwright, Governor-General
 
@@ -108,6 +108,7 @@ These rules come into force on 10 December 2001.
 **working day** means a day that is not—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
+- (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; or
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year.
 
 (2) In any judgment, order, direction, or other document forming part of any proceeding, unless the context otherwise requires, **working day** has the meaning given by subclause (1).
@@ -141,6 +142,7 @@ SR 1997/168 r 2
 - Rule 3(1) **summary proceedings appeal**: revoked, on 1 July 2013, by [rule 4(13)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186483) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 3(1) **victim**: added, on 1 May 2005, by [rule 3(6)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 - Rule 3(1) **working day**: added, on 1 May 2005, by [rule 3(6)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
+- Section 3(1) **working day** paragraph (ab): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 3(2): added, on 1 May 2005, by [rule 3(7)](../2005/70-court-of-appeal-criminal-amendment-rules-2005.md#DLM320370) of the Court of Appeal (Criminal) Amendment Rules 2005 (SR 2005/70).
 
 </details>
@@ -720,7 +722,7 @@ SR 1997/168 r 12
 
 #### 18 Examination of witnesses otherwise than before court
 
-(1) If the court orders the examination of witnesses to be conducted otherwise than before the court, the examination must, subject to any special directions the court may give, be conducted so far as is practicable in the same manner as the examination of witnesses by an examiner under [rule 9.20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+(1) If the court orders the examination of witnesses to be conducted otherwise than before the court, the examination must, subject to any special directions the court may give, be conducted so far as is practicable in the same manner as the examination of witnesses by an examiner under [rule 9.20](../2016/225-high-court-rules-2016.md#DLM6951873) of the High Court Rules 2016.
 
 (2) The parties or their lawyers are entitled to be present at, and take part in, the examination of any witness.
 
@@ -728,6 +730,7 @@ SR 1997/168 r 25
 
 <details><summary>Amendment history</summary>
 
+- Rule 18(1): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 18(1): amended, on 1 July 2013, by [rule 20(1)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186624) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 - Rule 18(2): amended, on 1 July 2013, by [rule 20(2)](../2013/175-court-of-appeal-criminal-amendment-rules-2013.md#DLM5186624) of the Court of Appeal (Criminal) Amendment Rules 2013 (SR 2013/175).
 
@@ -1935,6 +1938,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Parole (Extended Supervision Orders) Amendment Act 2014 (2014 No 69): [section 32](../../../act/public/2014/69-parole-extended-supervision-orders-amendment-act-2014.md#DLM6010254)
 
