@@ -10,9 +10,9 @@ gazetted: "2014-05-29"
 
 # District Courts Rules 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/179-district-courts-rules-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/179/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 18 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -66,7 +66,7 @@ The objective of these rules is to secure the just, speedy, and inexpensive dete
 
 (1) In these rules, unless the context otherwise requires,—
 
-**Act** means, except in [Part 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md), the District Courts Act 1947
+**Act** means, except in [Part 20](#DLM4909110), the [District Courts Act 1947](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md)
 
 **address for service**—
 
@@ -104,13 +104,13 @@ to **file**, in relation to a document, means to lodge the document in the form 
 
 **full trial** means a full trial held under [Part 10](#DLM6115720) of these Rules
 
-**HCF** means High Court form (as prescribed by [Schedule 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules)
+**HCF** means High Court form (as prescribed by [Schedule 1](../2016/225-high-court-rules-2016.md#DLM6953078) of the High Court Rules 2016)
 
 **HCR** means High Court rule
 
-**High Court Rules** means the rules from time to time set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 (as amended from time to time)
+**High Court Rules** means the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800)
 
-**incapacitated person** has the same meaning as in rule 4.29
+**incapacitated person** has the same meaning as in [rule 4.29](#DLM4874140)
 
 **interlocutory application** means application made in accordance with [rule 1.15](#DLM4891460), [7.12](#DLM4980714), or [7.34](#DLM4980738)
 
@@ -178,6 +178,8 @@ to **file**, in relation to a document, means to lodge the document in the form 
 
 <details><summary>Amendment history</summary>
 
+- Rule 1.4(1) **HCF**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Rule 1.4(1) **High Court Rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.4(1) **working day** paragraph (b): amended, on 1 January 2015, by [rule 4(1)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
 - Rule 1.4(1) **working day** paragraph (c): inserted, on 1 January 2015, by [rule 4(2)](347-district-courts-amendment-rules-2014.md#DLM6312384) of the District Courts Amendment Rules 2014 (LI 2014/347).
 
@@ -18723,6 +18725,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Ture mō Te Reo Māori 2016/Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
