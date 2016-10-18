@@ -10,9 +10,9 @@ gazetted: "1994-06-23"
 
 # Companies Act 1993 Liquidation Regulations 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/130/en/2016-03-24/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1994/130-companies-act-1993-liquidation-regulations-1994.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1994/130/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 24 March 2016
+**Version as at:** 18 October 2016
 
 Catherine A Tizard, Governor-General
 
@@ -52,9 +52,13 @@ In these regulations, unless the context otherwise requires,—
 
 **company** means a company that is in liquidation
 
-**High Court Rules** means the rules from time to time set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908
-
 **registered bank** has the same meaning as in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2 **High Court Rules**: revoked, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM191662"></a>
 
@@ -68,7 +72,13 @@ In these regulations, unless the context otherwise requires,—
 - (b) proceedings for the appointment of an interim liquidator; or
 - (c) proceedings for an order under [section 174](../../../act/public/1993/105-companies-act-1993.md#DLM320835) of the Act.
 
-(3) The High Court Rules shall apply to the proceedings referred to in subclause (2).
+(3) The [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) shall apply to the proceedings referred to in subclause (2).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3(3): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM191663"></a>
 
@@ -160,7 +170,13 @@ A creditor making his or her claim shall deduct all trade discounts which he or 
 
 (1) Where any creditor applies to the court under [section 284(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM321958) of the Act for an order reversing or modifying the decision of a liquidator to reject the creditor's claim, the liquidator may in any such case make provision for the dividend upon the claim, and the probable cost of the application in the event of the claim being admitted.
 
-(2) Where no notice of an application under [section 284(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM321958) of the Act has been given within the time specified in the High Court Rules for appeals to the High Court, the liquidator shall exclude all claims which have been rejected from participation in the dividend.
+(2) Where no notice of an application under [section 284(1)(b)](../../../act/public/1993/105-companies-act-1993.md#DLM321958) of the Act has been given within the time specified in the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) for appeals to the High Court, the liquidator shall exclude all claims which have been rejected from participation in the dividend.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM191677"></a>
 
@@ -419,9 +435,16 @@ Where a liquidator carries on the business of the company, he or she must keep a
 
 #### 40 Service
 
-(1) Where the Act does not provide the method of service for documents in legal proceedings, service must be effected under the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md).
+(1) Where the Act does not provide the method of service for documents in legal proceedings, service must be effected under the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800).
 
-(2) Where the methods of service specified by the Act or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) do not apply, then documents must be served on persons in accordance with [section 391](../../../act/public/1993/105-companies-act-1993.md#DLM323276) of the Act as if the person is a creditor or shareholder.
+(2) Where the methods of service specified by the Act or the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) do not apply, then documents must be served on persons in accordance with [section 391](../../../act/public/1993/105-companies-act-1993.md#DLM323276) of the Act as if the person is a creditor or shareholder.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 40(1): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Regulation 40(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM2349207"></a>
 
@@ -638,5 +661,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Companies Act 1993 Liquidation Amendment Regulations 2016](../2016/35-companies-act-1993-liquidation-amendment-regulations-2016.md#DLM6735707) (LI 2016/35)
