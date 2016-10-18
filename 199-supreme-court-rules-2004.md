@@ -10,9 +10,9 @@ gazetted: "2004-06-30"
 
 # Supreme Court Rules 2004
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2014-06-03/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2004/199-supreme-court-rules-2004.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2004/199/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 3 June 2014
+**Version as at:** 18 October 2016
 
 Dame Sian Elias, Administrator of the Government
 
@@ -81,6 +81,7 @@ In these rules, unless the context otherwise requires,—
 **working day** means a day that is not—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
+- (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; or
 - (b) the day observed as anniversary day in Wellington; or
 - (c) a day in the period commencing on 25 December in one year and ending with 15 January in the next year.
 
@@ -88,6 +89,7 @@ In these rules, unless the context otherwise requires,—
 
 - Rule 3 **criminal appeal**: amended, on 1 July 2013, by [rule 4(1)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186942) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 - Rule 3 **electronic address**: inserted, on 1 July 2013, by [rule 4(2)](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186942) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
+- Rule 3 **working day** paragraph (ab): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -777,7 +779,7 @@ SR 1997/180 r 10
 
 - (a) oral examination in Court; or
 - (b) affidavit; or
-- (c) depositions taken before an examiner or examiners in accordance with [rules 9.17 to 9.26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the High Court Rules.
+- (c) depositions taken before an examiner or examiners in accordance with [rules 9.17 to 9.26](../2016/225-high-court-rules-2016.md#DLM6951869) of the High Court Rules 2016.
 
 (2) The parties and their counsel are entitled to be present at, and take part in, the examination of any witness.
 
@@ -785,6 +787,7 @@ SR 1997/180 r 24
 
 <details><summary>Amendment history</summary>
 
+- Rule 40(1)(c): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 40(1)(c): amended, on 1 July 2013, by [rule 15](../2013/185-supreme-court-amendment-rules-2013.md#DLM5186958) of the Supreme Court Amendment Rules 2013 (SR 2013/185).
 
 </details>
@@ -997,6 +1000,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Supreme Court Amendment Rules 2014](../2014/125-supreme-court-amendment-rules-2014.md#DLM5955905) (LI 2014/125)
 
