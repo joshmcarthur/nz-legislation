@@ -9,15 +9,15 @@ made: "2016-10-18"
 
 # High Court Rules 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2016-04-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/225/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 April 2016
+**Version as at:** 18 October 2016
 
 Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
 
 Note 4 at the end of this reprint provides a list of the amendments incorporated.
 
-These rules is administered by the Ministry of Justice.
+These rules are administered by the Ministry of Justice.
 
 These rules—
 
@@ -160,7 +160,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 **respondent**, in relation to an interlocutory application, means a party on whom the application has been served
 
-**these rules** means the High Court Rules
+**these rules** means the High Court Rules 2016
 
 **trial** includes a hearing before a Judge alone
 
@@ -186,6 +186,7 @@ to **file**, in relation to any document, means to lodge the document in the for
 
 - Rule 1.3(1) **address for service**: amended, on 11 October 2013, by [rule 4](../2013/351-high-court-trans-tasman-proceedings-act-2010-amendment-rules-2013.md#DLM5501493) of the High Court (Trans-Tasman Proceedings Act 2010) Amendment Rules 2013 (SR 2013/351).
 - Rule 1.3(1) **case management conference**: amended, on 4 February 2013, by [rule 4](../2012/409-high-court-amendment-rules-no-2-2012.md#DLM4894884) of the High Court Amendment Rules (No 2) 2012 (SR 2012/409).
+- Rule 1.3(1) **these rules**: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 1.3(1) **working day** paragraph (b): amended, on 1 July 2015, by [rule 4(1)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
 - Rule 1.3(1) **working day** paragraph (c): inserted, on 1 July 2015, by [rule 4(2)](../2015/102-high-court-amendment-rules-2015.md#DLM6467607) of the High Court Amendment Rules 2015 (LI 2015/102).
 
@@ -740,6 +741,7 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 - (e) Anzac Day:
 - (f) Labour Day:
 - (g) Waitangi Day:
+- (ga) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday:
 - (h) the anniversary day of the region in which the court is situated:
 - (i) in each place where a registry of the court is situated, any day which is in that place—
   - (i) a public holiday; or
@@ -750,6 +752,12 @@ The court’s registries must be open from 9 am to 5 pm on every day that is not
 (2) The [Holidays Act 2003](../../../act/public/2003/129-holidays-act-2003.md#DLM236386) overrides subclause (1).
 
 1908 No 89 Schedule 2 rr 18, 19
+
+<details><summary>Amendment history</summary>
+
+- Rule 3.2(1)(ga): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6951246"></a>
 
@@ -15939,7 +15947,7 @@ At the same time as the originating application is filed, the plaintiff must fil
 
 (2) The rules in this Part, except [rule 27.14](#DLM6952871), do not apply to the wills of persons who died before 1 November 2007.
 
-(3) The High Court Rules set out in Schedule 2 of the Judicature Act 1908 before their amendment by the [High Court Amendment (Wills Act 2007) Rules 2007](../2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058), except for the amendment in [rule 27.14](#DLM6952871), apply to the wills of persons who died before 1 November 2007.
+(3) The High Court Rules set out in [Schedule 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) of the Judicature Act 1908 before their amendment by the [High Court Amendment (Wills Act 2007) Rules 2007](../2007/313-high-court-amendment-wills-act-2007-rules-2007.md#DLM974058), except for the amendment in [rule 27.14](#DLM6952871), apply to the wills of persons who died before 1 November 2007.
 
 <details><summary>Amendment history</summary>
 
@@ -17598,6 +17606,7 @@ Unless the court otherwise directs, every application to which this Part applies
 (2) In this Part, **working day** means any day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, and Waitangi Day; and
+- (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 15 January in the following year.
 
 (3) This rule is subject to [rule 31.10](#DLM6952991) and to any order made on an application under [rule 31.11](#DLM6952992).
@@ -17631,6 +17640,7 @@ Unless the court otherwise directs, every application to which this Part applies
 
 <details><summary>Amendment history</summary>
 
+- Rule 31.9(2)(ab): inserted, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Rule 31.9(6): amended, on 1 February 2012, by [rule 10](../2011/351-high-court-amendment-rules-no-2-2011.md#DLM4048215) of the High Court Amendment Rules (No 2) 2011 (SR 2011/351).
 
 </details>
@@ -17779,7 +17789,7 @@ If a person who is entitled to file a statement of defence or an appearance in a
 (1) When a proceeding is commenced under [rule 31.3](#DLM6952977), an interlocutory application (unless made with the leave of the court) may not be made to the court before the date of hearing specified in the notice of proceeding served with that statement of claim unless it is—
 
 - (a) an application for an extension or abridgement of time; or
-- (b) an application under [rule 1.9](#DLM6951200) or [rule 31.6(2)](#DLM6952981) or [31.11](#DLM6952992); or
+- (b) an application under [rule 1.9](#DLM6951200), [31.6(2)](#DLM6952981), or [31.11](#DLM6952992); or
 - (c) an application for the appointment of an interim liquidator; or
 - (d) an application for directions; or
 - (e) an application to excuse non-compliance with any rule in this Part.
@@ -17789,6 +17799,12 @@ If a person who is entitled to file a statement of defence or an appearance in a
 (3) The inherent jurisdiction of the court is not limited by this rule.
 
 1908 No 89 Schedule 2 r 700V
+
+<details><summary>Amendment history</summary>
+
+- Rule 31.22(1)(b): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6953005"></a>
 
@@ -24302,9 +24318,16 @@ Definition of working day ([Companies Act 1993](../../../act/public/1993/105-com
 **working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (c) if 1 January in any year falls on a Friday, the following Monday; and
 - (d) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form C 15: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6953292"></a>
 
@@ -24364,9 +24387,16 @@ Definition of working day ([Companies Act 1993](../../../act/public/1993/105-com
 **working day** means a day of the week other than—
 
 - (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, the Sovereign’s birthday, Labour Day, and Waitangi Day; and
+- (ab) if Anzac Day or Waitangi Day falls on a Saturday or a Sunday, the following Monday; and
 - (b) a day in the period commencing with 25 December in any year and ending with 2 January in the following year; and
 - (c) if 1 January in any year falls on a Friday, the following Monday; and
 - (d) if 1 January in any year falls on a Saturday or a Sunday, the following Monday and Tuesday.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1 form C 16: amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM6953293"></a>
 
@@ -25761,6 +25791,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Te Ture mō Te Reo Māori 2016/the Māori Language Act 2016 (2016 No 17): [section 50](../../../act/public/2016/17-te-ture-mo-te-reo-maori-2016.md#DLM6174613)
 
