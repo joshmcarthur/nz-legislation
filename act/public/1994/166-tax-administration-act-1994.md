@@ -9,9 +9,9 @@ assent: "1994-12-20"
 
 # Tax Administration Act 1994
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-10-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1994/166-tax-administration-act-1994.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1994/166-tax-administration-act-1994.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1994/166-tax-administration-act-1994.md) · [Official version](https://www.legislation.govt.nz/act/public/1994/166/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 October 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 20 December 1994
 
@@ -15570,19 +15570,19 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 - (b) where the assessment is an amended assessment, an adjustment proposed by the Commissioner that is included in the assessment—
   - (i) imposes a fresh liability (being a liability that was not included in an earlier assessment) in respect of a particular; or
   - (ii) increases an existing liability (being a liability that was included in an earlier assessment but to a lesser extent) in respect of a particular; and
-- (c) the disputant files the proceedings, in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the High Court Rules, within the response period following the issue of the relevant notice of assessment.
+- (c) the disputant files the proceedings, in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), within the response period following the issue of the relevant notice of assessment.
 
 (2) A disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
 - (a) the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by notice within the applicable response period; and
 - (b) the disputant is subsequently issued with an amended assessment; and
-- (c) the disputant files the proceedings, in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), within the response period following the issue of the amended notice of assessment.
+- (c) the disputant files the proceedings, in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), within the response period following the issue of the amended notice of assessment.
 
 (3) Subject to subsection (4), a disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
 - (a) the assessment was the subject of an adjustment proposed by the disputant which the Commissioner has rejected by notice within the applicable response period; and
 - (b) the Commissioner has issued a challenge notice to the disputant; and
-- (c) the disputant files the proceedings, in accordance with the [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855) (or any regulations made in substitution for those regulations) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) within 2 months.
+- (c) the disputant files the proceedings, in accordance with the [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855) (or any regulations made in substitution for those regulations) or the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) within 2 months.
 
 (4) Despite subsection (3), the disputant is entitled to challenge an assessment by commencing proceedings in a hearing authority if—
 
@@ -15591,16 +15591,20 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 - (c) the adjustment—
   - (i) is in relation to a matter for which the material facts and relevant law are identical to those for another assessment for the taxpayer, for another period, that is at the time of proposing the adjustment the subject of court proceedings; or
   - (ii) corrects a tax position taken by the taxpayer or an associated person as a consequence or result of an incorrect tax position taken by another taxpayer and, at the time of proposing the adjustment, the incorrect tax position taken by the other taxpayer is the subject of, or was the subject of, court proceedings; and
-- (d) the disputant files the proceedings, in accordance with the [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855) (or any regulations made in substitution for those regulations) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) within 2 months.
+- (d) the disputant files the proceedings, in accordance with the [Taxation Review Authorities Regulations 1998](../../../secondary-legislation/pco-drafted/1998/460-taxation-review-authorities-regulations-1998.md#DLM271855) (or any regulations made in substitution for those regulations) or the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) within 2 months.
 
 <details><summary>Amendment history</summary>
 
 - Section 138B: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138B(1)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 138B(2)(a): amended, on 2 June 2016, by [section 166(1)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516220) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 138B(2)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 138B(3): replaced, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138B(3)(a): amended, on 2 June 2016, by [section 166(2)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516220) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 138B(3)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 138B(4): inserted, on 29 August 2011 (applying for a dispute initiated by a taxpayer issuing a notice of proposed adjustment after 29 August 2011), by [section 177(1)](../2011/63-taxation-tax-administration-and-remedial-matters-act-2011.md#DLM3389025) of the Taxation (Tax Administration and Remedial Matters) Act 2011 (2011 No 63).
 - Section 138B(4)(a): amended, on 2 June 2016, by [section 166(3)](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516220) of the Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27).
+- Section 138B(4)(d): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -15611,11 +15615,12 @@ and subsections (5) to (19) of [section 136](#DLM355905) shall apply in respect 
 A disputant is entitled to challenge a disputable decision that is not an assessment by commencing proceedings in a hearing authority if—
 
 - (a) the disputable decision was the subject of an adjustment proposed by the disputant which the Commissioner has rejected; and
-- (b) the disputant files the proceedings in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), within the response period for the notice from the Commissioner rejecting the proposed adjustment.
+- (b) the disputant files the proceedings in accordance with the Taxation Review Authority Regulations 1994 (or any regulations made in substitution for those regulations) or the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), within the response period for the notice from the Commissioner rejecting the proposed adjustment.
 
 <details><summary>Amendment history</summary>
 
 - Section 138C: inserted, on 1 October 1996, by [section 42](../1996/56-tax-administration-amendment-act-no-2-1996.md#DLM392995) of the Tax Administration Amendment Act (No 2) 1996 (1996 No 56).
+- Section 138C(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -22313,6 +22318,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Taxation (Transformation: First Phase Simplification and Other Measures) Act 2016 (2016 No 27): [Part 2](../2016/27-taxation-transformation-first-phase-simplification-and-other-measures-act-2016.md#DLM6516099)
 
