@@ -10,7 +10,9 @@ gazetted: "2013-09-05"
 
 # Evidence (Trans-Tasman Service of, and Compliance with, New Zealand Subpoenas and Australian Subpoenas Issued in Criminal Proceedings) Rules 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/353-evidence-trans-tasman-service-of-and-compliance-with-new-zealand-subpoenas-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/353-evidence-trans-tasman-service-of-and-compliance-with-new-zealand-subpoenas-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/353-evidence-trans-tasman-service-of-and-compliance-with-new-zealand-subpoenas-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/353/en/2013-09-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/353-evidence-trans-tasman-service-of-and-compliance-with-new-zealand-subpoenas-and.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/353-evidence-trans-tasman-service-of-and-compliance-with-new-zealand-subpoenas-and.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/353-evidence-trans-tasman-service-of-and-compliance-with-new-zealand-subpoenas-and.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/353/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 18 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 2nd day of September 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+These rules are administered by the Ministry of Justice.
 
 His Excellency the Governor-General, acting on the advice and with the consent of the Executive Council, makes the following rules pursuant to [section 199](../../../act/public/2006/69-evidence-act-2006.md#DLM394528), and for the purposes of [subpart 1](../../../act/public/2006/69-evidence-act-2006.md#DLM394209) (on proceedings in Australia and New Zealand) of Part 4 (on evidence from overseas or to be used overseas), of the Evidence Act 2006 and, insofar as they regulate the practice and procedure of—
 
@@ -61,7 +69,13 @@ These rules come into force on 11 October 2013.
 
 (1) These rules apply only to a New Zealand subpoena, or an Australian subpoena, issued in a criminal proceeding, and references in these rules to a New Zealand subpoena, an Australian subpoena, or the subpoena, must be read accordingly.
 
-(2) Rules on trans-Tasman service of, and compliance with, New Zealand subpoenas and Australian subpoenas issued in a civil proceeding are in other rules of court (for example, the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)).
+(2) Rules on trans-Tasman service of, and compliance with, New Zealand subpoenas and Australian subpoenas issued in a civil proceeding are in other rules of court (for example, the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) and [District Courts Rules 2009](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2009/257-district-courts-rules-2009.md)).
+
+<details><summary>Amendment history</summary>
+
+- Rule 4(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Service of, and compliance with, New Zealand subpoenas in Australia
 
@@ -398,28 +412,24 @@ Sealed: \[*date*\]
 
 Rebecca Kitteridge,<br>Clerk of the Executive Council.
 
-<a id="DLM5500026"></a>
-
-## Explanatory note
-
-*This note is not part of the rules, but is intended to indicate their general effect.*
-
-These rules, which come into force on 11 October 2013, are made under the [Evidence Act 2006](../../../act/public/2006/69-evidence-act-2006.md#DLM393462) (the **Act**) and powers in other Acts to make rules of court. They arise from amendments to the Act's provisions (in [subpart 1 of Part 4](../../../act/public/2006/69-evidence-act-2006.md#DLM394209)) on trans-Tasman service of, and compliance with, subpoenas issued in civil proceedings. The amendments, which are made by the [Trans-Tasman Proceedings Act 2010](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576200) on 11 October 2013, ensure that those provisions of the Act also enable—
-
-- subpoenas issued in criminal proceedings in New Zealand courts to be served and complied with in Australia; and
-- subpoenas issued in criminal proceedings in Australian courts to be served and complied with in New Zealand.
-
-These rules are made for the purposes of those provisions, and make provision for, or relate to, trans-Tasman service of, and compliance with, New Zealand subpoenas and Australian subpoenas issued in criminal proceedings. They follow closely, but also modify suitably, High Court Rules and District Courts Rules on trans-Tasman service of, and compliance with, New Zealand subpoenas and Australian subpoenas issued in civil proceedings.
-
-Under these rules, the High Court, a District Court, or a Youth Court may issue a New Zealand subpoena in criminal proceedings for service, with the relevant court's leave, in Australia.
-
-These rules also contain provisions on a document or thing being produced at a registry of the High Court—
-
-- in compliance with an Australian subpoena issued in a criminal proceeding; and
-- for transmission to the Australian court that issued the subpoena.
-
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 5 September 2013.
 
-These rules are administered by the Ministry of Justice.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Evidence (Trans-Tasman Service of, and Compliance with, New Zealand Subpoenas and Australian Subpoenas Issued in Criminal Proceedings) Rules 2013 that incorporates all the amendments to those rules as at the date of the last amendment to them.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
