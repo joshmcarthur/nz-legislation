@@ -9,9 +9,9 @@ assent: "2011-03-31"
 
 # Marine and Coastal Area (Takutai Moana) Act 2011
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2014-05-20/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md) · [Official version](https://www.legislation.govt.nz/act/public/2011/3/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 20 May 2014
+**Version as at:** 18 October 2016
 
 **Assent:** 31 March 2011
 
@@ -269,8 +269,6 @@ To avoid doubt, this Act does not affect—
 
 **environment** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
-**High Court Rules** has the same meaning as in the [Judicature Act 1908](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md)
-
 **infrastructure** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
 
 **kaitiakitanga** has the meaning given in [section 2(1)](../1991/69-resource-management-act-1991.md#DLM230272) of the Resource Management Act 1991
@@ -379,6 +377,7 @@ To avoid doubt, this Act does not affect—
 
 <details><summary>Amendment history</summary>
 
+- Section 9(1) **High Court Rules**: repealed, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 9(1) **privilege** paragraph (a): amended, on 24 May 2013, by [section 65](../2013/14-crown-minerals-amendment-act-2013.md#DLM5081570) of the Crown Minerals Amendment Act 2013 (2013 No 14).
 - Section 9(1) **wāhi tapu** and **wāhi tapu area**: amended, on 20 May 2014, by [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646) of the Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26).
 
@@ -1960,7 +1959,7 @@ If the Minister of Conservation is proposing to prepare, issue, change, review, 
 
 - (a) privileges in existence immediately before the effective date; and
 - (b) rights that can be exercised under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) by the holders of those privileges or any other person; and
-- (c) subsequent rights and privileges granted to those holders or any other person following the exercise of the rights referred to in paragraph (b) (including those provided for by [section 32](../1991/70-crown-minerals-act-1991.md#DLM5226938) of the Crown Minerals Act 1991); and
+- (c) subsequent rights and privileges granted to those holders or any other person following the exercise of the rights referred to in paragraph (b) (including those provided for by [section 32](../1991/70-crown-minerals-act-1991.md#DLM246341) of the Crown Minerals Act 1991); and
 - (d) the obligations on those holders or any other person imposed by or under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535); and
 - (e) the exercise by the Crown of its functions and powers under the [Crown Minerals Act 1991](../1991/70-crown-minerals-act-1991.md#DLM242535) in relation to any of the matters referred to in paragraphs (a) to (d).
 
@@ -2256,9 +2255,15 @@ The responsible Minister must, without delay, provide a copy of any agreement re
 (1) If an application for a recognition order raises a question of tikanga, the court may—
 
 - (a) refer that question in accordance with [section 61](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290946) of Te Ture Whenua Maori Act 1993 to the Māori Appellate Court for its opinion; or
-- (b) obtain the advice of a court expert (a **pūkenga**) appointed in accordance with the High Court Rules who has knowledge and experience of tikanga.
+- (b) obtain the advice of a court expert (a **pūkenga**) appointed in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) who has knowledge and experience of tikanga.
 
 (2) The opinion of the Māori Appellate Court is binding on the Court but the advice of a pūkenga is not.
+
+<details><summary>Amendment history</summary>
+
+- Section 99(1)(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Application for recognition order
 
@@ -2696,10 +2701,16 @@ The register is a public register within the meaning of [section 58](https://git
 (3) The High Court—
 
 - (a) must give priority to applications transferred under this section ahead of any applications made under [subpart 2](#DLM3598252):
-- (b) may deem any of the steps that are required for a proceeding under the High Court Rules to have been met by the applications transferred under this section:
+- (b) may deem any of the steps that are required for a proceeding under the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) to have been met by the applications transferred under this section:
 - (c) may give directions to applicants to take such steps that, in the opinion of the High Court, are necessary to enable the proceedings to be completed.
 
 (4) An application made under [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/93-foreshore-and-seabed-act-2004.md) of the Foreshore and Seabed Act 2004 for a finding that a group would have held territorial customary rights is to be treated by the High Court as an application under [subpart 2](#DLM3598252) for an order recognising customary marine title.
+
+<details><summary>Amendment history</summary>
+
+- Section 125(3)(b): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 ### Notices
 
@@ -3230,8 +3241,6 @@ In this Part,—
 >
 > **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 [Section 7(1)](../1987/65-conservation-act-1987.md#DLM104251) and (1A): omit “or foreshore” in each place it appears.
 
 [Section 17H](../1987/65-conservation-act-1987.md#DLM104613): add:
@@ -3248,8 +3257,6 @@ In this Part,—
 
 > - (ab) the Marine and Coastal Area (Takutai Moana) Act 2011:
 
-.
-
 [Section 39(7)](../1987/65-conservation-act-1987.md#DLM106641): omit “all foreshore and seabed” and substitute “any marine and coastal area”.
 
 <a id="DLM3213532"></a>
@@ -3265,8 +3272,6 @@ In this Part,—
 >   - (i) the owner (and occupier, if any) of the land; or
 >   - (ii) in the case of land in the common marine and coastal area that is not a customary marine title area, the appropriate Minister
 
-.
-
 [Section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543): definition of **public foreshore and seabed**: repeal.
 
 [Section 2(1)](../1991/70-crown-minerals-act-1991.md#DLM242543): insert in their appropriate alphabetical order:
@@ -3281,54 +3286,52 @@ In this Part,—
 >
 > **customary marine title order** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 [Section 2(2)](../1991/70-crown-minerals-act-1991.md#DLM242543): insert “or land in the common marine and coastal area” after “Crown land”.
 
 [Section 2(2)(b)](../1991/70-crown-minerals-act-1991.md#DLM242543): omit “Crown land is public foreshore and seabed” and substitute “land is part of the common marine and coastal area”.
 
-[Section 25(1A)](../1991/70-crown-minerals-act-1991.md#DLM5226925): repeal and substitute:
+[Section 25(1A)](../1991/70-crown-minerals-act-1991.md#DLM246328): repeal and substitute:
 
 > (1A) The Minister may not grant an exploration permit or a mining permit under this section in respect of minerals that are privately owned, except in the case of minerals owned by customary marine title groups,—
 >
 > - (a) as provided for by section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 > - (b) subject to section 84 of that Act.
 
-[Section 32(7)](../1991/70-crown-minerals-act-1991.md#DLM5226938): add “except in the case of minerals owned by customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act”.
+[Section 32(7)](../1991/70-crown-minerals-act-1991.md#DLM246341): add “except in the case of minerals owned by customary marine title groups, as provided for in section 83(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 and subject to section 84 of that Act”.
 
-[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM5227101): omit “the owner and occupier” and substitute “each owner and occupier, and any customary marine title group”.
+[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM246396): omit “the owner and occupier” and substitute “each owner and occupier, and any customary marine title group”.
 
-[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM5227101): omit “every owner and every occupier of the land” and substitute “each person or group whose consent is required”.
+[Section 49(3)](../1991/70-crown-minerals-act-1991.md#DLM246396): omit “every owner and every occupier of the land” and substitute “each person or group whose consent is required”.
 
-[Section 49(4)](../1991/70-crown-minerals-act-1991.md#DLM5227101): insert “or customary marine title group” after “occupier”.
+[Section 49(4)](../1991/70-crown-minerals-act-1991.md#DLM246396): insert “or customary marine title group” after “occupier”.
 
-[Section 50](../1991/70-crown-minerals-act-1991.md#DLM5227104): add:
+[Section 50](../1991/70-crown-minerals-act-1991.md#DLM246397): add:
 
 > (2) This section does not apply in the case of entry onto land that is in the common marine and coastal area.
 
-[Section 53](../1991/70-crown-minerals-act-1991.md#DLM5227117): add:
+[Section 53](../1991/70-crown-minerals-act-1991.md#DLM246703): add:
 
 > (3) Subsection (2) does not apply if the permit relates to land in the common marine and coastal area, but if the permit relates to land described in Schedule 4, the permit holder may exercise the permit only—
 >
 > - (a) in respect of land that is not subject to a customary marine title order or agreement; and
 > - (b) in accordance with an access agreement agreed in writing between the permit holder and the appropriate Minister.
 
-[Section 54](../1991/70-crown-minerals-act-1991.md#DLM5227119): add:
+[Section 54](../1991/70-crown-minerals-act-1991.md#DLM246704): add:
 
 > (3) Subsection (2) does not apply if the permit relates to land in the common marine and coastal area, but if the permit relates to land described in Schedule 4, the permit holder may exercise the permit only—
 >
 > - (a) in respect of land that is not subject to a customary marine title order or agreement; and
 > - (b) in accordance with an access agreement agreed in writing between the permit holder and the appropriate Minister.
 
-[Section 55](../1991/70-crown-minerals-act-1991.md#DLM5227123): add:
+[Section 55](../1991/70-crown-minerals-act-1991.md#DLM246706): add:
 
 > (3) Land within the common marine and coastal area is deemed, for the purpose of subsection (2), not to be within any of the classes of land described in that subsection.
 
-Heading to [section 61](../1991/70-crown-minerals-act-1991.md#DLM5227132): add “**and land in common marine and coastal area**”.
+Heading to [section 61](../1991/70-crown-minerals-act-1991.md#DLM246714): add “**and land in common marine and coastal area**”.
 
-[Section 61(1)](../1991/70-crown-minerals-act-1991.md#DLM5227132): add “or the common marine and coastal area”.
+[Section 61(1)](../1991/70-crown-minerals-act-1991.md#DLM246714): add “or the common marine and coastal area”.
 
-[Section 61(1A)](../1991/70-crown-minerals-act-1991.md#DLM5227132): insert “or land of the common marine and coastal area” after “1977)”.
+[Section 61(1A)](../1991/70-crown-minerals-act-1991.md#DLM246714): insert “or land of the common marine and coastal area” after “1977)”.
 
 <a id="DLM3597466"></a>
 
@@ -3344,14 +3347,10 @@ Heading to [section 61](../1991/70-crown-minerals-act-1991.md#DLM5227132): add �
 >
 > **protected customary rights order** and **agreement** have the meanings given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 [Section 11(2)(c)](../1996/88-fisheries-act-1996.md#DLM395397): repeal and substitute:
 
 > - (c) sections 7 and 8 of the Hauraki Gulf Marine Park Act 2000 (for the Hauraki Gulf as defined in that Act); and
 > - (d) a planning document lodged with the Minister of Fisheries by a customary marine title group under section 91 of the Marine and Coastal Area (Takutai Moana) Act 2011—
-
-.
 
 Heading to [section 89B](../1996/88-fisheries-act-1996.md#DLM396920): omit “**customary rights orders**” and substitute “**protected customary rights**”.
 
@@ -3376,8 +3375,6 @@ Paragraph (a)(v) and (va) of the definition of **state area** in [section 2(1)](
 > - (v) the common marine and coastal area (as defined in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011; and
 > - (va) reclaimed land vested in the Crown under section 30 or 31 of that Act; and
 
-.
-
 <a id="DLM3213547"></a>
 
 #### [Hauraki Gulf Marine Park Act 2000](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM52557) (2000 No 1)
@@ -3401,8 +3398,6 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 > **customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 >
 > **planning document** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 [Section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/38-historic-places-act-1993.md): insert after subsection (3A):
 
@@ -3432,8 +3427,6 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 >
 > **structure** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 [Schedule 1](../2002/6-local-government-rating-act-2002.md#DLM133512): Part 1: clause 2(b) and (c): repeal.
 
 [Schedule 1](../2002/6-local-government-rating-act-2002.md#DLM133512): Part 1: insert after clause 22:
@@ -3461,15 +3454,11 @@ Heading to [section 39](../2000/1-hauraki-gulf-marine-park-act-2000.md#DLM53181)
 
 > **common marine and coastal area** has the same meaning as in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Paragraph (a) of the definition of **railway** in section 2(1): insert “or forming part of the common marine and coastal area” after “the Reserves Act 1977”.
 
 [Section 24](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM57642): insert after paragraph (a):
 
 > - (ab) occupy, use, or manage any railway that is located in the common marine and coastal area:
-
-.
 
 [Section 117(1)](../1981/119-new-zealand-railways-corporation-act-1981.md#DLM58268): insert “or of the common marine and coastal area” after “a public reserve”.
 
@@ -3490,8 +3479,6 @@ New section 11A: insert after section 11:
 Section 2: insert in its appropriate alphabetical order:
 
 > **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 Definition of **Government work** in section 2: omit “public foreshore and seabed” and substitute “common marine and coastal area”.
 
@@ -3537,8 +3524,6 @@ Definitions of **access rights**, **board**, **customary rights order**, **fores
 >
 > **RMA permission right** means the right provided for a customary marine title group by sections 66 and 68 of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 Definition of **affected order holder** in [section 2AA(2)](../1991/69-resource-management-act-1991.md#DLM2408220): repeal.
 
 Definition of **limited notification** in [section 2AA(2)](../1991/69-resource-management-act-1991.md#DLM2408220): omit “or affected order holder”.
@@ -3577,21 +3562,15 @@ Heading above [section 17A](../1991/69-resource-management-act-1991.md#DLM232508
 
 > - (ii) the occupation of space in, and the extraction of sand, shingle, shell, or other natural material from, the coastal marine area, to the extent that it is within the common marine and coastal area:
 
-.
-
 [Section 33(2)](../1991/69-resource-management-act-1991.md#DLM232593): omit “board of a foreshore and seabed reserve,”.
 
 [Section 35(2)(e)](../1991/69-resource-management-act-1991.md#DLM233009): repeal and substitute:
 
 > - (e) in the case of a regional council, the exercise of a protected customary right in its region, including any controls imposed on the exercise of that right under Part 3 of the Marine and Coastal Area (Takutai Moana) Act 2011—
 
-.
-
 [Section 35(5)(jb)](../1991/69-resource-management-act-1991.md#DLM233009): repeal and substitute:
 
 > - (jb) in the case of a regional council, records of every protected customary rights order or agreement relating to a part of the common marine and coastal area within its region; and
-
-.
 
 [Section 37B(d)](../1991/69-resource-management-act-1991.md#DLM233052): repeal.
 
@@ -3613,8 +3592,6 @@ Heading above [section 17A](../1991/69-resource-management-act-1991.md#DLM232508
 [Section 62(1)(b)](../1991/69-resource-management-act-1991.md#DLM233397): repeal and substitute:
 
 > - (b) the resource management issues of significance to iwi authorities in the region; and
-
-.
 
 [Section 64A(1)](../1991/69-resource-management-act-1991.md#DLM233610): omit “coastal marine area (relating to land of the Crown in the coastal marine area or land in the coastal marine area vested in the regional council)” and substitute “common marine and coastal area”.
 
@@ -3653,8 +3630,6 @@ Heading above [section 85A](../1991/69-resource-management-act-1991.md#DLM233840
 
 > - (a) the effects of the proposed activity on the exercise of a protected customary right; and
 
-.
-
 [Section 85B(2)(b)](../1991/69-resource-management-act-1991.md#DLM233842): omit “recognised customary activity” and substitute “protected customary right”.
 
 [Section 85B(2)(d)](../1991/69-resource-management-act-1991.md#DLM233842): omit “recognised customary activity” and substitute “exercise of a protected customary right”.
@@ -3666,8 +3641,6 @@ Heading above [section 85A](../1991/69-resource-management-act-1991.md#DLM233840
 > - (a) the consent authority must grant a resource consent except if—
 >   - (i) section 106 applies; or
 >   - (ii) section 55(2) of the Marine and Coastal Area (Takutai Moana) Act 2011 applies; and
-
-.
 
 [Section 95B(1)](../1991/69-resource-management-act-1991.md#DLM2416410): omit “or affected order holders” and substitute “an affected protected customary rights group or affected customary marine title group”.
 
@@ -3705,8 +3678,6 @@ New section 95G: insert after [section 95F](../1991/69-resource-management-act-1
 
 > - (iv) wāhi tapu conditions included in a customary marine title order or agreement:
 > - (v) section 55(2) of the Marine and Coastal Area (Takutai Moana) Act 2011:
-
-.
 
 [Sections 107A to 107D](../1991/69-resource-management-act-1991.md#DLM234801): repeal.
 
@@ -3804,8 +3775,6 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 >   - (iii) the extraction of any sand, shingle, shell, and other natural materials from an area described in subparagraph (i) or (ii); and
 >   - (iv) the use of geothermal energy:
 
-.
-
 [Schedule 1](../1991/69-resource-management-act-1991.md#DLM240686): clause 2(2)(c): repeal and substitute:
 
 > - (c) any customary marine title group in the region.
@@ -3838,8 +3807,6 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 > **common marine and coastal area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 [Section 4](../1993/4-te-ture-whenua-maori-act-1993.md#DLM289897): paragraph (b) of the definition of **land**: omit “public foreshore and seabed” and substitute “common marine and coastal area”.
 
 [Section 43(7)](../1993/4-te-ture-whenua-maori-act-1993.md#DLM290907): repeal.
@@ -3862,13 +3829,9 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 
 > **customary marine title** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
-.
-
 [Clause 16(g)(ii)](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2007/212-commodity-levies-mussel-oyster-and-salmon-order-2007.md): revoke and substitute:
 
 > - (ii) claims made under section 94 of the Marine and Coastal Area (Takutai Moana) Act 2011 for recognition of a protected customary right or customary marine title; and
-
-.
 
 <a id="DLM3598247"></a>
 
@@ -3877,8 +3840,6 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 [Regulation 2](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168290): insert in its appropriate alphabetical order:
 
 > **customary marine title area** has the meaning given in section 9(1) of the Marine and Coastal Area (Takutai Moana) Act 2011
-
-.
 
 [Regulation 6](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168824): add:
 
@@ -3893,8 +3854,6 @@ Heading to [section 293A](../1991/69-resource-management-act-1991.md#DLM238254):
 [Regulation 10(2)](../../../secondary-legislation/pco-drafted/1992/322-marine-mammals-protection-regulations-1992.md#DLM168828): insert after paragraph (h):
 
 > - (ha) a customary marine title group that, in the opinion of the consent authority, may be adversely affected by the grant of a resource consent for an accommodated activity:
-
-.
 
 **Reprints notes**
 
@@ -3911,6 +3870,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 Heritage New Zealand Pouhere Taonga Act 2014 (2014 No 26): [section 107](../2014/26-heritage-new-zealand-pouhere-taonga-act-2014.md#DLM4005646)
 
