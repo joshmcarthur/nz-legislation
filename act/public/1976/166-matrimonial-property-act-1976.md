@@ -9,9 +9,9 @@ assent: "1976-12-14"
 
 # Property (Relationships) Act 1976
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2014-12-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1976/166-matrimonial-property-act-1976.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1976/166-matrimonial-property-act-1976.md) · [Official version](https://www.legislation.govt.nz/act/public/1976/166/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 December 2014
+**Version as at:** 18 October 2016
 
 **Former title:** Matrimonial Property Act 1976
 
@@ -3163,7 +3163,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 
 (2) A party to proceedings in which there is made a decision to which subsection (1) applies, or any other person prejudicially affected by the decision, may appeal to the High Court against the decision.
 
-(3) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (2) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(3) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (2) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (4) On the *ex parte* application of the appellant, the Family Court or District Court (as the case requires) may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -3174,6 +3174,7 @@ provided that, if the court thinks proper, it may order any party to refund to t
 <details><summary>Amendment history</summary>
 
 - Section 39: replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
+- Section 39(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 39(6): amended, on 26 April 2005, by [section 3(1)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 
 </details>
@@ -4097,7 +4098,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
   - (ii) certifying that the lawyer has explained to the surviving spouse or partner the effect and implications of the notice; and
 - (c) must be lodged—
   - (i) with the administrator of the estate of the deceased spouse or partner; or
-  - (ii) if administration of that estate has not been granted in New Zealand, in the registry of the High Court in which an application for a grant of administration of that estate would, under the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md), be required to be filed.
+  - (ii) if administration of that estate has not been granted in New Zealand, in the registry of the High Court in which an application for a grant of administration of that estate would, under the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800), be required to be filed.
 
 (3) A notice given under subsection (2) by a minor has effect as if the minor were of full age.
 
@@ -4109,6 +4110,7 @@ A surviving spouse or civil union partner may apply under this Act for a divisio
 - Section 65(1): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 65(2)(b)(ii): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
 - Section 65(2)(c)(i): amended, on 26 April 2005, by [section 3(2)](../2005/19-property-relationships-amendment-act-2005.md#DLM336394) of the Property (Relationships) Amendment Act 2005 (2005 No 19).
+- Section 65(2)(c)(ii): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -5089,6 +5091,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Property (Relationships) Amendment Act (No 2) 2013](../2013/82-property-relationships-amendment-act-no-2-2013.md#DLM5617403) (2013 No 82)
 
