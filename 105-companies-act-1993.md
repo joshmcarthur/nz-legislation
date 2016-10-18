@@ -9,9 +9,9 @@ assent: "1993-09-28"
 
 # Companies Act 1993
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-05-13/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/105-companies-act-1993.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1993/105-companies-act-1993.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1993/105-companies-act-1993.md) · [Official version](https://www.legislation.govt.nz/act/public/1993/105/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 13 May 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 28 September 1993
 
@@ -5976,7 +5976,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 230 Effect of compromise
 
-(1) A compromise, including any amendment proposed at the meeting, is approved by creditors, or a class of creditors, if, at a meeting of creditors or that class of creditors conducted in accordance with [Schedule 5](#DLM323523), the compromise, including any amendment, is adopted in accordance with [clause 5](#DLM323294) of that schedule.
+(1) A compromise, including any amendment proposed at the meeting, is approved by creditors, or a class of creditors, if, at a meeting of creditors or that class of creditors conducted in accordance with [Schedule 5](#DLM323523), the compromise, including any amendment, is adopted in accordance with [clause 5](#DLM323531) of that schedule.
 
 (2) A compromise, including any amendment, approved by creditors or a class of creditors of a company in accordance with this Part is binding on the company and on—
 
@@ -9406,13 +9406,15 @@ The variation or revocation of a declaration under [section 310K](#DLM322392) do
 
 - (a) identify each company to which the proposed order relates; and
 - (b) summarise all information known to the applicant that is material to whether the order should be made; and
-- (c) state that a person to whom the notice must be given may oppose the application by filing a statement of defence in accordance with the High Court Rules.
+- (c) state that a person to whom the notice must be given may oppose the application by filing a statement of defence in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
-(3) The notice requirement in this section is in addition to anything required by the High Court Rules to be done.
+(3) The notice requirement in this section is in addition to anything required by the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) to be done.
 
 <details><summary>Amendment history</summary>
 
 - Section 239AES: inserted, on 1 November 2007, by [section 6](../2006/56-companies-amendment-act-2006.md#DLM387963) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 239AES(2)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 239AES(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -10059,7 +10061,7 @@ on such terms and conditions as the court thinks fit.
 
 <details><summary>Amendment history</summary>
 
-- Section 256(2)(b): amended, on 3 June 1998, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Companies Amendment Act 1998 (1998 No 31).
+- Section 256(2)(b): amended, on 3 June 1998, by [section 11](../1998/31-companies-amendment-act-1998.md#DLM426280) of the Companies Amendment Act 1998 (1998 No 31).
 
 </details>
 
@@ -10417,13 +10419,15 @@ If a person whose rights would be affected by the disclaimer of onerous property
 
 - (a) identify each company to which the proposed order relates; and
 - (b) summarise all information known to the applicant that is material to whether the order should be made; and
-- (c) state that a person to whom the notice must be given may oppose the application by filing a statement of defence in accordance with the High Court Rules.
+- (c) state that a person to whom the notice must be given may oppose the application by filing a statement of defence in accordance with the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
-(4) The notice requirement in this section is in addition to anything required to be done by the High Court Rules.
+(4) The notice requirement in this section is in addition to anything required to be done by the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
 <details><summary>Amendment history</summary>
 
 - Section 271A: inserted, on 1 November 2007, by [section 23](../2006/56-companies-amendment-act-2006.md#DLM389238) of the Companies Amendment Act 2006 (2006 No 56).
+- Section 271A(3)(c): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Section 271A(4): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -12158,9 +12162,8 @@ A company is removed from the New Zealand register when a notice signed by the R
 
 (4) Where a notice is given of an intention to remove a company from the New Zealand register, in addition to an objection to the removal on 1 or more of the grounds identified in subsection (1), in relation to any of the grounds for removal specified in the first column of the following table, any person may deliver to the Registrar, not later than the date specified in the notice, an objection to the removal on any of the corresponding grounds specified in the second column of the following table:
 
-|  |  |
-| --- | --- |
 | **Grounds for removal** | **Grounds for objection** |
+| --- | --- |
 | The company does not comply with [section 10](#DLM320108) | The company complies with [section 10](#DLM320108) |
 | The company has failed to respond to a requirement made under [section 365(1)(caaa) or (c)](#DLM323213) | The company has responded to the requirement made under [section 365(1)(caaa) or (c)](#DLM323213) |
 | The Registrar has reasonable grounds to believe that the company, or 1 or more of its directors or shareholders, has failed to respond to a requirement made in relation to that or another company under [section 365F](#DLM6462562) or [365G](#DLM6462564) | Information has been disclosed as required by the Registrar under [section 365F](#DLM6462562) or [365G](#DLM6462564) (in accordance with any specification under [section 365H](#DLM6462569)) |
@@ -15988,6 +15991,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 New Zealand Business Number Act 2016 (2016 No 16): [section 41](../2016/16-new-zealand-business-number-act-2016.md#DLM6431601)
 
