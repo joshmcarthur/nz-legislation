@@ -10,9 +10,9 @@ gazetted: "2000-11-23"
 
 # Employment Court Regulations 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2014-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2000/250-employment-court-regulations-2000.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2000/250/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2014
+**Version as at:** 18 October 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -116,12 +116,13 @@ SR 1991/226 r 3
 
 - (a) as nearly as may be practicable in accordance with—
   - (i) the provisions of the Act or the regulations or rules affecting any similar case; or
-  - (ii) the provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) affecting any similar case; or
+  - (ii) the provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) affecting any similar case; or
   - (iii) the provisions of the rules (other than those on registrable Australian judgments) in the [Trans-Tasman Proceedings Regulations and Rules 2013](../2013/350-trans-tasman-proceedings-regulations-and-rules-2013.md#DLM5500300), but only insofar as the case is or involves a proceeding in which an initiating document is to be or has been served on a defendant in Australia under [section 13](../../../act/public/2010/108-trans-tasman-proceedings-act-2010.md#DLM2576333) of the Trans-Tasman Proceedings Act 2010; or
 - (b) if there are no such provisions, then in such manner as the court considers will best promote the object of the Act and the ends of justice.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(2)(a)(ii): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Regulation 6(2)(a)(iii): inserted, on 11 October 2013, by [regulation 5](../2013/346-employment-court-trans-tasman-proceedings-act-2010-amendment-regulations-2013.md#DLM5498809) of the Employment Court (Trans-Tasman Proceedings Act 2010) Amendment Regulations 2013 (SR 2013/346).
 
 </details>
@@ -187,23 +188,36 @@ SR 1991/226 r 3
 
 #### 9 Proceedings founded on tort and proceedings for grant of injunctions
 
-(1) The provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) that apply in relation to proceedings founded on tort apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(b)](#DLM2034734) applies.
+(1) The provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) that apply in relation to proceedings founded on tort apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(b)](#DLM2034734) applies.
 
-(2) The provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) that apply in relation to proceedings for the grant of injunctions apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(c)](#DLM2034734) applies.
+(2) The provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) that apply in relation to proceedings for the grant of injunctions apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(c)](#DLM2034734) applies.
 
 (3) Subclauses (1) and (2) are subject to the other provisions of these regulations and to any rules made, or directions given, by the court.
 
 SR 1991/226 rr 16(4), 17(4)
 
+<details><summary>Amendment history</summary>
+
+- Regulation 9(1): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+- Regulation 9(2): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
+
 <a id="DLM2034738"></a>
 
 #### 10 Proceedings on application for review
 
-(1) The provisions of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and the provisions of the [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) that apply in relation to applications for review apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(f)](#DLM2034734) applies.
+(1) The provisions of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1972/130-judicature-amendment-act-1972.md) of the Judicature Amendment Act 1972 and the provisions of the [High Court Rules 2016](../2016/225-high-court-rules-2016.md#DLM6959800) that apply in relation to applications for review apply, with all necessary modifications, in relation to any proceedings to which [regulation 8(1)(f)](#DLM2034734) applies.
 
 (2) Subclause (1) is subject to the other provisions of these regulations and to any rules made, or directions given, by the court.
 
 SR 1991/226 r 21(4)
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(1): amended, on 18 October 2016, by [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
+
+</details>
 
 <a id="DLM3662911"></a>
 
@@ -2818,7 +2832,7 @@ Dated at \[*place*\] this  \_\_\_\_ day of  \_\_\_\_ 20 \_\_\_\_
 
 |  |  |
 | --- | --- |
-| The seal of the Employment Court was affixed by me, \[*name*\], Registrar of the Employment Court | ![Image](250-employment-court-regulations-2000/employmentsch1form15bracketsymbol.jpg) |
+| The seal of the Employment Court was affixed by me, \[*name*\], Registrar of the Employment Court | ![curly bracket](250-employment-court-regulations-2000/employmentsch1form15bracketsymbol.jpg) |
 
 \_\_\_\_ <br>Signature
 
@@ -3235,6 +3249,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../../../act/public/2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Employment Court Amendment Regulations 2014](../2014/175-employment-court-amendment-regulations-2014.md#DLM5996600) (LI 2014/175)
 
