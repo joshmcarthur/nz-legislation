@@ -9,9 +9,9 @@ assent: "2000-08-19"
 
 # Employment Relations Act 2000
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-04-04/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/24-employment-relations-act-2000.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2000/24-employment-relations-act-2000.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2000/24-employment-relations-act-2000.md) · [Official version](https://www.legislation.govt.nz/act/public/2000/24/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 4 April 2016
+**Version as at:** 18 October 2016
 
 **Assent:** 19 August 2000
 
@@ -7951,13 +7951,14 @@ If a matter before the Authority relates principally to an alleged breach of emp
 
 (3) The Authority is not bound to treat a matter as being a matter of the type described by the parties, and may, in investigating the matter, concentrate on resolving the employment relationship problem, however described.
 
-(4) The Authority may not make a freezing order or search order as provided for in the High Court Rules.
+(4) The Authority may not make a freezing order or search order as provided for in the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
 <details><summary>Amendment history</summary>
 
 - Section 160(1)(c): amended, on 1 December 2004, by [section 54](../2004/86-employment-relations-amendment-act-no-2-2004.md#DLM316453) of the Employment Relations Amendment Act (No 2) 2004 (2004 No 86).
 - Section 160(2A): inserted, on 1 April 2011, by [section 29(1)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331908) of the Employment Relations Amendment Act 2010 (2010 No 125).
 - Section 160(4): added, on 1 April 2011, by [section 29(2)](../2010/125-employment-relations-amendment-act-2010.md#DLM3331908) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 160(4): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -8261,7 +8262,7 @@ Each member of the Authority must, before entering on the exercise of any of his
 - (a) any material it receives that is relevant to the case of the absent party; and
 - (b) an opportunity to comment on the material before the Authority takes it into account.
 
-(4) To avoid doubt, subsections (2) and (3) do not limit the powers of the Authority to make *ex parte* orders (except a freezing order or search order as provided for in the High Court Rules).
+(4) To avoid doubt, subsections (2) and (3) do not limit the powers of the Authority to make *ex parte* orders (except a freezing order or search order as provided for in the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800)).
 
 (5) The Authority may meet with the parties at the times and places fixed by a member of the Authority or an officer of the Authority.
 
@@ -8270,6 +8271,7 @@ Each member of the Authority must, before entering on the exercise of any of his
 <details><summary>Amendment history</summary>
 
 - Section 173: substituted, on 1 April 2011, by [section 33](../2010/125-employment-relations-amendment-act-2010.md#DLM3172556) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 173(4): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -8848,11 +8850,12 @@ the court must direct, in relation to the issues involved in the matter, the nat
 - (b) as if, for the word “member”, there were substituted the word “Judge”; and
 - (c) with all other necessary modifications.
 
-(3) In addition to the powers described in subsection (1), the court has the same powers of the High Court to make a freezing order and a search order as provided for in the High Court Rules.
+(3) In addition to the powers described in subsection (1), the court has the same powers of the High Court to make a freezing order and a search order as provided for in the [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800).
 
 <details><summary>Amendment history</summary>
 
 - Section 190(3): added, on 1 April 2011, by [section 36](../2010/125-employment-relations-amendment-act-2010.md#DLM3172562) of the Employment Relations Amendment Act 2010 (2010 No 125).
+- Section 190(3): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 
 </details>
 
@@ -12568,6 +12571,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Employment Relations Amendment Act 2016](../2016/9-employment-relations-amendment-act-2016.md#DLM6774102) (2016 No 9)
 
