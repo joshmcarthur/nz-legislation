@@ -9,9 +9,9 @@ assent: "1981-01-21"
 
 # Family Proceedings Act 1980
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2014-03-31/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1980/94-family-proceedings-act-1980.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1980/94-family-proceedings-act-1980.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1980/94-family-proceedings-act-1980.md) · [Official version](https://www.legislation.govt.nz/act/public/1980/94/en/2016-10-18/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 31 March 2014
+**Version as at:** 18 October 2016
 
 **Assent:** 21 January 1981
 
@@ -4140,7 +4140,7 @@ Neither the dismissal of an application under this Act by a District Court or a 
   - (i) [section 162](#DLM41840) to appoint a lawyer to represent a child; or
   - (ii) [section 162A](#DLM6029205) to appoint, or to direct the Registrar of the court to appoint, a lawyer to assist the court.
 
-(1B) The [High Court Rules](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1908/89-judicature-act-1908.md) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
+(1B) The [High Court Rules 2016](../../../secondary-legislation/pco-drafted/2016/225-high-court-rules-2016.md#DLM6959800) and [sections 74 to 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947, with all necessary modifications, apply to an appeal under subsection (1) as if it were an appeal under [section 72](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of that Act.
 
 (2) On the *ex parte* application of the appellant, the District Court may order that the appellant must not be required under [section 74(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1947/16-magistrates-courts-act-1947.md) of the District Courts Act 1947 to give the Registrar of the High Court security for costs.
 
@@ -4174,6 +4174,7 @@ Neither the dismissal of an application under this Act by a District Court or a 
 - Section 174(1): amended, on 31 March 2014, by [section 11(2)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 174(1A): replaced, on 31 March 2014, by [section 11(3)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
 - Section 174(1B): inserted, on 31 March 2014, by [section 11(3)](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617039) of the Family Proceedings Amendment Act (No 2) 2013 (2013 No 80).
+- Section 174(1B): amended, on 18 October 2016, by [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564) of the Senior Courts Act 2016 (2016 No 48).
 - Section 174(2): replaced, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 174(2A): inserted, on 24 November 2003, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2002/63-district-courts-amendment-act-2002.md) of the District Courts Amendment Act 2002 (2002 No 63).
 - Section 174(3): amended, on 26 April 2005, by [section 44(1)](../2004/102-civil-union-act-2004.md#DLM323481) of the Civil Union Act 2004 (2004 No 102).
@@ -4811,6 +4812,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Senior Courts Act 2016 (2016 No 48): [section 183(c)](../2016/48-senior-courts-act-2016.md#DLM5759564)
 
 [Family Proceedings Amendment Act (No 2) 2013](../2013/80-family-proceedings-amendment-act-no-2-2013.md#DLM5617003) (2013 No 80)
 
