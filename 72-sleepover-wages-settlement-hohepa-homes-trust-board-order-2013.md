@@ -10,7 +10,9 @@ gazetted: "2013-04-04"
 
 # Sleepover Wages (Settlement) (Hohepa Homes Trust Board) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/72-sleepover-wages-settlement-hohepa-homes-trust-board-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/72-sleepover-wages-settlement-hohepa-homes-trust-board-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/72-sleepover-wages-settlement-hohepa-homes-trust-board-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/72/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/72-sleepover-wages-settlement-hohepa-homes-trust-board-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/72-sleepover-wages-settlement-hohepa-homes-trust-board-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/72-sleepover-wages-settlement-hohepa-homes-trust-board-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/72/en/2016-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 October 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,18 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 2nd day of April 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Sleepover Wages (Settlement) (Hohepa Homes Trust Board) Order 2013: revoked, on the close of 18 October 2016, pursuant to [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Wages (Settlement) Act 2011 (2011 No 98).
+
+</details>
 
 Pursuant to [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Wages (Settlement) Act 2011, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Health (made after consultation with the Minister of Labour), makes the following order.
 
@@ -60,7 +74,7 @@ In this order,—
 
 **transitional formula 1** means—
 
-(((a × b) + c) × 0.50) – d = e
+(((a × b) + c) × 0.50) − d = e
 
 where—
 
@@ -76,7 +90,7 @@ where—
 
 **transitional formula 2** means—
 
-(((a × b) + c) × 0.75) – d = e
+(((a × b) + c) × 0.75) − d = e
 
 where—
 
@@ -163,7 +177,7 @@ For the purpose of calculating the back wages payable to each qualifying employe
 | Period beginning on 1 July 2012 and ending with the close of the day before the date that is 2 months from the date on which this order comes into force | The amount calculated in accordance with transitional formula 2 |
 | Period beginning on the date that is 2 months from the date on which this order comes into force and ending with the close of 30 June 2013 | 75% of the applicable minimum hourly rate for each hour of the sleepover |
 
-Michael Webster, <br>for Clerk of the Executive Council.
+Michael Webster,<br>for Clerk of the Executive Council.
 
 <a id="DLM5103678"></a>
 
@@ -202,8 +216,24 @@ This order, which comes into force on 5 April 2013, modifies and extends the ope
 - for sleepovers performed between the date that is 2 months from the date on which this order comes into force and the close of 30 June 2013, an employee of the specified employer must be paid 75% of the applicable minimum hourly rate:
 - if, before the commencement of this order, an employee of the specified employer would have received an amount greater than that specified in this order, he or she will be entitled to be paid that greater amount.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 April 2013.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Sleepover Wages (Settlement) (Hohepa Homes Trust Board) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Sleepover Wages (Settlement) Act 2011 (2011 No 98): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md)
