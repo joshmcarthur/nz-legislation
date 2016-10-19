@@ -10,7 +10,9 @@ gazetted: "2013-04-04"
 
 # Sleepover Wages (Settlement) (Christchurch Residential Care Limited) Order 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/69-sleepover-wages-settlement-christchurch-residential-care-limited-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/69-sleepover-wages-settlement-christchurch-residential-care-limited-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/69-sleepover-wages-settlement-christchurch-residential-care-limited-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/69/en/2013-04-02/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/69-sleepover-wages-settlement-christchurch-residential-care-limited-order-2013.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/69-sleepover-wages-settlement-christchurch-residential-care-limited-order-2013.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/69-sleepover-wages-settlement-christchurch-residential-care-limited-order-2013.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/69/en/2016-10-19/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 19 October 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -19,6 +21,18 @@ Rt Hon Dame Sian Elias, Administrator of the Government
 At Wellington this 2nd day of April 2013
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Health.
+
+<details><summary>Amendment history</summary>
+
+- Sleepover Wages (Settlement) (Christchurch Residential Care Limited) Order 2013: revoked, on the close of 18 October 2016, pursuant to [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Wages (Settlement) Act 2011 (2011 No 98).
+
+</details>
 
 Pursuant to [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Sleepover Wages (Settlement) Act 2011, Her Excellency the Administrator of the Government, acting on the advice and with the consent of the Executive Council, and on the recommendation of the Minister of Health (made after consultation with the Minister of Labour), makes the following order.
 
@@ -100,7 +114,7 @@ In this order,—
 | Period beginning on 1 July 2012 and ending with the close of 24 December 2012 | 75% of the applicable minimum hourly rate |
 | Period beginning on 25 December 2012 and ending with the close of 30 June 2013 | 100% of the applicable minimum hourly rate |
 
-Michael Webster, <br>for Clerk of the Executive Council.
+Michael Webster,<br>for Clerk of the Executive Council.
 
 <a id="DLM5104744"></a>
 
@@ -124,8 +138,24 @@ The Act implements a settlement of litigation between Idea Services Limited and 
 
 *[Clause 7](#DLM5104723)* modifies [section 22(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of the Act, which sets out how sleepover wages are to be calculated for sleepovers performed after commencement of the Act by those employees to whom [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md) of Part 2 of the Act applies. The section implements a staged progression towards payment of the full minimum hourly wage payable under the [Minimum Wage Act 1983](../../../act/public/1983/115-minimum-wage-act-1983.md#DLM74092). Under *clause 7*, for sleepovers performed on or after 18 October 2011, an employee of the specified employer will be entitled to be paid either the rate that is specified in the Act for the relevant period of time or the amount the employee would have received immediately before the date of commencement of this order, whichever is greater.
 
-Issued under the authority of the Acts and Regulations Publication Act 1989.
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 4 April 2013.
 
-This order is administered by the Ministry of Health.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Sleepover Wages (Settlement) (Christchurch Residential Care Limited) Order 2013 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+Sleepover Wages (Settlement) Act 2011 (2011 No 98): [section 7(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/98-sleepover-wages-settlement-act-2011.md)
