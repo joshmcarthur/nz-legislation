@@ -10,9 +10,9 @@ gazetted: "2013-06-27"
 
 # Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2014-08-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/283-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/283/en/2016-10-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 August 2014
+**Version as at:** 21 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -52,6 +52,34 @@ In these regulations, unless the context otherwise requires,—
 
 **Act** means the [Exclusive Economic Zone and Continental Shelf (Environmental Effects) Act 2012](../../../act/public/2012/72-exclusive-economic-zone-and-continental-shelf-environmental-effects-act-2012.md#DLM3955410)
 
+**authorised launch deposit area** means—
+
+- (a) the area within a quadrilateral with the vertices at—
+  - (i) 44.309°S 176.151°E:
+  - (ii) 44.420°S 176.897°E:
+  - (iii) 54.233°S 174.447°E:
+  - (iv) 53.988°S 172.651°E; and
+- (b) the area within a quadrilateral with the vertices at the following points, but only to the extent that it is within the exclusive economic zone or continental shelf:
+  - (i) 38.862°S 175.454°W:
+  - (ii) 37.065°S 163.020°W:
+  - (iii) 38.860°S 162.571°W:
+  - (iv) 39.496°S 175.406°W
+
+**authorised test launch deposit area** means—
+
+- (a) the area within a quadrilateral with the vertices at—
+  - (i) 50.530°S 179.829°E:
+  - (ii) 53.002°S 179.394°W:
+  - (iii) 52.988°S 179.243°W:
+  - (iv) 50.517°S 179.958°E; and
+- (b) the area within a 6-sided polygon with the vertices at—
+  - (i) 45.035°S 178.736°E:
+  - (ii) 45.012°S 178.970°E:
+  - (iii) 46.550°S 179.350°E:
+  - (iv) 48.470°S 179.730°E:
+  - (v) 48.500°S 179.500°E:
+  - (vi) 46.640°S 179.000°E
+
 **customary marine title group** has the meaning given in [section 9(1)](../../../act/public/2011/3-marine-and-coastal-area-takutai-moana-act-2011.md#DLM3213146) of the Marine and Coastal Area (Takutai Moana) Act 2011
 
 **EPA** means the Environmental Protection Authority
@@ -89,7 +117,22 @@ In these regulations, unless the context otherwise requires,—
 
 **sensitive environment**, in relation to the exclusive economic zone or continental shelf, means an area that contains any of the habitats listed in the first column of [Schedule 6](#DLM5270660) (as described in the second column of that schedule)
 
+**space vehicle** means a vehicle that—
+
+- (a) travels or is intended to travel above controlled airspace (meaning controlled airspace designated by rules made under [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/98-civil-aviation-act-1990.md) of the Civil Aviation Act 1990); and
+- (b) jettisons nothing other than the following material during its normal operation:
+  - (i) aluminium, brass, copper, Inconel, nickel, steel, and zinc; and
+  - (ii) adhesive, cork, foam, paint, glass fibre composite, carbon fibre composite, plastic, lithium batteries, and printed circuit boards
+
 **submarine cable** means a submarine cable within the meaning of [section 2](../../../act/public/1996/22-submarine-cables-and-pipelines-protection-act-1996.md#DLM375809) of the Submarine Cables and Pipelines Protection Act 1996.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3 **authorised launch deposit area**: inserted, on 21 October 2016, by [regulation 5](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980421) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 (LI 2016/235).
+- Regulation 3 **authorised test launch deposit area**: inserted, on 21 October 2016, by [regulation 5](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980421) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 (LI 2016/235).
+- Regulation 3 **space vehicle**: inserted, on 21 October 2016, by [regulation 5](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980421) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 (LI 2016/235).
+
+</details>
 
 <a id="DLM5270630"></a>
 
@@ -183,6 +226,35 @@ The kinds of measures include—
 
 - (a) in accordance with subclause (1); or
 - (b) before the date on which these regulations came into force.
+
+<a id="DLM7015715"></a>
+
+#### 8A Deposit of material on seabed from launch of space vehicle
+
+(1) The deposit on the seabed of material jettisoned from any test launch of a space vehicle from New Zealand is a permitted activity if the person undertaking the activity complies with the conditions in subclause (2).
+
+(2) The conditions are that—
+
+- (a) there are no more than 10 space vehicle test launches in total; and
+- (b) all material jettisoned from the space vehicle is deposited within any authorised test launch deposit area; and
+- (c) the person complies with the pre-activity requirements in [Schedule 4A](#DLM7015717); and
+- (d) the person complies with the post-activity requirements in [Schedule 4A](#DLM7015717).
+
+(3) The deposit on the seabed of material jettisoned from any launch (other than a test launch) of a space vehicle from New Zealand is a permitted activity if the person undertaking the activity complies with the conditions in subclause (4).
+
+(4) The conditions are that—
+
+- (a) there are no more than 100 space vehicle launches (other than test launches) in total; and
+- (b) there is no more than 1 space vehicle launch per week; and
+- (c) all material jettisoned from the space vehicle is deposited within any authorised launch deposit area; and
+- (d) the person complies with the pre-activity requirements in [Schedule 4A](#DLM7015717); and
+- (e) the person complies with the post-activity requirements in [Schedule 4A](#DLM7015717).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8A: inserted, on 21 October 2016, by [regulation 6](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980423) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 (LI 2016/235).
+
+</details>
 
 ### Miscellaneous provisions
 
@@ -378,6 +450,50 @@ A person who undertakes marine scientific research, prospecting, or exploration 
 #### 2 Form of post-activity reports
 
 The post-activity report must be provided in [form 4](#DLM5270659) set out in Schedule 5.
+
+<a id="DLM7015717"></a>
+
+## Schedule 4A Pre-activity and post-activity requirements for deposit of material on seabed from launch of space vehicle
+
+[r 8A](#DLM7015715)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4A: inserted, on 21 October 2016, by [regulation 7](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980411) of the Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016 (LI 2016/235).
+
+</details>
+
+<a id="DLM7015727"></a>
+
+#### 1 Pre-activity requirements
+
+(1) The person undertaking the activity must provide the EPA with the following information no later than 5 working days before the planned space vehicle launch:
+
+- (a) the proposed date and time of the launch; and
+- (b) the predicted flight path or paths of the launch; and
+- (c) the authorised test launch deposit area or authorised launch deposit area in which the material jettisoned from the space vehicle is expected to land; and
+- (d) details of any additional proposed actions to avoid, mitigate, or remedy adverse effects of the activity on existing interests.
+
+(2) The person undertaking the activity must provide the EPA with the final date and time of the planned space vehicle launch no later than 24 hours before the launch.
+
+(3) The EPA must publish on its Internet site the information provided under subclause (1) as soon as is reasonably practicable after the person provides it.
+
+<a id="DLM7015729"></a>
+
+#### 2 Post-activity requirements
+
+(1) The person undertaking the activity must provide the EPA with a post-activity report, which must be provided quarterly or after 10 consecutive launches (whichever happens first).
+
+(2) A post-activity report must include the following information:
+
+- (a) the date and time of each space vehicle launch; and
+- (b) the observed flight path of each space vehicle launch; and
+- (c) as far as is reasonably possible, each area in which the material jettisoned from each space vehicle landed; and
+- (d) if the person received any written complaint alleging that the conditions for undertaking the activity were breached,—
+  - (i) a summary of each complaint; and
+  - (ii) an explanation of how the person dealt with each complaint.
+
+(3) The EPA must publish a post-activity report on its Internet site as soon as is reasonably practicable after the person provides it.
 
 <a id="DLM5270655"></a>
 
@@ -698,6 +814,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Exclusive Economic Zone and Continental Shelf (Environmental Effects—Permitted Activities) Amendment Regulations 2016](../2016/235-exclusive-economic-zone-and-continental-shelf-environmental-effectspermitted.md#DLM6980431) (LI 2016/235)
 
 Kaikōura (Te Tai o Marokura) Marine Management Act 2014 (2014 No 59): [section 30](../../../act/public/2014/59-kaikoura-te-tai-o-marokura-marine-management-act-2014.md#DLM5869200)
 
