@@ -10,9 +10,9 @@ gazetted: "2012-08-09"
 
 # Social Security (Criteria for Incentive Payments and Money Management) Regulations 2012
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/207/en/2016-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2012/207-social-security-criteria-for-incentive-payments-and-money-management.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2012/207/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2016
+**Version as at:** 25 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -186,12 +186,18 @@ A young person meets the criteria for the payment of a budgeting incentive payme
 
 (2) A young person receiving a young parent payment may opt out of money management if—
 
-- (a) he or she is 19 years or older; and
+- (a) he or she is 20 years or older; and
 - (b) the payment is being continued under [section 168(1)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
 (3) A young person opts out of money management by giving the chief executive written notice that he or she opts out of money management.
 
 (4) [Regulation 8](#DLM4630128) does not apply to a young person who has opted out of money management under this regulation.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(2)(a): amended, on 25 October 2016, by [section 43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
 
 <a id="DLM4630132"></a>
 
@@ -255,6 +261,6 @@ Editorial and format changes to reprints are made using the powers under [sectio
 
 ### 4 Amendments incorporated in this reprint
 
-Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
+Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [sections 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md), [43(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
 [Social Security (Criteria for Incentive Payments and Money Management) Amendment Regulations 2013](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/247-social-security-criteria-for-incentive-payments-and-money-management-amendment.md) (SR 2013/247)
