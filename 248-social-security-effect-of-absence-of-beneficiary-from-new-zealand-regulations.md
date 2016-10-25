@@ -10,9 +10,9 @@ gazetted: "2013-06-13"
 
 # Social Security (Effect of Absence of Beneficiary from New Zealand) Regulations 2013
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/248/en/2016-04-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2013/248-social-security-effect-of-absence-of-beneficiary-from-new-zealand-regulations.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2013/248/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 April 2016
+**Version as at:** 25 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -139,6 +139,18 @@ The obligations that the beneficiary must continue to meet for the purposes of [
 
 - (c) in the case of a young person receiving a youth support payment under the Act, the obligations in [section 170](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act.
 
+**Other obligations of young persons**
+
+- (d) in the case of a young person who is the spouse or partner of a specified beneficiary (within the meaning of [section 157](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act), the obligations in [section 171](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) of the Act:
+- (e) in the case of a young person who is required, under section 171A of the Act, to receive youth services, the obligations in that section.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 6(d): inserted, on 25 October 2016, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Regulation 6(e): inserted, on 25 October 2016, by [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
 ### Absences of longer than 4 weeks in 52-week period
 
 <a id="DLM5258618"></a>
@@ -209,5 +221,7 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36): [section 37(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md)
 
 [Social Security (Effect of Absence of Beneficiary from New Zealand) Amendment Regulations 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/51-social-security-effect-of-absence-of-beneficiary-from-new-zealand-amendment.md) (LI 2016/51)
