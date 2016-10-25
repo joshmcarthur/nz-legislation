@@ -9,9 +9,9 @@ assent: "1964-12-03"
 
 # Social Security Act 1964
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-07-08/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1964/136-social-security-act-1964.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1964/136-social-security-act-1964.md) · [Official version](https://www.legislation.govt.nz/act/public/1964/136/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 8 July 2016
+**Version as at:** 25 October 2016
 
 **Assent:** 4 December 1964
 
@@ -153,7 +153,7 @@ Every person exercising or performing a function, duty or power under this Act m
   - (ii) any holiday pay; or
   - (iii) any payment in lieu of accumulated leave; or
   - (iv) any payment contingent on the completion of a fixed-term engagement; or
-  - (v) any retirement payment (as defined in [section 80B(3)](#DLM364352)),—
+  - (v) any retirement payment (as defined in [section 80B](#DLM364352)),—
 
   a date which is the number of days (excluding Saturdays and Sundays) after the date on which the person's employment terminated which is equal to the nearest whole number produced by dividing the aggregate amount of any such payments by the amount of the person's normal daily wage or salary before termination of his or her employment
 
@@ -297,7 +297,7 @@ and used for paying or reimbursing those costs
   - (xiv) any lump sum payment received by the person—
     - (A) under a contract of insurance on the life of the person's deceased spouse or partner; or
     - (B) where the person is a dependent child, under a contract of insurance on the life of his or her deceased parent or step-parent; or
-    - (C) under any superannuation scheme, not being a payment which the chief executive considers, having regard to the matters specified in subsection (4), is for an income-related purpose; or
+    - (C) under any superannuation scheme, not being a payment which the chief executive considers, having regard to the matters specified in subsection (4), is for an income-related purpose:
   - (xv) any part of a lump sum income-related insurance payment received on the occurrence of a contingency by an applicant for a benefit that has been used or committed by the applicant—
     - (A) to repay or pay any amounts on account of existing debt of the applicant; or
     - (B) to pay any essential costs arising as a consequence of the applicant's health or disability (being costs arising from the contingency in respect of which the payment was made) to the extent that assistance towards those costs is not available under this Act or any other Act:
@@ -558,8 +558,14 @@ and used for paying or reimbursing those costs
 
 **young person**,—
 
-- (a) in [sections 1A(ca)](#DLM1001030) and [123E](#DLM4649325), means a person who is aged at least 15 years but is under the age of 18 years; and
-- (b) in all other cases, means a person who is aged at least 16 years but is under the age of 20 years
+- (a) in [sections 1A(ca)](#DLM1001030) and [123E](#DLM4649325),—
+  - (i) means a person who is aged at least 15 years but is under the age of 18 years; and
+  - (ii) includes a person aged 18 years or over who continues to receive services under [section 123E(2)](#DLM4649325); and
+- (b) in all other cases,—
+  - (i) means a person who is aged at least 16 years but is under the age of 20 years; and
+  - (ii) includes—
+    - (A) a person aged 20 years or over in respect of whom a young parent payment continues under [section 168](#DLM4686084); and
+    - (B) a person aged 20 years or over to whom obligations in [section 170(1)](#DLM4686087) continue to apply under [section 171(5)](#DLM4686088)
 
 **youth payment** means a youth payment payable under [Part 5](#DLM4686044)
 
@@ -861,7 +867,7 @@ and used for paying or reimbursing those costs
 - Section 3(1) **work-tested widow's beneficiary**: repealed, on 15 July 2013, by [section 70(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 3(1) **working day**: replaced, on 1 January 2014, by [section 8](../2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207) of the Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19).
 - Section 3(1) **young parent payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 3(1) **young person**: inserted, on 8 July 2016, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 3(1) **young person**: replaced, on 25 October 2016, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 3(1) **youth payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(1) **youth support payment**: inserted, on 20 August 2012, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 3(2): amended, on 1 July 1998, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/19-social-security-amendment-act-1998.md) of the Social Security Amendment Act 1998 (1998 No 19).
@@ -1202,7 +1208,7 @@ and used for paying or reimbursing those costs
 
 </details>
 
-### Information and information-matching
+### Information and information matching
 
 <details><summary>Amendment history</summary>
 
@@ -1214,7 +1220,7 @@ and used for paying or reimbursing those costs
 
 #### 11 Power to obtain information
 
-(1) Subject to this section and to the code of conduct established under [section 11B](#DLM360917), the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity,)—
+(1) Subject to this section and to the code of conduct established under [section 11B](#DLM360917), the chief executive, for any purpose specified in subsection (2), may by notice in writing require any person (including any person who is an officer or employee in the service of the Crown in a government department or public body (other than as an officer of a court), in his or her official capacity)—
 
 - (a) to provide the department or a specified employee of the department with such information as the chief executive requires; or
 - (b) to produce to the department or to a specified employee of the department any document in the custody of or under the control of that person, and to allow copies of or extracts from any such document to be made or taken; or
@@ -1317,7 +1323,7 @@ that should not have been, the chief executive may, subject to this section, iss
 
 (3) The chief executive shall not issue a notice to any employer pursuant to subsection (1) more than once in any 12-month period.
 
-(4) Where the chief executive obtains information pursuant to a notice issued under subsection (1), and that information, when used in an information-matching programme, produces a discrepancy, the chief executive shall not take adverse action against any individual in relation to that discrepancy—
+(4) Where the chief executive obtains information pursuant to a notice issued under subsection (1), and that information, when used in an information matching programme, produces a discrepancy, the chief executive shall not take adverse action against any individual in relation to that discrepancy—
 
 - (a) unless the chief executive has given that individual written notice—
   - (i) specifying particulars of the discrepancy and of the adverse action the chief executive proposes to take; and
@@ -2354,7 +2360,7 @@ The chief executive may, in his or her discretion, regard a dependent child as b
 (1) An applicant is entitled to sole parent support if the chief executive is satisfied that the applicant—
 
 - (a) meets the residential requirements in [section 74AA](#DLM363796); and
-- (b) is aged 19 years or over; and
+- (b) is aged 20 years or over; and
 - (c) is caring for a dependent child who is, or dependent children 1 or more of whom is or are, aged under 14 years; and
 - (d) is either—
   - (i) a person in [section 20A(a), (b), (c), or (f)](#DLM5468353) who is not living together with his or her spouse or partner (if any), or the other parent (if any) of that dependent child or of all or any of those dependent children; or
@@ -2365,6 +2371,7 @@ The chief executive may, in his or her discretion, regard a dependent child as b
 <details><summary>Amendment history</summary>
 
 - Section 20D: inserted, on 15 July 2013, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 20D(1)(b): amended, on 25 October 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -3443,7 +3450,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 (2) An applicant must not be granted a supported living payment under this section unless,—
 
 - (a) in the case of an applicant without a dependent child, he or she is aged at least 18 years:
-- (b) in any other case, he or she is aged at least 19 years.
+- (b) in any other case, he or she is aged at least 20 years.
 
 (3) An applicant for a supported living payment under this section must meet the residential requirements in [section 74AA](#DLM363796).
 
@@ -3452,6 +3459,7 @@ The chief executive may, in his or her discretion, pay a child disability allowa
 <details><summary>Amendment history</summary>
 
 - Section 40D: inserted, on 15 July 2013, by [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 40D(2)(b): amended, on 25 October 2016, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -5257,7 +5265,7 @@ While a domestic epidemic management notice is in force, and for any period afte
 - (b) any maximum amounts of assistance to be given; and
 - (c) if different amounts of assistance may be given to different people, the criteria by which it is to be determined how much assistance people are to be given; and
 - (d) for how long assistance may be given; and
-- (e) any conditions subject which assistance is to be given.
+- (e) any conditions subject to which assistance is to be given.
 
 (3) The programme, and the matters stated in the notice establishing it, override every other provision of this Act.
 
@@ -5591,7 +5599,7 @@ and **owned** has a corresponding meaning
 (2) No person is eligible for an accommodation supplement whose accommodation costs include—
 
 - (a) payments, required to be made under a mortgage security to the Housing Corporation of New Zealand or the Crown in right of the Ministry of Maori Development, that in the chief executive's opinion are required to be made at a concessionary rate; or
-- (b) rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence;
+- (b) rent paid in respect of premises (whether owned by the Crown, the company, or any other person) let by or on behalf of the company for occupation by any person as a place of residence; or
 - (c) if the person has been assessed by the agency as being eligible to be allocated social housing, rent paid in respect of premises owned by a registered community housing provider or let by or on behalf of the provider for occupation by any person as a place of residence.
 
 (2A) In subsection (2), **agency**, **company**, and **registered community housing provider** have the meanings given to them by [section 2](../1992/76-housing-restructuring-act-1992.md#DLM269435) of the Housing Restructuring and Tenancy Matters Act 1992.
@@ -5915,12 +5923,6 @@ by increasing the amount of any benefit, allowance, lump sum payment, subsidy ra
 
 (7) In this section, **subsidy rate** means the first percentage figure set out in any particular clause of [Part 2](#DLM366981) of Schedule 18.
 
-2017-07-01
-
-[Social Security (Rates of Benefits and Allowances) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/53-social-security-rates-of-benefits-and-allowances-order-2016.md)
-
-This order deemed revoked, or taken to have been invalid for past operation, at the close of 30 June 2017, unless earlier confirmed by an Act of Parliament.
-
 <details><summary>Amendment history</summary>
 
 - Section 61H: replaced, on 19 March 1990, by section 3(1) of the Social Security Amendment Act 1990 (1990 No 5).
@@ -5978,6 +5980,10 @@ This order deemed revoked, or taken to have been invalid for past operation, at 
 [Social Security Act 1964](#DLM359106)
 
 Sections 61HA(2A) and (7) repealed; see subs (7)
+
+2018-07-01
+
+[Social Security (Rates of Benefits and Allowances) Order 2017](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2017/30-social-security-rates-of-benefits-and-allowances-order-2017.md)
 
 <details><summary>Amendment history</summary>
 
@@ -7134,7 +7140,7 @@ only the parent whom the chief executive is satisfied has the greater responsibi
 
 - (a) was receiving the income-tested benefit immediately before 1 July 1999 and continues to receive that benefit; and
 - (b) was receiving compensation for loss of earnings or loss of potential earning capacity under the Accident Rehabilitation Compensation and Insurance Act 1992 immediately before that date; and
-- (c) [section 71A(2)](#DLM363720) (as it was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of the person's benefit.
+- (c) under [section 71A(2)](#DLM363720) (as it was before it was repealed and substituted by the Accident Insurance Act 1998) required the compensation payments to be brought to charge as income in the assessment of the person's benefit.
 
 <details><summary>Amendment history</summary>
 
@@ -7162,7 +7168,7 @@ Notwithstanding anything to the contrary in this Act,—
 
   shall be granted any benefit:
 
-  provided further that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to [section 158(2)(c)(ii)](#DLM4686072) or [164(2)(c)(ii)](#DLM4686080) to a person who qualifies for an exemption under [section 105](#DLM365312) from the obligation to undertake education or training or work-based learning in [section 170(1)(a)](#DLM4686087) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section [72](../2014/56-veterans-support-act-2014.md#DLM5537979) of the Veterans' Support Act 2014:
+  provided that any person may receive a supported living payment on the ground of sickness, injury, disability, or total blindness, or jobseeker support on the ground of sickness, injury, or disability, or a youth payment or young parent payment granted pursuant to [section 158(2)(c)(ii)](#DLM4686072) or [164(2)(c)(ii)](#DLM4686080) to a person who qualifies for an exemption under [section 105](#DLM365312) from the obligation to undertake education or training or work-based learning in [section 170(1)(a)](#DLM4686087) on the ground of his or her sickness, injury, or disability or a child disability allowance, in addition to a children’s pension under section [72](../2014/56-veterans-support-act-2014.md#DLM5537979) of the Veterans' Support Act 2014:
 
 - (c) where any part of a benefit is payable in respect of the spouse or partner of an applicant, that part shall not be paid for any period when a personal benefit is payable in respect of the spouse or partner.
 
@@ -7232,7 +7238,7 @@ Notwithstanding anything to the contrary in this Act,—
 - (a) that the applicant, or the spouse or partner of the applicant or any person in respect of whom the benefit or any part of the benefit is or would be payable, is not ordinarily resident in New Zealand; or
 - (b) *\[Repealed\]*
 - (c) *\[Repealed\]*
-- (d) that the applicant has directly or indirectly deprived himself of any income or property which results in his qualifying for that or any other benefit or an increased rate of benefit:
+- (d) that the applicant has directly or indirectly deprived himself of any income or property which results in his qualifying for that or any other benefit or an increased rate of benefit; or
 - (e) that the applicant has failed to take reasonable steps to obtain any maintenance or has foregone her rights to any maintenance to which she may be entitled in respect of herself under the [Family Proceedings Act 1980](../1980/94-family-proceedings-act-1980.md#DLM39722) or any other Act.
 
 (1A) Subsection (1)(d) is subject to any rules prescribed by rules under [section 132I](#DLM366036).
@@ -8766,7 +8772,7 @@ The following payments or other sums are debts due to the Crown:
 
 **Recovery of penalty from beneficiary who obtains by fraud amount in excess of entitlement**
 
-(2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [section 124(1)(d)](#DLM365476) or under Part [6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
+(2) Subject to subsections (2A) and (2B), if any person has obtained any payment or received any credit or advance referred to in [section 85A](#DLM364804) in excess of the amount to which he or she was entitled and, in the opinion of the chief executive, that payment or credit or advance in excess was obtained by fraud, the chief executive may, in his or her discretion, which discretion may be exercised in respect of any particular case or class or classes of case, recover from that person, by way of penalty, an amount not exceeding 3 times the amount in excess. Nothing in this subsection shall relieve that person from any other liability in respect of any fraud committed by him or her. Any penalty under this subsection may be recovered by way of deduction from any instalments of the same or any other benefit or student allowance or payment thereafter becoming payable to that person under this Act or under [Part 6](../2014/56-veterans-support-act-2014.md#DLM5537987) of the Veterans' Support Act 2014 or under the [New Zealand Superannuation and Retirement Income Act 2001](../2001/84-new-zealand-superannuation-act-2001.md#DLM113923); and may be recovered as a debt due to the Crown at the suit of the chief executive.
 
 (2A) The chief executive shall not impose any penalty on any person under subsection (2)—
 
@@ -9322,7 +9328,7 @@ In this Part, unless the context otherwise requires,—
 (2) An applicant for jobseeker support—
 
 - (a) must be aged at least 18 years, in the case of an applicant without a dependent child:
-- (b) must be aged at least 19 years, in any other case.
+- (b) must be aged at least 20 years, in any other case.
 
 (3) An applicant for jobseeker support must meet the residential requirements in [section 74AA](#DLM363796).
 
@@ -9340,6 +9346,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 88B: inserted, on 15 July 2013, by [section 43](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+- Section 88B(2)(b): amended, on 25 October 2016, by [section 14(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -10176,7 +10183,7 @@ Drug test results provided under, or under an authorisation given under, [sectio
 
 #### 104A Transitional provision dealing with deferrals
 
-(1) This section applies to a work-tested beneficiary who, immediately before 1 July 2001, was subject to a deferral of work test obligations granted under [section 107](#DLM365338) of the principal Act before its repeal on that date.
+(1) This section applies to a work-tested beneficiary who, immediately before 1 July 2001, was subject to a deferral of work test obligations granted under [section 107](#DLM365338) before its repeal on that date.
 
 (2) On and after 1 July 2001, the deferral becomes an exemption from the work test as if the exemption were granted under [section 105](#DLM365312) and,—
 
@@ -10765,7 +10772,7 @@ A notice may be given under [section 113](#DLM365374) to a person—
 - (a) the suspension or cancellation applies to only half the applicable rate of the benefit before any abatement on account of income; and
 - (b) the spouses or partners are entitled to receive half that rate (and the appropriate income test applies to that rate).
 
-(3) Section (2)(b) is subject to [section 83](#DLM364464).
+(3) Subsection (2)(b) is subject to [section 83](#DLM364464).
 
 <details><summary>Amendment history</summary>
 
@@ -11061,16 +11068,22 @@ Without limiting the general power to make regulations conferred by [section 132
 
 #### 123E Services to encourage young persons to move into or remain in education, training, and employment
 
-The chief executive may do either or both of the following things:
+(1) The chief executive may do either or both of the following things:
 
 - (a) provide services to encourage and help young persons to move into or remain in education, training, and employment rather than to receiving financial support under this Act:
 - (b) enter (under [section 125A](#DLM4649323)) into contracts with service providers to provide services of that kind on the chief executive's behalf.
+
+(2) If, on the date that a young person turns 18, he or she is, in the chief executive’s opinion, continuing in a course of education or training, the services referred to in subsection (1)(a) may continue to be provided to the young person until,—
+
+- (a) if the course is a course of secondary instruction or if the course ends in December, the close of the following 31 March:
+- (b) in any other case, the close of the day on which the course ends.
 
 <details><summary>Amendment history</summary>
 
 - Section 123E: inserted, on 27 July 2012, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 123E heading: amended, on 8 July 2016, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
-- Section 123E(a): amended, on 8 July 2016, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 123E(1)(a): amended, on 8 July 2016, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 123E(2): inserted, on 25 October 2016, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13270,10 +13283,8 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 
 - (a) in the case of a payment granted on an application made on or after the commencement of [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, until the close of the day on which the period of 6 months from the commencement of the payment expires, even if he or she turns 18 during the period; or
 - (b) in the case only of a payment granted to a young person who, on the day when he or she turns 18, is (in the chief executive's opinion) continuing in a course of education, training, or work-based learning, until,—
-  - (i) if the course is a course of secondary instruction, the close of the calendar year in which the young person turned 18:
-  - (ii) in any other case, the earlier of—
-    - (A) the close of the calendar year in which the young person turned 18; and
-    - (B) the close of the day the course ends.
+  - (i) if the course is a course of secondary instruction or if the course ends in December, the close of the following 31 March:
+  - (ii) in any other case, the close of the day on which the course ends.
 
 (2) While a youth payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted any of the following benefits:
 
@@ -13287,6 +13298,8 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 <details><summary>Amendment history</summary>
 
 - Section 162: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 162(1)(b)(i): replaced, on 25 October 2016, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 162(1)(b)(ii): replaced, on 25 October 2016, by [section 26(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 162(2)(a): replaced, on 15 July 2013, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 162(2)(ab): inserted, on 8 July 2016, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 162(2)(b): repealed, on 15 July 2013, by [section 78](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -13327,7 +13340,7 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 
 (2) The basic qualifications for entitlement to a young parent payment are that the young person—
 
-- (a) is aged 16 to 18 years; and
+- (a) is aged 16 to 19 years; and
 - (b) is a parent or step-parent of a dependent child or dependent children; and
 - (c) either—
   - (i) is undertaking or is available for a full-time course of secondary instruction, tertiary education, approved training, or approved work-based learning, leading to—
@@ -13349,6 +13362,7 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 <details><summary>Amendment history</summary>
 
 - Section 164: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 164(2)(a): amended, on 25 October 2016, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13373,7 +13387,7 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 - (b) he or she is living with or being financially supported by a parent or guardian; and
 - (c) the family scheme income (within the meaning of the Income Tax Act 2007) of the parent or guardian concerned and the spouse or partner (if any) of the parent or guardian concerned is less than the amount that would, in accordance with [sections MD 1](../2007/97-income-tax-act-2007.md#DLM1518504) and [MD 13](../2007/97-income-tax-act-2007.md#DLM1518553) of that Act, fully abate the amount of the parent or guardian concerned's family tax credit entitlement under that Act.
 
-(4) This subsection applies to a single young person who is aged 18 years.
+(4) This subsection applies to a single young person who is aged 18 years or 19 years.
 
 (5) For the purposes of the calculation required by subsection (3)(c), if the parent or guardian with whom the young person concerned is living or by whom he or she is being supported has no family tax credit entitlement because that parent or guardian has no dependent children (within the meaning of [section YA 1](../2007/97-income-tax-act-2007.md#DLM1520575) of the Income Tax Act 2007), that parent or guardian's family tax credit entitlement must be calculated as if the young person and his or her dependent child or children were dependent children (within the meaning of that section) of that parent or guardian.
 
@@ -13382,6 +13396,7 @@ The chief executive may grant a youth payment under [section 159](#DLM4686073) o
 <details><summary>Amendment history</summary>
 
 - Section 165: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 165(4): amended, on 25 October 2016, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13422,16 +13437,14 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 
 <a id="DLM4686084"></a>
 
-#### 168 Young parent payment: continuation after age 19
+#### 168 Young parent payment: continuation after turning 20
 
-(1) A young parent payment granted when the young person concerned was aged under 19 years continues, if he or she is otherwise qualified for it,—
+(1) A young parent payment granted when the young person concerned was aged under 20 years continues, if he or she is otherwise qualified for it,—
 
-- (a) in the case of a payment granted on an application made on or after the commencement of [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, until the close of the day on which the period of 6 months from the commencement of the payment expires, even if he or she turns 19 during the period; or
-- (b) in the case only of a payment granted to a young person who, on the day when he or she turns 19, is (in the chief executive's opinion) continuing in a course of education, training, or work-based learning, until,—
-  - (i) if the course is a course of secondary instruction, the close of the calendar year in which the young person turned 19:
-  - (ii) in any other case, the earlier of—
-    - (A) the close of the calendar year in which the young person turned 19; and
-    - (B) the close of the day the course ends.
+- (a) in the case of a payment granted on an application made on or after the commencement of [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012, until the close of the day on which the period of 6 months from the commencement of the payment expires, even if he or she turns 20 during the period; or
+- (b) in the case only of a payment granted to a young person who, on the day when he or she turns 20, is (in the chief executive's opinion) continuing in a course of education, training, or work-based learning, until,—
+  - (i) if the course is a course of secondary instruction or if the course ends in December, the close of the following 31 March; or
+  - (ii) in any other case, the close of the day on which the course ends.
 
 (2) While a young parent payment continues by virtue of subsection (1)(a), the young person concerned is not eligible to be granted the following benefits:
 
@@ -13445,6 +13458,12 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 <details><summary>Amendment history</summary>
 
 - Section 168: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 168 heading: amended, on 25 October 2016, by [section 29(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 168(1): amended, on 25 October 2016, by [section 29(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 168(1)(a): amended, on 25 October 2016, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 168(1)(b): amended, on 25 October 2016, by [section 29(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 168(1)(b)(i): replaced, on 25 October 2016, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 168(1)(b)(ii): replaced, on 25 October 2016, by [section 29(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 168(2)(a): replaced, on 15 July 2013, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 168(2)(ab): inserted, on 8 July 2016, by [section 29(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 168(2)(b): repealed, on 15 July 2013, by [section 79](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
@@ -13532,31 +13551,57 @@ The chief executive may grant a young parent payment under [section 165](#DLM468
 
 <a id="DLM4686088"></a>
 
-#### 171 Obligations of spouses and partners of specified beneficiaries
+#### 171 Obligations of, and incentives for, spouses and partners of specified beneficiaries
 
-(1) A young person who is aged 16 or 17 years and is without dependent children and is the spouse, or civil union or de facto partner, of a specified beneficiary—
+(1) A young person who is aged 16 or 17 years and is without dependent children and is the spouse or partner of a specified beneficiary—
 
 - (a) is subject to the obligations set out in [section 170(1)(a) and (b), (d) to (f), and (g)(i)](#DLM4686087) as if he or she were receiving a youth payment; and
-- (b) is not subject to the work test or to obligations under [section 60Q](#DLM362513).
+- (b) is not subject to the work test or to obligations under [section 60Q](#DLM362513); and
+- (c) if the person meets the criteria prescribed for the purposes of [section 163](#DLM4686078) by regulations made under this Act, is entitled to receive the appropriate incentive payment (if any) stated in [Schedule 26](#DLM367410) as if he or she were receiving a youth payment.
 
-(2) A young person who is aged 16 to 18 years, has a dependent child or children, and is the spouse, or civil union or de facto partner, of a specified beneficiary—
+(2) A young person who is aged 16 to 19 years, has a dependent child or children, and is the spouse or partner of a specified beneficiary—
 
 - (a) is subject to the obligations set out in [section 170(1)(a) to (f) and (g)(i)](#DLM4686087), and 170(2) as if he or she were receiving a young parent payment; and
-- (b) is not subject to the work test or to obligations under [section 60Q](#DLM362513).
+- (b) is not subject to the work test or to obligations under [section 60Q](#DLM362513); and
+- (c) if the person meets the criteria prescribed for the purposes of [section 169](#DLM4686085) by regulations made under this Act, is entitled to receive the appropriate incentive payment (if any) stated in [Schedule 26](#DLM367410) as if he or she were receiving a young parent payment.
 
-(3) A failure without good and sufficient reason to comply with any of the obligations placed on a young person under this section,—
+(3) *\[Repealed\]*
 
-- (a) for a young person who would, but for subsection (1)(b) or (2)(b), be subject to the work test, is a failure to comply with the work test for the purposes of [section 117](#DLM365398); and
-- (b) for a person who would, but for subsection (1)(b) or (2)(b), be subject to obligations under [section 60Q](#DLM362513), is a failure to comply with [section 60Q(2)](#DLM362513) for the purposes of [section 116B](#DLM5478873).
+(4) If a young person is aged under 18 when the obligations in subsection (1) start to apply to him or her, those obligations continue,—
+
+- (a) until the close of the day that is 6 months after the date on which the obligations start to apply to the young person, even if he or she turns 18 during that 6-month period; or
+- (b) in the case of a young person who, on the day when he or she turns 18, is continuing in a course of education, training, or work-based learning, until,—
+  - (i) if the course is a course of secondary instruction or if the course ends in December, the close of the following 31 March; or
+  - (ii) in any other case, the close of the day on which the course ends.
+
+(5) If a young person is aged under 20 when the obligations in subsection (2) start to apply to him or her, those obligations continue,—
+
+- (a) until the close of the day that is 6 months after the date on which the obligations started to apply to the young person, even if he or she turns 20 during that 6-month period; or
+- (b) in the case of a young person who, on the day when he or she turns 20, is continuing in a course of education, training, or work-based learning, until,—
+  - (i) if the course is a course of secondary instruction or if the course ends in December, the close of the following 31 March; or
+  - (ii) in any other case, the close of the day on which the course ends.
+
+(6) Subsection (7) applies to a young person who becomes subject to obligations under subsection (1) or (2) on or after the date on which [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 comes into force.
+
+(7) While a young person to whom this subsection applies is subject to obligations under subsection (1) or (2), [sections 170(1)(g)(ii)](#DLM4686087) and [179](#DLM4686202) apply to the young person as if he or she were receiving a youth support payment.
 
 <details><summary>Amendment history</summary>
 
 - Section 171: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 171 heading: amended, on 25 October 2016, by [section 31(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(1): amended, on 25 October 2016, by [section 31(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(1)(b): amended, on 25 October 2016, by [section 31(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 171(1)(b): amended, on 15 October 2012, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 171(1)(c): inserted, on 25 October 2016, by [section 31(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(2): amended, on 25 October 2016, by [section 31(5)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(2)(b): amended, on 25 October 2016, by [section 31(6)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 - Section 171(2)(b): amended, on 15 October 2012, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 171(3)(b): amended, on 15 July 2013, by [section 135](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
-- Section 171(3)(b): amended, on 15 October 2012, by [section 47(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
-- Section 171(3)(b): amended, on 15 October 2012, by [section 47(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
+- Section 171(2)(c): inserted, on 25 October 2016, by [section 31(7)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(3): repealed, on 25 October 2016, by [section 31(8)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(4): inserted, on 25 October 2016, by [section 31(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(5): inserted, on 25 October 2016, by [section 31(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(6): inserted, on 25 October 2016, by [section 31(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+- Section 171(7): inserted, on 25 October 2016, by [section 31(9)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13652,6 +13697,70 @@ The chief executive must take reasonable and appropriate steps to make every you
 - Section 174: inserted, on 20 August 2012, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/50-social-security-youth-support-and-work-focus-amendment-act-2012.md) of the Social Security (Youth Support and Work Focus) Amendment Act 2012 (2012 No 50).
 - Section 174(2)(a): amended, on 15 July 2013, by [section 61(22)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
 - Section 174(2)(b): amended, on 15 July 2013, by [section 61(23)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/13-social-security-benefit-categories-and-work-focus-amendment-act-2013.md) of the Social Security (Benefit Categories and Work Focus) Amendment Act 2013 (2013 No 13).
+
+</details>
+
+<a id="DLM7018170"></a>
+
+#### 174A Sanctions for failure by young spouse or partner of specified beneficiary to comply with obligations
+
+(1) Subsection (2) applies to a young person—
+
+- (a) who is—
+  - (i) aged 16 or 17 years, without dependent children, and is the spouse or partner of a specified beneficiary; or
+  - (ii) aged 16 to 19 years, with a dependent child or children, and is the spouse or partner of a specified beneficiary; and
+- (b) whose benefit is subject to money management.
+
+(2) If a young person to whom this subsection applies fails, without good and sufficient reason, to comply with an obligation under [section 170](#DLM4686087) placed on him or her by [section 171(1)(a)](#DLM4686088), the sanctions in [section 173](#DLM4686091) apply (and [sections 175](#DLM4686093) and [176](#DLM4686094) apply) as if the young person’s benefit were a youth support payment.
+
+(3) Subsection (4) applies to a young person—
+
+- (a) who is—
+  - (i) aged 16 or 17 years, without dependent children, and is the spouse or partner of a specified beneficiary; or
+  - (ii) aged 16 to 19 years, with a dependent child or children, and is the spouse or partner of a specified beneficiary; and
+- (b) whose benefit is not subject to money management.
+
+(4) A failure, without good and sufficient reason, by a young person to whom this subsection applies to comply with any of the obligations placed on the young person under [section 171(1) or (2)](#DLM4686088),—
+
+- (a) for a young person who would, but for [section 171(1)(b) or (2)(b)](#DLM4686088), be subject to the work test, is a failure to comply with the work test for the purposes of [section 117](#DLM365398); and
+- (b) for a person who would, but for [section 171(1)(b) or (2)(b)](#DLM4686088), be subject to obligations under [section 60Q](#DLM362513), is a failure to comply with section 60Q(2) for the purposes of [section 116B](#DLM5478873); and
+- (c) for a young person who is subject to a sanction under [section 117](#DLM365398), also results in—
+  - (i) suspension of the young person’s incentive payments (if any) (if that sanction is a reduction or suspension of the young person’s benefit) until the young person recomplies; or
+  - (ii) cancellation of the young person’s incentive payments (if any) (if that sanction is the cancellation of the young person’s benefit).
+
+<details><summary>Amendment history</summary>
+
+- Section 174A: inserted, on 25 October 2016, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
+<a id="DLM7018172"></a>
+
+#### 174AB Sanctions for failure by young person required to receive youth services to comply with obligations
+
+(1) Subsection (2) applies to a young person—
+
+- (a) who has been required to receive youth services under section 171A(2); and
+- (b) whose benefit is subject to money management under [section 179](#DLM4686202).
+
+(2) If satisfied that a young person to whom this subsection applies has, without good and sufficient reason, failed to comply with an obligation placed on him or her by section 171A(6)(a) or (in the case of a work-tested beneficiary) the work test or (in the case of a beneficiary who is required to comply with [section 60Q](#DLM362513)) section 60Q(2), the chief executive must treat that failure as if it were a failure to comply with an obligation under [section 170](#DLM4686087), and the sanctions in [section 173](#DLM4686091) apply (and [sections 175](#DLM4686093) and [176](#DLM4686094) apply) as if the young person’s benefit were a youth support payment.
+
+(3) Subsection (4) applies to a young person—
+
+- (a) who has been required to receive youth services under section 171A(2); and
+- (b) whose benefit is not subject to money management under [section 179](#DLM4686202).
+
+(4) If satisfied that a young person to whom this subsection applies has, without good and sufficient reason, failed to comply with an obligation placed on him or her by section 171A(6)(a), the chief executive must,—
+
+- (a) in the case of a young person who is subject to the work test, treat the failure as a failure to comply with the work test for the purposes of [section 117](#DLM365398); and
+- (b) in the case of a young person who is subject to obligations under [section 60Q](#DLM362513), treat the failure as a failure to comply with section 60Q(2) for the purposes of [section 116B](#DLM5478873); and
+- (c) in the case of a young person who is subject to a sanction under [section 117](#DLM365398),—
+  - (i) suspend the young person’s incentive payments (if any) (if that sanction is a reduction or suspension of the young person’s benefit) until the young person recomplies; or
+  - (ii) cancel the young person’s incentive payments (if any) (if that sanction is the cancellation of the young person’s benefit).
+
+<details><summary>Amendment history</summary>
+
+- Section 174AB: inserted, on 25 October 2016, by [section 34](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
@@ -13946,7 +14055,9 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 <a id="DLM366390"></a>
 
-## Schedule 4 Maximum rates of orphans' benefits and unsupported childs' benefits
+## Schedule 4 Maximum rates of orphans' benefits and unsupported child’s benefits
+
+[s 29A](#DLM361617)
 
 <details><summary>Amendment history</summary>
 
@@ -14399,7 +14510,7 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 ## Schedule 18 Accommodation supplement
 
-[ss 61E](#DLM362802), [61EA](#DLM362856), [61FC](#DLM362912), [61FD](#DLM362918)
+[ss 61DH](#DLM362800), [61E](#DLM362802), [61EA](#DLM362856), [61EC](#DLM362884)
 
 <details><summary>Amendment history</summary>
 
@@ -14415,7 +14526,7 @@ For the purposes of [clause 1](#DLM5494606), the chief executive may, in his or 
 
 #### 1
 
-For the purposes of this schedule—
+For the purposes of this schedule,—
 
 **Area 1** means the following parts of New Zealand (as from time to time defined by the Government Statistician):
 
@@ -15069,7 +15180,7 @@ but does not include the following:
 
 - (a) $964, if the person is single; or
 - (b) $1,928, if the person's spouse or partner is a resident assessed as requiring care; or
-- (c) $2,892 if the person's spouse or partner is not a resident assessed as requiring care.
+- (c) $2,892, if the person's spouse or partner is not a resident assessed as requiring care.
 
 <details><summary>Amendment history</summary>
 
@@ -15127,7 +15238,7 @@ The stand down period for a benefit to which [section 80BA](#DLM364384) applies 
 |  |  |  |  |
 | --- | --- | --- | --- |
 | 1 | For a person who is married or in a civil union or in a de facto relationship— |  |  |
-|  | (a) | with average income less than the average wage plus $80 for each dependent child | 1 week |
+|  | (a) | with average income of less than the average wage plus $80 for each dependent child | 1 week |
 |  | (b) | *\[Repealed\]* |  |
 |  | (c) | *\[Repealed\]* |  |
 |  | (d) | *\[Repealed\]* |  |
@@ -16083,6 +16194,82 @@ Nothing in [section 74AA(1)(c)](#DLM363796) (as replaced on 15 July 2013) applie
 <details><summary>Amendment history</summary>
 
 - Schedule 32 clause 23: inserted, on 8 July 2016, by [section 36(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
+<a id="DLM7018112"></a>
+
+#### 24 Transfer to young parent payment on commencement date, and savings
+
+(1) In this clause, **commencement date** means the date on which [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 comes into force.
+
+(2) This subclause applies to a sole parent aged 19 who, immediately before the commencement date, was receiving sole parent support under [section 20D](#DLM5468358).
+
+(3) Despite [section 20D(1)(b)](#DLM5468358) (as it is on the commencement date), a person to whom subclause (2) applies is entitled to continue to receive sole parent support until the benefit ends or expires or is for any reason cancelled or terminated.
+
+(4) This subclause applies to a person aged 19 who is the parent or step-parent of a dependent child or dependent children and who, immediately before the commencement date, was receiving jobseeker support (whether as the person granted that benefit or as the spouse or partner of the person granted the benefit) or a supported living payment under [section 40D](#DLM5469766).
+
+(5) Despite [section 40D(2)(b)](#DLM5469766) or [88B(2)(b)](#DLM5478527), a person to whom subclause (4) applies is entitled to continue to receive the appropriate benefit referred to in that subclause until the benefit ends or expires, or is for any reason cancelled or terminated.
+
+(6) This subclause applies to a person aged 19 who is—
+
+- (a) a sole parent; or
+- (b) a parent or step-parent of a dependent child or dependent children, and whose spouse or partner is aged not more than 19.
+
+(7) On or after the commencement date, the chief executive must determine, in accordance with the applicant’s entitlement before the commencement date, an application by a person to whom subclause (6) applies for sole parent support or a supported living payment under [section 40D](#DLM5469766) or jobseeker support that—
+
+- (a) was made (but not decided or determined by the chief executive) before the commencement date; or
+- (b) is made on or within 1 month after the commencement date.
+
+(8) For the purpose of subclause (7), an application is made on the earlier of—
+
+- (a) the date on which it is received; and
+- (b) the date on which it is treated under [section 11D(7)](#DLM1001034) as being received.
+
+(9) If it is determined that, before the commencement date, the applicant was entitled to a benefit referred to in subclause (7), the applicant must be treated as a person to whom subclause (2) or (as the case requires) (4) applies.
+
+(10) If it is determined that the applicant had no entitlement to a benefit referred to in subclause (7), the applicant’s application must be treated,—
+
+- (a) in the case of a sole parent, as an application for a young parent payment under [sections 164](#DLM4686080) and [165](#DLM4686081); or
+- (b) in any other case, as applications by both the applicant and his or her spouse or partner for a young parent payment under [sections 164](#DLM4686080) and [166](#DLM4686082).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 24: inserted, on 25 October 2016, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
+<a id="DLM7018114"></a>
+
+#### 25 Saving of existing information-sharing agreement
+
+(1) In this clause, **commencement date** means the date on which [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 comes into force.
+
+(2) An information-sharing agreement made under section 123F before the commencement date is taken from the commencement date to be an approved information-sharing agreement made under [Part 9A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of the Privacy Act 1993 and to have satisfied the requirements of [section 96O](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/28-privacy-act-1993.md) of that Act.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 25: inserted, on 25 October 2016, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
+
+</details>
+
+<a id="DLM7018116"></a>
+
+#### 26 Obligations of spouses or partners of specified beneficiaries
+
+(1) In this clause, **commencement date** means the date on which [section 25](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 comes into force.
+
+(2) This subclause applies to a young person who, immediately before the commencement date, is aged 18 years, has a dependent child or children, and is the spouse or partner of a specified beneficiary (as defined in [section 157](#DLM4686046)) who is aged 20 years or older.
+
+(3) Despite [section 171(2) and (4)](#DLM4686088) (as it is on the commencement date), a young person to whom subclause (2) applies ceases to be subject to the obligations specified in that section on the day that he or she attains the age of 19 years.
+
+(4) This subclause applies to a young person who is the parent or step-parent of a dependent child or dependent children and who is the spouse or partner of a specified beneficiary (as defined in [section 157](#DLM4686046)) and who, immediately before the commencement date, is aged 19 years.
+
+(5) Despite [section 171(3) and (5)](#DLM4686088), a young person to whom subclause (4) applies is not subject to the obligations specified in [section 171](#DLM4686088).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 32 clause 26: inserted, on 25 October 2016, by [section 36(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 (2016 No 36).
 
 </details>
 
