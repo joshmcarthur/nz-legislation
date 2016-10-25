@@ -9,11 +9,19 @@ assent: "2016-07-07"
 
 # Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/36/en/2016-07-07B/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/2016/36-social-security-extension-of-young-persons-services-and-remedial-matters.md) · [Official version](https://www.legislation.govt.nz/act/public/2016/36/en/2016-10-25/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 25 October 2016
 
 **Assent:** 7 July 2016
 
 **Commencement:** see section 2
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This Act is administered by the Ministry of Social Development.
 
 The Parliament of New Zealand enacts as follows:
 
@@ -32,6 +40,12 @@ This Act is the Social Security (Extension of Young Persons Services and Remedia
 (2) One or more orders may be made under subsection (1) bringing different provisions into force on different dates.
 
 (3) The rest of this Act comes into force on the day after the date on which this Act receives the Royal assent.
+
+<details><summary>Amendment history</summary>
+
+- Section 2(1): sections 5(2), 11, 12, 14(2), 17(3), 26(1), 27, 28, 29(1)–(4), 31, 34, 36(3), 37(1) and (2), 39, 43(1), and 44 brought into force, on 25 October 2016, by the [Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 Commencement Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/194-social-security-extension-of-young-persons-services-and-remedial-matters.md) (LI 2016/194).
+
+</details>
 
 <a id="DLM6512616"></a>
 
@@ -59,7 +73,7 @@ OIC
 
 [Social Security Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/136-social-security-act-1964.md)
 
-ss 5(3), 14(1), 15, 16, 18(2) and (3), 32, 33; 1 or more OIC may be made
+ss 5(3), 14(1), 15, 16, 18(2) and (3), 32, 33, 37(3) & (4), 40, 41, 43(2), 45–47; 1 or more OIC may be made
 
 <a id="DLM6680902"></a>
 
@@ -783,20 +797,20 @@ After [regulation 8C](https://github.com/joshmcarthur/nz-legislation/blob/guide/
 > | --- | --- | --- | --- | --- |
 > | Information sharing to support services for disengaged youth: information sharing agreement between the Ministry of Education and the Ministry of Social Development made on 8 August 2012 | To provide services to encourage and help young persons who have ceased to be enrolled at a registered school or a tertiary education organisation to move into, or remain in, education, training, and employment rather than to receiving financial support under the Social Security Act 1964 | http://www.youthservice.govt.nz/for-providers/provider-guide/neet-clients/information-sharing.html | Ministry of Social Development | - (a) student name (and any alternative names):<br>- (b) gender:<br>- (c) ethnicity:<br>- (d) date of birth:<br>- (e) residency information (if known):<br>- (f) address:<br>- (g) home and mobile phone numbers (if known):<br>- (h) email address:<br>- (i) schools attended (including geographical regions and deciles):<br>- (j) number of schools attended:<br>- (k) date left school and year level:<br>- (l) leaving reason (for each school):<br>- (m) qualification information at time of leaving school:<br>- (n) details of any interventions that student may have participated in:<br>- (o) any information on student’s participation in tertiary education. |
 
-**Legislative history**
+**Reprints notes**
 
-2015-06-24 Introduction (Bill 35–1)
+### 1 General
 
-2015-07-23 First reading and referral to Social Services Committee
+This is a reprint of the Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 that incorporates all the amendments to that Act as at the date of the last amendment to it.
 
-2015-12-09 Reported from Social Services Committee (Bill 35–2)
+### 2 Legal status
 
-2016-06-01 Second reading
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
-2016-06-14 Committee of the whole House (Bill 35–3)
+### 3 Editorial and format changes
 
-2016-07-05 Third reading
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
-2016-07-07 Royal assent
+### 4 Amendments incorporated in this reprint
 
-This Act is administered by the Ministry of Social Development.
+[Social Security (Extension of Young Persons Services and Remedial Matters) Amendment Act 2016 Commencement Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/194-social-security-extension-of-young-persons-services-and-remedial-matters.md) (LI 2016/194)
