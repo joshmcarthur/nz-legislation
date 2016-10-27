@@ -10,9 +10,9 @@ gazetted: "2010-07-08"
 
 # Climate Change (Eligible Industrial Activities) Regulations 2010
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2016-04-21/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2010/189-climate-change-eligible-industrial-activities-regulations-2010.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/189/en/2016-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 21 April 2016
+**Version as at:** 27 October 2016
 
 Rt Hon Dame Sian Elias, Administrator of the Government
 
@@ -78,15 +78,34 @@ In these regulations, unless the context otherwise requires,—
 
 </details>
 
+<a id="DLM7020511"></a>
+
+#### 3A Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM7020509) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 3A: inserted, on 27 October 2016, by [regulation 4](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965775) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
+
 ### General provisions
 
 <a id="DLM3075114"></a>
 
 #### 4 Prescribed emissions intensity and allocative baselines
 
-(1) The emissions intensity for each eligible industrial activity is set out in column A of the [Schedule](#DLM3075143).
+(1) The emissions intensity for each eligible industrial activity is set out in column A of [Schedule 2](#DLM3075143).
 
-(2) The allocative baseline for each product of each eligible industrial activity is set out in column B of the Schedule.
+(2) The allocative baseline for each product of each eligible industrial activity is set out in column B of [Schedule 2](#DLM3075143).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 4(1): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+- Regulation 4(2): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075115"></a>
 
@@ -112,11 +131,12 @@ In these regulations, unless the context otherwise requires,—
 
 The allocation factor for electricity used to determine—
 
-- (a) the allocative baseline for each product specified in the [Schedule](#DLM3075143) is 0.537 tonnes of CO<sub>2</sub>e per megawatt hour of electricity:
+- (a) the allocative baseline for each product specified in [Schedule 2](#DLM3075143) is 0.537 tonnes of CO<sub>2</sub>e per megawatt hour of electricity:
 - (b) the emissions intensity of each eligible industrial activity is 1 tonne of CO<sub>2</sub>e per megawatt hour of electricity.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 6(a): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 - Regulation 6(a): amended, on 1 January 2013, by [regulation 4](../2012/320-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2012.md#DLM4808308) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2012 (SR 2012/320).
 
 </details>
@@ -131,7 +151,7 @@ The allocation factor for electricity used to determine—
 
 (2) The product produced by aluminium smelting that must be used as the basis of allocation is the total tonnes of primary aluminium (Al) as weighed after electrolysis but before casting, with a purity equal to or greater than 98%, and that is produced by carrying out the eligible industrial activity.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **aluminium smelting** means the physical and chemical transformation of alumina (aluminium oxide, Al<sub>2</sub>O<sub>3</sub>) into saleable aluminium metal, where the output of this activity is saleable aluminium metal.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **aluminium smelting** means the physical and chemical transformation of alumina (aluminium oxide, Al<sub>2</sub>O<sub>3</sub>) into saleable aluminium metal, where the output of this activity is saleable aluminium metal.
 
 (4) Despite anything in these regulations, the allocative baselines for the product specified in subclause (2) that is produced by New Zealand Aluminium Smelters Limited (company number 156735) are as follows:
 
@@ -146,6 +166,7 @@ The allocation factor for electricity used to determine—
 
 <details><summary>Amendment history</summary>
 
+- Regulation 7(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 - Regulation 7(4): replaced, on 3 April 2015, by [regulation 4](../2015/61-climate-change-eligible-industrial-activities-amendment-regulations-2015.md#DLM6415612) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2015 (LI 2015/61).
 - Regulation 7(4)(f): replaced, on 21 April 2016, by [regulation 4](../2016/62-climate-change-eligible-industrial-activities-amendment-regulations-2016.md#DLM6773465) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2016 (LI 2016/62).
 - Regulation 7(4)(g): replaced, on 21 April 2016, by [regulation 4](../2016/62-climate-change-eligible-industrial-activities-amendment-regulations-2016.md#DLM6773465) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2016 (LI 2016/62).
@@ -164,7 +185,13 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), the **production of burnt lime** means the physical and chemical transformation through the calcining process of calcium and magnesium sources (eg, calcium carbonate (CaCO<sub>3</sub>) and magnesium carbonate (MgCO<sub>3</sub>)) into saleable burnt lime, where the output is burnt lime with a calcium oxide (CaO) or magnesium oxide (MgO) mass content equal to or greater than 60%.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), the **production of burnt lime** means the physical and chemical transformation through the calcining process of calcium and magnesium sources (eg, calcium carbonate (CaCO<sub>3</sub>) and magnesium carbonate (MgCO<sub>3</sub>)) into saleable burnt lime, where the output is burnt lime with a calcium oxide (CaO) or magnesium oxide (MgO) mass content equal to or greater than 60%.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 8(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075122"></a>
 
@@ -177,10 +204,16 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of carbamide (urea)** means the chemical transformation of hydrocarbons (or other hydrogen and carbon feedstocks) and nitrogen to produce carbamide solution (CO(NH<sub>2</sub>)<sub>2</sub>(aq), urea), where the concentration of carbamide (CO(NH<sub>2</sub>)<sub>2</sub>, urea) is greater than or equal to 80% with respect to mass, and subsequent production of the following outputs:
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of carbamide (urea)** means the chemical transformation of hydrocarbons (or other hydrogen and carbon feedstocks) and nitrogen to produce carbamide solution (CO(NH<sub>2</sub>)<sub>2</sub>(aq), urea), where the concentration of carbamide (CO(NH<sub>2</sub>)<sub>2</sub>, urea) is greater than or equal to 80% with respect to mass, and subsequent production of the following outputs:
 
 - (a) carbamide solution (CO(NH<sub>2</sub>)<sub>2</sub>(aq), urea):
 - (b) saleable granulated, prilled, or other solid forms of carbamide (CO(NH<sub>2</sub>)<sub>2</sub>(s), urea).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 9(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075124"></a>
 
@@ -200,7 +233,13 @@ The allocation factor for electricity used to determine—
   - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of cartonboard** means the physical transformation of wood chips, sawdust, log billets, wood pulp, or recovered paper to produce rolls or sheets of cartonboard, where the output of this activity is saleable cartonboard that has a grammage range of 150 g/m<sup>2</sup> to 500 g/m<sup>2</sup>, a moisture content in the range of 4% to 11% by weight, and is to be generally used as a cartonboard product (for example, kraft liner, multi-ply, and other paperboard).
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of cartonboard** means the physical transformation of wood chips, sawdust, log billets, wood pulp, or recovered paper to produce rolls or sheets of cartonboard, where the output of this activity is saleable cartonboard that has a grammage range of 150 g/m<sup>2</sup> to 500 g/m<sup>2</sup>, a moisture content in the range of 4% to 11% by weight, and is to be generally used as a cartonboard product (for example, kraft liner, multi-ply, and other paperboard).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 10(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075126"></a>
 
@@ -214,7 +253,7 @@ The allocation factor for electricity used to determine—
 - (b) not recycled back into the eligible industrial activity; and
 - (c) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of caustic soda** means the production of chlorine gas and sodium hydroxide (caustic soda) solution by the chemical transformation of sodium chloride solution (NaCl(aq), brine) to chlorine (Cl<sub>2</sub>(l,g)) and sodium hydroxide solution (NaOH(aq), caustic soda solution), where the sodium hydroxide (NaOH) production is 1:1.13 times the production of chlorine (Cl<sub>2</sub>) by mass and the outputs include—
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of caustic soda** means the production of chlorine gas and sodium hydroxide (caustic soda) solution by the chemical transformation of sodium chloride solution (NaCl(aq), brine) to chlorine (Cl<sub>2</sub>(l,g)) and sodium hydroxide solution (NaOH(aq), caustic soda solution), where the sodium hydroxide (NaOH) production is 1:1.13 times the production of chlorine (Cl<sub>2</sub>) by mass and the outputs include—
 
 - (a) chlorine (Cl<sub>2</sub>(l,g)); and
 - (b) sodium hydroxide solution (NaOH(aq), caustic soda solution), which must have a concentration of sodium hydroxide (NaOH) equal to or greater than 14% with respect to mass.
@@ -222,6 +261,12 @@ The allocation factor for electricity used to determine—
 (4) The chemical reaction involved in the chemical transformation specified in subclause (3) is—
 
 2NaCl(aq) + 2H<sub>2</sub>O(l) → 2NaOH(aq) + Cl<sub>2</sub>(g) + H<sub>2</sub>(g).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 11(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075129"></a>
 
@@ -234,7 +279,13 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of ethanol** means the production of high-purity ethanol by the chemical transformation of fermentable sugars (for example, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> or C<sub>5</sub>H<sub>10</sub>O<sub>5</sub> or C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> or C<sub>18</sub>H<sub>32</sub>O<sub>16</sub>) to ethanol (C<sub>2</sub>H<sub>5</sub>OH) and the subsequent purification process, where the outputs include high-purity ethanol, which must have a concentration of ethanol (C<sub>2</sub>H<sub>5</sub>OH) equal to or greater than 95% with respect to volume.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of ethanol** means the production of high-purity ethanol by the chemical transformation of fermentable sugars (for example, C<sub>6</sub>H<sub>12</sub>O<sub>6</sub> or C<sub>5</sub>H<sub>10</sub>O<sub>5</sub> or C<sub>12</sub>H<sub>22</sub>O<sub>11</sub> or C<sub>18</sub>H<sub>32</sub>O<sub>16</sub>) to ethanol (C<sub>2</sub>H<sub>5</sub>OH) and the subsequent purification process, where the outputs include high-purity ethanol, which must have a concentration of ethanol (C<sub>2</sub>H<sub>5</sub>OH) equal to or greater than 95% with respect to volume.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 12(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075131"></a>
 
@@ -247,7 +298,13 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of hydrogen peroxide** means the chemical transformation of hydrogen (H) feedstocks and oxygen (O) feedstocks to produce a crude aqueous hydrogen peroxide solution, where the concentration of hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>(aq)) is equal to or greater than 39% with respect to mass, and subsequent production of saleable aqueous hydrogen peroxide solutions, where the outputs include aqueous hydrogen peroxide solutions, which must have a concentration of hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>(aq)) equal to or greater than 34% with respect to mass.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of hydrogen peroxide** means the chemical transformation of hydrogen (H) feedstocks and oxygen (O) feedstocks to produce a crude aqueous hydrogen peroxide solution, where the concentration of hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>(aq)) is equal to or greater than 39% with respect to mass, and subsequent production of saleable aqueous hydrogen peroxide solutions, where the outputs include aqueous hydrogen peroxide solutions, which must have a concentration of hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>(aq)) equal to or greater than 34% with respect to mass.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 13(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075133"></a>
 
@@ -269,11 +326,17 @@ The allocation factor for electricity used to determine—
 
 (3) Any amount of the products described in subclause (2) that is to be used as the basis of allocation for the production of market pulp may not be used as the basis of allocation for any other eligible industrial activity.
 
-(4) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of market pulp** means the physical transformation of wood chips, sawdust, wood pulp, or recovered paper to produce rolls or bales of market pulp, provided that the market pulp is dried to a moisture content of 4% to 20% by weight and is generally used in paper manufacturing, fibre cement products, or in the production of sanitary products, where the outputs include—
+(4) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of market pulp** means the physical transformation of wood chips, sawdust, wood pulp, or recovered paper to produce rolls or bales of market pulp, provided that the market pulp is dried to a moisture content of 4% to 20% by weight and is generally used in paper manufacturing, fibre cement products, or in the production of sanitary products, where the outputs include—
 
 - (a) low-yield pulp with a fibre recovery less than or equal to 80% bone-dry fibre by mass on bone-dry wood input:
 - (b) high-yield and low-freeness pulp with a fibre recovery greater than 80% bone-dry fibre by mass on bone-dry wood input, and a Canadian Standard Freeness of less than 150 ml:
 - (c) high-yield and high-freeness pulp with a fibre recovery greater than 80% bone-dry fibre by mass on bone-dry wood input, and a Canadian Standard Freeness of greater than or equal to 150 ml.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 14(4): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075135"></a>
 
@@ -286,7 +349,13 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of methanol** means the chemical transformation of 1 or more of hydrocarbons, hydrogen feedstocks, carbon feedstocks, and oxygen feedstocks to produce liquid methanol (CH<sub>3</sub>OH), where the outputs include liquid methanol (CH<sub>3</sub>OH), which must have a concentration equal to or greater than 98% with respect to mass.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of methanol** means the chemical transformation of 1 or more of hydrocarbons, hydrogen feedstocks, carbon feedstocks, and oxygen feedstocks to produce liquid methanol (CH<sub>3</sub>OH), where the outputs include liquid methanol (CH<sub>3</sub>OH), which must have a concentration equal to or greater than 98% with respect to mass.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 15(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075137"></a>
 
@@ -303,7 +372,13 @@ The allocation factor for electricity used to determine—
   - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of newsprint** means the physical transformation of wood chips, sawdust, wood pulp or recovered paper to produce rolls of uncoated newsprint, where the output of this activity is uncoated newsprint that has a grammage range of 30 g/m<sup>2</sup> to 80 g/m<sup>2</sup>, a moisture content in the range of 6% to 11% by weight, and is generally used as a newspaper product.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of newsprint** means the physical transformation of wood chips, sawdust, wood pulp or recovered paper to produce rolls of uncoated newsprint, where the output of this activity is uncoated newsprint that has a grammage range of 30 g/m<sup>2</sup> to 80 g/m<sup>2</sup>, a moisture content in the range of 6% to 11% by weight, and is generally used as a newspaper product.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 16(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075139"></a>
 
@@ -323,7 +398,13 @@ The allocation factor for electricity used to determine—
   - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of packaging and industrial paper** means the physical transformation of wood chips, sawdust, wood pulp, or recovered paper to produce rolls of uncoated packaging and industrial paper, where the output of this activity is uncoated packaging or industrial paper that has a grammage range of 30 g/m<sup>2</sup> to 500 g/m<sup>2</sup>, a moisture content in the range of 4% to 12% by weight, and that is generally used as a packaging or industrial paper product (for example, kraft liner; recycled or multi-ply liner; medium, sack, and bag paper; wrapping paper; plasterboard liner; horticultural paper; or building paper; but excluding products produced by the production of cartonboard as specified in regulation 10).
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of packaging and industrial paper** means the physical transformation of wood chips, sawdust, wood pulp, or recovered paper to produce rolls of uncoated packaging and industrial paper, where the output of this activity is uncoated packaging or industrial paper that has a grammage range of 30 g/m<sup>2</sup> to 500 g/m<sup>2</sup>, a moisture content in the range of 4% to 12% by weight, and that is generally used as a packaging or industrial paper product (for example, kraft liner; recycled or multi-ply liner; medium, sack, and bag paper; wrapping paper; plasterboard liner; horticultural paper; or building paper; but excluding products produced by the production of cartonboard as specified in regulation 10).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 17(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3075141"></a>
 
@@ -340,7 +421,13 @@ The allocation factor for electricity used to determine—
   - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of tissue paper** means the physical transformation of wood chips, sawdust, or wood pulp to produce rolls of uncoated tissue paper, where the output of this activity is uncoated tissue paper that has a grammage range of 13 g/m<sup>2</sup> to 75 g/m<sup>2</sup>, a moisture content in the range of 4% to 11% by weight, and is generally used as a tissue paper product (for example, facial tissue, paper towel, bathroom tissue, or napkins).
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of tissue paper** means the physical transformation of wood chips, sawdust, or wood pulp to produce rolls of uncoated tissue paper, where the output of this activity is uncoated tissue paper that has a grammage range of 13 g/m<sup>2</sup> to 75 g/m<sup>2</sup>, a moisture content in the range of 4% to 11% by weight, and is generally used as a tissue paper product (for example, facial tissue, paper towel, bathroom tissue, or napkins).
+
+<details><summary>Amendment history</summary>
+
+- Regulation 18(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
 
 <a id="DLM3170600"></a>
 
@@ -365,7 +452,7 @@ The allocation factor for electricity used to determine—
 
 (3) Long products of hot-rolled carbon steel and flat products of hot-rolled carbon steel may each be counted as a product only once in relation to the carrying on of the eligible industrial activity of manufacture of carbon steel from cold ferrous feed.
 
-(4) For the purposes of this regulation and the [Schedule](#DLM3075143),—
+(4) For the purposes of this regulation and [Schedule 2](#DLM3075143),—
 
 **carbon steel** means a material that contains by mass more iron (Fe) than any other single element and has a carbon (C) content of less than 2%
 
@@ -404,6 +491,7 @@ The allocation factor for electricity used to determine—
 - Regulation 19(2): replaced, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
 - Regulation 19(3): replaced, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
 - Regulation 19(4): inserted, on 1 January 2014, by [regulation 4](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736623) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
+- Regulation 19(4): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -418,7 +506,7 @@ The allocation factor for electricity used to determine—
 - (a) Product A, which consists of the total tonnes, on a dry-weight basis, of Portland cement clinker produced by carrying out the eligible industrial activity:
 - (b) Product B, which consists of the total tonnes, on a dry-weight basis, of cement produced by carrying out the eligible industrial activity.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of cementitious products** means the physical and chemical transformation of calcium carbonate compounds (CaCO<sub>3</sub>, limestone) or other calcium carbonate (CaCO<sub>3</sub>) feedstocks (**component A**) and clay or other silicon dioxide (SiO<sub>2</sub>, silica), iron (Fe), aluminium oxide (Al2O<sub>3</sub>, alumina), and other feedstocks (**component B**) into cementitious outputs—
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of cementitious products** means the physical and chemical transformation of calcium carbonate compounds (CaCO<sub>3</sub>, limestone) or other calcium carbonate (CaCO<sub>3</sub>) feedstocks (**component A**) and clay or other silicon dioxide (SiO<sub>2</sub>, silica), iron (Fe), aluminium oxide (Al2O<sub>3</sub>, alumina), and other feedstocks (**component B**) into cementitious outputs—
 
 - (a) that—
   - (i) involves the fusion of inputs together at a temperature greater than 1000ºC into Portland cement clinker that consists of at least 60% by mass of calcium silicates, and a maximum magnesium oxide (MgO) mass content of 4.5% (**Process 1**); and
@@ -430,6 +518,7 @@ The allocation factor for electricity used to determine—
 <details><summary>Amendment history</summary>
 
 - Regulation 20: added, on 12 August 2010, by [regulation 4](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
+- Regulation 20(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -451,7 +540,7 @@ The allocation factor for electricity used to determine—
   - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of clay bricks and field tiles** means the physical and chemical transformation of clays (including kaolinite and other clay minerals) by controlled mixing, forming, drying, and firing of the raw materials at a single location, where clay makes up at least 90% by weight of the raw materials (and additives to the clay do not exceed 10% by weight of the raw materials) and the clay composition includes alumina, silica, and varying degrees of metal oxides, where the outputs include—
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of clay bricks and field tiles** means the physical and chemical transformation of clays (including kaolinite and other clay minerals) by controlled mixing, forming, drying, and firing of the raw materials at a single location, where clay makes up at least 90% by weight of the raw materials (and additives to the clay do not exceed 10% by weight of the raw materials) and the clay composition includes alumina, silica, and varying degrees of metal oxides, where the outputs include—
 
 - (a) facing bricks and pavers primarily used for facade and landscaping:
 - (b) field tiles and other clay-based products related to the fitting and joining of field tiles and drainage:
@@ -460,6 +549,7 @@ The allocation factor for electricity used to determine—
 <details><summary>Amendment history</summary>
 
 - Regulation 21: added, on 12 August 2010, by [regulation 4](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
+- Regulation 21(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -474,11 +564,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of glass containers** means the physical and chemical transformation of silica (silicon dioxide (SiO<sub>2</sub>)) and other raw and recycled materials (for example, cullet) to produce blown or pressed glass containers by controlled melting and forming in a contiguous process, where the outputs include blown and pressed glass containers.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of glass containers** means the physical and chemical transformation of silica (silicon dioxide (SiO<sub>2</sub>)) and other raw and recycled materials (for example, cullet) to produce blown or pressed glass containers by controlled melting and forming in a contiguous process, where the outputs include blown and pressed glass containers.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 22: added, on 12 August 2010, by [regulation 4](237-climate-change-eligible-industrial-activities-amendment-regulations-2010.md#DLM3134607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations 2010 (SR 2010/237).
+- Regulation 22(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -491,7 +582,7 @@ The allocation factor for electricity used to determine—
 (2) The products produced by the manufacture of iron and steel from iron sand that must be used as the basis of allocation are—
 
 - (a) Product A, which consists of the total tonnes of molten iron, as measured before the addition of any cold ferrous feed (for example, scrap steel or solid pig iron), that is produced by carrying out the eligible industrial activity:
-- (b) Product B, which consists of the total tonnes of cast carbon steel products that are—
+- (b) Product B, which consists of the total tonnes of cast carbon steel products that are rectangular in cross-section (known as steel slab) and that are—
   - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality:
 - (c) Product C, which consists of the total tonnes of vanadium-bearing materials that are—
@@ -499,13 +590,25 @@ The allocation factor for electricity used to determine—
   - (ii) of saleable quality:
 - (d) Product D, which consists of the total tonnes of flat products of hot-rolled carbon steel that are—
   - (i) produced by carrying out the eligible industrial activity; and
+  - (ii) of saleable quality:
+- (e) Product E, which consists of the total tonnes of cast carbon steel products that are square in cross-section (known as steel billet) and that are—
+  - (i) produced by carrying out the eligible industrial activity; and
+  - (ii) of saleable quality:
+- (f) Product F, which consists of the total tonnes of long products of hot-rolled carbon steel that are—
+  - (i) produced by carrying out the eligible industrial activity; and
   - (ii) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143),—
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143),—
 
 **carbon steel** means a material that contains by mass more iron (Fe) than any other single element and has a carbon (C) content that does not exceed 2%
 
 **flat products of hot-rolled carbon steel** means hot-rolled steel products produced in hot strip or plate mills that are flat in profile (for example, plate and hot-rolled coil), and typically are greater than 600 mm in width and less than 150 mm in thickness
+
+**long products of hot-rolled carbon steel** means hot-rolled carbon steel products that are—
+
+- (a) in coils or straight lengths; and
+- (b) generally produced in rod, bar, and structural (section) mills; and
+- (c) generally of a cross-sectional shape such as I, T, Y, U, V, H, C, L, square, rectangular, round, flat, hexagonal, angle, channel, structural beam profile, or rail profile
 
 **manufacture of iron and steel from iron sand** means the chemical and physical transformation of iron sand into pig iron products, cast carbon steel products, and hot-rolled carbon steel products, where iron sand is the predominant feed material,—
 
@@ -527,6 +630,11 @@ The allocation factor for electricity used to determine—
 <details><summary>Amendment history</summary>
 
 - Regulation 23: added, on 23 September 2010, by [regulation 5](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228621) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
+- Regulation 23(2)(b): amended, on 27 October 2016, by [regulation 6(1)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965777) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+- Regulation 23(2)(e): inserted, on 27 October 2016, by [regulation 6(2)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965777) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+- Regulation 23(2)(f): inserted, on 27 October 2016, by [regulation 6(2)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965777) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+- Regulation 23(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+- Regulation 23(3) **long products of hot-rolled carbon steel**: inserted, on 27 October 2016, by [regulation 6(3)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965777) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -541,11 +649,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the Schedule, **production of gelatine** means the physical and chemical transformation of collagen contained in animal material, including skins, bones, and connective tissues, where the output of the activity is gelatine with at least 97% protein content on a dry-weight basis.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of gelatine** means the physical and chemical transformation of collagen contained in animal material, including skins, bones, and connective tissues, where the output of the activity is gelatine with at least 97% protein content on a dry-weight basis.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 24: added, on 23 September 2010, by [regulation 5](327-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2010.md#DLM3228621) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2010 (SR 2010/327).
+- Regulation 24(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -560,11 +669,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of protein meal** means the physical and chemical transformation of raw livestock-derived animal material to produce protein meal (for example, meat and bone meal, dried blood, and feather meal), where the output of the activity is protein meal that has a moisture content that does not exceed 10%.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of protein meal** means the physical and chemical transformation of raw livestock-derived animal material to produce protein meal (for example, meat and bone meal, dried blood, and feather meal), where the output of the activity is protein meal that has a moisture content that does not exceed 10%.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 25: added, on 2 December 2010, by [regulation 5(1)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+- Regulation 25(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -579,11 +689,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of fresh capsicums** means the biological transformation of capsicum seedlings in their final growing position to produce capsicums, where the output of the activity is fresh capsicums.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of fresh capsicums** means the biological transformation of capsicum seedlings in their final growing position to produce capsicums, where the output of the activity is fresh capsicums.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 26: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+- Regulation 26(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -598,11 +709,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of fresh cucumbers** means the biological transformation of cucumber seedlings in their final growing position to produce cucumbers, where the output of the activity is fresh cucumbers.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of fresh cucumbers** means the biological transformation of cucumber seedlings in their final growing position to produce cucumbers, where the output of the activity is fresh cucumbers.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 27: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+- Regulation 27(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -617,11 +729,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of cut roses** means the biological transformation of rose plants in their final growing position to produce flowering rose stems grown for commercial purposes, where the output of the activity is cut flowering rose stems.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of cut roses** means the biological transformation of rose plants in their final growing position to produce flowering rose stems grown for commercial purposes, where the output of the activity is cut flowering rose stems.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+- Regulation 28(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -636,11 +749,12 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of fresh tomatoes** means the biological transformation of tomato seedlings in their final growing position to produce tomatoes, where the output of the activity is fresh tomatoes.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of fresh tomatoes** means the biological transformation of tomato seedlings in their final growing position to produce tomatoes, where the output of the activity is fresh tomatoes.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 29: added, on 1 January 2011, by [regulation 5(2)](448-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2010.md#DLM3357710) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2010 (SR 2010/448).
+- Regulation 29(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -655,7 +769,7 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the Schedule, production of reconstituted wood panels means the physical and chemical transformation of wood particles (for example, wood flakes, chips, shavings, sawdust, and strands) and adhesives (for example, resins), where—
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), production of reconstituted wood panels means the physical and chemical transformation of wood particles (for example, wood flakes, chips, shavings, sawdust, and strands) and adhesives (for example, resins), where—
 
 - (a) the output of the activity is reconstituted wood panels (for example, particleboard, fibreboard, strandboard, and triboard) with a density that exceeds 400 kg/m<sup>3</sup>; and
 - (b) the individual wood particles have no dimension that exceeds 100 mm.
@@ -663,6 +777,7 @@ The allocation factor for electricity used to determine—
 <details><summary>Amendment history</summary>
 
 - Regulation 30: added, on 24 March 2011, by [regulation 4](../2011/55-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2011.md#DLM3584607) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2011 (SR 2011/55).
+- Regulation 30(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -677,7 +792,7 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of lactose** means the separation and drying of lactose from permeate, where—
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of lactose** means the separation and drying of lactose from permeate, where—
 
 - (a) permeate consists of milk solids in a dilute aqueous solution separated from milk or whey by permeation through ultrafiltration membranes and has a water content that does not exceed 96.5% weight by weight and a milk-derived protein content that does not exceed 0.5% weight by weight; and
 - (b) the output is lactose that meets the compositional standards of the lactose component of Codex Standard 212-1999 for sugars.
@@ -685,6 +800,7 @@ The allocation factor for electricity used to determine—
 <details><summary>Amendment history</summary>
 
 - Regulation 31: added, on 30 June 2011, by [regulation 5](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685310) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011 (SR 2011/228).
+- Regulation 31(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -699,23 +815,49 @@ The allocation factor for electricity used to determine—
 - (a) produced by carrying out the eligible industrial activity; and
 - (b) of saleable quality.
 
-(3) For the purposes of this regulation and the [Schedule](#DLM3075143), **production of whey powder** means the physical and chemical transformation of whey, which consists of residual water and milk solids following the separation of curd from a milk-based coagulation process (for example, cheese or casein curd manufacture), into whey powder, where the output is whey powder that meets the compositional standards in the Codex Standard 289-1995 for whey powders and has a milk-derived protein content that does not exceed 33% weight by weight on an as-is basis.
+(3) For the purposes of this regulation and [Schedule 2](#DLM3075143), **production of whey powder** means the physical and chemical transformation of whey, which consists of residual water and milk solids following the separation of curd from a milk-based coagulation process (for example, cheese or casein curd manufacture), into whey powder, where the output is whey powder that meets the compositional standards in the Codex Standard 289-1995 for whey powders and has a milk-derived protein content that does not exceed 33% weight by weight on an as-is basis.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 32: added, on 30 June 2011, by [regulation 5](../2011/228-climate-change-eligible-industrial-activities-amendment-regulations-no-3-2011.md#DLM3685310) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 3) 2011 (SR 2011/228).
+- Regulation 32(3): amended, on 27 October 2016, by [regulation 5](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965734) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
+<a id="DLM7020509"></a>
+
+## Schedule 1 Transitional, savings, and related provisions
+
+[r 3A](#DLM7020511)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 1: inserted, on 27 October 2016, by [regulation 7](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965736) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+
+</details>
+
+<a id="DLM7021212"></a>
+
+## Part 1 Provision relating to Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016
+
+<a id="DLM7021213"></a>
+
+#### 1 Allocation for period beginning on 1 January 2016 for manufacture of iron and steel from iron sand
+
+(1) A person may apply for and receive an allocation in respect of a period beginning on or after 1 January 2016 in accordance with these regulations as amended by the amendment regulations.
+
+(2) In this clause, **amendment regulations** means the [Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965767).
+
 <a id="DLM3075143"></a>
 
-## Schedule Prescribed emissions intensity and allocative baselines
+## Schedule 2 Prescribed emissions intensity and allocative baselines
 
 [r 4](#DLM3075114)
 
 <details><summary>Amendment history</summary>
 
-- Schedule: replaced, on 1 January 2014, by [regulation 5](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736610) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
+- Schedule 2: replaced, as the Schedule, on 1 January 2014, by [regulation 5](../2013/466-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2013.md#DLM5736610) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2013 (SR 2013/466).
+- Schedule 2 schedule number: inserted, on 27 October 2016, by [regulation 8(1)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965780) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
 
 </details>
 
@@ -729,6 +871,8 @@ The allocation factor for electricity used to determine—
 |  |  |  | Product B: 0.1190 |  |
 |  |  |  |  | Product C: 0.2800 |
 |  |  |  |  | Product D: 0.1630 |
+|  |  |  |  | Product E: 0.1493 |
+|  |  |  |  | Product F: 0.1470 |
 | Production of burnt lime |  | High |  | 1.4115 |
 | Production of carbamide (urea) |  | High |  | 1.6245 |
 | Production of cartonboard |  | High |  | Product A: 1.1783 |
@@ -766,8 +910,9 @@ The allocation factor for electricity used to determine—
 
 <details><summary>Amendment history</summary>
 
-- Schedule: amended, on 1 January 2015, by [regulation 4(1)](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313408) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014 (LI 2014/368).
-- Schedule: amended, on 1 January 2015, by [regulation 4(2)](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313408) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014 (LI 2014/368).
+- Schedule 2: amended, on 27 October 2016, by [regulation 8(2)](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965780) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016 (LI 2016/214).
+- Schedule 2: amended, on 1 January 2015, by [regulation 4(1)](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313408) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014 (LI 2014/368).
+- Schedule 2: amended, on 1 January 2015, by [regulation 4(2)](../2014/368-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2014.md#DLM6313408) of the Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2014 (LI 2014/368).
 
 </details>
 
@@ -826,6 +971,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Climate Change (Eligible Industrial Activities) Amendment Regulations (No 2) 2016](../2016/214-climate-change-eligible-industrial-activities-amendment-regulations-no-2-2016.md#DLM6965767) (LI 2016/214)
 
 [Climate Change (Eligible Industrial Activities) Amendment Regulations 2016](../2016/62-climate-change-eligible-industrial-activities-amendment-regulations-2016.md#DLM6773458) (LI 2016/62)
 
