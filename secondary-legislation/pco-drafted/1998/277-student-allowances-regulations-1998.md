@@ -10,9 +10,9 @@ gazetted: "1998-09-24"
 
 # Student Allowances Regulations 1998
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2016-03-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1998/277-student-allowances-regulations-1998.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1998/277/en/2016-10-27/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 28 March 2016
+**Version as at:** 27 October 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -105,6 +105,11 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 **merit grant** means a University Junior Scholarship, an A-Bursary, or a B-Bursary; and includes any other award declared by the chief executive of the Ministry of Education to be a merit grant
 
+**overseas campus or delivery site**, in relation to a tertiary provider, means—
+
+- (a) a location outside New Zealand where the tertiary provider delivers (or commissions another institution to deliver on its behalf) 1 or more of its recognised courses of study; and
+- (b) in relation to a provider that is not a university, a location approved for the purpose by the Tertiary Education Commission
+
 **parent**, in relation to a student, includes a step-parent and any person acting in place of a parent of that student
 
 **parental home**, in relation to a student, means a home where the student is living with a parent
@@ -125,6 +130,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 
 - (a) means having a partner; and
 - (b) for the avoidance of doubt, does not include a person who is in a civil union or a de facto relationship (as defined in [section 29A](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1999/85-interpretation-act-1999.md) of the Interpretation Act 1999) but who does not have a partner (as defined in this subclause)
+
+**permanent resident** means a person who meets the description in [regulation 12(1)(a)(ii), (iii), or (iv)](#DLM260337)
 
 **personal income**, in relation to any student, means the personal income of that student which is derived in New Zealand or overseas, whether or not taxable; and—
 
@@ -182,6 +189,8 @@ Pursuant to [sections 303](https://github.com/joshmcarthur/nz-legislation/blob/g
 - (b) for the avoidance of doubt, includes—
   - (i) a person who is legally married but who does not have a spouse (as that term is defined in this subclause); and
   - (ii) a person who is in a civil union but who does not have a partner (as that term is defined in this subclause)
+
+**specified country** means a country specified in [Schedule 3A](#DLM7019752)
 
 **spousal or partner's income**, in relation to any student, means the personal income of the spouse or partner of that student which is derived in New Zealand and overseas, whether or not taxable; and—
 
@@ -260,6 +269,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **income limit**: revoked, on 1 September 2005, by [regulation 4(a)](../2005/254-student-allowances-amendment-regulations-no-3-2005.md#DLM347848) of the Student Allowances Amendment Regulations (No 3) 2005 (SR 2005/254).
 - Regulation 2(1) **income year**: revoked, on 1 April 2005, by [section YA 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/35-income-tax-act-2004.md) of the Income Tax Act 2004 (2004 No 35).
 - Regulation 2(1) **married**: substituted, on 7 October 2004, by [regulation 3(2)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+- Regulation 2(1) **overseas campus or delivery site**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **parent**: amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **parental home**: replaced, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(2)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **parental income** paragraph (a): amended, on 1 October 2011 (applying to allowances for courses of study that commence on or after 1 January 2012 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(1)](../2011/288-student-allowances-amendment-regulations-no-2-2011.md#DLM3946724)of the Student Allowances Amendment Regulations (No 2) 2011 (SR 2011/288).
@@ -271,6 +281,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **partner** paragraph (a): amended, on 1 January 2009, by [regulation 4(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **partner** paragraph (b): amended, on 1 January 2009, by [regulation 4(2)](../2008/282-student-allowances-amendment-regulations-no-2-2008.md#DLM1486407) of the Student Allowances Amendment Regulations (No 2) 2008 (SR 2008/282).
 - Regulation 2(1) **partnered**: substituted, on 1 April 2007, by [regulation 9](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418349) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
+- Regulation 2(1) **permanent resident**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **personal income**: amended, on 7 October 2004, by [regulation 3(1)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(1)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **personal income** paragraph (a)(via): inserted, on 1 April 2006, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2004/51-social-security-working-for-families-amendment-act-2004.md) of the Social Security (Working for Families) Amendment Act 2004 (2004 No 51).
@@ -290,6 +301,7 @@ SR 1991/295 r 2
 - Regulation 2(1) **recognised programme** paragraph (a)(i): amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)(a)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **recognised programme** paragraph (a)(ii): amended, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 5(4)(b)](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633909) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 2(1) **single**: substituted, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
+- Regulation 2(1) **specified country**: inserted, on 27 October 2016, by [regulation 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 2(1) **spousal or partner's income**: amended, on 26 April 2005, by [section 12](../../../act/public/2005/3-relationships-statutory-references-act-2005.md#DLM334004) of the Relationships (Statutory References) Act 2005 (2005 No 3).
 - Regulation 2(1) **spousal or partner's income**: amended, on 7 October 2004, by [regulation 3(6)(a)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 2(1) **spousal or partner's income** paragraph (aa): inserted, on 7 October 2004, by [regulation 3(6)(b)](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286420) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
@@ -349,6 +361,18 @@ SR 1991/295 r 2
 <details><summary>Amendment history</summary>
 
 - Regulation 2A: inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 6](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633918) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
+
+</details>
+
+<a id="DLM7019724"></a>
+
+#### 2B Transitional, savings, and related provisions
+
+The transitional, savings, and related provisions set out in [Schedule 1](#DLM260815) have effect according to their terms.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 2B: inserted, on 27 October 2016, by [regulation 5](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966236) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 
 </details>
 
@@ -864,7 +888,7 @@ SR 1991/295 r 24
 
 (6) The period of 92 weeks specified in subclause (1)(a) or, if applicable, the period of 200 weeks or, as the case requires, the period of 120 weeks, specified in subclause (1)(b) must be reduced, for a student who has been paid a basic grant, independent circumstances grant, or accommodation benefit before 1 January 1999, by the number of weeks calculated under [regulation 48](#DLM260813).
 
-(7) The chief executive may, where he or she considers that in any particular case special circumstances exist, grant a person eligibility for an allowance continued by [regulation 3](#DLM259987) for a period longer than whichever of the following maximum entitlement periods applies to the person (even if the person will or may, during that granted period of extended eligibility, achieve the age that is referred to in [regulation 12(1)(ab)](#DLM260337)):
+(7) The chief executive may, where he or she considers that in any particular case special circumstances exist, extend for a person whichever of the following maximum entitlement periods applies to the person (even if the person will or may, during that extended entitlement period, achieve the age that is referred to in [regulation 12(1)(ab)](#DLM260337)):
 
 - (a) the 92-week period specified in subclause (1)(a):
 - (b) the 200-week period or, as the case requires, the 120-week period, specified in subclause (1)(b).
@@ -873,7 +897,7 @@ SR 1991/295 r 24
 
 (8) Subclauses (1) to (7) are subject to—
 
-- (a) [regulation 47A(c)](#DLM3279238) (which relates to an application after 30 September 2010 for an allowance for a course commencing before 1 January 2011); and
+- (a) *\[Revoked\]*
 - (b) [regulation 47D](#DLM5575630) (which contains an exception to the 120-week maximum entitlement period introduced on 1 September 2013); and
 - (c) [regulation 47E](#DLM5575631) (which relates to savings for grants of extended eligibility made, or sought but not determined, on 1 September 2013).
 
@@ -885,8 +909,11 @@ SR 1991/295 r 24
 - Regulation 20(3): amended, on 1 September 2013, by [regulation 6(2)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 20(6): amended, on 1 September 2013, by [regulation 6(3)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
 - Regulation 20(7): replaced, on 1 September 2013, by [regulation 6(4)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 20(7): amended, on 27 October 2016, by [regulation 6(1)(a)](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966238) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
+- Regulation 20(7): amended, on 27 October 2016, by [regulation 6(1)(b)](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966238) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 20(7A): inserted, on 6 September 2012 (applying to allowances for courses of study that commence on or after 1 January 2013 (whether the allowance was first payable to students before, on, or after that date)), by [regulation 9](../2012/212-student-allowances-amendment-regulations-no-2-2012.md#DLM4633927) of the Student Allowances Amendment Regulations (No 2) 2012 (SR 2012/212).
 - Regulation 20(8): replaced, on 1 September 2013, by [regulation 6(5)](../2013/324-student-allowances-budget-2013-initiatives-amendment-regulations-2013.md#DLM5499211) of the Student Allowances (Budget 2013 Initiatives) Amendment Regulations 2013 (SR 2013/324).
+- Regulation 20(8)(a): revoked, on 27 October 2016, by [regulation 6(2)](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966238) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 
 </details>
 
@@ -938,6 +965,63 @@ SR 1991/295 r 21(1)
 
 - Regulation 23(1A): inserted, on 7 October 2004, by [regulation 7](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286434) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
 - Regulation 23(1B): inserted, on 7 October 2004, by [regulation 7](../2004/299-student-allowances-amendment-regulations-no-2-2004.md#DLM286434) of the Student Allowances Amendment Regulations (No 2) 2004 (SR 2004/299).
+
+</details>
+
+<a id="DLM7019744"></a>
+
+#### 23A Limitation on payment for permanent residents enrolled at New Zealand campus studying overseas
+
+(1) This regulation applies to a student who is—
+
+- (a) a permanent resident; and
+- (b) eligible to receive an allowance continued under [regulation 3(a) to (c)](#DLM259987); and
+- (c) undertaking a tertiary course of study part of which is or will be done—
+  - (i) by the student overseas; and
+  - (ii) while the student is enrolled at a New Zealand campus or delivery site of a tertiary provider.
+
+(2) Payments may be made to the student while the student is studying overseas only if—
+
+- (a) the student is enrolled as an intramural student; and
+- (b) the overseas study is or will be done in a country with which the student is not familiar.
+
+(3) For the purposes of subclause (2)(b), a student is **not familiar** with a country if the student—
+
+- (a) has not previously been to that country; or
+- (b) has, in the 5 years before the date on which the overseas study begins, spent a total of less than 6 months in that country.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23A: inserted, on 27 October 2016, by [regulation 7](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966239) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
+
+</details>
+
+<a id="DLM7019734"></a>
+
+#### 23B Limitation on payment for students enrolled at overseas campus or delivery site of tertiary provider
+
+(1) This regulation applies to a student who is—
+
+- (a) eligible to receive an allowance continued under [regulation 3(a) to (c)](#DLM259987); and
+- (b) undertaking a course of study part of which is or will be done—
+  - (i) by the student overseas; and
+  - (ii) while the student is enrolled at an overseas campus or delivery site of a tertiary provider.
+
+(2) Payments may be made to the student while the student is studying overseas only if—
+
+- (a) the student is enrolled as an intramural student; and
+- (b) the course of study is a component of a qualification listed at level 7 on the Qualifications Framework, or a component of a Bachelors Honours degree; and
+- (c) the study is or will be done in a specified country; and
+- (d) in the case of a permanent resident, the study is or will be done in a country with which the student is not familiar.
+
+(3) For the purposes of subclause (2)(d), a student is **not familiar** with a country if the student—
+
+- (a) has not previously been to that country; or
+- (b) has, in the 5 years before the date on which the overseas study begins, spent a total of less than 6 months in that country.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 23B: inserted, on 27 October 2016, by [regulation 7](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966239) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 
 </details>
 
@@ -1056,7 +1140,7 @@ SR 1991/295 r 6
 
 #### 28 Suspension of allowances during detention in prison
 
-(1) A student who is imprisoned or detained in a prison, as defined in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004, pursuant to a sentence of imprisonment, preventive detention, or corrective training is not entitled to receive any payment under these regulations in respect of any period of any such imprisonment or detention.
+(1) A student who is imprisoned or detained in a prison, as defined in [section 3(1)](../../../act/public/2004/50-corrections-act-2004.md#DLM294857) of the Corrections Act 2004, pursuant to a sentence of imprisonment or preventive detention is not entitled to receive any payment under these regulations in respect of any period of any such imprisonment or detention.
 
 (2) *\[Revoked\]*
 
@@ -1065,6 +1149,7 @@ SR 1991/295 r 47
 <details><summary>Amendment history</summary>
 
 - Regulation 28 heading: amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
+- Regulation 28(1): amended, on 27 October 2016, by [regulation 8](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966244) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 - Regulation 28(1): amended, on 1 June 2005, by [section 207](../../../act/public/2004/50-corrections-act-2004.md#DLM297137) of the Corrections Act 2004 (2004 No 50).
 - Regulation 28(2): revoked, on 15 December 2006 (applying in respect of allowances payable on and after 1 January 2007), by [regulation 6(3)](../2006/356-student-allowances-amendment-regulations-no-3-2006.md#DLM418344) of the Student Allowances Amendment Regulations (No 3) 2006 (SR 2006/356).
 
@@ -1417,28 +1502,13 @@ if the chief executive is satisfied that the applicant or any parent, spouse, or
 
 #### 47 Transitional provision
 
-(1) Subject to this regulation, these regulations apply in respect of an application for an allowance made on or after 1 October 1998 in respect of a course of study commencing on or after 1 January 1999.
+<details><summary>Amendment history</summary>
 
-(2) In the case of a student enrolled at any time in 1998 in a course of study which expires during 1998, the Student Allowances Regulations 1991, the Student Allowances Notice 1995 (SR 1995/70), and the Education (Student Allowances) Notice 1998 (SR 1998/51) continue in force and apply to that student until the expiry of that course.
+- Regulation 47: revoked, on 27 October 2016, by [regulation 9](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966245) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 
-(3) The Student Allowances Regulations 1991 apply in respect of an application for an allowance in respect of a course of study commencing before 1 January 1999 and expiring on or after 1 January 1999.
+</details>
 
-(4) Where a student is awarded an allowance in circumstances where subclause (3) applies, the Student Allowances Regulations 1991, the Student Allowances Notice 1995, and the Education (Student Allowances) Notice 1998 continue in force and continue to apply to that student after the close of 31 December 1998, until—
-
-- (a) there is a change in the circumstances of the student; or
-- (b) the student's parental income is reassessed under [regulation 5](#DLM259998) of these regulations; or
-- (c) the student makes an application in accordance with [regulation 40](#DLM260394) of these regulations, in respect of a course of study; or
-- (d) the student would have been required to make a further application for an allowance in respect of a course of study under [regulation 40](#DLM260394), if the allowance awarded under the Student Allowance Regulations 1991 had been awarded under these regulations.
-
-(5) Where paragraph (a), or (b), or (c), or (d) of subclause (4) applies to any student, these regulations apply in respect of that student, instead of the Student Allowance Regulations 1991, the Student Allowances Notice 1995, and the Education (Student Allowances) Notice 1998.
-
-(6) Despite subclause (4), a student to whom that subclause applies may receive the rate of allowance prescribed under these regulations if it exceeds the rate payable under the Student Allowances Notice 1995 or the Education (Student Allowances) Notice 1998, as a consequence of any amendment to these regulations increasing the prescribed value of an allowance.
-
-(7) Despite anything in these regulations, a student to whom this regulation applies may not receive any payments under an allowance for a period of greater than 52 weeks, unless he or she is again awarded an allowance as a consequence of an application or further application under these regulations.
-
-(8) Despite anything in these regulations, a student who satisfies the requirements of regulation 9(1) of the Student Allowances Regulations 1991, but does not satisfy the requirements of [regulation 12(1)](#DLM260337) of these regulations may apply for or receive an allowance until the close of 31 December 1998, but ceases to be eligible to receive an allowance on and from 1 January 1999.
-
-SR 1991/295 r 51
+*\[Revoked\]*
 
 <a id="DLM3279238"></a>
 
@@ -1568,15 +1638,29 @@ SR 1991/295 r 52
 
 <a id="DLM260815"></a>
 
-## Schedule 1 Reassessment of annual parental income
+## Schedule 1 Transitional, savings, and related provisions
 
-[r 5(1)](#DLM259998)
+[r 2B](#DLM7019724)
 
 <details><summary>Amendment history</summary>
 
-- Schedule 1: revoked, on 1 September 2007 (applying in relation to the assessment and payment of allowances to students for weeks starting on or after 1 January 2008), by [regulation 6](../2007/253-student-allowances-amendment-regulations-no-2-2007.md#DLM972189) of the Student Allowances Amendment Regulations (No 2) 2007 (SR 2007/253).
+- Schedule 1: replaced, on 27 October 2016, by [regulation 10](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966214) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
 
 </details>
+
+<a id="DLM7019750"></a>
+
+## Part 1 Provision relating to Student Allowances Amendment Regulations (No 2) 2016
+
+<a id="DLM7019751"></a>
+
+#### 1 Amendments apply only to study starting on or after 1 January 2017
+
+(1) This clause applies to the amendments made to these regulations by [regulations 4](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966229), [5](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966236), [7](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966239), [10](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966214), and [11](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966216) of the Student Allowances Amendment Regulations (No 2) 2016.
+
+(2) Those amendments apply only to overseas study starting on or after 1 January 2017.
+
+(3) Subclause (2) applies even if the enrolment concerned was applied for, or permitted, or both, before 1 January 2017.
 
 <a id="DLM260819"></a>
 
@@ -1819,6 +1903,50 @@ SR 1991/295 r 52
 | **Allowance** | **Maximum weekly value** |
 | Accommodation benefit payable under [regulation 24(1)](#DLM260362) (to students other than those to whom [regulation 24A](#DLM6530648) applies) | For a single student with a supported child or children, $60 per week<br>For any other student, $40 per week |
 
+<a id="DLM7019752"></a>
+
+## Schedule 3A Regions and countries
+
+[rr 2(1)](#DLM259355), [23B(2)(c)](#DLM7019734)
+
+<details><summary>Amendment history</summary>
+
+- Schedule 3A: inserted, on 27 October 2016, by [regulation 11](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966216) of the Student Allowances Amendment Regulations (No 2) 2016 (LI 2016/217).
+
+</details>
+
+| **Region** | **Country** |
+| --- | --- |
+| Asia | Brunei Darussalam |
+| Asia | Cambodia |
+| Asia | China |
+| Asia | Hong Kong |
+| Asia | India |
+| Asia | Indonesia |
+| Asia | Japan |
+| Asia | Laos |
+| Asia | Malaysia |
+| Asia | Myanmar |
+| Asia | Philippines |
+| Asia | Republic of Korea |
+| Asia | Singapore |
+| Asia | Sri Lanka |
+| Asia | Taiwan |
+| Asia | Thailand |
+| Asia | Viet Nam |
+| Latin America | Argentina |
+| Latin America | Brazil |
+| Latin America | Chile |
+| Latin America | Colombia |
+| Latin America | Mexico |
+| Latin America | Paraguay |
+| Latin America | Peru |
+| Latin America | Uruguay |
+| Middle East | Iran |
+| Middle East | Oman |
+| Middle East | Saudi Arabia |
+| Middle East | United Arab Emirates |
+
 <a id="DLM260893"></a>
 
 ## Schedule 4 Regulations revoked
@@ -1953,6 +2081,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Student Allowances Amendment Regulations (No 2) 2016](../2016/217-student-allowances-amendment-regulations-no-2-2016.md#DLM6966221) (LI 2016/217)
 
 [Student Allowances Amendment Regulations 2016](../2016/48-student-allowances-amendment-regulations-2016.md#DLM6749508) (LI 2016/48)
 
