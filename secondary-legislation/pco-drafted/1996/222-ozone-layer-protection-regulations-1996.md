@@ -10,9 +10,9 @@ gazetted: "1996-08-15"
 
 # Ozone Layer Protection Regulations 1996
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2014-01-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/1996/222-ozone-layer-protection-regulations-1996.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1996/222/en/2016-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 January 2014
+**Version as at:** 28 October 2016
 
 Michael Hardie Boys, Governor-General
 
@@ -55,7 +55,7 @@ In these regulations, unless the context otherwise requires,—
 
 **blowing agent** means any gas or volatile liquid introduced into liquid plastic to create bubbles for the purpose of forming plastic foam
 
-**bromochloromethane** means the substance specified in Part 9 of Schedule 1
+**bromochloromethane** means the substance specified in [Part 9](#DLM2508346) of Schedule 1
 
 **bulk**, in relation to any controlled substance,—
 
@@ -70,7 +70,7 @@ In these regulations, unless the context otherwise requires,—
 
 **carbon tetrachloride** means the substance specified in [Part 4](#DLM218288) of Schedule 1
 
-**CFC** means any substance specified in Part 1 or Part 3 of Schedule 1
+**CFC** means any substance specified in [Part 1](#DLM2508336) or [Part 3](#DLM2508339) of Schedule 1
 
 **cleaned**, in relation to any bulk recycled substance, means a recovered substance that has been cleaned by filtering or drying
 
@@ -86,19 +86,19 @@ In these regulations, unless the context otherwise requires,—
 
 **fire extinguisher** includes any permanently installed drench system in a building, ship, or aircraft
 
-**halon** means any substance specified in Part 2 of Schedule 1
+**halon** means any substance specified in [Part 2](#DLM2508338) of Schedule 1
 
-**HBFC** means any substance specified in Part 6 of Schedule 1
+**HBFC** means any substance specified in [Part 6](#DLM2508343) of Schedule 1
 
-**HCFC** means any substance specified in Part 7 of Schedule 1
+**HCFC** means any substance specified in [Part 7](#DLM2508344) of Schedule 1
 
 **importation** has the same meaning as in [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/27-customs-and-excise-act-1996.md) of the Customs and Excise Act 1996, and **import** has a corresponding meaning
 
 **manufacture**, in relation to any controlled substance, means the process of creating a controlled substance but excludes any process which cleans or reclaims a bulk controlled substance
 
-**methyl bromide** means the substance specified in Part 8 of Schedule 1
+**methyl bromide** means the substance specified in [Part 8](#DLM2508345) of Schedule 1
 
-**methyl chloroform** means the substance specified in Part 5 of Schedule 1
+**methyl chloroform** means the substance specified in [Part 5](#DLM2508342) of Schedule 1
 
 **ODP tonnage** means the mass of a substance multiplied by its ozone depletion potential
 
@@ -386,12 +386,15 @@ The total ODP tonnage of HCFCs allocated each year under [regulations 9](#DLM218
   - (i) a document from the person or company that recovered, cleaned, or reclaimed the substance stating that the substance is a bulk recycled substance; and
   - (ii) a statutory declaration signed by the person importing the substance declaring that the substance is a bulk recycled substance; and
   - (iii) such other documentation as an officer may reasonably require in order to ascertain that the substance is a bulk recycled substance; and
-- (b) the officer is satisfied that the substance is a bulk recycled substance.
+- (b) the officer is satisfied that the substance is a bulk recycled substance; and
+- (c) the EPA has granted an exemption in respect of the importation of the bulk recycled substance under [regulation 29](#DLM218295).
 
 (2) Every person who imports any bulk recycled substance shall, within 10 working days after the date of importation, notify the EPA, in writing, of the substance imported and the date and amount of the import.
 
 <details><summary>Amendment history</summary>
 
+- Regulation 12(1)(b): amended, on 28 October 2016, by [regulation 6(1)](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916302) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
+- Regulation 12(1)(c): inserted, on 28 October 2016, by [regulation 6(2)](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916302) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 - Regulation 12(2): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 
 </details>
@@ -662,12 +665,13 @@ Nothing in [regulation 25](#DLM218289) shall make it unlawful for any person to 
 
 (1) The prohibitions in [Parts 1 to 4](#DLM218232) do not apply to anything in respect of which the EPA has granted an exemption.
 
-(2) However, no exemption entitles any person to import into New Zealand any bulk CFC, halon, carbon tetrachloride, methyl bromide, HBFC, or bromochloromethane from another country, unless the other country is a party or a complying country.
+(2) However, no exemption entitles any person to import into New Zealand any bulk CFC, halon, carbon tetrachloride, methyl bromide, HBFC, HCFC, or bromochloromethane from another country, unless the other country is a party or a complying country.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 28(1): amended, on 1 July 2011, by [section 55](../../../act/public/2011/14-environmental-protection-authority-act-2011.md#DLM3616291) of the Environmental Protection Authority Act 2011 (2011 No 14).
 - Regulation 28(2): substituted, on 1 January 2002, by [regulation 11](../2000/211-ozone-layer-protection-amendment-regulations-2000.md#DLM11320) of the Ozone Layer Protection Amendment Regulations 2000 (SR 2000/211).
+- Regulation 28(2): amended, on 28 October 2016, by [regulation 7](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916304) of the Ozone Layer Protection Amendment Regulations 2016 (LI 2016/247).
 
 </details>
 
@@ -1974,7 +1978,7 @@ DONE AT MONTREAL THIS SIXTEENTH DAY OF SEPTEMBER, ONE THOUSAND NINE HUNDRED AND 
 
 Marie Shroff,<br>Clerk of the Executive Council.
 
-Issued under the authority of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 15 August 1996.
 
@@ -1986,13 +1990,15 @@ This is a reprint of the Ozone Layer Protection Regulations 1996 that incorporat
 
 ### 2 Legal status
 
-Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, will have the status of an official version once issued by the Chief Parliamentary Counsel under [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
 
 ### 3 Editorial and format changes
 
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Ozone Layer Protection Amendment Regulations 2016](../2016/247-ozone-layer-protection-amendment-regulations-2016.md#DLM6916337) (LI 2016/247)
 
 Holidays (Full Recognition of Waitangi Day and ANZAC Day) Amendment Act 2013 (2013 No 19): [section 8](../../../act/public/2013/19-holidays-full-recognition-of-waitangi-day-and-anzac-day-amendment-act-2013.md#DLM4929207)
 
