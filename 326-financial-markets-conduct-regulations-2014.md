@@ -10,9 +10,9 @@ gazetted: "2014-11-04"
 
 # Financial Markets Conduct Regulations 2014
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-06-30/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2014/326-financial-markets-conduct-regulations-2014.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2014/326/en/2016-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 30 June 2016
+**Version as at:** 28 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -282,7 +282,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 **quarter**,—
 
 - (a) in the case of [regulations 56](#DLM6293184), [57](#DLM6293186), and [220](#DLM6293615) and [Schedule 4](#DLM6294143), means each of the 4 quarters of a year ending on 30 June, 30 September, 31 December, and 31 March:
-- (b) in any other case, means each 3-month period of a 12-month period (where each quarter ends on the date that the manager or provider determines)
+- (b) in any other case, means each 3-month period of a 12-month period (where each quarter ends on the date that the manager, any other issuer, or the provider determines)
 
 **register kept by the Registrar**—
 
@@ -421,6 +421,7 @@ Schedule 1 clause 17(1) ceases to apply on the close of 30 November 2015, by sub
 - Regulation 5(1) **new product**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **open status**: inserted, on 1 June 2016, by [regulation 4(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **quarter**: replaced, on 1 December 2015, by [regulation 4(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 5(1) **quarter** paragraph (b): amended, on 28 October 2016, by [regulation 4](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984953) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 5(1) **retail investor**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure offer**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Regulation 5(1) **simplified disclosure PDS**: inserted, on 1 December 2015, by [regulation 4(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649013) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
@@ -1065,6 +1066,22 @@ Every register entry for an offer of derivatives must contain all of the informa
 
 </details>
 
+<a id="DLM7022719"></a>
+
+#### 42B Requirement to include all material information does not apply to information in supplement for multiple-participant scheme
+
+(1) This regulation applies to an offer of interests in a multiple-participant scheme.
+
+(2) [Section 57(1)(b)(ii)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090996) of the Act does not apply to information contained in relevant supplements that are given to investors under [clause 8B](#DLM6700461) of Schedule 4.
+
+(3) In this clause, **multiple-participant scheme** and **relevant supplement** have the same meanings as in [clause 8B](#DLM6700461) of Schedule 4.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 42B: inserted, on 28 October 2016, by [regulation 5](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984855) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
 <a id="DLM6293142"></a>
 
 #### 43 Register entry must contain information referred to in PDS
@@ -1179,7 +1196,7 @@ An offeror must, when acting under [section 80](../../../act/public/2013/69-fina
 
 #### 49A Offers of convertible financial products
 
-[Regulations 49B to 49F](#DLM6679210) apply to an offer referred to in [section 44](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090976) of the Act (convertible financial products) if—
+[Regulations 49B to 49F](#DLM6679210) apply to offers referred to in [section 44](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090976) of the Act (convertible financial products) if—
 
 - (a) the convertible is—
   - (i) a debt security; or
@@ -1192,6 +1209,7 @@ An offeror must, when acting under [section 80](../../../act/public/2013/69-fina
 <details><summary>Amendment history</summary>
 
 - Regulation 49A: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 49A: amended, on 28 October 2016, by [regulation 6](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984859) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -1199,23 +1217,25 @@ An offeror must, when acting under [section 80](../../../act/public/2013/69-fina
 
 #### 49B Requirements that apply to convertibles
 
-The requirements in [regulations 49C to 49E](#DLM6679211) apply instead of the requirements that would otherwise apply to the offer.
+The requirements in [regulations 49C to 49E](#DLM6679211) apply instead of the requirements that would otherwise apply to the offers of the convertible and the new product.
 
 **Example**
 
 **Example**
 
-XYZ Limited makes an offer of debt securities that will convert into ordinary shares.
+XYZ Limited makes an offer of debt securities that will convert into ordinary shares. XYZ Limited is not a registered bank (*see* regulation 49D).
 
 The convertibles are debt securities, while the new products are equity securities.
 
-The PDS must comply with the requirements for a PDS for debt securities (in Schedule 2 or, in the case of a registered bank, Schedule 9) rather than those that apply to equity securities (in Schedule 3). The PDS must include the additional information about the new products that is required by the relevant debt security schedule.
+The PDS will comply with the requirements for a PDS for debt securities (in Schedule 2) rather than those that apply to equity securities (in Schedule 3). The PDS must include the additional information about the new products that is required by Schedule 2.
 
-The register entry must comply with the requirements for debt securities (in Part 2 of Schedule 2) rather than those that apply to equity securities (in Part 2 of Schedule 3).
+The register entry will comply with the requirements for debt securities (in Part 2 of Schedule 2) rather than those that apply to equity securities (in Part 2 of Schedule 3).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 49B: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 49B: amended, on 28 October 2016, by [regulation 7(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984958) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 49B example: replaced, on 28 October 2016, by [regulation 7(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984958) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -1270,24 +1290,45 @@ The register entry must comply with the requirements for debt securities (in Par
 - (a) the convertible is a debt security issued by a registered bank; and
 - (b) the new product is an equity security.
 
-(2) The PDS must—
+(2) The disclosure document must—
 
-- (a) contain all of the information specified in [Schedule 9](#DLM6294691) that is applicable (applied with all necessary modifications as if the PDS were a limited disclosure document); and
+- (a) contain all of the information specified in [Schedule 9](#DLM6294691) that is applicable; and
 - (b) comply with [regulation 23(2)](#DLM6293111).
 
 (3) The KIS must comply with [regulation 29(2)(b)](#DLM6293119).
 
 (4) The register entry must comply with [regulation 38](#DLM6293137).
 
-(5) Despite subclause (4), [clause 64](#DLM6294012) of Schedule 2 (which requires the register entry to contain certain financial information) does not apply if the issuer lodges with the Registrar a notice referring to the availability of its disclosure statements (including a link to the page on its Internet site where its disclosure statements are published).
+(5) Subclause (4) is subject to [clause 26](#DLM6294643) of Schedule 8 (which applies to the register entry with all necessary modifications).
 
-(6) In subclause (5), **disclosure statements** has the same meaning as in the [Reserve Bank of New Zealand Act 1989](../../../act/public/1989/157-reserve-bank-of-new-zealand-act-1989.md#DLM199363).
+(6) *\[Revoked\]*
 
 (7) For the purposes of this regulation, unless the context otherwise requires, each reference to the debt securities in [Schedule 2](#DLM6293903) or [9](#DLM6294691) is a reference to the convertibles (rather than to the new products).
+
+(8) Nothing in [regulation 49B](#DLM6679210) or this regulation limits the application of [regulation 72](#DLM6293218) in relation to the offer of the convertible.
+
+**Example**
+
+**Example**
+
+ABC Limited (a registered bank) makes an offer of debt securities that will convert into ordinary shares.
+
+The convertibles are debt securities, while the new products are equity securities.
+
+An offer of the debt securities issued by a registered bank does not require disclosure under Part 3 of the Act (*see* clause 21 of Schedule 1 of the Act). Instead, a limited disclosure document (**LDD**) that complies with Schedule 9 is required. However, the offer of the equity securities requires disclosure under Part 3 of the Act.
+
+The disclosure document (which is a PDS for the offer of the equity securities and an LDD for the offer of the debt securities) must comply with the requirements in Schedule 9. Most of the disclosure required by Schedule 9 relates to the debt securities, but that schedule does require some additional information to be included relating to the equity securities.
+
+The register entry for the offer of equity securities must comply with the requirements for debt securities (in Part 2 of Schedule 2) rather than those that apply to equity securities (in Part 2 of Schedule 3).
 
 <details><summary>Amendment history</summary>
 
 - Regulation 49D: inserted, on 1 December 2015, by [regulation 12](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649765) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 49D(2): replaced, on 28 October 2016, by [regulation 8(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984959) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 49D(5): replaced, on 28 October 2016, by [regulation 8(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984959) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 49D(6): revoked, on 28 October 2016, by [regulation 8(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984959) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 49D(8): inserted, on 28 October 2016, by [regulation 8(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984959) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 49D example: inserted, on 28 October 2016, by [regulation 8(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984959) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -1714,30 +1755,51 @@ For the purposes of [section 96](../../../act/public/2013/69-financial-markets-c
 - (b) a fund update for each specified multi-fund investment option in the registered scheme; and
 - (c) a fund update for each specified life cycle stage in a life cycle investment option in the registered scheme.
 
-(2) However, if the managed fund is a restricted scheme,—
+(2) However, if the managed fund is a restricted scheme or a closed scheme or the managed fund has a closed section,—
 
-- (a) subclause (1) does not apply; but
-- (b) the manager must make a fund update for each specified fund, specified multi-fund investment option, and specified life cycle stage in that scheme publicly available within 3 months after—
+- (a) subclause (1) does not apply to the restricted scheme, closed scheme, or closed section; and
+- (b) the manager must make a fund update for each specified fund, specified multi-fund investment option, and specified life cycle stage in that scheme or section publicly available within 3 months after—
   - (i) the last day of each disclosure year; or
   - (ii) the balance date of the scheme in each year.
 
 (2A) If a managed fund is a defined benefit scheme, subclause (1) or (2) applies if, and only if, contributions are allocated on a defined basis to any member.
 
+(2B) If a specified fund, specified multi-fund investment option, or specified life cycle stage relates to both a closed section and an open section of a superannuation scheme or workplace savings scheme, the manager must,—
+
+- (a) for the purposes of the open section, make the fund update for the fund, option, or stage publicly available in accordance with subclause (1); and
+- (b) for the purposes of the closed section, make the fund update for the fund, option, or stage publicly available in accordance with subclause (2)(b).
+
 (3) This regulation and [regulations 57 to 61](#DLM6293186) apply for the purposes of [section 97](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091067) of the Act.
 
 (4) *See* [regulation 5(3)](#DLM6292909) (which defines publicly available).
 
-(5) In this regulation, **working day** means a day that is not—
+(5) In this regulation,—
 
-- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign's birthday, or Waitangi Day; or
+**closed scheme** means a superannuation scheme, or workplace savings scheme, that—
+
+- (a) was closed to new members on its registration as a registered scheme; and
+- (b) remains closed to new members
+
+**closed section** means a section of a superannuation scheme, or workplace savings scheme, that—
+
+- (a) was closed to new members on the scheme’s registration as a registered scheme; and
+- (b) remains closed to new members
+
+**open section** means a section of a superannuation scheme, or workplace savings scheme, that is not a closed section
+
+**working day** means a day that is not—
+
+- (a) Saturday, Sunday, Good Friday, Easter Monday, Anzac Day, Labour Day, the Sovereign’s birthday, or Waitangi Day; or
 - (b) a day in the period commencing on 25 December in one year and ending on 15 January in the next year; or
 - (c) if Waitangi Day or Anzac Day falls on a Saturday or a Sunday, the following Monday.
 
 <details><summary>Amendment history</summary>
 
 - Regulation 56(1): replaced, on 17 December 2015, by [regulation 18(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
-- Regulation 56(2)(b): amended, on 17 December 2015, by [regulation 18(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 56(2): replaced, on 28 October 2016, by [regulation 9(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984861) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Regulation 56(2A): inserted, on 17 December 2015, by [regulation 18(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649017) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Regulation 56(2B): inserted, on 28 October 2016, by [regulation 9(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984861) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Regulation 56(5): replaced, on 28 October 2016, by [regulation 9(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984861) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -2145,6 +2207,22 @@ The confirmation information must, not later than 10 working days after the expi
 - (b) other matters for the purposes of [Schedule 1](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092365) of the Act.
 
 (2) The provisions in [Schedule 9](#DLM6294691) have effect for the purpose of prescribing matters for the purposes of [clauses 25](#DLM6294641) and [31](#DLM6294654) of Schedule 8.
+
+<a id="DLM7021382"></a>
+
+#### 72A Wholesale offer exclusion does not apply to certain offers of Crown debt securities
+
+For the purposes of [clause 29](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092439) of Schedule 1 of the Act, the exclusion in [clause 3](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092370) of Schedule 1 of the Act (offer to wholesale investor) does not apply to an offer of debt securities that are continuously offered by the Crown by way of issue if—
+
+- (a) the offer is made by the Crown to 1 or more wholesale investors; and
+- (b) the offer is made in reliance on [clause 22(1)(a)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act (and in compliance with [clauses 30](#DLM6294653) and [31](#DLM6294654) of Schedule 8); and
+- (c) the limited disclosure document that is provided under [clause 30](#DLM6294653) of Schedule 8 includes a statement to the effect that this regulation applies in relation to the offer.
+
+<details><summary>Amendment history</summary>
+
+- Regulation 72A: inserted, on 28 October 2016, by [regulation 10](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984866) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6293219"></a>
 
@@ -7595,27 +7673,49 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
 - (a) either or both of the following apply:
   - (i) a member of the issuing group acquired a business, or became a subsidiary of the issuer, at any time in a relevant period:
   - (ii) the PDS contains a statement to the effect that a member of the issuing group intends to acquire a business or to acquire equity securities that will result in a body corporate becoming a subsidiary of the issuer; and
-- (b) financial information about the business, subsidiary, or body corporate is material information.
+- (b) the information required by subclause (5) in relation to the business, subsidiary, or body corporate is material information.
 
 (5) If this subclause applies, either or both of the following paragraphs must be complied with:
 
-- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (i) and (k) for the business, subsidiary, or body corporate for each period referred to in subclause (6) if it was not part of the issuing group for the whole of that period (but this paragraph does not require information for such a period after it ceased to be a part of the issuing group):
+- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (i) and (k) for the business, subsidiary, or body corporate for each period referred to in subclause (6) (but this paragraph does not require information for such a period after it ceased to be a part of the issuing group):
 - (b) pro forma financial information relating to the matters in subclause (1) that is prepared as if the business, subsidiary, or body corporate were a part of the issuing group for each of the relevant periods must be substituted for financial information referred to in subclause (1).
 
 (6) For the purposes of subclause (5)(a), the periods are, in respect of a business, subsidiary, or body corporate (**A**),—
 
-- (a) A’s most recently completed accounting period before the date of the PDS:
+- (a) A’s most recently completed accounting period before the earlier of—
+  - (i) the date of the PDS:
+  - (ii) the date on which A became part of the issuing group (if that date is before the date of the PDS):
 - (b) A’s accounting period that immediately precedes the period referred to in paragraph (a):
 - (c) A’s accounting period that immediately precedes the period referred to in paragraph (b):
-- (d) if the period referred to in paragraph (a) ended more than 9 months before the date of the PDS and A became or will become part of the issuing group during or after the issuing group’s most recent period, an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months).
+- (d) if this paragraph applies under subclause (6A), an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months):
+- (e) if this paragraph applies under subclause (6B), an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months).
 
-(7) Despite subclauses (5)(a) and (6), information is not required under subclause (5)(a) for an accounting period of A if it ends before the start of the first relevant period for which information is included under subclause (1).
+(6A) Subclause (6)(d) applies if—
+
+- (a) the period referred to in subclause (6)(a) ended more than 9 months before the date of the PDS; and
+- (b) A became or will become part of the issuing group during or after the issuing group’s most recent period; and
+- (c) A’s most recently completed accounting period ended more than 6 months before A became part of the issuing group.
+
+(6B) Subclause (6)(e) applies if—
+
+- (a) A became part of the issuing group before the issuing group’s most recent period; and
+- (b) A’s most recently completed accounting period ended more than 9 months before A became part of the issuing group; and
+- (c) the information referred to in subclause (1)(a) to (i) and (k) can be taken or derived from interim financial statements that have already been prepared.
+
+(7) Despite subclauses (5)(a) and (6), information is not required under subclause (5)(a) for an accounting period of A if it ends more than 36 months before the start of the issuing group’s current accounting period at the date of the PDS.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 37(4)(b): replaced, on 28 October 2016, by [regulation 14(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 2 clause 37(5)(a): replaced, on 1 December 2015, by [regulation 39(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 37(5)(a): amended, on 28 October 2016, by [regulation 14(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 2 clause 37(6): inserted, on 1 December 2015, by [regulation 39(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
-- Schedule 2 clause 37(7): inserted, on 1 December 2015, by [regulation 39(9)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 2 clause 37(6)(a): replaced, on 28 October 2016, by [regulation 14(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 2 clause 37(6)(d): replaced, on 28 October 2016, by [regulation 14(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 2 clause 37(6)(e): inserted, on 28 October 2016, by [regulation 14(5)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 2 clause 37(6A): inserted, on 28 October 2016, by [regulation 14(6)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 2 clause 37(6B): inserted, on 28 October 2016, by [regulation 14(6)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 2 clause 37(7): replaced, on 28 October 2016, by [regulation 14(7)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -7670,6 +7770,9 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
   - (ii) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register:
 - (f) interim financial information using amounts prepared in accordance with GAAP may be added to a table:
 - (g) if a relevant period is an interim accounting period, the table under [clause 37](#DLM6293966) must also include the information under clause 37(1)(a) to (d) for a corresponding interim accounting period in the previous accounting period:
+- (ga) if a table under [clause 37](#DLM6293966) includes information for a business, subsidiary, or body corporate (**A**) under clause 37(5)(a) for an interim accounting period under clause 37(6)(d) or (e), the table must also include the following information in respect of A:
+  - (i) in the case of a period under [clause 37(6)(d)](#DLM6293966), the information under clause 37(1)(a) to (d) for a corresponding interim accounting period in the previous accounting period:
+  - (ii) in the case of a period under [clause 37(6)(e)](#DLM6293966), the information under clause 37(1)(a) to (d) for a corresponding interim accounting period in the previous accounting period (but only if that information can be taken or derived from interim financial statements that have already been prepared):
 - (h) if there are any factors that would materially affect the comparability or usefulness of the information reflected in a table (for example, changes to accounting policies, business combinations, or dispositions),—
   - (i) pro forma financial information may be added to a table or substituted for financial information for a period; or
   - (ii) the PDS must include explanatory notes about those factors if those notes are necessary or desirable to explain the effect of the factors on that comparability or usefulness:
@@ -7706,6 +7809,7 @@ EBITDA/interest expense is a measure of the ability of an entity to pay interest
 
 <details><summary>Amendment history</summary>
 
+- Schedule 2 clause 39(1)(ga): inserted, on 28 October 2016, by [regulation 14(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984871) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 2 clause 39(1)(j): inserted, on 1 December 2015, by [regulation 39(10)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649030) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -8993,29 +9097,51 @@ These tables provide key financial information about \[*name of issuing group*\]
 - (a) either or both of the following apply:
   - (i) a member of the issuing group acquired a business, or became a subsidiary of the issuer, at any time in a relevant period:
   - (ii) the PDS contains a statement to the effect that a member of the issuing group intends to acquire a business or to acquire equity securities that will result in a body corporate becoming a subsidiary of the issuer; and
-- (b) financial information about the business, subsidiary, or body corporate is material information.
+- (b) the information required by subclause (3) in relation to the business, subsidiary, or body corporate is material information.
 
 (3) If this subclause applies, either or both of the following paragraphs must be complied with:
 
-- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (c) and (e) to (i) for the business, subsidiary, or body corporate for each period referred to in subclause (5) if it was not part of the issuing group for the whole of that period (but this paragraph does not require information for such a period after it ceased to be a part of the issuing group):
+- (a) the PDS must, in the table under subclause (1) or in 1 or more separate tables, separately specify the information referred to in subclause (1)(a) to (c) and (e) to (i) for the business, subsidiary, or body corporate for each period referred to in subclause (5) (but this paragraph does not require information for such a period after it ceased to be a part of the issuing group):
 - (b) pro forma financial information in relation to the matters in subclause (1) that is prepared as if the business, subsidiary, or body corporate were a part of the issuing group for each of the relevant periods must be substituted for financial information referred to in subclause (1) (*see* [clause 39(l) and (m)](#DLM6294115)).
 
 (4) In this clause, **equity securities** means any equity securities (and not only those being offered under the PDS).
 
 (5) For the purposes of subclause (3)(a), the periods are, in respect of a business, subsidiary, or body corporate (**A**),—
 
-- (a) A’s most recently completed accounting period before the date of the PDS:
+- (a) A’s most recently completed accounting period before the earlier of—
+  - (i) the date of the PDS:
+  - (ii) the date on which A became part of the issuing group (if that date is before the date of the PDS):
 - (b) A’s accounting period that immediately precedes the period referred to in paragraph (a):
 - (c) A’s accounting period that immediately precedes the period referred to in paragraph (b):
-- (d) if the period referred to in paragraph (a) ended more than 9 months before the date of the PDS and A became or will become part of the issuing group during or after the issuing group’s most recent period, an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months).
+- (d) if this paragraph applies under subclause (5A), an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months):
+- (e) if this paragraph applies under subclause (5B), an interim accounting period from the balance date of the period referred to in paragraph (a) and ending on a stated date (being an interim accounting period that is not less than 6 months).
 
-(6) Despite subclauses (3)(a) and (5), information is not required under subclause (3)(a) for an accounting period of A if it ends before the start of the first relevant period for which information is included under subclause (1).
+(5A) Subclause (5)(d) applies if—
+
+- (a) the period referred to in subclause (5)(a) ended more than 9 months before the date of the PDS; and
+- (b) A became or will become part of the issuing group during or after the issuing group’s most recent period; and
+- (c) A’s most recently completed accounting period ended more than 6 months before A became part of the issuing group.
+
+(5B) Subclause (5)(e) applies if—
+
+- (a) A became part of the issuing group before the issuing group’s most recent period; and
+- (b) A’s most recently completed accounting period ended more than 9 months before A became part of the issuing group; and
+- (c) the information referred to in subclause (1)(a) to (c) and (e) to (i) can be taken or derived from interim financial statements that have already been prepared.
+
+(6) Despite subclauses (3)(a) and (5), information is not required under subclause (3)(a) for an accounting period of A if it ends more than 36 months before the start of the issuing group’s current accounting period at the date of the PDS.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 35(2)(b): replaced, on 28 October 2016, by [regulation 15(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 3 clause 35(3)(a): replaced, on 1 December 2015, by [regulation 40(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 35(3)(a): amended, on 28 October 2016, by [regulation 15(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 3 clause 35(5): inserted, on 1 December 2015, by [regulation 40(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
-- Schedule 3 clause 35(6): inserted, on 1 December 2015, by [regulation 40(6)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 3 clause 35(5)(a): replaced, on 28 October 2016, by [regulation 15(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 3 clause 35(5)(d): replaced, on 28 October 2016, by [regulation 15(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 3 clause 35(5)(e): inserted, on 28 October 2016, by [regulation 15(5)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 3 clause 35(5A): inserted, on 28 October 2016, by [regulation 15(6)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 3 clause 35(5B): inserted, on 28 October 2016, by [regulation 15(6)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 3 clause 35(6): replaced, on 28 October 2016, by [regulation 15(7)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -9152,6 +9278,9 @@ The following rules apply to information that is prepared under [clauses 35](#DL
   - (ii) refer to where reconciliations to information prepared in accordance with GAAP can be obtained on the offer register:
 - (j) interim financial information using amounts determined in accordance with GAAP may be added to table 1:
 - (k) if a relevant period is an interim accounting period, the table under [clause 35](#DLM6294106) must also include the information under clause 35(1)(a) to (d) and (i) for a corresponding interim accounting period in the previous accounting period:
+- (ka) if a table under [clause 35](#DLM6294106) includes information for a business, subsidiary, or body corporate (**A**) under clause 35(3)(a) for an interim accounting period under clause 35(5)(d) or (e), the table must also include the following information in respect of A:
+  - (i) in the case of a period under [clause 35(5)(d)](#DLM6294106), the information under clause 35(1)(a) to (c) and (i) for a corresponding interim accounting period in the previous accounting period:
+  - (ii) in the case of a period under [clause 35(5)(e)](#DLM6294106), the information under clause 35(1)(a) to (c) and (i) for a corresponding interim accounting period in the previous accounting period (but only if that information can be taken or derived from interim financial statements that have already been prepared):
 - (l) if there are any factors that would materially affect the comparability or usefulness of the information reflected in a table (for example, changes to accounting policies, business combinations, or dispositions),—
   - (i) pro forma financial information may be added to a table or substituted for financial information for a period; or
   - (ii) the PDS must include explanatory notes about those factors if those notes are necessary or desirable to explain the effect of the factors on that comparability or usefulness:
@@ -9164,6 +9293,7 @@ The following rules apply to information that is prepared under [clauses 35](#DL
 
 <details><summary>Amendment history</summary>
 
+- Schedule 3 clause 39(ka): inserted, on 28 October 2016, by [regulation 15(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984869) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 3 clause 39(n): inserted, on 1 December 2015, by [regulation 40(8)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649032) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 
 </details>
@@ -9610,6 +9740,16 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 (1) In this schedule,—
 
+**closed scheme** means a superannuation scheme, or workplace savings scheme, that—
+
+- (a) was closed to new members on its registration as a registered scheme; and
+- (b) remains closed to new members
+
+**closed section** means a section of a superannuation scheme, or workplace savings scheme, that—
+
+- (a) was closed to new members on the scheme’s registration as a registered scheme; and
+- (b) remains closed to new members
+
 **individual asset** means the total holdings of a unique asset, unless otherwise provided
 
 **investment option** means an investment option that may be selected by an investor (for example, an investment in a particular fund, a multi-fund investment option, or a life cycle investment option)
@@ -9629,6 +9769,8 @@ In the section headed “Key features of \[*name of financial products*\]” (*s
 
 - (a) means an investment option that may be selected by an investor that involves investment in 2 or more funds in allocations set by the manager for that option; but
 - (b) does not include a life cycle investment option
+
+**open section** means a section of a superannuation scheme, or workplace savings scheme, that is not a closed section
 
 **proxy voting policies** means policies relating to the exercise of proxy voting rights in relation to a fund's assets
 
@@ -9695,15 +9837,26 @@ If the fund is valued on a monthly basis, each month is a valuation period.
 - (b) if the asset is not approved for trading on a financial product market but is issued by an entity that is incorporated, the country in which the entity is incorporated; and
 - (c) in any other case, the country in which the issuer or asset is located.
 
+(5A) However, New Zealand may be treated as being the country of a fixed-interest asset if—
+
+- (a) the asset is denominated in New Zealand currency; or
+- (b) both of the following apply:
+  - (i) the asset is issued by an entity that is incorporated or located in New Zealand; and
+  - (ii) the asset is denominated in a currency other than New Zealand currency but 1 or more derivatives are held to hedge the foreign market currency and interest rate risk so as to effectively swap exposure on the asset into an asset denominated in New Zealand currency with New Zealand interest rate risk.
+
 (6) In this schedule, a reference to the **issue** or **sale** means the issue or sale of the managed investment products that are being offered under the PDS.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 1(1) **closed scheme**: inserted, on 28 October 2016, by [regulation 16(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 1(1) **closed section**: inserted, on 28 October 2016, by [regulation 16(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 1(1) **investment option**: amended, on 17 December 2015, by [regulation 41(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 1(1) **life cycle stage** paragraph (a): amended, on 17 December 2015, by [regulation 41(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 1(1) **life cycle stage** paragraph (b): replaced, on 17 December 2015, by [regulation 41(3)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 1(1) **multi-fund investment option**: inserted, on 17 December 2015, by [regulation 41(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 4 clause 1(1) **non-fund investment option**: revoked, on 17 December 2015, by [regulation 41(4)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 1(1) **open section**: inserted, on 28 October 2016, by [regulation 16(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 1(5A): inserted, on 28 October 2016, by [regulation 16(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -9746,7 +9899,7 @@ If the fund is valued on a monthly basis, each month is a valuation period.
 
 - (a) means fees and costs charged by any person in respect of the fund or an underlying fund; and
 - (b) includes any fee charged to a scheme participant in respect of the scheme participant’s membership of, or participation in, the scheme; but
-- (c) does not include performance-based fees, management and administration charges, or individual action fees
+- (c) does not include performance-based fees, management and administration charges, trading expenses, or individual action fees
 
 **performance-based fees** means fees charged by the manager, or any manager of a related underlying fund, on the basis of performance of the fund or related underlying fund
 
@@ -9763,6 +9916,12 @@ If the fund is valued on a monthly basis, each month is a valuation period.
 - (b) the disposal of a managed investment product in the scheme.
 
 (2) For the purposes of disclosure under this schedule, fees must be calculated net of rebates that are paid or payable to the fund.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 2(1) **other charges** paragraph (c): amended, on 28 October 2016, by [regulation 16(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 ### Compliance with valuation policies and methodologies and applicable framework or methodology
 
@@ -9906,8 +10065,8 @@ If a risk indicator is calculated and filled in in accordance with [clause 6(2)]
 (2) The PDS is not required to contain the information specified in subclause (3) if—
 
 - (a) each PDS that is given to an investor under [section 50](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4090985) of the Act is accompanied by a relevant supplement; and
-- (b) the PDS incorporates that information by reference to the relevant supplements that are given to investors; and
-- (c) the relevant supplements are included in the offer register.
+- (b) the PDS incorporates that information by reference to the relevant supplements that are given to investors.
+- (c) *\[Revoked\]*
 
 (3) The information is—
 
@@ -9917,6 +10076,11 @@ If a risk indicator is calculated and filled in in accordance with [clause 6(2)]
 - (b) information relating only to a particular participant, or class of participants, that would otherwise be required to be contained in the PDS.
 
 (4) If information specified in subclause (3) is not contained in the PDS, the manager may modify the information in the KIS to the extent that is necessary to make the KIS consistent with the rest of the PDS by omitting information from the KIS and incorporating that information by reference to the relevant supplements that are given to investors.
+
+(4A) If information specified in subclause (3) is not contained in the PDS, section 9 of the PDS (where you can find more information) must include—
+
+- (a) a statement to the effect that an investor may request that the manager provide a relevant supplement that relates to the investor; and
+- (b) a statement explaining how a request for that document should be made.
 
 (5) In this clause,—
 
@@ -9939,6 +10103,9 @@ Under this clause, this information is instead included in a supplement that is 
 <details><summary>Amendment history</summary>
 
 - Schedule 4 clause 8B: inserted, on 17 December 2015, by [regulation 41(5)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 8B(2)(b): amended, on 28 October 2016, by [regulation 16(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 8B(2)(c): revoked, on 28 October 2016, by [regulation 16(5)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 8B(4A): inserted, on 28 October 2016, by [regulation 16(6)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -10864,7 +11031,13 @@ where—
 
 (8) The following apply for the purposes of subclause (1)(j):
 
-- (a) paragraph (j) does not apply to a fund in a restricted scheme:
+- (a) paragraph (j) does not apply to a fund in—
+  - (i) a restricted scheme; or
+  - (ii) a closed scheme; or
+  - (iii) a closed section (subject to paragraph (ab) of this subclause):
+- (ab) if a fund relates to both a closed section and an open section,—
+  - (i) paragraph (j) applies to the fund for the purposes of fund updates made publicly available in accordance with [regulation 56(1)](#DLM6293184) (which relates to the open section); and
+  - (ii) paragraph (j) does not apply to the fund for the purposes of fund updates made publicly available in accordance with [regulation 56(2)(b)](#DLM6293184) (which relates to the closed section).
 - (b) [clause 70(2) and (3)](#DLM6294315) applies with all necessary modifications for the purposes of paragraph (j):
 - (c) the information provided under paragraph (j) must—
   - (i) identify the fund and scheme to which it relates; and
@@ -10872,7 +11045,13 @@ where—
 
 (9) The following apply for the purposes of subclause (1)(k):
 
-- (a) paragraph (k) does not apply to a fund in a restricted scheme:
+- (a) paragraph (k) does not apply to a fund in—
+  - (i) a restricted scheme; or
+  - (ii) a closed scheme; or
+  - (iii) a closed section (subject to paragraph (ab) of this subclause):
+- (ab) if a fund relates to both a closed section and an open section,—
+  - (i) paragraph (k) applies to the fund for the purposes of fund updates made publicly available in accordance with [regulation 56(1)](#DLM6293184) (which relates to the open section); and
+  - (ii) paragraph (k) does not apply to the fund for the purposes of fund updates made publicly available in accordance with [regulation 56(2)(b)](#DLM6293184) (which relates to the closed section).
 - (b) the information provided under paragraph (k) must—
   - (i) identify the fund and scheme to which it relates; and
   - (ii) be provided in a format set by an applicable framework or methodology (if any).
@@ -10881,6 +11060,15 @@ where—
 
 - (a) if the relevant date is more than 60 working days after the scheme’s most recent balance date, the 12-month period ending on that balance date; or
 - (b) in any other case, the 12-month period ending on the scheme’s balance date that immediately precedes the scheme’s most recent balance date (or the 12-month period ending on the scheme’s most recent balance date).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 4 clause 53(8)(a): replaced, on 28 October 2016, by [regulation 16(7)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 53(8)(ab): inserted, on 28 October 2016, by [regulation 16(7)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 53(9)(a): replaced, on 28 October 2016, by [regulation 16(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 53(9)(ab): inserted, on 28 October 2016, by [regulation 16(8)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6857628"></a>
 
@@ -10908,25 +11096,47 @@ where—
 
 - (a) in respect of each fund update made publicly available under [regulation 56](#DLM6293184), the information required by—
   - (i) [clause 53(1)(c) to (i)](#DLM6294273) as at the relevant date of the fund update or for a period or periods ending on that date or for the most recent scheme year (as the case may be):
-  - (ii) [clause 53(1)(k)](#DLM6294273) for the period since the date on which the fund started accepting contributions and ending on the relevant date of the fund update (unless the fund is in a restricted scheme):
+  - (ii) [clause 53(1)(k)](#DLM6294273) for the period since the date on which the fund started accepting contributions and ending on the relevant date of the fund update:
 - (b) if trade allocation policies, trade execution policies, proxy voting policies, or a valuation and pricing methodology is applied to a fund, a statement that—
-  - (i) specifies any material changes that have been made to those policies or that methodology during the quarter ending on the relevant date of the fund update; and
+  - (i) specifies any material changes that have been made to those policies or that methodology during the relevant period; and
   - (ii) describes, in the case of a material change to a valuation and pricing methodology, the effect of the changes on the fund’s net asset value and the value of investors’ accounts:
-- (c) a statement that specifies any material changes to the conflicts of interest described in the register entry during the quarter ending on the relevant date of the fund update:
+- (c) a statement that specifies any material changes to the conflicts of interest described in the register entry during the relevant period:
 - (d) the information referred to in [clause 53(1)(j)](#DLM6294273) (complete list of individual assets of the fund) as at 31 March or 30 September (whichever is more recent).
 
-(2) Subclause (1)(d) does not apply to a restricted scheme.
+(2) Subclause (1)(a)(ii) and (d) does not apply to—
+
+- (a) a restricted scheme; or
+- (b) a closed scheme; or
+- (c) a closed section (subject to subclause (2A)).
+
+(2A) If a fund relates to both a closed section and an open section, subclause (1)(a)(ii) and (d)—
+
+- (a) applies to the register entry information for the open section; and
+- (b) does not apply to the register entry information for the closed section.
 
 (3) The manager must comply with [regulation 51](#DLM6293163),—
 
 - (a) in the case of subclause (1)(a) to (c), at the same time as or before each fund update is lodged with the Registrar:
 - (b) in the case of subclause (1)(d), within 40 working days after 31 March and 30 September in each year.
 
-(4) In this clause, **conflict of interest** has the same meaning as in [clause 52(5)](#DLM6294268).
+(4) In this clause,—
+
+**conflict of interest** has the same meaning as in [clause 52(5)](#DLM6294268)
+
+**relevant period** means, in the case of a fund update to which—
+
+- (a) [regulation 56(1)](#DLM6293184) applies, the quarter ending on the relevant date of the fund update:
+- (b) [regulation 56(2)](#DLM6293184) applies, the 12-month period ending on the relevant date of the fund update.
 
 <details><summary>Amendment history</summary>
 
+- Schedule 4 clause 54(1)(a)(ii): amended, on 28 October 2016, by [regulation 16(9)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 54(1)(b)(i): amended, on 28 October 2016, by [regulation 16(10)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 54(1)(c): amended, on 28 October 2016, by [regulation 16(10)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 54(2): replaced, on 28 October 2016, by [regulation 16(11)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 4 clause 54(2A): inserted, on 28 October 2016, by [regulation 16(11)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 - Schedule 4 clause 54(3)(b): amended, on 17 December 2015, by [regulation 41(18)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649021) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 4 clause 54(4): replaced, on 28 October 2016, by [regulation 16(12)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984857) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -14066,11 +14276,31 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 - (a) to an offer of financial products by the Board of Trustees of the National Provident Fund continued under the [National Provident Fund Restructuring Act 1990](../../../act/public/1990/126-national-provident-fund-restructuring-act-1990.md#DLM225563); or
 - (b) to an offer of category 2 products by Public Trust in reliance on [clause 22(1)(f)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act; or
-- (c) if the financial products have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act).
+- (c) if the financial products have previously been offered for issue or sale under an offer for which a disclosure document was required to be provided under [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act (or would have been required but for an exemption granted under [subpart 2](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091820) of Part 9 of the Act); or
+- (d) to an offer for the sale of debt securities issued by the Crown if—
+  - (i) the Crown continuously offers the debt securities by way of issue as referred to in [regulation 72A](#DLM7021382); and
+  - (ii) the offer for sale is made by a wholesale investor to a retail investor; and
+  - (iii) unless the debt securities have previously been held by a retail investor, the wholesale investor has provided the retail investor with an LDD before the wholesale investor accepted an application or transferred the debt securities to the retail investor.
+
+(3) Subclause (2)(c) does not apply to an offer for the sale of debt securities issued by the Crown if—
+
+- (a) the Crown continuously offers the debt securities by way of issue as referred to in [regulation 72A](#DLM7021382); and
+- (b) the offer for sale is made by a wholesale investor to a retail investor.
+
+(4) The following apply for the purposes of subclause (2)(d):
+
+- (a) **LDD** means the most recent limited disclosure document that is lodged on the register by the Crown for the offer referred to in subclause (2)(d)(i) and that contains the statement referred to in [regulation 72A(c)](#DLM7021382):
+- (b) **application** means an application for the debt securities that is made by the retail investor:
+- (c) the LDD must be provided by giving it to the retail investor or delivering or sending it to the retail investor’s address:
+- (d) subclause (2)(d)(iii) is not a requirement to provide a disclosure document for the purposes of [clause 26](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092435) of Schedule 1 of the Act.
 
 <details><summary>Amendment history</summary>
 
 - Schedule 8 clause 29(2): replaced, on 1 December 2015, by [regulation 44(7)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6650128) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 8 clause 29(2)(c): amended, on 28 October 2016, by [regulation 17(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 8 clause 29(2)(d): inserted, on 28 October 2016, by [regulation 17(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 8 clause 29(3): inserted, on 28 October 2016, by [regulation 17(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 8 clause 29(4): inserted, on 28 October 2016, by [regulation 17(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -14217,8 +14447,18 @@ Ask questions, read all documents carefully, and seek independent financial advi
 
 (2) However, [clauses 38 to 43](#DLM6294672) do not apply to—
 
-- (a) offers made in reliance on [clause 21(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act if the debt securities are category 2 products; or
-- (b) offers referred to in [clause 29(2)](#DLM6294650).
+- (a) offers made in reliance upon [clause 21(b)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092423) of Schedule 1 of the Act if the debt securities—
+  - (i) are category 2 products; or
+  - (ii) have previously been offered for issue or sale as referred to in [clause 23(2)(b)](#DLM6294637):
+- (b) offers made in reliance upon [clause 22(1)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4092425) of Schedule 1 of the Act if—
+  - (i) the offer is of a kind referred to in [clause 29(2)(a) or (b) or (d)](#DLM6294650); or
+  - (ii) the financial products have previously been offered for issue or sale as referred to in [clause 29(2)(c)](#DLM6294650).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 8 clause 37(2): replaced, on 28 October 2016, by [regulation 17(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984864) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294672"></a>
 
@@ -15387,7 +15627,14 @@ A meeting of product holders may be held by a quorum of the product holders—
 
 (2) A quorum for a meeting of product holders at which a special resolution is to be submitted is present if, in relation to—
 
-- (a) holders of credit union products, members of the credit union or their proxies are present or have cast votes under clause 11 who represent no less than 25% of the number of members of the credit union who are entitled to vote:
+- (a) holders of credit union products, members of the credit union or their proxies are present or have cast votes under [clause 11](#DLM6294780) who—
+  - (i) represent no less than the percentage of the number of members of the credit union who are entitled to vote that is specified in the governing document for the purposes of this subparagraph; or
+  - (ii) consist of no less than the number of members of the credit union who are entitled to vote that is specified in the governing document for the purposes of this subparagraph; or
+  - (iii) if a percentage or number is not so specified, represent no less than 25% of the number of members of the credit union who are entitled to vote:
+- (ab) holders of debt securities issued by a building society, product holders or their proxies are present or have cast votes under [clause 11](#DLM6294780) who—
+  - (i) consist of no less than the number of product holders who are entitled to vote that is specified in the governing document for the purposes of this subparagraph; or
+  - (ii) hold debt securities with a combined nominal value of no less than the percentage of the nominal value of the debt securities held by those persons who are entitled to vote that is specified in the governing document for the purposes of this subparagraph; or
+  - (iii) if a number or percentage is not so specified, hold debt securities with a combined nominal value of no less than 25% of the nominal value of the debt securities held by those persons who are entitled to vote:
 - (b) holders of other debt securities, product holders or their proxies are present or have cast votes under [clause 11](#DLM6294780) who hold debt securities with a combined nominal value of no less than 25% of the nominal value of the debt securities held by those persons who are entitled to vote:
 - (c) holders of managed investment products in a retirement scheme, scheme participants or their proxies are present or have cast votes under clause 11 who represent no less than 25% of the number of scheme participants who are entitled to vote:
 - (d) holders of other managed investment products, scheme participants or their proxies are present or have cast votes under [clause 11](#DLM6294780) who hold managed investment products with a combined value of no less than 25% of the value of the managed investment products held by those persons who are entitled to vote.
@@ -15402,6 +15649,13 @@ A meeting of product holders may be held by a quorum of the product holders—
 - (b) in the case of any other meeting, the meeting is adjourned to the day that is 10 working days after the date appointed for the meeting at the same time and place, or to such other date, time, and place as the supervisor or (in the case of a restricted scheme) the manager may appoint, and, subject to the governing document, if, at the adjourned meeting, a quorum is not present within 30 minutes after the time appointed for the meeting, the product holders or their proxies present are a quorum.
 
 (6) To avoid doubt, a product holder participating in a meeting by means of audio, audio and visual, or electronic communication is present at the meeting and part of the quorum.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 11 clause 5(2)(a): replaced, on 28 October 2016, by [regulation 18](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984876) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 11 clause 5(2)(ab): inserted, on 28 October 2016, by [regulation 18](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984876) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294774"></a>
 
@@ -15573,13 +15827,30 @@ Except as provided in this schedule, a meeting of product holders may regulate i
 
 #### 1 Interpretation
 
-In this schedule,—
+(1) In this schedule,—
 
 **New Zealand superannuation qualification age** means the age specified in [section 7(1)](../../../act/public/2001/84-new-zealand-superannuation-act-2001.md#DLM113987) of the New Zealand Superannuation and Retirement Income Act 2001, irrespective of whether or not the particular person qualifies for New Zealand superannuation at that or any other age
 
 **permitted withdrawals** means withdrawals permitted by this schedule
 
-**restricted superannuation scheme** means a superannuation scheme that is a restricted scheme.
+**restricted superannuation scheme** means a superannuation scheme that is a restricted scheme
+
+**UK pension fund** means a registered pension scheme for the purposes of Part 4 of the Finance Act 2004 (UK).
+
+(2) In this schedule, a scheme is a **ROPS** if—
+
+- (a) it is a recognised overseas pension scheme for the purposes of the Finance Act 2004 (UK) or, at any time after this subclause came into force, it has been such a scheme; or
+- (b) the manager and the supervisor have agreed that steps will be taken for the scheme to become a recognised overseas pension scheme for the purposes of that Act.
+
+(3) However, in this schedule, a scheme is not a ROPS if it is a restricted scheme.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 1(1) **UK pension fund**: inserted, on 28 October 2016, by [regulation 19(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984878) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 12 clause 1(2): inserted, on 28 October 2016, by [regulation 19(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984878) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+- Schedule 12 clause 1(3): inserted, on 28 October 2016, by [regulation 19(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984878) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294795"></a>
 
@@ -15746,6 +16017,49 @@ If a scheme participant dies, the manager must,—
 - (a) may require that any medical matter asserted in support of the application for withdrawal be verified by medical evidence:
 - (b) may require that any other documents, things, or information produced in support of the application be verified by oath, statutory declaration, or otherwise.
 
+<a id="DLM7023000"></a>
+
+#### 11A Further restriction on withdrawal for ROPS
+
+(1) This clause applies if—
+
+- (a) the scheme is a ROPS; and
+- (b) the scheme participant’s accumulation includes money that was transferred from a UK pension fund or otherwise has previously been invested in a UK pension fund.
+
+(2) A withdrawal may not be made under [clause 4](#DLM6294798), [8](#DLM6294806), or [10](#DLM6294810), or under [clause 2](#DLM6294795) in reliance on meeting the requirements in [clause 3](#DLM6294797), if—
+
+- (a) the governing document contains limits or restrictions on a scheme participant’s ability to make a withdrawal under that clause (being limits or restrictions that have the purpose of ensuring that the scheme complies with the requirements for a ROPS); and
+- (b) the withdrawal that has been applied for does not comply with those limits or restrictions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 11A: inserted, on 28 October 2016, by [regulation 19(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984878) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
+<a id="DLM7023002"></a>
+
+#### 11B Permitted withdrawal of former UK pension fund money from ROPS
+
+(1) This clause applies if—
+
+- (a) the scheme is a ROPS; and
+- (b) the scheme participant’s accumulation includes money that was transferred from a UK pension fund or otherwise has previously been invested in a UK pension fund; and
+- (c) the governing document permits a withdrawal under this clause in the manner and circumstances set out in the governing document; and
+- (d) the manner and circumstances set out in the governing document are consistent with the requirements for being a ROPS.
+
+(2) If the manager is reasonably satisfied that a withdrawal is in accordance with the manner and circumstances referred to in subclause (1)(c), the scheme participant may, on application to the manager, make a withdrawal in accordance with this clause.
+
+(3) The maximum amount of a withdrawal under this clause is the amount that, in the manager’s opinion, is equivalent to the money that was transferred from a UK pension fund or otherwise has previously been invested in a UK pension fund.
+
+(4) For the purposes of subclause (3), any loss or return on the money referred to in that subclause must be disregarded unless the governing document provides otherwise (and, if the governing document does so provide, the maximum amount may take into account any loss or return on the money).
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 11B: inserted, on 28 October 2016, by [regulation 19(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984878) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
 <a id="DLM6294813"></a>
 
 #### 12 Transfer of scheme participants
@@ -15761,6 +16075,19 @@ If a scheme participant dies, the manager must,—
 (3) For the purposes of that definition, a scheme may be considered to be for the purpose of providing retirement benefits even if it permits redemptions, withdrawals, or the provision of benefits in limited circumstances (provided that those permitted redemptions, withdrawals, and benefits are incidental or secondary to the purpose of providing retirement benefits).
 
 (4) On application by a scheme participant, the manager must, if the other scheme referred to in subclause (1) indicates it will accept that person as a member, transfer the scheme participant’s accumulation to the other scheme.
+
+(5) A transfer may not be made if—
+
+- (a) the scheme from which the transfer is proposed to be made is a ROPS; and
+- (b) the scheme participant’s accumulation includes money that was transferred from a UK pension fund or otherwise has previously been invested in a UK pension fund; and
+- (c) the governing document contains limits or restrictions on a scheme participant’s ability to transfer the scheme participant’s accumulation (being limits or restrictions that have the purpose of ensuring that the scheme complies with the requirements for a ROPS); and
+- (d) the transfer that has been applied for does not comply with those limits or restrictions.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 12 clause 12(5): inserted, on 28 October 2016, by [regulation 19(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984878) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294815"></a>
 
@@ -17228,12 +17555,25 @@ Ordinary shares in ABC Limited
 - (b) if the asset is not approved for trading on a financial product market but is issued by an entity that is incorporated, the country in which the entity is incorporated; and
 - (c) in any other case, the country in which the issuer or asset is located.
 
+(3A) However, New Zealand may be treated as being the country of a fixed-interest asset if—
+
+- (a) the asset is denominated in New Zealand currency; or
+- (b) both of the following apply:
+  - (i) the asset is issued by an entity that is incorporated or located in New Zealand; and
+  - (ii) the asset is denominated in a currency other than New Zealand currency but 1 or more derivatives are held to hedge the foreign market currency and interest rate risk so as to effectively swap exposure on the asset into an asset denominated in New Zealand currency with New Zealand interest rate risk.
+
 (4) In this schedule, **material information**, in relation to a service, means information that—
 
 - (a) a reasonable person would expect to, or to be likely to, influence persons who commonly invest in financial products in deciding whether to—
   - (i) proceed, or continue to proceed, with the service; or
   - (ii) change any instruction in relation to the provision of the service; and
 - (b) relates to the particular service or the particular provider, rather than to DIMS generally or providers of DIMS generally.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 1(3A): inserted, on 28 October 2016, by [regulation 20(1)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984873) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294862"></a>
 
@@ -17595,7 +17935,7 @@ The SDS—
 
 (4) For the purposes of subclause (3)(b)(iii), if the model portfolio of assets includes an interest in a fund and there is no one asset type that is judged to be the most appropriate, the asset must be classified as an interest in a diversified fund.
 
-(5) The stated date under subclause (3) must be no earlier than 12 months before the date on which the investment proposal is made available to the investor.
+(5) The stated date under subclause (3) must be no earlier than 15 months before the date on which the investment proposal is made available to the investor.
 
 (6) The information referred to in subclause (3) may be included by incorporating by reference a document that contains that information (being a document that is available to investors in accordance with [regulation 208](#DLM6293583)).
 
@@ -17603,6 +17943,7 @@ The SDS—
 
 - Schedule 21 clause 27(3)(b)(iii): amended, on 17 December 2015, by [regulation 46(1)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
 - Schedule 21 clause 27(4): replaced, on 17 December 2015, by [regulation 46(2)](../2015/276-financial-markets-conduct-amendment-regulations-2015.md#DLM6649025) of the Financial Markets Conduct Amendment Regulations 2015 (LI 2015/276).
+- Schedule 21 clause 27(5): amended, on 28 October 2016, by [regulation 20(2)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984873) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
 
 </details>
 
@@ -17632,7 +17973,13 @@ If a fund in which the model portfolio invests is a US equities fund, the provid
 
 **investment strategy** means the investment strategy described under [clause 27(2)](#DLM6294907)
 
-**stated date** means a date stated in the investment proposal that is no earlier than 12 months before the date on which the investment proposal is made available to the investor.
+**stated date** means a date stated in the investment proposal that is no earlier than 15 months before the date on which the investment proposal is made available to the investor.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 29(2) **stated date**: amended, on 28 October 2016, by [regulation 20(3)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984873) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294915"></a>
 
@@ -17665,6 +18012,8 @@ This shows the returns that have been generated by this investment strategy in t
 - (b) a bar graph showing the average return, indicated by a bar on the graph and as a figure near the corresponding bar, that has been generated for the composite portfolio for—
   - (i) each of the last 10 complete disclosure years, if any strategy to which the composite portfolio relates has been implemented for 10 or more complete disclosure years; or
   - (ii) each complete disclosure year since the date on which any strategy to which the composite portfolio relates was first implemented by the provider, if subparagraph (i) does not apply.
+
+(2A) Subclause (2)(b) applies only to disclosure years that were completed before the stated date.
 
 (3) The average return under subclause (2) must be—
 
@@ -17708,6 +18057,12 @@ This shows the returns that have been generated by this investment strategy in t
 
 (7) The calculation of the average return under subclause (2) must be weighted by the value of each investor’s portfolio that is taken into account.
 
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 31(2A): inserted, on 28 October 2016, by [regulation 20(4)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984873) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
+
 <a id="DLM6294919"></a>
 
 #### 32 Model portfolio return
@@ -17733,6 +18088,8 @@ Past returns (whether hypothetical or actual) do not tell you how the investment
   - (i) each complete disclosure year since the date on which the investment strategy was first implemented by the provider, if the strategy has been implemented for a period of less than 10 complete disclosure years; or
   - (ii) each of the last 10 complete disclosure years, if the strategy has been implemented for 10 or more complete disclosure years.
 
+(2A) Subclause (2)(b) applies only to disclosure years that were completed before the stated date.
+
 (3) The return under subclause (2) must—
 
 - (a) be calculated on the basis of assumptions—
@@ -17742,6 +18099,12 @@ Past returns (whether hypothetical or actual) do not tell you how the investment
 - (c) be either—
   - (i) before tax; or
   - (ii) net of withholding taxes.
+
+<details><summary>Amendment history</summary>
+
+- Schedule 21 clause 32(2A): inserted, on 28 October 2016, by [regulation 20(5)](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984873) of the Financial Markets Conduct Amendment Regulations (No 2) 2016 (LI 2016/249).
+
+</details>
 
 <a id="DLM6294921"></a>
 
@@ -18274,6 +18637,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct Amendment Regulations (No 2) 2016](../2016/249-financial-markets-conduct-amendment-regulations-no-2-2016.md#DLM6984945) (LI 2016/249)
 
 [Financial Markets Conduct Amendment Regulations 2016](../2016/118-financial-markets-conduct-amendment-regulations-2016.md#DLM6848085) (LI 2016/118)
 
