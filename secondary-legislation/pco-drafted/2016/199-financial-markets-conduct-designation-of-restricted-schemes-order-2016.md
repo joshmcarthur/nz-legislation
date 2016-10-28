@@ -10,7 +10,9 @@ gazetted: "2016-09-01"
 
 # Financial Markets Conduct (Designation of Restricted Schemes) Order 2016
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/199/en/2016-08-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/secondary-legislation/pco-drafted/2016/199-financial-markets-conduct-designation-of-restricted-schemes-order-2016.md) · [Official version](https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/199/en/2016-10-28/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+
+**Version as at:** 28 October 2016
 
 Jerry Mateparae, Governor-General
 
@@ -19,6 +21,12 @@ Jerry Mateparae, Governor-General
 At Wellington this 29th day of August 2016
 
 Present:<br>The Right Hon John Key presiding in Council
+
+Changes authorised by [subpart 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of Part 2 of the Legislation Act 2012 have been made in this official reprint.
+
+Note 4 at the end of this reprint provides a list of the amendments incorporated.
+
+This order is administered by the Ministry of Business, Innovation, and Employment.
 
 This order is made under [clause 23(2)](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4702403) of Schedule 4 of the Financial Markets Conduct Act 2013 on the advice and with the consent of the Executive Council and on the advice of the Minister of Commerce and Consumer Affairs given in accordance with a recommendation of the Financial Markets Authority.
 
@@ -137,7 +145,7 @@ The [Financial Markets Conduct (Restricted Schemes) Order 2016](https://github.c
 | Evergreen Retirement Trust | 1924 |  | ✓ |  |  |  |
 | Fairfax New Zealand Retirement Fund | 351 |  |  | ✓ |  | ✓ |
 | Fairfax NZ Senior Executive Superannuation Scheme | 5777 |  |  | ✓ |  | ✓ |
-| Fidelity Super-Super Plan, Number 3 | 1052 |  | ✓ |  |  |  |
+| Fidelity Super-Super Plan, Number 3 | 1052 | ✓ |  |  |  |  |
 | Fisher Funds LifeSaver Plan | 1121 |  |  |  |  |  |
 | —workplace savings section<sup>6</sup> |  |  |  |  | ✓ |  |
 | —individual investor section<sup>5</sup> |  | ✓ |  |  |  |  |
@@ -165,6 +173,7 @@ The [Financial Markets Conduct (Restricted Schemes) Order 2016](https://github.c
 | Imperial New Zealand Superannuation Fund | 4889 |  |  | ✓ |  | ✓ |
 | Inland Revenue Department Superannuation Scheme | 1027 |  |  | ✓ |  | ✓ |
 | Investor Choice Superannuation Scheme | 1794 |  | ✓ |  |  |  |
+| IRIS Super | 686 |  |  |  |  | ✓ |
 | Johnson & Johnson (New Zealand) Limited Staff Pension Plan | 5939 |  |  | ✓ |  | ✓ |
 | KPMG Retirement Savings Plan | 1066 |  |  | ✓ |  | ✓ |
 | Lion Employee Benefit Plan | 2324 |  |  | ✓ |  | ✓ |
@@ -195,7 +204,7 @@ The [Financial Markets Conduct (Restricted Schemes) Order 2016](https://github.c
 | —workplace savings section<sup>13</sup> |  |  |  |  | ✓ |  |
 | —personal section<sup>5</sup> |  | ✓ |  |  |  |  |
 | New Zealand Steel Pension Fund | 2310 |  |  | ✓ |  | ✓ |
-| NZ Endeavour Fund | 1911 | ✓ |  |  |  |  |
+| NZ Endeavour Fund | 1911 |  | ✓ |  |  |  |
 | Orica New Zealand Limited Retirement Plan | 5775 |  |  | ✓ |  | ✓ |
 | Otis NZ Superannuation Plan | 9280 |  |  | ✓ |  | ✓ |
 | Peat Marwick Mitchell (Auckland) Superannuation Fund | 9208 |  |  | ✓ |  | ✓ |
@@ -235,6 +244,7 @@ The [Financial Markets Conduct (Restricted Schemes) Order 2016](https://github.c
 | The Retire Fund | 791 |  |  |  |  |  |
 | —participating party section |  |  |  |  |  | ✓ |
 | —private member section |  |  | ✓ |  |  |  |
+| The Salvation Army Lay Workers Superannuation Plan | 8834 |  |  | ✓ |  | ✓ |
 | The Salvation Army New Zealand Officers’ Superannuation Scheme | 2042 |  |  |  |  | ✓ |
 | The Tasman-Kaingaroa Employees Retirement Scheme | 6681 |  |  | ✓ |  | ✓ |
 | The United Distillers (NZ) Limited Pension Fund | 4243 |  |  | ✓ |  | ✓ |
@@ -270,26 +280,33 @@ The [Financial Markets Conduct (Restricted Schemes) Order 2016](https://github.c
 | 13 Section that: (i) admits as members (both in its conditions of entry of scheme participants and in the way those conditions are applied on entry) only either or both of the following: (A) eligible individuals (within the meaning of [section 130](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM5155251) of the Act); and (B) persons who are the trustees or managers of a retirement scheme; and (ii) includes members admitted as eligible individuals who choose to remain as members of this section upon ceasing to be subject to the rules of the relevant employer agreement |
 | 14 Section that accepts contributions only from designated employee members, individual members, spouse members, and myFutureFund members |
 
+<details><summary>Amendment history</summary>
+
+- Schedule: amended, on 28 October 2016, by [clause 4(1)](250-financial-markets-conduct-designation-of-restricted-schemes-amendment-order-2016.md#DLM6982608) of the Financial Markets Conduct (Designation of Restricted Schemes) Amendment Order 2016 (LI 2016/250).
+- Schedule: amended, on 28 October 2016, by [clause 4(2)](250-financial-markets-conduct-designation-of-restricted-schemes-amendment-order-2016.md#DLM6982608) of the Financial Markets Conduct (Designation of Restricted Schemes) Amendment Order 2016 (LI 2016/250).
+
+</details>
+
 Michael Webster,<br>Clerk of the Executive Council.
-
-<a id="DLM6925343"></a>
-
-## Explanatory note
-
-**This note is not part of the order, but is intended to indicate its general effect.**
-
-This order comes into force on 2 September 2016. The order replaces the [Financial Markets Conduct (Restricted Schemes) Order 2016](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2016/119-financial-markets-conduct-restricted-schemes-order-2016.md) (the **previous order**).
-
-The order designates a number of managed investment schemes to each be a particular type of scheme. The order makes an amendment to one of the designations in the previous order and adds designations for a number of further schemes.
-
-The designations are made on the basis that the provider of each scheme has requested the designation, and on the basis that each scheme meets the requirements of [sections 129 to 131](../../../act/public/2013/69-financial-markets-conduct-act-2013.md#DLM4091114) of the Financial Markets Conduct Act 2013.
-
-This order designates a number of managed investment schemes to be more than 1 type of scheme. The Financial Markets Authority is satisfied that these managed investment schemes meet all of the criteria relevant to each designation.
-
-This order is part of the same series as the previous order (which is revoked by this order) and the [Financial Markets Conduct (Restricted Schemes) Order 2015](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/282-financial-markets-conduct-restricted-schemes-order-2015.md) (which was revoked by the previous order).
 
 Issued under the authority of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md).
 
 Date of notification in *Gazette*: 1 September 2016.
 
-This order is administered by the Ministry of Business, Innovation, and Employment.
+**Reprints notes**
+
+### 1 General
+
+This is a reprint of the Financial Markets Conduct (Designation of Restricted Schemes) Order 2016 that incorporates all the amendments to that order as at the date of the last amendment to it.
+
+### 2 Legal status
+
+Reprints are presumed to correctly state, as at the date of the reprint, the law enacted by the principal enactment and by any amendments to that enactment. [Section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 provides that this reprint, published in electronic form, has the status of an official version under [section 17](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act. A printed version of the reprint produced directly from this official electronic version also has official status.
+
+### 3 Editorial and format changes
+
+Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
+
+### 4 Amendments incorporated in this reprint
+
+[Financial Markets Conduct (Designation of Restricted Schemes) Amendment Order 2016](250-financial-markets-conduct-designation-of-restricted-schemes-amendment-order-2016.md#DLM6982600) (LI 2016/250)
