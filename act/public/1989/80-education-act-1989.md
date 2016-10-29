@@ -9,9 +9,9 @@ assent: "1989-09-29"
 
 # Education Act 1989
 
-[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-07-01/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
+[All versions](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/80-education-act-1989.md) · [History](https://github.com/joshmcarthur/nz-legislation/commits/main/act/public/1989/80-education-act-1989.md) · [Blame](https://github.com/joshmcarthur/nz-legislation/blame/main/act/public/1989/80-education-act-1989.md) · [Official version](https://www.legislation.govt.nz/act/public/1989/80/en/2016-10-29/) · [How to use this](https://github.com/joshmcarthur/nz-legislation#readme)
 
-**Version as at:** 1 July 2016
+**Version as at:** 29 October 2016
 
 **Assent:** 29 September 1989
 
@@ -1938,7 +1938,7 @@ is proof that the student was absent for that period without being exempted unde
 (1) The Secretary, by notice in writing to the parent of a student—
 
 - (a) who has a certificate of exemption for the student under subparagraph (i) or subparagraph (ii) of [section 26(1)(b)](#DLM178251); or
-- (b) who has been directed under [section 16(7)(c)](#DLM177890) to enrol the student at a correspondence school,—
+- (b) who has been directed under [section 16(1)(c)](#DLM177890) to enrol the student at a correspondence school,—
 
 may call on the parent to have the student enrolled at a correspondence school specified in the notice, and ensure that the student does the work of the course in which the student is enrolled.
 
@@ -1953,6 +1953,7 @@ may call on the parent to have the student enrolled at a correspondence school s
 
 <details><summary>Amendment history</summary>
 
+- Section 28(1)(b): amended, on 29 October 2016, by [section 4](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 28(2)(b): amended, on 1 January 1993, by [section 5(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 28(3): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
@@ -2348,15 +2349,13 @@ In proceedings under this Part of this Act, the burden of proving any of the fol
 
 <a id="DLM178264"></a>
 
-#### 35 Fines to be paid to boards
+#### 35 Fines to be paid to board or sponsor (as applicable)
 
-Every fine recovered under this Part shall be paid to the board on whose behalf the proceedings concerned were commenced.
-
-1964 No 135 [s 127](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
+Every fine recovered under this Part must be paid to the board or sponsor (as applicable) on whose behalf the proceedings concerned were commenced.
 
 <details><summary>Amendment history</summary>
 
-- Section 35: amended, on 20 May 2010, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
+- Section 35: replaced, on 29 October 2016, by [section 5](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -3168,6 +3167,8 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 
 **domestic student** has the same meaning as in [section 2(1)](#DLM175965)
 
+**half-day**, in relation to a school, means a period of 2 hours or more during which the school is open for instruction
+
 **international student** has the same meaning as in [section 2(1)](#DLM175965)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
@@ -3201,6 +3202,7 @@ In this Part, [Part 7A](#DLM180100), and [Part 8](#DLM180130), unless the contex
 - Section 60 **domestic student**: replaced, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **exempt student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **foreign student**: repealed, on 30 August 2011, by [section 15(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
+- Section 60 **half-day**: inserted, on 29 October 2016, by [section 6](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 60 **international student**: inserted, on 30 August 2011, by [section 15(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
 - Section 60 **Minister**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 60 **Ministry**: inserted, on 1 January 1992, by [section 2(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
@@ -3437,11 +3439,12 @@ Once a school charter or updated school charter takes effect, the board must mak
 
 #### 65 Staff
 
-Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may from time to time, in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), appoint, suspend, or dismiss staff.
+Subject to [Part 8A](#DLM180186) and [section 349](#DLM6526230), a board may from time to time, in accordance with the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), appoint, suspend, or dismiss staff.
 
 <details><summary>Amendment history</summary>
 
 - Section 65: replaced, on 1 January 1997, by [section 2](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1996/98-education-amendment-act-1996.md) of the Education Amendment Act 1996 (1996 No 98).
+- Section 65: amended, on 29 October 2016, by [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -3474,14 +3477,25 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 - (a) the terms that schools must observe during the next year; or
 - (b) a means for ascertaining or determining those terms.
 
-(2) Except as provided in this Act, every board shall ensure that the schools it administers are in every year open for instruction on every day during the terms prescribed, ascertained, or determined for the year under subsection (1).
+(2) Every board must ensure that each school it administers is open for instruction for 1 half-day that finishes at or before noon and 1 half-day that starts at or after noon on every day during the terms prescribed, ascertained, or determined under subsection (1).
 
-(3) For the purposes of [section 65A](#DLM179502) and subsection (2)—
+(3) However, a board may vary the time at which any 1 or more half-days take place (for example, by starting a second half-day before noon) if the board—
 
-- (a) on any day, a school is open for instruction for a **half-day** only, if—
-  - (i) it is in fact open for instruction for 2 hours or more before noon; but is not in fact open for instruction for 2 hours or more after noon; or
-  - (ii) it is in fact open for instruction for 2 hours or more after noon; but is not in fact open for instruction for 2 hours or more before noon; and
-- (b) on any day, a school is not open for instruction at all if it is not in fact open for instruction for 2 hours or more before noon and for 2 hours or more after noon.
+- (a) has adequately consulted parents, staff, the local community, and any other person who the board considers may be affected, about the proposed variation and it is generally acceptable; and
+- (b) is satisfied that the adoption of the proposal will not result in the students of the school spending less time in school than other students in comparable schools and other local schools; and
+- (c) has taken all reasonable steps to notify students and parents in writing of the board’s final decision on the proposed variation.
+
+(3A) A board may also vary the time at which any 1 or more half-days take place without satisfying the requirements in subsection (3)(a) if—
+
+- (a) the variation is made for operational reasons; and
+- (b) the variation applies for no more than 2 days; and
+- (c) the board has not made a variation under this subsection during the previous 6 weeks.
+
+(3B) A student enrolled at a State school must comply with [section 25](#DLM178240) even if the school’s board varies the time of any 1 or more half-days.
+
+(3C) On any day, a school is not open for instruction at all if it is open for less than 1 half-day.
+
+(3D) To avoid doubt, if a school opens on any day for only 1 half-day, that half-day may be counted towards the number of half-days prescribed by the Minister under [section 65A(1)](#DLM179502).
 
 (4) Where the Minister has not in fact prescribed terms, or a means of ascertaining or determining them, under subsection (1) in respect of any year, the Minister shall be deemed to have prescribed in respect of the year the terms or means prescribed (or deemed under this subsection to have been prescribed) in respect of the year before.
 
@@ -3489,9 +3503,12 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 - Section 65B: inserted, on 23 July 1990, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 65B(1): amended, on 20 May 2010, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 65B(3)(a)(i): amended, on 25 June 1993, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 65B(3)(a)(ii): amended, on 25 June 1993, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 65B(3)(b): amended, on 25 June 1993, by [section 8(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 65B(2): replaced, on 29 October 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3): replaced, on 29 October 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3A): inserted, on 29 October 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3B): inserted, on 29 October 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3C): inserted, on 29 October 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65B(3D): inserted, on 29 October 2016, by [section 8](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -3530,27 +3547,21 @@ Subject to [Part 8A](#DLM180186) and [section 120A](#DLM181143), a board may fro
 
 (2) The Minister may authorise a board to open and close any specified school it administers in accordance with terms and holidays (specified by the Minister) that differ from those otherwise required by this Act to be observed; and, subject to any terms and conditions specified by the Minister when giving the authority, schools may be open and closed accordingly.
 
-(3) The Minister may authorise a board to apply a meaning of half-day that differs from the meaning it has in [section 65B(3)](#DLM179505), if the Minister is satisfied that—
+(3) *\[Repealed\]*
 
-- (a) the board has adequately consulted parents, staff, and the local community about the proposal and it is generally acceptable; and
-- (b) the adoption of the proposal will not result in the students of the school spending less time in school than other students in comparable schools; and
-- (c) the Minister considers that such a variation is appropriate in the circumstances.
+(4) *\[Repealed\]*
 
-(4) An authorisation under subsection (3) must be given either unconditionally or subject to such conditions as the Minister considers appropriate.
+(5) *\[Repealed\]*
 
-(5) A student enrolled at a State school must comply with [section 25](#DLM178240) even if the school's board varies the meaning of half-day under subsection (3).
-
-(6) Subsection (3) overrides the provisions in [section 77](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md) of the Education Act 1964 concerning the times at which State primary schools are to be kept open.
+(6) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 65D: inserted, on 23 July 1990, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 65D(3): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 65D(3): amended, on 20 May 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 65D(4): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 65D(5): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
-- Section 65D(5): amended, on 20 May 2010, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
-- Section 65D(6): inserted, on 19 December 1998, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 65D(3): repealed, on 29 October 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65D(4): repealed, on 29 October 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65D(5): repealed, on 29 October 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 65D(6): repealed, on 29 October 2016, by [section 9](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -4023,9 +4034,25 @@ and for the other to pay the board acquiring and supplying the materials or doin
 
 </details>
 
+<a id="DLM7023151"></a>
+
+#### 75A Appointment of principals
+
+(1) The powers conferred on a board by [section 65](#DLM179291) include the power to appoint a principal.
+
+(2) Two or more boards may appoint 1 person to be the principal of 2 or more schools administered by the boards.
+
+(3) A combined board (as defined in [section 92](#DLM180449)) may appoint 1 person to be the principal of 2 or more schools administered by the board.
+
+<details><summary>Amendment history</summary>
+
+- Section 75A: inserted, on 29 October 2016, by [section 10](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
 <a id="DLM179566"></a>
 
-#### 76 Principals
+#### 76 Role of principal
 
 (1) A school's principal is the board's chief executive in relation to the school's control and management.
 
@@ -4033,6 +4060,12 @@ and for the other to pay the board acquiring and supplying the materials or doin
 
 - (a) shall comply with the board's general policy directions; and
 - (b) subject to paragraph (a), has complete discretion to manage as the principal thinks fit the school's day-to-day administration.
+
+<details><summary>Amendment history</summary>
+
+- Section 76 heading: replaced, on 29 October 2016, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM179567"></a>
 
@@ -4097,7 +4130,7 @@ The principal of a State school shall take all reasonable steps to ensure that�
 (1) Any person holding an authorisation under subsection (2) may, at any reasonable time,—
 
 - (a) enter and inspect any registered school:
-- (b) inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the board of the school:
+- (b) inspect, photocopy, print out, or copy onto disk any documents (whether held in electronic or paper form) that the person believes on reasonable grounds to be those of the board, manager, or sponsor of the school:
 - (c) remove any document described in paragraph (b), whether in its original form or as an electronic or paper copy.
 
 (1A) If any original documents are removed from a school under subsection (1)(c), the person who removes the documents must—
@@ -4127,6 +4160,7 @@ The principal of a State school shall take all reasonable steps to ensure that�
 
 - Section 78A: replaced, on 23 July 1990, by [section 19(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
 - Section 78A(1): replaced, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
+- Section 78A(1)(b): amended, on 29 October 2016, by [section 12](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 78A(1A): inserted, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(2): replaced, on 19 December 1998, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 - Section 78A(4): amended, on 19 December 1998, by [section 24(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
@@ -4636,18 +4670,22 @@ Within 1 year of the date of a notice under any of [sections 78J(1)](#DLM180106)
 
 <a id="DLM180131"></a>
 
-#### 79 Grants for boards
+#### 79 Grants for boards or sponsors
 
-(1) Subject to subsection (2), in each financial year, a board shall be paid, out of public money appropriated by Parliament for the purpose, such grants and supplementary grants, of such amounts, as the Minister determines.
+(1) Subject to subsection (2), in each financial year, boards and sponsors must be paid, out of public money appropriated by Parliament for the purpose, such grants and supplementary grants, of such amounts, as the Minister determines.
 
-(2) In determining the amount of any grant, the Minister shall take no account of foreign students (other than students exempted under [section 4A(1)](#DLM177449)) enrolled or likely to be enrolled at any school or institution the board concerned administers.
+(2) In determining the amount of any grant, the Minister shall take no account of foreign students (other than students exempted under [section 4A(1)](#DLM177449)) enrolled or likely to be enrolled at any school or institution administered by the board, or operated by the sponsor, concerned.
 
-(3) A supplementary grant is paid subject to the condition that it will be used for the purposes set out in the grant, and a board that receives a supplementary grant must use it for those purposes only.
+(3) A supplementary grant is paid subject to the condition that it will be used for the purposes set out in the grant, and a board or sponsor that receives a supplementary grant must use it for those purposes only.
 
 <details><summary>Amendment history</summary>
 
 - Section 79: replaced, on 8 August 1991, by [section 5(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/90-education-amendment-act-no-2-1991.md) of the Education Amendment Act (No 2) 1991 (1991 No 90).
+- Section 79 heading: amended, on 29 October 2016, by [section 13(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 79(1): amended, on 29 October 2016, by [section 13(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 79(1): amended, on 25 October 2001, by [section 21(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+- Section 79(2): amended, on 29 October 2016, by [section 13(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 79(3): amended, on 29 October 2016, by [section 13(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 79(3): inserted, on 25 October 2001, by [section 21(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
 
 </details>
@@ -4918,11 +4956,20 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 #### 89 Payroll service
 
-(1) The Secretary shall ensure that there are established and maintained, within or on behalf of the Ministry, staff and facilities for, and sufficient for, servicing the payrolls of boards (in this section referred to as the **payroll service**).
+(1) The Secretary must ensure that a payroll service is established and maintained to provide for the payment of employees of boards who are employed in the education service.
 
-(2) Unless authorised by the Secretary not to do so, every board shall use the payroll service for the calculation and payment of the salaries and wages of all employees of the board who are in the education service (within the meaning of the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md)).
+(2) A board must use the payroll service unless the Secretary directs otherwise.
 
-(3) Every board required by subsection (2) to use the payroll service shall keep all records, and give the Secretary all information, necessary to enable it to do so.
+(3) A board required by subsection (2) to use the payroll service must—
+
+- (a) keep all records that are necessary to enable the board to use the service; and
+- (b) provide those records to the Secretary on request.
+
+<details><summary>Amendment history</summary>
+
+- Section 89: replaced, on 29 October 2016, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
 
 <a id="DLM180181"></a>
 
@@ -4950,11 +4997,12 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 <a id="DLM180186"></a>
 
-## Part 8A Payment of teacher salaries
+## Part 8A Payment of teacher salaries, limitations on staffing, and powers of Secretary to employ teachers and create positions
 
 <details><summary>Amendment history</summary>
 
 - Part 8A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+- Part 8A heading: amended, on 29 October 2016, by [section 15](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -4968,13 +5016,19 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 **board** means a board of trustees constituted under [Part 9](#DLM180448); and, in relation to a school, means the school's board
 
+**employment-based trainee teacher** means a person who is undertaking an initial teacher education programme that includes a period of employment by a board
+
+**employment-based trainee teaching position** means a position established by the Secretary under [section 91O(1)](#DLM7020927)
+
+**initial teacher education programme** means a training programme recognised by the Education Council as suitable for people who want to teach
+
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
 **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
 
 **payrolled school** means a school to which [section 91C](#DLM180415) applies
 
-**regular teacher** means a teacher who is not a relieving teacher
+**regular teacher** means a teacher who is not a relieving teacher or an employment-based trainee teacher
 
 **relieving teacher**, at any time, means a teacher employed at that time by a board to undertake some or all of the duties of a regular teacher who, at that time, is absent from work but remains employed (on salary) by the board
 
@@ -4993,6 +5047,10 @@ Notwithstanding [sections 79 to 81](#DLM180131),—
 
 - Section 91A: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
 - Section 91A(1) **application period**: the application period is extended to 31 December 2018, on 1 November 2015, by [clause 3](https://github.com/joshmcarthur/nz-legislation/blob/guide/secondary-legislation/pco-drafted/2015/191-education-extension-of-application-period-order-2015.md) of the Education (Extension of Application Period) Order 2015 (LI 2015/191).
+- Section 91A(1) **employment-based trainee teacher**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91A(1) **employment-based trainee teaching position**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91A(1) **initial teacher education programme**: inserted, on 29 October 2016, by [section 16(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91A(1) **regular teacher**: amended, on 29 October 2016, by [section 16(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 91A(2): repealed, on 15 July 1998, by [section 2(2)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 
 </details>
@@ -5076,20 +5134,24 @@ No board shall pay all or any part of the salary of a regular teacher in respect
 
 <a id="DLM180427"></a>
 
-#### 91G Relieving teachers
+#### 91G Payment of salaries of relieving teachers and employment-based trainee teachers
 
-(1) Except as provided in subsection (3), boards shall pay the salaries of relieving teachers employed at schools they administer.
+(1) Except as provided in subsection (3), boards shall pay the salaries of relieving teachers and employment-based trainee teachers employed at schools they administer.
 
-(2) The Governor-General may from time to time, by Order in Council, declare any circumstances to be circumstances in which the employment of a relieving teacher justifies the central payment of the teacher's salary, either—
+(2) The Governor-General may from time to time, by Order in Council, declare any circumstances to be circumstances in which the employment of a relieving teacher or an employment-based trainee teacher justifies the central payment of the teacher's salary, either—
 
 - (a) immediately; or
 - (b) after employment for an initial period (specified in the order) of consecutive school days on which the school at which the teacher is employed is open for instruction.
 
-(3) The Secretary shall cause a relieving teacher's salary to be paid out of public money appropriated by Parliament for the purpose if (and only if), by virtue of an order under subsection (2), the employment to which the payment relates justifies the central payment of the salary.
+(3) The Secretary shall cause the salary of a relieving teacher or an employment-based trainee teacher to be paid out of public money appropriated by Parliament for the purpose if (and only if), by virtue of an order under subsection (2), the employment to which the payment relates justifies the central payment of the salary.
 
 <details><summary>Amendment history</summary>
 
 - Section 91G: inserted, on 7 December 1992, by section 2(1) of the Education Amendment Act 1992 (1992 No 107).
+- Section 91G heading: replaced, on 29 October 2016, by [section 17(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91G(1): amended, on 29 October 2016, by [section 17(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91G(2): amended, on 29 October 2016, by [section 17(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 91G(3): amended, on 29 October 2016, by [section 17(4)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -5203,6 +5265,14 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 
 </details>
 
+### Powers of Secretary to employ teachers and create positions
+
+<details><summary>Amendment history</summary>
+
+- Heading: inserted, on 29 October 2016, by [section 18](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
 <a id="DLM180446"></a>
 
 #### 91N Power of Secretary to employ teachers
@@ -5216,6 +5286,20 @@ In determining for the purposes of [section 79](#DLM180131) the amount of any gr
 <details><summary>Amendment history</summary>
 
 - Section 91N: inserted, on 25 October 2001, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2001/88-education-standards-act-2001.md) of the Education Standards Act 2001 (2001 No 88).
+
+</details>
+
+<a id="DLM7020927"></a>
+
+#### 91O Employment-based trainee teaching positions
+
+(1) On receipt of a request from the board of a school, the Secretary may, by written notice to the board, establish an employment-based trainee teaching position for the school.
+
+(2) Despite any provision to the contrary in this Act or in the [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the board of a school for which an employment-based trainee teaching position has been established may appoint only an employment-based trainee teacher to the position.
+
+<details><summary>Amendment history</summary>
+
+- Section 91O: inserted, on 29 October 2016, by [section 19](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -5370,7 +5454,7 @@ has no immediate caregiver.
 (1) Subject to [sections 94A](#DLM180524), [94B](#DLM180530), [94C](#DLM180537), and [95(1)](#DLM180543), the board of a State school shall comprise—
 
 - (a) no more than 7 and no fewer than 3 parent representatives; and
-- (b) the principal of the school or, in the case of a combined board, the principals of the schools administered by the board; and
+- (b) the principal of the school or, in the case of a combined board, the principal or principals of the schools administered by the board; and
 - (c) except where the principal is the only member of the school staff, 1 staff representative; and
 - (d) a number (determined by the board) of trustees either—
   - (i) co-opted by the board; or
@@ -5387,6 +5471,7 @@ has no immediate caregiver.
 
 - Section 94: replaced, on 1 January 1992, by [section 13](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1991/136-education-amendment-act-no-4-1991.md) of the Education Amendment Act (No 4) 1991 (1991 No 136).
 - Section 94(1)(b): replaced, on 8 July 2000, by [section 11](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 94(1)(b): amended, on 29 October 2016, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -6391,13 +6476,13 @@ Every notice under [section 112(1)](#DLM180857) shall specify one of the boards 
 
 #### 116A Appointment of principal of combined board
 
-The powers conferred on a combined board by [section 65](#DLM179291) include the power to appoint 1 person to be the principal of 2 or more schools administered by the board.
-
 <details><summary>Amendment history</summary>
 
-- Section 116A: inserted, on 8 July 2000, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2000/21-education-amendment-act-2000.md) of the Education Amendment Act 2000 (2000 No 21).
+- Section 116A: repealed, on 29 October 2016, by [section 21](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM180868"></a>
 
@@ -7727,7 +7812,7 @@ Nothing in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812) limits or affe
 
 #### 139C Offence of insulting, abusing, or intimidating staff
 
-(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of a school—
+(1) Every person commits an offence, and is liable on conviction to a fine not exceeding $1,000, who intentionally insults, abuses, or intimidates a teacher or member of staff of a registered school—
 
 - (a) within the presence or hearing of any student of the school; and
 - (b) while on school premises, or in any other place where students of the school are assembled for school purposes.
@@ -7739,6 +7824,7 @@ Nothing in [section 139AAA](#DLM5879803) or [139AAB](#DLM5879812) limits or affe
 <details><summary>Amendment history</summary>
 
 - Section 139C: inserted, on 17 May 2006, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 139C(1): amended, on 29 October 2016, by [section 22](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 139C(1): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 
 </details>
@@ -7934,7 +8020,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
   - (viii) providing for the suspension or cancellation of any licence:
   - (ix) establishing a licensing body:
   - (x) prescribing fees payable on application for, or renewal of, a licence, and for the return or refund of any fees in specified circumstances:
-- (f) establishing a complaints procedure relating to complaints by students, parents, or boards, about hostels:
+- (f) establishing a complaints procedure relating to complaints by students, parents, boards, or sponsors about hostels:
 - (g) providing for any other matters necessary or expedient for giving effect to the purpose described in [section 144B](#DLM182054).
 
 (2) Regulations made under subsection (1) may relate to all hostels, individual hostels, hostels of specified classes, or parts of hostels.
@@ -7946,6 +8032,7 @@ The purpose of [sections 144C to 144E](#DLM182056) is to help ensure the safety 
 - Section 144C(1)(b): amended, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
 - Section 144C(1)(c): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 144C(1)(e)(vii): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
+- Section 144C(1)(f): amended, on 29 October 2016, by [section 23](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -8781,10 +8868,9 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 #### 158 Provision by one board of tuition for students enrolled at school administered by another
 
-(1) By agreement between the boards concerned,—
+(1) By agreement between the boards or sponsors concerned, students enrolled at a specified school may receive tuition at or from another specified school.
 
-- (a) students enrolled at one State school may receive tuition at or from another; and
-- (b) notwithstanding [section 79](#DLM180131), the board of the school at which the students are enrolled may pay the board of the school giving that tuition for that tuition.
+(1A) Despite [section 79](#DLM180131), the board or sponsor of the specified school at which the students are enrolled may pay the board or sponsor of the specified school giving the tuition for that tuition.
 
 (2) If satisfied that facilities at a State school were provided or constructed for the use of students enrolled at several State schools, the Minister may, by written notice to the school's board, require the board (in accordance with arrangements specified in the notice) to do either or both of the following:
 
@@ -8793,11 +8879,16 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 (3) A notice under subsection (2) shall provide for the making of payments by the board of the school at which the students required to be provided with tuition are enrolled to the board of the school whose facilities are to be used; and payments shall, notwithstanding [section 79](#DLM180131), be made in accordance with the provisions of the notice.
 
+(3A) In subsections (1) and (1A), **specified school** means a State school or a partnership school kura hourua.
+
 (4) *\[Repealed\]*
 
 <details><summary>Amendment history</summary>
 
 - Section 158: inserted, on 1 January 1990, by [section 14](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/156-education-amendment-act-1989.md) of the Education Amendment Act 1989 (1989 No 156).
+- Section 158(1): replaced, on 29 October 2016, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 158(1A): inserted, on 29 October 2016, by [section 24(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 158(3A): inserted, on 29 October 2016, by [section 24(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 158(4): repealed, on 19 December 1998, by [section 41(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/118-education-amendment-act-no-2-1998.md) of the Education Amendment Act (No 2) 1998 (1998 No 118).
 
 </details>
@@ -8818,9 +8909,14 @@ and in that case the Minister may refuse to consider whether or not to take the 
 
 In this Part, unless the context otherwise requires,—
 
-**body** means a body corporate, corporation sole, or limited partnership
+**body—**
+
+- (a) means a body corporate, corporation sole, or limited partnership; and
+- (b) includes an institution or a related entity (as defined in [section 164A](#DLM7023189))
 
 **composite partnership school kura hourua** means a partnership school kura hourua designated as a composite partnership school kura hourua by notice under [section 158B](#DLM5292484)
+
+**institution** has the meaning given by [section 159(1)](#DLM182904)
 
 **partnership school contract** has the meaning given by [section 2(1)](#DLM175965)
 
@@ -8833,6 +8929,8 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 158A: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 158A **body**: replaced, on 29 October 2016, by [section 25(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 158A **institution**: inserted, on 29 October 2016, by [section 25(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -8874,7 +8972,7 @@ In this Part, unless the context otherwise requires,—
 
 #### 158C Minister must appoint advisory group
 
-(1) The Minister must appoint an advisory group, consisting of 1 or more members, for the purpose of advising the Minister in relation to—
+(1) The Minister must appoint an advisory group, consisting of at least 5, but no more than 9, members, for the purpose of advising the Minister in relation to—
 
 - (a) the approval of sponsors under [section 158B](#DLM5292484); and
 - (b) the educational performance of partnership schools kura hourua.
@@ -8897,6 +8995,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 158C: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 158C(1): amended, on 29 October 2016, by [section 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -9148,18 +9247,22 @@ A sponsor of a partnership school kura hourua must—
 (1) If a partnership school kura hourua receives more applications than there are places at the school, the order of priority in which applicants are to be offered places at the school is as follows:
 
 - (a) first priority must be given to any applicant who is the sibling of a current student of the school:
-- (b) second priority must be given to any student who is the sibling of a former student of the school:
+- (b) second priority must be given to any applicant who is the sibling of a former student of the school:
 - (c) third priority must be given to all other applicants.
 
 (2) If there are more applicants in any of the priority groups than there are places available, selection within the priority group must be by ballot.
 
 (3) If 2 or more siblings apply for places at the school at the same time, the applications of those siblings must be dealt with as a single application for the purposes of the ballot.
 
+(3A) A student who is enrolled in a partnership school kura hourua whose sponsor is an institution is not, by reason only of the student’s enrolment in the partnership school kura hourua, also enrolled in the institution.
+
 (4) In this section, **sibling** has the meaning given by [section 11F(3)](#DLM177816).
 
 <details><summary>Amendment history</summary>
 
 - Section 158N: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 158N(1)(b): amended, on 29 October 2016, by [section 27(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 158N(3A): inserted, on 29 October 2016, by [section 27(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -9410,11 +9513,43 @@ When performing functions under this Act or a partnership school contract, a spo
 
 #### 158Y Official Information Act 1982 not to apply to partnership schools kura hourua
 
-The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) does not apply to a sponsor of a partnership school kura hourua when the sponsor is performing functions under this Act or a partnership school contract.
+(1) The [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) does not apply to a sponsor of a partnership school kura hourua when the sponsor is performing functions under this Act or a partnership school contract.
+
+(2) However, if the sponsor is an institution, the [Official Information Act 1982](../1982/156-official-information-act-1982.md#DLM64784) applies unless the institution is performing its functions as a sponsor under this Act or a partnership school contract.
 
 <details><summary>Amendment history</summary>
 
 - Section 158Y: inserted, on 13 June 2013, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 158Y(2): inserted, on 29 October 2016, by [section 28](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023184"></a>
+
+#### 158Z Application of State Sector Act 1988 to institutions sponsoring partnership schools kura hourua
+
+The [State Sector Act 1988](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md) does not apply to an institution that is a sponsor if the institution is performing its functions as a sponsor under this Act or a partnership school contract.
+
+<details><summary>Amendment history</summary>
+
+- Section 158Z: inserted, on 29 October 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023186"></a>
+
+#### 158ZA Application of Ombudsmen Act 1975 to institutions sponsoring partnership schools kura hourua
+
+(1) This section applies to an institution that is a sponsor if the institution is performing its functions as a sponsor under this Act or a partnership school contract.
+
+(2) For the purposes of the [Ombudsmen Act 1975](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1988/20-state-sector-act-1988.md), the institution—
+
+- (a) is a sponsor; and
+- (b) is not an institution (*see* Ombudsmen Act 1975, Schedule 1, [Part 2](../1975/9-ombudsmen-act-1975.md#DLM431296)).
+
+<details><summary>Amendment history</summary>
+
+- Section 158ZA: inserted, on 29 October 2016, by [section 29](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -10318,15 +10453,18 @@ The chief executive of the Commission—
 In determining a design for a funding mechanism under [section 159L](#DLM183614), the Minister may not—
 
 - (a) identify a specified organisation or organisations to which funding is to be provided or denied under any funding mechanism; or
-- (b) specify conditions under [section 159L(3)(d)](#DLM183614) that set limits on the fees that organisations may charge domestic students until 2 months after the date on which the Minister has published a notice in the *Gazette* that—
-  - (i) states that the Minister proposes to specify conditions of that kind; and
-  - (ii) sets out the proposed conditions; and
-  - (iii) invites submissions on the proposed conditions; and
-  - (iv) specifies the date by which submissions must be received, which must be a date no later than 21 days after the date of the *Gazette* notice.
+- (b) specify conditions under [section 159L(3)(d)](#DLM183614) that set limits on the fees that organisations may charge domestic students until—
+  - (i) the Minister has published a notice in the *Gazette* that—
+    - (A) states that the Minister proposes to specify conditions of that kind; and
+    - (B) sets out the proposed conditions; and
+    - (C) invites submissions on the proposed conditions; and
+    - (D) specifies the date by which submissions must be received, which must be a date no later than 21 days after the date of the *Gazette* notice; and
+  - (ii) the date by which submissions must be received has passed.
 
 <details><summary>Amendment history</summary>
 
 - Section 159M: replaced, on 1 January 2008, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
+- Section 159M(b): replaced, on 29 October 2016, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -11303,6 +11441,24 @@ and a reference in any other Act to an institution established under this Act sh
 
 </details>
 
+<a id="DLM7023189"></a>
+
+#### 164A Interpretation
+
+In this Part, unless the context otherwise requires,—
+
+**Crown entity group** has the meaning given by [section 136](../2004/115-crown-entities-act-2004.md#DLM330506) of the Crown Entities Act 2004
+
+**financial product** has the meaning given by [section 7](../2013/69-financial-markets-conduct-act-2013.md#DLM4090909) of the Financial Markets Conduct Act 2013
+
+**related entity**, in relation to an institution, means a person or body that is a related party for the purpose of any financial reporting standard that applies to the institution under generally accepted accounting practice.
+
+<details><summary>Amendment history</summary>
+
+- Section 164A: inserted, on 29 October 2016, by [section 31](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
 ### Councils
 
 <details><summary>Amendment history</summary>
@@ -12209,12 +12365,14 @@ No member of the council of an institution is personally liable for any act done
 - (a) the rights, powers, and privileges of a natural person; and
 - (b) the power to issue debentures; and
 - (c) the power to grant floating charges on the institution's undertaking or property, or any of it; and
+- (ca) the power to invest in the financial products of a related entity; and
 - (d) the power to do any other thing it is authorised to do by this Act, by any other enactment, or by any rule of law.
 
 (2) None of the rights, powers, or privileges of an institution shall be exercised except for the purpose of performing—
 
 - (a) functions characteristic of institutions of the class to which the institution belongs; or
 - (aa) in the case of an institution that incorporates another institution or other institutions under [section 164(4)](#DLM183677), functions characteristic of institutions of the class to which the incorporating institution belongs and functions characteristic of institutions of the class or classes to which the incorporated institution or institutions belong; or
+- (ab) in the case of an institution that is approved to be a sponsor of a partnership school kura hourua, functions characteristic of a body that is a sponsor (including entering into, and performing functions in relation to, a partnership school contract); or
 - (b) functions of a kind that, in the opinion of the institution's council,—
   - (i) may conveniently, and without disadvantage to the performance of those characteristic functions, be performed in association with those functions; and
   - (ii) are appropriate for institutions of the class to which the institution belongs or, in the case of an institution that incorporates another institution or other institutions under [section 164(4)](#DLM183677), are appropriate for institutions of the classes represented in the institution.
@@ -12255,7 +12413,9 @@ No member of the council of an institution is personally liable for any act done
 <details><summary>Amendment history</summary>
 
 - Section 192: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
+- Section 192(1)(ca): inserted, on 29 October 2016, by [section 32(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 192(2)(aa): inserted, on 23 May 1998, by [section 4(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
+- Section 192(2)(ab): inserted, on 29 October 2016, by [section 32(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 192(2)(b)(ii): amended, on 23 May 1998, by [section 4(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1998/21-education-amendment-act-1998.md) of the Education Amendment Act 1998 (1998 No 21).
 - Section 192(5)(b): amended, on 1 January 2008, by [section 24](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 192(11)(b): amended, on 30 August 2011, by [section 20](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2011/66-education-amendment-act-2011.md) of the Education Amendment Act 2011 (2011 No 66).
@@ -12737,7 +12897,10 @@ The money of an institution shall be applied only—
 
 (3) The provisions of that Act set out in [Schedule 4](../2004/115-crown-entities-act-2004.md#DLM331129) of that Act and [Schedule 13A](#DLM187979) of this Act apply to tertiary education institutions and their Crown entity subsidiaries (within the meaning of that Act).
 
-(4) [Section 65I(1) and (2)](44-public-finance-act-1989.md#DLM162921)of the Public Finance Act 1989 applies, with all necessary modifications, to tertiary education institutions and, accordingly, every institution must invest in the same manner that Treasury invests money under that section.
+(4) [Section 65I(1) and (2)](44-public-finance-act-1989.md#DLM162921) of the Public Finance Act 1989—
+
+- (a) applies, with all necessary modifications, to tertiary education institutions and, accordingly, every institution must invest in the same manner as the Treasury invests money under that section; but
+- (b) does not apply in respect of any investment made by an institution in the financial products of a related entity.
 
 (5) No instruction issued by the Minister of Finance under [section 80A](44-public-finance-act-1989.md#DLM163153) of the Public Finance Act 1989 applies to an institution.
 
@@ -12748,6 +12911,7 @@ The money of an institution shall be applied only—
 <details><summary>Amendment history</summary>
 
 - Section 203: replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 203(4): replaced, on 29 October 2016, by [section 33](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -13249,12 +13413,14 @@ shares held by a disestablished institution in any company (whether directly or 
 
 (1) As soon as practicable after the end of each academic year of an institution ending after the commencement of this section the council of the institution shall give to the Minister a report on the operations of the institution during that year.
 
-(2) A council must include in every annual report of the council the financial statements prepared by the council, in accordance with [section 154](../2004/115-crown-entities-act-2004.md#DLM330556) of the Crown Entities Act 2004, in respect of the academic year to which the report relates, together with the audit report and the statement of responsibility under [section 155](../2004/115-crown-entities-act-2004.md#DLM330557) of that Act relating to those financial statements.
+(2) A council must comply with [sections 154 to 156B](../2004/115-crown-entities-act-2004.md#DLM330556) and [157A](../2004/115-crown-entities-act-2004.md#DLM6178906) of the Crown Entities Act 2004 in respect of the report.
 
-(2AA) A council must comply with [sections 154 to 157](../2004/115-crown-entities-act-2004.md#DLM330556) of the Crown Entities Act 2004 except that, despite [section 155(d)](../2004/115-crown-entities-act-2004.md#DLM330557) of that Act, the statement of responsibility must be signed by—
+(2AA) Despite subsection (2),—
 
-- (a) the chairperson of the council and the chief executive of the institution; or
-- (b) if there is no chairperson, the chief executive of the institution and the chief financial officer.
+- (a) the statement of responsibility referred to in [section 155](../2004/115-crown-entities-act-2004.md#DLM330557) of the Crown Entities Act 2004 is not required to be signed in accordance with that section, but must instead be signed by—
+  - (i) the chairperson of the council and the chief executive of the institution; or
+  - (ii) if there is no chairperson, the chief executive of the institution and the chief financial officer:
+- (b) a council of an institution that is a parent Crown entity must comply with [section 154](../2004/115-crown-entities-act-2004.md#DLM330556) of the Crown Entities Act 2004 (even though the institution is a member of a Crown entity group to which [section 156A(1)](../2004/115-crown-entities-act-2004.md#DLM6178683) of that Act would otherwise apply).
 
 (2A) A council shall include in every annual report—
 
@@ -13273,16 +13439,42 @@ shares held by a disestablished institution in any company (whether directly or 
 
 (4) The first report by the council of an institution that is a body to which [section 162(1)](#DLM183668) applied shall extend to operations during the part of the academic year before the council became the governing body of the institution.
 
+(5) In this section, **parent Crown entity** has the meaning set out in [section 8](../2004/115-crown-entities-act-2004.md#DLM329647) of the Crown Entities Act 2004.
+
 <details><summary>Amendment history</summary>
 
 - Section 220: inserted, on 1 January 1991, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1990/60-education-amendment-act-1990.md) of the Education Amendment Act 1990 (1990 No 60).
-- Section 220(2): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
-- Section 220(2AA): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 220(2): replaced, on 29 October 2016, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+- Section 220(2AA): replaced, on 29 October 2016, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 220(2A): inserted, on 25 June 1993, by [section 26(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
 - Section 220(2A)(e)(ii): amended, on 20 May 2010, by [section 48](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 220(2A)(f): replaced, on 1 January 2008, by [section 30](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2007/106-education-tertiary-reforms-amendment-act-2007.md) of the Education (Tertiary Reforms) Amendment Act 2007 (2007 No 106).
 - Section 220(2B): inserted, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
 - Section 220(3): replaced, on 25 January 2005, by [section 200](../2004/115-crown-entities-act-2004.md#DLM331111) of the Crown Entities Act 2004 (2004 No 115).
+- Section 220(5): inserted, on 29 October 2016, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
+
+</details>
+
+<a id="DLM7023197"></a>
+
+#### 220A Minister may require related entities to prepare statements or reports
+
+(1) If the Minister has reasonable grounds to believe that an institution may be at risk due to the institution’s investment in a related entity, the Minister may, by notice in writing, require the entity to prepare 1 or more statements or reports.
+
+(2) In considering whether an institution may be at risk, the Minister must apply the criteria (determined by the Secretary under [section 195A](#DLM184189)) for assessing the level of risk to the operation and long-term viability of institutions.
+
+(3) Before issuing a notice under subsection (1), the Minister must consult the institution, or institutions, to which the entity is related.
+
+(4) The notice must specify—
+
+- (a) which statements and reports are required; and
+- (b) the financial years or other period (which may be until further notice) for which each statement or report is required.
+
+(5) In this section, **statement or report** has the meaning given by [section 156A(4)](../2004/115-crown-entities-act-2004.md#DLM6178683) of the Crown Entities Act 2004.
+
+<details><summary>Amendment history</summary>
+
+- Section 220A: inserted, on 29 October 2016, by [section 35](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -16683,7 +16875,7 @@ In this Part, unless the context otherwise requires,—
 - (a) published on an Internet site maintained by or on behalf of the Authority; and
 - (b) made available in printed form for purchase at a reasonable price on request by members of the public.
 
-(7) Any rules made under this section are regulations for the purposes of the [Regulations (Disallowance) Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/143-regulations-disallowance-act-1989.md), but are not regulations for the purposes of the [Acts and Regulations Publication Act 1989](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1989/142-acts-and-regulations-publication-act-1989.md).
+(7) Rules made under this section are disallowable instruments, but not legislative instruments, for the purposes of the [Legislation Act 2012](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) and must be presented to the House of Representatives under [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of that Act.
 
 <details><summary>Amendment history</summary>
 
@@ -16693,6 +16885,7 @@ In this Part, unless the context otherwise requires,—
 - Section 253(1)(pa): inserted, on 13 February 2015, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 253(1)(pb): inserted, on 13 February 2015, by [section 34(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
 - Section 253(3A): inserted, on 13 February 2015, by [section 34(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 253(7): replaced, on 29 October 2016, by [section 36](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -19378,11 +19571,15 @@ In this Part, unless the context otherwise requires,—
 
 **foreign student** has the same meaning as in [section 2(1)](#DLM175965)
 
-**home-based education and care service** means the provision of education or care, for gain or reward, to fewer than 5 children under the age of 6 (in addition to any child enrolled at school who is the child of the person who provides education or care), in—
+**home-based education and care service**—
 
-- (a) their own home; or
-- (b) the home of the person providing the education or care; or
-- (c) any other home nominated by the parents of the children
+- (a) means the provision of education or care, for gain or reward, to children who are under the age of 5 years, or who are 5 years of age but not enrolled in school, in—
+  - (i) the children’s own home; or
+  - (ii) the home of the person providing the education or care; or
+  - (iii) any other home nominated by the parents of the children; and
+- (b) includes the provision of education or care to any child of the person providing the service who is—
+  - (i) under the age of 5 years; or
+  - (ii) 5 years of age but not enrolled in school
 
 **hospital-based education and care service** means the provision of education or care to 3 or more children under the age of 6 who are receiving hospital care within the meaning of [section 4(1)](../2001/93-health-and-disability-services-safety-act-2001.md#DLM119982) of the Health and Disability Services (Safety) Act 2001
 
@@ -19422,6 +19619,7 @@ In this Part, unless the context otherwise requires,—
 <details><summary>Amendment history</summary>
 
 - Section 309: replaced, on 1 December 2008, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
+- Section 309 **home-based education and care service**: replaced, on 29 October 2016, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Section 309 **hospital-based education and care service**: replaced, on 20 May 2010, by [section 68(1)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 309 **playgroup**: replaced, on 20 May 2010, by [section 68(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Section 309 **unsupervised access to children**: inserted, on 20 May 2010, by [section 68(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
@@ -19742,6 +19940,26 @@ A service provider for a home-based education and care service or a hospital-bas
 - Section 317: replaced, on 17 May 2006, by [section 53](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 317(2)(j): amended, on 1 July 2013, by [section 413](../2011/81-criminal-procedure-act-2011.md#DLM3360714) of the Criminal Procedure Act 2011 (2011 No 81).
 - Section 317(5): replaced, on 5 August 2013, by [section 77(3)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012 (2012 No 119).
+
+</details>
+
+<a id="DLM7023301"></a>
+
+#### 317A Requirements for licensed home-based education and care service
+
+(1) A licensed home-based education and care service may be provided to 1 or more children, up to a total of 4 in any 1 home.
+
+(2) While children are participating in the service, the total number of children present in the home in which the service is provided (including those receiving the service) must not be more than 6.
+
+(3) In this section,—
+
+**children** means children aged 13 years or younger (other than children of the educator who are enrolled in school)
+
+**educator** has the meaning given by [regulation 3](../../../secondary-legislation/pco-drafted/2008/204-education-early-childhood-services-regulations-2008.md#DLM1412506) of the Education (Early Childhood Services) Regulations 2008.
+
+<details><summary>Amendment history</summary>
+
+- Section 317A: inserted, on 29 October 2016, by [section 38](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -20680,7 +20898,7 @@ Every review officer who exercises any power under [section 328G](#DLM187540) mu
 
 <details><summary>Amendment history</summary>
 
-- Part 29: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Part 29: repealed, on 29 October 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -20688,26 +20906,13 @@ Every review officer who exercises any power under [section 328G](#DLM187540) mu
 
 #### 329 Interpretation
 
-In this Part, unless the context otherwise requires,—
-
-**company** means Learning Media Limited, a State enterprise under the [State-Owned Enterprises Act 1986](../1986/124-state-owned-enterprises-act-1986.md#DLM97376)
-
-the **Ministry** means the department of State that, with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
-
-the **Secretary** means the chief executive of the Ministry
-
-the **shareholding Ministers** means—
-
-- (a) the Minister; and
-- (b) the Minister of the Crown who, under any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of the [Public Finance Act 1989](44-public-finance-act-1989.md#DLM160808).
-
 <details><summary>Amendment history</summary>
 
-- Section 329: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
-- Section 329 **company**: replaced, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
-- Section 329 the **Minister**: repealed, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 329: repealed, on 29 October 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187570"></a>
 
@@ -20725,15 +20930,13 @@ the **shareholding Ministers** means—
 
 #### 331 Principal objective of company
 
-(1) The company's principal objective is to provide, pursuant to contracts with the Secretary, the basic materials and services necessary to support the national education guidelines (within the meaning of [section 60](#DLM179206)).
-
-(2) Subsection (1) does not limit [section 4](../1986/124-state-owned-enterprises-act-1986.md#DLM98017) of the State-Owned Enterprises Act 1986.
-
 <details><summary>Amendment history</summary>
 
-- Section 331: replaced, on 25 January 2005, by [section 5](../2004/116-state-owned-enterprises-amendment-act-2004.md#DLM333210) of the State-Owned Enterprises Amendment Act 2004 (2004 No 116).
+- Section 331: repealed, on 29 October 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187576"></a>
 
@@ -20751,13 +20954,13 @@ the **shareholding Ministers** means—
 
 #### 333 Application of Government Superannuation Fund Act 1956
 
-[Section 2A](../1956/47-superannuation-act-1956.md#DLM446173) of the Government Superannuation Fund Act 1956 applies to the company.
-
 <details><summary>Amendment history</summary>
 
-- Section 333: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 333: repealed, on 29 October 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187581"></a>
 
@@ -20835,23 +21038,13 @@ the **shareholding Ministers** means—
 
 #### 340 Existing rights, assets, liabilities, and debts
 
-(1) Subject to subsection (2), on the incorporation of the company,—
-
-- (a) all rights and assets of the Crown,—
-  - (i) including rights under the Ministry's leases of premises then occupied by the learning media section of the Ministry; but
-  - (ii) otherwise excluding interests in land,—
-
-  formerly exercisable or used, exclusively or substantially, by the learning media section of the Ministry shall become rights and assets of the company; and
-
-- (b) all liabilities and debts of the Crown contracted in relation to, or in relation to activities exclusively or substantially carried on by, the learning media section of the Ministry shall become liabilities and debts of the company.
-
-(2) All patents, trademarks, designs, copyright, and other intellectual property of the Crown (whether enforceable under any enactment or by law) formerly exercisable or used, exclusively or substantially, by the learning media section of the Ministry, all rights exercisable by the Crown in respect of any such intellectual property, and all liabilities of the Crown contracted in relation to any such intellectual property, shall remain assets, rights, and liabilities of the Crown.
-
 <details><summary>Amendment history</summary>
 
-- Section 340: inserted, on 25 June 1993, by [section 27](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1993/51-education-amendment-act-1993.md) of the Education Amendment Act 1993 (1993 No 51).
+- Section 340: repealed, on 29 October 2016, by [section 39](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
+
+*\[Repealed\]*
 
 <a id="DLM187602"></a>
 
@@ -20946,7 +21139,8 @@ In this Part,—
 - (b) ensuring education providers and students receive appropriate resourcing:
 - (c) statistical purposes:
 - (d) research purposes:
-- (e) ensuring that students' educational records are accurately maintained.
+- (e) ensuring that students' educational records are accurately maintained:
+- (f) establishing and maintaining student identities to support students’ participation in online learning.
 
 (3) Every authorisation or requirement under this section must be made by notice in the *Gazette*, and—
 
@@ -20963,6 +21157,7 @@ In this Part,—
 
 - Section 344: inserted, on 17 May 2006, by [section 54](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2006/19-education-amendment-act-2006.md) of the Education Amendment Act 2006 (2006 No 19).
 - Section 344(2)(ab): inserted, on 13 June 2013, by [section 37](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2013/34-education-amendment-act-2013.md) of the Education Amendment Act 2013 (2013 No 34).
+- Section 344(2)(f): inserted, on 29 October 2016, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -21053,6 +21248,8 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 - (b) early childhood services; and
 - (c) other educational institutions and services established or deemed to have been established, or provided, under this Act or the [Education Act 1964](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/1964/135-education-act-1964.md)
 
+**half-day** has the meaning given by [section 60](#DLM179206)
+
 **list of authorised people** means the list kept under [section 371(1)](#DLM6526278)
 
 **Minister** means the Minister of the Crown who, under the authority of any warrant or with the authority of the Prime Minister, is for the time being responsible for the administration of this Part
@@ -21088,6 +21285,7 @@ In this Part and [Schedule 21](#DLM6526388), unless the context otherwise requir
 <details><summary>Amendment history</summary>
 
 - Section 348: inserted, on 1 July 2015, by [section 40](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2015/1-education-amendment-act-2015.md) of the Education Amendment Act 2015 (2015 No 1).
+- Section 348 **half-day**: inserted, on 29 October 2016, by [section 41](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 
 </details>
 
@@ -23651,8 +23849,11 @@ Wellington College of Education
 | [Section 136](../2004/115-crown-entities-act-2004.md#DLM330506) | Interpretation for [Part 4](../2004/115-crown-entities-act-2004.md#DLM330504) |
 | [Section 137](../2004/115-crown-entities-act-2004.md#DLM330537) | Application of [subpart 2](../2004/115-crown-entities-act-2004.md#DLM330536) of Part 4 |
 | [Section 154](../2004/115-crown-entities-act-2004.md#DLM330556), as amended by the Education Act 1989 [section 220(2) to (2B)](#DLM184698), in [Schedule 6](../2004/115-crown-entities-act-2004.md#DLM1928304) | Financial statements |
-| [Section 155](../2004/115-crown-entities-act-2004.md#DLM330557) | Statement of responsibility for financial statements |
-| [Section 156](../2004/115-crown-entities-act-2004.md#DLM330558) | Audit report |
+| [Section 155](#DLM182441), as modified by the Education Act 1989, [section 220(2AA)(a)](#DLM184698) | Statement of responsibility for financial statements |
+| [Section 156](#DLM182464), as modified by the Education Act 1989, [section 220(2B)](#DLM184698) | Audit report |
+| [Section 156A](#DLM182470), as modified by the Education Act 1989, [section 220(2AA)(b)](#DLM184698) | Application of [subpart 2](../2004/115-crown-entities-act-2004.md#DLM330315) of Part 4 of the Crown Entities Act 2004 to Crown entity groups |
+| [Section 156B](#DLM182476) | Minister of Finance may require additional reporting |
+| [Section 157A](#DLM182493) | Other multi-parent subsidiaries |
 | [Section 157](../2004/115-crown-entities-act-2004.md#DLM330559) | Allows for variation of reporting requirements of multi-parent subsidiaries |
 | [Section 220](#DLM184698) Education Act 1989 | Inclusion of financial statements in annual report |
 | [Section 220](#DLM184698) Education Act 1989 | Laying before House of Representatives of financial statements |
@@ -23665,6 +23866,7 @@ Wellington College of Education
 
 <details><summary>Amendment history</summary>
 
+- Schedule 13A: amended, on 29 October 2016, by [section 42](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md) of the Education Legislation Act 2016 (2016 No 72).
 - Schedule 13A: amended, on 20 May 2010, by [section 74(2)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Schedule 13A: amended, on 20 May 2010, by [section 74(3)(a)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
 - Schedule 13A: amended, on 20 May 2010, by [section 74(3)(b)](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2010/25-education-amendment-act-2010.md) of the Education Amendment Act 2010 (2010 No 25).
@@ -25401,6 +25603,8 @@ Reprints are presumed to correctly state, as at the date of the reprint, the law
 Editorial and format changes to reprints are made using the powers under [sections 24 to 26](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2012/119-legislation-act-2012.md) of the Legislation Act 2012. See also http://www.pco.parliament.govt.nz/editorial-conventions/.
 
 ### 4 Amendments incorporated in this reprint
+
+Education Legislation Act 2016 (2016 No 72): [Part 1](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/72-education-legislation-act-2016.md)
 
 Customs and Excise (Tobacco Products—Budget Measures) Amendment Act 2016 (2016 No 25): [section 7](https://github.com/joshmcarthur/nz-legislation/blob/guide/act/public/2016/25-customs-and-excise-tobacco-productsbudget-measures-amendment-act-2016.md)
 
